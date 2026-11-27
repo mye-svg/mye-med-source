@@ -1,3 +1,4 @@
+import os
 import json,urllib.request
 tok=open(os.environ['GH_TOKEN_FILE']).read().strip()
 def req(url,method='GET',data=None,ct='application/json'):

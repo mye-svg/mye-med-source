@@ -21,6 +21,6 @@ PY
  timeout 60 python3 relswap.py content-index.json=/tmp/cvsw12/dist/content-index.json 2>&1|tail -1
 fi
 cp /tmp/$N /tmp/recon/prod4/packs/; cp /tmp/cvsw12/dist/content-index.json /tmp/recon/prod4/packs/content-index.json
-cd /tmp/w; export CLOUDFLARE_API_TOKEN=$(cat /home/sandbox/.vault/cloudflare-api-token-677521/password) CLOUDFLARE_ACCOUNT_ID=bb4e7184eb527fd010fdcb596f4d23ff
+cd /tmp/w; export CLOUDFLARE_API_TOKEN=$CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID=bb4e7184eb527fd010fdcb596f4d23ff
 cd /tmp/recon/prod4; timeout 50 /tmp/w/node_modules/.bin/wrangler pages deploy . --project-name=mye-med --branch=main --commit-dirty=true 2>&1 | tail -1
 md5sum /tmp/$N /tmp/cvsw12/dist/content-index.json
