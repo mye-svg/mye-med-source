@@ -1,0 +1,13 @@
+const pp=require('puppeteer-core');
+(async()=>{const b=await pp.launch({executablePath:'/usr/bin/google-chrome',headless:'new',args:['--no-sandbox']});
+const W=ms=>new Promise(r=>setTimeout(r,ms));const p=await b.newPage();await p.setViewport({width:420,height:1100});
+const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
+await p.goto('https://mye-med.pages.dev',{waitUntil:'load'});await W(4500);
+const btn=await p.evaluate(()=>[...document.querySelectorAll('[data-go]')].map(e=>e.getAttribute('data-go')).filter(g=>/dis/i.test(g)));console.log(btn.slice(0,3));
+await p.evaluate(g=>go(JSON.parse(g)),btn[0]);await W(3000);
+console.log('cards',await p.evaluate(()=>document.querySelectorAll('.dcard').length));
+await p.screenshot({path:'DH_list.png'});
+const bad=await p.evaluate(()=>{const o=[];for(let i=0;i<DISD.items.length;i++){try{disOpen(i)}catch(e){o.push(i+':'+e.message)}}return o});
+console.log('open fails',bad.length,bad.slice(0,3),'items',await p.evaluate(()=>DISD.items.length));
+console.log('errs',errs.slice(0,5));
+await b.close()})();

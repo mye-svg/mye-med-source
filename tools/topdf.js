@@ -1,0 +1,1 @@
+const pp=require('puppeteer-core');(async()=>{const b=await pp.launch({executablePath:'/usr/bin/google-chrome',headless:'new',args:['--no-sandbox']});const p=await b.newPage();await p.goto('file://'+process.argv[2]);await new Promise(r=>setTimeout(r,800));await p.pdf({path:process.argv[3],format:'A4',margin:{top:'15mm',bottom:'15mm',left:'14mm',right:'14mm'}});await b.close()})()
