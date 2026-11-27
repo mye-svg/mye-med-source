@@ -1,3 +1,5 @@
+import os,tempfile
+W=os.environ.get('MYE_WORK') or os.path.join(tempfile.gettempdir(),'mye')
 import json,sys,html
 H,sid,ch,p,n=sys.argv[1:6];e=html.escape;L="ABCD"
 a=json.load(open(H+'/Bank/question_bank_add.json'))['mcq'];am=json.load(open(H+'/Bank/exam_map_add.json'))['exam_indices'][f'exam{n}']['mcq']
@@ -10,4 +12,4 @@ for i,x in enumerate(items,1):
     h.append('</div>')
 h.append('<h1 style="page-break-before:always">Answers / الإجابات</h1>')
 for i,x in enumerate(items,1):h.append(f'<div class="q"><b>{i}. {L[x["answer"]]}</b> {e(x["options_en"][x["answer"]])}<div class="x">{e(x["explanation_en"])}</div><div class="x ar">{e(x["explanation_ar"])}</div></div>')
-open(f'/tmp/_exam_{sid}{ch}{p}{n}.html','w').write(''.join(h))
+open(f'{W}/_exam_{sid}{ch}{p}{n}.html','w').write(''.join(h))

@@ -1,5 +1,7 @@
+import os,tempfile
+W=os.environ.get('MYE_WORK') or os.path.join(tempfile.gettempdir(),'mye')
 import zipfile,json,sys,os
-c,p=sys.argv[1:3];src=f'/tmp/recon/prod4/packs/pharm-ch{c}-p{p}.zip';dst=f'/tmp/bk_pre_bank_pharm-ch{c}-p{p}.zip'
+c,p=sys.argv[1:3];src=f'{W}/recon/prod4/packs/pharm-ch{c}-p{p}.zip';dst=f'{W}/bk_pre_bank_pharm-ch{c}-p{p}.zip'
 if os.path.exists(dst):sys.exit()
 zi=zipfile.ZipFile(src);q=json.load(zi.open('Bank/question_bank.json'))
 if 'items' not in q:

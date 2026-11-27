@@ -1,5 +1,7 @@
+import os,tempfile
+W=os.environ.get('MYE_WORK') or os.path.join(tempfile.gettempdir(),'mye')
 import os,json,re,zipfile,struct,glob
-P='/tmp/recon/prev883';O='/tmp/apk883'
+P=f'{W}/recon/prev883';O=f'{W}/apk883'
 s=open(P+'/index.html',encoding='utf-8').read()
 def rep(a,b,cnt=1):
     global s

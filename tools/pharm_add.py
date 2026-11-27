@@ -1,8 +1,10 @@
+import os,tempfile
+W=os.environ.get('MYE_WORK') or os.path.join(tempfile.gettempdir(),'mye')
 import json,zipfile,os,shutil,subprocess,sys,re,difflib
 sid,ch,p,H=sys.argv[1:5];N=f'{sid}-ch{ch}-p{p}.zip'
-pre=f'/tmp/bk_pre_bank_{N}'
-if not os.path.exists(pre): shutil.copy(f'/tmp/recon/prod4/packs/{N}',pre)
-w=f'/tmp/bm_{sid}{ch}{p}';shutil.rmtree(w,ignore_errors=True);os.makedirs(w+'/live')
+pre=f'{W}/bk_pre_bank_{N}'
+if not os.path.exists(pre): shutil.copy(f'{W}/recon/prod4/packs/{N}',pre)
+w=f'{W}/bm_{sid}{ch}{p}';shutil.rmtree(w,ignore_errors=True);os.makedirs(w+'/live')
 z=zipfile.ZipFile(pre);z.extractall(w+'/live')
 B=w+'/live/Bank';q=json.load(open(B+'/question_bank.json'))
 a=json.load(open(H+'/Bank/question_bank_add.json'));add=a['mcq'];am=json.load(open(H+'/Bank/exam_map_add.json'))
@@ -23,14 +25,14 @@ exs=[{'exam':i,'mcq':[add[j] for j in am['exam_indices'][f'exam{i}']['mcq']]} fo
 json.dump({'part':f'{sid}/{ch}/{p}','exams':exs},open(B+'/exams.json','w'),ensure_ascii=False,indent=1)
 for i in [1,2]:
   if os.path.exists(f'{H}/{sid}-{ch}-{p}-add_Exam{i}.pdf'): shutil.copy(f'{H}/{sid}-{ch}-{p}-add_Exam{i}.pdf',B+f'/Exam{i}_add_40q.pdf')
-subprocess.check_call(['python3','/tmp/mkhtml.py',H,f'/tmp/addq_{sid}{ch}{p}.html','Pharmacology Ch'+ch+' Part '+p])
-subprocess.check_call(['node','/tmp/w/topdf.js',f'/tmp/addq_{sid}{ch}{p}.html',f'/tmp/addq_{sid}{ch}{p}.pdf'])
+subprocess.check_call(['python3',f'{W}/mkhtml.py',H,f'{W}/addq_{sid}{ch}{p}.html','Pharmacology Ch'+ch+' Part '+p])
+subprocess.check_call(['node',f'{W}/w/topdf.js',f'{W}/addq_{sid}{ch}{p}.html',f'{W}/addq_{sid}{ch}{p}.pdf'])
 for nm in ('9_QuestionBank_EN.pdf','9_QuestionBank_AR.pdf'):
-    open('/tmp/_o.pdf','wb').write(z.read('Bank/'+nm));subprocess.check_call(['pdfunite','/tmp/_o.pdf',f'/tmp/addq_{sid}{ch}{p}.pdf',B+'/'+nm])
-out=f'/tmp/{N}'
+    open(f'{W}/_o.pdf','wb').write(z.read('Bank/'+nm));subprocess.check_call(['pdfunite',f'{W}/_o.pdf',f'{W}/addq_{sid}{ch}{p}.pdf',B+'/'+nm])
+out=f'{W}/{N}'
 if os.path.exists(out):os.remove(out)
 subprocess.check_call(['zip','-qr',out,'.'],cwd=w+'/live')
-f='/tmp/cvsw12/dist/content-index.json';idx=json.load(open(f));shutil.copy(f,f'/tmp/idx_backup_pre_bank_{sid}{ch}{p}_v3.json')
+f=f'{W}/cvsw12/dist/content-index.json';idx=json.load(open(f));shutil.copy(f,f'{W}/idx_backup_pre_bank_{sid}{ch}{p}_v3.json')
 pt=idx['subjects'][sid]['chapters'][ch]['parts'][p]
 pt['bank']['items']=q['total'];pt['bank']['exams']=len(exs);pt['bank']['exam_nums']=[x['exam'] for x in exs];pt['bank']['files']=sorted(os.listdir(B))
 json.dump(idx,open(f,'w'),ensure_ascii=False,separators=(',',':'))

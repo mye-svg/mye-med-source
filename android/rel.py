@@ -1,3 +1,5 @@
+import os,tempfile
+W=os.environ.get('MYE_WORK') or os.path.join(tempfile.gettempdir(),'mye')
 import os
 import json,urllib.request
 tok=open(os.environ['GH_TOKEN_FILE']).read().strip()
@@ -8,5 +10,5 @@ body={"tag_name":"v8.8.3-beta","name":"MYE MED v8.8.3 BETA (test first)","body":
 r=req('https://api.github.com/repos/mye-svg/mye-med/releases','POST',json.dumps(body).encode())
 print(r['id'],r['html_url'])
 up=r['upload_url'].split('{')[0]
-a=req(up+'?name=mye-med-android-8.8.3-beta.apk','POST',open('/tmp/apk883/mye-med-android-8.8.3.apk','rb').read(),'application/octet-stream')
+a=req(up+'?name=mye-med-android-8.8.3-beta.apk','POST',open(f'{W}/apk883/mye-med-android-8.8.3.apk','rb').read(),'application/octet-stream')
 print(a['size'],a['state'],a['browser_download_url'])

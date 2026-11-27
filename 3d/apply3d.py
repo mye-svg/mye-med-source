@@ -1,9 +1,11 @@
+import os,tempfile
+W=os.environ.get('MYE_WORK') or os.path.join(tempfile.gettempdir(),'mye')
 import sys,re,gzip,base64,json,os
 T=sys.argv[1]
 def gz(b): return base64.b64encode(gzip.compress(b,9)).decode()
 def rd(p): return open(p,'rb').read()
 # ---- data chunks
-x={'eye':gz(rd('/tmp/zan/out_eye.glb')),'brainn':gz(rd('/tmp/zan/out_brain.glb')),'female':gz(rd('/tmp/zan/out_body.glb')),'QL':gz(rd('/tmp/zan/qlinks.json'))}
+x={'eye':gz(rd(f'{W}/zan/out_eye.glb')),'brainn':gz(rd(f'{W}/zan/out_brain.glb')),'female':gz(rd(f'{W}/zan/out_body.glb')),'QL':gz(rd(f'{W}/zan/qlinks.json'))}
 open(f'{T}/data/a3dx-0.js','w').write('window.__D=window.__D||{};__D.A3DX=__D.A3DX||{};Object.assign(__D.A3DX,'+json.dumps(x)+');')
 s=open(f'{T}/index.html',encoding='utf-8').read()
 def rep(a,b,cnt=1):

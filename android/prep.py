@@ -1,5 +1,7 @@
+import os,tempfile
+W=os.environ.get('MYE_WORK') or os.path.join(tempfile.gettempdir(),'mye')
 import zipfile,struct,glob,os
-src='/tmp/apk/final869.apk';out='/tmp/apk870/app-unsigned.apk';html='/tmp/apk870/index-android8.html';P='/tmp/recon/prod4'
+src=f'{W}/apk/final869.apk';out=f'{W}/apk870/app-unsigned.apk';html=f'{W}/apk870/index-android8.html';P=f'{W}/recon/prod4'
 zin=zipfile.ZipFile(src)
 m=bytearray(zin.read('AndroidManifest.xml'))
 i=m.find(struct.pack('<I',0x0101021b));rm=m.find(struct.pack('<HH',0x0180,8));mapstart=rm+8;idx=(i-mapstart)//4

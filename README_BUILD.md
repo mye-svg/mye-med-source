@@ -42,4 +42,4 @@ None are in this bundle. Scripts read tokens from local files (a vault path); re
 ## Added files
 - MYE-MED-guide-ar.pdf / .md: the full step-by-step guide in Arabic (Windows).
 - android/prep.py: patches the wrapper APK (version, page, images). The wrapper APK is the release asset `wrapper-final869.apk` of this repo (release project-assets-v1).
-- Scripts use paths of the original machine (/tmp/...) and token file paths: edit them (see the guide). Tokens: set GH_TOKEN_FILE or use environment variables.
+- Scripts now use one work folder: env MYE_WORK (default: <temp>/mye). Run `python tools/setup_work.py` once (see guide section 5.0). bash scripts need Git Bash on Windows; PDF steps need poppler. Not run end-to-end on Windows yet. Tokens: set GH_TOKEN_FILE or env variables.
