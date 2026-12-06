@@ -1,0 +1,21 @@
+{
+  "appId": "com.myemed.mye",
+  "productName": "MYE_N",
+  "electronVersion": "45.5.0",
+  "directories": {
+    "output": "/tmp/eb/out"
+  },
+  "win": {
+    "target": [{ "target": "portable", "arch": ["x64"] }],
+    "icon": "icon.ico"
+  },
+  "portable": {
+    "artifactName": "mye-med-windows-setup-<version>.exe"
+  },
+  "publish": [
+    {
+      "provider": "generic",
+      "url": "https://mye-med.pages.dev/exe"
+    }
+  ]
+}
