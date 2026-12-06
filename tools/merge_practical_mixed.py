@@ -15,7 +15,7 @@ for it in items:
     m=re.match(r'([a-z]+)-c(\d+)-m(\d+)$',it['id'])
     subj,ch=m.group(1),int(m.group(2))
     pp=str(it.get('part') or '').strip()
-    mm=re.match(r'(\d+)\s*/\s*(\d+)',pp)
+    mm=re.search(r'(\d+)\s*/\s*(\d+)\s*$',pp)
     if mm: c2,p2=int(mm.group(1)),int(mm.group(2))
     elif pp.isdigit(): c2,p2=ch,int(pp)
     else: c2,p2=ch,1
