@@ -1,0 +1,36 @@
+{
+  "appId": "com.myemed.mye",
+  "productName": "MYE_N",
+  "electronVersion": "45.5.0",
+  "directories": {
+    "output": "/tmp/eb/out6"
+  },
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": [
+          "x64"
+        ]
+      }
+    ],
+    "icon": "/tmp/eb/res/icon.ico",
+    "signAndEditExecutable": false
+  },
+  "nsis": {
+    "oneClick": true,
+    "perMachine": false,
+    "allowElevation": false,
+    "allowToChangeInstallationDirectory": false,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "MYE_N",
+    "uninstallDisplayName": "MYE_N",
+    "deleteAppDataOnUninstall": false,
+    "runAfterFinish": true,
+    "menuCategory": false,
+    "artifactName": "mye-med-windows-setup-9.0.48.exe",
+    "installerIcon": "/tmp/eb/res/icon.ico",
+    "uninstallerIcon": "/tmp/eb/res/icon.ico"
+  }
+}
