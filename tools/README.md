@@ -8,3 +8,9 @@
 
 ## خطوات النشر
 راجع `DEPLOY.md` في جذر الريبو.
+
+- `rebuild_anat_pack.py <old.zip> <expanded_dir> <content-index.json> <pack_key> <out.zip> [--apply]` —
+  يستبدل جوه باك الأناتومي ملفات EN في مكانها (merged_EN · 1_Explanation_EN · Lessons/*_EN · manifest.json)
+  ويسيب AR والـfigures والـBank والكويزات زي ما هم، ويحدّث `pages` في content-index من عدد صفحات merged.
+- `upload_release_asset.py <file> <asset_name> --tag <tag>` — يرفع أصل على ريلز الريبو الخاص،
+  ولو الاسم موجود بيطبع EXISTS ويسيب كل حاجة (إضافات فقط). التوكن من `$GITHUB_TOKEN_FILE`.
