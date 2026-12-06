@@ -26,7 +26,9 @@ for it in items:
         renum.append((oid,newid,newimg)); src='img/'+oldimg
     else:
         newimg=os.path.basename(it['img']); src='img/'+newimg
-    if it.get('part')!=part: print('  !! part mismatch',it['id'],it.get('part'),'expected',part)
+    if it.get('part')!=part:
+        print('  .. part normalized',it['id'],repr(it.get('part')),'->',part)
+        it['part']=part
     added.append((it,src,newimg)); allids[it['id']]=key
 print('zip',os.path.basename(ZIP),'key',key,'items in zip',len(items),'target before',len(target['items']))
 print('to add',len(added),'skip(already)',len(skipped),'renumbered',len(renum))
