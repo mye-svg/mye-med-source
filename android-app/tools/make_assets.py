@@ -31,6 +31,35 @@ def get(url, depth=0):
         raise
 
 
+def pull_previous_assets():
+    """Carry the bundled content tree over from the previous published APK."""
+    url = os.environ.get('MYE_PREV_APK_URL', '')
+    if not url:
+        print('MYE_PREV_APK_URL not set - only the page will be bundled')
+        return
+    import tempfile, zipfile
+    tmp = os.path.join(tempfile.gettempdir(), 'prev.apk')
+    print('downloading previous APK: ' + url)
+    urllib.request.urlretrieve(url, tmp)
+    n = 0
+    with zipfile.ZipFile(tmp) as z:
+        for it in z.infolist():
+            name = it.filename
+            if not name.startswith('assets/www/') or it.is_dir():
+                continue
+            rel = name[len('assets/www/'):]
+            if rel == 'index.html':
+                continue
+            dest = os.path.join(OUT, rel)
+            d = os.path.dirname(dest)
+            if d and not os.path.isdir(d):
+                os.makedirs(d, exist_ok=True)
+            with z.open(it) as src, open(dest, 'wb') as dst:
+                dst.write(src.read())
+            n += 1
+    print('carried over %d asset files' % n)
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     html = get(SITE + '/')
@@ -87,6 +116,7 @@ def main():
     with open(path, 'w', encoding='utf-8') as f:
         f.write(html)
     print('wrote %s (%d bytes)' % (path, len(html.encode())))
+    pull_previous_assets()
     return 0
 
 
