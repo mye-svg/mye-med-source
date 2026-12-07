@@ -1,0 +1,23 @@
+#!/bin/bash
+# Step 1 of the publish pipeline (NEVER chain with && into step 2).
+# Runs the pre-publish gate on a preview URL and writes a verdict file bound to a
+# fingerprint of the exact mirror content that was gated.
+#   usage: tools/deploy/gate_run.sh <preview-url>
+set -u
+URL="${1:?usage: gate_run.sh <preview-url>}"
+REPO="$(cd "$(dirname "$0")/../.." && pwd)"
+MIRROR="${MYE_MIRROR:-/tmp/prodD}"
+VERDICT="${MYE_VERDICT:-/tmp/gate-verdict.json}"
+GATE="$REPO/tools/gate/gate.sh"
+cd "$MIRROR" || { echo "GATE: mirror $MIRROR missing"; exit 21; }
+FPR=$( { cat version.json sw.js index.html practical/data.json; cat practical/d/*.json; } | md5sum | cut -d' ' -f1)
+OUT=$(bash "$GATE" "$URL" 2>&1)
+echo "$OUT" > "${VERDICT%.json}.log"
+if printf '%s\n' "$OUT" | grep -q 'GATE: OK'; then PASS=true; else PASS=false; fi
+python3 - "$URL" "$FPR" "$PASS" "$VERDICT" <<'PY'
+import json,sys,time
+url,fpr,p,v=sys.argv[1],sys.argv[2],sys.argv[3]=="true",sys.argv[4]
+json.dump({"url":url,"fingerprint":fpr,"pass":p,"at":time.strftime("%Y-%m-%dT%H:%M:%S")},open(v,'w'))
+PY
+echo "GATE VERDICT pass=$PASS url=$URL fingerprint=$FPR"
+[ "$PASS" = "true" ] || exit 20
