@@ -33,7 +33,6 @@ def get(url, rng=None, read=True, timeout=30):
         if e.code in (301, 302, 307, 308) and loc and url != loc:
             nxt = loc if loc.startswith("http") else BASE + loc
             return get(nxt, rng=rng, read=read, timeout=timeout)
-    except urllib.error.HTTPError as e:
         return e.code, {k.lower(): v for k, v in (e.headers or {}).items()}, b""
     except Exception as e:
         return 0, {}, str(e).encode()

@@ -32,6 +32,9 @@ run_once() {  # $1 = attempt number
   local out
   out=$(bash "$GATE" "$URL" 2>&1)
   printf '%s\n' "$out" > "${VERDICT%.json}.attempt$1.log"
+  # keep the full console dump (args/file/line/stack) for this attempt so a
+  # failing run never loses the error it failed on
+  [ -s /tmp/gate-console.json ] && cp /tmp/gate-console.json "${VERDICT%.json}.console$1.json"
   printf '%s\n' "$out"
 }
 

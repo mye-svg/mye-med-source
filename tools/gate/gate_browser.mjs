@@ -20,7 +20,9 @@ const browser = await puppeteer.launch({
 {
   const p = await browser.newPage();
   const errs = [];
-  p.on('pageerror', e => errs.push('pageerror: ' + e.message));
+  const detail = [];   // full detail for every console error: args, source file/line, stack
+  const pending = [];
+  p.on('pageerror', e => { errs.push('pageerror: ' + e.message); detail.push({ kind: 'pageerror', message: e.message, stack: (e.stack || '').split('\n').slice(0, 6) }); });
   p.on('console', m => {
     if (m.type() !== 'error') return;
     const t = m.text();
@@ -29,6 +31,16 @@ const browser = await puppeteer.launch({
       if (/medmaster-bot\.mye-med\.workers\.dev|CORS policy|net::ERR_FAILED|Failed to load resource/.test(t)) return;
     }
     errs.push('console: ' + t.slice(0, 200));
+    const loc = m.location() || {};
+    pending.push((async () => {
+      const args = [];
+      try {
+        for (const a of m.args()) {
+          args.push(await a.evaluate(x => { try { return typeof x === 'object' ? JSON.stringify(x).slice(0, 600) : String(x).slice(0, 600); } catch (e) { return '<<unserializable>>'; } }));
+        }
+      } catch (e) { args.push('<<args unavailable: ' + e.message + '>>'); }
+      detail.push({ kind: 'console', text: t, file: loc.url || '', line: loc.lineNumber, column: loc.columnNumber, args });
+    })());
   });
   const r = await p.goto(BASE + '/', { waitUntil: 'load', timeout: 45000 });
   await W(4500);
@@ -36,7 +48,11 @@ const browser = await puppeteer.launch({
     .filter(i => i.complete && i.naturalWidth === 0)
     .map(i => i.currentSrc || i.src).slice(0, 10));
   if (r.status() === 200) oks.push('[browser] home status 200'); else fails.push('[browser] home status ' + r.status());
-  if (errs.length === 0) oks.push('[browser] console errors 0'); else fails.push('[browser] console errors ' + errs.length + ': ' + errs.slice(0, 4).join(' | '));
+  await Promise.all(pending);
+  try { (await import('fs')).writeFileSync('/tmp/gate-console.json', JSON.stringify(detail, null, 1)); } catch (e) {}
+  if (errs.length === 0) oks.push('[browser] console errors 0');
+  else fails.push('[browser] console errors ' + errs.length + ': ' + errs.slice(0, 4).join(' | ')
+    + (detail.length ? ' || detail: ' + detail.slice(0, 2).map(d => d.kind === 'pageerror' ? ('pageerror ' + d.message + ' @ ' + (d.stack[1] || '').trim()) : ('console ' + (d.args || []).join(',') + ' @ ' + d.file + ':' + d.line)).join(' || ') : ''));
   if (broken.length === 0) oks.push('[browser] broken images 0'); else fails.push('[browser] broken images ' + broken.length + ': ' + broken.join(', '));
   await p.close();
 }
