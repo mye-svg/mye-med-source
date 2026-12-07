@@ -1,0 +1,94 @@
+#!/usr/bin/env python3
+"""Assemble app/src/main/assets/www from the live site.
+
+The app opens its content from file:///android_asset/www/index.html, so the page must be
+self-contained: the app bundle and CSS are inlined, and the two JSON payloads are inlined behind
+a fetch() shim (WebView blocks XHR/fetch from file:// because allowFileAccessFromFileURLs is off).
+"""
+import json
+import os
+import re
+import sys
+import urllib.error
+import urllib.request
+
+SITE = os.environ.get('MYE_SITE', 'https://mye-med.pages.dev').rstrip('/')
+OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                   'app', 'src', 'main', 'assets', 'www')
+
+
+def get(url, depth=0):
+    req = urllib.request.Request(url, headers={'User-Agent': 'MYE_MED-build'})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return r.read().decode('utf-8')
+    except urllib.error.HTTPError as e:
+        loc = e.headers.get('Location') if e.headers else None
+        if e.code in (301, 302, 303, 307, 308) and loc and depth < 5:
+            if not loc.startswith('http'):
+                loc = SITE + loc
+            return get(loc, depth + 1)
+        raise
+
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    html = get(SITE + '/')
+    app = get(SITE + '/js/app.js')
+
+    m = re.search(r'<script src="/js/app\.js\?v=[0-9a-f]+"[^>]*>', html)
+    if not m:
+        print('app.js tag not found in index.html', file=sys.stderr)
+        return 1
+    html = html[:m.start()] + '<script>' + app + '</script>' + html[m.end():]
+
+    def css_inline(mo):
+        try:
+            return '<style>' + get(SITE + '/' + mo.group(1).lstrip('/')) + '</style>'
+        except Exception as e:
+            print('css skip %s: %s' % (mo.group(1), e), file=sys.stderr)
+            return mo.group(0)
+
+    html = re.sub(r'<link rel="stylesheet" href="([^"]+)">', css_inline, html)
+
+    # service worker API is unavailable on file://
+    stub = ('<script>if(/^file:/.test(location.protocol)){try{var __sw={register:function(){return new Promise(function(){})},'
+            'getRegistrations:function(){return Promise.resolve([])},getRegistration:function(){return Promise.resolve(null)},'
+            'ready:new Promise(function(){}),controller:null,addEventListener:function(){},removeEventListener:function(){}};'
+            'Object.defineProperty(navigator,"serviceWorker",{get:function(){return __sw},configurable:true});}catch(e){}}</script>')
+    i = html.find('<head>')
+    html = html[:i + 6] + stub + html[i + 6:]
+
+    # a bundled build does not carry every data chunk; a missing one must not throw
+    old_chunk = 's.onerror=()=>rej(new Error("chunk load failed: "+u))'
+    if old_chunk in html:
+        html = html.replace(old_chunk, 's.onerror=()=>{try{res()}catch(_){}}')
+
+    # a missing file under file:// is expected, not an error worth logging
+    old_dd = 'if(e&&e.target&&e.target!==window&&(e.target.src||e.target.href)){var t=e.target;'
+    if old_dd in html:
+        html = html.replace(old_dd, 'if(e&&e.target&&e.target!==window&&(e.target.src||e.target.href)){if(/^file:/.test(location.protocol))return "";var t=e.target;')
+    old_note = 'function note(m){try{var s=dd(m);window.__mmErr.push(s.slice(0,200));'
+    if old_note in html:
+        html = html.replace(old_note, 'function note(m){try{var s=dd(m);if(!s)return;window.__mmErr.push(s.slice(0,200));')
+
+    data = get(SITE + '/practical/data.json')
+    cat = get(SITE + '/practical/catalog.json')
+    shim = ('<script>window.__OFF={"/practical/data.json":' + data + ',"/practical/catalog.json":' + cat + '};'
+            '(function(){if(!/^file:/.test(location.protocol))return;var of=window.fetch;'
+            'window.fetch=function(u,o){try{var s=String((u&&u.url)||u).replace(/^https?:\\/\\/[^\\/]+/,"");'
+            'var k="/"+s.replace(/^\\.?\\//,"");var q=k.split("?")[0];'
+            'if(Object.prototype.hasOwnProperty.call(window.__OFF,q))return Promise.resolve(new Response(JSON.stringify(window.__OFF[q]),{status:200,headers:{"Content-Type":"application/json"}}))}catch(e){}'
+            'return of.apply(this,arguments)};})();</script>')
+    j = html.find('</head>')
+    html = html[:j] + shim + html[j:]
+
+    path = os.path.join(OUT, 'index.html')
+    with open(path, 'w', encoding='utf-8') as f:
+        f.write(html)
+    print('wrote %s (%d bytes)' % (path, len(html.encode())))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
