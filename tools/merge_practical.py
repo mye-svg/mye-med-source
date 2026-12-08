@@ -25,7 +25,11 @@ else:
     if not m3:
         sys.exit('cannot work out subject/chapter/part from zip name or item ids: %s' % pid)
     subj,ch=m3.group(1),int(m3.group(2))
-    part=int(first.get('part') or meta.get('part') or 0)
+    def _partnum(x):
+        if isinstance(x,int): return x
+        mm=re.search(r'(\d+)$',str(x or ''))
+        return int(mm.group(1)) if mm else 0
+    part=_partnum(first.get('part')) or _partnum(meta.get('part'))
     if not part:
         sys.exit('part number missing in zip name, payload meta and item %s' % pid)
     print('  .. inferred from payload:',subj,'c%d'%ch,'p%d'%part)
