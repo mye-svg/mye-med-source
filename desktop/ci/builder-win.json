@@ -1,0 +1,16 @@
+{
+  "appId": "com.myen.med",
+  "productName": "MYE_N",
+  "electronVersion": "45.5.0",
+  "directories": {
+    "output": "../../build/exe"
+  },
+  "win": {
+    "icon": "../../desktop/ci/app.ico"
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "artifactName": "mye-med-windows-setup-${version}.${ext}"
+  }
+}
