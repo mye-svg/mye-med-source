@@ -1,0 +1,15 @@
+{
+  "version": "9.0.66",
+  "job_status": "failure",
+  "run_id": "47961442990",
+  "run_url": "https://github.com/mye-svg/mye-med-source/actions/runs/47961442990",
+  "at_utc": "2026-12-08T01:21:50Z",
+  "files": [
+    {
+      "path": "build/MYE_N-9.0.66-x64.msix",
+      "bytes": 163766082,
+      "sha256": "9a745bb876497db9422c42cb9e7c669229e781122b0e098be15bf3788adf9e4e"
+    }
+  ],
+  "checks": {}
+}
