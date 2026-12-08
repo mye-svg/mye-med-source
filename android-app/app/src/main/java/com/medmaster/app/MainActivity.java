@@ -5,8 +5,6 @@ import android.app.Activity;
 import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
-import android.os.Handler;
-import android.os.Looper;
 import android.util.Log;
 import android.view.View;
 import android.view.ViewGroup;
@@ -19,112 +17,34 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.FrameLayout;
 
+import java.io.ByteArrayInputStream;
+import java.io.InputStream;
+import java.util.HashMap;
+
 /**
- * Two WebViews. The bundled copy is shown immediately so the app is never a white screen.
- * A hidden WebView loads the live site at the same time; as soon as the site has painted,
- * it replaces the bundled copy. If the site never loads, the user stays on the bundled copy.
- * There is no timeout that cuts the live load short.
+ * Offline app. Everything it shows comes out of the APK: the page is served from assets/www by a
+ * small local server on 127.0.0.1, so absolute paths, fetch/XHR, storage and the service-worker
+ * shim all behave exactly as they do on the real site - but with no site involved.
+ *
+ * The only network use left is the update check (ApkUpdater), which fails quietly with no connection.
  */
 public class MainActivity extends Activity {
     private static final String TAG = "MYE_MAIN";
-    private static final String REMOTE = "https://mye-med.pages.dev/";
-    private static final long SETTLE_MS = 600L;
+    private static final String SITE_HOST = "mye-med.pages.dev";
 
-    private final Handler handler = new Handler(Looper.getMainLooper());
-    private FrameLayout root;
-    private WebView localWv;
-    private WebView remoteWv;
-    private WebView active;
-    private boolean swapped = false;
+    private WebView wv;
+    private LocalServer server;
+    private boolean fellBackToFiles = false;
 
     @SuppressLint({"SetJavaScriptEnabled", "SetJavaScriptCanOpenWindowsAutomatically"})
     @Override protected void onCreate(Bundle state) {
         super.onCreate(state);
-        root = new FrameLayout(this);
-
-        remoteWv = new WebView(this);
-        remoteWv.setVisibility(View.GONE);
-        root.addView(remoteWv, new FrameLayout.LayoutParams(
+        FrameLayout root = new FrameLayout(this);
+        wv = new WebView(this);
+        root.addView(wv, new FrameLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
-
-        localWv = new WebView(this);
-        root.addView(localWv, new FrameLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
-
         setContentView(root);
 
-        tune(localWv);
-        tune(remoteWv);
-
-        localWv.setWebViewClient(new WebViewClient() {
-            @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest req) {
-                return handleUrl(req.getUrl());
-            }
-            @Override public boolean shouldOverrideUrlLoading(WebView view, String url) {
-                return handleUrl(Uri.parse(url));
-            }
-        });
-        localWv.setWebChromeClient(new WebChromeClient());
-        active = localWv;
-
-        remoteWv.setWebChromeClient(new WebChromeClient());
-        remoteWv.setWebViewClient(new WebViewClient() {
-            @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest req) {
-                return handleUrl(req.getUrl());
-            }
-            @Override public boolean shouldOverrideUrlLoading(WebView view, String url) {
-                return handleUrl(Uri.parse(url));
-            }
-            @Override public WebResourceResponse shouldInterceptRequest(
-                    WebView view, WebResourceRequest req) {
-                return intercept(req);
-            }
-            @Override public void onPageFinished(WebView view, String url) {
-                if (url != null && url.startsWith(REMOTE)) {
-                    // let the page's own first render settle before it becomes visible
-                    handler.postDelayed(new Runnable() {
-                        @Override public void run() { swapToRemote(); }
-                    }, SETTLE_MS);
-                }
-            }
-            @Override public void onReceivedError(WebView view, WebResourceRequest req, WebResourceError err) {
-                if (req != null && req.isForMainFrame()) {
-                    Log.w(TAG, "live site failed: " + err.getDescription());
-                    dropRemote();
-                }
-            }
-            @SuppressWarnings("deprecation")
-            @Override public void onReceivedError(WebView view, int code, String desc, String failingUrl) {
-                if (failingUrl != null && failingUrl.startsWith(REMOTE)) {
-                    Log.w(TAG, "live site failed (" + code + "): " + desc);
-                    dropRemote();
-                }
-            }
-            @Override public void onReceivedHttpError(WebView view, WebResourceRequest req, WebResourceResponse res) {
-                if (req != null && req.isForMainFrame() && res != null && res.getStatusCode() >= 400) {
-                    Log.w(TAG, "live site http " + res.getStatusCode());
-                    dropRemote();
-                }
-            }
-        });
-
-        // bundled copy first: visible straight away, no waiting
-        localWv.loadUrl(ContentUpdater.indexUrl(this));
-        // live site in the background: takes over only when it is actually ready
-        remoteWv.loadUrl(REMOTE);
-
-        ContentUpdater.checkAsync(this, new ContentUpdater.Callback() {
-            @Override public void onContentReady(boolean updated) {
-                if (updated && !swapped && localWv != null) {
-                    localWv.loadUrl(ContentUpdater.indexUrl(MainActivity.this));
-                }
-            }
-        });
-        ApkUpdater.checkAsync(this);
-    }
-
-    @SuppressLint({"SetJavaScriptEnabled", "SetJavaScriptCanOpenWindowsAutomatically"})
-    private void tune(WebView wv) {
         WebSettings s = wv.getSettings();
         s.setJavaScriptEnabled(true);
         s.setJavaScriptCanOpenWindowsAutomatically(true);
@@ -143,55 +63,62 @@ public class MainActivity extends Activity {
         s.setSupportZoom(false);
         s.setMediaPlaybackRequiresUserGesture(false);
         s.setCacheMode(WebSettings.LOAD_DEFAULT);
+
+        wv.setWebChromeClient(new WebChromeClient());
         wv.setWebViewClient(new WebViewClient() {
+            @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest req) {
+                return handleUrl(req.getUrl());
+            }
+            @Override public boolean shouldOverrideUrlLoading(WebView view, String url) {
+                return handleUrl(Uri.parse(url));
+            }
             @Override public WebResourceResponse shouldInterceptRequest(
                     WebView view, WebResourceRequest req) {
-                return intercept(req);
+                return fromAssetsIfSiteUrl(req);
+            }
+            @Override public void onReceivedError(WebView view, WebResourceRequest req, WebResourceError err) {
+                // safety net: if the local server ever fails to answer, use the files directly
+                if (req != null && req.isForMainFrame() && !fellBackToFiles) {
+                    fellBackToFiles = true;
+                    Log.w(TAG, "local page failed (" + err.getDescription() + "), using file://");
+                    view.loadUrl("file:///android_asset/www/index.html");
+                }
             }
         });
-    }
 
-    private WebResourceResponse intercept(WebResourceRequest req) {
-        try {
-            if (req == null || !"GET".equalsIgnoreCase(req.getMethod())) return null;
-            String url = req.getUrl() == null ? null : req.getUrl().toString();
-            if (url == null || !PackCache.handles(url)) return null;
-            return PackCache.get(MainActivity.this, url);
-        } catch (Throwable t) {
-            return null;
+        server = new LocalServer(this);
+        if (server.start()) {
+            String url = "http://127.0.0.1:" + server.port() + "/index.html";
+            Log.i(TAG, "loading the built-in copy: " + url);
+            wv.loadUrl(url);
+        } else {
+            // last resort: the same files through file:// (absolute paths are weaker there)
+            Log.w(TAG, "local server unavailable, falling back to file://");
+            wv.loadUrl("file:///android_asset/www/index.html");
         }
+
+        ApkUpdater.checkAsync(this);
     }
 
-    /** The live site is ready: show it and free the bundled WebView. */
-    private void swapToRemote() {
-        if (swapped || isFinishing() || remoteWv == null) return;
-        swapped = true;
-        active = remoteWv;
-        remoteWv.setVisibility(View.VISIBLE);
-        localWv.setVisibility(View.GONE);
-        handler.postDelayed(new Runnable() {
-            @Override public void run() {
-                if (localWv != null) {
-                    root.removeView(localWv);
-                    localWv.destroy();
-                    localWv = null;
-                }
-            }
-        }, 1500L);
-    }
-
-    /** The live site cannot be loaded: stay on the bundled copy and release the extra WebView. */
-    private void dropRemote() {
-        if (swapped || remoteWv == null) return;
-        handler.post(new Runnable() {
-            @Override public void run() {
-                if (remoteWv != null) {
-                    root.removeView(remoteWv);
-                    remoteWv.destroy();
-                    remoteWv = null;
-                }
-            }
-        });
+    /**
+     * Some parts of the page still build absolute https://mye-med.pages.dev/... URLs. Serve those
+     * from the copy in the APK so nothing has to leave the device.
+     */
+    private WebResourceResponse fromAssetsIfSiteUrl(WebResourceRequest req) {
+        try {
+            if (req == null || req.getUrl() == null) return null;
+            Uri u = req.getUrl();
+            String host = u.getHost() == null ? "" : u.getHost();
+            if (!SITE_HOST.equals(host)) return null;
+            String path = u.getPath();
+            if (path == null || path.isEmpty()) path = "/index.html";
+            if (path.endsWith("/")) path = path + "index.html";
+            InputStream in = getAssets().open("www" + path);
+            return new WebResourceResponse(LocalServer.mime(path), null, in);
+        } catch (Throwable t) {
+            return new WebResourceResponse("text/plain", "utf-8", 404, "Not Found",
+                    new HashMap<String, String>(), new ByteArrayInputStream(new byte[0]));
+        }
     }
 
     /** http/https stay inside the WebView; only real external schemes leave the app. */
@@ -211,21 +138,20 @@ public class MainActivity extends Activity {
     }
 
     @Override public void onBackPressed() {
-        if (active != null && active.canGoBack()) active.goBack();
+        if (wv != null && wv.canGoBack()) wv.goBack();
         else super.onBackPressed();
     }
 
     @Override protected void onDestroy() {
-        handler.removeCallbacksAndMessages(null);
-        for (WebView w : new WebView[]{localWv, remoteWv}) {
-            if (w != null) {
-                w.setVisibility(View.GONE);
-                w.destroy();
-            }
+        if (server != null) {
+            server.stop();
+            server = null;
         }
-        localWv = null;
-        remoteWv = null;
-        active = null;
+        if (wv != null) {
+            wv.setVisibility(View.GONE);
+            wv.destroy();
+            wv = null;
+        }
         super.onDestroy();
     }
 }

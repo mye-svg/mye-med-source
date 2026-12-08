@@ -18,6 +18,7 @@ import urllib.request
 
 BASE = "https://mye-med.pages.dev/"
 UA = {"User-Agent": "MYE_MED-asset-check"}
+REQUIRED_EXTRA = ("salah/sounds/adhan-cairo.mp3",)  # built at runtime, no literal in the page
 TOP = ("packs", "data", "vendor", "practical", "pdf5", "ospe", "rad", "dis", "icons", "js", "css")
 PAT = re.compile(r"""["'`]((?:%s)/[A-Za-z0-9._/-]+\.[A-Za-z0-9]{1,5})["'`]""" % "|".join(TOP))
 
@@ -28,19 +29,16 @@ def assets_root():
 
 
 def page_text(root):
+    """Every local file the page can load: html, js and css anywhere under assets/www."""
     out = []
-    for name in ("index.html",):
-        p = os.path.join(root, name)
-        if os.path.isfile(p):
-            with open(p, encoding="utf-8", errors="ignore") as f:
-                out.append(f.read())
-    for sub in ("js",):
-        d = os.path.join(root, sub)
-        if os.path.isdir(d):
-            for name in os.listdir(d):
-                if name.endswith(".js"):
-                    with open(os.path.join(d, name), encoding="utf-8", errors="ignore") as f:
+    for base, _dirs, files in os.walk(root):
+        for name in files:
+            if name.endswith((".html", ".htm", ".js", ".css")):
+                try:
+                    with open(os.path.join(base, name), encoding="utf-8", errors="ignore") as f:
                         out.append(f.read())
+                except Exception:
+                    pass
     return "\n".join(out)
 
 
@@ -72,7 +70,7 @@ def live_status(path):
 def main():
     strict = "--strict" in sys.argv
     root = assets_root()
-    refs = sorted(referenced(page_text(root)))
+    refs = sorted(referenced(page_text(root)) | set(REQUIRED_EXTRA))
     missing = [r for r in refs if not os.path.isfile(os.path.join(root, r))]
     gaps, stale, unknown = [], [], []
     for path in missing:
