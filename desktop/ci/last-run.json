@@ -1,14 +1,14 @@
 {
-  "version": "9.0.66",
+  "version": "9.0.67",
   "job_status": "failure",
-  "run_id": "47977863939",
-  "run_url": "https://github.com/mye-svg/mye-med-source/actions/runs/47977863939",
-  "at_utc": "2026-12-08T03:22:13Z",
+  "run_id": "48054780198",
+  "run_url": "https://github.com/mye-svg/mye-med-source/actions/runs/48054780198",
+  "at_utc": "2026-12-08T12:01:22Z",
   "files": [
     {
-      "path": "build/MYE_N-9.0.66-x64.msix",
-      "bytes": 163766085,
-      "sha256": "7f9532d2c3aff9a22438bea687f4fff7c61f145b4a4fc07c4ed60925af2a6a65"
+      "path": "build/MYE_N-9.0.67-x64.msix",
+      "bytes": 163766087,
+      "sha256": "63dd2acf14512fec0f4b1318ab8f2ae934dbb7c4bfdfb94b95398d3c6cc06e82"
     }
   ],
   "checks": {}
