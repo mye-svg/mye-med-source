@@ -1,0 +1,108 @@
+name: win-build
+
+# Builds the Windows deliverables (MSIX + NSIS exe) from the real shipped shell.
+# INACTIVE until this file is copied to .github/workflows/win-build.yml
+# (creating files under .github/workflows needs a token with "Workflows: Read and write").
+on:
+  push:
+    paths:
+      - 'desktop/ci/version.txt'
+      - 'desktop/ci/win-build.yml'
+      - 'desktop/shipped-9.0.43/**'
+      - '.github/workflows/win-build.yml'
+  workflow_dispatch:
+
+env:
+  ELECTRON_VERSION: '45.5.0'   # from the shipped 9.0.43 binaries (Electron/45.5.0, Chrome/156.0.8078.109)
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          architecture: 'x64'
+
+      - name: Read version
+        id: ver
+        shell: pwsh
+        run: |
+          $v = (Get-Content desktop/ci/version.txt -Raw).Trim()
+          if ($v -notmatch '^\d+\.\d+\.\d+$') { throw "bad version in desktop/ci/version.txt: $v" }
+          "version=$v" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
+          Write-Host "building MYE_N $v"
+
+      - name: Prepare store source
+        shell: pwsh
+        run: |
+          $src = 'desktop/shipped-9.0.43'
+          New-Item -ItemType Directory -Force -Path build/app | Out-Null
+          Copy-Item "$src/*" 'build/app' -Recurse -Force
+          # Store build: returns early in setupUpdater (no self-update, the Store updates it)
+          Copy-Item "$src/main-store.js" 'build/app/main.js' -Force
+          $pkg = Get-Content 'build/app/package.json' -Raw | ConvertFrom-Json
+          $pkg.version = '${{ steps.ver.outputs.version }}'
+          $pkg | ConvertTo-Json -Depth 10 | Set-Content 'build/app/package.json' -Encoding utf8
+
+      - name: Install deps
+        working-directory: build/app
+        run: npm install --omit=dev --no-audit --no-fund
+
+      - name: Pack unpacked app (electron-packager)
+        shell: pwsh
+        run: |
+          npx --yes @electron/packager@18 build/app MYE_N `
+            --platform=win32 --arch=x64 `
+            --electron-version=${{ env.ELECTRON_VERSION }} `
+            --out=build/dist --overwrite --asar `
+            --app-version=${{ steps.ver.outputs.version }} `
+            --icon=desktop/ci/app.ico
+
+      - name: Build MSIX
+        shell: pwsh
+        run: |
+          $pkgdir = 'build/msix/pkg'
+          New-Item -ItemType Directory -Force -Path $pkgdir | Out-Null
+          Copy-Item 'build/dist/MYE_N-win32-x64/*' $pkgdir -Recurse -Force
+          Copy-Item 'desktop/ci/msix-assets' "$pkgdir/Assets" -Recurse -Force
+          $m = Get-Content 'desktop/ci/AppxManifest.xml' -Raw
+          $m = $m.Replace('__APPVER__', '${{ steps.ver.outputs.version }}')
+          Set-Content "$pkgdir/AppxManifest.xml" $m -Encoding utf8
+          $makeappx = Get-ChildItem "${env:ProgramFiles(x86)}\Windows Kits\10\bin" -Recurse -Filter makeappx.exe |
+                      Where-Object { $_.FullName -match '\\x64\\' } | Select-Object -Last 1
+          if (-not $makeappx) { throw 'makeappx.exe not found in the Windows SDK' }
+          & $makeappx.FullName pack /d $pkgdir /p "build/MYE_N-${{ steps.ver.outputs.version }}-x64.msix" /o
+          if ($LASTEXITCODE -ne 0) { throw "makeappx failed: $LASTEXITCODE" }
+
+      - name: Build NSIS exe (electron-builder)
+        working-directory: build/app
+        shell: pwsh
+        run: |
+          npx --yes electron-builder@25 --win nsis --x64 --publish never `
+            -c.appId=com.myen.med `
+            -c.productName=MYE_N `
+            -c.electronVersion=${{ env.ELECTRON_VERSION }} `
+            -c.directories.output=../../build/exe `
+            -c.win.icon=../../desktop/ci/app.ico `
+            -c.nsis.oneClick=false `
+            -c.nsis.perMachine=false `
+            -c.nsis.artifactName='mye-med-windows-setup-${version}.${ext}'
+
+      - name: Verify packages
+        shell: pwsh
+        run: |
+          python android-app/tools/check_win.py --file "build/MYE_N-${{ steps.ver.outputs.version }}-x64.msix" --kind msix
+          if ($LASTEXITCODE -ne 0) { throw 'check_win.py failed on the MSIX' }
+          python android-app/tools/check_win.py --file "build/exe/mye-med-windows-setup-${{ steps.ver.outputs.version }}.exe" --kind exe
+          if ($LASTEXITCODE -ne 0) { throw 'check_win.py failed on the exe' }
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MYE_N-${{ steps.ver.outputs.version }}-win
+          path: |
+            build/MYE_N-*-x64.msix
+            build/exe/*.exe
+          if-no-files-found: error
