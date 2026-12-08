@@ -12,6 +12,9 @@ on:
       - '.github/workflows/win-build.yml'
   workflow_dispatch:
 
+permissions:
+  contents: write   # only to commit desktop/ci/last-run.json (never triggers this workflow: that path is not in the trigger list)
+
 env:
   ELECTRON_VERSION: '45.5.0'   # from the shipped 9.0.43 binaries (Electron/45.5.0, Chrome/156.0.8078.109)
 
@@ -94,10 +97,47 @@ jobs:
       - name: Verify packages
         shell: pwsh
         run: |
-          python android-app/tools/check_win.py --file "build/MYE_N-${{ steps.ver.outputs.version }}-x64.msix" --kind msix
+          New-Item -ItemType Directory -Force -Path build/logs | Out-Null
+          python android-app/tools/check_win.py --file "build/MYE_N-${{ steps.ver.outputs.version }}-x64.msix" --kind msix 2>&1 |
+            Tee-Object -FilePath build/logs/check_win_msix.log
           if ($LASTEXITCODE -ne 0) { throw 'check_win.py failed on the MSIX' }
-          python android-app/tools/check_win.py --file "build/exe/mye-med-windows-setup-${{ steps.ver.outputs.version }}.exe" --kind exe
+          python android-app/tools/check_win.py --file "build/exe/mye-med-windows-setup-${{ steps.ver.outputs.version }}.exe" --kind exe 2>&1 |
+            Tee-Object -FilePath build/logs/check_win_exe.log
           if ($LASTEXITCODE -ne 0) { throw 'check_win.py failed on the exe' }
+
+      - name: Record run result
+        if: always()
+        shell: pwsh
+        run: |
+          $v = '${{ steps.ver.outputs.version }}'
+          $res = [ordered]@{
+            version = $v
+            job_status = '${{ job.status }}'
+            run_id = '${{ github.run_id }}'
+            run_url = '${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}'
+            at_utc = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
+            files = @()
+            checks = [ordered]@{}
+          }
+          foreach ($f in @("build/MYE_N-$v-x64.msix", "build/exe/mye-med-windows-setup-$v.exe")) {
+            if (Test-Path $f) {
+              $res.files += [ordered]@{
+                path = $f
+                bytes = (Get-Item $f).Length
+                sha256 = (Get-FileHash $f -Algorithm SHA256).Hash.ToLower()
+              }
+            }
+          }
+          foreach ($n in @('msix','exe')) {
+            $lg = "build/logs/check_win_$n.log"
+            if (Test-Path $lg) { $res.checks[$n] = (Get-Content $lg -Raw) }
+          }
+          $res | ConvertTo-Json -Depth 6 | Set-Content 'desktop/ci/last-run.json' -Encoding utf8
+          git config user.name 'win-build'
+          git config user.email 'win-build@mye-med.invalid'
+          git add desktop/ci/last-run.json
+          git commit -m "ci: win-build $v result [skip ci]"
+          if ($LASTEXITCODE -eq 0) { git push } else { Write-Host 'result file unchanged' }
 
       - uses: actions/upload-artifact@v4
         with:
