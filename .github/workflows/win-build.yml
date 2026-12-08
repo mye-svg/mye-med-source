@@ -1,0 +1,187 @@
+name: win-build
+
+# Builds the Windows deliverables (MSIX + NSIS exe) from the real shipped shell.
+# Triggers:
+#   * push to the `build` branch  -> the panel's "ابني نسخة جديدة" button writes
+#     desktop/ci/build-request.json on that branch and this workflow runs.
+#     No GitHub Actions permission is needed for that: a contents:write token
+#     can create the commit, and a push event starts the run.
+#   * workflow_dispatch -> manual run from the Actions tab.
+# The result (sizes, sha256, check_win.py logs) is committed to
+# desktop/ci/last-run.json so the panel can show it without Actions:read.
+
+on:
+  push:
+    branches: [build]
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commits desktop/ci/last-run.json + build-status.json ([skip ci], no loop)
+
+env:
+  ELECTRON_VERSION: '45.5.0'   # from the shipped 9.0.43 binaries (Electron/45.5.0, Chrome/156.0.8078.109)
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          architecture: 'x64'
+
+      - name: Read build request
+        id: ver
+        shell: pwsh
+        run: |
+          $v = $null
+          $rel = 'false'
+          if (Test-Path 'desktop/ci/build-request.json') {
+            try {
+              $r = Get-Content 'desktop/ci/build-request.json' -Raw | ConvertFrom-Json
+              if ($r.version) { $v = ([string]$r.version).Trim() }
+              if ($r.release -eq $true) { $rel = 'true' }
+            } catch { Write-Host "build-request.json unreadable, falling back to version.txt" }
+          }
+          if (-not $v) { $v = (Get-Content desktop/ci/version.txt -Raw).Trim() }
+          if ($v -notmatch '^\d+\.\d+\.\d+$') { throw "bad version: $v" }
+          "version=$v" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
+          "release=$rel" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
+          Write-Host "building MYE_N $v (release=$rel)"
+
+      - name: Announce run start
+        shell: pwsh
+        run: |
+          $st = [ordered]@{
+            status = 'running'
+            version = '${{ steps.ver.outputs.version }}'
+            run_id = '${{ github.run_id }}'
+            run_url = '${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}'
+            at_utc = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
+          }
+          $st | ConvertTo-Json -Depth 4 | Set-Content 'desktop/ci/build-status.json' -Encoding utf8
+          git config user.name 'win-build'
+          git config user.email 'win-build@mye-med.invalid'
+          git add desktop/ci/build-status.json
+          git commit -m "ci: win-build ${{ steps.ver.outputs.version }} started [skip ci]"
+          if ($LASTEXITCODE -eq 0) { git push } else { Write-Host 'status unchanged' }
+
+      - name: Prepare store source
+        shell: pwsh
+        run: |
+          $src = 'desktop/shipped-9.0.43'
+          New-Item -ItemType Directory -Force -Path build/app | Out-Null
+          Copy-Item "$src/*" 'build/app' -Recurse -Force
+          # Store build: returns early in setupUpdater (no self-update, the Store updates it)
+          Copy-Item "$src/main-store.js" 'build/app/main.js' -Force
+          $pkg = Get-Content 'build/app/package.json' -Raw | ConvertFrom-Json
+          $pkg.version = '${{ steps.ver.outputs.version }}'
+          $pkg | ConvertTo-Json -Depth 10 | Set-Content 'build/app/package.json' -Encoding utf8
+
+      - name: Install deps
+        working-directory: build/app
+        run: npm install --omit=dev --no-audit --no-fund
+
+      - name: Pack unpacked app (electron-packager)
+        shell: pwsh
+        run: |
+          npx --yes @electron/packager@18 build/app MYE_N `
+            --platform=win32 --arch=x64 `
+            --electron-version=${{ env.ELECTRON_VERSION }} `
+            --out=build/dist --overwrite --asar `
+            --app-version=${{ steps.ver.outputs.version }} `
+            --icon=desktop/ci/app.ico
+
+      - name: Build MSIX
+        shell: pwsh
+        run: |
+          $pkgdir = 'build/msix/pkg'
+          New-Item -ItemType Directory -Force -Path $pkgdir | Out-Null
+          Copy-Item 'build/dist/MYE_N-win32-x64/*' $pkgdir -Recurse -Force
+          Copy-Item 'desktop/ci/msix-assets' "$pkgdir/Assets" -Recurse -Force
+          $m = Get-Content 'desktop/ci/AppxManifest.xml' -Raw
+          $m = $m.Replace('__APPVER__', '${{ steps.ver.outputs.version }}')
+          Set-Content "$pkgdir/AppxManifest.xml" $m -Encoding utf8
+          $makeappx = Get-ChildItem "${env:ProgramFiles(x86)}\Windows Kits\10\bin" -Recurse -Filter makeappx.exe |
+                      Where-Object { $_.FullName -match '\\x64\\' } | Select-Object -Last 1
+          if (-not $makeappx) { throw 'makeappx.exe not found in the Windows SDK' }
+          & $makeappx.FullName pack /d $pkgdir /p "build/MYE_N-${{ steps.ver.outputs.version }}-x64.msix" /o
+          if ($LASTEXITCODE -ne 0) { throw "makeappx failed: $LASTEXITCODE" }
+
+      - name: Build NSIS exe (electron-builder)
+        working-directory: build/app
+        shell: pwsh
+        run: |
+          npx --yes electron-builder@25 --win nsis --x64 --publish never `
+            -c.appId=com.myen.med `
+            -c.productName=MYE_N `
+            -c.electronVersion=${{ env.ELECTRON_VERSION }} `
+            -c.directories.output=../../build/exe `
+            -c.win.icon=../../desktop/ci/app.ico `
+            -c.nsis.oneClick=false `
+            -c.nsis.perMachine=false `
+            -c.nsis.artifactName='mye-med-windows-setup-${version}.${ext}'
+
+      - name: Verify packages
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path build/logs | Out-Null
+          python android-app/tools/check_win.py --file "build/MYE_N-${{ steps.ver.outputs.version }}-x64.msix" --kind msix 2>&1 |
+            Tee-Object -FilePath build/logs/check_win_msix.log
+          if ($LASTEXITCODE -ne 0) { throw 'check_win.py failed on the MSIX' }
+          python android-app/tools/check_win.py --file "build/exe/mye-med-windows-setup-${{ steps.ver.outputs.version }}.exe" --kind exe 2>&1 |
+            Tee-Object -FilePath build/logs/check_win_exe.log
+          if ($LASTEXITCODE -ne 0) { throw 'check_win.py failed on the exe' }
+
+      - name: Record run result
+        if: always()
+        shell: pwsh
+        run: |
+          $v = '${{ steps.ver.outputs.version }}'
+          $res = [ordered]@{
+            version = $v
+            job_status = '${{ job.status }}'
+            run_id = '${{ github.run_id }}'
+            run_url = '${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}'
+            at_utc = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
+            files = @()
+            checks = [ordered]@{}
+          }
+          foreach ($f in @("build/MYE_N-$v-x64.msix", "build/exe/mye-med-windows-setup-$v.exe")) {
+            if (Test-Path $f) {
+              $res.files += [ordered]@{
+                path = $f
+                bytes = (Get-Item $f).Length
+                sha256 = (Get-FileHash $f -Algorithm SHA256).Hash.ToLower()
+              }
+            }
+          }
+          foreach ($n in @('msix','exe')) {
+            $lg = "build/logs/check_win_$n.log"
+            if (Test-Path $lg) { $res.checks[$n] = (Get-Content $lg -Raw) }
+          }
+          $res | ConvertTo-Json -Depth 6 | Set-Content 'desktop/ci/last-run.json' -Encoding utf8
+          $st = [ordered]@{
+            status = 'done'
+            result = '${{ job.status }}'
+            version = $v
+            run_id = '${{ github.run_id }}'
+            run_url = '${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}'
+            at_utc = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
+          }
+          $st | ConvertTo-Json -Depth 4 | Set-Content 'desktop/ci/build-status.json' -Encoding utf8
+          git config user.name 'win-build'
+          git config user.email 'win-build@mye-med.invalid'
+          git add desktop/ci/last-run.json desktop/ci/build-status.json
+          git commit -m "ci: win-build $v result [skip ci]"
+          if ($LASTEXITCODE -eq 0) { git push } else { Write-Host 'result file unchanged' }
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MYE_N-${{ steps.ver.outputs.version }}-win
+          path: |
+            build/MYE_N-*-x64.msix
+            build/exe/*.exe
+          if-no-files-found: error
