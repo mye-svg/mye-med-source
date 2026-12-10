@@ -11,7 +11,7 @@ async function relByTag(tag,tok){
 async function latestWith(name,tok){
   const k="latest:"+name, c=cache.get(k);
   if(c&&Date.now()-c.at<300000) return c.v;
-  const r=await fetch("https://api.github.com/repos/"+REPO+"/releases?per_page=20",{headers:{authorization:"Bearer "+tok,accept:"application/vnd.github+json","user-agent":"mye-med"}});
+  const r=await fetch("https://api.github.com/repos/"+REPO+"/releases?per_page=100",{headers:{authorization:"Bearer "+tok,accept:"application/vnd.github+json","user-agent":"mye-med"}});
   if(!r.ok) return null;
   const list=await r.json();
   for(const rel of list){ const a=(rel.assets||[]).find(x=>x.name===name); if(a){ cache.set(k,{at:Date.now(),v:a.id}); return a.id; } }
