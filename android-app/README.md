@@ -15,7 +15,9 @@ Native WebView app. Everything it needs to open is inside the APK, so it works w
 `tools/make_assets.py` pulls the current site and builds the self-contained page under
 `app/src/main/assets/www`. CI (`.github/workflows/android.yml`) runs it, reads `versionCode` and
 `versionName` from the live `version.json`, signs with the keystore in `KEYSTORE_BASE64`
-(`KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD`), uploads the APK as an artifact and opens a draft release.
+(`KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD`), uploads the APK as an artifact and opens a draft release on its own tag `android-v<version>`.
+It never writes to the Windows release tag `v<version>` (the exe, blockmap and latest.yml the Windows
+updater reads), and it refuses to run when its own tag already exists.
 
 Secrets to set on the repository: `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD`.
 Without `KEYSTORE_BASE64` the build still runs and produces an unsigned APK.
