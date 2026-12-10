@@ -34,6 +34,11 @@ jobs:
       - name: Assemble bundled assets
         run: python3 tools/make_assets.py
 
+      # the app's drama player is the site's player; fail the build if the bundled copy
+      # does not match https://mye-med.pages.dev/drama/drama.js
+      - name: Check the drama player matches the live site
+        run: python3 tools/sync_drama.py
+
       - name: Signing key
         id: key
         env:
