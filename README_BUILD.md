@@ -22,6 +22,12 @@ Cloudflare Pages, project "mye-med": from inside site/ run
 (site/ must be deployed as a whole, including functions/.) Use a branch other than main for a preview.
 
 ## Build the Android APK
+> The app's drama player comes from the site: `android-app/app/src/main/assets/www/drama/drama.js`
+> is a build artifact copied from `https://mye-med.pages.dev/drama/drama.js` by
+> `android-app/tools/sync_drama.py` (run first by `android-app/tools/build_android.sh`, which
+> stops if the copy on disk still differs from the live file). Never edit that file in place:
+> a local edit is overwritten on the next build and a site fix that is not synced ships an old player.
+
 1. Take the base wrapper APK (release asset base-apk, see the release of this repo) and build.py.
 2. Edit the paths at the top of build.py, run it: it writes index-android8.html and repacks the APK.
 3. Sign with YOUR OWN keystore (apksigner). The original signing key is not included on purpose. An APK signed with a different key will not install over the existing app: uninstall first (this removes local progress).
