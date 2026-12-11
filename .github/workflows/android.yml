@@ -41,9 +41,10 @@ jobs:
           set -e
           CODE=""; NAME=""
           # a committed override lets a push-triggered run carry a store version
-          if [ -f .github/android-version.json ]; then
-            CODE=$(jq -r '.versionCode // empty' .github/android-version.json || true)
-            NAME=$(jq -r '.versionName // empty' .github/android-version.json || true)
+          VFILE="${GITHUB_WORKSPACE:-..}/.github/android-version.json"
+          if [ -f "$VFILE" ]; then
+            CODE=$(jq -r '.versionCode // empty' "$VFILE" || true)
+            NAME=$(jq -r '.versionName // empty' "$VFILE" || true)
           fi
           if [ -z "$CODE" ] || [ -z "$NAME" ]; then
             curl -fsS https://mye-med.pages.dev/version.json -o version.json
