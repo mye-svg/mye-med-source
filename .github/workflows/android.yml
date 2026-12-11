@@ -39,9 +39,17 @@ jobs:
           IN_NAME: ${{ github.event.inputs.version_name }}
         run: |
           set -e
-          curl -fsS https://mye-med.pages.dev/version.json -o version.json
-          CODE=$(jq -r '.versionCode // 1' version.json)
-          NAME=$(jq -r '.versionName // "1.0.0"' version.json)
+          CODE=""; NAME=""
+          # a committed override lets a push-triggered run carry a store version
+          if [ -f .github/android-version.json ]; then
+            CODE=$(jq -r '.versionCode // empty' .github/android-version.json || true)
+            NAME=$(jq -r '.versionName // empty' .github/android-version.json || true)
+          fi
+          if [ -z "$CODE" ] || [ -z "$NAME" ]; then
+            curl -fsS https://mye-med.pages.dev/version.json -o version.json
+            [ -n "$CODE" ] || CODE=$(jq -r '.versionCode // 1' version.json)
+            [ -n "$NAME" ] || NAME=$(jq -r '.versionName // "1.0.0"' version.json)
+          fi
           if [ -n "${IN_CODE:-}" ]; then CODE="$IN_CODE"; fi
           if [ -n "${IN_NAME:-}" ]; then NAME="$IN_NAME"; fi
           case "$CODE" in ''|*[!0-9]*) echo "::error::versionCode must be a whole number, got '$CODE'"; exit 1;; esac
