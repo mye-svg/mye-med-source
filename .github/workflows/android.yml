@@ -33,12 +33,33 @@ jobs:
           echo "code=$CODE" >> "$GITHUB_OUTPUT"
           echo "name=$NAME" >> "$GITHUB_OUTPUT"
 
+      # the content tree (packs, data, images) is carried over from the previous APK;
+      # without this the APK ships with the page only and no content
+      - name: Find the previous APK
+        id: prev
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          URL=$(gh api "repos/${{ github.repository }}/releases?per_page=100" --paginate \
+                 --jq '[.[] | select(.tag_name | startswith("android-v")) | .assets[] | select(.name | endswith(".apk")) | .browser_download_url] | first // empty')
+          if [ -z "$URL" ]; then
+            URL=$(gh api "repos/${{ github.repository }}/releases/tags/project-assets-v1" \
+                   --jq '[.assets[] | select(.name | endswith(".apk")) | .browser_download_url] | first // empty' || true)
+          fi
+          echo "url=$URL" >> "$GITHUB_OUTPUT"
+          echo "previous APK: ${URL:-none}"
+
       - name: Assemble bundled assets
-        run: python3 tools/make_assets.py
+        id: assets
+        env:
+          MYE_PREV_APK_URL: ${{ steps.prev.outputs.url }}
+        run: python3 tools/make_assets.py 2>&1 | tee assets.log
 
       # both 3D atlases are normal pages on the site; bundle them so they open with no network
       - name: Bundle the 3D atlases
-        run: python3 tools/fetch_atlas.py
+        id: atlas_fetch
+        run: python3 tools/fetch_atlas.py 2>&1 | tee atlas.log
 
       - name: Report the bundled size
         run: |
@@ -49,7 +70,8 @@ jobs:
       # the app's drama player is the site's player; fail the build if the bundled copy
       # does not match https://mye-med.pages.dev/drama/drama.js
       - name: Check the drama player matches the live site
-        run: python3 tools/sync_drama.py
+        id: drama
+        run: python3 tools/sync_drama.py 2>&1 | tee drama.log
 
       - name: Signing key
         id: key
@@ -65,6 +87,7 @@ jobs:
           fi
 
       - name: Build
+        id: build
         env:
           VERSION_CODE: ${{ steps.v.outputs.code }}
           VERSION_NAME: ${{ steps.v.outputs.name }}
@@ -72,7 +95,9 @@ jobs:
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
-        run: gradle --no-daemon assembleRelease
+        run: |
+          set -o pipefail
+          gradle --no-daemon --stacktrace assembleRelease 2>&1 | tee build.log
 
       - name: Collect APK
         id: apk
@@ -125,6 +150,11 @@ jobs:
           APK: mye-med-android-${{ steps.v.outputs.name }}.apk
           VERSION: ${{ steps.v.outputs.name }}
           SIGNED: ${{ steps.key.outputs.path != '' }}
+          OUT_ASSETS: ${{ steps.assets.outcome }}
+          OUT_ATLAS: ${{ steps.atlas_fetch.outcome }}
+          OUT_DRAMA: ${{ steps.drama.outcome }}
+          OUT_BUILD: ${{ steps.build.outcome }}
+          OUT_APK: ${{ steps.apk.outcome }}
         run: |
           set -euo pipefail
           SIZE=0
@@ -132,6 +162,12 @@ jobs:
           export SIZE
           python3 - <<'PYEOF'
           import json, os
+          def tail(name, n=25):
+              try:
+                  with open(name, encoding="utf-8", errors="replace") as f:
+                      return "".join(f.readlines()[-n:])
+              except Exception:
+                  return ""
           try:
               a = json.load(open("atlas-check.json"))
           except Exception:
@@ -142,15 +178,22 @@ jobs:
                  "signed": os.environ.get("SIGNED") == "true",
                  "atlas_files": (a.get("atlas") or {}).get("files", 0),
                  "atlas3d_files": (a.get("atlas3d") or {}).get("files", 0),
-                 "atlas_bytes": (a.get("atlas") or {}).get("bytes", 0) + (a.get("atlas3d") or {}).get("bytes", 0)}
+                 "atlas_bytes": (a.get("atlas") or {}).get("bytes", 0) + (a.get("atlas3d") or {}).get("bytes", 0),
+                 "steps": {k.replace("OUT_", "").lower(): os.environ.get(k, "") for k in
+                           ("OUT_ASSETS", "OUT_ATLAS", "OUT_DRAMA", "OUT_BUILD", "OUT_APK")},
+                 "build_log_tail": tail("build.log"),
+                 "assets_log_tail": tail("assets.log", 8),
+                 "atlas_log_tail": tail("atlas.log", 8),
+                 "drama_log_tail": tail("drama.log", 8)}
           json.dump(out, open("ci/last-run.json", "w"), indent=1)
-          print(json.dumps(out))
+          print(json.dumps({k: v for k, v in out.items() if not k.endswith("tail")}))
           PYEOF
           git config user.name "android-ci"
           git config user.email "ci@mye-med.local"
           git add ci/last-run.json
           git commit -m "android ci: result for $VERSION [skip ci]" || echo "nothing to commit"
           git push || echo "push failed"
+
       # The Windows in-app updater reads release v<version>: the exe, its .blockmap and latest.yml.
       # The Android job must never write to that release and must never turn an existing tag into a
       # draft, because a draft hides those assets and breaks every installed Windows app.
