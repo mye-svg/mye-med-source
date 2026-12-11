@@ -4,6 +4,15 @@ on:
   push:
     branches: [ main ]
   workflow_dispatch:
+    inputs:
+      version_code:
+        description: 'versionCode (empty = read the live version.json)'
+        required: false
+        default: ''
+      version_name:
+        description: 'versionName (empty = read the live version.json)'
+        required: false
+        default: ''
 
 jobs:
   build:
@@ -25,11 +34,19 @@ jobs:
 
       - name: Read version from the live site
         id: v
+        env:
+          IN_CODE: ${{ github.event.inputs.version_code }}
+          IN_NAME: ${{ github.event.inputs.version_name }}
         run: |
           set -e
           curl -fsS https://mye-med.pages.dev/version.json -o version.json
           CODE=$(jq -r '.versionCode // 1' version.json)
           NAME=$(jq -r '.versionName // "1.0.0"' version.json)
+          if [ -n "${IN_CODE:-}" ]; then CODE="$IN_CODE"; fi
+          if [ -n "${IN_NAME:-}" ]; then NAME="$IN_NAME"; fi
+          case "$CODE" in ''|*[!0-9]*) echo "::error::versionCode must be a whole number, got '$CODE'"; exit 1;; esac
+          case "$NAME" in ''|*[!0-9.]*) echo "::error::versionName must look like 9.0.84, got '$NAME'"; exit 1;; esac
+          echo "building versionCode=$CODE versionName=$NAME"
           echo "code=$CODE" >> "$GITHUB_OUTPUT"
           echo "name=$NAME" >> "$GITHUB_OUTPUT"
 
