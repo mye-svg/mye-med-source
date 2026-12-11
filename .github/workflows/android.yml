@@ -139,11 +139,6 @@ jobs:
           if res["atlas"]["files"] == 0 or res["atlas3d"]["files"] == 0:
               sys.exit("atlas assets are missing from the APK")
           PYEOF
-      - uses: actions/upload-artifact@v4
-        with:
-          name: mye-med-android-${{ steps.v.outputs.name }}
-          path: android-app/${{ steps.apk.outputs.name }}
-
       - name: Record the result for the panel
         if: always()
         env:
