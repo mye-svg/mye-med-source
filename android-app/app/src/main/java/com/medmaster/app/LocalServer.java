@@ -6,6 +6,8 @@ import android.util.Log;
 
 import java.io.BufferedInputStream;
 import java.io.BufferedReader;
+import java.io.File;
+import java.io.FileInputStream;
 import java.io.FileNotFoundException;
 import java.io.IOException;
 import java.io.InputStream;
@@ -101,14 +103,24 @@ final class LocalServer {
         path = decode(path);
         if (path.endsWith("/")) path = path + "index.html";
 
+        // route-style paths such as /drugs are real files named drugs.html in the copy
+        if (path.indexOf('.', path.lastIndexOf('/') + 1) < 0) path = path + ".html";
         OutputStream out = s.getOutputStream();
         AssetManager am = ctx.getAssets();
+        File onDisk = new File(new File(ctx.getFilesDir(), "content"), ROOT + path);
         InputStream body;
         try {
-            body = new BufferedInputStream(am.open(ROOT + path), 65536);
+            if (onDisk.isFile()) body = new BufferedInputStream(new FileInputStream(onDisk), 65536);
+            else body = new BufferedInputStream(am.open(ROOT + path), 65536);
         } catch (FileNotFoundException e) {
-            head(out, "404 Not Found", "text/plain; charset=utf-8", 9, null, 0);
-            if (!"HEAD".equals(method)) out.write("not found".getBytes("UTF-8"));
+            // not bundled in the APK: send the WebView to the live copy of the same path
+            StringBuilder sb = new StringBuilder(240);
+            sb.append("HTTP/1.1 302 Found\r\n");
+            sb.append("Location: https://mye-med.pages.dev").append(target).append("\r\n");
+            sb.append("Content-Length: 0\r\n");
+            sb.append("Cache-Control: no-cache\r\n");
+            sb.append("Connection: close\r\n\r\n");
+            out.write(sb.toString().getBytes("UTF-8"));
             out.flush();
             return;
         } catch (Throwable t) {
@@ -119,7 +131,7 @@ final class LocalServer {
 
         long total = -1;
         try {
-            total = am.openFd(ROOT + path).getLength();
+            total = onDisk.isFile() ? onDisk.length() : am.openFd(ROOT + path).getLength();
         } catch (Throwable ignored) {
             // compressed asset: no length without reading it, stream it as one chunk
         }
@@ -174,6 +186,7 @@ final class LocalServer {
         sb.append("Content-Type: ").append(type).append("\r\n");
         sb.append("Content-Length: ").append(len).append("\r\n");
         sb.append("Accept-Ranges: bytes\r\n");
+        sb.append("Access-Control-Allow-Origin: *\r\n");
         sb.append("Cache-Control: no-cache\r\n");
         if (contentRange != null) sb.append("Content-Range: ").append(contentRange).append("\r\n");
         sb.append("Connection: close\r\n\r\n");

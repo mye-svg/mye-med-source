@@ -64,6 +64,9 @@ public class MainActivity extends Activity {
         s.setMediaPlaybackRequiresUserGesture(false);
         s.setCacheMode(WebSettings.LOAD_DEFAULT);
 
+        // the page reads the real installed version from here (window.MMUpd)
+        wv.addJavascriptInterface(new UpdBridge(this), "MMUpd");
+
         wv.setWebChromeClient(new WebChromeClient());
         wv.setWebViewClient(new WebViewClient() {
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest req) {
@@ -98,6 +101,8 @@ public class MainActivity extends Activity {
         }
 
         ApkUpdater.checkAsync(this);
+        // content update: runs on its own thread and never blocks the page (checkAsync swallows failures)
+        ContentUpdater.checkAsync(this, null);
     }
 
     /**
@@ -113,11 +118,24 @@ public class MainActivity extends Activity {
             String path = u.getPath();
             if (path == null || path.isEmpty()) path = "/index.html";
             if (path.endsWith("/")) path = path + "index.html";
-            InputStream in = getAssets().open("www" + path);
-            return new WebResourceResponse(LocalServer.mime(path), null, in);
+            // never answer the version check from the copy inside the APK
+            if (path.endsWith("/version.json") || path.equals("/version.json")) return null;
+            // route-style paths such as /drugs are files named drugs.html
+            if (path.indexOf('.', path.lastIndexOf('/') + 1) < 0) path = path + ".html";
+            java.io.File disk = new java.io.File(new java.io.File(getFilesDir(), "content"), "www" + path);
+            InputStream in = disk.isFile() ? new java.io.FileInputStream(disk) : getAssets().open("www" + path);
+            // the page runs on http://127.0.0.1:<port>, so a request to mye-med.pages.dev is
+            // cross-origin: the intercepted reply must carry the same CORS headers the site sends
+            HashMap<String, String> ch = new HashMap<>();
+            ch.put("Access-Control-Allow-Origin", "*");
+            ch.put("Access-Control-Allow-Methods", "GET, HEAD, OPTIONS");
+            ch.put("Access-Control-Allow-Headers", "*");
+            return new WebResourceResponse(LocalServer.mime(path), null, 200, "OK", ch, in);
         } catch (Throwable t) {
-            return new WebResourceResponse("text/plain", "utf-8", 404, "Not Found",
-                    new HashMap<String, String>(), new ByteArrayInputStream(new byte[0]));
+            // not shipped inside the APK (practical images, drama audio, /gha ...):
+            // hand the request back to the WebView so the live site answers it
+            Log.w(TAG, "not in the APK, asking the network: " + req.getUrl());
+            return null;
         }
     }
 

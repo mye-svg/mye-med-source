@@ -18,7 +18,7 @@ import urllib.request
 
 BASE = "https://mye-med.pages.dev/"
 UA = {"User-Agent": "MYE_MED-asset-check"}
-REQUIRED_EXTRA = ("salah/sounds/adhan-cairo.mp3",)  # built at runtime, no literal in the page
+REQUIRED_EXTRA = ("salah/sounds/adhan-cairo.mp3", "version.json")  # built at runtime / read at boot, no literal in the page
 TOP = ("packs", "data", "vendor", "practical", "pdf5", "ospe", "rad", "dis", "icons", "js", "css")
 PAT = re.compile(r"""["'`]((?:%s)/[A-Za-z0-9._/-]+\.[A-Za-z0-9]{1,5})["'`]""" % "|".join(TOP))
 
