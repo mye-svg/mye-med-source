@@ -1,0 +1,119 @@
+name: sign-manifest
+
+# Signs the update manifest at release time.
+#
+# Trust anchor: the RSA-3072 private key lives ONLY as the repository secret
+# UPDATE_SIGNING_KEY (PEM, PKCS#8). It is never printed, never committed and
+# never passed to another workflow.
+#
+# This workflow is the only thing that may write site/version.json,
+# site/version.json.sig and site/version.json.pub. It computes the artifact
+# hashes from the files actually published, signs the exact bytes it commits,
+# and derives the public key from the private key in the same run, so the
+# manifest, the signature and the public key can never drift apart.
+#
+# Scheme, stated as a fact for the verifiers: SHA-256 with RSA PKCS#1 v1.5.
+# Not PSS. The signature file is Base64 of the raw 384-byte signature plus a
+# trailing newline; the public key file is PEM SPKI.
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version string to stamp into version.json (e.g. 9.0.86)"
+        required: true
+      version_code:
+        description: "versionCode integer for Android"
+        required: true
+      apk_url:
+        description: "URL of the published APK"
+        required: true
+      exe_url:
+        description: "URL of the published Windows installer"
+        required: true
+      content_url:
+        description: "URL of the content zip (optional)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  sign:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Refuse to run without the signing key
+        env:
+          KEY: ${{ secrets.UPDATE_SIGNING_KEY }}
+        run: |
+          if [ -z "$KEY" ]; then
+            echo "::error::UPDATE_SIGNING_KEY is not set. Create it in Settings > Secrets and variables > Actions with an RSA-3072 PEM private key. Nothing is signed without it."
+            exit 1
+          fi
+
+      - name: Build the manifest from the real artifacts
+        env:
+          KEY: ${{ secrets.UPDATE_SIGNING_KEY }}
+          VERSION: ${{ inputs.version }}
+          VCODE: ${{ inputs.version_code }}
+          APK_URL: ${{ inputs.apk_url }}
+          EXE_URL: ${{ inputs.exe_url }}
+          CONTENT_URL: ${{ inputs.content_url }}
+        run: |
+          node - <<'JS'
+          const fs = require('fs');
+          const crypto = require('crypto');
+
+          const sha256OfUrl = async (url) => {
+            const res = await fetch(url, { headers: { 'cache-control': 'no-cache' } });
+            if (!res.ok) throw new Error('cannot download ' + url + ' -> ' + res.status);
+            const buf = Buffer.from(await res.arrayBuffer());
+            return crypto.createHash('sha256').update(buf).digest('hex');
+          };
+
+          (async () => {
+            const apkSha256 = await sha256OfUrl(process.env.APK_URL);
+            const winSha256 = await sha256OfUrl(process.env.EXE_URL);
+            let contentSha256 = '';
+            if (process.env.CONTENT_URL) contentSha256 = await sha256OfUrl(process.env.CONTENT_URL);
+
+            const prev = JSON.parse(fs.readFileSync('site/version.json', 'utf8'));
+            const next = {
+              ...prev,
+              version: process.env.VERSION,
+              versionName: process.env.VERSION,
+              androidver: process.env.VERSION,
+              versionCode: parseInt(process.env.VCODE, 10),
+              apk: process.env.APK_URL,
+              exe: process.env.EXE_URL,
+              apkSha256,
+              winSha256,
+              ...(contentSha256 ? { contentSha256, content: process.env.CONTENT_URL } : {}),
+              signedAt: new Date().toISOString(),
+              sigScheme: 'RSA-3072 SHA-256 PKCS#1 v1.5',
+            };
+
+            // Sign the exact bytes that get committed. No reformatting afterwards.
+            const bytes = Buffer.from(JSON.stringify(next, null, 2) + '\n', 'utf8');
+            const key = process.env.KEY.replace(/\\n/g, '\n');
+            const sig = crypto.sign('sha256', bytes, key); // PKCS#1 v1.5 by default
+            const pub = crypto.createPublicKey(key).export({ type: 'spki', format: 'pem' });
+
+            fs.writeFileSync('site/version.json', bytes);
+            fs.writeFileSync('site/version.json.sig', sig.toString('base64') + '\n');
+            fs.writeFileSync('site/version.json.pub', pub);
+            console.log('signed', process.env.VERSION, 'apk', apkSha256.slice(0, 16), 'win', winSha256.slice(0, 16));
+          })().catch((e) => { console.error(e); process.exit(1); });
+          JS
+
+      - name: Commit the manifest, signature and public key together
+        run: |
+          git config user.name "mye-release-bot"
+          git config user.email "release-bot@users.noreply.github.com"
+          git add site/version.json site/version.json.sig site/version.json.pub
+          git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
+          git commit -m "release: signed manifest ${{ inputs.version }}"
+          git push
