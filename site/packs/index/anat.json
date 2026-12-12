@@ -1,0 +1,267 @@
+{
+ "status": "published — every number here is measured from the file it names",
+ "generated_by": "tools/index/check_index.py --write",
+ "chapters": {
+  "1": {
+   "app_chapter_en": "Upper Limb",
+   "parts": {
+    "1": {
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Bones of the shoulder girdle",
+       "title_ar": "عظام حزام الكتف",
+       "en": "/dl/anat-ch1-p1-L1.pdf",
+       "words_en": 17673,
+       "pages": 40
+      },
+      {
+       "n": 2,
+       "title_en": "Joints of the shoulder complex",
+       "title_ar": "مفاصل مجمع الكتف",
+       "en": "/dl/anat-ch1-p1-L2.pdf",
+       "words_en": 16578,
+       "pages": 40
+      },
+      {
+       "n": 3,
+       "title_en": "Rotator cuff and shoulder muscles",
+       "title_ar": "الكفة المدورة وعضلات الكتف",
+       "en": "/dl/anat-ch1-p1-L3.pdf",
+       "words_en": 15657,
+       "pages": 40
+      },
+      {
+       "n": 4,
+       "title_en": "Scapular movements and their muscles",
+       "title_ar": "حركات لوح الكتف وعضلاتها",
+       "en": "/dl/anat-ch1-p1-L4.pdf",
+       "words_en": 17192,
+       "pages": 41
+      },
+      {
+       "n": 5,
+       "title_en": "The axilla: boundaries and contents",
+       "title_ar": "الإبط: الحدود والمحتويات",
+       "en": "/dl/anat-ch1-p1-L5.pdf",
+       "words_en": 22884,
+       "pages": 51
+      },
+      {
+       "n": 6,
+       "title_en": "Axillary artery",
+       "title_ar": "الشريان الإبطي",
+       "en": "/dl/anat-ch1-p1-L6.pdf",
+       "words_en": 20339,
+       "pages": 45
+      },
+      {
+       "n": 7,
+       "title_en": "Axillary vein and lymphatics",
+       "title_ar": "الوريد الإبطي واللمف",
+       "en": "/dl/anat-ch1-p1-L7.pdf",
+       "words_en": 17008,
+       "pages": 38
+      },
+      {
+       "n": 8,
+       "title_en": "Brachial plexus: roots, trunks, divisions, cords",
+       "title_ar": "الضفيرة العضدية: الجذور والجذوع والأقسام والحبال",
+       "en": "/dl/anat-ch1-p1-L8.pdf",
+       "words_en": 16100,
+       "pages": 36
+      },
+      {
+       "n": 9,
+       "title_en": "Supraclavicular branches of the plexus",
+       "title_ar": "الفروع فوق الترقوية للضفيرة",
+       "en": "/dl/anat-ch1-p1-L9.pdf",
+       "words_en": 15870,
+       "pages": 39
+      },
+      {
+       "n": 10,
+       "title_en": "Axillary and radial nerves",
+       "title_ar": "العصبان الإبطي والكعبري",
+       "en": "/dl/anat-ch1-p1-L10.pdf",
+       "words_en": 15112,
+       "pages": 38
+      },
+      {
+       "n": 11,
+       "title_en": "Median, ulnar and musculocutaneous nerves",
+       "title_ar": "الأعصاب الأوسط والزندي والعضلي الجلدي",
+       "en": "/dl/anat-ch1-p1-L11.pdf",
+       "words_en": 14682,
+       "pages": 39
+      },
+      {
+       "n": 12,
+       "title_en": "Nerve lesions around the shoulder",
+       "title_ar": "إصابات الأعصاب حول الكتف",
+       "en": "/dl/anat-ch1-p1-L12.pdf",
+       "words_en": 14508,
+       "pages": 38
+      },
+      {
+       "n": 13,
+       "title_en": "Fractures and dislocations of the shoulder region",
+       "title_ar": "كسور وخلوع منطقة الكتف",
+       "en": "/dl/anat-ch1-p1-L13.pdf",
+       "words_en": 13514,
+       "pages": 36
+      },
+      {
+       "n": 14,
+       "title_en": "Surface anatomy and imaging of the shoulder",
+       "title_ar": "التشريح السطحي والتصوير للكتف",
+       "en": "/dl/anat-ch1-p1-L14.pdf",
+       "words_en": 14364,
+       "pages": 44
+      },
+      {
+       "n": 15,
+       "title_en": "Clinical correlations",
+       "title_ar": "الارتباطات الإكلينيكية",
+       "en": "/dl/anat-ch1-p1-L15.pdf",
+       "words_en": 12049,
+       "pages": 36
+      }
+     ]
+    },
+    "2": {
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Bones of the arm and forearm",
+       "title_ar": "عظام العضد والساعد",
+       "en": "/dl/anat-ch1-p2-L1.pdf",
+       "words_en": 13462,
+       "pages": 44
+      },
+      {
+       "n": 2,
+       "title_en": "Compartments of the arm and the brachial artery",
+       "title_ar": "حجرات العضد والشريان العضدي",
+       "en": "/dl/anat-ch1-p2-L2.pdf",
+       "words_en": 12971,
+       "pages": 41
+      },
+      {
+       "n": 3,
+       "title_en": "Nerves of the arm: median, ulnar and radial courses",
+       "title_ar": "أعصاب العضد: مسارات الأوسط والزندي والكعبري",
+       "en": "/dl/anat-ch1-p2-L3.pdf",
+       "words_en": 13374,
+       "pages": 37
+      },
+      {
+       "n": 4,
+       "title_en": "The cubital fossa",
+       "title_ar": "الحفرة المرفقية",
+       "en": "/dl/anat-ch1-p2-L4.pdf",
+       "words_en": 12944,
+       "pages": 35
+      },
+      {
+       "n": 5,
+       "title_en": "Bones and joints of the forearm; pronation and supination",
+       "title_ar": "عظام ومفاصل الساعد؛ الكب والإسناد",
+       "en": "/dl/anat-ch1-p2-L5.pdf",
+       "words_en": 12277,
+       "pages": 34
+      },
+      {
+       "n": 6,
+       "title_en": "Anterior (flexor) compartment of the forearm",
+       "title_ar": "الحجرة الأمامية (الثنية) للساعد",
+       "en": "/dl/anat-ch1-p2-L6.pdf",
+       "words_en": 12192,
+       "pages": 32
+      },
+      {
+       "n": 7,
+       "title_en": "Posterior (extensor) compartment of the forearm",
+       "title_ar": "الحجرة الخلفية (الباسطة) للساعد",
+       "en": "/dl/anat-ch1-p2-L7.pdf",
+       "words_en": 15069,
+       "pages": 36
+      },
+      {
+       "n": 8,
+       "title_en": "Fractures of the forearm",
+       "title_ar": "كسور الساعد",
+       "en": "/dl/anat-ch1-p2-L8.pdf",
+       "words_en": 14819,
+       "pages": 37
+      },
+      {
+       "n": 9,
+       "title_en": "The wrist and carpal bones; the carpal tunnel",
+       "title_ar": "الرسغ وعظام المشط؛ نفق الرسغ",
+       "en": "/dl/anat-ch1-p2-L9.pdf",
+       "words_en": 14549,
+       "pages": 37
+      },
+      {
+       "n": 10,
+       "title_en": "The palm: fascia, spaces and arterial arches",
+       "title_ar": "راحة اليد: اللفافة والمسافات والأقواس الشريانية",
+       "en": "/dl/anat-ch1-p2-L10.pdf",
+       "words_en": 13673,
+       "pages": 35
+      },
+      {
+       "n": 11,
+       "title_en": "Intrinsic muscles of the hand",
+       "title_ar": "عضلات اليد الداخلية",
+       "en": "/dl/anat-ch1-p2-L11.pdf",
+       "words_en": 13213,
+       "pages": 35
+      },
+      {
+       "n": 12,
+       "title_en": "Tendons of the digits: flexor sheaths, extensor expansion and pulleys",
+       "title_ar": "أوتار الأصابع: أغماد الثني والتوسع الباسط والبكرات",
+       "en": "/dl/anat-ch1-p2-L12.pdf",
+       "words_en": 12822,
+       "pages": 33
+      },
+      {
+       "n": 13,
+       "title_en": "Nerve lesions in the wrist and hand",
+       "title_ar": "إصابات الأعصاب في الرسغ واليد",
+       "en": "/dl/anat-ch1-p2-L13.pdf",
+       "words_en": 18975,
+       "pages": 42
+      },
+      {
+       "n": 14,
+       "title_en": "Fractures of the wrist and hand",
+       "title_ar": "كسور الرسغ واليد",
+       "en": "/dl/anat-ch1-p2-L14.pdf",
+       "words_en": 18493,
+       "pages": 39
+      },
+      {
+       "n": 15,
+       "title_en": "Surface anatomy and imaging of the arm, forearm and hand",
+       "title_ar": "التشريح السطحي والتصوير للعضد والساعد واليد",
+       "en": "/dl/anat-ch1-p2-L15.pdf",
+       "words_en": 17986,
+       "pages": 38
+      },
+      {
+       "n": 16,
+       "title_en": "Clinical correlations",
+       "title_ar": "الارتباطات الإكلينيكية",
+       "en": "/dl/anat-ch1-p2-L16.pdf",
+       "words_en": 15989,
+       "pages": 33
+      }
+     ]
+    }
+   }
+  }
+ }
+}
