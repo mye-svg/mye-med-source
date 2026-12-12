@@ -1,22 +1,22 @@
 {
   "version": "9.0.86",
   "job_status": "failure",
-  "run_id": "49039296694",
-  "run_url": "https://github.com/mye-svg/mye-med-source/actions/runs/49039296694",
-  "at_utc": "2026-12-12T23:22:18Z",
+  "run_id": "49039961875",
+  "run_url": "https://github.com/mye-svg/mye-med-source/actions/runs/49039961875",
+  "at_utc": "2026-12-12T23:28:59Z",
   "files": [
     {
       "path": "build/MYE_N-9.0.86-x64.msix",
-      "bytes": 163775396,
-      "sha256": "1466d9a172554b87c2a359e4d3d49511bb8c4ce6f50e67f2620c464c1268a94a"
+      "bytes": 164136519,
+      "sha256": "4911857a9d2b0df123566ce5d68ecfc5bbdeb20f22cae2ec40327709db8f5211"
     },
     {
       "path": "build/exe/mye-med-windows-setup-9.0.86.exe",
-      "bytes": 115259163,
-      "sha256": "f5ea19b38c91a2d94ca29ea3d0b90d8b663d3b2e04a650f2aa52a147244639a6"
+      "bytes": 115621662,
+      "sha256": "8052ce7f02d5441dfec07d584e85d05be94a6783c0faf6211fa17bf0610d2390"
     }
   ],
   "checks": {
-    "msix": "package: C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\winpkg-_45xkcif (msix)\r\n  ok    main.js present\r\n  ok    preload.js present\r\n  ok    package.json present\r\n  ok    package.json version 9.0.86, main main.js\r\n  ok    shell loads the live site (mye-med.pages.dev)\r\n  ok    no bundled site copy referenced\r\n  FAIL  assets/icon-512.png referenced but missing\r\n  FAIL  assets/icon.ico referenced but missing\r\n  ok    assets/offline.html present\r\n  FAIL  MSIX package still self-updates from the release feed\r\n  ok    msix identity MYEN.MYEN version 9.0.86.0\r\n  ok    msix capabilities runFullTrust, internetClient\r\n  info  msix signature: none (normal for a Store upload)\r\n  ok    live version.json: app 9.0.86 / win 9.0.85\r\n  ok    no newer Windows build advertised than this package\r\n  ok    version.json exe link answers 200 (159232345 bytes)\r\nRESULT: FAIL (3 problem(s))\r\n"
+    "msix": "package: C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\winpkg-iypispar (msix)\r\n  ok    main.js present\r\n  ok    preload.js present\r\n  ok    package.json present\r\n  ok    package.json version 9.0.86, main main.js\r\n  ok    shell loads the live site (mye-med.pages.dev)\r\n  ok    no bundled site copy referenced\r\n  ok    assets/icon-512.png present\r\n  ok    assets/icon.ico present\r\n  ok    assets/offline.html present\r\n  FAIL  MSIX package still self-updates from the release feed\r\n  ok    msix identity MYEN.MYEN version 9.0.86.0\r\n  ok    msix capabilities runFullTrust, internetClient\r\n  info  msix signature: none (normal for a Store upload)\r\n  ok    live version.json: app 9.0.86 / win 9.0.85\r\n  ok    no newer Windows build advertised than this package\r\n  ok    version.json exe link answers 200 (159232345 bytes)\r\nRESULT: FAIL (1 problem(s))\r\n"
   }
 }
