@@ -6,7 +6,7 @@ name: index-check
 
 on:
   push:
-    branches: [main, build]
+    # every branch: the point is that a bad number cannot land anywhere unnoticed
     paths:
       - 'site/packs/index/**'
       - 'tools/index/**'
