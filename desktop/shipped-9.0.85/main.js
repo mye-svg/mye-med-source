@@ -104,15 +104,37 @@ const MANIFEST_PUBKEY_PEM = [
   '48SnjmsBzbIc2iO14LMOQZJxk5yHZc9qJTGe197hm8RuDynQvV52O8DbyO4EPU/d\n',
   'lpaOEWW6HpEUSf9DIs3fVgPJkrREKq6uBlZ/RLbzFGBFAgMBAAE=\n',
   '-----END PUBLIC KEY-----\n'].join('\n');
-async function verifyManifestSig(rawBuf){
+// Ed25519 key shipped since 9.0.85. Kept only as a fallback so an install that
+// still carries it can verify a manifest signed during the transition.
+const MANIFEST_ED25519_SPKI_B64 = 'MCowBQYDK2VwAyEAOx0XoHQYzbRJt6oFAraBUhkaeFLk0oV0ZwZwMutQtY8=';
+function verifyRsa(rawBuf, sigB64){
   try{
     const crypto = require('crypto');
-    const sr = await net.fetch('https://' + APP_HOST + '/version.json.sig?t=' + Date.now(), { cache: 'no-store' });
-    if(!sr.ok) return false;
-    const sig = Buffer.from(String(await sr.text()).trim(), 'base64');
+    const sig = Buffer.from(String(sigB64||'').trim(), 'base64');
     if(!sig.length) return false;
-    const key = crypto.createPublicKey(MANIFEST_PUBKEY_PEM);
-    return crypto.verify('sha256', Buffer.from(rawBuf), key, sig) === true;
+    return crypto.verify('sha256', Buffer.from(rawBuf), crypto.createPublicKey(MANIFEST_PUBKEY_PEM), sig) === true;
+  }catch(e){ return false }
+}
+function verifyEd25519(rawBuf, sigB64){
+  try{
+    const crypto = require('crypto');
+    const sig = Buffer.from(String(sigB64||'').trim(), 'base64');
+    if(sig.length !== 64) return false;
+    const der = Buffer.from(MANIFEST_ED25519_SPKI_B64, 'base64');
+    const key = crypto.createPublicKey({ key: der, format: 'der', type: 'spki' });
+    return crypto.verify(null, Buffer.from(rawBuf), key, sig) === true;
+  }catch(e){ return false }
+}
+async function getSig(name){
+  const r = await net.fetch('https://' + APP_HOST + '/' + name + '?t=' + Date.now(), { cache: 'no-store' });
+  return r.ok ? String(await r.text()) : '';
+}
+async function verifyManifestSig(rawBuf){
+  // RSA-3072 is the current key; fall back to the 9.0.85 Ed25519 key so a
+  // transition-period manifest can still be verified by either side.
+  try{
+    if(verifyRsa(rawBuf, await getSig('version.json.rsa.sig'))) return true;
+    return verifyEd25519(rawBuf, await getSig('version.json.sig'));
   }catch(e){ return false }
 }
 
