@@ -3,6 +3,7 @@ package com.medmaster.app;
 import java.io.BufferedInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.File;
+import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.InputStream;
 import java.net.HttpURLConnection;
@@ -57,5 +58,22 @@ final class Net {
         } finally {
             c.disconnect();
         }
+    }
+
+    /** SHA-256 of a file, lowercase hex. Used to verify a download before it is trusted. */
+    static String sha256Hex(File f) throws Exception {
+        java.security.MessageDigest md = java.security.MessageDigest.getInstance("SHA-256");
+        InputStream in = new BufferedInputStream(new FileInputStream(f), 65536);
+        try {
+            byte[] buf = new byte[65536];
+            int n;
+            while ((n = in.read(buf)) > 0) md.update(buf, 0, n);
+        } finally {
+            try { in.close(); } catch (Throwable ignored) { }
+        }
+        byte[] d = md.digest();
+        StringBuilder sb = new StringBuilder(d.length * 2);
+        for (byte b : d) sb.append(String.format("%02x", b));
+        return sb.toString();
     }
 }

@@ -50,10 +50,11 @@ final class ContentUpdater {
                     JSONObject v = new JSONObject(Net.getString(Net.VERSION_URL, 15000));
                     String remote = v.optString("content", "");
                     String zip = v.optString("contentZip", "");
+                    String sha = v.optString("contentSha256", "").trim().toLowerCase();
                     boolean newer = !remote.isEmpty() && !remote.equals(local)
                             && !remote.equals(p.getString(KEY_FAILED, ""));
                     if (newer && !zip.isEmpty()) {
-                        updated = apply(app, remote, zip);
+                        updated = apply(app, remote, zip, sha);
                         if (!updated) p.edit().putString(KEY_FAILED, remote).apply();
                     }
                 } catch (Throwable t) {
@@ -67,7 +68,7 @@ final class ContentUpdater {
         }, "mye-content").start();
     }
 
-    private static boolean apply(Context app, String stamp, String zipUrl) {
+    private static boolean apply(Context app, String stamp, String zipUrl, String expectedSha) {
         File tmp = new File(app.getCacheDir(), "content-dl");
         File staging = new File(app.getFilesDir(), "content-staging");
         try {
@@ -75,6 +76,16 @@ final class ContentUpdater {
             deleteTree(staging);
             File zipFile = new File(tmp, "content.zip");
             Net.download(zipUrl, zipFile, 60000);
+            // verify before anything is unpacked or swapped
+            if (expectedSha == null || expectedSha.isEmpty()) {
+                Log.w(TAG, "content update refused: version.json carries no contentSha256");
+                return false;
+            }
+            String gotSha = Net.sha256Hex(zipFile);
+            if (!expectedSha.equals(gotSha)) {
+                Log.w(TAG, "content update refused: sha256 " + gotSha + " != " + expectedSha);
+                return false;
+            }
             if (!unzip(zipFile, staging)) return false;
             File idx = new File(staging, "www/index.html");
             if (!idx.isFile() || idx.length() < 1024) return false;

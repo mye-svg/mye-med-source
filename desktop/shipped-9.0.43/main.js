@@ -18,6 +18,16 @@ function __safeOpen(raw) {
   return false;
 }
 
+// mye-open: links are only ever our own site or GitHub, over https.
+const MYE_OPEN_HOSTS = new Set(['mye-med.pages.dev', 'github.com', 'www.github.com']);
+function __safeOpenMye(raw) {
+  try {
+    const u = new URL(String(raw));
+    if (u.protocol === 'https:' && MYE_OPEN_HOSTS.has(u.hostname)) { shell.openExternal(u.href); return true; }
+  } catch (e) {}
+  return false;
+}
+
 
 function iconFile() { return path.join(app.getPath('userData'), 'app-icon.json'); }
 function savedIcon() { try { const j = JSON.parse(require('fs').readFileSync(iconFile(), 'utf8')); return /^[0-5]$/.test(String(j.id)) ? String(j.id) : '0'; } catch (e) { return '0'; } }
@@ -166,7 +176,7 @@ else {
       icon: winIcon(),
       autoHideMenuBar: true,
       backgroundColor: '#0b1120',
-      webPreferences: { contextIsolation: true, nodeIntegration: false, spellcheck: false, preload: path.join(__dirname, 'preload.js') }
+      webPreferences: { contextIsolation: true, nodeIntegration: false, sandbox: true, spellcheck: false, preload: path.join(__dirname, 'preload.js') }
     });
 
     // In-app browser window for sites that refuse to be shown inside a frame. http(s) only, never the app host.
@@ -242,7 +252,7 @@ else {
     win.webContents.on('will-navigate', (e, url) => {
       try {
         if (url.startsWith('mye-restart:')) { e.preventDefault(); app.emit('mm-restart'); return; }
-        if (url.startsWith('mye-open:')) { e.preventDefault(); __safeOpen(decodeURIComponent(url.slice(9))); return; }
+        if (url.startsWith('mye-open:')) { e.preventDefault(); __safeOpenMye(decodeURIComponent(url.slice(9))); return; }
         const u = new URL(url);
         if (u.hostname !== APP_HOST) { e.preventDefault(); __safeOpen(url); }
       } catch (e2) {}

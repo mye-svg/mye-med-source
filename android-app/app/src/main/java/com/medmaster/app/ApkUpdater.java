@@ -34,10 +34,36 @@ final class ApkUpdater {
                     final int remoteCode = v.optInt("versionCode", 0);
                     final String apkUrl = v.optString("apk", "");
                     final String remoteName = v.optString("versionName", "");
+                    final String apkSha = v.optString("apkSha256", "").trim().toLowerCase();
                     int localCode = app.getPackageManager().getPackageInfo(app.getPackageName(), 0).versionCode;
                     if (remoteCode <= localCode || apkUrl.isEmpty()) return;
                     final File out = new File(app.getCacheDir(), "apk/update.apk");
                     Net.download(apkUrl, out, 120000);
+                    // never offer an installer we cannot prove: the hash comes from version.json
+                    if (apkSha.isEmpty()) {
+                        Log.w(TAG, "update refused: version.json carries no apkSha256");
+                        out.delete();
+                        return;
+                    }
+                    final String got = Net.sha256Hex(out);
+                    if (!apkSha.equals(got)) {
+                        Log.w(TAG, "update refused: sha256 " + got + " != " + apkSha);
+                        out.delete();
+                        return;
+                    }
+                    try {
+                        android.content.pm.PackageInfo pi =
+                                app.getPackageManager().getPackageArchiveInfo(out.getAbsolutePath(), 0);
+                        if (pi == null || !"com.medmaster.app".equals(pi.packageName)) {
+                            Log.w(TAG, "update refused: package " + (pi == null ? "unreadable" : pi.packageName));
+                            out.delete();
+                            return;
+                        }
+                    } catch (Throwable t) {
+                        Log.w(TAG, "update refused: cannot read the package (" + t + ")");
+                        out.delete();
+                        return;
+                    }
                     new Handler(Looper.getMainLooper()).post(new Runnable() {
                         @Override public void run() { prompt(act, out, remoteName, remoteCode); }
                     });

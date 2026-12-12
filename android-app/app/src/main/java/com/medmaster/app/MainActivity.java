@@ -52,10 +52,10 @@ public class MainActivity extends Activity {
         s.setDatabaseEnabled(true);
         s.setAllowFileAccess(true);
         s.setAllowContentAccess(true);
-        s.setAllowFileAccessFromFileURLs(true);
-        s.setAllowUniversalAccessFromFileURLs(true);
+        s.setAllowFileAccessFromFileURLs(false);
+        s.setAllowUniversalAccessFromFileURLs(false);
         try {
-            s.setMixedContentMode(WebSettings.MIXED_CONTENT_ALWAYS_ALLOW);
+            s.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
         } catch (Throwable ignored) {
         }
         s.setLoadWithOverviewMode(true);
@@ -80,11 +80,18 @@ public class MainActivity extends Activity {
                 return fromAssetsIfSiteUrl(req);
             }
             @Override public void onReceivedError(WebView view, WebResourceRequest req, WebResourceError err) {
-                // safety net: if the local server ever fails to answer, use the files directly
+                // safety net: restart the loopback server once, then show a plain error page.
+                // There is no file:// fallback any more: the page must always run on the server origin.
                 if (req != null && req.isForMainFrame() && !fellBackToFiles) {
                     fellBackToFiles = true;
-                    Log.w(TAG, "local page failed (" + err.getDescription() + "), using file://");
-                    view.loadUrl("file:///android_asset/www/index.html");
+                    Log.w(TAG, "local page failed (" + err.getDescription() + "), restarting the local server");
+                    if (server != null) server.stop();
+                    server = new LocalServer(MainActivity.this);
+                    if (server.start()) {
+                        view.loadUrl("http://127.0.0.1:" + server.port() + "/index.html");
+                        return;
+                    }
+                    showLocalError(view);
                 }
             }
         });
@@ -95,9 +102,8 @@ public class MainActivity extends Activity {
             Log.i(TAG, "loading the built-in copy: " + url);
             wv.loadUrl(url);
         } else {
-            // last resort: the same files through file:// (absolute paths are weaker there)
-            Log.w(TAG, "local server unavailable, falling back to file://");
-            wv.loadUrl("file:///android_asset/www/index.html");
+            Log.e(TAG, "local server unavailable");
+            showLocalError(wv);
         }
 
         ApkUpdater.checkAsync(this);
@@ -109,6 +115,20 @@ public class MainActivity extends Activity {
      * Some parts of the page still build absolute https://mye-med.pages.dev/... URLs. Serve those
      * from the copy in the APK so nothing has to leave the device.
      */
+    /** Plain page shown when the loopback server cannot start: no file:// is used any more. */
+    private void showLocalError(WebView view) {
+        try {
+            String html = "<!doctype html><html><head><meta charset=\"utf-8\">"
+                    + "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"></head>"
+                    + "<body style=\"font-family:system-ui;padding:28px;line-height:1.6;text-align:center\">"
+                    + "<h2>\u0645\u0634 \u0642\u0627\u062f\u0631 \u0623\u0634\u063a\u0651\u0644 \u0646\u0633\u062e\u0629 \u0627\u0644\u062a\u0637\u0628\u064a\u0642</h2>"
+                    + "<p>\u0627\u0642\u0641\u0644 \u0627\u0644\u062a\u0637\u0628\u064a\u0642 \u0648\u0627\u0641\u062a\u062d\u0647 \u062a\u0627\u0646\u064a.</p></body></html>";
+            view.loadDataWithBaseURL(null, html, "text/html", "UTF-8", null);
+        } catch (Throwable t) {
+            Log.w(TAG, "cannot show the error page: " + t);
+        }
+    }
+
     private WebResourceResponse fromAssetsIfSiteUrl(WebResourceRequest req) {
         try {
             if (req == null || req.getUrl() == null) return null;
@@ -117,6 +137,7 @@ public class MainActivity extends Activity {
             if (!SITE_HOST.equals(host)) return null;
             String path = u.getPath();
             if (path == null || path.isEmpty()) path = "/index.html";
+            if (path.indexOf('\u0000') >= 0 || path.indexOf("..") >= 0) return null;
             if (path.endsWith("/")) path = path + "index.html";
             // never answer the version check from the copy inside the APK
             if (path.endsWith("/version.json") || path.equals("/version.json")) return null;
@@ -143,7 +164,7 @@ public class MainActivity extends Activity {
     private boolean handleUrl(Uri uri) {
         if (uri == null) return false;
         String scheme = uri.getScheme() == null ? "" : uri.getScheme().toLowerCase();
-        if (scheme.equals("http") || scheme.equals("https") || scheme.equals("file")
+        if (scheme.equals("http") || scheme.equals("https")
                 || scheme.equals("about") || scheme.equals("data") || scheme.equals("blob")) {
             return false;
         }

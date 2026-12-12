@@ -89,10 +89,21 @@ final class LocalServer {
         String line = in.readLine();
         if (line == null) return;
         String range = null;
+        String hostHeader = null;
         String h;
         while ((h = in.readLine()) != null && h.length() > 0) {
             int i = h.indexOf(':');
-            if (i > 0 && h.substring(0, i).trim().equalsIgnoreCase("range")) range = h.substring(i + 1).trim();
+            if (i > 0) {
+                String name = h.substring(0, i).trim();
+                if (name.equalsIgnoreCase("range")) range = h.substring(i + 1).trim();
+                else if (name.equalsIgnoreCase("host")) hostHeader = h.substring(i + 1).trim();
+            }
+        }
+        // loopback only: a page cannot reach this server through a name that resolves to 127.0.0.1
+        if (hostHeader == null || !("127.0.0.1:" + port).equalsIgnoreCase(hostHeader)) {
+            head(s.getOutputStream(), "403 Forbidden", "text/plain; charset=utf-8", 0, null, 0);
+            s.getOutputStream().flush();
+            return;
         }
         String[] parts = line.split(" ");
         if (parts.length < 2) return;
@@ -101,13 +112,32 @@ final class LocalServer {
         int q = target.indexOf('?');
         String path = q >= 0 ? target.substring(0, q) : target;
         path = decode(path);
+        if (path.indexOf('\u0000') >= 0 || path.indexOf("..") >= 0) {
+            head(s.getOutputStream(), "400 Bad Request", "text/plain; charset=utf-8", 0, null, 0);
+            s.getOutputStream().flush();
+            return;
+        }
         if (path.endsWith("/")) path = path + "index.html";
 
         // route-style paths such as /drugs are real files named drugs.html in the copy
         if (path.indexOf('.', path.lastIndexOf('/') + 1) < 0) path = path + ".html";
         OutputStream out = s.getOutputStream();
         AssetManager am = ctx.getAssets();
-        File onDisk = new File(new File(ctx.getFilesDir(), "content"), ROOT + path);
+        File contentRoot = new File(ctx.getFilesDir(), "content");
+        File onDisk = new File(contentRoot, ROOT + path);
+        try {
+            String rootCanon = new File(contentRoot, ROOT).getCanonicalPath();
+            String diskCanon = onDisk.getCanonicalPath();
+            if (!diskCanon.equals(rootCanon) && !diskCanon.startsWith(rootCanon + File.separator)) {
+                head(s.getOutputStream(), "403 Forbidden", "text/plain; charset=utf-8", 0, null, 0);
+                s.getOutputStream().flush();
+                return;
+            }
+        } catch (Throwable t) {
+            head(s.getOutputStream(), "403 Forbidden", "text/plain; charset=utf-8", 0, null, 0);
+            s.getOutputStream().flush();
+            return;
+        }
         InputStream body;
         try {
             if (onDisk.isFile()) body = new BufferedInputStream(new FileInputStream(onDisk), 65536);
@@ -186,7 +216,6 @@ final class LocalServer {
         sb.append("Content-Type: ").append(type).append("\r\n");
         sb.append("Content-Length: ").append(len).append("\r\n");
         sb.append("Accept-Ranges: bytes\r\n");
-        sb.append("Access-Control-Allow-Origin: *\r\n");
         sb.append("Cache-Control: no-cache\r\n");
         if (contentRange != null) sb.append("Content-Range: ").append(contentRange).append("\r\n");
         sb.append("Connection: close\r\n\r\n");
