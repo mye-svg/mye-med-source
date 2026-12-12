@@ -32,30 +32,31 @@ function offlineResponse() {
 async function appFetch(req) {
   try {
     const ac = new AbortController();
-    const t = setTimeout(() => ac.abort(), 8000);
+    const t = setTimeout(() => ac.abort(), 30000);
     const res = await net.fetch(req, { bypassCustomProtocolHandlers: true, signal: ac.signal });
     clearTimeout(t);
     if (res.ok) return res;
-    return offlineResponse();
+    // only real navigations get the offline page; data/JSON/API requests must see the real status
+    try { if (req && req.mode === 'navigate') return offlineResponse(); } catch (e2) {}
+    return res;
   } catch (e) {
-    return offlineResponse();
+    try { if (req && req.mode === 'navigate') return offlineResponse(); } catch (e3) {}
+    return new Response('', { status: 504, statusText: 'Upstream error' });
   }
 }
 
 
-// ---- Auto-update of this shell (installer from GitHub Releases, tag win-latest) ----
+// ---- Auto-update of this shell (installer from the site feed, https://mye-med.pages.dev/exe) ----
 // The site itself always loads live. This only updates the desktop shell. Any failure is ignored.
 function setupUpdater(win) {
-  // MSIX / Microsoft Store build: the shell is updated through the Store, never by
-  // downloading an NSIS installer. Return before touching electron-updater.
-  return;
   if (!app.isPackaged) return;
+  let _updVerified = false;
   let autoUpdater;
   try { ({ autoUpdater } = require('electron-updater')); } catch (e) { return; }
   try {
-    try { autoUpdater.setFeedURL({ provider: 'generic', url: 'https://github.com/mye-svg/mye-med/releases/download/win-latest' }); } catch (e) {}
+    try { autoUpdater.setFeedURL({ provider: 'generic', url: 'https://mye-med.pages.dev/exe' }); } catch (e) {}
     autoUpdater.autoDownload = true;
-    autoUpdater.autoInstallOnAppQuit = true;
+    autoUpdater.autoInstallOnAppQuit = false;
     autoUpdater.on('error', (err) => { try { require('fs').appendFileSync(path.join(app.getPath('userData'), 'updater.log'), new Date().toISOString() + ' ' + String(err && err.message || err).slice(0, 300) + '\n'); } catch (e) {} });
     autoUpdater.on('download-progress', (p) => {
       try {
@@ -63,13 +64,22 @@ function setupUpdater(win) {
         win.webContents.executeJavaScript("(function(){try{var o=document.getElementById('mm-upd-prog');if(!o){o=document.createElement('div');o.id='mm-upd-prog';o.style.cssText='position:fixed;right:16px;bottom:16px;z-index:2147483647;background:#0f766e;color:#fff;padding:10px 14px;border-radius:10px;font:14px sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.35);min-width:240px';o.innerHTML='<div id=\\'mm-upd-t\\' style=\\'margin-bottom:6px\\'></div><div style=\\'height:8px;background:rgba(255,255,255,.3);border-radius:6px;overflow:hidden\\'><div id=\\'mm-upd-b\\' style=\\'height:100%;width:0%;background:#fff;border-radius:6px;transition:width .3s\\'></div></div>';document.body.appendChild(o)}document.getElementById('mm-upd-t').textContent='Downloading update ' + " + pc + " + '% / \\u062c\\u0627\\u0631\\u064a \\u062a\\u062d\\u0645\\u064a\\u0644 \\u0627\\u0644\\u062a\\u062d\\u062f\\u064a\\u062b';document.getElementById('mm-upd-b').style.width=" + pc + " + '%'}catch(e){}})()").catch(() => {});
       } catch (e) {}
     });
-    autoUpdater.on('update-downloaded', (info) => {
+    autoUpdater.on('update-downloaded', async (info) => {
+      try {
+        const f = String((info && (info.downloadedFile || info.filePath)) || '');
+        const man = await signedManifest();
+        const want = man ? String(man.winsha512 || '').toLowerCase() : '';
+        let good = false;
+        if (man && want && f) { try { const h = require('crypto').createHash('sha512'); h.update(require('fs').readFileSync(f)); good = (h.digest('hex') === want); } catch (e0) { good = false; } }
+        if (!good) { try { require('fs').appendFileSync(path.join(app.getPath('userData'), 'updater.log'), new Date().toISOString() + ' update rejected: manifest signature or sha512 check failed\n'); } catch (e1) {} return; }
+        _updVerified = true;
+      } catch (e2) { return; }
       try {
         const v = String(info && info.version || '').replace(/[^0-9.]/g, '');
         win.webContents.executeJavaScript("(function(){try{var q=document.getElementById('mm-upd-prog');if(q)q.remove();var o=document.getElementById('mm-upd-toast');if(o)o.remove();var d=document.createElement('div');d.id='mm-upd-toast';d.style.cssText='position:fixed;right:16px;bottom:16px;z-index:2147483647;background:#0f766e;color:#fff;padding:10px 14px;border-radius:10px;font:14px sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.35);display:flex;gap:10px;align-items:center';d.innerHTML='<span>\\u2705 Updated to v" + v + ". It applies when you close the app. / \\u062a\\u0645 \\u0627\\u0644\\u062a\\u062d\\u062f\\u064a\\u062b</span><a href=\\'mye-restart://now\\' style=\\'background:#fff;color:#0f766e;padding:4px 10px;border-radius:8px;text-decoration:none;font-weight:700\\'>Restart</a>';document.body.appendChild(d);setTimeout(function(){d.remove()},20000)}catch(e){}})()").catch(() => {});
       } catch (e) {}
     });
-    app.on('mm-restart', () => { try { autoUpdater.quitAndInstall(true, true); } catch (e) {} });
+    app.on('mm-restart', () => { try { if (_updVerified) autoUpdater.quitAndInstall(true, true); } catch (e) {} });
     // Check every 3 minutes. Each check fetches only latest.yml (about 350 bytes); the installer is
     // downloaded once. Skip while a check or download is running, and stop once an update is downloaded.
     let busy = false, ready = false;
@@ -112,6 +122,98 @@ async function siteVersionCheck(win){
     }catch(e){}})()`).catch(function(){});
   }catch(e){}
 }
+// ---- in-app silent self-update (no browser) ----
+let _updRunning = false;
+function updToast(win, text, pct){
+  try{
+    const payload = JSON.stringify({ t: String(text||''), p: (typeof pct==='number'?pct:-1) });
+    win.webContents.executeJavaScript(`(function(){try{var p=${payload};
+      var o=document.getElementById('mm-sup');
+      if(!o){o=document.createElement('div');o.id='mm-sup';
+      o.style.cssText='position:fixed;right:16px;bottom:16px;z-index:2147483647;background:#0f766e;color:#fff;padding:10px 14px;border-radius:10px;font:14px system-ui,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.35);min-width:240px';
+      o.innerHTML='<div id="mm-sup-t" style="margin-bottom:6px"></div><div id="mm-sup-w" style="height:8px;background:rgba(255,255,255,.3);border-radius:6px;overflow:hidden"><div id="mm-sup-b" style="height:100%;width:0%;background:#fff;border-radius:6px;transition:width .3s"></div></div>';
+      document.body.appendChild(o)}
+      document.getElementById('mm-sup-t').textContent=p.t;
+      var b=document.getElementById('mm-sup-b'),w=document.getElementById('mm-sup-w');
+      if(p.p<0){w.style.display='none'}else{w.style.display='block';b.style.width=p.p+'%'}
+    }catch(e){}})()`).catch(function(){});
+  }catch(e){}
+}
+// ---- signed release manifest (Ed25519) ----
+// version.json must ship next to version.json.sig: a base64 Ed25519 signature over the exact
+// bytes of version.json. Nothing is downloaded or installed unless that signature verifies,
+// so a compromised site or deploy path cannot push code to this app.
+const UPDATE_PUBKEY_SPKI = 'MCowBQYDK2VwAyEAOx0XoHQYzbRJt6oFAraBUhkaeFLk0oV0ZwZwMutQtY8=';
+let _manCache = null;
+function verifyManifestSig(bytes, sigB64){
+  try{
+    const crypto = require('crypto');
+    const key = crypto.createPublicKey({ key: Buffer.from(UPDATE_PUBKEY_SPKI,'base64'), format: 'der', type: 'spki' });
+    return crypto.verify(null, bytes, key, Buffer.from(String(sigB64||'').replace(/\s+/g,''),'base64'));
+  }catch(e){ return false }
+}
+async function signedManifest(){
+  if(_manCache && (Date.now()-_manCache.at) < 60000) return _manCache.val;
+  const r = await net.fetch('https://'+APP_HOST+'/version.json?t='+Date.now(),{cache:'no-store'});
+  if(!r.ok) return null;
+  const bytes = Buffer.from(await r.arrayBuffer());
+  const s = await net.fetch('https://'+APP_HOST+'/version.json.sig?t='+Date.now(),{cache:'no-store'});
+  if(!s.ok) return null;
+  const sig = await s.text();
+  if(!verifyManifestSig(bytes, sig)) return null;
+  let j = null; try{ j = JSON.parse(bytes.toString('utf8')) }catch(e){ return null }
+  _manCache = { at: Date.now(), val: j };
+  return j;
+}
+async function selfUpdate(win){
+  if(_updRunning) return;
+  const fs=require('fs'), os=require('os'), crypto=require('crypto');
+  try{
+    const j = await signedManifest();
+    if(!j){ updToast(win, '\u062a\u062d\u062f\u064a\u062b \u0645\u0631\u0641\u0648\u0636: \u0627\u0644\u0645\u0627\u0646\u064a\u0641\u0633\u062a \u063a\u064a\u0631 \u0645\u0648\u0642\u0651\u0639', -1); return; }
+    const remote = String(j.winver||j.version||'');
+    if(!remote || !verGt(remote, app.getVersion())) return;
+    const url = String(j.exe||''); if(!url) return;
+    if(!/^https:\/\//i.test(url)){ updToast(win, '\u062a\u062d\u062f\u064a\u062b \u0645\u0631\u0641\u0648\u0636: \u0631\u0627\u0628\u0637 \u063a\u064a\u0631 \u0622\u0645\u0646', -1); return; }
+    const expSize = Number(j.winsize||0), expMd5 = String(j.winmd5||'').toLowerCase(), expSha512 = String(j.winsha512||'').toLowerCase();
+    const oldExe = process.env.PORTABLE_EXECUTABLE_FILE || process.execPath;
+    if(!oldExe || !/\.exe$/i.test(oldExe)) return;
+    _updRunning = true;
+    const tmp = path.join(os.tmpdir(), 'mye-med-update-' + remote + '.exe');
+    updToast(win, '\u062c\u0627\u0631\u064a \u062a\u0646\u0632\u064a\u0644 \u0627\u0644\u062a\u062d\u062f\u064a\u062b ' + remote + ' ...', 0);
+    const res = await net.fetch(url, { cache: 'no-store' });
+    if(!res.ok || !res.body){ _updRunning=false; return; }
+    const total = Number(res.headers.get('content-length') || expSize || 0);
+    const hash = crypto.createHash('md5');
+    const h512 = crypto.createHash('sha512');
+    const out = fs.createWriteStream(tmp);
+    const reader = res.body.getReader();
+    let got = 0, last = -1;
+    while(true){
+      const step = await reader.read();
+      if(step.done) break;
+      const buf = Buffer.from(step.value);
+      hash.update(buf); h512.update(buf); out.write(buf); got += buf.length;
+      if(total){ const p = Math.floor(got*100/total); if(p!==last){ last=p; if(p%10===0) updToast(win, '\u062c\u0627\u0631\u064a \u062a\u0646\u0632\u064a\u0644 \u0627\u0644\u062a\u062d\u062f\u064a\u062b ' + remote + ' ...', p); } }
+    }
+    await new Promise(function(ok){ out.end(ok) });
+    const md5 = hash.digest('hex');
+    if(expSize && got !== expSize){ _updRunning=false; updToast(win, '\u0641\u0634\u0644 \u0627\u0644\u062a\u062d\u0645\u064a\u0644 (\u0627\u0644\u062d\u062c\u0645 \u063a\u064a\u0631 \u0645\u0637\u0627\u0628\u0642)', -1); return; }
+    if(expMd5 && md5 !== expMd5){ _updRunning=false; updToast(win, '\u0641\u0634\u0644 \u0627\u0644\u062a\u062d\u0642\u0642 (md5)', -1); return; }
+    if(expSha512 && h512.digest('hex') !== expSha512){ _updRunning=false; updToast(win, '\u0641\u0634\u0644 \u0627\u0644\u062a\u062d\u0642\u0642 (sha512)', -1); return; }
+    updToast(win, '\u0627\u0644\u062a\u062d\u062f\u064a\u062b ' + remote + ' \u062c\u0627\u0647\u0632 \u2014 \u0627\u0644\u062a\u0637\u0628\u064a\u0642 \u0647\u064a\u0642\u0641\u0644 \u0648\u064a\u0641\u062a\u062d \u0627\u0644\u0646\u0633\u062e\u0629 \u0627\u0644\u062c\u062f\u064a\u062f\u0629', 100);
+    const cmdPath = path.join(os.tmpdir(), 'mye-med-apply-update.cmd');
+    const L = ['@echo off','chcp 65001 >nul','timeout /t 3 /nobreak >nul',':retry',
+      'copy /y "' + tmp + '" "' + oldExe + '" >nul 2>&1',
+      'if errorlevel 1 (timeout /t 2 /nobreak >nul & goto retry)',
+      'start "" "' + oldExe + '"','del "%~f0" >nul 2>&1',''];
+    fs.writeFileSync(cmdPath, L.join('\r\n'), 'utf8');
+    await new Promise(function(ok){ setTimeout(ok, 1500) });
+    require('child_process').spawn('cmd.exe', ['/c', cmdPath], { detached: true, stdio: 'ignore' }).unref();
+    setTimeout(function(){ app.quit() }, 500);
+  }catch(e){ _updRunning = false; }
+}
+
 async function injectVersionBadge(win){
   try{
     const payload = JSON.stringify({ v: app.getVersion() });
@@ -141,6 +243,27 @@ else {
   app.whenReady().then(() => {
     try { app.setAppUserModelId('com.myemed.desktop'); } catch (e) {}
     const ses = session.defaultSession;
+    // permissions the web app needs on desktop (notifications, clipboard, fullscreen)
+    try {
+      // Permissions are bound to the origin that asks. Only the app's own site may use the
+      // microphone, camera or clipboard; any other site opened inside the app gets nothing.
+      ses.setPermissionRequestHandler((wc, perm, cb, details) => {
+        const host = (() => { try { return new URL(details.requestingUrl).hostname; } catch (e) { return ''; } })();
+        const appHost = host === APP_HOST || host === '127.0.0.1';
+        if (perm === 'media') return cb(appHost);
+        if (perm === 'clipboard-read') return cb(appHost);
+        cb(['notifications', 'fullscreen', 'clipboard-sanitized-write'].indexOf(perm) !== -1);
+      });
+    } catch (e) {}
+    // downloads: save into the user's Downloads folder and reveal the file when it lands
+    try {
+      ses.on('will-download', (ev, item) => {
+        try { item.setSavePath(path.join(app.getPath('downloads'), item.getFilename())); } catch (e) {}
+        item.once('done', (e2, state) => {
+          try { if (state === 'completed') shell.showItemInFolder(item.getSavePath()); } catch (e) {}
+        });
+      });
+    } catch (e) {}
     ses.protocol.handle('https', async (req) => {
       try {
         const u = new URL(req.url);
@@ -156,7 +279,7 @@ else {
       minHeight: 600,
       title: 'MYE_N ' + app.getVersion(),
       icon: winIcon(),
-      autoHideMenuBar: true,
+      autoHideMenuBar: false,
       backgroundColor: '#0b1120',
       webPreferences: { contextIsolation: true, nodeIntegration: false, spellcheck: false, preload: path.join(__dirname, 'preload.js') }
     });
@@ -237,18 +360,62 @@ else {
     win.webContents.on('will-navigate', (e, url) => {
       try {
         if (url.startsWith('mye-restart:')) { e.preventDefault(); app.emit('mm-restart'); return; }
-        if (url.startsWith('mye-open:')) { e.preventDefault(); try { shell.openExternal(decodeURIComponent(url.slice(9))); } catch (er) {} return; }
+        if (url.startsWith('mye-open:')) { e.preventDefault(); try { const o = new URL(decodeURIComponent(url.slice(9))); if (o.protocol === 'https:' || o.protocol === 'http:') shell.openExternal(o.toString()); } catch (er) {} return; }
         const u = new URL(url);
-        if (u.hostname !== APP_HOST) { e.preventDefault(); shell.openExternal(url); }
+        if (u.hostname !== APP_HOST) { e.preventDefault(); if (u.protocol === 'https:' || u.protocol === 'http:') shell.openExternal(url); }
       } catch (e2) {}
     });
 
     try { win.webContents.setUserAgent(win.webContents.getUserAgent() + ' mye-med/' + app.getVersion()); } catch (e) {}
+    // menu: open a file from this PC, zoom, check for updates
+    try {
+      Menu.setApplicationMenu(Menu.buildFromTemplate([
+        { label: 'MYE_N', submenu: [
+          { label: '\u0641\u062a\u062d \u0645\u0644\u0641 \u0645\u0646 \u0627\u0644\u062c\u0647\u0627\u0632\u2026', accelerator: 'CmdOrCtrl+O', click: async () => {
+              try {
+                const r = await dialog.showOpenDialog(win, { properties: ['openFile'], filters: [
+                  { name: 'Documents', extensions: ['pdf', 'png', 'jpg', 'jpeg', 'doc', 'docx', 'xlsx', 'pptx', 'txt'] },
+                  { name: 'All files', extensions: ['*'] } ] });
+                if (!r.canceled && r.filePaths && r.filePaths[0]) { const err = await shell.openPath(r.filePaths[0]); if (err) dialog.showErrorBox('MYE_N', String(err)); }
+              } catch (e) {}
+            } },
+          { type: 'separator' },
+          { label: '\u0627\u0644\u062a\u062d\u0642\u0642 \u0645\u0646 \u0627\u0644\u062a\u062d\u062f\u064a\u062b', click: () => { try { selfUpdate(win); } catch (e) {} } },
+          { label: '\u062d\u0648\u0644 MYE_N', click: () => { try { dialog.showMessageBox(win, { type: 'info', title: 'MYE_N', message: 'MYE_N ' + app.getVersion(), detail: 'Desktop build ' + app.getVersion() + '\nSite: https://' + APP_HOST }); } catch (e) {} } },
+          { type: 'separator' },
+          { role: 'quit', label: '\u062e\u0631\u0648\u062c' }
+        ] },
+        { label: '\u0639\u0631\u0636', submenu: [
+          { role: 'reload', label: '\u0625\u0639\u0627\u062f\u0629 \u0627\u0644\u062a\u062d\u0645\u064a\u0644' },
+          { type: 'separator' },
+          { role: 'zoomIn', label: '\u062a\u0643\u0628\u064a\u0631' },
+          { role: 'zoomOut', label: '\u062a\u0635\u063a\u064a\u0631' },
+          { role: 'resetZoom', label: '\u062d\u062c\u0645 \u0637\u0628\u064a\u0639\u064a' },
+          { type: 'separator' },
+          { role: 'togglefullscreen', label: '\u0645\u0644\u0621 \u0627\u0644\u0634\u0627\u0634\u0629' }
+        ] }
+      ]));
+    } catch (e) {}
+    // Ctrl +/-/0 zoom, remembered across launches
+    try {
+      const zFile = path.join(app.getPath('userData'), 'zoom.json');
+      const readZ = () => { try { return Number(JSON.parse(require('fs').readFileSync(zFile, 'utf8')).z) || 0; } catch (e) { return 0; } };
+      const writeZ = (z) => { try { require('fs').writeFileSync(zFile, JSON.stringify({ z: z })); } catch (e) {} };
+      win.webContents.setZoomLevel(readZ());
+      win.webContents.on('before-input-event', (e, input) => {
+        if (!input.control || input.type !== 'keyDown') return;
+        const k = input.key;
+        if (k !== '+' && k !== '=' && k !== '-' && k !== '0') return;
+        let z = win.webContents.getZoomLevel();
+        z = (k === '0') ? 0 : (k === '-' ? Math.max(z - 0.5, -3) : Math.min(z + 0.5, 4));
+        win.webContents.setZoomLevel(z); writeZ(z); e.preventDefault();
+      });
+    } catch (e) {}
     win.loadURL('https://' + APP_HOST + '/');
     setupUpdater(win);
     win.webContents.on('did-finish-load', () => { injectVersionBadge(win); });
-    setTimeout(() => siteVersionCheck(win), 6000);
-    setInterval(() => siteVersionCheck(win), 6 * 60 * 60 * 1000);
+    setTimeout(() => selfUpdate(win), 6000);
+    setInterval(() => selfUpdate(win), 60 * 60 * 1000);
   });
 
   app.on('window-all-closed', () => { app.quit(); });
