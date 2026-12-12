@@ -8,6 +8,17 @@ const { pathToFileURL } = require('url');
 const ASSETS_DIR = path.join(__dirname, 'assets');
 const APP_HOST = 'mye-med.pages.dev';
 
+// W13: the only way an external URL is ever handed to the OS. http(s) only; anything
+// else (file:, javascript:, ms-msdt:, custom schemes) is dropped silently, never logged.
+function __safeOpen(raw) {
+  try {
+    const u = new URL(String(raw));
+    if (u.protocol === 'https:' || u.protocol === 'http:') { shell.openExternal(u.href); return true; }
+  } catch (e) {}
+  return false;
+}
+
+
 function iconFile() { return path.join(app.getPath('userData'), 'app-icon.json'); }
 function savedIcon() { try { const j = JSON.parse(require('fs').readFileSync(iconFile(), 'utf8')); return /^[0-5]$/.test(String(j.id)) ? String(j.id) : '0'; } catch (e) { return '0'; } }
 function iconImage(id) {
@@ -176,7 +187,7 @@ else {
           { label: '\u2190', click: () => { try { if (nav.canGoBack()) nav.goBack(); } catch (e) {} } },
           { label: '\u2192', click: () => { try { if (nav.canGoForward()) nav.goForward(); } catch (e) {} } },
           { label: '\u21BB', click: () => { try { nav.reload(); } catch (e) {} } },
-          { label: 'Browser', click: () => { try { shell.openExternal(nav.getURL()); } catch (e) {} } },
+          { label: 'Browser', click: () => { try { __safeOpen(nav.getURL()); } catch (e) {} } },
           { label: '\u2715', click: () => { try { w.close(); } catch (e) {} } }
         ]));
         nav.setWindowOpenHandler(({ url: n }) => { try { if (/^https?:/.test(n)) nav.loadURL(n); } catch (e) {} return { action: 'deny' }; });
@@ -224,19 +235,16 @@ else {
     win.webContents.setWindowOpenHandler(({ url }) => {
       try {
         const u = new URL(url);
-        if (u.hostname !== APP_HOST && (u.protocol === 'https:' || u.protocol === 'http:')) {
-          shell.openExternal(url);
-          return { action: 'deny' };
-        }
+        if (u.hostname !== APP_HOST) { __safeOpen(url); return { action: 'deny' }; }
       } catch (e) {}
       return { action: 'allow' };
     });
     win.webContents.on('will-navigate', (e, url) => {
       try {
         if (url.startsWith('mye-restart:')) { e.preventDefault(); app.emit('mm-restart'); return; }
-        if (url.startsWith('mye-open:')) { e.preventDefault(); try { shell.openExternal(decodeURIComponent(url.slice(9))); } catch (er) {} return; }
+        if (url.startsWith('mye-open:')) { e.preventDefault(); __safeOpen(decodeURIComponent(url.slice(9))); return; }
         const u = new URL(url);
-        if (u.hostname !== APP_HOST) { e.preventDefault(); shell.openExternal(url); }
+        if (u.hostname !== APP_HOST) { e.preventDefault(); __safeOpen(url); }
       } catch (e2) {}
     });
 
