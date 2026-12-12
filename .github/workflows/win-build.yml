@@ -119,6 +119,24 @@ jobs:
             Tee-Object -FilePath ../logs/exe.log
           if ($LASTEXITCODE -ne 0) { throw "electron-builder failed with exit code $LASTEXITCODE" }
 
+      - name: Publish the exe to a release
+        if: always()
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $v = '${{ steps.ver.outputs.version }}'
+          $exe = "build/exe/mye-med-windows-setup-$v.exe"
+          if (-not (Test-Path $exe)) { Write-Host 'no exe was built, nothing to publish'; exit 0 }
+          $tag = "win-$v"
+          gh release view $tag *> $null
+          if ($LASTEXITCODE -ne 0) {
+            gh release create $tag --title "Windows $v" --notes "MYE_N Windows $v, built by win-build run ${{ github.run_id }}"
+          }
+          if (Test-Path "$exe.blockmap") { gh release upload $tag $exe "$exe.blockmap" --clobber } else { gh release upload $tag $exe --clobber }
+          if ($LASTEXITCODE -ne 0) { throw "could not upload the exe to release $tag" }
+          Write-Host "published $exe to release $tag"
+
       - name: Verify packages
         shell: pwsh
         run: |
