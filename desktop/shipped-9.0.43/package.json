@@ -23,6 +23,12 @@
       "oneClick": false,
       "perMachine": false,
       "artifactName": "mye-med-windows-setup-${version}.${ext}"
-    }
+    },
+    "publish": [
+      {
+        "provider": "generic",
+        "url": "https://mye-med.pages.dev/exe"
+      }
+    ]
   }
 }
