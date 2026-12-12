@@ -114,15 +114,28 @@ jobs:
         working-directory: build/app
         shell: pwsh
         run: |
-          npx --yes electron-builder@25 --win nsis --x64 --publish never `
-            -c.appId=com.myen.med `
-            -c.productName=MYE_N `
-            -c.electronVersion=${{ env.ELECTRON_VERSION }} `
-            -c.directories.output=../../build/exe `
-            -c.win.icon=../../desktop/ci/app.ico `
-            -c.nsis.oneClick=false `
-            -c.nsis.perMachine=false `
-            -c.nsis.artifactName='mye-med-windows-setup-${version}.${ext}'
+          New-Item -ItemType Directory -Force -Path ../logs | Out-Null
+          & npx --yes electron-builder@25 --win nsis --x64 --publish never 2>&1 |
+            Tee-Object -FilePath ../logs/exe.log
+          if ($LASTEXITCODE -ne 0) { throw "electron-builder failed with exit code $LASTEXITCODE" }
+
+      - name: Publish the exe to a release
+        if: always()
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $v = '${{ steps.ver.outputs.version }}'
+          $exe = "build/exe/mye-med-windows-setup-$v.exe"
+          if (-not (Test-Path $exe)) { Write-Host 'no exe was built, nothing to publish'; exit 0 }
+          $tag = "win-$v"
+          gh release view $tag *> $null
+          if ($LASTEXITCODE -ne 0) {
+            gh release create $tag --title "Windows $v" --notes "MYE_N Windows $v, built by win-build run ${{ github.run_id }}"
+          }
+          if (Test-Path "$exe.blockmap") { gh release upload $tag $exe "$exe.blockmap" --clobber } else { gh release upload $tag $exe --clobber }
+          if ($LASTEXITCODE -ne 0) { throw "could not upload the exe to release $tag" }
+          Write-Host "published $exe to release $tag"
 
       - name: Verify packages
         shell: pwsh
@@ -134,6 +147,22 @@ jobs:
           python android-app/tools/check_win.py --file "build/exe/mye-med-windows-setup-${{ steps.ver.outputs.version }}.exe" --kind exe 2>&1 |
             Tee-Object -FilePath build/logs/check_win_exe.log
           if ($LASTEXITCODE -ne 0) { throw 'check_win.py failed on the exe' }
+
+      - name: Capture failure logs
+        if: failure()
+        shell: pwsh
+        run: |
+          $out = ''
+          foreach ($f in @('build/logs/exe.log','build/logs/check_win_exe.log','build/logs/check_win_msix.log')) {
+            if (Test-Path $f) { $out += "===== $f =====`n" + ((Get-Content $f -Tail 300) -join "`n") + "`n" }
+          }
+          if (-not $out) { $out = 'no log file was produced before the failure' }
+          $out | Set-Content 'desktop/ci/exe-build.log' -Encoding utf8
+          git config user.name 'win-build'
+          git config user.email 'win-build@mye-med.invalid'
+          git add desktop/ci/exe-build.log
+          git commit -m "ci: exe build log [skip ci]"
+          if ($LASTEXITCODE -eq 0) { git push } else { Write-Host 'log unchanged' }
 
       - name: Record run result
         if: always()
