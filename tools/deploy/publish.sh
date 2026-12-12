@@ -42,6 +42,15 @@ if [ -n "$LEGACY_INDEX" ]; then
   echo "INDEX DEBT: these indexes still carry numbers nobody can verify (not enforced):$LEGACY_INDEX"
 fi
 
+# Catalogue guard: every row in lessons.json must match the file it names.
+# A row whose file is missing shows the student a lesson that 404s; a row with the
+# wrong page count describes a version that is not the one being served.
+if [ -f "$MIRROR/lessons.json" ]; then
+  if ! python3 "$(dirname "$0")/../index/check_lessons.py" --root "$MIRROR" --index lessons.json; then
+    echo "PUBLISH REFUSED: lessons.json does not match the files it names"; exit 16
+  fi
+fi
+
 [ "$MODE" = "check" ] && exit 0
 export CLOUDFLARE_API_TOKEN=$(cat /home/sandbox/.vault/cloudflare-api-token-677521/password)
 export CLOUDFLARE_ACCOUNT_ID=bb4e7184eb527fd010fdcb596f4d23ff
