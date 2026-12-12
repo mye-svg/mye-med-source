@@ -115,15 +115,7 @@ jobs:
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force -Path ../logs | Out-Null
-          & npx --yes electron-builder@25 --win nsis --x64 --publish never `
-            -c.appId=com.myen.med `
-            -c.productName=MYE_N `
-            -c.electronVersion=${{ env.ELECTRON_VERSION }} `
-            -c.directories.output=../../build/exe `
-            -c.win.icon=../../desktop/ci/app.ico `
-            -c.nsis.oneClick=false `
-            -c.nsis.perMachine=false `
-            -c.nsis.artifactName='mye-med-windows-setup-${version}.${ext}' 2>&1 |
+          & npx --yes electron-builder@25 --win nsis --x64 --publish never 2>&1 |
             Tee-Object -FilePath ../logs/exe.log
           if ($LASTEXITCODE -ne 0) { throw "electron-builder failed with exit code $LASTEXITCODE" }
 
