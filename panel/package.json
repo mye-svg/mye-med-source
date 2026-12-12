@@ -1,0 +1,10 @@
+{
+  "name": "mye-ctl-panel",
+  "private": true,
+  "scripts": {
+    "gate": "node tools/assert-headers.mjs functions/_middleware.js",
+    "check:live": "node tools/check-live.mjs https://mye-ctl-02372ecdc6cf.pages.dev",
+    "predeploy": "npm run gate",
+    "deploy": "npm run gate && wrangler pages deploy . --project-name=mye-ctl-02372ecdc6cf --branch main --commit-dirty=true"
+  }
+}
