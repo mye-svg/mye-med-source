@@ -16,34 +16,34 @@ npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and con
   • completed installing native dependencies
   • packaging       platform=win32 arch=x64 electron=45.5.0 appOutDir=D:\a\mye-med-source\mye-med-source\build\exe\win-unpacked
   • downloading     url=https://github.com/electron/electron/releases/download/v45.5.0/electron-v45.5.0-win32-x64.zip size=158 MB parts=4
-  • downloaded      url=https://github.com/electron/electron/releases/download/v45.5.0/electron-v45.5.0-win32-x64.zip duration=822ms
+  • downloaded      url=https://github.com/electron/electron/releases/download/v45.5.0/electron-v45.5.0-win32-x64.zip duration=770ms
   • updating asar integrity executable resource  executablePath=D:\a\mye-med-source\mye-med-source\build\exe\win-unpacked\MYE_N.exe
   • downloading     url=https://github.com/electron-userland/electron-builder-binaries/releases/download/winCodeSign-2.6.0/winCodeSign-2.6.0.7z size=5.6 MB parts=1
-  • downloaded      url=https://github.com/electron-userland/electron-builder-binaries/releases/download/winCodeSign-2.6.0/winCodeSign-2.6.0.7z duration=442ms
+  • downloaded      url=https://github.com/electron-userland/electron-builder-binaries/releases/download/winCodeSign-2.6.0/winCodeSign-2.6.0.7z duration=323ms
   • signing with signtool.exe  path=D:\a\mye-med-source\mye-med-source\build\exe\win-unpacked\MYE_N.exe
   • no signing info identified, signing is skipped  signHook=false cscInfo=null
   • building        target=nsis file=D:\a\mye-med-source\mye-med-source\build\exe\mye-med-windows-setup-9.0.86.exe archs=x64 oneClick=false perMachine=false
   • downloading     url=https://github.com/electron-userland/electron-builder-binaries/releases/download/nsis-3.0.4.1/nsis-3.0.4.1.7z size=1.3 MB parts=1
-  • downloaded      url=https://github.com/electron-userland/electron-builder-binaries/releases/download/nsis-3.0.4.1/nsis-3.0.4.1.7z duration=334ms
+  • downloaded      url=https://github.com/electron-userland/electron-builder-binaries/releases/download/nsis-3.0.4.1/nsis-3.0.4.1.7z duration=244ms
   • signing with signtool.exe  path=D:\a\mye-med-source\mye-med-source\build\exe\win-unpacked\resources\elevate.exe
   • no signing info identified, signing is skipped  signHook=false cscInfo=null
   • downloading     url=https://github.com/electron-userland/electron-builder-binaries/releases/download/nsis-resources-3.4.1/nsis-resources-3.4.1.7z size=731 kB parts=1
-  • downloaded      url=https://github.com/electron-userland/electron-builder-binaries/releases/download/nsis-resources-3.4.1/nsis-resources-3.4.1.7z duration=346ms
+  • downloaded      url=https://github.com/electron-userland/electron-builder-binaries/releases/download/nsis-resources-3.4.1/nsis-resources-3.4.1.7z duration=275ms
   • signing with signtool.exe  path=D:\a\mye-med-source\mye-med-source\build\exe\__uninstaller-nsis-mye-med.exe
   • no signing info identified, signing is skipped  signHook=false cscInfo=null
   • signing with signtool.exe  path=D:\a\mye-med-source\mye-med-source\build\exe\mye-med-windows-setup-9.0.86.exe
   • no signing info identified, signing is skipped  signHook=false cscInfo=null
   • building block map  blockMapFile=D:\a\mye-med-source\mye-med-source\build\exe\mye-med-windows-setup-9.0.86.exe.blockmap
 ===== build/logs/check_win_msix.log =====
-package: C:\Users\RUNNER~1\AppData\Local\Temp\winpkg-_45xkcif (msix)
+package: C:\Users\RUNNER~1\AppData\Local\Temp\winpkg-iypispar (msix)
   ok    main.js present
   ok    preload.js present
   ok    package.json present
   ok    package.json version 9.0.86, main main.js
   ok    shell loads the live site (mye-med.pages.dev)
   ok    no bundled site copy referenced
-  FAIL  assets/icon-512.png referenced but missing
-  FAIL  assets/icon.ico referenced but missing
+  ok    assets/icon-512.png present
+  ok    assets/icon.ico present
   ok    assets/offline.html present
   FAIL  MSIX package still self-updates from the release feed
   ok    msix identity MYEN.MYEN version 9.0.86.0
@@ -52,5 +52,5 @@ package: C:\Users\RUNNER~1\AppData\Local\Temp\winpkg-_45xkcif (msix)
   ok    live version.json: app 9.0.86 / win 9.0.85
   ok    no newer Windows build advertised than this package
   ok    version.json exe link answers 200 (159232345 bytes)
-RESULT: FAIL (3 problem(s))
+RESULT: FAIL (1 problem(s))
 
