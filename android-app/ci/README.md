@@ -33,7 +33,7 @@ Kept here so the next person does not rediscover them:
 - **The publish tag already exists.** Release `android-v9.0.86` is present as a draft holding
   `mye-med-android-9.0.86.apk`. The publish step refuses any tag that already exists, by design,
   so a build at versionCode 105 ends red at the last step. A new build needs a new version from
-  `.github/android-version.json` (105 / 9.0.86 at the time of writing) and therefore a new tag.
+  `.github/android-version.json` (now 106 / 9.0.87) and therefore a new tag.
   That file is a committed override, so the live `version.json` does not have to move first.
 - **The base APK cannot be fetched from a release asset.** `make_assets.py` downloads the base
   APK and refuses it unless its sha256 equals the live `apkSha256`. The workflow passes a GitHub
