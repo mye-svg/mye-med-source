@@ -60,12 +60,37 @@ def pull_previous_assets():
     print('carried over %d asset files' % n)
 
 
+def sync_drama():
+    """Pull the drama player from the live site.
+
+    assets/www/drama/drama.js is carried over from the previous APK by pull_previous_assets(),
+    so without this it keeps whatever player that APK shipped - which is how the app ended up
+    with an old player after the site was fixed. The site is the only source of truth here.
+    """
+    url = SITE + '/drama/drama.js?cb=%d' % int(__import__('time').time() * 1000)
+    body = get(url)
+    if not body or 'MYEDrama' not in body or body.lstrip().lower().startswith(('<!doctype', '<html')):
+        raise SystemExit('BUILD BLOCKED: %s did not return the drama player' % url)
+    dest = os.path.join(OUT, 'drama', 'drama.js')
+    os.makedirs(os.path.dirname(dest), exist_ok=True)
+    with open(dest, 'w', encoding='utf-8', newline='') as f:
+        f.write(body)
+    with open(dest, encoding='utf-8') as f:
+        on_disk = f.read()
+    if on_disk != body:
+        raise SystemExit('BUILD BLOCKED: bundled drama.js does not match the live file')
+    print('drama.js synced from the site (%d bytes, sha256 %s)'
+          % (len(body.encode()), __import__('hashlib').sha256(on_disk.encode()).hexdigest()))
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     html = get(SITE + '/')
     app = get(SITE + '/js/app.js')
 
-    m = re.search(r'<script src="/js/app\.js\?v=[0-9a-f]+"[^>]*>', html)
+    # the tag carries a cache-buster whose value is not always hex (?v=qw40bff74, ?r=...):
+    # match any query string, and allow the path with or without a leading slash.
+    m = re.search(r'<script src="/?js/app\.js(\?[^"]*)?"[^>]*>', html)
     if not m:
         print('app.js tag not found in index.html', file=sys.stderr)
         return 1
@@ -117,6 +142,7 @@ def main():
         f.write(html)
     print('wrote %s (%d bytes)' % (path, len(html.encode())))
     pull_previous_assets()
+    sync_drama()
     return 0
 
 
