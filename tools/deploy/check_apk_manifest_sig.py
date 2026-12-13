@@ -18,6 +18,7 @@ exit 0 = the check is present, exit 1 = it is missing (do not publish).
 """
 import argparse
 import io
+import struct
 import sys
 import urllib.request
 import zipfile
@@ -27,6 +28,46 @@ import zipfile
 # ".rsa.sig" is what a corrected build must carry, and SHA256withRSA is the call that does
 # the verification. A build with neither is not verifying anything.
 MARKERS = [b".rsa.sig", b"SHA256withRSA"]
+
+
+
+# --- the APK's own signature, which is a different question from the markers above ---------------
+# A build signed with v2/v3 carries no META-INF/*.RSA: those files are the optional v1 JAR
+# signature, and modern toolchains drop it. The v2/v3 signatures live in the APK Signing Block,
+# a binary block immediately before the central directory, so the way to tell whether an APK is
+# signed is to look for that block, not for META-INF.
+SIG_BLOCK_MAGIC = b"APK Sig Block 42"
+SIG_BLOCK_IDS = {
+    0x7109871a: "v2",
+    0xf05368c0: "v3",
+    0x1b93ad61: "v3.1",
+}
+
+
+def signing_schemes(blob, zf):
+    """Return the list of signing schemes present: 'v1', 'v2', 'v3', 'v3.1'."""
+    found = []
+    for name in zf.namelist():
+        if name.startswith("META-INF/") and name.upper().endswith((".RSA", ".DSA", ".EC", ".SF")):
+            found.append("v1")
+            break
+    start = max(0, len(blob) - 65557)
+    eocd = blob.rfind(b"PK\x05\x06", start)
+    if eocd < 0:
+        return found
+    cd_off = struct.unpack_from("<I", blob, eocd + 16)[0]
+    if cd_off < 32 or blob[cd_off - 16:cd_off] != SIG_BLOCK_MAGIC:
+        return found
+    size_footer = struct.unpack_from("<Q", blob, cd_off - 24)[0]
+    block_start = cd_off - size_footer - 8
+    pos, end = block_start + 8, cd_off - 24
+    while pos + 12 <= end:
+        pair_len = struct.unpack_from("<Q", blob, pos)[0]
+        pair_id = struct.unpack_from("<I", blob, pos + 8)[0]
+        if pair_id in SIG_BLOCK_IDS:
+            found.append(SIG_BLOCK_IDS[pair_id])
+        pos += 8 + pair_len
+    return found
 
 
 def dex_blobs(zf):
@@ -75,6 +116,13 @@ def main():
 
     for s in need:
         print(("found  " if found[s] >= a.min_count else "MISSING") + "  " + s.decode() + "  x" + str(found[s]))
+
+    # the APK itself must be signed; a v2/v3 block is the normal case and has no META-INF files
+    schemes = signing_schemes(blob, zf)
+    print("apk signature: " + (", ".join(schemes) if schemes else "NONE - unsigned build"))
+    if not schemes:
+        print("APK GATE FAILED: this apk carries no signature (no v1, no v2/v3 block)")
+        return 1
     banned = [x.strip().encode() for x in a.forbid.split(",") if x.strip()]
     bad = []
     for s in banned:
