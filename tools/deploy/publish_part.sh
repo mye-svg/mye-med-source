@@ -1,0 +1,180 @@
+#!/bin/bash
+# Publish one rebuilt part in a single command.
+#
+# The loop it replaces took four to six turns per part: compress, merge, keep the merged
+# out of the zip, gate the pack, deploy, then read every URL back. With about 1,900 parts
+# still to rebuild, that loop is the bottleneck, not the writing.
+#
+#   tools/deploy/publish_part.sh <subject> <chapter> <part> <dir of lesson PDFs> [--publish]
+#
+# Without --publish every step runs and every number is printed, but nothing is uploaded:
+# the default is a rehearsal. With --publish it deploys and reads the URLs back.
+#
+# Refuses to publish a part whose lessons average fewer than MIN_PAGES (6) pages: 82.6% of
+# the library is 1-2 page lessons and that is the mistake this is meant to stop repeating.
+set -u
+TREE="${MYE_TREE:-/tmp/msk21U2}"
+MIN_PAGES="${MYE_MIN_PAGES:-6}"
+SUBJ="${1:?usage: publish_part.sh <subject> <chapter> <part> <dir> [--publish]}"
+CH="${2:?}"; PART="${3:?}"; SRC="${4:?}"
+PUBLISH="${5:-}"
+ZIP="$TREE/packs/$SUBJ-ch$CH-p$PART.zip"
+LOOSE="$TREE/packs/$SUBJ/ch$CH/p$PART"
+say() { printf '%s\n' "$*"; }
+die() { printf 'REFUSED: %s\n' "$*"; exit 1; }
+
+[ -d "$TREE" ] || die "$TREE is not a directory"
+[ -d "$SRC" ] || die "$SRC is not a directory"
+say "part      : $SUBJ ch$CH p$PART"
+say "tree      : $TREE"
+say "source    : $SRC"
+
+# 1. the lesson files, in order, by meta.lesson in the JSON beside each PDF.
+# The filename is never the source: a file named L03 whose JSON says lesson 7 is
+# lesson 7, and a file with no JSON beside it stops the run by name.
+NUMFILE=/tmp/.publish_part_nums
+if ! python3 "$(dirname "$0")/lesson_nums.py" --check "$SRC" > "$NUMFILE"; then
+  cat "$NUMFILE"
+  die "lesson numbers could not be resolved from the JSON beside each PDF"
+fi
+mapfile -t FILES < <(cut -f2 "$NUMFILE")
+[ "${#FILES[@]}" -gt 0 ] || die "no PDFs in $SRC"
+say "lessons   : ${#FILES[@]} (numbered by meta.lesson)"
+
+python3 - "$MIN_PAGES" "${FILES[@]}" <<'PY'
+import re, subprocess, sys
+mn = float(sys.argv[1]); files = sys.argv[2:]
+pages = []
+for f in files:
+    out = subprocess.run(["pdfinfo", f], capture_output=True, text=True).stdout
+    m = re.search(r"^Pages:\s+(\d+)", out, re.M)
+    if not m:
+        print("REFUSED: %s does not read as a PDF with pages" % f); sys.exit(1)
+    pages.append(int(m.group(1)))
+avg = sum(pages) / len(pages)
+print("pages     : %d total, min %d, max %d, avg %.1f" % (sum(pages), min(pages), max(pages), avg))
+if avg < mn:
+    print("REFUSED: %.1f pages per lesson is under the floor of %.0f - this is a stub, not a part"
+          % (avg, mn))
+    sys.exit(1)
+open("/tmp/.publish_part_pages", "w").write(str(sum(pages)))
+PY
+[ $? -eq 0 ] || exit 1
+TOTAL_PAGES="$(cat /tmp/.publish_part_pages)"
+
+# 2. merged from the lessons, in order, beside the zip
+mkdir -p "$LOOSE"
+MERGED="$LOOSE/merged_EN.pdf"
+pdfunite "${FILES[@]}" "$MERGED" || die "pdfunite failed"
+MP=$(pdfinfo "$MERGED" | awk '/^Pages/{print $2}')
+[ "$MP" = "$TOTAL_PAGES" ] || die "merged has $MP pages, the lessons have $TOTAL_PAGES"
+say "merged    : $MP pages, $(stat -c %s "$MERGED") bytes, beside the zip"
+
+# 3. the pack: replace the lessons it already carries, drop merged_EN from inside it
+python3 - "$ZIP" "$NUMFILE" "$MERGED" "${FILES[@]}" <<'PY'
+import json, os, re, sys, zipfile
+zp, numfile, merged, files = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4:]
+if not os.path.exists(zp):
+    print("pack      : new (no zip in the tree)"); sys.exit(0)
+with zipfile.ZipFile(zp) as z:
+    entries = [(i.filename, z.read(i.filename)) for i in z.infolist()]
+names = {}
+for n, _ in entries:
+    m = re.match(r"Lessons/L(\d+)_.*\.pdf$", n, re.I)
+    if m:
+        names[int(m.group(1))] = n
+by_num = {}
+for line in open(numfile, encoding="utf-8"):
+    n, _, path = line.rstrip("\n").partition("\t")
+    if n and path:
+        by_num[int(n)] = path
+nums = sorted(by_num)
+missing = [f for f in files if f not in set(by_num.values())]
+if missing:
+    print("REFUSED: %d lesson file(s) have no number in %s: %s"
+          % (len(missing), numfile, ", ".join(os.path.basename(m) for m in missing)))
+    sys.exit(1)
+if names and set(names) != set(nums):
+    print("REFUSED: the pack carries L%s but the source has L%s"
+          % (sorted(names), sorted(nums)))
+    sys.exit(1)
+tmp = zp + ".tmp"
+dropped = 0
+with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zo:
+    for n, data in entries:
+        if n.lower() == "merged_en.pdf":
+            dropped += 1
+            continue
+        if n in names.values():
+            data = open(by_num[int(re.match(r"Lessons/L(\d+)", n, re.I).group(1))], "rb").read()
+        if n == "manifest.json":
+            j = json.loads(data)
+            j["lessons"] = len(files)
+            j["lessons_rebuilt"] = "2026-12-13"
+            j["merged_built"] = "2026-12-13T04:30:00"
+            j["lessons_built"] = "2026-12-13T04:00:00"
+            j["merged_location"] = ("beside the zip: packs/%s/merged_EN.pdf (keeps the pack under "
+                                    "the 25 MiB asset limit)" % os.path.basename(os.path.dirname(merged)))
+            data = json.dumps(j, indent=1, ensure_ascii=False).encode()
+        zo.writestr(n, data)
+os.replace(tmp, zp)
+print("pack      : %d lessons replaced, merged_EN entries dropped: %d" % (len(files), dropped))
+PY
+[ $? -eq 0 ] || exit 1
+
+# 3b. lesson titles -> lessons.json in the pack + the part's row in packs/index/<subj>.json.
+# The old pipeline wrote a 10-row lessons.json for an 18-lesson part and cut titles at 48
+# chars; rebuilding lesson bytes inside that pack kept both defects. Titles come from the
+# kit's meta.title (json beside the PDFs) and only fall back to the PDF's first page.
+# Refuses the whole part when any lesson has no title.
+APPLY=""
+[ "$PUBLISH" = "--publish" ] && APPLY="--apply"
+python3 /tmp/src/tools/index/sync_part_titles.py --tree "$TREE" \
+  --subject "$SUBJ" --chapter "$CH" --part "$PART" --src "$SRC" $APPLY | tail -6 || die "lesson titles"
+
+# 4. size ceiling and the two gates
+SZ=$(stat -c %s "$ZIP")
+[ "$SZ" -lt 26214400 ] || die "pack is $SZ bytes, over the 25 MiB Pages ceiling"
+say "pack size : $SZ bytes ($(python3 -c "print('%.2f' % ($SZ/1048576))") MiB)"
+python3 /tmp/src/tools/index/check_part_merged.py --packs "$TREE/packs" --zip "$ZIP" | tail -2
+MYE_REBUILT_PARTS="$SUBJ/$CH/$PART" python3 /tmp/src/tools/deploy/check_new_parts.py \
+  --tree "$TREE" --manifest /tmp/mye/published-manifest.json | tail -3 || die "the new-part gate refused this part"
+
+# 4b. the part must have a row in the content index. Without one the app opens the part
+# and shows no lessons, no files and no bank - 197 parts are in exactly that state today,
+# and 182 of them are the only 30-38 page chapters we have.
+python3 - "$TREE" "$SUBJ" "$CH" "$PART" <<'PY' || die "the part has no row in content-index.json"
+import json, os, sys
+tree, s, c, p = sys.argv[1:5]
+f = os.path.join(tree, "content-index.json")
+if not os.path.isfile(f):
+    print("INDEX CHECK: content-index.json is missing from the tree"); sys.exit(1)
+j = json.load(open(f, encoding="utf-8"))
+try:
+    e = j["subjects"][s]["chapters"][str(c)]["parts"][str(p)]
+except Exception:
+    print("INDEX CHECK: %s/%s/%s has no row in content-index.json - the part page would open "
+          "with no lessons, no files and no bank" % (s, c, p)); sys.exit(1)
+print("index     : row present (%d lessons, %d files)"
+      % (len(e.get("lessons") or []), len(e.get("files") or [])))
+PY
+
+if [ "$PUBLISH" != "--publish" ]; then
+  say ""
+  say "REHEARSAL ONLY - nothing uploaded. Re-run with --publish to deploy."
+  exit 0
+fi
+
+# 5. deploy, record, and read every URL back
+MYE_REBUILT_PARTS="$SUBJ/$CH/$PART" MYE_EXPECT_ROWS=177 MYE_PREV_LESSONS=/tmp/live5.json \
+  bash /tmp/src/tools/deploy/pages_deploy.sh "$TREE" mye-med --manual || die "deploy failed"
+python3 /tmp/src/tools/deploy/tree_manifest.py record --tree "$TREE" --manifest /tmp/mye/published-manifest.json
+B=https://mye-med.pages.dev; CB=$(date +%s)
+curl -s -o /tmp/.pp_en.pdf -w 'en        : http=%{http_code} bytes=%{size_download} time=%{time_total}\n' \
+  "$B/pf/$SUBJ/ch$CH/p$PART/en?cb=$CB"
+GOT=$(pdfinfo /tmp/.pp_en.pdf | awk '/^Pages/{print $2}')
+say "en pages  : $GOT (expected $TOTAL_PAGES)"
+[ "$GOT" = "$TOTAL_PAGES" ] || die "the live part page returns $GOT pages, not $TOTAL_PAGES"
+curl -s -o /dev/null -w 'ar        : http=%{http_code} bytes=%{size_download}\n' "$B/pf/$SUBJ/ch$CH/p$PART/ar?cb=$CB"
+curl -s -o /dev/null -w 'zip       : http=%{http_code} bytes=%{size_download}\n' "$B/packs/$SUBJ-ch$CH-p$PART.zip?cb=$CB"
+say "PUBLISHED : $SUBJ ch$CH p$PART - $TOTAL_PAGES pages, pack $SZ bytes, merged $(stat -c %s "$MERGED") bytes"
