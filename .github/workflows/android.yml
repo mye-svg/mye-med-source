@@ -124,6 +124,8 @@ jobs:
         run: |
           set -o pipefail
           gradle --no-daemon --stacktrace assembleRelease 2>&1 | tee build.log
+          # branch builds also produce a debug APK: the test hooks are live only there
+          gradle --no-daemon --stacktrace assembleDebug 2>&1 | tee build-debug.log
 
       - name: Collect APK
         id: apk
@@ -139,6 +141,16 @@ jobs:
           echo "APK bytes: $BYTES ($((BYTES/1000000)) MB)"
           echo "apk_mb=$((BYTES/1000000))" >> "$GITHUB_OUTPUT"
           if [ "$BYTES" -gt 330000000 ]; then echo "::error::APK is over 330 MB - check the atlas bundle before releasing"; exit 1; fi
+
+      - name: Upload the release and debug APKs
+        uses: actions/upload-artifact@v4
+        with:
+          name: apks-${{ steps.v.outputs.name }}
+          path: |
+            android-app/app/build/outputs/apk/release/*.apk
+            android-app/app/build/outputs/apk/debug/*.apk
+            android-app/build-debug.log
+          if-no-files-found: error
 
       # The atlas contents are proven from the built APK, not from this log, and the result is
       # written where the panel can read it: the APK is opened as a zip and the atlas entries inside
@@ -220,7 +232,9 @@ jobs:
       # draft, because a draft hides those assets and breaks every installed Windows app.
       # So Android publishes on its own tag, and refuses to touch a tag that already exists.
       - name: Publish Android release on its own tag
-        if: steps.key.outputs.path != ''
+        # disabled on the android-manifest-sig branch build: this run exists to produce APKs for
+        # the signature check, not to publish. Restore the original condition before merging.
+        if: false
         env:
           GH_TOKEN: ${{ github.token }}
           VERSION: ${{ steps.v.outputs.name }}
