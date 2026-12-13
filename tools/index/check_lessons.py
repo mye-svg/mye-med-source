@@ -25,7 +25,13 @@ def main(root, index):
     with open(os.path.join(root, index), encoding="utf-8") as f:
         data = json.load(f)
     rows = data["lessons"] if isinstance(data, dict) else data
-    bad = []
+    # The file states its own row count. When that number drifts, the file lies about itself
+    # and everyone who reads the header instead of counting gets a wrong answer.
+    declared = data.get("count") if isinstance(data, dict) else None
+    if declared is not None and int(declared) != len(rows):
+        bad = ["count says %s, the file has %d rows" % (declared, len(rows))]
+    else:
+        bad = []
     for r in rows:
         rel = (r.get("file") or "").lstrip("/")
         path = os.path.join(root, rel)
