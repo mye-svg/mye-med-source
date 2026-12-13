@@ -26,7 +26,7 @@ final class GateView {
     private static final String RESUMING = "\u0628\u0643\u0645\u0651\u0644 \u0627\u0644\u062a\u0646\u0632\u064a\u0644 \u0627\u0644\u0644\u064a \u0628\u062f\u0623\u2026";
     private static final String UNPACK = "\u0628\u0646\u0631\u0643\u0651\u0628 \u0627\u0644\u0645\u062d\u062a\u0648\u0649\u2026";
     private static final String RETRY = "\u062d\u0627\u0648\u0644 \u062a\u0627\u0646\u064a";
-    private static final int BAR_COLOR = 0xFF3D8BFD;
+    private static final int BAR_COLOR = 0xFFC8FC3C;   // the app accent, not a new colour
     private static final String FAILED = "\u0627\u0644\u062a\u0646\u0632\u064a\u0644 \u0645\u0643\u0645\u0644\u0634: ";
 
     final LinearLayout root;
@@ -62,9 +62,11 @@ final class GateView {
         root.addView(sub, slp);
 
         bar = new ProgressBar(c, null, android.R.attr.progressBarStyleHorizontal);
-        // the app theme is @android:style/Theme.NoTitleBar, which carries no accent of its own: the
-        // platform accent (and so the bar colour) changes with Android version and OEM. Pinned here
-        // so the first screen every student sees looks the same on every phone.
+        // The app theme is @android:style/Theme.NoTitleBar, which carries no accent of its own, so
+        // the platform accent (and the bar colour) would change with Android version and OEM. The
+        // colour is pinned to the app's own lime: #c8fc3c, the accent the page already uses
+        // (assets/www/atlas/index.html and atlas3d/index.html set it on their chips), and the
+        // dominant accent colour measured off the rendered home screen.
         bar.setProgressTintList(android.content.res.ColorStateList.valueOf(BAR_COLOR));
         bar.setMax(100);
         bar.setProgress(0);
