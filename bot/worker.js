@@ -1,3 +1,4 @@
+import { trialHandle } from "./trial.js";
 var __ORI = "https://mye-med.pages.dev";
 
 const fcmSendTopic = (() => {
@@ -1873,7 +1874,7 @@ ${WIN_NOTE}
       case "notify": {
         if (await env.KV.get("admin") !== String(uid)) return { text: HELP };
         if (!arg) return { text: "\u0627\u0643\u062A\u0628: /notify \u0646\u0635 \u0627\u0644\u0625\u0634\u0639\u0627\u0631" };
-        await env.KV.put("bc", JSON.stringify({ id: Date.now(), text: arg }));
+        await env.KV.put("bc", JSON.stringify({ id: Date.now(), text: arg, pub: true }));
         return { text: "\u2705 \u0627\u0644\u0625\u0634\u0639\u0627\u0631 \u0641\u064A \u0627\u0644\u0637\u0627\u0628\u0648\u0631\u060C \u0647\u064A\u062A\u0628\u0639\u062A \u0644\u0644\u0645\u0634\u062A\u0631\u0643\u064A\u0646 \u062E\u0644\u0627\u0644 \u062F\u0642\u0627\u064A\u0642." };
       }
       case "astats": {
@@ -2278,7 +2279,7 @@ async function cron(env) {
       const text = q.botText || q.ar || q.en;
       if (!text) continue;
       await env.KV.put("sched:sent:" + q.id + ":" + q.from, "1", { expirationTtl: 7 * 864e2 });
-      await env.KV.put("bc", JSON.stringify({ id: Date.now(), text: String(text).slice(0, 900) }));
+      await env.KV.put("bc", JSON.stringify({ id: Date.now(), text: String(text).slice(0, 900), pub: true }));
     }
   } catch (e) {}
   const now = cairoNow();
@@ -2326,6 +2327,18 @@ async function cron(env) {
 }
 __name(cron, "cron");
 var PANEL_DEFAULTS = { links: {}, banner: { show: false, ar: "", en: "", id: 0 }, toggles: {}, bot: { welcome: "", dailyHour: 7, dailyOn: true }, maint: { on: false, ar: "", en: "" }, minv: { ver: "", hard: false, ar: "", en: "" } };
+async function liveLinks(base) {
+  try {
+    const r = await fetch(base + "/version.json?cb=" + Math.floor(Date.now() / 300000), { cf: { cacheTtl: 300, cacheEverything: true } });
+    if (!r.ok) return null;
+    const v = await r.json();
+    if (!v || !v.apk) return null;
+    return { apk: String(v.apk), exe: v.exe ? String(v.exe) : "" };
+  } catch (e) {
+    return null;
+  }
+}
+__name(liveLinks, "liveLinks");
 async function panelCfg(env) {
   let c = null;
   try {
@@ -2935,8 +2948,32 @@ async function panelHandle(req, env, url) {
       return J({ ok: false }, 400);
     }
     if (!await pwCheck(env, b.pass)) return J({ ok: false }, 403);
+    const _adm = await env.KV.get("admin");
+    if (_adm) {
+      const _code = String(Math.floor(100000 + Math.random() * 900000));
+      const _tk = Array.from(crypto.getRandomValues(new Uint8Array(16))).map((x) => x.toString(16).padStart(2, "0")).join("");
+      await env.KV.put("t2:" + _tk, JSON.stringify({ c: _code, exp: Date.now() + 3e5, n: 0 }), { expirationTtl: 600 });
+      let _sent = false;
+      try { const _sr = await tg(env, "sendMessage", { chat_id: _adm, text: "\u{1F510} \u0643\u0648\u062F \u062F\u062E\u0648\u0644 \u0627\u0644\u0644\u0648\u062D\u0629: " + _code + "\n\u0635\u0627\u0644\u062D 5 \u062F\u0642\u0627\u064A\u0642. \u0644\u0648 \u0645\u0634 \u0623\u0646\u062A\u060C \u063A\u064A\u0651\u0631 \u0627\u0644\u0628\u0627\u0633\u0648\u0631\u062F \u0641\u0648\u0631\u064B\u0627." }); _sent = !(_sr && _sr.ok === false); } catch (e) { _sent = false; }
+      if (!_sent) { await env.KV.delete("t2:" + _tk); return J({ ok: false, error: "2fa_send" }, 502); }
+      return J({ ok: true, need2fa: true, ticket: _tk });
+    }
     const tok2 = await panelTok(env);
     return new Response(JSON.stringify({ ok: true }), { headers: { "content-type": "application/json", "set-cookie": "ptok=" + tok2 + "; Path=/admin; HttpOnly; Secure; SameSite=Strict; Max-Age=604800" } });
+  }
+  if (url.pathname === "/admin/api/2fa" && req.method === "POST") {
+    let b2;
+    try { b2 = await req.json(); } catch (e) { return J({ ok: false }, 400); }
+    const ip3 = req.headers.get("cf-connecting-ip") || "?";
+    if (!await panelRateOk(env, ip3)) return J({ ok: false }, 429);
+    const _k = "t2:" + String(b2.ticket || "");
+    const _r = await env.KV.get(_k, "json");
+    if (!_r || _r.exp < Date.now()) return J({ ok: false, error: "expired" }, 400);
+    if (_r.n >= 5) { await env.KV.delete(_k); return J({ ok: false, error: "too_many" }, 429); }
+    if (String(b2.code || "").trim() !== _r.c) { _r.n++; await env.KV.put(_k, JSON.stringify(_r), { expirationTtl: 600 }); return J({ ok: false, error: "code" }, 403); }
+    await env.KV.delete(_k);
+    const tok3 = await panelTok(env);
+    return new Response(JSON.stringify({ ok: true }), { headers: { "content-type": "application/json", "set-cookie": "ptok=" + tok3 + "; Path=/admin; HttpOnly; Secure; SameSite=Strict; Max-Age=604800" } });
   }
   const tok = await panelTok(env);
   if (!panelCookieOk(req, tok)) return J({ ok: false }, 401);
@@ -3155,7 +3192,7 @@ async function panelHandle(req, env, url) {
     }
     const text = String(b.text || "").trim().slice(0, 900);
     if (!text) return J({ ok: false, error: "empty" });
-    await env.KV.put("bc", JSON.stringify({ id: Date.now(), text }));
+    await env.KV.put("bc", JSON.stringify({ id: Date.now(), text, pub: true }));
     const pr = { sent: 0, failed: 0, gone: 0, total: 0 };
     try {
       const l = await env.KV.list({ prefix: "ps:", limit: 1e3 });
@@ -3481,6 +3518,13 @@ function __rl429() { return new Response(JSON.stringify({ error: "rate_limited",
 var worker_default = {
   async fetch(req, env, ctx) {
     const _url = new URL(req.url);
+    /* CSRF guard: every state-changing panel call must come from the panel or the site.
+       Browsers always send Origin on cross-site POSTs; Telegram and server calls send none. */
+    if (req.method !== "GET" && req.method !== "HEAD" && req.method !== "OPTIONS" && _url.pathname.startsWith("/admin/")) {
+      const _o = req.headers.get("origin") || "";
+      const _okO = _o === "" || _o === "https://mye-ctl-02372ecdc6cf.pages.dev" || _o === "https://mye-med.pages.dev" || _o === "https://mye-med-assets.pages.dev";
+      if (!_okO) return new Response(JSON.stringify({ ok: false, error: "csrf_origin" }), { status: 403, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
+    }
     { const _ip = String(req.headers.get("cf-connecting-ip") || "x"), _p = _url.pathname, _m = req.method;
       if (_m !== "OPTIONS") {
         const _sens = ["/pay/redeem", "/pay/request", "/rate", "/admin/api/login", "/push/sub", "/lb/submit", "/signup"].includes(_p) && _m === "POST";
@@ -3490,13 +3534,19 @@ var worker_default = {
       } }
     { const _o = req.headers.get("Origin") || ""; __ORI = ["https://mye-med.pages.dev", "https://mye-ctl-02372ecdc6cf.pages.dev", "https://localhost", "http://localhost", "capacitor://localhost", "https://appassets.androidplatform.net", "null"].includes(_o) ? _o : "https://mye-med.pages.dev"; }
     await ovLoad(env);
+    if (_url.pathname.startsWith("/trial/")) {
+      const _tr = await trialHandle(req, env, _url, { kv: PK(env), email: await payEmail(req, env), user: {} });
+      if (_tr) return _tr;
+    }
     if (_url.pathname.startsWith("/pay/")) return await payHandle(req, env, _url);
     if (_url.pathname === "/vup") return await vupHandle(req, env);
     if (_url.pathname === "/vst") return await vstHandle(req, env);
     if (_url.pathname === "/config.json" && req.method === "GET" && globalThis.__cfgc && Date.now() - globalThis.__cfgc.t < 60000) return new Response(globalThis.__cfgc.b, { headers: globalThis.__cfgc.h });
     if (_url.pathname === "/config.json" && req.method === "GET") {
       const _c = await panelCfg(env);
-      const _b = JSON.stringify({ links: _c.links, banner: _c.banner, toggles: _c.toggles, ext: _c.ext || {}, ovr: _c.ovr || {}, maint: _c.maint, minv: _c.minv, pushPub: env.VAPID_PUB || "", bc: await (async () => { try { const r = await env.KV.get("bc", "json"); return r && r.id ? { id: r.id, text: String(r.text || "").slice(0, 300) } : null; } catch (e) { return null; } })(), v: 2 }); const _h = { "content-type": "application/json; charset=utf-8", "access-control-allow-origin": __ORI, "cache-control": "public, max-age=30" }; globalThis.__cfgc = { t: Date.now(), b: _b, h: _h }; return new Response(_b, { headers: _h });
+      const _ll = await liveLinks("https://mye-med.pages.dev");
+      const _links = _ll ? Object.assign({}, _c.links, { apk: _ll.apk }, _ll.exe ? { exe: _ll.exe } : {}) : _c.links;
+      const _b = JSON.stringify({ links: _links, banner: _c.banner, toggles: _c.toggles, ext: _c.ext || {}, ovr: _c.ovr || {}, maint: _c.maint, minv: _c.minv, pushPub: env.VAPID_PUB || "", bc: await (async () => { try { const r = await env.KV.get("bc", "json"); return r && r.id && r.pub === true ? { id: r.id, text: String(r.text || "").slice(0, 300) } : null; } catch (e) { return null; } })(), v: 2 }); const _h = { "content-type": "application/json; charset=utf-8", "access-control-allow-origin": __ORI, "cache-control": "public, max-age=30" }; globalThis.__cfgc = { t: Date.now(), b: _b, h: _h }; return new Response(_b, { headers: _h });
     }
     if (_url.pathname === "/rate" && req.method === "OPTIONS") return new Response("", { headers: { "access-control-allow-origin": __ORI, "access-control-allow-methods": "POST", "access-control-allow-headers": "content-type" } });
     if (_url.pathname === "/rate" && req.method === "POST") {

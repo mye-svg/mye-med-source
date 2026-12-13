@@ -1,0 +1,28 @@
+# medmaster-bot — the pay bot, the panel's API, push and the Telegram bot.
+#
+# Every binding the live Worker carries is declared here EXCEPT the secrets, which are
+# listed by name in SECRETS.md and live only in the dashboard. That is deliberate:
+# `wrangler deploy` keeps secrets that are not in this file (proven on a throwaway worker
+# 2026-12-13: a secret survived a deploy whose config declared only KV), and putting a
+# value here would put a credential in the repo.
+#
+# Deploy: npx wrangler deploy   (from this directory)
+# Rollback: wrangler rollback --name medmaster-bot <version-id>, or the versions API.
+name = "medmaster-bot"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "86cadc82bde646d089bcf54799da57d3"
+
+[[durable_objects.bindings]]
+name = "RL"
+class_name = "RL"
+
+[ai]
+binding = "AI"
+
+[[services]]
+binding = "AUTH"
+service = "mye-med-auth"
