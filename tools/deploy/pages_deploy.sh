@@ -91,5 +91,14 @@ if [ -n "$PUBLIVE" ]; then
   GOTLIVE=$(printf '%s' "$PUBLIVE" | spki_pin)
   [ "$GOTLIVE" = "$EXPECT_ED_PIN" ] || { echo "SMOKE FAIL: the served version.json.pub is not the key the app pins (${GOTLIVE:0:16}…)"; fail=1; }
 fi
+# Catalogue read-back: what the site serves must match what was intended, not what we think
+# we uploaded. Set MYE_EXPECT_ROWS and/or MYE_PREV_LESSONS (a snapshot taken before the deploy).
+if [ -n "${MYE_EXPECT_ROWS:-}" ] || [ -n "${MYE_PREV_LESSONS:-}" ]; then
+  curl -s "$BASE/lessons.json?cb=$RANDOM" -o /tmp/postcheck-live-lessons.json
+  if ! python3 "$(dirname "$0")/postcheck_lessons.py" --live /tmp/postcheck-live-lessons.json \
+        ${MYE_EXPECT_ROWS:+--expect-rows "$MYE_EXPECT_ROWS"} ${MYE_PREV_LESSONS:+--prev "$MYE_PREV_LESSONS"}; then
+    fail=1
+  fi
+fi
 [ "$fail" = "0" ] || { echo "DEPLOY SMOKE FAILED: the site is deployed but a route the app needs is not answering"; exit 22; }
 echo "DEPLOY OK: files + functions uploaded, routes verified"
