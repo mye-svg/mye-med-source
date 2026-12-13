@@ -68,7 +68,8 @@
       return '<div style="display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.12);padding:10px 0">'
         + '<b>' + esc(x.ar || k) + '</b><span>' + esc(x.price) + ' جنيه / ' + esc(x.days) + ' يوم</span></div>';
     }).join('');
-    return rows || '<div>تعذّر تحميل الأسعار دلوقتي.</div>';
+    if (!rows) return '<div style="padding:12px 0;color:#fbbf24">' + esc((cfg && cfg.note) || 'غير متاح دلوقتي.') + '</div>';
+    return rows;
   }
 
   function priceScreen(cfg, note) {
@@ -76,7 +77,7 @@
       + '<p style="opacity:.85;margin:0 0 14px">المكتبة مجانية بالكامل. بنك الأسئلة بشرح كل سؤال بيتفتح باشتراك، وأول ٣ أيام علينا.</p>'
       + (note ? '<p style="color:#fbbf24;margin:0 0 12px">' + esc(note) + '</p>' : '')
       + plansHTML(cfg)
-      + '<p style="opacity:.7;font-size:13px;margin-top:14px">الدفع: ' + esc((cfg && cfg.note) || '') + '</p>'
+      + (cfg && cfg.unavailable ? '' : '<p style="opacity:.7;font-size:13px;margin-top:14px">الدفع: ' + esc((cfg && cfg.note) || '') + '</p>')
       + '<button id="trialBack" style="margin-top:14px;padding:10px 16px;border-radius:10px;border:0;background:#0d9488;color:#fff">رجوع</button>')
       .querySelector('#trialBack').onclick = close;
   }
@@ -105,7 +106,7 @@
         body: JSON.stringify({ device: device() })
       }).then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }); })
         .then(function (x) {
-          if (x.s === 200 && x.j.active) { if (x.j.already) trialScreen(null, x.j.until); return 'open'; }
+          if (x.s === 200 && x.j.active) { trialScreen(null, x.j.until); return 'open'; }
           return config().then(function (cfg) {
             var note = x.j && x.j.error === 'device_used' ? 'التجربة اتاخدت قبل كده على الجهاز ده.'
               : x.j && x.j.error === 'trial_used' ? 'تجربتك خلصت.' : '';
