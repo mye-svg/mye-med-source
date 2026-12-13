@@ -26,6 +26,12 @@ def check(base, expect=EXPECT):
     bad = []
     if d.get('unavailable'):
         bad.append('config answers unavailable: %r' % (d.get('note') or ''))
+    if not (d.get('note') or '').strip():
+        bad.append('note: empty - the payment instructions would be blank')
+    # wallet and instapay are only returned to a signed-in caller (payHandle sets them only when
+    # payEmail succeeds), so an anonymous check can only prove they are hidden, not that they exist.
+    if d.get('wallet'):
+        bad.append('wallet: returned to an anonymous caller - it must require a session')
     plans = d.get('plans') or {}
     for k, (price, days) in expect.items():
         p = plans.get(k)
