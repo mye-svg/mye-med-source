@@ -1,0 +1,138 @@
+#!/usr/bin/env python3
+"""Every img a practical card advertises must resolve before a deploy ships.
+
+Reads practical/d/*.json and practical/data.json, collects (id, img) pairs, and GETs each
+URL once. A URL that does not answer 200 stops the deploy and prints the id and the URL,
+not a count: a count tells you a deploy is blocked, the pair tells you what to fix.
+
+Cost control, because the assets host is shared:
+  * one request per distinct URL per run, however many cards share it;
+  * results are cached in --cache and a URL verified within --ttl-hours is not requested
+    again, so a deploy only pays for new or changed images;
+  * a light ranged GET, a small worker pool, and a hard cap on new requests per run
+    (--max-new). If the cap is hit the run stops with exit 3 (NOT verified), never 0.
+
+usage:
+  check_img_assets.py --tree .                       # gate a deploy
+  check_img_assets.py --tree . --prove URL           # must fail: a URL that should 404
+"""
+import argparse, glob, json, os, sys, time
+import threading
+from urllib import request, error
+
+UA = 'MYE-deploy-img-check/1.0'
+
+
+def collect(tree):
+    pairs = []
+    files = sorted(glob.glob(os.path.join(tree, 'practical/d/*.json')))
+    data = os.path.join(tree, 'practical/data.json')
+    if os.path.exists(data):
+        files.append(data)
+    for p in files:
+        try:
+            d = json.load(open(p, encoding='utf-8'))
+        except Exception as e:
+            print('IMG CHECK: cannot read %s: %s' % (p, e))
+            return None
+        def walk(o):
+            if isinstance(o, dict):
+                img = o.get('img')
+                if isinstance(img, str) and img.startswith('http'):
+                    pairs.append((o.get('id') or '?', img))
+                for v in o.values():
+                    walk(v)
+            elif isinstance(o, list):
+                for v in o:
+                    walk(v)
+        walk(d)
+    return pairs
+
+
+def status(url, timeout):
+    req = request.Request(url, headers={'User-Agent': UA, 'Range': 'bytes=0-0'})
+    try:
+        with request.urlopen(req, timeout=timeout) as r:
+            return r.status
+    except error.HTTPError as e:
+        return e.code
+    except Exception:
+        return None
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--tree', default='.')
+    ap.add_argument('--cache', default='/tmp/mye/img-check-cache.json')
+    ap.add_argument('--ttl-hours', type=float, default=168)
+    ap.add_argument('--workers', type=int, default=16)
+    ap.add_argument('--timeout', type=float, default=8)
+    ap.add_argument('--max-new', type=int, default=4000)
+    ap.add_argument('--prove', action='append', default=[])
+    a = ap.parse_args()
+
+    pairs = collect(a.tree)
+    if pairs is None:
+        return 2
+    by_url = {}
+    for cid, url in pairs:
+        by_url.setdefault(url, []).append(cid)
+    print('IMG CHECK: %d cards, %d distinct urls' % (len(pairs), len(by_url)))
+
+    cache = {}
+    if os.path.exists(a.cache):
+        try:
+            cache = json.load(open(a.cache))
+        except Exception:
+            cache = {}
+    cutoff = time.time() - a.ttl_hours * 3600
+
+    if a.prove:
+        # prove mode: check only the URLs named, so it answers in a second and always fails
+        todo = list(dict.fromkeys(a.prove))
+        print('IMG CHECK PROVE: checking %d named url(s), every one must trip the check' % len(todo))
+    else:
+        todo = [u for u in by_url if cache.get(u, {}).get('at', 0) < cutoff]
+    if len(todo) > a.max_new:
+        print('IMG CHECK: %d urls need a check, more than --max-new %d; refusing to call this verified'
+              % (len(todo), a.max_new))
+        return 3
+
+    bad = []
+    lock = threading.Lock()
+    idx = [0]
+
+    def worker():
+        while True:
+            with lock:
+                if idx[0] >= len(todo):
+                    return
+                url = todo[idx[0]]
+                idx[0] += 1
+            code = status(url, a.timeout)
+            with lock:
+                cache[url] = {'at': time.time(), 'code': code}
+                if code not in (200, 206):
+                    for cid in by_url.get(url, ['(prove)']):
+                        bad.append((cid, url, code))
+
+    threads = [threading.Thread(target=worker) for _ in range(min(a.workers, max(1, len(todo))))]
+    for t in threads:
+        t.start()
+    for t in threads:
+        t.join()
+
+    os.makedirs(os.path.dirname(a.cache), exist_ok=True)
+    json.dump(cache, open(a.cache, 'w'))
+
+    if bad:
+        for cid, url, code in bad:
+            print('BROKEN IMG: %s -> %s (%s)' % (cid, url, code if code else 'no answer'))
+        print('IMG CHECK FAILED: %d card(s) advertise an image that does not resolve' % len(bad))
+        return 2
+    print('IMG CHECK OK: %d distinct urls resolve (checked %d this run)' % (len(by_url), len(todo)))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

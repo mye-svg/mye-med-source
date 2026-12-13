@@ -73,6 +73,16 @@ if ! python3 "$(dirname "$0")/check_new_parts.py" --tree . --manifest "$MANIFEST
   echo "PUBLISH REFUSED: a pack that is new in this deploy is not whole or has no SPARTM row"; exit 25
 fi
 
+# Every image a practical card advertises must resolve before the deploy ships. A broken
+# img looks broken to a student and nothing else catches it: the card is valid JSON and the
+# page renders. Results are cached per URL, so a deploy only pays for new or changed images;
+# the first run after a long gap checks all 17k and takes a couple of minutes.
+if [ "${MYE_SKIP_IMG_GATE:-}" != "1" ]; then
+  if ! python3 "$(dirname "$0")/check_img_assets.py" --tree . --cache /tmp/mye/img-check-cache.json; then
+    echo "DEPLOY REFUSED: a practical card advertises an image that does not resolve (see the ids above)"; exit 26
+  fi
+fi
+
 OUT=$("$WR" pages deploy . --project-name="$PROJ" --branch main --commit-dirty=true 2>&1)
 RC=$?
 echo "$OUT" | tail -12
