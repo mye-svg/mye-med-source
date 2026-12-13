@@ -89,6 +89,11 @@ jobs:
           echo "apk_mb=$((BYTES/1000000))" >> "$GITHUB_OUTPUT"
           if [ "$BYTES" -gt 330000000 ]; then echo "::error::APK is over 330 MB - check the atlas bundle before releasing"; exit 1; fi
 
+      - name: The release dex carries the signature path and no test hook
+        env:
+          APK_PATH: ${{ steps.apk.outputs.name }}
+        run: bash android-app/ci/dex-gate.sh "$APK_PATH"
+
       # The atlas contents are proven from the built APK, not from this log, and the result is
       # written where the panel can read it: the APK is opened as a zip and the atlas entries inside
       # it are counted. android-app/ci/last-run.json is committed by the step below.
