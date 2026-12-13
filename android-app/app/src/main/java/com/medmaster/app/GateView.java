@@ -26,6 +26,7 @@ final class GateView {
     private static final String RESUMING = "\u0628\u0643\u0645\u0651\u0644 \u0627\u0644\u062a\u0646\u0632\u064a\u0644 \u0627\u0644\u0644\u064a \u0628\u062f\u0623\u2026";
     private static final String UNPACK = "\u0628\u0646\u0631\u0643\u0651\u0628 \u0627\u0644\u0645\u062d\u062a\u0648\u0649\u2026";
     private static final String RETRY = "\u062d\u0627\u0648\u0644 \u062a\u0627\u0646\u064a";
+    private static final int BAR_COLOR = 0xFF3D8BFD;
     private static final String FAILED = "\u0627\u0644\u062a\u0646\u0632\u064a\u0644 \u0645\u0643\u0645\u0644\u0634: ";
 
     final LinearLayout root;
@@ -61,6 +62,10 @@ final class GateView {
         root.addView(sub, slp);
 
         bar = new ProgressBar(c, null, android.R.attr.progressBarStyleHorizontal);
+        // the app theme is @android:style/Theme.NoTitleBar, which carries no accent of its own: the
+        // platform accent (and so the bar colour) changes with Android version and OEM. Pinned here
+        // so the first screen every student sees looks the same on every phone.
+        bar.setProgressTintList(android.content.res.ColorStateList.valueOf(BAR_COLOR));
         bar.setMax(100);
         bar.setProgress(0);
         bar.setIndeterminate(true);
@@ -112,7 +117,9 @@ final class GateView {
             int p = (int) Math.min(100L, Math.round(got * 100.0 / total));
             bar.setIndeterminate(false);
             bar.setProgress(p);
-            pct.setText(p + "%  \u00b7  " + String.format(Locale.US, "%.1f", mb)
+            // the downloaded figure is rounded DOWN to the total's precision: a last frame reading
+            // "112.3 / 112 MB" looks like a bug to the person watching it finish
+            pct.setText(p + "%  \u00b7  " + String.format(Locale.US, "%.0f", Math.floor(mb))
                     + " / " + String.format(Locale.US, "%.0f", total / 1048576.0) + " MB");
         } else {
             bar.setIndeterminate(true);

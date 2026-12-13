@@ -29,6 +29,8 @@ public class GateRenderTest {
 
     @Test public void drawsTheThreeStates() throws Exception {
         Activity a = Robolectric.buildActivity(Activity.class).create().get();
+        // the theme the app ships with, so the frame matches what a device draws
+        a.setTheme(android.R.style.Theme_NoTitleBar);
 
         GateView g = new GateView(a);
         shot(a, g, "gate-1-first-seconds");

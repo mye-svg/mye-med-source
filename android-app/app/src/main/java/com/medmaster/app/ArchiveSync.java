@@ -40,8 +40,56 @@ final class ArchiveSync {
 
     static boolean isRunning() { return running; }
 
+    /** Does a part file belong to this url? A part from another archive is not a head start. */
+    static void deleteRec(File f) { ContentUpdater.deleteTree(f); }
+
+    static boolean partIsFor(String partUrl, String currentUrl) {
+        return currentUrl != null && currentUrl.equals(partUrl);
+    }
+
+    /** True only when these exact bytes hash to the manifest's sha256. Nothing is unpacked before. */
+    static boolean hashOk(File f, String expectedSha) {
+        try {
+            return f != null && f.isFile() && f.length() > 0 && expectedSha != null
+                    && expectedSha.equals(Net.sha256Hex(f));
+        } catch (Throwable t) {
+            return false;
+        }
+    }
+
+    /**
+     * Unpacks only a file whose bytes hash to the manifest value, and never leaves a half tree
+     * behind. A wrong hash is the one case that must not reach the unpacker at all.
+     */
+    static boolean unpackIfHashed(File part, String expectedSha, File staging) {
+        if (!hashOk(part, expectedSha)) {
+            Log.w(TAG, "refusing to unpack " + (part == null ? "null" : part.length() + " bytes")
+                    + ": the hash is not the manifest's");
+            return false;
+        }
+        try {
+            if (!ContentUpdater.unzip(part, staging)) return false;
+        } catch (Throwable t) {
+            Log.w(TAG, "unpack failed: " + t);
+            return false;
+        }
+        File idx = new File(staging, "www/index.html");
+        return idx.isFile() && idx.length() >= 1024;
+    }
+
+    /** Where the download thread is started from; a test swaps it so onCreate can be checked. */
+    interface Launcher { void start(Context c, Progress p); }
+
+    static Launcher launcher = new Launcher() {
+        @Override public void start(Context c, Progress p) { realStart(c, p); }
+    };
+
     /** Starts the sync once; a second call while one is running is ignored. */
-    static void start(final Context ctx, final Progress p) {
+    static void start(Context ctx, Progress p) {
+        launcher.start(ctx, p);
+    }
+
+    private static void realStart(final Context ctx, final Progress p) {
         if (running) return;
         running = true;
         final Context app = ctx.getApplicationContext();
@@ -108,7 +156,7 @@ final class ArchiveSync {
         SharedPreferences sp = app.getSharedPreferences(PREFS, Context.MODE_PRIVATE);
 
         // a part file only belongs to this download if it was started for this same url
-        if (part.isFile() && !zipUrl.equals(sp.getString(KEY_PART_URL, ""))) {
+        if (part.isFile() && !partIsFor(sp.getString(KEY_PART_URL, ""), zipUrl)) {
             Log.i(TAG, "dropping a part file from a different archive url");
             //noinspection ResultOfMethodCallIgnored
             part.delete();
@@ -130,9 +178,8 @@ final class ArchiveSync {
                 return "التنزيل اتقطع";
             }
             p.onProgress(part.length(), part.length(), "unpack");
-            String gotSha = Net.sha256Hex(part);
-            if (sha.equals(gotSha)) break;
-            Log.w(TAG, "archive hash mismatch: " + gotSha + " != " + sha);
+            if (hashOk(part, sha)) break;
+            Log.w(TAG, "archive hash mismatch on " + part.length() + " bytes, expected " + sha);
             //noinspection ResultOfMethodCallIgnored
             part.delete();
             if (attempt == 1) return "المحتوى اللي نزل مش مطابق للهاش";
@@ -141,7 +188,7 @@ final class ArchiveSync {
         // 3. unpack beside the live tree, then swap; the old tree is only removed once the new is in
         File staging = new File(app.getFilesDir(), "content-staging");
         ContentUpdater.deleteTree(staging);
-        if (!ContentUpdater.unzip(part, staging)) return "فك الضغط فشل";
+        if (!unpackIfHashed(part, sha, staging)) return "فك الضغط فشل";
         File idx = new File(staging, "www/index.html");
         if (!idx.isFile() || idx.length() < 1024) return "المحتوى النازل مفيهوش index.html";
         File root = ArchiveGate.root(app);
@@ -168,7 +215,7 @@ final class ArchiveSync {
      * total bytes on disk afterwards, or -1 when it failed and the bytes already there are kept
      * so the next attempt can resume. A server that ignores Range is handled by starting over.
      */
-    private static long download(String url, File dest, long have, Progress p) throws Exception {
+    static long download(String url, File dest, long have, Progress p) throws Exception {
         HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
         c.setConnectTimeout(20000);
         c.setReadTimeout(30000);

@@ -62,6 +62,9 @@ public class MainActivity extends Activity {
         startShell();
     }
 
+    /** Observable for the gate test: true only once the loopback server and the page exist. */
+    boolean shellStartedForTest() { return wv != null || server != null; }
+
     private void startArchiveSync() {
         gate.setRetryVisible(false);
         gate.setStarting();
