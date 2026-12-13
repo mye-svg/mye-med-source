@@ -51,8 +51,13 @@ async function startTrial(req, env, deps) {
   const dkey = 'tv:' + (await sha('trial-device:' + device));
   let marker = null;
   try { marker = await kv.get(dkey, 'json'); } catch (e) { return jout({ ok: false, error: 'storage' }, 503); }
+  // a marker exists only because a trial was already granted on this device: the same account
+  // cannot restart it after it ends, and a different account cannot claim the device at all
   if (marker && marker.email && marker.email !== email) {
     return jout({ ok: false, error: 'device_used' }, 409);
+  }
+  if (marker && marker.email === email) {
+    return jout({ ok: false, error: 'trial_used' }, 409);
   }
 
   const until = Date.now() + TRIAL_MS;

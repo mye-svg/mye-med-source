@@ -88,5 +88,15 @@ const J = async (r) => ({ status: r.status, body: await r.json() });
   ok('state without auth = 401', s3.status === 401);
 }
 
+// 9. an expired trial cannot be restarted on the same device
+{
+  const kv = memKV();
+  await startTrial(req({ device: 'dev-gggggggg' }), {}, { kv, email: 'g@x.com', user: {} });
+  kv.store.set('ent:g@x.com', { v: JSON.stringify({ until: Date.now() - 86400000, plan: 'trial', code: 'trial', ts: 1 }) });
+  const r = await J(await startTrial(req({ device: 'dev-gggggggg' }), {}, { kv, email: 'g@x.com', user: {} }));
+  ok('expired trial cannot be restarted', r.status === 409 && r.body.error === 'trial_used', JSON.stringify(r.body));
+  ok('expired entitlement left as expired', JSON.parse(kv.store.get('ent:g@x.com').v).until < Date.now());
+}
+
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);
