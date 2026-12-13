@@ -2244,6 +2244,10 @@ async function handle(env, u) {
       await sendR(env, cb.message.chat.id, withBack(await toolsCmd(env, cb.message.chat.id)));
       return;
     }
+    if ((cb.data || "").startsWith("pay:")) {
+      await payCb(env, cb);
+      return;
+    }
     let r = await onCallback(env, cb.from.id, cb.data || "");
     if (r) r = withBack(r, backFor(cb.data));
     if (r) await sendR(env, cb.message.chat.id, r);
@@ -2388,16 +2392,32 @@ function panelCookieOk(req, tok) {
   return tok && c.split(/;\s*/).some((p) => p === "ptok=" + tok);
 }
 __name(panelCookieOk, "panelCookieOk");
-async function panelRateOk(env, ip) {
-  const k = "rl:" + ip;
+async function panelRateOk(env, ip, kind) {
+  // Read-only: is there room in this bucket? The caller bumps only on a FAILED attempt,
+  // and clears on success, so a correct password never spends the budget and one person's
+  // failures never lock out anyone else sharing the same edge address.
+  const k = (kind || "rl:") + ip;
   const now = Date.now();
-  let r = await env.KV.get(k, "json");
-  if (!r || now - r.ts > 6e5) r = { ts: now, n: 0 };
-  r.n++;
-  await env.KV.put(k, JSON.stringify(r), { expirationTtl: 900 });
-  return r.n <= 5;
+  let r = null;
+  try { r = await env.KV.get(k, "json"); } catch (e) { return true; }
+  if (!r || now - r.ts > 6e5) return true;
+  return (Number(r.n) || 0) < 10;
 }
 __name(panelRateOk, "panelRateOk");
+async function panelRateBump(env, ip, kind) {
+  const k = (kind || "rl:") + ip;
+  const now = Date.now();
+  let r = null;
+  try { r = await env.KV.get(k, "json"); } catch (e) { r = null; }
+  if (!r || now - r.ts > 6e5) r = { ts: now, n: 0 };
+  r.n = (Number(r.n) || 0) + 1;
+  try { await env.KV.put(k, JSON.stringify(r), { expirationTtl: 900 }); } catch (e) {}
+}
+__name(panelRateBump, "panelRateBump");
+async function panelRateClear(env, ip, kind) {
+  try { await env.KV.delete((kind || "rl:") + ip); } catch (e) {}
+}
+__name(panelRateClear, "panelRateClear");
 function cfgApply(env, r) {
   const c = env._cfg;
   if (!c || !r) return r;
@@ -2789,11 +2809,16 @@ async function payHandle(req, env, url) {
     if (!email) return J({ ok: false, error: "auth", msg: "سجّل دخول بحسابك الأول." }, 401);
     let b = {}; try { b = await req.json(); } catch (e) {}
     const code = payNormCode(b.code);
-    if (code.length !== 12) return J({ ok: false, error: "bad_code", msg: "الكود غير صحيح. اكتبه زي ما وصلك (12 حرف/رقم)." }, 400);
+    if (code.length !== 12 && code.length !== 10) return J({ ok: false, error: "bad_code", msg: "الكود غير صحيح. اكتبه زي ما وصلك." }, 400);
     if (!await payRl(env, "rd:" + email, 8, 3600) || !await payRl(env, "rdi:" + (req.headers.get("cf-connecting-ip") || "?"), 30, 3600)) return J({ ok: false, error: "rate", msg: "محاولات كتير. جرّب بعد ساعة." }, 429);
     const key = "pc:" + await paySha("code:" + code);
     const raw = await PK(env).get(key); let rec = null; try { rec = raw ? JSON.parse(raw) : null; } catch (e) {}
     if (!rec) return J({ ok: false, error: "not_found", msg: "الكود غير صحيح." }, 404);
+    // A code issued against a payment request belongs to the account that made the request.
+    // Checked before used/expired so a stranger learns nothing about it.
+    if (rec.forEmail && String(rec.forEmail).toLowerCase() !== String(email).toLowerCase()) {
+      return J({ ok: false, error: "other_account", msg: "الكود ده لمستخدم تاني. سجّل دخول بنفس الحساب اللي عمل الطلب." }, 403);
+    }
     if (rec.revoked) return J({ ok: false, error: "revoked", msg: "الكود ده اتلغى. كلّم الدعم." }, 403);
     if (rec.used) {
       if (rec.used.email === email) { const e0 = await payEnt(env, email); return J({ ok: true, again: true, active: e0.active, until: e0.until, plan: e0.plan || "", msg: "الكود ده متفعّل على حسابك بالفعل." }); }
@@ -2832,15 +2857,15 @@ async function payHandle(req, env, url) {
     }
     try { console.log(JSON.stringify({ t: "pay_redeem", r: saved ? "ok" : "fail", mode, tries, email, code: rec.id, days: rec.days, until, plan: rec.plan, ts: Date.now() })); } catch (e) {}
     if (!saved) { try { await PK(env).cas(key, JSON.stringify(claimed), raw); } catch (e) {} return J({ ok: false, error: "server", msg: "حصل خطأ مؤقت. الكود لسه ما اتفعّلش، جرّب تاني بعد دقيقة." }, 503); }
-    try { await PK(env).delete("dl:" + email); } catch (e) {}
+    try { await PK(env).delete("dl:" + String(email || "").trim().toLowerCase()); } catch (e) {}
     return J({ ok: true, active: true, until, plan: rec.plan, now: Date.now(), msg: "تم التفعيل. شكرًا لدعمك." });
   }
   if (p === "/pay/delivered" && req.method === "GET") {
     if (!email) return J({ ok: false, error: "auth" }, 401);
-    const raw = await PK(env).get("dl:" + email); let d = null; try { d = raw ? JSON.parse(raw) : null; } catch (e) {}
+    const raw = await PK(env).get("dl:" + String(email || "").trim().toLowerCase()); let d = null; try { d = raw ? JSON.parse(raw) : null; } catch (e) {}
     if (!d) return J({ ok: true, code: "" });
     const pr = await PK(env).get("pc:" + await paySha("code:" + d.norm)); let rec = null; try { rec = pr ? JSON.parse(pr) : null; } catch (e) {}
-    if (!rec || rec.used || rec.revoked) { try { await PK(env).delete("dl:" + email); } catch (e) {} return J({ ok: true, code: "" }); }
+    if (!rec || rec.used || rec.revoked) { try { await PK(env).delete("dl:" + String(email || "").trim().toLowerCase()); } catch (e) {} return J({ ok: true, code: "" }); }
     return J({ ok: true, code: d.code, plan: d.plan });
   }
   if (p === "/pay/request" && req.method === "POST") {
@@ -2850,9 +2875,23 @@ async function payHandle(req, env, url) {
     const method = (b.method === "instapay" && c.instapay) ? "instapay" : "vodafone";
     const from = method === "instapay" ? String(b.from || "").replace(/[^A-Za-z0-9@._+\- ]/g, "").trim().slice(0, 60) : String(b.from || "").replace(/[^0-9+ ]/g, "").slice(0, 20);
     if (from.length < (method === "instapay" ? 3 : 8)) return J({ ok: false, error: "from", msg: "اكتب رقم المحفظة اللي حوّلت منها." }, 400);
+    // The transfer reference. A receipt can be handed in twice, an hour apart or from a
+    // second account, and the 600 second prqd guard cannot see that. The reference is
+    // normalised first - students retype it by hand, so spaces, dashes and case are noise,
+    // and a false "already used" on a real transfer is worse than a missed duplicate.
+    const refN = String(b.ref || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+    if (refN.length < 6)
+      return J({ ok: false, error: "ref", msg: "\u0627\u0643\u062A\u0628 \u0631\u0642\u0645 \u0639\u0645\u0644\u064A\u0629 \u0627\u0644\u062A\u062D\u0648\u064A\u0644 \u0645\u0646 \u0631\u0633\u0627\u0644\u0629 \u0627\u0644\u0645\u062D\u0641\u0638\u0629 (6 \u0623\u0631\u0642\u0627\u0645 \u0639\u0644\u0649 \u0627\u0644\u0623\u0642\u0644)." }, 400);
+    const refKey = "refidx:" + await paySha("ref:" + refN);
+    const refSeen = await PK(env).get(refKey, "json");
+    if (refSeen && String(refSeen.email || "").toLowerCase() !== email.toLowerCase())
+      return J({ ok: false, error: "ref_used", msg: "\u0631\u0642\u0645 \u0627\u0644\u062A\u062D\u0648\u064A\u0644 \u062F\u0647 \u0627\u062A\u0633\u062A\u062E\u062F\u0645 \u0642\u0628\u0644 \u0643\u062F\u0647 \u0641\u064A \u0637\u0644\u0628 \u062A\u0627\u0646\u064A. \u0644\u0648 \u0627\u0646\u062A \u0627\u0644\u0644\u064A \u062D\u0648\u0651\u0644\u062A\u060C \u0627\u0628\u0639\u062A \u0635\u0648\u0631\u0629 \u0627\u0644\u062A\u062D\u0648\u064A\u0644 \u0639\u0644\u0649 \u0648\u0627\u062A\u0633\u0627\u0628 \u0648\u0627\u062D\u0646\u0627 \u0646\u0631\u0627\u062C\u0639\u0647\u0627." }, 409);
+    if (refSeen && String(refSeen.email || "").toLowerCase() === email.toLowerCase())
+      return J({ ok: true, dup: true, msg: "\u0627\u0644\u0637\u0644\u0628 \u062F\u0647 \u0648\u0635\u0644\u0646\u0627 \u0642\u0628\u0644 \u0643\u062F\u0647 \u2014 \u0647\u0646\u0631\u0627\u062C\u0639 \u0627\u0644\u062A\u062D\u0648\u064A\u0644 \u0648\u0646\u0628\u0639\u062A\u0644\u0643 \u0627\u0644\u0643\u0648\u062F." });
     if (!await payRl(env, "rq:" + email, 5, 86400)) return J({ ok: false, error: "rate", msg: "بعتّ طلبات كتير النهارده." }, 429);
     try { const dk = "prqd:" + await paySha(email + "|" + plan + "|" + method + "|" + from); if (await PK(env).get(dk)) return J({ ok: true, dup: true, msg: "وصل طلبك. هنراجع التحويل ونبعتلك الكود." }); await PK(env).put(dk, "1", { expirationTtl: 600 }); } catch (e) {}
-    const id = Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+    // a long random id: the transfer screenshot is served by id, so the id must not be guessable
+    const id = [...crypto.getRandomValues(new Uint8Array(12))].map((x) => x.toString(16).padStart(2, "0")).join("");
     // the transfer screenshot: optional, but without it the owner has nothing to review
     let hasImg = false;
     const img = typeof b.img === "string" ? b.img.trim() : "";
@@ -2862,10 +2901,156 @@ async function payHandle(req, env, url) {
       await PK(env).put("prqi:" + id, img, { expirationTtl: 90 * 86400 });
       hasImg = true;
     }
-    await PK(env).put("prq:" + id, JSON.stringify({ id, email, plan, price: c.plans[plan].price, from, method, ts: Date.now(), status: "new", hasImg }), { expirationTtl: 90 * 86400 });
+    // The index is what refuses a second use of the same reference. It has to be written
+    // here, at submit time, or the check above always finds nothing.
+    await PK(env).put(refKey, JSON.stringify({ reqId: id, email, ts: Date.now(), plan, price: c.plans[plan].price, ref: refN }), { expirationTtl: 365 * 86400 });
+    await PK(env).put("prq:" + id, JSON.stringify({ id, email, plan, price: c.plans[plan].price, from, method, ts: Date.now(), status: "new", hasImg, ref: refN, refRaw: String(b.ref || "").trim().slice(0, 60) }), { expirationTtl: 90 * 86400 });
+    // Tell him now, with the decision attached. A failed send must not lose the request.
+    try { await payNotifyOwner(env, { id, email, plan, from, method, ref: refN, refRaw: String(b.ref || "").trim().slice(0, 60), hasImg }); } catch (e) {}
     return J({ ok: true, msg: "وصل طلبك. هنراجع التحويل ونبعتلك الكود." });
   }
   return J({ ok: false, error: "nf" }, 404);
+}
+// ---- the owner's decisions, from the phone he already has -------------------------
+// A request used to sit in a store until he opened the panel on a laptop. The bot knows the
+// moment a request is written, so it tells him there and then and carries the two decisions
+// as buttons. Approving issues the code and puts it on the student's account in the same
+// write the panel uses, so nothing has to be typed anywhere afterwards.
+async function payOwner(env) { try { return await env.KV.get("admin"); } catch (e) { return null; } }
+async function payNotifyOwner(env, rq) {
+  let out = { ok: false, why: "no_chat" };
+  try {
+    const chat = await payOwner(env);
+    if (!chat) throw new Error("no_chat");
+    const cfg = await payCfg(env);
+    const pl = cfg.plans[rq.plan] || cfg.plans.month || { price: 0, days: 0 };
+    const how = rq.method === "instapay" ? "\u0625\u0646\u0633\u062a\u0627 \u0628\u0627\u064a" : "\u0641\u0648\u062f\u0627\u0641\u0648\u0646 \u0643\u0627\u0634";
+    const txt = ["\u{1F4B3} \u0637\u0644\u0628 \u0627\u0634\u062A\u0631\u0627\u0643 \u062C\u062F\u064A\u062F",
+      "\u0627\u0644\u062D\u0633\u0627\u0628: " + rq.email,
+      "\u0627\u0644\u0628\u0627\u0642\u0629: " + rq.plan + " \u2014 " + pl.price + " \u062C / " + pl.days + " \u064A\u0648\u0645",
+      "\u062D\u0648\u0651\u0644 \u0645\u0646: " + rq.from + " (" + how + ")",
+      "\u0631\u0642\u0645 \u0627\u0644\u062A\u062D\u0648\u064A\u0644: " + (rq.ref ? rq.ref : "\u0645\u0634 \u0645\u0630\u0643\u0648\u0631"),
+      "\u0627\u0644\u0635\u0648\u0631\u0629: " + (rq.hasImg ? "\u0645\u0631\u0641\u0642\u0629" : "\u0645\u0641\u064A\u0634"),
+      "\u0627\u0644\u0637\u0644\u0628: " + rq.id].join("\n");
+    const row = [{ text: "\u2705 \u0645\u0648\u0627\u0641\u0642\u0629", callback_data: "pay:ok:" + rq.id }, { text: "\u274C \u0631\u0641\u0636", callback_data: "pay:no:" + rq.id }];
+    const kb = { inline_keyboard: rq.hasImg ? [row, [{ text: "\u{1F9FE} \u0635\u0648\u0631\u0629 \u0627\u0644\u062A\u062D\u0648\u064A\u0644", callback_data: "pay:img:" + rq.id }]] : [row] };
+    const r = await tg(env, "sendMessage", { chat_id: chat, text: txt, reply_markup: kb });
+    const j = await r.json().catch(() => ({}));
+    out = { ok: !!j.ok, why: j.ok ? "sent" : String(j.description || "tg_fail"), mid: j.ok && j.result ? j.result.message_id : null };
+  } catch (e) { out = { ok: false, why: "err:" + String((e && e.message) || e) }; }
+  // The panel's login code travels the same road. A failure here means it is broken there too,
+  // so keep the last result where it can be read instead of guessing later.
+  try { await env.KV.put("pay:lastnotify", JSON.stringify({ t: Date.now(), ok: out.ok, why: out.why, mid: out.mid || null, req: rq && rq.id }), { expirationTtl: 7 * 86400 }); } catch (e) {}
+  return out;
+}
+const PAY_REJ = { amt: "\u0627\u0644\u0645\u0628\u0644\u063A \u0645\u0634 \u0645\u0637\u0627\u0628\u0642", ref: "\u0645\u0641\u064A\u0634 \u0631\u0642\u0645 \u062A\u062D\u0648\u064A\u0644 \u0648\u0627\u0636\u062D", used: "\u0631\u0642\u0645 \u0627\u0644\u062A\u062D\u0648\u064A\u0644 \u0645\u0633\u062A\u062E\u062F\u0645 \u0642\u0628\u0644 \u0643\u062F\u0647", oth: "\u0633\u0628\u0628 \u062A\u0627\u0646\u064A" };
+// The code is DERIVED from the request id, not drawn at random.
+// Two approve presses can land in the same instant - a weak connection, a double tap - and
+// the store has no conditional write to serialise them. A random code would then issue two
+// different codes for one payment: the student holds one, the panel shows the other. Deriving
+// it from the request id makes both presses produce the same code and the same record, so
+// "one payment, one code" holds by construction instead of by timing.
+async function payCodeFor(rid) {
+  const A = "ABCDEFGHJKMNPQRSTUVWXYZ23456789";
+  const h = await crypto.subtle.digest("SHA-256", new TextEncoder().encode("paycode:v1:" + String(rid)));
+  const b = new Uint8Array(h);
+  let out = "";
+  for (let i = 0; i < 10; i++) out += A[b[i] % A.length];
+  return out;
+}
+async function payApprove(env, id) {
+  const rk = "prq:" + id;
+  const rq = await PK(env).get(rk, "json");
+  if (!rq) return { ok: false, error: "nf" };
+  // A second press, or a press on something already approved, hands back the code that exists.
+  if (rq.status === "done" && rq.code) return { ok: true, again: true, code: rq.code, email: rq.email, plan: rq.plan };
+  const cfg = await payCfg(env); const plan = cfg.plans[rq.plan] ? rq.plan : "month";
+  const code = await payCodeFor(rq.id); const norm = payNormCode(code);
+  const cid = (await paySha("id:" + norm)).slice(0, 10);
+  // Every write is read back before success is reported. Redeem does the same for the
+  // entitlement; the leg a student waits on must not be the one that trusts a put.
+  const em = String(rq.email || "").trim().toLowerCase();
+  const codeKey = "pc:" + await paySha("code:" + norm);
+  const codeVal = JSON.stringify({ id: cid, hint: norm.slice(-4), plan, days: cfg.plans[plan].days, price: cfg.plans[plan].price, created: Date.now(), expires: Date.now() + 90 * 864e5, used: null, revoked: false, note: "tg " + rq.id, forEmail: em });
+  const dlKey = "dl:" + em;
+  const dlVal = JSON.stringify({ code, norm, plan, rid: rq.id, ts: Date.now() });
+  const rqVal = JSON.stringify(Object.assign({}, rq, { status: "done", code: code, approvedTs: Date.now(), approvedBy: "tg" }));
+  const failed = [];
+  const check = async (key, val, ttl) => {
+    try {
+      await PK(env).put(key, val, ttl ? { expirationTtl: ttl } : undefined);
+      const back = await PK(env).get(key);
+      if (back !== val) failed.push(key.split(":")[0]);
+    } catch (e) { failed.push(key.split(":")[0]); }
+  };
+  await check(codeKey, codeVal, 0);
+  await check(dlKey, dlVal, 90 * 86400);
+  if (failed.length) {
+    // Do not mark the request done: a request that is done with no code behind it is the
+    // worst state in this system. Report the failure so the panel can say so out loud.
+    try { console.log(JSON.stringify({ t: "pay_approve", r: "write_failed", rid: rq.id, failed: failed.join(","), ts: Date.now() })); } catch (e) {}
+    return { ok: false, error: "write_failed", failed: failed, email: em, plan: plan };
+  }
+  await check(rk, rqVal, 90 * 86400);
+  if (failed.length) {
+    try { console.log(JSON.stringify({ t: "pay_approve", r: "row_write_failed", rid: rq.id, failed: failed.join(","), ts: Date.now() })); } catch (e) {}
+    return { ok: false, error: "write_failed", failed: failed, code: code, email: em, plan: plan };
+  }
+  return { ok: true, code, email: em, plan, days: cfg.plans[plan].days };
+}
+async function payReject(env, id, reason) {
+  const rk = "prq:" + id; const rq = await PK(env).get(rk, "json");
+  if (!rq) return { ok: false, error: "nf" };
+  if (rq.status === "done" && rq.code) return { ok: false, error: "already_approved", code: rq.code };
+  if (rq.status === "rejected") return { ok: true, again: true, reason: rq.rejectReason || "" };
+  rq.status = "rejected"; rq.rejectReason = reason || "oth"; rq.rejectedTs = Date.now();
+  await PK(env).put(rk, JSON.stringify(rq), { expirationTtl: 90 * 86400 });
+  return { ok: true };
+}
+async function payCb(env, cb) {
+  const chat = cb.message && cb.message.chat && cb.message.chat.id;
+  const mid = cb.message && cb.message.message_id;
+  const admin = await payOwner(env);
+  if (!admin || String(cb.from.id) !== String(admin)) return;
+  const parts = String(cb.data || "").split(":");
+  const act = parts[1], id = parts[2] || "", extra = parts[3] || "";
+  const edit = async (text, kb) => { try { await tg(env, "editMessageText", { chat_id: chat, message_id: mid, text, reply_markup: kb || { inline_keyboard: [] } }); } catch (e) {} };
+  if (act === "img") {
+    try {
+      const img = await PK(env).get("prqi:" + id);
+      const m = img ? /^data:(image\/[a-z+]+);base64,(.*)$/i.exec(img) : null;
+      if (!m) { await tg(env, "sendMessage", { chat_id: chat, text: "\u0645\u0641\u064A\u0634 \u0635\u0648\u0631\u0629 \u0645\u062D\u0641\u0648\u0638\u0629 \u0644\u0644\u0637\u0644\u0628 " + id }); return; }
+      const bin = Uint8Array.from(atob(m[2]), (ch) => ch.charCodeAt(0));
+      const fd = new FormData();
+      fd.append("chat_id", String(chat));
+      fd.append("photo", new Blob([bin], { type: m[1] }), "receipt." + (m[1].split("/")[1] || "jpg"));
+      const r = await fetch("https://api.telegram.org/bot" + env.BOT_TOKEN + "/sendPhoto", { method: "POST", body: fd });
+      const j = await r.json().catch(() => ({}));
+      if (!j.ok) await tg(env, "sendMessage", { chat_id: chat, text: "\u0645\u0642\u062F\u0631\u062A\u0634 \u0623\u0628\u0639\u062A \u0627\u0644\u0635\u0648\u0631\u0629: " + String(j.description || "\u062E\u0637\u0623") });
+    } catch (e) { await tg(env, "sendMessage", { chat_id: chat, text: "\u0645\u0642\u062F\u0631\u062A\u0634 \u0623\u0628\u0639\u062A \u0627\u0644\u0635\u0648\u0631\u0629." }); }
+    return;
+  }
+  if (act === "ok") {
+    const r = await payApprove(env, id);
+    if (!r.ok) { await edit("\u26A0\uFE0F \u0645\u0642\u062F\u0631\u062A\u0634 \u0623\u0648\u0627\u0641\u0642 \u0639\u0644\u0649 " + id + " (" + (r.error || "\u062E\u0637\u0623") + ")"); return; }
+    await edit((r.again ? "\u2705 \u0645\u062A\u0648\u0627\u0641\u0642 \u0639\u0644\u064A\u0647 \u0642\u0628\u0644 \u0643\u062F\u0647 \u2014 \u0627\u0644\u0643\u0648\u062F: " : "\u2705 \u0627\u062A\u0648\u0627\u0641\u0642 \u2014 \u0627\u0644\u0643\u0648\u062F: ") + r.code + "\n" + r.email + " \u2014 " + r.plan + "\n" + id);
+    return;
+  }
+  if (act === "no") {
+    const kb = { inline_keyboard: [
+      [{ text: PAY_REJ.amt, callback_data: "pay:nr:" + id + ":amt" }],
+      [{ text: PAY_REJ.ref, callback_data: "pay:nr:" + id + ":ref" }],
+      [{ text: PAY_REJ.used, callback_data: "pay:nr:" + id + ":used" }],
+      [{ text: PAY_REJ.oth, callback_data: "pay:nr:" + id + ":oth" }]] };
+    await edit("\u0644\u064A\u0647 \u0631\u0641\u0636\u062A \u0627\u0644\u0637\u0644\u0628 " + id + "\u061F", kb);
+    return;
+  }
+  if (act === "nr") {
+    const r = await payReject(env, id, extra);
+    if (!r.ok) { await edit(r.error === "already_approved" ? "\u274C \u0645\u0642\u062F\u0631\u062A\u0634 \u0623\u0631\u0641\u0636 \u2014 \u0627\u0644\u0637\u0644\u0628 \u062F\u0647 \u0645\u062A\u0648\u0627\u0641\u0642 \u0639\u0644\u064A\u0647 \u0648\u0627\u0644\u0643\u0648\u062F: " + r.code : "\u26A0\uFE0F \u0645\u0642\u062F\u0631\u062A\u0634 \u0623\u0631\u0641\u0636 " + id); return; }
+    await edit((r.again ? "\u274C \u0645\u0631\u0641\u0648\u0636 \u0642\u0628\u0644 \u0643\u062F\u0647" : "\u274C \u0627\u062A\u0631\u0641\u0636") + " \u2014 " + (PAY_REJ[extra] || extra) + "\n" + id);
+    return;
+  }
 }
 async function payAdmin(req, env, url, J) {
   const p = url.pathname.replace("/admin/api/pay", "");
@@ -2877,9 +3062,12 @@ async function payAdmin(req, env, url, J) {
     for (const k of lc.keys) { const r = await PK(env).get(k.name, "json"); if (r) codes.push({ id: r.id, hint: r.hint, plan: r.plan, days: r.days, created: r.created, expires: r.expires, used: r.used || null, revoked: !!r.revoked, note: r.note || "" }); }
     const lr = await PK(env).list({ prefix: "prq:", limit: 200 });
     for (const k of lr.keys) { const r = await PK(env).get(k.name, "json"); if (r) reqs.push(r); }
+    const dels = [];
+    const ld = await PK(env).list({ prefix: "prqdel:", limit: 200 });
+    for (const k of ld.keys) { const d = await PK(env).get(k.name, "json"); if (d) dels.push(d); }
     const le = await PK(env).list({ prefix: "ent:", limit: 1000 });
     codes.sort((a, b) => b.created - a.created); reqs.sort((a, b) => b.ts - a.ts);
-    return J({ ok: true, cfg, sections: PAY_SECTIONS, parts: PAY_PARTS, free: [...PAY_FREE], codes, reqs, subs: le.keys.length });
+    return J({ ok: true, cfg, sections: PAY_SECTIONS, parts: PAY_PARTS, free: [...PAY_FREE], codes, reqs, dels, subs: le.keys.length });
   }
   if (p === "/cfg" && req.method === "POST") {
     const cur = await payCfg(env);
@@ -2888,10 +3076,37 @@ async function payAdmin(req, env, url, J) {
     if (typeof b.wallet === "string" && /^[0-9+ ]{6,20}$/.test(b.wallet.trim())) n.wallet = b.wallet.trim();
     if (typeof b.instapay === "string") { const ip = b.instapay.trim(); if (ip === "") n.instapay = ""; else if (/^[A-Za-z0-9@._+\- ]{3,60}$/.test(ip)) n.instapay = ip; else return J({ ok: false, error: "bad_instapay", msg: "عنوان إنستا باي غير صالح (حروف وأرقام و @ . _ - فقط)" }, 400); }
     if (typeof b.note === "string") n.note = b.note.slice(0, 400);
-    if (Array.isArray(b.paid)) { const bad = b.paid.filter((k) => PAY_FREE.has(k)); if (bad.length) return J({ ok: false, error: "free_section", msg: "قسم أساسي ما ينفعش يتقفل: " + bad.join(",") }, 400); n.paid = b.paid.filter((k) => payKeyOk(k) || (typeof k === "string" && k.indexOf(":") < 0 && false)); const _rej = b.paid.filter((k) => !payKeyOk(k)); if (_rej.length) return J({ ok: false, error: "bad_key", msg: "مفتاح غير معروف: " + _rej.slice(0, 3).join(",") }, 400); }
+    // A save carries the whole list, so one unknown key must not throw away the rest:
+    // save every key that validates, and name the ones that did not in the response so
+    // the panel can show them. Nothing is dropped silently, and a free section can never
+    // be switched on even by a malformed request.
+    let rejected = [];
+    if (Array.isArray(b.paid)) {
+      const free = b.paid.filter((k) => PAY_FREE.has(k));
+      const bad = b.paid.filter((k) => !PAY_FREE.has(k) && !payKeyOk(k));
+      n.paid = b.paid.filter((k) => payKeyOk(k));
+      rejected = free.map((k) => ({ key: String(k), why: "free_section" })).concat(bad.map((k) => ({ key: String(k), why: "unknown_key" })));
+    }
     globalThis.__pcc = null;
     await PK(env).put("pay:cfg", JSON.stringify(n));
-    return J({ ok: true, cfg: await payCfg(env) });
+    return J({ ok: true, cfg: await payCfg(env), rejected });
+  }
+  if (p === "/req-del" && req.method === "POST") {
+    // Clear a transfer receipt for good: the stored image goes, and the request row
+    // keeps its history but stops claiming it has one. Deleting the row itself would
+    // lose the record that a request ever existed.
+    const id = String(b.id || "").replace(/[^a-z0-9]/gi, "").slice(0, 24);
+    if (!id) return J({ ok: false, error: "bad_id" }, 400);
+    // A delete that matches nothing is a bug on the other side, not a success: say so.
+    const rk = "prq:" + id; const rq = await PK(env).get(rk, "json");
+    if (!rq) return J({ ok: false, error: "nf", msg: "مفيش طلب بالرقم ده." }, 404);
+    const had = !!rq.hasImg;
+    try { await PK(env).delete("prqi:" + id); } catch (e) {}
+    rq.hasImg = false; rq.imgDeleted = Date.now();
+    try { await PK(env).put(rk, JSON.stringify(rq), { expirationTtl: 90 * 86400 }); } catch (e) {}
+    // The image is gone; the fact that it was removed is not. One row per delete, kept a year.
+    try { await PK(env).put("prqdel:" + id, JSON.stringify({ id, at: Date.now(), by: "admin", email: rq.email || "", had }), { expirationTtl: 365 * 86400 }); } catch (e) {}
+    return J({ ok: true, deleted: true, had });
   }
   if (p === "/gen" && req.method === "POST") {
     const cfg = await payCfg(env); const plan = cfg.plans[b.plan] ? b.plan : null;
@@ -2917,17 +3132,11 @@ async function payAdmin(req, env, url, J) {
     return new Response(bin, { headers: { "content-type": m[1], "cache-control": "no-store", "access-control-allow-origin": __ORI } });
   }
   if (p === "/approve" && req.method === "POST") {
-    const rk = "prq:" + String(b.id || ""); const rq = await PK(env).get(rk, "json"); if (!rq) return J({ ok: false, error: "nf" }, 404);
-    const cfg = await payCfg(env); const plan = cfg.plans[rq.plan] ? rq.plan : "month";
-    if (rq.status === "done" && rq.code) { return J({ ok: true, again: true, code: rq.code, email: rq.email, plan: rq.plan, days: cfg.plans[plan].days }); }
-    const code = payGenCode(); const norm = payNormCode(code);
-    const id = (await paySha("id:" + norm)).slice(0, 10);
-    await PK(env).put("pc:" + await paySha("code:" + norm), JSON.stringify({ id, hint: norm.slice(-4), plan, days: cfg.plans[plan].days, price: cfg.plans[plan].price, created: Date.now(), expires: Date.now() + 90 * 864e5, used: null, revoked: false, note: "auto " + rq.id }));
-    const em = String(rq.email || "").toLowerCase();
-    await PK(env).put("dl:" + em, JSON.stringify({ code, norm, plan, rid: rq.id, ts: Date.now() }), { expirationTtl: 90 * 86400 });
-    rq.status = "done"; rq.code = code; rq.approvedTs = Date.now();
-    await PK(env).put(rk, JSON.stringify(rq), { expirationTtl: 90 * 86400 });
-    return J({ ok: true, code, email: em, plan, days: cfg.plans[plan].days });
+    // Same function the Telegram button uses, so the panel and the phone cannot disagree
+    // about a request that was approved twice.
+    const r = await payApprove(env, String(b.id || "").replace(/[^a-z0-9]/gi, "").slice(0, 24));
+    if (!r.ok) return J({ ok: false, error: r.error || "nf" }, r.error === "nf" ? 404 : 400);
+    return J({ ok: true, again: !!r.again, code: r.code, email: r.email, plan: r.plan, days: r.days });
   }
   if (p === "/revoke" && req.method === "POST") {
     const l = await PK(env).list({ prefix: "pc:", limit: 1000 });
@@ -2963,38 +3172,74 @@ async function panelHandle(req, env, url) {
   }
   if (url.pathname === "/admin/api/login" && req.method === "POST") {
     const ip = req.headers.get("cf-connecting-ip") || "?";
-    if (!await panelRateOk(env, ip)) return J({ ok: false }, 429);
     let b;
     try {
       b = await req.json();
     } catch (e) {
       return J({ ok: false }, 400);
     }
-    if (!await pwCheck(env, b.pass)) return J({ ok: false }, 403);
+    // The password is checked FIRST, on purpose. A correct password always gets in, even when
+    // the failure counter for this address is full, so nobody can lock the owner out of his own
+    // panel by failing 10 times from an address they share with him. 429 only ever answers a
+    // wrong password, and only failures are counted.
+    if (!await pwCheck(env, b.pass)) {
+      if (!await panelRateOk(env, ip, "rl:")) return J({ ok: false, error: "rate" }, 429);
+      await panelRateBump(env, ip, "rl:");
+      return J({ ok: false }, 403);
+    }
+    await panelRateClear(env, ip, "rl:");
     const _adm = await env.KV.get("admin");
     if (_adm) {
       const _code = String(Math.floor(100000 + Math.random() * 900000));
       const _tk = Array.from(crypto.getRandomValues(new Uint8Array(16))).map((x) => x.toString(16).padStart(2, "0")).join("");
-      await env.KV.put("t2:" + _tk, JSON.stringify({ c: _code, exp: Date.now() + 3e5, n: 0 }), { expirationTtl: 600 });
+      // The ticket lives in the pay store (D1), not in KV. KV on the free plan allows 1000
+      // writes a day for the whole namespace, and this handler is the one that hit the wall:
+      // "KV put() limit exceeded for the day" threw out of the login and the panel showed 500
+      // for a correct password. A ticket is one write, but the budget is shared with every
+      // other counter the bot keeps, so it belongs where the writes are not scarce.
+      try { await PK(env).put("t2:" + _tk, JSON.stringify({ c: _code, exp: Date.now() + 3e5, n: 0 }), { expirationTtl: 600 }); }
+      catch (e) { return J({ ok: false, error: "2fa_store" }, 503); }
       let _sent = false;
       try { const _sr = await tg(env, "sendMessage", { chat_id: _adm, text: "\u{1F510} \u0643\u0648\u062F \u062F\u062E\u0648\u0644 \u0627\u0644\u0644\u0648\u062D\u0629: " + _code + "\n\u0635\u0627\u0644\u062D 5 \u062F\u0642\u0627\u064A\u0642. \u0644\u0648 \u0645\u0634 \u0623\u0646\u062A\u060C \u063A\u064A\u0651\u0631 \u0627\u0644\u0628\u0627\u0633\u0648\u0631\u062F \u0641\u0648\u0631\u064B\u0627." }); _sent = !(_sr && _sr.ok === false); } catch (e) { _sent = false; }
-      if (!_sent) { await env.KV.delete("t2:" + _tk); return J({ ok: false, error: "2fa_send" }, 502); }
+      if (!_sent) { try { await PK(env).delete("t2:" + _tk); } catch (e) {} return J({ ok: false, error: "2fa_send" }, 502); }
       return J({ ok: true, need2fa: true, ticket: _tk });
     }
     const tok2 = await panelTok(env);
     return new Response(JSON.stringify({ ok: true }), { headers: { "content-type": "application/json", "set-cookie": "ptok=" + tok2 + "; Path=/admin; HttpOnly; Secure; SameSite=Strict; Max-Age=604800" } });
   }
+  if (url.pathname === "/admin/api/reauth" && req.method === "POST") {
+    // "sudo mode" for the panel's own write actions: the caller must already hold the panel
+    // session AND retype the admin password. Same password source as the login (panel:pw),
+    // no ticket and no Telegram code - re-typing a password is not a second sign-in.
+    const tokR = await panelTok(env);
+    if (!panelCookieOk(req, tokR)) return J({ ok: false, error: "auth" }, 401);
+    let bR;
+    try {
+      bR = await req.json();
+    } catch (e) {
+      return J({ ok: false }, 400);
+    }
+    const ipR = req.headers.get("cf-connecting-ip") || "?";
+    if (!await pwCheck(env, bR.pass)) {
+      if (!await panelRateOk(env, ipR, "rl:")) return J({ ok: false, error: "rate" }, 429);
+      await panelRateBump(env, ipR, "rl:");
+      return J({ ok: false, error: "bad" }, 403);
+    }
+    await panelRateClear(env, ipR, "rl:");
+    return J({ ok: true });
+  }
   if (url.pathname === "/admin/api/2fa" && req.method === "POST") {
     let b2;
     try { b2 = await req.json(); } catch (e) { return J({ ok: false }, 400); }
-    const ip3 = req.headers.get("cf-connecting-ip") || "?";
-    if (!await panelRateOk(env, ip3)) return J({ ok: false }, 429);
+    // no IP bucket here on purpose: the ticket is a 128-bit one-time secret and already
+    // caps 5 wrong codes (t2:<ticket>.n), so an edge address shared by many people cannot
+    // lock a real user out of the code step.
     const _k = "t2:" + String(b2.ticket || "");
-    const _r = await env.KV.get(_k, "json");
+    const _r = await PK(env).get(_k, "json");
     if (!_r || _r.exp < Date.now()) return J({ ok: false, error: "expired" }, 400);
-    if (_r.n >= 5) { await env.KV.delete(_k); return J({ ok: false, error: "too_many" }, 429); }
-    if (String(b2.code || "").trim() !== _r.c) { _r.n++; await env.KV.put(_k, JSON.stringify(_r), { expirationTtl: 600 }); return J({ ok: false, error: "code" }, 403); }
-    await env.KV.delete(_k);
+    if (_r.n >= 5) { try { await PK(env).delete(_k); } catch (e) {} return J({ ok: false, error: "too_many" }, 429); }
+    if (String(b2.code || "").trim() !== _r.c) { _r.n++; try { await PK(env).put(_k, JSON.stringify(_r), { expirationTtl: 600 }); } catch (e) {} return J({ ok: false, error: "code" }, 403); }
+    try { await PK(env).delete(_k); } catch (e) {}
     const tok3 = await panelTok(env);
     return new Response(JSON.stringify({ ok: true }), { headers: { "content-type": "application/json", "set-cookie": "ptok=" + tok3 + "; Path=/admin; HttpOnly; Secure; SameSite=Strict; Max-Age=604800" } });
   }
@@ -3555,10 +3800,11 @@ var worker_default = {
         if (_p !== "/pay/me" && !_p.startsWith("/admin/api/pay/") && _p !== "/hv" && await __rl("g", _ip, 300, env)) return __rl429();
         if (_m === "POST" && _p !== "/vup" && !_p.startsWith("/admin") && (+req.headers.get("content-length") || 0) > 1048576) return new Response("payload too large", { status: 413 });
       } }
-    { const _o = req.headers.get("Origin") || ""; __ORI = ["https://mye-med.pages.dev", "https://mye-ctl-02372ecdc6cf.pages.dev", "https://localhost", "http://localhost", "capacitor://localhost", "https://appassets.androidplatform.net", "null"].includes(_o) ? _o : "https://mye-med.pages.dev"; }
+    { const _o = req.headers.get("Origin") || ""; __ORI = (["https://mye-med.pages.dev", "https://mye-ctl-02372ecdc6cf.pages.dev", "https://localhost", "http://localhost", "capacitor://localhost", "https://appassets.androidplatform.net", "null"].includes(_o) || /^https:\/\/[a-z0-9-]+\.(mye-med|mye-ctl-02372ecdc6cf)\.pages\.dev$/.test(_o)) ? _o : "https://mye-med.pages.dev"; }
     await ovLoad(env);
     if (_url.pathname.startsWith("/trial/")) {
-      const _tr = await trialHandle(req, env, _url, { kv: PK(env), email: await payEmail(req, env), user: {} });
+      const _te = await payEmail(req, env);
+      const _tr = await trialHandle(req, env, _url, { kv: PK(env), email: _te, user: {}, owner: OWNER_EMAILS.indexOf(String(_te || '').toLowerCase()) >= 0 });
       if (_tr) return _tr;
     }
     if (_url.pathname.startsWith("/pay/")) return await payHandle(req, env, _url);
