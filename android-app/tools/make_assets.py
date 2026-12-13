@@ -82,8 +82,20 @@ def fetch_base():
         with open(url[7:], 'rb') as s, open(tmp, 'wb') as d:
             d.write(s.read())
     else:
-        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=300) as r, open(tmp, 'wb') as d:
-            d.write(r.read())
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=300) as r, open(tmp, 'wb') as d:
+                d.write(r.read())
+        except urllib.error.HTTPError as e:
+            # the workflow hands over a private release asset url, and an anonymous fetch of one
+            # answers 404 - which is how a build with a correct override still failed the assets
+            # step. The shipped APK is the same file and is checked against apkSha256 below, so
+            # fall back to it and say so rather than failing the build on an auth artefact.
+            if not want_sha:
+                die('the base APK could not be fetched (%s) and version.json gives nothing to check it against' % e)
+            print('base: the override did not resolve (%s) - falling back to the shipped APK' % e)
+            shipped_url = shipped_apk()[0]
+            with urllib.request.urlopen(urllib.request.Request(shipped_url, headers=UA), timeout=300) as r, open(tmp, 'wb') as d:
+                d.write(r.read())
     got = hashlib.sha256(open(tmp, 'rb').read()).hexdigest()
     print('base: %d bytes sha256 %s' % (os.path.getsize(tmp), got))
     if want_sha and got != want_sha:
