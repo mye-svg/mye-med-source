@@ -11,6 +11,11 @@
 //   node scripts/verify-release.mjs --allow-any-key        # key pinning off (diagnosis only)
 import crypto from 'node:crypto';
 
+// The key the packaged app pins in UPDATE_PUBKEY_SPKI (desktop/shipped-9.0.43/main.js).
+// This is the client's own truth: a manifest is accepted iff it verifies under THIS key.
+// The .pub files on the site are what other verifiers read, so they are checked
+// separately - a stale .pub does not stop the app, but it does break every outside check.
+const APP_ED_SPKI_B64 = 'MCowBQYDK2VwAyEAOx0XoHQYzbRJt6oFAraBUhkaeFLk0oV0ZwZwMutQtY8=';
 const ED_PIN = '209159e358506add1e32cf295b5f478e9776bf09fdde43f3636db6bc28b058c7';
 const RSA_PIN = '27df86af73ebd9a0ac1f674814212d07773d9668e6d419b9fab59154c80d6159';
 
@@ -39,28 +44,42 @@ try {
   console.log('manifest: version ' + man.version + ', winver ' + man.winver + ', androidver ' + man.androidver);
   console.log('sha256(version.json) = ' + crypto.createHash('sha256').update(bytes).digest('hex'));
 
-  for (const [label, sigPath, pubPath, alg, wantPin] of [
-    ['ed25519', '/version.json.sig', '/version.json.pub', null, ED_PIN],
-    ['rsa', '/version.json.rsa.sig', '/version.json.rsa.pub', 'sha256', RSA_PIN],
-  ]) {
-    let sig, pem;
-    try { sig = await get(sigPath); pem = await get(pubPath); }
-    catch (e) { check(false, label + ': signature files present', e.message); continue; }
-    const got = pin(pem.toString('utf8'));
-    check(allowAnyKey || got === wantPin, label + ': public key is the pinned one', got.slice(0, 16) + '…');
+  // 1. The check the app itself performs: signature over the exact bytes, app's key.
+  const appKey = crypto.createPublicKey({ key: Buffer.from(APP_ED_SPKI_B64, 'base64'), format: 'der', type: 'spki' });
+  const edSigB64 = (await get('/version.json.sig')).toString('utf8');
+  const edSig = Buffer.from(edSigB64.replace(/\s+/g, ''), 'base64');
+  let appOk = false;
+  try { appOk = crypto.verify(null, bytes, appKey, edSig); } catch (e) { appOk = false; }
+  check(appOk, 'ed25519: manifest verifies under the key the app pins', ED_PIN.slice(0, 16) + '…');
+
+  // 2. The public key the site publishes must be that same key, or every outside
+  //    verifier (and this script's own second opinion) reads a key that cannot work.
+  try {
+    const pubPem = (await get('/version.json.pub')).toString('utf8');
+    const got = pin(pubPem);
+    check(allowAnyKey || got === ED_PIN, 'ed25519: the published .pub is the key the app pins', got.slice(0, 16) + '…');
+  } catch (e) { check(false, 'ed25519: published .pub readable', e.message.slice(0, 60)); }
+
+  // 3. The RSA pair is a second opinion some verifiers use. It is only meaningful if
+  //    the signature length matches the key size (a 4096-bit signature cannot verify
+  //    under a 3072-bit key, whatever the bytes say).
+  try {
+    const rsaPub = (await get('/version.json.rsa.pub')).toString('utf8');
+    const rsaSig = await get('/version.json.rsa.sig');
+    const rk = crypto.createPublicKey(rsaPub);
+    const got = pin(rsaPub);
+    check(got === RSA_PIN, 'rsa: the published .pub is the pinned key', got.slice(0, 16) + '…');
+    const keyBytes = Math.ceil(rk.asymmetricKeyDetails.modulusLength / 8);
+    check(rsaSig.length === keyBytes, 'rsa: signature length matches the key size',
+          rsaSig.length + ' byte sig vs ' + keyBytes + ' byte key');
     let ok = false;
-    try {
-      const key = crypto.createPublicKey(pem.toString('utf8'));
-      ok = alg ? crypto.verify(alg, bytes, key, sig) : crypto.verify(null, bytes, key, sig);
-    } catch (e) { ok = false; }
-    check(ok, label + ': signature verifies over the exact manifest bytes');
-  }
+    try { ok = crypto.verify('sha256', bytes, rk, rsaSig); } catch (e) { ok = false; }
+    check(ok, 'rsa: signature verifies over the manifest bytes');
+  } catch (e) { check(false, 'rsa: pair readable', e.message.slice(0, 60)); }
 
   // A tampered manifest must not verify: flip one byte and re-check the ed25519 signature.
   const tampered = Buffer.from(bytes); tampered[Math.max(0, tampered.indexOf(0x22))] ^= 0x01;
-  const edPub = crypto.createPublicKey((await get('/version.json.pub')).toString('utf8'));
-  const edSig = await get('/version.json.sig');
-  check(!crypto.verify(null, tampered, edPub, edSig), 'tampered manifest is rejected');
+  check(!crypto.verify(null, tampered, appKey, edSig), 'tampered manifest is rejected');
 
   const want = { winSha256: man.winSha256, apkSha256: man.apkSha256 };
   for (const [urlKey, hashKey] of [['exe', 'winSha256'], ['apk', 'apkSha256']]) {
