@@ -261,3 +261,23 @@ tools/deploy/index_orphans.py classified a lesson as English unless its name end
 rows were written and then removed from the shard and content-index (commit a9c9dbe's tool, fixed
 in the same run; the files themselves were never touched). Any tool that splits lessons by
 language must match _AR anywhere in the name, not only at the end.
+
+## 2026-12-13 — a declared rebuild always rebuilds the part document
+
+msk ch1 p3's L07 was replaced by a corrected file of the same length (20 pages before and after).
+The merge only rebuilt when the page count changed, so the part document kept the old text under
+the right number of pages - invisible to every size check we have. merge_lessons.py now rebuilds
+the document for any part declared in MYE_REBUILT_PARTS, whatever its length (commit 5f36059).
+
+## 2026-12-13 — the unreferenced second copies: left alone, on purpose
+
+202 files across 31 parts are a second copy of a lesson that is already served, under a name that
+is truncated mid-word (cvs/1/1 carries L15_..._Referred_Pa_EN.pdf beside the indexed
+L15_..._Referred_Pain_EN.pdf), generic (L08_EN.pdf) or suffixed v2 (L02_AR_v2.pdf). None is
+byte-identical to the file it shadows. Nothing a student opens depends on any of them, so they
+stay where they are: this is not a deletion question for Mohamed, it is a note that they exist and
+where. By subject: pall 65, cvs 40, phys 38, anat 35, msk 18, nucmed 6. The list is
+/downloads/orphan-duplicates.csv.
+
+The truncated name is the same packager fault as writing files it never indexes: one gate on the
+packager - every lesson file it writes must be named in full and indexed - covers both.
