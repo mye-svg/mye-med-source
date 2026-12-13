@@ -68,6 +68,8 @@ def main():
     ap.add_argument('--workers', type=int, default=16)
     ap.add_argument('--timeout', type=float, default=8)
     ap.add_argument('--max-new', type=int, default=4000)
+    ap.add_argument('--budget-seconds', type=float, default=0,
+                    help='stop after this long, saving the cache; exit 3 if not finished')
     ap.add_argument('--prove', action='append', default=[])
     a = ap.parse_args()
 
@@ -101,11 +103,12 @@ def main():
     bad = []
     lock = threading.Lock()
     idx = [0]
+    stop = [False]
 
     def worker():
         while True:
             with lock:
-                if idx[0] >= len(todo):
+                if stop[0] or idx[0] >= len(todo):
                     return
                 url = todo[idx[0]]
                 idx[0] += 1
@@ -116,15 +119,40 @@ def main():
                     for cid in by_url.get(url, ['(prove)']):
                         bad.append((cid, url, code))
 
-    threads = [threading.Thread(target=worker) for _ in range(min(a.workers, max(1, len(todo))))]
+    t_start = time.time()
+    threads = [threading.Thread(target=worker, daemon=True) for _ in range(min(a.workers, max(1, len(todo))))]
     for t in threads:
         t.start()
-    for t in threads:
-        t.join()
+    finished = False
+    while True:
+        time.sleep(1.0)
+        alive = [t for t in threads if t.is_alive()]
+        # the cache is the point: write it as we go, so a budget stop keeps the work done
+        try:
+            with lock:
+                snapshot = dict(cache)
+            json.dump(snapshot, open(a.cache, 'w'))
+        except Exception:
+            pass
+        if not alive:
+            finished = True
+            break
+        if a.budget_seconds and time.time() - t_start > a.budget_seconds:
+            stop[0] = True
+            for t in threads:
+                t.join(timeout=5)
+            break
 
     os.makedirs(os.path.dirname(a.cache), exist_ok=True)
-    json.dump(cache, open(a.cache, 'w'))
+    with lock:
+        snapshot = dict(cache)
+    json.dump(snapshot, open(a.cache, 'w'))
 
+    unchecked = len(todo) - sum(1 for u in todo if u in cache)
+    if a.budget_seconds and not finished and unchecked > 0:
+        print('IMG CHECK INCOMPLETE: %d of %d urls still unchecked (budget %.0fs); cache saved, '
+              'run again to continue' % (unchecked, len(todo), a.budget_seconds))
+        return 3
     if bad:
         for cid, url, code in bad:
             print('BROKEN IMG: %s -> %s (%s)' % (cid, url, code if code else 'no answer'))

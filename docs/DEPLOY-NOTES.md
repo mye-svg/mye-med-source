@@ -281,3 +281,38 @@ where. By subject: pall 65, cvs 40, phys 38, anat 35, msk 18, nucmed 6. The list
 
 The truncated name is the same packager fault as writing files it never indexes: one gate on the
 packager - every lesson file it writes must be named in full and indexed - covers both.
+
+## 2026-12-13 — an empty field is not a filled field
+
+Six cards whose question asks for a photograph carried `img` as an empty string rather than
+carrying no `img` key at all, so a check that tested whether the field existed counted them as
+having a picture. A check over this data must test the value, not its presence: `img` is filled
+only when it is a non-empty string. Same family as reading a title from line 1 of a page — the
+check passed on the wrong property.
+
+## 2026-12-13 — practical images: 15 cards ask for a picture and have none
+
+The three named cards from the 12:48 measurement are filled and verified against the served bytes
+(rheum-c6-m101 1870x2811 / 335,601 bytes, pgimed-c1-v505 680x443 / 52,092, pgpediatricsurgery-c1-n043
+739x754 / 165,016). The library is not at zero. 15 cards remain, in three shapes:
+
+1. Six with `img` an empty string, question pointing at a clinical image: micro-c0-p3-m201,
+   pgdermatology-c11-p11-m201, pgdermatology-c12-p12-m201, pgdermatology-c13-p13-m201,
+   pgdiagnosticradiology-c13-p13-m201, pguro-c2-p2-m201. These are photographs; they belong to the
+   images lane.
+2. Eight with no `img` field at all, question directing the student to a figure: pgep-c3-p2-m001
+   (pacing-code table), pgep-c4-p5-m001 and pgep-c5-p4-m001 (four boxes), pgep-c5-p3-m001 and
+   pgtransfusion-c1-p4-m100 and pgtransfusion-c4-p1-m100 (timelines), pgtransfusion-c3-p5-m100 and
+   pgtransfusion-c6-p1-m100 (four boxes). Each sits in a part where the next card says "the card
+   above shows the loop" and does carry the image, so the figure card is the empty one. These need
+   a drawn figure, not a photograph, and they are unanswerable as they stand.
+3. One needing a photographed object: pganes-t1-m078 ("This single-dose vial holds one intravenous
+   induction agent. Name the agent").
+
+Two more ask about a picture but are answerable as text because the stem describes it, so they are
+not counted: ophth-c12-m115 (cherry-red spot described in the stem) and plastics-c4-m032 (Arabic,
+the pen drawing on the forehead).
+
+The measurement is over the live shards and data.json: 36,604 cards, 17,063 with a non-empty img,
+19,541 without. Every img URL that is set resolves — 80 sampled at random and all 432
+picture-asking cards with an image returned 200 — so the gap is the 15 cards, not broken files.

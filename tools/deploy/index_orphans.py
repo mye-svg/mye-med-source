@@ -77,6 +77,20 @@ def measure(data):
         return 0, 0
 
 
+SUSPICIOUS = re.compile(r"\bPart \d\b|^and\b|\bThe problem\b|\bThe definition\b", re.I)
+
+
+def clean_title(t):
+    """A title good enough to publish. 50 of 429 orphans failed this and were held, not guessed."""
+    if not t or len(t) < 15:
+        return False
+    if SUSPICIOUS.search(t):
+        return False
+    if re.fullmatch(r"[A-Z \u00b7_\-0-9]+", t):
+        return False
+    return True
+
+
 def norm(s):
     return re.sub(r"[^a-z0-9]+", "", (s or "").lower())
 
@@ -129,6 +143,10 @@ def main():
                     if not title:
                         skipped_title += 1
                         plan.append((key, f, "SKIP no title", "", pages, words))
+                        continue
+                    if not clean_title(title):
+                        skipped_title += 1
+                        plan.append((key, f, "HOLD bad title", title, pages, words))
                         continue
                     if norm(title) in existing_titles:
                         skipped_dup += 1
