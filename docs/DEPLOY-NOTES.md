@@ -133,3 +133,63 @@ comparison of the whole document. check_new_parts.py, merged_order().
 Proved on anat ch4 p1: a merge of the same 16 lessons in reverse order blocked
 ("its first page does not open the first lesson in lessons.json"), the correct merge passed,
 and the pack was restored byte-identical to what is deployed (merged_EN sha 37dc6f4b).
+
+## 2026-12-13 — the title rule was inert for two reasons, both now fixed
+
+The rule "a rebuilt pack must carry a title for every lesson" had never actually judged a pack:
+
+- `pack_titles()` read each entry's lesson number from `n`. Rebuilt packs number their entries
+  `lesson`, so every rebuilt pack looked like it had one entry numbered 0 and no titles at all.
+  It now accepts either key.
+- `lesson_row_numbers()` matched `Lessons/L<digits>` at the start of the name. Only some packs
+  name lessons that way; anat carries `Lessons/Anatomy_Ch4_Part1_L01_EN.pdf`, so the list of
+  lessons to check came back empty and there was nothing to be missing a title. It now reads the
+  numbers from lessons.json and falls back to any `L<number>` in the file name.
+
+Both were invisible while no baseline existed, because the loop skips a pack whose recorded
+Lessons/ signature is unknown. The baseline recorded at 15:17 today turned the rule on, and the
+first rebuilt pack through it was blocked by the `n` bug - which is how it was found.
+
+Proved after the fix: a rebuilt pack with lesson 5's title blanked and one lesson's bytes changed
+was refused ("lessons.json has no title for lesson(s) 5"); restored, it passes.
+
+## 2026-12-13 — four part documents left behind before the merge existed
+
+The merge is a ratchet: it only fires when a pack's Lessons/ change in that deploy. Four parts
+were rebuilt earlier today, before the merge existed, so their part route still served the old
+document. Found by comparing every part's served part document with the sum of its EN lessons,
+for packs whose lessons average 12+ pages (a rebuilt pack, not the original 8-page design):
+
+| part | part document before | lessons | after |
+|---|---|---|---|
+| phys/1/1 | 9 pages | 18, 382 pages | 382 |
+| msk/1/2 | 5 pages | 18, 406 pages | 406 |
+| surg/1/1 | 5 pages | 10, 160 pages | 160 |
+| anat/2/1 | 128 pages | 16, 342 pages | 342 |
+
+All four merged, indexed and deployed in a8adf571, read back through /pf. No other part is in
+that state: 4 of 1,472, and the test that found them is the one the gate now runs.
+
+## 2026-12-13 — a paid pack that carried no lessons.json
+
+msk ch1 p2 and msk ch1 p3 arrived without lessons.json, and the title rule refuses a rebuilt pack
+without one. Both were given a lessons.json built from the titles the catalogue already publishes
+(packs/index/msk.json), with pages and words measured from the files in the pack - no title was
+invented and none was edited. msk ch1 p3's L07-L18 are still one-page stubs, so its part document
+is 133 pages: six real lessons and twelve stubs, which is the part's actual state.
+
+## 2026-12-13 — Actions minutes: what spent them
+
+Every workflow run on mye-med-source after 10:14 was refused before it started - "The job was not
+started because recent account payments have failed or your spending limit needs to be increased" -
+including the two Android builds (runs #54 and #55). The workflows, triggers and path filters were
+all correct; the account's included Actions usage was gone.
+
+December 1-13: Actions Linux 1,914.33 min ($11.49), Windows 65 min ($0.65), storage 465.52 GB-hr
+($0.16) - $12.29 gross against $12.29 of included usage, billed $0. By repository: mye-med-media
+$10.79, mye-med-source $1.34, mye-med-installers $0.17. mye-med-media has no scheduled workflow;
+its 136 build-native runs at 17-30 minutes each were all dispatched by hand, plus appa-verify #3 at
+1h30 and #6 at 50m. So the account ran out of minutes on repeated manual native builds in another
+repository, and the Android build students need was the thing refused.
+
+A native build is dispatched deliberately, one at a time, not to see whether something works.

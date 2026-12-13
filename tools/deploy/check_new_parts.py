@@ -83,8 +83,12 @@ def pack_titles(zpath):
                 return None
             out = {}
             for e in json.loads(zf.read("lessons.json")):
+                # Rebuilt packs number their entries "lesson"; older ones used "n". Reading
+                # only one of the two made every rebuilt pack look untitled, which is why
+                # this rule has to accept both.
                 try:
-                    out[int(e.get("n", 0))] = e.get("title_en") or ""
+                    num = e.get("lesson", e.get("n", 0))
+                    out[int(num)] = e.get("title_en") or ""
                 except Exception:
                     pass
             return out
@@ -93,13 +97,30 @@ def pack_titles(zpath):
 
 
 def lesson_row_numbers(zpath):
+    """The lesson numbers a pack serves.
+
+    Taken from lessons.json when it is there, because the file names are not reliable:
+    only some packs name their lessons L01_..., others carry Anatomy_Ch4_Part1_L01_EN.pdf,
+    and matching the name shape made every such pack look like it served no lessons at all -
+    so the title rule below silently passed them. Fall back to any L<number> in the name.
+    """
     nums = []
     try:
         with zipfile.ZipFile(zpath) as zf:
-            for n in zf.namelist():
-                m = re.match(r"Lessons/L(\d+)", n)
-                if m and n.lower().endswith(".pdf"):
-                    nums.append(int(m.group(1)))
+            names = zf.namelist()
+            if "lessons.json" in names:
+                try:
+                    for e in json.loads(zf.read("lessons.json")):
+                        num = e.get("lesson", e.get("n"))
+                        if num is not None:
+                            nums.append(int(num))
+                except Exception:
+                    nums = []
+            if not nums:
+                for n in names:
+                    m = re.search(r"(?:^|/)L(\d+)[^/]*\.pdf$", n, re.I)
+                    if m:
+                        nums.append(int(m.group(1)))
     except Exception:
         pass
     return sorted(set(nums))
@@ -292,9 +313,14 @@ def main():
         if len(bits) != 3:
             print("REBUILT PART IGNORED (want subject/ch/part): %s" % r)
             continue
-        p = os.path.join(a.tree, "packs", "%s-ch%s-p%s.zip" % (bits[0], bits[1], bits[2]))
-        if not os.path.isfile(p):
-            print("REBUILT PART NOT FOUND: %s" % p)
+        p = None
+        for d in ("packs", "paid-packs"):
+            q = os.path.join(a.tree, d, "%s-ch%s-p%s.zip" % (bits[0], bits[1], bits[2]))
+            if os.path.isfile(q):
+                p = q
+                break
+        if not p:
+            print("REBUILT PART NOT FOUND: %s/%s/%s" % (bits[0], bits[1], bits[2]))
             continue
         changed.append(p)
     rows = spartm_rows(a.tree)
@@ -335,7 +361,7 @@ def main():
             swapped.append(p)          # Lessons/ content differs from what is published
     if swapped:
         print("packs whose Lessons/ content changed in this tree: %d" % len(swapped))
-    for p in new + changed + swapped:
+    for p in dict.fromkeys(new + changed + swapped):
         rel = os.path.relpath(p, a.tree).replace(os.sep, "/")
         sig = lessons_sig(p)
         if rel not in before and not sig:
@@ -364,7 +390,7 @@ def main():
     # 13 Dec 2026 anat ch4 p1 was rebuilt twice and the part route went on serving a
     # 128-page document while the lessons totalled 218, and the index told the student the
     # part had 9 pages. Both are refused here for any pack this deploy changes.
-    for p in new + changed + swapped:
+    for p in dict.fromkeys(new + changed + swapped):
         st = merged_state(a.tree, p)
         if not st:
             continue

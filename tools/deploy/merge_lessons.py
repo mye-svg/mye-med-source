@@ -46,6 +46,15 @@ def part_of(zpath):
     return (m.group(1), m.group(2), m.group(3)) if m else None
 
 
+def pack_path(tree, subj, ch, part):
+    """A pack lives under packs/ when it is free and under paid-packs/ once it is paid."""
+    for d in ("packs", "paid-packs"):
+        p = os.path.join(tree, d, "%s-ch%s-p%s.zip" % (subj, ch, part))
+        if os.path.isfile(p):
+            return p
+    return None
+
+
 def index_parts(tree):
     p = os.path.join(tree, "content-index.json")
     try:
@@ -161,9 +170,9 @@ def changed_packs(tree, manifest, declared):
         if len(bits) != 3:
             print("DECLARED PART IGNORED (want subject/ch/part): %s" % d)
             continue
-        p = os.path.join(tree, "packs", "%s-ch%s-p%s.zip" % (bits[0], bits[1], bits[2]))
-        if not os.path.isfile(p):
-            print("DECLARED PART NOT FOUND: %s" % p)
+        p = pack_path(tree, bits[0], bits[1], bits[2])
+        if not p:
+            print("DECLARED PART NOT FOUND: %s/%s/%s" % (bits[0], bits[1], bits[2]))
             continue
         out.setdefault(p, "declared")
     return out
@@ -209,7 +218,10 @@ def main():
             if len(bits) != 3:
                 print("DECLARED PART IGNORED (want subject/ch/part): %s" % d)
                 continue
-            p = os.path.join(tree, "packs", "%s-ch%s-p%s.zip" % (bits[0], bits[1], bits[2]))
+            p = pack_path(tree, bits[0], bits[1], bits[2])
+            if not p:
+                print("DECLARED PART NOT FOUND: %s/%s/%s" % (bits[0], bits[1], bits[2]))
+                continue
             targets[p] = "declared"
     if not targets:
         print("MERGE: no pack changed in this tree, nothing to rebuild")
