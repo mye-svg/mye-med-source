@@ -193,3 +193,23 @@ its 136 build-native runs at 17-30 minutes each were all dispatched by hand, plu
 repository, and the Android build students need was the thing refused.
 
 A native build is dispatched deliberately, one at a time, not to see whether something works.
+
+## 2026-12-13 — the membership gate: a lesson file with no row is worse than a stub
+
+tools/deploy/check_index_parity.py, wired into pages_deploy.sh (exit 28). For every pack, in both
+languages: every Lessons/*.pdf must be named by a shard row, and every shard row naming a
+Lessons/... path must name a file the pack carries. Membership, not counts - the four records use
+three different shapes (lesson rows, a file list, and /dl/ paths on 20 parts), so a rule of "four
+equal numbers" blocked 1,742 part-languages for bookkeeping and would have been switched off.
+
+Rules that keep it honest:
+- a part whose rows are all /dl/ paths is served through that door; the pack copy is a second
+  door to the same lesson, so only the /dl/ files' existence is checked;
+- a language the part does not serve at all (pack carries AR, shard has no AR row) is counted,
+  never blocked - that is a product decision, not an invisible file;
+- content-index gaps are counted, not blocked, for the same shape reason.
+
+Proved both ways on anat ch4 p1: adding one lesson PDF with no row was refused ("1 lesson file(s)
+in the pack that no row names"); removing L16 while its row stayed was refused ("1 row(s) name a
+file the pack does not carry"); restored, it passes. Tree today: 198 part-languages out of parity,
+92 of them with invisible files (608 files), 106 carrying a language the part does not serve.

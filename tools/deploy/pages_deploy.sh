@@ -85,7 +85,15 @@ fi
 # page renders. Results are cached per URL, so a deploy only pays for new or changed images;
 # the first run after a long gap checks all 17k and takes a couple of minutes.
 if [ "${MYE_SKIP_IMG_GATE:-}" != "1" ]; then
-  if ! python3 "$(dirname "$0")/check_img_assets.py" --tree . --cache /tmp/mye/img-check-cache.json; then
+  # Every lesson PDF a pack carries must be named by a row, and every row must name a file that
+# exists. The plastics fault was ten lesson files and six rows: every record agreed with every
+# other record and all of them disagreed with the pack, so four lessons were unreachable and
+# nothing looked wrong. Blocks for a part this deploy touches; counts the rest.
+if ! python3 "$(dirname "$0")/check_index_parity.py" --tree .; then
+  echo "PUBLISH REFUSED: a part this deploy touches carries a lesson file no row names, or a row that names no file"; exit 28
+fi
+
+if ! python3 "$(dirname "$0")/check_img_assets.py" --tree . --cache /tmp/mye/img-check-cache.json; then
     echo "DEPLOY REFUSED: a practical card advertises an image that does not resolve (see the ids above)"; exit 26
   fi
 fi
