@@ -1,36 +1,34 @@
-# Re-signing the release manifest (open item)
+# The published verification material (corrected 13 Dec 2026)
 
-## What is broken right now
+## What is actually wrong
 
-`https://mye-med.pages.dev/version.json` does not verify against the signature files
-served next to it:
+Earlier the same night this document said the desktop update path was blocked. **That was
+wrong**, and it came from a verifier that checked the signature against the `.pub` file
+served on the site instead of the key the app pins. The corrected picture:
 
 | check | result |
 | --- | --- |
-| `version.json.pub` fingerprint | `845c0267ee7b52fe…` — an **old** key, not the pinned Ed25519 key |
-| Ed25519 signature over the manifest bytes | does not verify |
-| RSA signature over the manifest bytes | does not verify |
-| `exe` / `apk` sha256 vs the manifest | both match (the artifacts are fine) |
+| key the app pins (`UPDATE_PUBKEY_SPKI` in `main.js`) | `209159e3…` (`IJFZ41hQ…`) |
+| `version.json.sig` under **the app's pinned key** | **verifies — the app accepts the manifest** |
+| `version.json.pub` served on the site | `845c0267…` (`hFwCZ+57…`) — an **old** key |
+| `version.json.sig` under the served `.pub` | fails, because the served `.pub` is stale |
+| `version.json.rsa.pub` | `27df86af…` (`J9+Gr3…`) — the pinned RSA key |
+| `version.json.rsa.sig` | **512 bytes** — a 4096-bit signature, but the served key is 3072-bit (384-byte signatures). The pair cannot verify, and the app does not use RSA at all. |
 
-Measured with `node scripts/verify-release.mjs` against the live site on 13 Dec 2026,
-and reproduced against the identical local bytes (sha256 `1a650de0…`), so this is a
-stale signature, not a serving artifact.
+So the client works and the published verification material does not. Nothing needs
+re-signing; two small things need fixing:
 
-## Blast radius: nothing installs itself
+1. **Publish `version.json.pub` as the key the app pins** (`209159e3…`). It is public
+   material; serving the old one makes every outside verifier read a key that cannot work.
+2. **The RSA pair is inconsistent**: signature from a 4096-bit key, public key 3072-bit.
+   The app never reads it, so either re-sign it with the pinned 3072 key or drop it.
 
-`main.js` gates the install on the signature, in two places:
+## Why this matters anyway
 
-* `autoUpdater.on('update-downloaded')` calls `signedManifest()`. With no valid
-  manifest, `want` is empty, `good` stays false, it writes
-  `update rejected: manifest signature or sha512 check failed` to
-  `%APPDATA%/MYE_N/updater.log` and returns. `_updVerified` is never set.
-* `app.on('mm-restart')` only calls `quitAndInstall` when `_updVerified` is true, and
-  `autoInstallOnAppQuit = false`.
-* The second path (`siteVersionCheck` → `selfUpdate`) also needs `signedManifest()`
-  and shows the toast "تحديث مرفوض: الماني‌فست غير موقّع".
-
-So a 9.0.85/9.0.86 desktop install downloads nothing it will accept. The Windows
-installer still downloads from `/exe/` by hand, and the site still loads live.
+The app is fine; anyone auditing the release from outside is not. A student, a reviewer or
+an antivirus vendor who checks the manifest with the material the site publishes gets
+"signature invalid" and concludes the release is tampered with. The fix is a file whose
+content is already public.
 
 ## Keys
 
