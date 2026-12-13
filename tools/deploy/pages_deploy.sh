@@ -28,6 +28,13 @@ cd "$TREE" || exit 13
 export CLOUDFLARE_API_TOKEN=$(cat /home/sandbox/.vault/cloudflare-api-token-677521/password)
 export CLOUDFLARE_ACCOUNT_ID=$(cat /home/sandbox/.vault/cloudflare-api-token-677521/account 2>/dev/null || echo bb4e7184eb527fd010fdcb596f4d23ff)
 
+# A deploy tree staged with `cp -al` shares lessons.json with every tree it came from, so an
+# edit made here would also be an edit there (and once shipped rows nobody staged). Say it.
+if [ -f lessons.json ]; then
+  NL=$(stat -c %h lessons.json)
+  [ "$NL" -le 1 ] || echo "WARNING: lessons.json in this tree has $NL hardlinks - an edit here also changed another tree. Stage with tools/deploy/stage_tree.sh."
+fi
+
 # Manifest trust material. The app verifies version.json with the Ed25519 key compiled into
 # it (UPDATE_PUBKEY_SPKI in desktop/shipped-9.0.43/main.js). The .pub the site publishes is
 # what every outside verifier reads instead, so it must be that same key - a stale one makes
