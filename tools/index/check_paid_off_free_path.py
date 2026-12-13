@@ -78,16 +78,18 @@ def main():
         try:
             subj, ch, p = key.split('/')
         except ValueError:
-            print(f'BAD KEY {key}: expected subject/chapter/part'); bad += 1; continue
+            # A bare subject key (`msk`, `pgnutrition`) gates the whole subject, not one part.
+            # It has no zip of its own, so it is listed, not counted as a violation.
+            print(f'SUBJECT KEY {key}: gates the whole subject, no part zip to probe'); continue
         fz = status(FREE_ZIP.format(base=a.base, subj=subj, ch=ch, p=p))
         fl = status(FREE_LOOSE.format(base=a.base, subj=subj, ch=ch, p=p))
         pz = status(PAID_ZIP.format(base=a.base, subj=subj, ch=ch, p=p))
         line = f'{key:24} free_zip={fz} free_loose={fl} paid_no_token={pz}'
         problems = []
-        if fz != 404:
-            problems.append(f'/packs/{subj}-ch{ch}-p{p}.zip returns {fz}, must be 404 - the part is paid but still free')
-        if fl != 404:
-            problems.append(f'/packs/{subj}/ch{ch}/p{p}/merged_EN.pdf returns {fl}, must be 404 - the loose copy is still free')
+        if fz not in (401, 404):
+            problems.append(f'/packs/{subj}-ch{ch}-p{p}.zip returns {fz}, must be 401 or 404 - the part is paid but still free')
+        if fl not in (401, 404):
+            problems.append(f'/packs/{subj}/ch{ch}/p{p}/merged_EN.pdf returns {fl}, must be 401 or 404 - the loose copy is still free')
         if pz != 401:
             problems.append(f'/paid-packs/{subj}-ch{ch}-p{p}.zip returns {pz} without a token, must be 401')
         if a.token:
