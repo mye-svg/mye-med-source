@@ -176,7 +176,6 @@ jobs:
           Write-Host 'PASS  stale key deleted, valid MYE_N key kept, unrelated key kept, uninstaller written'
 
       - name: Publish the exe to a release
-        if: always()
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
