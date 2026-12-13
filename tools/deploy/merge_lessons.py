@@ -245,7 +245,10 @@ def main():
                 was = pages(zf.read(target))
             except KeyError:
                 was = 0
-            if was == want:
+            # A declared rebuild is rebuilt even when the page count matches: a lesson replaced
+            # by a corrected file of the same length leaves a part document that has the right
+            # number of pages and the wrong content, which no size check can see.
+            if was == want and why != "declared":
                 print("MERGE OK (already whole): %s %s %d pages = %d lesson pages"
                       % (os.path.basename(zpath), target, was, want))
             else:
