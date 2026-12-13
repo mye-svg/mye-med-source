@@ -241,3 +241,23 @@ for that rather than for an exception.
 Its first real use refused 6 of 9 anes parts: each pack carries Lessons/L07_EN.pdf to L10_EN.pdf
 that no row names. So indexing is a precondition for sweeping a part that carries invisible files,
 which reverses the order those two jobs were planned in. Index first, sweep second.
+
+## 2026-12-13 — the packager writes the same lesson twice, and writes files it never indexes
+
+Root of both the duplicate copies and part of the invisible-file count: a pack can carry
+Lessons/L02_..._EN.pdf and Lessons/L02_..._AR_v2.pdf for the same lesson, and can carry lesson
+PDFs whose names never reach lessons.json, the shard or content-index. 202 of the orphan files
+found are second copies of lessons that already have a row; 93 more are lessons with no row whose
+own first line is not a usable title.
+
+This belongs in the packager as a gate, not in a cleanup every few weeks: a pack must not write a
+lesson file it does not index, and must not write a second copy of a lesson it already carries.
+Nothing was deleted - removing a duplicate copy is Mohamed's decision.
+
+## 2026-12-13 — the orphan indexer mis-filed Arabic lessons as English
+
+tools/deploy/index_orphans.py classified a lesson as English unless its name ended exactly
+"_AR.pdf", so files named L01_AR_v2.pdf were indexed as English rows carrying Arabic titles. 55
+rows were written and then removed from the shard and content-index (commit a9c9dbe's tool, fixed
+in the same run; the files themselves were never touched). Any tool that splits lessons by
+language must match _AR anywhere in the name, not only at the end.
