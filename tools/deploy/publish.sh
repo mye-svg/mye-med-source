@@ -51,8 +51,34 @@ if [ -f "$MIRROR/lessons.json" ]; then
   fi
 fi
 
+# Part gate: a part publishes only when it is whole. A part that is NEW on the site
+# and not whole blocks; existing parts warn and are counted, because the index files
+# still carry invented counts and a hard block there would stop every publish.
+BASELINE="${MYE_LIVE_LESSONS:-/tmp/mye/live-lessons.json}"
+if curl -fsS --max-time 20 "https://mye-med.pages.dev/lessons.json?cb=$(date +%s)" -o "$BASELINE.tmp" 2>/dev/null; then
+  mv "$BASELINE.tmp" "$BASELINE"
+else
+  echo "PART GATE: live lessons.json unreadable - new-part blocking runs on the last saved copy, or is skipped"
+fi
+if ! python3 "$(dirname "$0")/../index/check_parts.py" --root "$MIRROR" --index lessons.json \
+     --catalog packs/index --baseline "$BASELINE"; then
+  echo "PUBLISH REFUSED: a part that is new on the site is not whole"; exit 17
+fi
+
+# Deletion gate: a Pages deploy replaces the whole file set, so any file live today
+# that this tree does not contain would disappear. Name it and stop instead.
+MANIFEST="${MYE_MANIFEST:-/tmp/mye/published-manifest.json}"
+if ! python3 "$(dirname "$0")/tree_manifest.py" check --tree "$MIRROR" --manifest "$MANIFEST"; then
+  echo "PUBLISH REFUSED: this tree would delete files that are live now (list owner-approved ones in MYE_ALLOW_DELETE)"; exit 18
+fi
+
 [ "$MODE" = "check" ] && exit 0
 export CLOUDFLARE_API_TOKEN=$(cat /home/sandbox/.vault/cloudflare-api-token-677521/password)
 export CLOUDFLARE_ACCOUNT_ID=bb4e7184eb527fd010fdcb596f4d23ff
 mv "$VERDICT" "$VERDICT.used.$(date +%s)"
-"$WR" pages deploy . --project-name=mye-med --branch main --commit-dirty=true
+# Deploy through the one wrapper: it runs from inside the tree (wrangler resolves
+# functions/ from the working directory) and verifies the proxied routes afterwards.
+if ! MYE_PUBLISH_RUN=1 bash "$(dirname "$0")/pages_deploy.sh" "$MIRROR" mye-med; then
+  echo "PUBLISH FAILED: the deploy did not pass its own route smoke check"; exit 19
+fi
+python3 "$(dirname "$0")/tree_manifest.py" record --tree "$MIRROR" --manifest "$MANIFEST"
