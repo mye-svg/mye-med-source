@@ -6,8 +6,20 @@ async function paidLoad(){
   const r=await fetch('api/partpaid');const j=await r.json();
   if(!r.ok){l.textContent='';m.textContent=(j.error==='storage')?'مفيش ربط تخزين للطابور (PAIDKV).':'مش مسجّل دخول.';return}
   m.textContent='';
-  if(!j.paid||!j.paid.length){l.innerHTML='<span class="mut">مفيش جزء مدفوع دلوقتي — كل الأجزاء مجاني.</span>';return}
-  l.innerHTML=j.paid.map(function(x){return '<div class="row" style="justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0"><b>'+x.key+'</b><span class="mut">'+x.state+'</span><button type="button" style="flex:0 0 auto;padding:6px 12px" onclick="paidToggle(\''+x.key+'\',false)">رجّعه مجاني</button></div>'}).join('');
+  var html='';
+  var jobs=(j.jobs||[]).filter(function(x){return x.state==='queued'||x.state==='running'||x.state==='failed'});
+  if(jobs.length){
+   html+='<div style="margin-bottom:8px"><b>الطابور</b></div>';
+   html+=jobs.map(function(x){
+    var mins=x.age===null?'?':Math.round(x.age/60);
+    var txt=x.state==='queued'?(x.late?'مستنية منفّذ — اتأخرت':'في الطابور')+(mins!=='?'?' ('+mins+' د)':''):x.state;
+    var col=x.late?'var(--warn)':(x.state==='failed'?'var(--errc)':'var(--mut)');
+    return '<div class="row" style="justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0"><b>'+x.key+'</b><span style="color:'+col+'">'+x.action+' · '+txt+'</span></div>';
+   }).join('');
+  }
+  if(!j.paid||!j.paid.length){html+='<span class="mut">مفيش جزء مدفوع دلوقتي — كل الأجزاء مجاني.</span>';l.innerHTML=html;return}
+  html+=j.paid.map(function(x){return '<div class="row" style="justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0"><b>'+x.key+'</b><span class="mut">'+x.state+'</span><button type="button" style="flex:0 0 auto;padding:6px 12px" onclick="paidToggle(\''+x.key+'\',false)">رجّعه مجاني</button></div>'}).join('');
+  l.innerHTML=html;
  }catch(e){m.textContent='مش عارف أقرأ الطابور.'}
 }
 async function paidToggle(key,paid){
