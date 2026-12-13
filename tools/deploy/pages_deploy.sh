@@ -58,6 +58,14 @@ if [ -f version.json.pub ]; then
   echo "pre-deploy ok: version.json.pub is the key the app pins"
 fi
 
+# Parts: a pack that is NEW in this deploy must be whole (its merged PDF matches its
+# lessons) and visible (a SPARTM row for every language it carries). The rest of the
+# tree's debt is counted on every run so it stays visible without stopping work.
+MANIFEST="${MYE_MANIFEST:-/tmp/mye/published-manifest.json}"
+if ! python3 "$(dirname "$0")/check_new_parts.py" --tree . --manifest "$MANIFEST"; then
+  echo "PUBLISH REFUSED: a pack that is new in this deploy is not whole or has no SPARTM row"; exit 25
+fi
+
 OUT=$("$WR" pages deploy . --project-name="$PROJ" --branch main --commit-dirty=true 2>&1)
 RC=$?
 echo "$OUT" | tail -12
