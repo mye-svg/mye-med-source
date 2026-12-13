@@ -26,7 +26,10 @@ SPARTM = re.compile(r"SPARTM\s*=\s*(\[\[.*?\]\])\s*;", re.S)
 
 
 def spartm_rows(tree):
-    p = os.path.join(tree, "index.html")
+    # The array lives in data/spdfn.js, which index.html loads and which js/app.js reads as
+    # the global SPARTM. It has not been in index.html for some time: the root document there
+    # contains zero occurrences, so this read found nothing and refused every new part.
+    p = os.path.join(tree, "data", "spdfn.js")
     if not os.path.isfile(p):
         return set()
     s = open(p, encoding="utf-8", errors="replace").read()
