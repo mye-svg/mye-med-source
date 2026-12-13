@@ -32,16 +32,39 @@ fi
 BYTES=$(stat -c%s "$APK")
 MD5=$(md5sum "$APK" | cut -d' ' -f1)
 
-if gh release view "$TAG" --repo "$REPO" >/dev/null 2>&1; then
+[ -n "${GH_TOKEN:-}" ] || { echo "REFUSED: GH_TOKEN is not set"; exit 26; }
+
+if curl -s -o /dev/null -w '%{http_code}' -H "Authorization: Bearer $GH_TOKEN" \
+     "https://api.github.com/repos/$REPO/releases/tags/$TAG" | grep -q '^200$'; then
   echo "REFUSED: release $TAG already exists in $REPO - publishing would not be reversible"
   echo "         for phones that already fetched the old asset under this tag."
   exit 23
 fi
 
-gh release create "$TAG" "$APK#$NAME" --repo "$REPO" \
-  --title "MYE MED Android $V" \
-  --notes "Android $V. APK served at https://mye-med.pages.dev/apk/$NAME" \
-  || exit 24
+# The asset NAME is what /apk resolves; a release label is not a name. gh release create
+# <file>#<label> sets the label and keeps the file's own name, so an APK uploaded that way
+# lands as app-release.apk and the route 404s - which is exactly what the smoke test below
+# caught on the first attempt. The asset is uploaded through the API with the name spelled out.
+RID=$(curl -sS -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+  --data "$(jq -n --arg t "$TAG" --arg n "MYE MED Android $V" --arg b "Android $V. APK served at https://mye-med.pages.dev/apk/$NAME" \
+     '{tag_name:$t,name:$n,body:$b,draft:false,prerelease:false}')" \
+  "https://api.github.com/repos/$REPO/releases" | jq -r '.id // empty')
+[ -n "$RID" ] || { echo "REFUSED: the release could not be created"; exit 24; }
+
+UP=$(curl -sS -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+  -H "Content-Type: application/vnd.android.package-archive" --data-binary @"$APK" \
+  "https://uploads.github.com/repos/$REPO/releases/$RID/assets?name=$NAME")
+GOT_NAME=$(printf '%s' "$UP" | jq -r '.name // empty')
+GOT_SHA=$(printf '%s' "$UP" | jq -r '.digest // empty' | sed 's/^sha256://')
+GOT_SIZE=$(printf '%s' "$UP" | jq -r '.size // empty')
+if [ "$GOT_NAME" != "$NAME" ] || [ "$GOT_SHA" != "$WANT" ] || [ "$GOT_SIZE" != "$BYTES" ]; then
+  echo "REFUSED: the uploaded asset is not the file that was checked"
+  echo "         name=$GOT_NAME (want $NAME) sha=$GOT_SHA (want $WANT) size=$GOT_SIZE (want $BYTES)"
+  echo "         the release $TAG is left in place so it can be deleted deliberately:"
+  echo "         gh release delete $TAG --repo $REPO --yes --cleanup-tag"
+  exit 27
+fi
+echo "asset $GOT_NAME uploaded: $GOT_SIZE bytes, sha256 $GOT_SHA"
 
 # prove the route answers before anyone is told it is live
 code=$(curl -s -o /dev/null -w '%{http_code}' -r 0-1023 "https://mye-med.pages.dev/apk/$NAME")
