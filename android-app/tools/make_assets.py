@@ -248,6 +248,80 @@ def pull_runtime_files():
     if missing:
         die('the app would ask for these at runtime and they are not in the tree:\n  ' + '\n  '.join(missing))
 
+
+def pull_check_list():
+    """Fetch every path the build's own asset check looks for.
+
+    check_assets.py decides what the app must carry by scanning the bundled page and JS for quoted
+    paths like "vendor/pdf.min.js", plus a small REQUIRED_EXTRA list. Walking the markup's src/href
+    attributes found only part of that, so the two disagreed and the build died at the last step
+    with 456 paths the site serves and the APK did not. This uses check_assets' own pattern, so the
+    fetcher and the checker cannot drift apart.
+
+    One pass is not enough: a file fetched in a pass can itself name more paths, while the checker
+    always runs over the finished tree. So this repeats until a pass adds nothing - otherwise the
+    build dies at the last step on paths the first pass never saw (four vendor files, 9.0.88).
+    """
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import check_assets
+
+    wrote = added = 0
+    kept = set()
+    dead, missing = set(), set()
+    for _pass in range(5):
+        refs = set(check_assets.referenced(check_assets.page_text(check_assets.assets_root())))
+        refs |= set(check_assets.REQUIRED_EXTRA)
+        fetched_this_pass = 0
+        for rel in sorted(refs):
+            dest = os.path.join(OUT, rel)
+            if os.path.isfile(dest):
+                kept.add(rel)
+                continue
+            try:
+                data = get(SITE + '/' + rel)
+            except urllib.error.HTTPError as e:
+                (dead if e.code == 404 else missing).add('%s (HTTP %d)' % (rel, e.code))
+                continue
+            except Exception as e:
+                missing.add('%s (%s)' % (rel, e))
+                continue
+            d = os.path.dirname(dest)
+            if d:
+                os.makedirs(d, exist_ok=True)
+            with open(dest, 'wb') as f:
+                f.write(data)
+            wrote += 1
+            fetched_this_pass += 1
+            added += len(data)
+        if fetched_this_pass == 0:
+            break
+    print('check list: %d fetched (%.1f MB) in %d pass(es), %d already carried, %d dead on the site'
+          % (wrote, added / 1048576.0, _pass + 1, len(kept), len(dead)))
+    if dead:
+        print('check list: %d path(s) the page names and the site 404s - not in the app either' % len(dead))
+    if missing:
+        die('the build\'s own asset check would fail on these:\n  ' + '\n  '.join(sorted(missing)))
+
+
+# Content that changes often is carried by the content archive (the zip the app syncs into
+# filesDir/content, which LocalServer serves ahead of the APK's assets), not baked into the
+# package: shipping it inside the APK made every content change a huge download.
+ARCHIVE_PATHS = ['data/qpdf-0.js', 'data/qpdf-1.js', 'data/spdf-1.js', 'data/spart-0.js', 'data/spart-2.js', 'data/a3dsys-0.js', 'data/study-notes.json', 'practical/data.json']
+
+
+def move_archive_payload_out():
+    """Delete the archive payload from the APK tree; the content archive carries it."""
+    removed = 0
+    freed = 0
+    for rel in ARCHIVE_PATHS:
+        dest = os.path.join(OUT, rel)
+        if os.path.isfile(dest):
+            freed += os.path.getsize(dest)
+            os.remove(dest)
+            removed += 1
+    print('archive: %d file(s) left out of the APK, %.1f MB carried by the content archive instead'
+          % (removed, freed / 1048576.0))
+
 def sync_drama():
     """Pull the drama player from the live site.
 
@@ -330,6 +404,8 @@ def main():
 
     pull_referenced(html, css_seen)
     pull_runtime_files()
+    pull_check_list()
+    move_archive_payload_out()
 
     payload = 0
     payload += write_payload('/practical/data.json', 'practical/data.json')

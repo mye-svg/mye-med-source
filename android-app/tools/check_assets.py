@@ -18,6 +18,12 @@ import urllib.request
 
 BASE = "https://mye-med.pages.dev/"
 UA = {"User-Agent": "MYE_MED-asset-check"}
+
+# Paths deliberately carried by the content archive rather than the APK. They are not missing
+# when the APK lacks them, and anything that is neither in the APK nor in this list still
+# fails the check, so the exemption cannot silently grow into 'ignore everything'.
+ARCHIVE_PATHS = frozenset(['data/qpdf-0.js', 'data/qpdf-1.js', 'data/spdf-1.js', 'data/spart-0.js', 'data/spart-2.js', 'data/a3dsys-0.js', 'data/study-notes.json', 'practical/data.json'])
+
 REQUIRED_EXTRA = ("salah/sounds/adhan-cairo.mp3", "version.json")  # built at runtime / read at boot, no literal in the page
 TOP = ("packs", "data", "vendor", "practical", "pdf5", "ospe", "rad", "dis", "icons", "js", "css")
 PAT = re.compile(r"""["'`]((?:%s)/[A-Za-z0-9._/-]+\.[A-Za-z0-9]{1,5})["'`]""" % "|".join(TOP))
@@ -72,6 +78,8 @@ def main():
     root = assets_root()
     refs = sorted(referenced(page_text(root)) | set(REQUIRED_EXTRA))
     missing = [r for r in refs if not os.path.isfile(os.path.join(root, r))]
+    archived = [r for r in missing if r in ARCHIVE_PATHS]
+    missing = [r for r in missing if r not in ARCHIVE_PATHS]
     gaps, stale, unknown = [], [], []
     for path in missing:
         code = live_status(path)
@@ -81,8 +89,10 @@ def main():
             stale.append(path)
         else:
             unknown.append((path, code))
-    print("asset check: %d paths referenced, %d carried, %d missing"
-          % (len(refs), len(refs) - len(missing), len(missing)))
+    print("asset check: %d paths referenced, %d carried, %d in the content archive, %d missing"
+          % (len(refs), len(refs) - len(missing) - len(archived), len(archived), len(missing)))
+    for p in archived:
+        print("  ARCHIVE    %s  (carried by the content archive, not the APK)" % p)
     for p in gaps:
         print("  REAL GAP   %s  (live 200, not in the APK)" % p)
     for p in stale:

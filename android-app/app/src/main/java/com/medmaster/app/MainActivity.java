@@ -16,6 +16,7 @@ import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.FrameLayout;
+import android.widget.Toast;
 
 import java.io.ByteArrayInputStream;
 import java.io.InputStream;
@@ -34,11 +35,60 @@ public class MainActivity extends Activity {
 
     private WebView wv;
     private LocalServer server;
-    private boolean fellBackToFiles = false;
+    /** 0 = the bundled copy on the loopback server, 1 = it was restarted once, 2 = the live site. */
+    private int stage = 0;
+    private static final String LIVE_SITE = "https://mye-med.pages.dev/";
+
+    private GateView gate;
 
     @SuppressLint({"SetJavaScriptEnabled", "SetJavaScriptCanOpenWindowsAutomatically"})
     @Override protected void onCreate(Bundle state) {
         super.onCreate(state);
+        // A fresh install has no archive: eight large content files now come from the network
+        // instead of the APK. Until every one of them is on disk, nothing is started - no local
+        // server, no page, and so no error page either. The student sees the download and its
+        // progress, never a page that cannot draw itself.
+        if (!ArchiveGate.complete(this)) {
+            Log.i(TAG, "archive incomplete, gate closed: " + ArchiveGate.missing(this));
+            gate = new GateView(this);
+            gate.setOnRetry(new View.OnClickListener() {
+                @Override public void onClick(View v) { startArchiveSync(); }
+            });
+            setContentView(gate.root);
+            if (ArchiveSync.isRunning()) gate.setResuming();
+            else startArchiveSync();
+            return;
+        }
+        startShell();
+    }
+
+    private void startArchiveSync() {
+        gate.setRetryVisible(false);
+        gate.setStarting();
+        ArchiveSync.start(this, new ArchiveSync.Progress() {
+            @Override public void onProgress(final long got, final long total, final String phase) {
+                runOnUiThread(new Runnable() {
+                    @Override public void run() { gate.setProgress(got, total, phase); }
+                });
+            }
+            @Override public void onDone(final boolean ok, final String reason) {
+                runOnUiThread(new Runnable() {
+                    @Override public void run() {
+                        if (ok && ArchiveGate.complete(MainActivity.this)) {
+                            Log.i(TAG, "archive complete, opening the app");
+                            startShell();
+                        } else {
+                            Log.w(TAG, "archive still incomplete: " + reason);
+                            gate.setFailed(reason);
+                        }
+                    }
+                });
+            }
+        });
+    }
+
+    /** Everything the app does once the content is on disk: the loopback server and the page. */
+    private void startShell() {
         FrameLayout root = new FrameLayout(this);
         wv = new WebView(this);
         root.addView(wv, new FrameLayout.LayoutParams(
@@ -82,17 +132,28 @@ public class MainActivity extends Activity {
             @Override public void onReceivedError(WebView view, WebResourceRequest req, WebResourceError err) {
                 // safety net: restart the loopback server once, then show a plain error page.
                 // There is no file:// fallback any more: the page must always run on the server origin.
-                if (req != null && req.isForMainFrame() && !fellBackToFiles) {
-                    fellBackToFiles = true;
-                    Log.w(TAG, "local page failed (" + err.getDescription() + "), restarting the local server");
+                if (req == null || !req.isForMainFrame()) return;
+                Log.w(TAG, "page failed at stage " + stage + " (" + err.getDescription() + ")");
+                if (stage == 0) {
+                    stage = 1;
                     if (server != null) server.stop();
                     server = new LocalServer(MainActivity.this);
                     if (server.start()) {
                         view.loadUrl("http://127.0.0.1:" + server.port() + "/index.html");
                         return;
                     }
-                    showLocalError(view);
                 }
+                if (stage <= 1) {
+                    // the bundled copy cannot render: offline is already gone, so the live site is
+                    // strictly better than an error page, and it is the only way through a bad install
+                    stage = 2;
+                    Log.w(TAG, "falling back to the live site " + LIVE_SITE);
+                    Toast.makeText(MainActivity.this,
+                            "النسخة المحلية مش قادرة تفتح، بحمّل من الموقع", Toast.LENGTH_LONG).show();
+                    view.loadUrl(LIVE_SITE);
+                    return;
+                }
+                showLocalError(view);
             }
         });
 
@@ -135,6 +196,8 @@ public class MainActivity extends Activity {
             Uri u = req.getUrl();
             String host = u.getHost() == null ? "" : u.getHost();
             if (!SITE_HOST.equals(host)) return null;
+            // on the live fallback the assets are the thing that just failed: let the request go out
+            if (stage >= 2) return null;
             String path = u.getPath();
             if (path == null || path.isEmpty()) path = "/index.html";
             if (path.indexOf('\u0000') >= 0 || path.indexOf("..") >= 0) return null;

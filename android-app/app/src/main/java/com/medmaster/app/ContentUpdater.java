@@ -207,7 +207,7 @@ final class ContentUpdater {
         }
     }
 
-    private static boolean unzip(File zip, File dest) throws Exception {
+    static boolean unzip(File zip, File dest) throws Exception {
         if (!dest.exists() && !dest.mkdirs()) return false;
         String destPath = dest.getCanonicalPath();
         ZipInputStream zin = new ZipInputStream(new FileInputStream(zip));
