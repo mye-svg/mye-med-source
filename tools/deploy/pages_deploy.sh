@@ -76,7 +76,10 @@ MANIFEST="${MYE_MANIFEST:-/tmp/mye/published-manifest.json}"
 if ! python3 "$(dirname "$0")/merge_lessons.py" --tree . --manifest "$MANIFEST" --auto; then
   echo "PUBLISH REFUSED: a changed pack's merged document could not be rebuilt"; exit 27
 fi
-if ! python3 "$(dirname "$0")/check_new_parts.py" --tree . --manifest "$MANIFEST"; then
+# MYE_ALLOW_THIN=1 lets a deliberately thin pack through the page floor. It exists for one
+# case: rebuilding a part DOCUMENT for a part whose lessons are already stubs, where the floor
+# would refuse a pack whose lessons nobody touched. The reason must be in the report.
+if ! python3 "$(dirname "$0")/check_new_parts.py" --tree . --manifest "$MANIFEST" ${MYE_ALLOW_THIN:+--allow-thin}; then
   echo "PUBLISH REFUSED: a pack that is new in this deploy is not whole or has no SPARTM row"; exit 25
 fi
 
