@@ -28,6 +28,29 @@ cd "$TREE" || exit 13
 export CLOUDFLARE_API_TOKEN=$(cat /home/sandbox/.vault/cloudflare-api-token-677521/password)
 export CLOUDFLARE_ACCOUNT_ID=$(cat /home/sandbox/.vault/cloudflare-api-token-677521/account 2>/dev/null || echo bb4e7184eb527fd010fdcb596f4d23ff)
 
+# Manifest trust material. The app verifies version.json with the Ed25519 key compiled into
+# it (UPDATE_PUBKEY_SPKI in desktop/shipped-9.0.43/main.js). The .pub the site publishes is
+# what every outside verifier reads instead, so it must be that same key - a stale one makes
+# a valid release look tampered with. This runs before the upload and refuses to ship.
+EXPECT_ED_PIN="${MYE_EXPECT_ED_PIN:-209159e358506add1e32cf295b5f478e9776bf09fdde43f3636db6bc28b058c7}"
+spki_pin() { # stdin: PEM or base64 SPKI
+  node -e 'let d="";process.stdin.on("data",c=>d+=c).on("end",()=>{const c=require("crypto");try{
+    const k=/BEGIN PUBLIC KEY/.test(d)?c.createPublicKey(d):c.createPublicKey({key:Buffer.from(d.trim(),"base64"),format:"der",type:"spki"});
+    console.log(c.createHash("sha256").update(k.export({type:"spki",format:"der"})).digest("hex"));
+  }catch(e){console.log("ERR")}})'
+}
+if [ -f version.json.pub ]; then
+  GOT=$(spki_pin < version.json.pub)
+  if [ "$GOT" != "$EXPECT_ED_PIN" ]; then
+    echo "DEPLOY REFUSED: version.json.pub is not the key the app pins"
+    echo "  tree serves  ${GOT}"
+    echo "  app pins     $EXPECT_ED_PIN"
+    echo "  fix version.json.pub to the Ed25519 public key matching version.json.sig, or set MYE_EXPECT_ED_PIN when the app's key legitimately changes."
+    exit 24
+  fi
+  echo "pre-deploy ok: version.json.pub is the key the app pins"
+fi
+
 OUT=$("$WR" pages deploy . --project-name="$PROJ" --branch main --commit-dirty=true 2>&1)
 RC=$?
 echo "$OUT" | tail -12
@@ -55,5 +78,11 @@ EXE=$(python3 -c "import json;print(json.load(open('version.json')).get('exe',''
 APK=$(python3 -c "import json;print(json.load(open('version.json')).get('apk',''))" 2>/dev/null)
 [ -n "$EXE" ] && probe "${EXE#$BASE}" '^(200|206)$' 10000000 "windows installer"
 [ -n "$APK" ] && probe "${APK#$BASE}" '^(200|206)$' 10000000 "android apk"
+# Same check against what the site actually serves now, so a stale deployment is caught too.
+PUBLIVE=$(curl -s "$BASE/version.json.pub?cb=$RANDOM")
+if [ -n "$PUBLIVE" ]; then
+  GOTLIVE=$(printf '%s' "$PUBLIVE" | spki_pin)
+  [ "$GOTLIVE" = "$EXPECT_ED_PIN" ] || { echo "SMOKE FAIL: the served version.json.pub is not the key the app pins (${GOTLIVE:0:16}…)"; fail=1; }
+fi
 [ "$fail" = "0" ] || { echo "DEPLOY SMOKE FAILED: the site is deployed but a route the app needs is not answering"; exit 22; }
 echo "DEPLOY OK: files + functions uploaded, routes verified"
