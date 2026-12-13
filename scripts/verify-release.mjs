@@ -65,12 +65,12 @@ try {
   //    under a 3072-bit key, whatever the bytes say).
   try {
     const rsaPub = (await get('/version.json.rsa.pub')).toString('utf8');
-    const rsaSig = await get('/version.json.rsa.sig');
+    const rsaSig = Buffer.from((await get('/version.json.rsa.sig')).toString('utf8').replace(/\s+/g, ''), 'base64');
     const rk = crypto.createPublicKey(rsaPub);
     const got = pin(rsaPub);
     check(got === RSA_PIN, 'rsa: the published .pub is the pinned key', got.slice(0, 16) + '…');
     const keyBytes = Math.ceil(rk.asymmetricKeyDetails.modulusLength / 8);
-    check(rsaSig.length === keyBytes, 'rsa: signature length matches the key size',
+    check(rsaSig.length === keyBytes, 'rsa: decoded signature length matches the key size',
           rsaSig.length + ' byte sig vs ' + keyBytes + ' byte key');
     let ok = false;
     try { ok = crypto.verify('sha256', bytes, rk, rsaSig); } catch (e) { ok = false; }
