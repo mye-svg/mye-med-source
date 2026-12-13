@@ -37,6 +37,8 @@ def main():
     ap.add_argument("--url")
     ap.add_argument("--require", default=",".join(m.decode() for m in MARKERS),
                     help="comma-separated strings that must all appear in the dex (default: %(default)s)")
+    ap.add_argument("--min-count", type=int, default=1,
+                    help="how many times each marker must appear (default 1); raise it or compare runs to catch code being removed")
     a = ap.parse_args()
     if not a.apk and not a.url:
         ap.error("one of --apk or --url is required")
@@ -66,13 +68,18 @@ def main():
             found[s] += data.count(s)
 
     for s in need:
-        print(("found  " if found[s] else "MISSING") + "  " + s.decode() + "  (" + str(found[s]) + ")")
-    missing = [s.decode() for s in need if not found[s]]
+        print(("found  " if found[s] >= a.min_count else "MISSING") + "  " + s.decode() + "  x" + str(found[s]))
+    print("counts: " + ", ".join("%s=%d" % (s.decode(), found[s]) for s in need))
+    missing = [s.decode() for s in need if found[s] < a.min_count]
     if missing:
         print("APK GATE FAILED: the app does not verify the content manifest - missing " + ", ".join(missing))
         print("Do not publish this build: it trusts contentSha256 from an unsigned manifest.")
         return 1
-    print("APK GATE OK: the manifest signature check is present in the shipped dex")
+    print("APK GATE OK: the signature-check code is present in the shipped dex")
+    print("NOTE: presence is an early warning, not proof. A string can sit on a path that never")
+    print("runs, or run and have its result ignored. Only two runtime tests settle it: a valid")
+    print("manifest must be accepted, and a manifest changed by one byte with its old signature")
+    print("must be refused. Ask for both results, not for \"done\".")
     return 0
 
 
