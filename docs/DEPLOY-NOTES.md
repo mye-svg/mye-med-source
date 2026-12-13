@@ -71,3 +71,32 @@ in the rebuild. Rebuilt packs carry titles, so the condition ratchets as the
 rebuild lands. `/downloads/packs-without-titles.json` holds the 1,294 packs and
 the reason for each; re-measure it as the rebuild progresses and watch the
 number fall.
+
+## 2026-12-13 — merged part PDFs do not track their lessons
+
+A rebuilt lesson changes the lesson file and the pack; it never changes the pack's
+merged PDF. anat ch4 p1 was rebuilt twice (L03 26 pages, L04 31 pages) and all three
+merged documents in that pack stayed byte-identical, 46 / 128 / 11 pages, while the 16
+EN lessons now total 218. The part route serves `merged_EN.pdf` (content-index
+partpdfs "anat/4/1/EN"), so the part page shows a document that predates the rebuild.
+Never verify a part rebuild by the part page. Verify the lesson route.
+
+Survey of all 2,139 packs (merged doc page count vs the lesson sum, confirmed against a
+distinctive body line from lesson 1 on 60 packs per class): 1,652 packs carry a merged
+document that is a concatenation of their lessons, 459 carry a separate explanation
+document, 14 ambiguous, 12 have no merged PDF, 2 have no EN lessons. The split follows
+subject families, and it can differ by language inside one pack — anat ch4 p1's AR merged
+is the exact concatenation of its AR lessons while its EN merged documents are separate.
+Data: /downloads/merged-document-survey.csv.
+
+content-index partpdfs also disagrees with the file it names for 1,026 of 1,472 parts:
+604 wrong page numbers (anat/4/1/EN says 9, the file is 128), 408 with no pages field,
+14 naming a file that is not in the pack. /downloads/content-index-partpdf-pages.csv.
+
+## 2026-12-13 — a title read from line 1 of a page is not a title
+
+Rebuilding phys ch1 p1's lessons.json, the first version took the page header
+("MYE_N PHYSIOLOGY · CARDIOVASCULAR · PART 1 · LESSO…") as the lesson title for L11–L18,
+because those pages open with the running header. Eight titles were replaced with titles
+derived from the file names before the pack deployed. Any title extraction from a lesson
+must skip the running header and check that the result is not the document's own header.
