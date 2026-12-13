@@ -106,6 +106,16 @@ print("pack      : %d lessons replaced, merged_EN entries dropped: %d" % (len(fi
 PY
 [ $? -eq 0 ] || exit 1
 
+# 3b. lesson titles -> lessons.json in the pack + the part's row in packs/index/<subj>.json.
+# The old pipeline wrote a 10-row lessons.json for an 18-lesson part and cut titles at 48
+# chars; rebuilding lesson bytes inside that pack kept both defects. Titles come from the
+# kit's meta.title (json beside the PDFs) and only fall back to the PDF's first page.
+# Refuses the whole part when any lesson has no title.
+APPLY=""
+[ "$PUBLISH" = "--publish" ] && APPLY="--apply"
+python3 /tmp/src/tools/index/sync_part_titles.py --tree "$TREE" \
+  --subject "$SUBJ" --chapter "$CH" --part "$PART" --src "$SRC" $APPLY | tail -6 || die "lesson titles"
+
 # 4. size ceiling and the two gates
 SZ=$(stat -c %s "$ZIP")
 [ "$SZ" -lt 26214400 ] || die "pack is $SZ bytes, over the 25 MiB Pages ceiling"
@@ -113,6 +123,25 @@ say "pack size : $SZ bytes ($(python3 -c "print('%.2f' % ($SZ/1048576))") MiB)"
 python3 /tmp/src/tools/index/check_part_merged.py --packs "$TREE/packs" --zip "$ZIP" | tail -2
 MYE_REBUILT_PARTS="$SUBJ/$CH/$PART" python3 /tmp/src/tools/deploy/check_new_parts.py \
   --tree "$TREE" --manifest /tmp/mye/published-manifest.json | tail -3 || die "the new-part gate refused this part"
+
+# 4b. the part must have a row in the content index. Without one the app opens the part
+# and shows no lessons, no files and no bank - 197 parts are in exactly that state today,
+# and 182 of them are the only 30-38 page chapters we have.
+python3 - "$TREE" "$SUBJ" "$CH" "$PART" <<'PY' || die "the part has no row in content-index.json"
+import json, os, sys
+tree, s, c, p = sys.argv[1:5]
+f = os.path.join(tree, "content-index.json")
+if not os.path.isfile(f):
+    print("INDEX CHECK: content-index.json is missing from the tree"); sys.exit(1)
+j = json.load(open(f, encoding="utf-8"))
+try:
+    e = j["subjects"][s]["chapters"][str(c)]["parts"][str(p)]
+except Exception:
+    print("INDEX CHECK: %s/%s/%s has no row in content-index.json - the part page would open "
+          "with no lessons, no files and no bank" % (s, c, p)); sys.exit(1)
+print("index     : row present (%d lessons, %d files)"
+      % (len(e.get("lessons") or []), len(e.get("files") or [])))
+PY
 
 if [ "$PUBLISH" != "--publish" ]; then
   say ""
