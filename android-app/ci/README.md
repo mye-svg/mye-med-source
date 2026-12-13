@@ -41,3 +41,16 @@ Kept here so the next person does not rediscover them:
   anonymous fetch (tested on the draft `android-v9.0.86` asset and the published `android-v9.0.83`
   asset), while the site's own APK URL is 200 with the matching hash. Fetch the base from the
   site, or fetch the asset with a token.
+
+## Actions minutes are not free, and a native build spends them
+
+**A native build is dispatched deliberately, one at a time, not to see whether something works. If the free allowance is going to be spent, spend it on the build that ships.**
+
+On 2026-12-13 the account ran out mid-day and every workflow run after 10:14 was refused before it
+started ("The job was not started because recent account payments have failed or your spending limit
+needs to be increased"), including android #54 and #55, which is why two fixes sat unbuilt for hours.
+December to that point: Actions Linux 1,914.33 minutes ($11.49), Windows 65 minutes ($0.65), storage
+465.52 GB-hours ($0.16) - $12.29 gross against $12.29 of included usage, billed $0. By repository
+mye-med-media $10.79 (136 manually dispatched build-native runs at 17-30 minutes each, plus appa-verify
+#3 at 1h30 and #6 at 50m), mye-med-source $1.34, mye-med-installers $0.17. Nothing in mye-med-media runs
+on a schedule; it was all hand-dispatched. The allowance resets monthly, not on request.
