@@ -38,3 +38,39 @@ It checks, in order: the manifest is readable and its version fields print, both
 public keys match their pinned fingerprints, both signatures verify over the exact
 manifest bytes, a manifest with one byte flipped is rejected, and the `exe` and
 `apk` the manifest names download and hash to the `winSha256` / `apkSha256` it states.
+
+## Unpublished native Android builds that exist as GitHub releases
+
+Two native Android builds sit in `mye-svg/mye-med` as GitHub releases:
+
+| release tag | asset |
+| --- | --- |
+| `v9.2.89-native` | `mye-n-native-9.2.89.apk` (55,076,548 bytes) |
+| `v9.2.88-native` | `mye-n-native-9.2.88.apk` |
+
+**Nothing points at them.** `version.json` (`androidver`, `apk`), the site's download
+button and the in-app updater all serve `mye-med-android-9.0.86.apk`, built from
+`android-app/` in this repo. The native line is a separate app that has never run on a
+real device.
+
+**Why they are a hazard, not just clutter:**
+
+* They use the **same package name** (`com.medmaster.app`).
+* They are signed with **the same key** as the published app: certificate
+  `CN="MOHAMMED YOUSSEF "`, SHA-256 `B3:5E:B2:52:F8:8C:24:8E:18:1A:E1:3F:0D:BD:AF:56:80:8B:4B:CE:D9:E2:3E:F2:6E:63:80:86:73:2B:0D:01`.
+  That fingerprint was read from the **published 9.0.86 APK**; the native asset could not
+  be downloaded without credentials to compare byte for byte, so the same-key claim rests
+  on the recorded signing key rather than a check of those two files.
+* Their `versionCode` (220 at 9.2.89) is far above the published app's (105).
+
+So anyone who installs one over the published app **replaces it silently**, and the student
+lands in an app that does not read the old app's `localStorage` or `files/content`: no
+bookmarks, no progress, no signed-in account. That reads as "the app broke", not as "a
+different app was installed".
+
+**Decision (13 Dec 2026):** the native line does not ship. The published app is the
+WebView build from `android-app/`, and the manifest-signature check goes there. Deleting
+the two releases needs the owner's approval and has not been asked for yet.
+
+To check a build before trusting it: extract the signing certificate and compare the
+SHA-256 fingerprint with the one above.
