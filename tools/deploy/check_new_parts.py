@@ -48,10 +48,41 @@ def zip_langs(path):
     return ar, en
 
 
+MIN_PAGES = 6.0
+
+
+def lesson_pages(path):
+    """Page count of every Lessons/*.pdf inside a pack."""
+    import subprocess
+    import tempfile
+    out = []
+    with zipfile.ZipFile(path) as z:
+        for n in z.namelist():
+            if not (n.startswith("Lessons/") and n.lower().endswith(".pdf")):
+                continue
+            with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as f:
+                f.write(z.read(n))
+                tmp = f.name
+            try:
+                txt = subprocess.run(["pdfinfo", tmp], capture_output=True, text=True, timeout=60).stdout
+                m = re.search(r"^Pages:\s+(\d+)", txt, re.M)
+                out.append(int(m.group(1)) if m else 0)
+            except Exception:
+                out.append(0)
+            finally:
+                os.unlink(tmp)
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--tree", required=True)
     ap.add_argument("--manifest", required=True)
+    ap.add_argument("--min-pages", type=float, default=MIN_PAGES,
+                    help="a pack whose lessons were written or replaced in this deploy must average "
+                         "at least this many pages per lesson (default %(default)s)")
+    ap.add_argument("--allow-thin", action="store_true",
+                    help="let a thin pack through on purpose; the reason must be in the commit or the report")
     a = ap.parse_args()
     before = set()
     if os.path.isfile(a.manifest):
@@ -60,8 +91,26 @@ def main():
     zips = [p for p in sorted(glob.glob(os.path.join(a.tree, "packs", "*-ch*-p*.zip")))
             if not re.search(r"-[0-9a-f]{8}\.zip$", p)]
     new = [p for p in zips if os.path.relpath(p, a.tree).replace(os.sep, "/") not in before]
+    # A pack that already exists but whose lessons were rewritten this deploy is the same
+    # case as a new one: what a student opens is new. The publisher names those parts in
+    # MYE_REBUILT_PARTS (subject/ch/part, comma separated) - hashing 2000 zips to guess
+    # which ones changed costs more than the deploy itself. Packs nobody touched are not
+    # re-judged here: the library is rebuilt part by part, not blocked as a whole.
+    rebuilt = [x.strip() for x in (os.environ.get("MYE_REBUILT_PARTS") or "").split(",") if x.strip()]
+    changed = []
+    for r in rebuilt:
+        bits = r.split("/")
+        if len(bits) != 3:
+            print("REBUILT PART IGNORED (want subject/ch/part): %s" % r)
+            continue
+        p = os.path.join(a.tree, "packs", "%s-ch%s-p%s.zip" % (bits[0], bits[1], bits[2]))
+        if not os.path.isfile(p):
+            print("REBUILT PART NOT FOUND: %s" % p)
+            continue
+        changed.append(p)
     rows = spartm_rows(a.tree)
-    print("packs: %d, new in this tree: %d" % (len(zips), len(new)))
+    print("packs: %d, new in this tree: %d, lessons replaced in this tree: %d"
+          % (len(zips), len(new), len(changed)))
 
     blocked = 0
     for p in new:
@@ -80,8 +129,20 @@ def main():
                 print("NEW PART BLOCKED: %s: pack carries %s but SPARTM has no row for %s/%s/%s/%s"
                       % (rel, lang, sid, ch, part, lang))
                 blocked += 1
+    if not a.allow_thin:
+        for p in new + changed:
+            pages = lesson_pages(p)
+            if not pages:
+                continue
+            avg = sum(pages) / len(pages)
+            if avg < a.min_pages:
+                print("NEW PART BLOCKED: %s: %d lessons averaging %.1f pages (floor is %.0f) - "
+                      "a part is not published as a stub; 82.6%% of the library already is one"
+                      % (os.path.relpath(p, a.tree), len(pages), avg, a.min_pages))
+                blocked += 1
+
     if blocked:
-        print("PUBLISH REFUSED: %d problem(s) in packs that are new in this deploy" % blocked)
+        print("PUBLISH REFUSED: %d problem(s) in packs that are new or rebuilt in this deploy" % blocked)
         return 1
 
     # Whole-tree debt: counted every run so it cannot be forgotten, never blocking here.
