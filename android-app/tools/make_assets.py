@@ -12,6 +12,7 @@ checked against apkSha256. A build on the wrong base is a build of last week's s
 fails loudly instead of warning and carrying on.
 """
 import hashlib
+import posixpath
 import json
 import os
 import re
@@ -131,6 +132,110 @@ def write_payload(path_on_site, rel_dest):
     return len(data)
 
 
+
+def pull_referenced(html, css_seen):
+    """Fetch every asset the page and its CSS point at, so the tree works with no network.
+
+    The previous APK was never self-contained: index.html referenced /js/vplay.js, the /vendor
+    fonts and friends, and the site supplied them at runtime. Offline those requests 404 and a
+    section that needs one of them dies. Anything that cannot be fetched is listed and the build
+    fails, because a tree that is silently incomplete looks fine until a student opens that page.
+    """
+    wanted = {}
+    for m in re.finditer(r'(?:src|href)="([^"]+)"', html):
+        wanted.setdefault(m.group(1), None)
+    # the page also carries <style> blocks of its own, and the fonts are named there
+    style_sheets = list(css_seen) + [('', t) for t in re.findall(r'<style[^>]*>(.*?)</style>', html, re.S)]
+    for href, text in style_sheets:
+        base = href.rsplit('/', 1)[0] if '/' in href else ''
+        for m in re.finditer(r'url\(\s*[\'"]?([^\'")]+)[\'"]?\s*\)', text):
+            u = m.group(1).strip()
+            if not base or u.startswith(('/', 'http', 'data:', '#')):
+                wanted.setdefault(u, None)
+            else:
+                wanted.setdefault(base + '/' + u, None)
+
+    skip = ('http://', 'https://', '//', 'data:', '#', 'mailto:', 'javascript:', 'blob:', 'tel:', 'about:')
+    # only real paths: the same attribute pattern also matches fragments of inline JavaScript
+    # ("packs/'+esc(x)+'", "${x.img.f}"), which are not files
+    ok_path = re.compile(r'^[A-Za-z0-9._~%/?=&\-]+$')
+    missing, dead, wrote, kept = [], [], 0, 0
+    for ref in sorted(wanted):
+        if not ref or ref.startswith(skip) or not ok_path.match(ref):
+            continue
+        if ref.endswith('/'):
+            continue
+        rel = posixpath.normpath(ref.split('?')[0].split('#')[0].lstrip('/'))
+        if not rel or rel == '.' or rel.startswith('..'):
+            continue
+        dest = os.path.join(OUT, rel)
+        if os.path.isdir(dest):
+            continue
+        if os.path.exists(dest):
+            kept += 1
+            continue
+        try:
+            data = get(SITE + '/' + rel)
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                # the page names it but the site does not serve it: a dead reference, not a
+                # copying failure. The live site boots without it, so it cannot block the build.
+                dead.append(ref)
+            else:
+                missing.append('%s (HTTP %d)' % (ref, e.code))
+            continue
+        except Exception as e:
+            missing.append('%s (%s)' % (ref, e))
+            continue
+        d = os.path.dirname(dest)
+        if d:
+            os.makedirs(d, exist_ok=True)
+        with open(dest, 'wb') as f:
+            f.write(data)
+        wrote += 1
+    print('referenced: %d fetched, %d already in the base tree' % (wrote, kept))
+    if dead:
+        print('referenced: %d dead reference(s) - the page names them and the site 404s them too, '
+              'so they are not in the app either:' % len(dead))
+        for d in dead:
+            print('  ' + d)
+    if missing:
+        die('the tree would be incomplete - %d referenced asset(s) could not be fetched:\n  %s'
+            % (len(missing), '\n  '.join(missing)))
+
+
+
+# Files the page loads by convention at runtime - it builds the URL in JavaScript, so no src/href
+# in the markup names them and the reference pass cannot see them. They were found from the local
+# server's 404 log while opening /#sakina on the assembled tree: without them that route ran V8 out
+# of memory, with them it loads. Missing ones are fatal, like any other referenced asset.
+RUNTIME_FILES = [
+    'practical/ui.js',
+    'data/qwhy-1.json',
+    'data/lang-tts.json',
+]
+
+
+def pull_runtime_files():
+    missing = []
+    for rel in RUNTIME_FILES:
+        dest = os.path.join(OUT, rel)
+        if os.path.exists(dest):
+            continue
+        try:
+            data = get(SITE + '/' + rel)
+        except Exception as e:
+            missing.append('%s (%s)' % (rel, e))
+            continue
+        d = os.path.dirname(dest)
+        if d:
+            os.makedirs(d, exist_ok=True)
+        with open(dest, 'wb') as f:
+            f.write(data)
+        print('runtime: %s (%d bytes)' % (rel, len(data)))
+    if missing:
+        die('the app would ask for these at runtime and they are not in the tree:\n  ' + '\n  '.join(missing))
+
 def sync_drama():
     """Pull the drama player from the live site.
 
@@ -168,9 +273,14 @@ def main():
     print('inline: %s (%d chars)' % (m.group(0)[:80], len(app)))
     html = html[:m.start()] + '<script>' + app + '</script>' + html[m.end():]
 
+    css_seen = []
+
     def css_inline(mo):
         try:
-            return '<style>' + get_text(SITE + '/' + mo.group(1).lstrip('/')) + '</style>'
+            href = mo.group(1)
+            text = get_text(SITE + '/' + href.lstrip('/'))
+            css_seen.append((href, text))
+            return '<style>' + text + '</style>'
         except Exception as e:
             print('css skip %s: %s' % (mo.group(1), e), file=sys.stderr)
             return mo.group(0)
@@ -205,6 +315,9 @@ def main():
            'catch(e){}return f.call(this,s,o)};})()}</script>')
     j = html.find('</head>')
     html = html[:j] + rel + html[j:]
+
+    pull_referenced(html, css_seen)
+    pull_runtime_files()
 
     payload = 0
     payload += write_payload('/practical/data.json', 'practical/data.json')
