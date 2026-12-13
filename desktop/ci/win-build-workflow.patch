@@ -1,0 +1,74 @@
+diff --git a/.github/workflows/win-build.yml b/.github/workflows/win-build.yml
+index 70d407c..570ed04 100644
+--- a/.github/workflows/win-build.yml
++++ b/.github/workflows/win-build.yml
+@@ -68,6 +68,17 @@ jobs:
+           git commit -m "ci: win-build ${{ steps.ver.outputs.version }} started [skip ci]"
+           if ($LASTEXITCODE -eq 0) { git push } else { Write-Host 'status unchanged' }
+ 
++      - name: Store shell must differ from the shipping shell
++        shell: pwsh
++        run: |
++          $a = 'desktop/shipped-9.0.43/main.js'
++          $b = 'desktop/shipped-9.0.43/main-store.js'
++          $ha = (Get-FileHash $a -Algorithm SHA256).Hash
++          $hb = (Get-FileHash $b -Algorithm SHA256).Hash
++          if ($ha -eq $hb) { throw 'main-store.js is byte-identical to main.js: the Store build would self-update from the release feed' }
++          if (-not (Select-String -Path $b -Pattern 'Microsoft Store|MSIX' -Quiet)) { throw 'main-store.js carries no Store guard string' }
++          Write-Host "PASS  store shell differs ($hb) and carries a Store guard"
++
+       - name: Prepare store source
+         shell: pwsh
+         run: |
+@@ -119,6 +130,51 @@ jobs:
+             Tee-Object -FilePath ../logs/exe.log
+           if ($LASTEXITCODE -ne 0) { throw "electron-builder failed with exit code $LASTEXITCODE" }
+ 
++      - name: Prove the stale-key cleanup
++        shell: pwsh
++        run: |
++          $v = '${{ steps.ver.outputs.version }}'
++          $exe = "build/exe/mye-med-windows-setup-$v.exe"
++          if (-not (Test-Path $exe)) { throw 'no exe was built, nothing to test' }
++          $root  = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall'
++          $stale = Join-Path $root 'MYE_N_STALE_TEST'
++          $valid = Join-Path $root 'MYE_N_VALID_TEST'
++          $other = Join-Path $root 'NOT_MYE_TEST'
++
++          # 1. names MYE_N, uninstaller file absent - must be deleted
++          New-Item -Path $stale -Force | Out-Null
++          Set-ItemProperty -Path $stale -Name DisplayName -Value 'MYE_N'
++          Set-ItemProperty -Path $stale -Name UninstallString -Value '"C:\Users\Nobody\AppData\Local\Programs\MYE_N\Uninstall MYE_N.exe"'
++
++          # 2. names MYE_N, uninstaller file present - must survive
++          New-Item -Path $valid -Force | Out-Null
++          Set-ItemProperty -Path $valid -Name DisplayName -Value 'MYE_N'
++          Set-ItemProperty -Path $valid -Name UninstallString -Value ('"' + $env:SystemRoot + '\System32\cmd.exe"')
++
++          # 3. another app, file absent - must survive, it is not ours to touch
++          New-Item -Path $other -Force | Out-Null
++          Set-ItemProperty -Path $other -Name DisplayName -Value 'Some Other App'
++          Set-ItemProperty -Path $other -Name UninstallString -Value '"C:\nope\nope.exe"'
++
++          Start-Process -FilePath $exe -ArgumentList '/S' -Wait
++          Start-Sleep -Seconds 5
++
++          $un = Join-Path $env:LOCALAPPDATA 'Programs\MYE_N\Uninstall MYE_N.exe'
++          $fail = @()
++          if (Test-Path $stale) { $fail += 'the stale MYE_N key survived the install' }
++          if (-not (Test-Path $valid)) { $fail += 'a MYE_N key whose uninstaller exists was deleted' }
++          if (-not (Test-Path $other)) { $fail += 'a key belonging to another app was deleted' }
++          if (-not (Test-Path $un))    { $fail += 'the installer did not write its own uninstaller' }
++
++          if (Test-Path $un) { Start-Process -FilePath $un -ArgumentList '/S' -Wait }
++          Remove-Item $valid, $other -Force -ErrorAction SilentlyContinue
++
++          if ($fail.Count -gt 0) {
++            $fail | ForEach-Object { Write-Host "FAIL  $_" }
++            throw ($fail -join '; ')
++          }
++          Write-Host 'PASS  stale key deleted, valid MYE_N key kept, unrelated key kept, uninstaller written'
++
+       - name: Publish the exe to a release
+         if: always()
+         shell: pwsh

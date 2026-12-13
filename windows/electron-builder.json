@@ -6,11 +6,18 @@
     "output": "/tmp/eb/out"
   },
   "win": {
-    "target": [{ "target": "portable", "arch": ["x64"] }],
+    "target": [
+      {
+        "target": "portable",
+        "arch": [
+          "x64"
+        ]
+      }
+    ],
     "icon": "icon.ico"
   },
   "portable": {
-    "artifactName": "mye-med-windows-setup-<version>.exe"
+    "artifactName": "mye-med-windows-portable-<version>.exe"
   },
   "publish": [
     {

@@ -48,7 +48,11 @@ async function appFetch(req) {
 
 // ---- Auto-update of this shell (installer from the site feed, https://mye-med.pages.dev/exe) ----
 // The site itself always loads live. This only updates the desktop shell. Any failure is ignored.
+// Microsoft Store build (MSIX). The Store delivers updates for a package it
+// installed, so this shell must never update itself from the release feed.
+const STORE_BUILD = true;
 function setupUpdater(win) {
+  if (STORE_BUILD) return;
   if (!app.isPackaged) return;
   let _updVerified = false;
   let autoUpdater;

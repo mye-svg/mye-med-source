@@ -11,6 +11,7 @@
   "nsis": {
     "oneClick": false,
     "perMachine": false,
-    "artifactName": "mye-med-windows-setup-${version}.${ext}"
+    "artifactName": "mye-med-windows-setup-${version}.${ext}",
+    "include": "desktop/ci/nsis-legacy-keys.nsh"
   }
 }
