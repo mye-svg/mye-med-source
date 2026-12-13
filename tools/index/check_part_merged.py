@@ -43,6 +43,32 @@ def cover_count(z, name):
     return int(m.group(1)) if m else None
 
 
+UNVERIFIED = []
+
+
+def manifest_dates(z):
+    """(merged_built, lessons_built) as the packager recorded them, or (None, None)."""
+    try:
+        import json
+        j = json.loads(z.read("manifest.json").decode("utf-8", "replace"))
+    except Exception:
+        return None, None
+    return j.get("merged_built"), j.get("lessons_built")
+
+
+def pdf_date(z, name):
+    """The PDF's own /ModDate or /CreationDate as yyyymmddhhmmss, or None."""
+    try:
+        raw = z.read(name)
+    except Exception:
+        return None
+    for blob in (raw[-400000:], raw):
+        m = re.search(rb"/(?:ModDate|CreationDate)\s*\(D:(\d{8,14})", blob)
+        if m:
+            return m.group(1).decode()
+    return None
+
+
 def check(zip_path):
     z = zipfile.ZipFile(zip_path)
     infos = z.infolist()
@@ -52,14 +78,28 @@ def check(zip_path):
         return "skip"  # a pack without individual lessons has nothing to compare
     if not merged:
         return "%s: has %d lesson PDFs but no merged PDF" % (zip_path, len(lessons))
-    newest_lesson = max(i.date_time for i in lessons)
     problems = []
     merged = sorted(merged, key=lambda i: (0 if i.filename.lower() == "merged_en.pdf" else 1))
+    # Freshness is read from CONTENT dates, never from zip entry timestamps: an entry time
+    # is metadata anyone can set, so a gate that reads it measures the zip, not the merged.
+    # The packager records merged_built / lessons_built in the pack's manifest.json; when
+    # those are absent we fall back to the PDFs' own internal dates, and when even those are
+    # missing the pack is reported as unverifiable instead of silently passing.
+    mb, lb = manifest_dates(z)
     for m in merged:
-        if m.date_time < newest_lesson:
-            problems.append("%s: %s is older (%s) than the newest lesson PDF (%s)"
-                            % (zip_path, m.filename, "-".join(map(str, m.date_time[:3])),
-                               "-".join(map(str, newest_lesson[:3]))))
+        if mb and lb:
+            if str(mb) < str(lb):
+                problems.append("%s: %s content date %s is older than the lessons' %s (manifest)"
+                                % (zip_path, m.filename, mb, lb))
+        else:
+            md = pdf_date(z, m.filename)
+            ld = max([pdf_date(z, i.filename) or "" for i in lessons] or [""])
+            if md and ld:
+                if md < ld:
+                    problems.append("%s: %s PDF date %s is older than the lessons' %s"
+                                    % (zip_path, m.filename, md, ld))
+            else:
+                UNVERIFIED.append(zip_path)
         n = cover_count(z, m.filename)
         if n is not None and n != len(lessons):
             problems.append("%s: %s cover says %d lessons, the pack carries %d"
@@ -84,6 +124,10 @@ def main():
             bad += 1
             print("MERGED FAIL: " + r)
     print("merged check: %d packs with lessons, %d problem(s)" % (checked, bad))
+    if UNVERIFIED:
+        print("merged check: %d pack(s) carry no content date to compare (no manifest "
+              "merged_built/lessons_built and no PDF date) - freshness unverified there"
+              % len(set(UNVERIFIED)))
     if bad:
         print("A part page shows the merged PDF. Regenerate merged_EN / merged_AR_EN before publishing.")
         return 1
