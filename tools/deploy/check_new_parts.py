@@ -121,6 +121,68 @@ def lessons_sig(zpath):
     return h.hexdigest()
 
 
+def en_lesson_names(zf):
+    """The EN lessons in reading order, from lessons.json when it is there."""
+    names = zf.namelist()
+    order = []
+    try:
+        for e in json.loads(zf.read("lessons.json")):
+            n = e.get("en")
+            if n and n in names and n.lower().endswith(".pdf"):
+                order.append(n)
+    except Exception:
+        order = []
+    if not order:
+        order = sorted(n for n in names
+                       if re.search(r"(^|/)Lessons/.*_EN\.pdf$", n, re.I))
+    return order
+
+
+def pdf_pages(data):
+    """Page count of PDF bytes, or 0 when it cannot be read."""
+    import subprocess
+    import tempfile
+    with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as f:
+        f.write(data)
+        tmp = f.name
+    try:
+        txt = subprocess.run(["pdfinfo", tmp], capture_output=True, text=True, timeout=60).stdout
+        m = re.search(r"^Pages:\s+(\d+)", txt, re.M)
+        return int(m.group(1)) if m else 0
+    except Exception:
+        return 0
+    finally:
+        os.unlink(tmp)
+
+
+def merged_state(tree, zpath):
+    """(part key, target name, merged pages, lesson sum, lesson count) for a pack, or None."""
+    m = re.match(r"([a-z]+)-ch(\d+)-p(\d+)\.zip$", os.path.basename(zpath))
+    if not m:
+        return None
+    sid, ch, part = m.group(1), m.group(2), m.group(3)
+    parts = {}
+    cip = os.path.join(tree, "content-index.json")
+    if os.path.isfile(cip):
+        try:
+            with open(cip, encoding="utf-8") as f:
+                parts = (json.load(f) or {}).get("partpdfs") or {}
+        except Exception:
+            parts = {}
+    rec = parts.get("%s/%s/%s/EN" % (sid, ch, part)) or {}
+    target = (rec.get("file") or "").split("/p%s/" % part)[-1] or "merged_EN.pdf"
+    with zipfile.ZipFile(zpath) as zf:
+        names = en_lesson_names(zf)
+        if not names:
+            return None
+        want = sum(pdf_pages(zf.read(n)) for n in names)
+        try:
+            have = pdf_pages(zf.read(target))
+        except KeyError:
+            have = 0
+    return ("%s/%s/%s" % (sid, ch, part), target, have, want, len(names), rec.get("pages"))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--tree", required=True)
@@ -217,6 +279,27 @@ def main():
         if untitled:
             print("NEW PART BLOCKED: %s: lessons.json has no title for lesson(s) %s"
                   % (rel, ", ".join(str(n) for n in untitled[:8])))
+            blocked += 1
+
+    # A changed pack's merged EN document must be the merge of its own lessons, and the
+    # part's content-index entry must state the page count that document really has. On
+    # 13 Dec 2026 anat ch4 p1 was rebuilt twice and the part route went on serving a
+    # 128-page document while the lessons totalled 218, and the index told the student the
+    # part had 9 pages. Both are refused here for any pack this deploy changes.
+    for p in new + changed + swapped:
+        st = merged_state(a.tree, p)
+        if not st:
+            continue
+        key, target, have, want, n, idx_pages = st
+        rel = os.path.relpath(p, a.tree).replace(os.sep, "/")
+        if abs(have - want) > 3:
+            print("NEW PART BLOCKED: %s: merged document %s is %d pages, its %d lessons are %d "
+                  "(off by %d, the floor is 3) - run tools/deploy/merge_lessons.py"
+                  % (rel, target, have, n, want, abs(have - want)))
+            blocked += 1
+        if idx_pages is None or int(idx_pages) != have:
+            print("NEW PART BLOCKED: %s: content-index partpdfs %s/EN says %s pages, the document "
+                  "has %d" % (rel, key, idx_pages, have))
             blocked += 1
 
     if not a.allow_thin:

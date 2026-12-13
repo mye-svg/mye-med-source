@@ -100,3 +100,24 @@ Rebuilding phys ch1 p1's lessons.json, the first version took the page header
 because those pages open with the running header. Eight titles were replaced with titles
 derived from the file names before the pack deployed. Any title extraction from a lesson
 must skip the running header and check that the result is not the document's own header.
+
+## 2026-12-13 — the merged document is rebuilt by the deploy, not asked of the lane
+
+Rule: a pack whose Lessons/ content changes in a deploy has its merged document rebuilt from
+those lessons before the gate runs, and the gate refuses a changed pack whose merged EN
+document is more than three pages off the sum of its lessons, or whose content-index
+partpdfs entry does not state the page count the document actually has. Packs nobody
+touched keep the part document they have today, separate or concatenated: this is a ratchet,
+not a migration, so nothing a student sees moves until that part is rebuilt.
+
+Where: tools/deploy/merge_lessons.py (the merge and the index update), called from
+pages_deploy.sh before check_new_parts.py; the gate itself is in check_new_parts.py. A
+merge that does not come out the right size is not written (exit 27 stops the deploy). After
+a successful deploy the script records every pack's Lessons/ signature into
+/tmp/mye/published-manifest.json, so the next deploy catches an undeclared change too.
+
+Proved both ways on anat ch4 p1 before it shipped: with the stale document the gate refused
+(128 pages against 218, index saying 9); with the merge done but the index still saying 217
+it refused the index alone; after the merge it passed. Live result: merged_EN.pdf 128 → 218
+pages, partpdfs anat/4/1/EN 9 → 218, page 1 opens with Lesson 1 and the last page is
+Lesson 16's, and the 46-page, 54-page AR and 11-page documents in the pack are untouched.

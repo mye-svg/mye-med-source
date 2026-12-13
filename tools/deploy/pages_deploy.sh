@@ -69,6 +69,13 @@ fi
 # lessons) and visible (a SPARTM row for every language it carries). The rest of the
 # tree's debt is counted on every run so it stays visible without stopping work.
 MANIFEST="${MYE_MANIFEST:-/tmp/mye/published-manifest.json}"
+# The part page serves one merged PDF, not the lessons, and nothing regenerates it when a
+# lesson changes: on 13 Dec 2026 anat ch4 p1 went on serving a 128-page document while its
+# lessons totalled 218. So the merge happens here, for every pack whose Lessons/ content
+# changed in this deploy, before the gate below judges it.
+if ! python3 "$(dirname "$0")/merge_lessons.py" --tree . --manifest "$MANIFEST" --auto; then
+  echo "PUBLISH REFUSED: a changed pack's merged document could not be rebuilt"; exit 27
+fi
 if ! python3 "$(dirname "$0")/check_new_parts.py" --tree . --manifest "$MANIFEST"; then
   echo "PUBLISH REFUSED: a pack that is new in this deploy is not whole or has no SPARTM row"; exit 25
 fi
@@ -126,4 +133,7 @@ if [ -n "${MYE_EXPECT_ROWS:-}" ] || [ -n "${MYE_PREV_LESSONS:-}" ]; then
   fi
 fi
 [ "$fail" = "0" ] || { echo "DEPLOY SMOKE FAILED: the site is deployed but a route the app needs is not answering"; exit 22; }
+# What is published now becomes the baseline the next deploy compares against, so a pack
+# whose lessons change without being declared still gets caught.
+python3 "$(dirname "$0")/merge_lessons.py" --tree . --manifest "$MANIFEST" --record-packs
 echo "DEPLOY OK: files + functions uploaded, routes verified"
