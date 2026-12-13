@@ -105,6 +105,22 @@ def lesson_row_numbers(zpath):
     return sorted(set(nums))
 
 
+
+def lessons_sig(zpath):
+    """Signature of what a student opens: the Lessons/ entries, by name, size and CRC."""
+    import hashlib
+    h = hashlib.sha256()
+    try:
+        with zipfile.ZipFile(zpath) as zf:
+            items = sorted((i.filename, i.file_size, i.CRC) for i in zf.infolist()
+                           if i.filename.startswith("Lessons/") and i.filename.lower().endswith(".pdf"))
+    except Exception:
+        return None
+    for name, size, crc in items:
+        h.update(("%s:%d:%d\n" % (name, size, crc)).encode())
+    return h.hexdigest()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--tree", required=True)
@@ -116,9 +132,11 @@ def main():
                     help="let a thin pack through on purpose; the reason must be in the commit or the report")
     a = ap.parse_args()
     before = set()
+    base = {}
     if os.path.isfile(a.manifest):
         with open(a.manifest, encoding="utf-8") as f:
-            before = set((json.load(f) or {}).get("files") or {})
+            base = json.load(f) or {}
+            before = set(base.get("files") or {})
     zips = [p for p in sorted(glob.glob(os.path.join(a.tree, "packs", "*-ch*-p*.zip")))
             if not re.search(r"-[0-9a-f]{8}\.zip$", p)]
     new = [p for p in zips if os.path.relpath(p, a.tree).replace(os.sep, "/") not in before]
@@ -165,8 +183,29 @@ def main():
     # one: on 13 Dec 2026, 1,294 of 1,995 packs (65%) had no usable title, which is exactly
     # where a wrong-lesson row would hide. Rebuilt packs carry titles, so this ratchets with
     # the rebuild instead of needing a backfill of the packs already published.
-    for p in new:
-        rel = os.path.relpath(p, a.tree)
+    # Baseline of each published pack's Lessons/ signature, so "did the lessons change?"
+    # is answered by content rather than by the pack's bytes. A merged-only re-zip leaves
+    # the Lessons/ entries untouched and is not judged; a rebuild that swaps a lesson is.
+    base_sigs = (base or {}).get("packs") or {}
+    swapped = []
+    for p in zips:
+        rel0 = os.path.relpath(p, a.tree).replace(os.sep, "/")
+        known = base_sigs.get(rel0)
+        if known and known != lessons_sig(p):
+            swapped.append(p)          # Lessons/ content differs from what is published
+    if swapped:
+        print("packs whose Lessons/ content changed in this tree: %d" % len(swapped))
+    for p in new + changed + swapped:
+        rel = os.path.relpath(p, a.tree).replace(os.sep, "/")
+        sig = lessons_sig(p)
+        if rel not in before and not sig:
+            continue
+        if rel in before:
+            known = base_sigs.get(rel)
+            if known and sig == known:
+                continue          # lessons untouched: merged/footer-only change, not judged
+            if not known:
+                continue          # no baseline yet: cannot claim the lessons changed
         titles = pack_titles(p)
         rows_needing = lesson_row_numbers(p)
         if titles is None:
