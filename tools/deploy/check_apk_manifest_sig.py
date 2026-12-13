@@ -22,7 +22,11 @@ import sys
 import urllib.request
 import zipfile
 
-MARKERS = [b"version.json.sig", b"Ed25519"]
+# Chosen from the source, not from the URL: ApkUpdater fetches Net.VERSION_URL + ".sig",
+# so the literal "version.json.sig" never appears in the dex even when the check is there.
+# ".rsa.sig" is what a corrected build must carry, and SHA256withRSA is the call that does
+# the verification. A build with neither is not verifying anything.
+MARKERS = [b".rsa.sig", b"SHA256withRSA"]
 
 
 def dex_blobs(zf):
@@ -37,6 +41,8 @@ def main():
     ap.add_argument("--url")
     ap.add_argument("--require", default=",".join(m.decode() for m in MARKERS),
                     help="comma-separated strings that must all appear in the dex (default: %(default)s)")
+    ap.add_argument("--forbid", default="",
+                    help="comma-separated strings that must NOT appear (e.g. a debug hook that must not reach a release)")
     ap.add_argument("--min-count", type=int, default=1,
                     help="how many times each marker must appear (default 1); raise it or compare runs to catch code being removed")
     a = ap.parse_args()
@@ -69,7 +75,17 @@ def main():
 
     for s in need:
         print(("found  " if found[s] >= a.min_count else "MISSING") + "  " + s.decode() + "  x" + str(found[s]))
+    banned = [x.strip().encode() for x in a.forbid.split(",") if x.strip()]
+    bad = []
+    for s in banned:
+        hits = sum(data.count(s) for _, data in dexes)
+        print(("FORBIDDEN PRESENT x%d  " % hits if hits else "forbidden absent  ") + s.decode())
+        if hits:
+            bad.append("%s x%d" % (s.decode(), hits))
     print("counts: " + ", ".join("%s=%d" % (s.decode(), found[s]) for s in need))
+    if bad:
+        print("APK GATE FAILED: a release build carries strings it must not have: " + ", ".join(bad))
+        return 1
     missing = [s.decode() for s in need if found[s] < a.min_count]
     if missing:
         print("APK GATE FAILED: the signature check is not in this build - below the required count: "
