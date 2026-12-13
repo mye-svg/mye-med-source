@@ -49,3 +49,25 @@ Deploy only through `tools/deploy/pages_deploy.sh`. It `cd`s into the tree,
 refuses a tree without `functions/`, and fails if no functions bundle was
 uploaded — the three things that turn a successful-looking deploy into a site
 with no proxied routes.
+
+## A new pack must carry a title for every lesson
+
+**Condition, not a suggestion.** A pack that arrives new is refused unless its
+`lessons.json` carries a non-empty `title_en` for every lesson row it serves.
+`check_new_parts.py` enforces it inside `pages_deploy.sh`; the failure reads
+`NEW PART BLOCKED: <pack>: no lessons.json` or `lessons.json has no title for
+lesson(s) N`.
+
+**Why.** Without a title nothing can tell a row that serves the right lesson from
+one that serves the wrong lesson — the check compares the row's title with the
+lesson's own first line. On 13 Dec 2026, of **1,995 packs with lesson rows,
+993 had no `lessons.json` at all and a further 301 had one with untitled rows:
+1,294 packs (65%) where a wrong lesson could not be detected.** The worst
+subjects were pgpedonc 45/45, imed 40/40, pgortho 36/36, pgsurg 36/36, phys
+35/35, pguro 34/34, bio 33/33, ctsurg 30/30.
+
+**No backfill.** The titles are not what a student reads, and the effort belongs
+in the rebuild. Rebuilt packs carry titles, so the condition ratchets as the
+rebuild lands. `/downloads/packs-without-titles.json` holds the 1,294 packs and
+the reason for each; re-measure it as the rebuild progresses and watch the
+number fall.

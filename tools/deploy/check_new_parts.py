@@ -74,6 +74,37 @@ def lesson_pages(path):
     return out
 
 
+
+def pack_titles(zpath):
+    """{lesson number: title_en} from the pack's lessons.json, or None when it has none."""
+    try:
+        with zipfile.ZipFile(zpath) as zf:
+            if "lessons.json" not in zf.namelist():
+                return None
+            out = {}
+            for e in json.loads(zf.read("lessons.json")):
+                try:
+                    out[int(e.get("n", 0))] = e.get("title_en") or ""
+                except Exception:
+                    pass
+            return out
+    except Exception:
+        return None
+
+
+def lesson_row_numbers(zpath):
+    nums = []
+    try:
+        with zipfile.ZipFile(zpath) as zf:
+            for n in zf.namelist():
+                m = re.match(r"Lessons/L(\d+)", n)
+                if m and n.lower().endswith(".pdf"):
+                    nums.append(int(m.group(1)))
+    except Exception:
+        pass
+    return sorted(set(nums))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--tree", required=True)
@@ -129,6 +160,26 @@ def main():
                 print("NEW PART BLOCKED: %s: pack carries %s but SPARTM has no row for %s/%s/%s/%s"
                       % (rel, lang, sid, ch, part, lang))
                 blocked += 1
+    # A pack that arrives new must carry a title for every lesson it serves. Without one,
+    # nothing can tell a row that serves the right lesson from a row that serves the wrong
+    # one: on 13 Dec 2026, 1,294 of 1,995 packs (65%) had no usable title, which is exactly
+    # where a wrong-lesson row would hide. Rebuilt packs carry titles, so this ratchets with
+    # the rebuild instead of needing a backfill of the packs already published.
+    for p in new:
+        rel = os.path.relpath(p, a.tree)
+        titles = pack_titles(p)
+        rows_needing = lesson_row_numbers(p)
+        if titles is None:
+            print("NEW PART BLOCKED: %s: no lessons.json - a new pack must carry a title for every lesson"
+                  % rel)
+            blocked += 1
+            continue
+        untitled = [n for n in rows_needing if not (titles.get(n) or "").strip()]
+        if untitled:
+            print("NEW PART BLOCKED: %s: lessons.json has no title for lesson(s) %s"
+                  % (rel, ", ".join(str(n) for n in untitled[:8])))
+            blocked += 1
+
     if not a.allow_thin:
         for p in new + changed:
             pages = lesson_pages(p)
