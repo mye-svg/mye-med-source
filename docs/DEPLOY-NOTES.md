@@ -213,3 +213,31 @@ Proved both ways on anat ch4 p1: adding one lesson PDF with no row was refused (
 in the pack that no row names"); removing L16 while its row stayed was refused ("1 row(s) name a
 file the pack does not carry"); restored, it passes. Tree today: 198 part-languages out of parity,
 92 of them with invisible files (608 files), 106 carrying a language the part does not serve.
+
+## 2026-12-13 — the part-document sweep is 50 parts, not 442
+
+Every part whose document was shorter than its lessons was classified by asking the live
+document one question: does it contain its first lesson's opening text? 392 do not - they are the
+deliberate separate explanation documents, and they stay untouched. 50 do, and those are stale
+concatenations to rebuild. /downloads/short-part-class.csv has all 442 with their class.
+
+Twenty of the 442 were merged in the build tree before the test ran; all twenty were restored to
+their live bytes and their content-index page counts before anything deployed. The live site never
+changed.
+
+The 111 "rows that name a missing file" in the earlier count was wrong: the path-level check finds
+zero. The looser count compared counts rather than paths, and the number is dropped.
+
+## 2026-12-13 — MYE_ALLOW_THIN was added and removed the same day
+
+The page floor refused the first sweep batch, because those packs' lessons are stubs and nobody
+had touched them. A variable was added to lift the floor for exactly that case. It is gone: a
+switch that turns a gate off is a hole, and holes get left set. A part document is rebuilt when
+its lessons are rebuilt, which is what the merge ratchet already does; the 50 stale documents wait
+for that rather than for an exception.
+
+## 2026-12-13 — the membership gate catches the plastics fault on live data
+
+Its first real use refused 6 of 9 anes parts: each pack carries Lessons/L07_EN.pdf to L10_EN.pdf
+that no row names. So indexing is a precondition for sweeping a part that carries invisible files,
+which reverses the order those two jobs were planned in. Index first, sweep second.
