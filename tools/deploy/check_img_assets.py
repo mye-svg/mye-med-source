@@ -24,7 +24,14 @@ UA = 'MYE-deploy-img-check/1.0'
 
 
 def collect(tree):
+    """Returns (pairs, empty) where empty counts cards carrying img as an empty string.
+
+    A present-but-empty img is not a URL, so it is not something this check can resolve - but it
+    is also not a picture, and a run that stays silent about it reads as "every card has one".
+    Count it and print it; never fail the deploy on it, or the known gaps block every deploy.
+    """
     pairs = []
+    empty = [0]
     files = sorted(glob.glob(os.path.join(tree, 'practical/d/*.json')))
     data = os.path.join(tree, 'practical/data.json')
     if os.path.exists(data):
@@ -40,13 +47,15 @@ def collect(tree):
                 img = o.get('img')
                 if isinstance(img, str) and img.startswith('http'):
                     pairs.append((o.get('id') or '?', img))
+                elif isinstance(img, str) and not img.strip():
+                    empty[0] += 1
                 for v in o.values():
                     walk(v)
             elif isinstance(o, list):
                 for v in o:
                     walk(v)
         walk(d)
-    return pairs
+    return pairs, empty[0]
 
 
 def status(url, timeout):
@@ -73,13 +82,18 @@ def main():
     ap.add_argument('--prove', action='append', default=[])
     a = ap.parse_args()
 
-    pairs = collect(a.tree)
-    if pairs is None:
+    got = collect(a.tree)
+    if got is None:
         return 2
+    pairs, empty = got
     by_url = {}
     for cid, url in pairs:
         by_url.setdefault(url, []).append(cid)
     print('IMG CHECK: %d cards, %d distinct urls' % (len(pairs), len(by_url)))
+    if empty:
+        print('IMG CHECK: %d card(s) carry img as an empty string - no picture, and nothing for '
+              'this check to resolve. Not a deploy failure; the count is here so it cannot pass '
+              'unnoticed.' % empty)
 
     cache = {}
     if os.path.exists(a.cache):
