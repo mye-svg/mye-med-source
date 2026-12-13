@@ -54,6 +54,8 @@ def deep_marker(base, key):
         names = z.namelist()
         en = {m.group(1) for n in names if (m := EN.search(n))}
         kit = bool([n for n in names if KITNAME.search(n)]) or any('kit_identity' in n for n in names)
+        old_layout = bool([n for n in names if re.match(r'Lessons/L\d+.*\.pdf$', n, re.I)]) or any(
+            n in ('1_Explanation_EN.pdf', 'merged_AR_EN.pdf', '2_Explanation_AR.pdf') for n in names)
         lj = [n for n in names if n.lower().endswith('lessons.json')]
         if kit and not lj:
             return ('kit', 0, len(en), 'kit-built (kit file naming, no lessons.json)')
@@ -62,7 +64,8 @@ def deep_marker(base, key):
         d = json.loads(z.read(lj[0]).decode('utf-8'))
         rows = d.get('lessons') if isinstance(d, dict) else d
         n = len(rows or [])
-        return (n, len(en), 'ok' if n == len(en) else f'{n} rows vs {len(en)} files')
+        layout = 'old-layout' if old_layout else 'new-layout'
+        return (n, len(en), 'ok' if n == len(en) else f'{n} rows vs {len(en)} files', layout)
     finally:
         z.close(); os.path.exists(tmp) and os.remove(tmp)
 
@@ -90,10 +93,17 @@ def main():
         state = 'old-defect' if why else 'old-clean'
         if a.deep:
             r = deep_marker(a.base, k)
-            if isinstance(r, tuple) and r[0] == 'kit':
+            if isinstance(r, tuple) and len(r) == 4 and r[0] not in ('kit', 'nomanifest'):
+                if r[0] != r[1]:
+                    why.append(f'lessons.json {r[2]}'); state = 'old-defect'
+                elif r[3] == 'old-layout':
+                    state = 'old-layout'; why = ['old pack layout (Lessons/ + explanation PDFs)']
+            elif isinstance(r, tuple) and r[0] == 'kit':
                 state = 'kit'; why = [r[3]]
             elif isinstance(r, tuple) and r[0] == 'nomanifest':
                 why.append(r[3]); state = 'old-defect'
+            elif r and old_layout_holder:
+                pass
             elif r and r[0] != r[1]:
                 why.append(f'lessons.json {r[2]}')
                 state = 'old-defect'
@@ -104,14 +114,15 @@ def main():
     print(f'parts scanned: {len(states)}')
     print(f'  1) kit-built (real progress):        {cnt.get("kit", 0)}')
     print(f'  2) old with defects:                 {cnt.get("old-defect", 0)}')
-    print(f'  3) old, no visible defect (unknown): {cnt.get("old-clean", 0)}'
+    print(f'  3) old pack layout, titles/lessons clean: {cnt.get("old-layout", 0)}')
+    print(f'  4) old, no visible defect (build unknown): {cnt.get("old-clean", 0)}'
           + ('' if a.deep else '   [needs --deep to tell kit-built apart]'))
     print()
     for st, k, why in states:
         if st != 'old-clean':
             print(f'{st.upper():12} {k:28} ' + '; '.join(why))
     if a.json_out:
-        json.dump({s: [k for t, k, _ in states if t == s] for s in ('kit', 'old-defect', 'old-clean')},
+        json.dump({s: [k for t, k, _ in states if t == s] for s in ('kit', 'old-defect', 'old-layout', 'old-clean')},
                   open(a.json_out, 'w'))
     return 0
 
