@@ -69,6 +69,38 @@ def pdf_date(z, name):
     return None
 
 
+def pdf_pages_file(path):
+    try:
+        out = subprocess.run(["pdfinfo", path], capture_output=True, text=True, timeout=60).stdout
+    except Exception:
+        return None
+    m = re.search(r"^Pages:\s+(\d+)", out, re.M)
+    return int(m.group(1)) if m else None
+
+
+def pdf_pages_zip(z, name):
+    try:
+        with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as f:
+            f.write(z.read(name))
+            tmp = f.name
+        try:
+            return pdf_pages_file(tmp)
+        finally:
+            os.unlink(tmp)
+    except Exception:
+        return None
+
+
+def loose_merged(zip_path):
+    """merged_*.pdf that sits beside the zip instead of inside it (packs/<s>/ch<C>/p<P>/)."""
+    m = re.match(r"([a-z0-9_]+)-ch(\d+)-p(\d+)\.zip$", os.path.basename(zip_path), re.I)
+    if not m:
+        return []
+    d = os.path.join(os.path.dirname(zip_path), m.group(1),
+                     "ch%d" % int(m.group(2)), "p%d" % int(m.group(3)))
+    return sorted(glob.glob(os.path.join(d, "merged_*.pdf"))) if os.path.isdir(d) else []
+
+
 def check(zip_path):
     z = zipfile.ZipFile(zip_path)
     infos = z.infolist()
@@ -77,7 +109,28 @@ def check(zip_path):
     if not lessons:
         return "skip"  # a pack without individual lessons has nothing to compare
     if not merged:
-        return "%s: has %d lesson PDFs but no merged PDF" % (zip_path, len(lessons))
+        # A pack can keep its merged beside the zip (packs/<s>/ch<C>/p<P>/merged_*.pdf) so the
+        # zip stays under the 25 MiB asset limit. When it does, the merged is proved by CONTENT:
+        # its page count must equal the pages of the lessons the zip carries.
+        loose = loose_merged(zip_path)
+        if not loose:
+            return "%s: has %d lesson PDFs but no merged PDF" % (zip_path, len(lessons))
+        problems = []
+        for path in loose:
+            # A pack can carry both languages, so a merged is compared with the lessons in its
+            # own language; with no such subset it is compared with every lesson.
+            lang = "ar" if re.search(r"_ar", os.path.basename(path), re.I) else "en"
+            subset = [i for i in lessons if re.search(r"_%s\.pdf$" % lang, i.filename, re.I)] or lessons
+            lp = [pdf_pages_zip(z, i.filename) for i in subset]
+            total = sum(lp) if all(x is not None for x in lp) else None
+            pg = pdf_pages_file(path)
+            if pg is None:
+                problems.append("%s: %s beside the zip has no readable page count"
+                                % (zip_path, os.path.basename(path)))
+            elif total is not None and pg != total:
+                problems.append("%s: %s beside the zip has %d pages, its %d %s lessons have %d"
+                                % (zip_path, os.path.basename(path), pg, len(subset), lang.upper(), total))
+        return "; ".join(problems) if problems else ""
     problems = []
     merged = sorted(merged, key=lambda i: (0 if i.filename.lower() == "merged_en.pdf" else 1))
     # Freshness is read from CONTENT dates, never from zip entry timestamps: an entry time
