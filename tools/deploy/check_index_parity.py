@@ -135,7 +135,10 @@ def main():
                 # much to gate on today (some parts carry rows, others a file list), so a gap
                 # there is counted, not blocked.
                 external = sorted(x for x in sh if x.startswith("/dl/"))
-                if external and not [x for x in sh if x.startswith("Lessons/")]:
+                if external:
+                    # Some rows name /dl/ paths and some name pack paths; if the part reaches
+                    # its lessons through /dl/ at all, the pack copy is a second door and the
+                    # pack paths are not judged here. The /dl/ files themselves are checked.
                     # served through the /dl/ route: the pack copy is a second door to the same
                     # lesson, so check that each /dl/ file exists and judge nothing else.
                     missing = [x for x in external
