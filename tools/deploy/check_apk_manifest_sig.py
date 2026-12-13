@@ -72,7 +72,8 @@ def main():
     print("counts: " + ", ".join("%s=%d" % (s.decode(), found[s]) for s in need))
     missing = [s.decode() for s in need if found[s] < a.min_count]
     if missing:
-        print("APK GATE FAILED: the app does not verify the content manifest - missing " + ", ".join(missing))
+        print("APK GATE FAILED: the signature check is not in this build - below the required count: "
+              + ", ".join("%s (%d of %d)" % (m, found[m.encode()], a.min_count) for m in missing))
         print("Do not publish this build: it trusts contentSha256 from an unsigned manifest.")
         return 1
     print("APK GATE OK: the signature-check code is present in the shipped dex")
