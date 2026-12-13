@@ -36,6 +36,28 @@ final class Net {
         }
     }
 
+    /** The bytes as served: the manifest signature is over these exact bytes, not a re-encoding. */
+    static byte[] getBytes(String url, int timeoutMs) throws Exception {
+        HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
+        c.setConnectTimeout(timeoutMs);
+        c.setReadTimeout(timeoutMs);
+        c.setInstanceFollowRedirects(true);
+        c.setRequestProperty("User-Agent", "MYE_MED-Android");
+        try {
+            int code = c.getResponseCode();
+            if (code < 200 || code >= 300) throw new Exception("HTTP " + code + " for " + url);
+            InputStream in = new BufferedInputStream(c.getInputStream());
+            ByteArrayOutputStream out = new ByteArrayOutputStream();
+            byte[] buf = new byte[16384];
+            int n;
+            while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
+            in.close();
+            return out.toByteArray();
+        } finally {
+            c.disconnect();
+        }
+    }
+
     static void download(String url, File dest, int timeoutMs) throws Exception {
         File parent = dest.getParentFile();
         if (parent != null && !parent.exists()) parent.mkdirs();

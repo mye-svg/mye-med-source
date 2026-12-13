@@ -4,6 +4,7 @@ import android.content.Context;
 import android.content.SharedPreferences;
 import android.os.Handler;
 import android.os.Looper;
+import android.util.Base64;
 import android.util.Log;
 
 import org.json.JSONObject;
@@ -12,6 +13,11 @@ import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.InputStream;
+import java.security.KeyFactory;
+import java.security.MessageDigest;
+import java.security.PublicKey;
+import java.security.Signature;
+import java.security.spec.X509EncodedKeySpec;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipInputStream;
 
@@ -28,7 +34,63 @@ final class ContentUpdater {
 
     interface Callback { void onContentReady(boolean updated); }
 
+    /** RSA-3072 SPKI of the manifest signing key: the same key the Windows build verifies. */
+    private static final String MANIFEST_PUBKEY_B64 =
+        "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEA1SZr49i+ECqi4HHluTzEZDadfyp/UPCYl65zgTMykGfTdEhe5fekNGdOZxW2fPQvfp1Nf4/oJ4D+t2tm1Nzi/fprieDEBu34T5j1zvVupRRjeC9NQTxYTcqwW1VC/MwHNjCtHZe/VUi600HvdGl6YUgWuhAQuWgHnYAGqbrxap5khu76UVohrD7DLt1u+RWi1s1U4b9D7kMtMoJm7qbyMm0NxTMJWY5cIKdH0oywAPVFum6MHC7aTvEX8LE5uNHthRGQazKShZ8Iq7uHC3KRbuzi7gHPEBwM94YFCjWvxcKbelfRVwYebOitY6jW5vXkmSuiuh8v5D6w+vOFCk0Kg2tpP6Ex0RbXe1UzlifOPe0TfHtSYzKTqFEJlFCcg2ZrtDwQo/7mB9nzdxKJiMwa48SnjmsBzbIc2iO14LMOQZJxk5yHZc9qJTGe197hm8RuDynQvV52O8DbyO4EPU/dlpaOEWW6HpEUSf9DIs3fVgPJkrREKq6uBlZ/RLbzFGBFAgMBAAE=";
+
+    /** The RSA signature of version.json. version.json.sig is the Ed25519 one the Windows build uses. */
+    static final String MANIFEST_SIG_URL = Net.VERSION_URL + ".rsa.sig";
+
     private ContentUpdater() {}
+
+    /**
+     * True only when these exact bytes verify against the pinned key. Everything downstream - the
+     * content hash, the zip url, the version code - comes out of the manifest, so nothing may read
+     * the manifest before this returns true. The signature body is base64 text; it is decoded here
+     * and its length checked, and the manifest is verified as served, never re-encoded.
+     */
+    static boolean verifyManifest(byte[] rawManifest, byte[] sigText) {
+        try {
+            if (rawManifest == null || rawManifest.length == 0) {
+                Log.w(TAG, "content update refused: manifest empty");
+                return false;
+            }
+            if (sigText == null || sigText.length == 0) {
+                Log.w(TAG, "content update refused: manifest signature missing");
+                return false;
+            }
+            byte[] der = Base64.decode(MANIFEST_PUBKEY_B64, Base64.DEFAULT);
+            MessageDigest md = MessageDigest.getInstance("SHA-256");
+            byte[] fp = md.digest(der);
+            StringBuilder hex = new StringBuilder();
+            for (int i = 0; i < 8; i++) hex.append(String.format("%02x", fp[i]));
+            PublicKey pk = KeyFactory.getInstance("RSA").generatePublic(new X509EncodedKeySpec(der));
+            byte[] sig = Base64.decode(new String(sigText, "UTF-8").trim(), Base64.DEFAULT);
+            if (sig.length != 384) {
+                Log.w(TAG, "content update refused: signature is " + sig.length + " bytes ("
+                        + sigText.length + " characters as served), expected 384");
+                return false;
+            }
+            Signature sg = Signature.getInstance("SHA256withRSA");
+            sg.initVerify(pk);
+            sg.update(rawManifest);
+            if (!sg.verify(sig)) {
+                Log.w(TAG, "content update refused: manifest signature does not verify against the pinned key over "
+                        + rawManifest.length + " bytes (key " + hex + ")");
+                return false;
+            }
+            return true;
+        } catch (Throwable t) {
+            Log.w(TAG, "content update refused: signature check failed (" + t + ")");
+            return false;
+        }
+    }
+
+    /** raw bytes of a url, for the manifest and its signature */
+    static byte[] fetchBytes(String url, int timeoutMs) throws Exception {
+        return Net.getBytes(url, timeoutMs);
+    }
+
 
     static File contentRoot(Context c) { return new File(c.getFilesDir(), "content"); }
 
@@ -47,7 +109,20 @@ final class ContentUpdater {
                 try {
                     SharedPreferences p = app.getSharedPreferences(PREFS, Context.MODE_PRIVATE);
                     String local = p.getString(KEY_STAMP, "");
-                    JSONObject v = new JSONObject(Net.getString(Net.VERSION_URL, 15000));
+                    // the manifest is fetched as bytes and verified before a single field is read:
+                    // contentSha256 comes out of this same file, so an unverified manifest would let
+                    // whoever wrote it supply both the zip and the hash that blesses it
+                    byte[] rawManifest = fetchBytes(Net.VERSION_URL, 15000);
+                    byte[] rawSig = null;
+                    try {
+                        rawSig = fetchBytes(MANIFEST_SIG_URL, 15000);
+                    } catch (Throwable t) {
+                        Log.w(TAG, "content update refused: manifest signature unavailable (" + t + ")");
+                    }
+                    if (!verifyManifest(rawManifest, rawSig)) {
+                        return;
+                    }
+                    JSONObject v = new JSONObject(new String(rawManifest, "UTF-8"));
                     String remote = v.optString("content", "");
                     String zip = v.optString("contentZip", "");
                     String sha = v.optString("contentSha256", "").trim().toLowerCase();
@@ -89,9 +164,24 @@ final class ContentUpdater {
             if (!unzip(zipFile, staging)) return false;
             File idx = new File(staging, "www/index.html");
             if (!idx.isFile() || idx.length() < 1024) return false;
+            // old -> new -> delete: the previous tree is only removed once the new one is in place,
+            // so a failed move cannot leave the student on the bundled assets with nothing downloaded
             File root = contentRoot(app);
-            deleteTree(root);
-            if (!staging.renameTo(root)) return false;
+            File old = new File(app.getFilesDir(), "content-old");
+            deleteTree(old);
+            boolean hadOld = root.isDirectory() && root.renameTo(old);
+            if (root.exists() && !hadOld) {
+                Log.w(TAG, "content update refused: cannot set the current content aside");
+                return false;
+            }
+            if (!staging.renameTo(root)) {
+                Log.w(TAG, "content update refused: cannot move the new content into place");
+                if (hadOld && !old.renameTo(root)) {
+                    Log.w(TAG, "content update failed: rollback also failed, the previous content is at " + old);
+                }
+                return false;
+            }
+            deleteTree(old);
             app.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit()
                     .putString(KEY_STAMP, stamp).remove(KEY_FAILED).apply();
             Log.i(TAG, "content updated to " + stamp);
