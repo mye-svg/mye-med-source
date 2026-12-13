@@ -3,6 +3,11 @@ name: android
 on:
   push:
     branches: [ main ]
+    # a tool edit under tools/ must not start a 55 MB Android build: only app code and this
+    # workflow itself are worth a build. 29 commits in one night started 29 builds before this.
+    paths:
+      - 'android-app/**'
+      - '.github/workflows/android.yml'
   workflow_dispatch:
     inputs:
       version_code:
@@ -13,6 +18,10 @@ on:
         description: 'versionName (empty = read the live version.json)'
         required: false
         default: ''
+
+# one build at a time per ref; a superseded build waits its turn instead of piling up
+concurrency:
+  group: android-${{ github.ref }}
 
 jobs:
   build:
@@ -98,6 +107,15 @@ jobs:
       - name: Check the drama player matches the live site
         id: drama
         run: python3 tools/sync_drama.py 2>&1 | tee drama.log
+
+      # The bundled page is regenerated from the live site by make_assets.py. If that step did
+      # not run (or ran against a stale copy) the APK ships a part list behind the site, the
+      # build stays green, and students see parts that do not exist. Fail loudly instead.
+      - name: Every part the live site shows must be in the bundled copy
+        run: |
+          python3 ../tools/index/check_spartm.py --root .. \
+            --live-url https://mye-med.pages.dev/ \
+            --android app/src/main/assets/www/index.html
 
       - name: Signing key
         id: key

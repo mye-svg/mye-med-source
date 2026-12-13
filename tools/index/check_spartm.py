@@ -42,13 +42,25 @@ def main():
     ap.add_argument("--root", default=".")
     ap.add_argument("--site", default="site/index.html")
     ap.add_argument("--android", default="android-app/app/src/main/assets/www/index.html")
+    ap.add_argument("--live-url", default="", help="compare the bundled copy against the live site instead of the repo's site/index.html")
     a = ap.parse_args()
-    site_p, and_p = os.path.join(a.root, a.site), os.path.join(a.root, a.android)
-    for p in (site_p, and_p):
-        if not os.path.isfile(p):
-            print("SPARTM CHECK: %s is missing" % p)
+    and_p = os.path.join(a.root, a.android)
+    if a.live_url:
+        import urllib.request
+        with urllib.request.urlopen(urllib.request.Request(a.live_url, headers={"user-agent": "mye-spartm-gate"}), timeout=60) as r:
+            live_html = r.read().decode("utf-8", "replace")
+        m = PATTERN.search(live_html)
+        site, e1 = (json.loads(m.group(1)), None) if m else (None, "no SPARTM literal on the live page")
+        site_p = a.live_url
+    else:
+        site_p = os.path.join(a.root, a.site)
+        if not os.path.isfile(site_p):
+            print("SPARTM CHECK: %s is missing" % site_p)
             return 1
-    site, e1 = load(site_p)
+        site, e1 = load(site_p)
+    if not os.path.isfile(and_p):
+        print("SPARTM CHECK: %s is missing" % and_p)
+        return 1
     android, e2 = load(and_p)
     for p, e in ((site_p, e1), (and_p, e2)):
         if e:
@@ -72,6 +84,9 @@ def main():
     if only_site or only_android or changed:
         print("SPARTM CHECK FAIL: %d only in site, %d only in android, %d rows differ"
               % (len(only_site), len(only_android), len(changed)))
+        if len(only_site) > len(only_android):
+            print("APK would ship %d rows, live has %d - %d parts missing. Run tools/make_assets.py before building."
+                  % (len(android), len(site), len(only_site)))
         return 1
     print("SPARTM CHECK OK: the two copies are identical, row for row")
     return 0
