@@ -183,6 +183,84 @@ def merged_state(tree, zpath):
     return ("%s/%s/%s" % (sid, ch, part), target, have, want, len(names), rec.get("pages"))
 
 
+def _page_text(data, first=1, last=None):
+    """Text of one page of PDF bytes (default: the first)."""
+    import subprocess
+    import tempfile
+    with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as f:
+        f.write(data)
+        tmp = f.name
+    try:
+        return subprocess.run(["pdftotext", "-f", str(first), "-l", str(last or first), tmp, "-"],
+                              capture_output=True, text=True, timeout=60).stdout
+    except Exception:
+        return ""
+    finally:
+        os.unlink(tmp)
+
+
+def _first_substantive(text, minlen=20):
+    for line in text.splitlines():
+        if len(line.strip()) >= minlen:
+            return line.strip()
+    for line in text.splitlines():
+        if line.strip():
+            return line.strip()
+    return ""
+
+
+def _last_substantive(text, minlen=20):
+    lines = [l.strip() for l in text.splitlines() if l.strip()]
+    for line in reversed(lines):
+        if len(line) >= minlen:
+            return line
+    return lines[-1] if lines else ""
+
+
+def _norm(s):
+    return re.sub(r"\s+", "", s).lower()
+
+
+def merged_order(zpath, target):
+    """Is the merged document the lessons in the order lessons.json gives?
+
+    A page count cannot answer this: a merge in the wrong order has exactly the right
+    number of pages and reads as correct to every other check. Two extractions settle it -
+    the first substantive line of the first lesson's first page must appear on the merged
+    document's first page, and the last substantive line of the last lesson's last page
+    must appear on its last page.
+
+    Returns (ok, detail) or None when the pack has too few EN lessons to judge.
+    """
+    with zipfile.ZipFile(zpath) as zf:
+        names = en_lesson_names(zf)
+        if len(names) < 2:
+            return None
+        try:
+            merged = zf.read(target)
+        except KeyError:
+            return None
+        m_pages = pdf_pages(merged)
+        if m_pages < 1:
+            return None
+        first_lesson = zf.read(names[0])
+        last_lesson = zf.read(names[-1])
+        want_first = _first_substantive(_page_text(first_lesson, 1, 1))
+        l_pages = pdf_pages(last_lesson) or 1
+        want_last = _last_substantive(_page_text(last_lesson, l_pages, l_pages))
+        have_first = _norm(_page_text(merged, 1, 1))
+        have_last = _norm(_page_text(merged, m_pages, m_pages))
+        if want_first and _norm(want_first) not in have_first:
+            return (False, "its first page does not open the first lesson in lessons.json "
+                           "(%s), so the merge is out of order or is not the lessons"
+                           % os.path.basename(names[0]))
+        if want_last and _norm(want_last) not in have_last:
+            return (False, "its last page does not close the last lesson in lessons.json "
+                           "(%s), so the merge is out of order or is not the lessons"
+                           % os.path.basename(names[-1]))
+        return (True, "%s..%s" % (os.path.basename(names[0]), os.path.basename(names[-1])))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--tree", required=True)
@@ -296,6 +374,10 @@ def main():
             print("NEW PART BLOCKED: %s: merged document %s is %d pages, its %d lessons are %d "
                   "(off by %d, the floor is 3) - run tools/deploy/merge_lessons.py"
                   % (rel, target, have, n, want, abs(have - want)))
+            blocked += 1
+        od = merged_order(p, target)
+        if od and not od[0]:
+            print("NEW PART BLOCKED: %s: merged document %s %s" % (rel, target, od[1]))
             blocked += 1
         if idx_pages is None or int(idx_pages) != have:
             print("NEW PART BLOCKED: %s: content-index partpdfs %s/EN says %s pages, the document "

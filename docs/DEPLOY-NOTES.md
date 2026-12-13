@@ -121,3 +121,15 @@ Proved both ways on anat ch4 p1 before it shipped: with the stale document the g
 it refused the index alone; after the merge it passed. Live result: merged_EN.pdf 128 → 218
 pages, partpdfs anat/4/1/EN 9 → 218, page 1 opens with Lesson 1 and the last page is
 Lesson 16's, and the 46-page, 54-page AR and 11-page documents in the pack are untouched.
+
+## 2026-12-13 — a page count cannot see a merge in the wrong order
+
+A merge done in the wrong lesson order has exactly the right number of pages and passes every
+other check we have. So the gate now also reads two pages: the merged document's first page
+must carry the first substantive line of the first lesson in lessons.json, and its last page
+must carry the last substantive line of the last lesson. One extraction at each end, no
+comparison of the whole document. check_new_parts.py, merged_order().
+
+Proved on anat ch4 p1: a merge of the same 16 lessons in reverse order blocked
+("its first page does not open the first lesson in lessons.json"), the correct merge passed,
+and the pack was restored byte-identical to what is deployed (merged_EN sha 37dc6f4b).
