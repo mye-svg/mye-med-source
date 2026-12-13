@@ -19,7 +19,8 @@ const J = async (r) => ({ status: r.status, body: await r.json() });
   const r = await J(await startTrial(req({ device: 'dev-aaaaaaaa' }), { TRIAL_OTP: '' }, { kv, email: 'a@x.com', user: {} }));
   ok('fresh trial granted', r.status === 200 && r.body.active === true, JSON.stringify(r));
   const hours = (r.body.until - Date.now()) / 3600000;
-  ok('exactly 72 hours', Math.abs(hours - 72) < 0.01, hours + 'h');
+  ok('exactly 168 hours (7 days)', Math.abs(hours - 168) < 0.01, hours + 'h');
+  ok('NOT 72 hours any more', Math.abs(hours - 72) > 1, hours + 'h - the trial went back to 3 days');
   ok('entitlement written as plan=trial', kv.store.get('ent:a@x.com').v.includes('"plan":"trial"'));
   ok('device marker written', [...kv.store.keys()].some((k) => k.startsWith('tv:')));
 }

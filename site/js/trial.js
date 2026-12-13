@@ -74,10 +74,10 @@
 
   function priceScreen(cfg, note) {
     return screen('<h2 style="margin:0 0 6px">بنك الأسئلة — للمشتركين</h2>'
-      + '<p style="opacity:.85;margin:0 0 14px">المكتبة مجانية بالكامل. بنك الأسئلة بشرح كل سؤال بيتفتح باشتراك، وأول ٣ أيام علينا.</p>'
+      + (cfg && cfg.unavailable ? '' : '<p style="opacity:.85;margin:0 0 14px">المكتبة مجانية بالكامل. بنك الأسئلة بشرح كل سؤال بيتفتح باشتراك، وأول أسبوع علينا.</p>')
       + (note ? '<p style="color:#fbbf24;margin:0 0 12px">' + esc(note) + '</p>' : '')
       + plansHTML(cfg)
-      + (cfg && cfg.unavailable ? '' : '<p style="opacity:.7;font-size:13px;margin-top:14px">الدفع: ' + esc((cfg && cfg.note) || '') + '</p>')
+
       + '<button id="trialBack" style="margin-top:14px;padding:10px 16px;border-radius:10px;border:0;background:#0d9488;color:#fff">رجوع</button>')
       .querySelector('#trialBack').onclick = close;
   }

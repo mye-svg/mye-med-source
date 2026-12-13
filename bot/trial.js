@@ -1,18 +1,18 @@
-// The 3-day trial: one per device, 72 hours, opens every paid part and its question bank.
+// The trial: one per device, 7 days, opens every paid part and its question bank.
 //
 // It is expressed as an ordinary entitlement (`ent:<email>` with plan "trial"), which is the
 // record /pay/me and the /paid-packs/ gate already read, so no other surface changes.
 //
 // Rules, all decided with the owner:
 //  - it starts on the first request from the app, not at signup (a forgotten account keeps it)
-//  - 72 hours exactly, and what closes is the paid parts and their bank; the Quran section is
+//  - 168 hours (7 days) exactly, and what closes is the paid parts and their bank; the Quran section is
 //    never touched by this file and no flag can gate it
 //  - one trial per device, always; the device marker is written even when the flag below is off
 //  - the phone gate is ONE switch: TRIAL_OTP === "1" requires a verified phone, anything else
 //    (unset, "0", garbage) leaves it off
 //  - worst case it stays closed: any read failure, missing marker store, or unreadable
 //    entitlement refuses the trial instead of granting one
-const TRIAL_MS = 72 * 3600 * 1000;
+const TRIAL_MS = 7 * 24 * 3600 * 1000; // 7 days (owner decision 2026-12-13)
 const MARKER_TTL = 400 * 86400;
 
 function jout(o, st) {
