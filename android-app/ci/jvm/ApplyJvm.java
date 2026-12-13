@@ -151,6 +151,31 @@ public class ApplyJvm {
         check("2 swap cannot start: apply returned false", !ok2, "apply=" + ok2);
         check("2 swap cannot start: the previous content is still what runs", after2.startsWith("OLD-CONTENT"), "after=" + after2.substring(0, 11));
 
+        // ---- case 4: the final move fails, the previous content must be put back ----
+        ContentUpdater.deleteTree(root);
+        ContentUpdater.deleteTree(old);
+        write(new File(root, "www/index.html"), "OLD-CONTENT " + pad);
+        final ContentUpdater.Rename real = ContentUpdater.rename;
+        ContentUpdater.rename = new ContentUpdater.Rename() {
+            @Override public boolean move(File from, File to) {
+                // only the move of the downloaded tree into place fails; the rollback must still work
+                if (from.getName().equals("content-staging") && to.getName().equals("content")) return false;
+                return real.move(from, to);
+            }
+        };
+        boolean ok4;
+        String after4;
+        try {
+            ok4 = apply(ctx, "stamp-4", url, sha);
+            after4 = read(new File(root, "www/index.html"));
+        } finally {
+            ContentUpdater.rename = real;
+        }
+        check("4 the final move fails: apply returned false", !ok4, "apply=" + ok4);
+        check("4 the final move fails: the previous content is back", after4.startsWith("OLD-CONTENT"), "after=" + after4.substring(0, 11));
+        String stamp4 = ctx.getSharedPreferences("mye", 0).getString("content_stamp", "");
+        check("4 the final move fails: no stamp was written", !"stamp-4".equals(stamp4), "stamp=" + stamp4);
+
         server.stop(0);
         System.out.println(failures == 0 ? "ALL APPLY CASES PASSED" : (failures + " APPLY CASE(S) FAILED"));
         System.exit(failures == 0 ? 0 : 1);

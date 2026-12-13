@@ -86,6 +86,18 @@ final class ContentUpdater {
         }
     }
 
+    /**
+     * The move the update path uses. Package-private and swappable so a test can make the last move
+     * fail and prove the rollback path; it is not a build flag, nothing in the app sets it, and the
+     * default is File.renameTo. (A subclass override is not possible: apply() is static and this
+     * class is final, and neither should change just to be testable.)
+     */
+    interface Rename { boolean move(File from, File to); }
+
+    static Rename rename = new Rename() {
+        @Override public boolean move(File from, File to) { return from.renameTo(to); }
+    };
+
     /** raw bytes of a url, for the manifest and its signature */
     static byte[] fetchBytes(String url, int timeoutMs) throws Exception {
         return Net.getBytes(url, timeoutMs);
@@ -169,14 +181,14 @@ final class ContentUpdater {
             File root = contentRoot(app);
             File old = new File(app.getFilesDir(), "content-old");
             deleteTree(old);
-            boolean hadOld = root.isDirectory() && root.renameTo(old);
+            boolean hadOld = root.isDirectory() && rename.move(root, old);
             if (root.exists() && !hadOld) {
                 Log.w(TAG, "content update refused: cannot set the current content aside");
                 return false;
             }
-            if (!staging.renameTo(root)) {
+            if (!rename.move(staging, root)) {
                 Log.w(TAG, "content update refused: cannot move the new content into place");
-                if (hadOld && !old.renameTo(root)) {
+                if (hadOld && !rename.move(old, root)) {
                     Log.w(TAG, "content update failed: rollback also failed, the previous content is at " + old);
                 }
                 return false;
