@@ -1770,6 +1770,62 @@ async function qrepsPost(c) {
 }
 __name(qrepsPost, "qrepsPost");
 
+// api/partpaid.js  (added 2026-12-13: paid toggle, intent only)
+var PAID_W = "https://medmaster-bot.mye-med.workers.dev/admin/api/";
+function ppOut(body, status) {
+  return new Response(JSON.stringify(body), { status: status || 200, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
+}
+__name(ppOut, "ppOut");
+async function ppReauth(pass) {
+  try {
+    const r = await fetch(PAID_W + "login", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ pass: String(pass || "") }) });
+    if (!r.ok) return false;
+    const j = await r.json().catch(() => ({}));
+    return !j.need2fa;
+  } catch (e) {
+    return false;
+  }
+}
+__name(ppReauth, "ppReauth");
+async function partpaidGet(c) {
+  if (!await authed(c)) return ppOut({ ok: false, error: "auth" }, 401);
+  const kv = c.env && c.env.PAIDKV;
+  if (!kv) return ppOut({ ok: false, error: "storage" }, 503);
+  const paid = [];
+  let cursor;
+  for (let i = 0; i < 5; i++) {
+    const page = await kv.list({ prefix: "part:", limit: 1e3, cursor });
+    for (const k of page.keys) {
+      const m = k.metadata || {};
+      paid.push({ key: k.name.slice(5), state: m.state || "", at: m.at || 0 });
+    }
+    if (page.list_complete) break;
+    cursor = page.cursor;
+  }
+  return ppOut({ ok: true, paid });
+}
+__name(partpaidGet, "partpaidGet");
+async function partpaidPost(c) {
+  if (!await authed(c)) return ppOut({ ok: false, error: "auth" }, 401);
+  const kv = c.env && c.env.PAIDKV;
+  if (!kv) return ppOut({ ok: false, error: "storage" }, 503);
+  let b;
+  try { b = await c.request.json(); } catch (e) { return ppOut({ ok: false, error: "bad-json" }, 400); }
+  const key = String(b.key || "").trim();
+  const paid = b.paid === true;
+  if (!/^[a-z]{2,12}\/\d{1,2}\/\d{1,2}$/.test(key)) return ppOut({ ok: false, error: "bad-key" }, 400);
+  if (!await ppReauth(b.pass)) return ppOut({ ok: false, error: "reauth" }, 403);
+  const cur = await kv.get("part:" + key);
+  if (paid && cur === "paid") return ppOut({ ok: true, state: "paid", unchanged: true });
+  if (!paid && (cur === null || cur === "free")) return ppOut({ ok: true, state: "free", unchanged: true });
+  const state = paid ? "queued-paid" : "queued-free";
+  await kv.put("part:" + key, state, { metadata: { state, at: Date.now() } });
+  const id = crypto.randomUUID().replace(/-/g, "").slice(0, 12);
+  await kv.put("deploy:" + id, JSON.stringify({ id, key, action: paid ? "paid" : "free", state: "queued", created: Math.floor(Date.now() / 1e3), note: "panel toggle" }));
+  return ppOut({ ok: true, state, job: id });
+}
+__name(partpaidPost, "partpaidPost");
+
 // ../.wrangler/tmp/pages-AMOKZL/functionsRoutes-0.5895259477969059.mjs
 var routes = [
   {
@@ -1813,6 +1869,20 @@ var routes = [
     method: "POST",
     middlewares: [],
     modules: [qrepsPost]
+  },
+  {
+    routePath: "/api/partpaid",
+    mountPath: "/api",
+    method: "GET",
+    middlewares: [],
+    modules: [partpaidGet]
+  },
+  {
+    routePath: "/api/partpaid",
+    mountPath: "/api",
+    method: "POST",
+    middlewares: [],
+    modules: [partpaidPost]
   },
   {
     routePath: "/api/:path*",

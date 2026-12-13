@@ -1,4 +1,31 @@
-<!doctype html><html lang="ar" dir="rtl"><head><script>(function(){var of=window.fetch;window.fetch=function(u,o){try{o=o||{};var m=(o.method||"GET").toUpperCase();if(m!=="GET"&&m!=="HEAD"){var mm=document.cookie.match(/(?:^|;\s*)mye_csrf=([^;]+)/);var t=mm?decodeURIComponent(mm[1]):"";if(t){var h=Object.assign({},o.headers||{});h["x-mye-csrf"]=t;o.headers=h}}}catch(e){}return of.call(this,u,o)}})();</script><meta name="robots" content="noindex,nofollow"><link rel="icon" href="icons/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b1d23"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="MYE Panel"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="ar" dir="rtl"><head><script>(function(){var of=window.fetch;window.fetch=function(u,o){try{o=o||{};var m=(o.method||"GET").toUpperCase();if(m!=="GET"&&m!=="HEAD"){var mm=document.cookie.match(/(?:^|;\s*)mye_csrf=([^;]+)/);var t=mm?decodeURIComponent(mm[1]):"";if(t){var h=Object.assign({},o.headers||{});h["x-mye-csrf"]=t;o.headers=h}}}catch(e){}return of.call(this,u,o)}})();
+async function paidLoad(){
+ const m=document.getElementById('paidm'),l=document.getElementById('paidl');
+ if(!l)return;
+ try{
+  const r=await fetch('api/partpaid');const j=await r.json();
+  if(!r.ok){l.textContent='';m.textContent=(j.error==='storage')?'مفيش ربط تخزين للطابور (PAIDKV).':'مش مسجّل دخول.';return}
+  m.textContent='';
+  if(!j.paid||!j.paid.length){l.innerHTML='<span class="mut">مفيش جزء مدفوع دلوقتي — كل الأجزاء مجاني.</span>';return}
+  l.innerHTML=j.paid.map(function(x){return '<div class="row" style="justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0"><b>'+x.key+'</b><span class="mut">'+x.state+'</span><button type="button" style="flex:0 0 auto;padding:6px 12px" onclick="paidToggle(\''+x.key+'\',false)">رجّعه مجاني</button></div>'}).join('');
+ }catch(e){m.textContent='مش عارف أقرأ الطابور.'}
+}
+async function paidToggle(key,paid){
+ const m=document.getElementById('paidm');
+ const pass=(document.getElementById('paidPass')||{}).value||'';
+ if(!key||!key.trim()){m.textContent='اكتب مفتاح الجزء الأول.';return}
+ if(!pass){m.textContent='اكتب كلمة سر الأدمن مع القلب.';return}
+ if(!confirm((paid?'اقلب ':'رجّع ')+key+(paid?' لمدفوع؟':' لمجاني؟')+' — النية بس، النشر بعدها.'))return;
+ try{
+  const r=await fetch('api/partpaid',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({key:key.trim(),paid:paid,pass:pass})});
+  const j=await r.json();
+  if(!r.ok){m.textContent=j.error==='reauth'?'كلمة السر غلط.':(j.error==='storage'?'مفيش ربط تخزين (PAIDKV).':'مرفوض: '+j.error);return}
+  m.textContent=j.unchanged?('زي ما هو: '+j.state):('اتسجّلت النية: '+j.state+' — رقم الوظيفة '+j.job+'. مش منشور.');
+  document.getElementById('paidPass').value='';
+  paidLoad();
+ }catch(e){m.textContent='الطلب فشل.'}
+}
+</script><meta name="robots" content="noindex,nofollow"><link rel="icon" href="icons/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b1d23"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="MYE Panel"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MYE MED — لوحة التحكم</title>
 <style>
 :root{--bg:#0b1d23;--card:#132831;--card2:#16323a;--line:#1e4048;--fg:#e2e8f0;--mut:#94a3b8;--h2:#7dd3fc;--acc:#2dd4bf;--btn:#0d9488;--btn2:#0f766e;--okc:#4ade80;--errc:#f87171;--warn:#fbbf24;--dang:#7f1d1d;--shadow:0 1px 2px rgba(0,0,0,.25)}
@@ -42,7 +69,15 @@ table{width:100%;border-collapse:collapse}td,th{padding:6px;border-bottom:1px so
 <button onclick="login()">دخول</button>
 <div class="msg" id="lm"></div>
 </div>
-<div id="panel" style="display:none">
+<div id="panel" style="display:none"><div class="card wide" id="paidCard"><h2>أجزاء مدفوعة</h2>
+<small>قلب جزء واحد بين مجاني ومدفوع. القلب بيسجّل النية بس — الجزء ما بيتغيّرش عند الطلبة غير بعد النشر والفحص، ولو أي حاجة فشلت الجزء يفضل زي ما هو. لازم تكتب كلمة سر الأدمن مع كل قلب.</small>
+<div class="row" style="margin-top:12px"><input id="paidKey" placeholder="msk/2/1" style="flex:0 1 200px;padding:9px 11px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--fg);font:inherit">
+<input id="paidPass" type="password" placeholder="كلمة سر الأدمن" style="flex:0 1 180px;padding:9px 11px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--fg);font:inherit">
+<button type="button" onclick="paidToggle(document.getElementById('paidKey').value,true)">اقلب لمدفوع</button>
+<button type="button" onclick="paidLoad()">تحديث</button></div>
+<div id="paidm" class="msg"></div>
+<div id="paidl" style="font-size:13px;margin-top:10px">بتقرأ…</div></div>
+
 <div class="card wide" id="errcard"><h2>🐞 بلاغات</h2>
 <small>بلاغات "بلّغ عن خطأ" من الموقع والتطبيق (صورة غلط / معلومة غلط / نص ناقص / تاني)، وطلبات الإصلاح الجاية من صفحة الفحص الأمني. المستخدم مش محتاج يسجّل دخول عشان يبلّغ.</small>
 <div class="row"><button type="button" onclick="errLoad()">🔄 تحديث</button><select id="errF" onchange="errLoad()"><option value="">الكل</option><option value="content">بلاغات المحتوى</option><option value="repair">طلبات الإصلاح الأمني</option><option value="new">الجديد بس</option></select></div>
