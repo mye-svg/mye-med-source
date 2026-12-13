@@ -1802,7 +1802,24 @@ async function partpaidGet(c) {
     if (page.list_complete) break;
     cursor = page.cursor;
   }
-  return ppOut({ ok: true, paid });
+  // the queue itself: a job that sits queued for over an hour is not "in the queue", it is late
+  const jobs = [];
+  const now = Math.floor(Date.now() / 1e3);
+  let jc;
+  for (let i = 0; i < 5; i++) {
+    const page = await kv.list({ prefix: "deploy:", limit: 1e3, cursor: jc });
+    for (const k of page.keys) {
+      let j = null;
+      try { j = JSON.parse(await kv.get(k.name)); } catch (e) { j = null; }
+      if (!j || typeof j !== "object") continue;
+      const age = j.created ? now - j.created : null;
+      jobs.push({ id: j.id || k.name.slice(7), key: j.key, action: j.action, state: j.state, created: j.created || 0, age, late: j.state === "queued" && age !== null && age > 3600 });
+    }
+    if (page.list_complete) break;
+    jc = page.cursor;
+  }
+  jobs.sort((a, b) => (b.created || 0) - (a.created || 0));
+  return ppOut({ ok: true, paid, jobs: jobs.slice(0, 20) });
 }
 __name(partpaidGet, "partpaidGet");
 async function partpaidPost(c) {
