@@ -2853,7 +2853,16 @@ async function payHandle(req, env, url) {
     if (!await payRl(env, "rq:" + email, 5, 86400)) return J({ ok: false, error: "rate", msg: "بعتّ طلبات كتير النهارده." }, 429);
     try { const dk = "prqd:" + await paySha(email + "|" + plan + "|" + method + "|" + from); if (await PK(env).get(dk)) return J({ ok: true, dup: true, msg: "وصل طلبك. هنراجع التحويل ونبعتلك الكود." }); await PK(env).put(dk, "1", { expirationTtl: 600 }); } catch (e) {}
     const id = Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
-    await PK(env).put("prq:" + id, JSON.stringify({ id, email, plan, price: c.plans[plan].price, from, method, ts: Date.now(), status: "new" }), { expirationTtl: 90 * 86400 });
+    // the transfer screenshot: optional, but without it the owner has nothing to review
+    let hasImg = false;
+    const img = typeof b.img === "string" ? b.img.trim() : "";
+    if (img) {
+      if (!/^data:image\/(png|jpe?g|webp);base64,[A-Za-z0-9+/=]+$/.test(img)) return J({ ok: false, error: "bad_img", msg: "الملف لازم يكون صورة (PNG أو JPG أو WebP)." }, 400);
+      if (img.length > 700000) return J({ ok: false, error: "big_img", msg: "الصورة كبيرة — صوّرها تاني بجودة أقل." }, 413);
+      await PK(env).put("prqi:" + id, img, { expirationTtl: 90 * 86400 });
+      hasImg = true;
+    }
+    await PK(env).put("prq:" + id, JSON.stringify({ id, email, plan, price: c.plans[plan].price, from, method, ts: Date.now(), status: "new", hasImg }), { expirationTtl: 90 * 86400 });
     return J({ ok: true, msg: "وصل طلبك. هنراجع التحويل ونبعتلك الكود." });
   }
   return J({ ok: false, error: "nf" }, 404);
@@ -2896,6 +2905,16 @@ async function payAdmin(req, env, url, J) {
       out.push({ id, code });
     }
     return J({ ok: true, codes: out });
+  }
+  if (p === "/img" && req.method === "GET") {
+    const id = String(new URL(req.url).searchParams.get("id") || "").replace(/[^a-z0-9]/gi, "").slice(0, 24);
+    if (!id) return J({ ok: false, error: "bad_id" }, 400);
+    const img = await PK(env).get("prqi:" + id);
+    if (!img) return J({ ok: false, error: "nf" }, 404);
+    const m = /^data:(image\/[a-z+]+);base64,(.*)$/i.exec(img);
+    if (!m) return J({ ok: false, error: "bad_img" }, 500);
+    const bin = Uint8Array.from(atob(m[2]), (ch) => ch.charCodeAt(0));
+    return new Response(bin, { headers: { "content-type": m[1], "cache-control": "no-store", "access-control-allow-origin": __ORI } });
   }
   if (p === "/approve" && req.method === "POST") {
     const rk = "prq:" + String(b.id || ""); const rq = await PK(env).get(rk, "json"); if (!rq) return J({ ok: false, error: "nf" }, 404);
