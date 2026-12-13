@@ -1,27 +1,46 @@
 #!/usr/bin/env python3
 """Assemble app/src/main/assets/www from the live site.
 
-The app opens its content from file:///android_asset/www/index.html, so the page must be
-self-contained: the app bundle and CSS are inlined, and the two JSON payloads are inlined behind
-a fetch() shim (WebView blocks XHR/fetch from file:// because allowFileAccessFromFileURLs is off).
+The app serves this tree from assets over http://127.0.0.1:<port> (LocalServer), so the page can
+use fetch/XHR, absolute paths and storage the way it does online. The page bundle and CSS are
+inlined into index.html; the JSON payloads are NOT - they are written next to it as files
+(practical/data.json, practical/catalog.json) and fetched normally, because inlining them meant
+putting an 19 MB object literal in one script block, which ran V8 out of memory before first paint.
+
+The base APK defaults to the one the site is actually shipping (version.json), and its sha256 is
+checked against apkSha256. A build on the wrong base is a build of last week's shell, so this
+fails loudly instead of warning and carrying on.
 """
+import hashlib
 import json
 import os
 import re
 import sys
+import tempfile
 import urllib.error
 import urllib.request
+import zipfile
 
 SITE = os.environ.get('MYE_SITE', 'https://mye-med.pages.dev').rstrip('/')
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
                    'app', 'src', 'main', 'assets', 'www')
+UA = {'User-Agent': 'MYE_MED-build'}
+
+# a payload bigger than this in the assembled page means something is being inlined that should be
+# a file; the shell will not parse it on a phone
+MAX_INDEX_BYTES = 12 * 1024 * 1024
+
+
+def die(msg):
+    print('make_assets: ' + msg, file=sys.stderr)
+    raise SystemExit(1)
 
 
 def get(url, depth=0):
-    req = urllib.request.Request(url, headers={'User-Agent': 'MYE_MED-build'})
+    req = urllib.request.Request(url, headers=UA)
     try:
-        with urllib.request.urlopen(req, timeout=120) as r:
-            return r.read().decode('utf-8')
+        with urllib.request.urlopen(req, timeout=180) as r:
+            return r.read()
     except urllib.error.HTTPError as e:
         loc = e.headers.get('Location') if e.headers else None
         if e.code in (301, 302, 303, 307, 308) and loc and depth < 5:
@@ -31,33 +50,85 @@ def get(url, depth=0):
         raise
 
 
-def pull_previous_assets():
-    """Carry the bundled content tree over from the previous published APK."""
-    url = os.environ.get('MYE_PREV_APK_URL', '')
+def get_text(url):
+    return get(url).decode('utf-8')
+
+
+def shipped_apk():
+    """The APK the site is actually serving right now: url and sha256 from version.json."""
+    v = json.loads(get_text(SITE + '/version.json'))
+    url = v.get('apk') or ''
+    if not url.startswith('http'):
+        die('version.json has no apk url, so the base cannot be settled')
+    return url, (v.get('apkSha256') or '').strip().lower(), v.get('versionName') or '?'
+
+
+def fetch_base():
+    url = os.environ.get('MYE_PREV_APK_URL', '').strip()
+    want_sha, want_ver = '', '?'
     if not url:
-        print('MYE_PREV_APK_URL not set - only the page will be bundled')
-        return
-    import tempfile, zipfile
-    tmp = os.path.join(tempfile.gettempdir(), 'prev.apk')
-    print('downloading previous APK: ' + url)
-    urllib.request.urlretrieve(url, tmp)
+        url, want_sha, want_ver = shipped_apk()
+        print('base: the shipped APK %s (%s)' % (want_ver, url))
+    else:
+        print('base: MYE_PREV_APK_URL override ' + url)
+        try:
+            want_sha, want_ver = shipped_apk()[1:]
+        except Exception as e:
+            print('base: version.json unreadable (%s), the override is not checked' % e)
+            want_sha = ''
+    tmp = os.path.join(tempfile.mkdtemp(prefix='mye-base-'), 'base.apk')
+    if url.startswith('file://'):
+        with open(url[7:], 'rb') as s, open(tmp, 'wb') as d:
+            d.write(s.read())
+    else:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=300) as r, open(tmp, 'wb') as d:
+            d.write(r.read())
+    got = hashlib.sha256(open(tmp, 'rb').read()).hexdigest()
+    print('base: %d bytes sha256 %s' % (os.path.getsize(tmp), got))
+    if want_sha and got != want_sha:
+        die('the base APK is not the one the site ships: sha256 %s != apkSha256 %s' % (got, want_sha))
+    return tmp, want_ver
+
+
+def pull_previous_assets(apk):
     n = 0
-    with zipfile.ZipFile(tmp) as z:
-        for it in z.infolist():
-            name = it.filename
-            if not name.startswith('assets/www/') or it.is_dir():
-                continue
-            rel = name[len('assets/www/'):]
+    with zipfile.ZipFile(apk) as z:
+        names = [it for it in z.infolist()
+                 if it.filename.startswith('assets/www/') and not it.is_dir()]
+        if not names:
+            die('the base APK carries no assets/www tree - wrong APK')
+        for it in names:
+            rel = it.filename[len('assets/www/'):]
             if rel == 'index.html':
                 continue
             dest = os.path.join(OUT, rel)
             d = os.path.dirname(dest)
-            if d and not os.path.isdir(d):
+            if d:
                 os.makedirs(d, exist_ok=True)
             with z.open(it) as src, open(dest, 'wb') as dst:
                 dst.write(src.read())
             n += 1
-    print('carried over %d asset files' % n)
+    print('base: carried over %d asset files' % n)
+    if n < 100:
+        die('only %d asset files came out of the base APK - that is not a usable tree' % n)
+    return n
+
+
+def write_payload(path_on_site, rel_dest):
+    """A JSON payload goes next to index.html as a file; the page fetches it from the local server."""
+    data = get(SITE + path_on_site)
+    try:
+        json.loads(data.decode('utf-8'))
+    except Exception as e:
+        die('%s is not valid JSON (%s)' % (path_on_site, e))
+    dest = os.path.join(OUT, rel_dest)
+    d = os.path.dirname(dest)
+    if d:
+        os.makedirs(d, exist_ok=True)
+    with open(dest, 'wb') as f:
+        f.write(data)
+    print('payload: %s -> %s (%d bytes)' % (path_on_site, rel_dest, len(data)))
+    return len(data)
 
 
 def sync_drama():
@@ -68,7 +139,7 @@ def sync_drama():
     with an old player after the site was fixed. The site is the only source of truth here.
     """
     url = SITE + '/drama/drama.js?cb=%d' % int(__import__('time').time() * 1000)
-    body = get(url)
+    body = get_text(url)
     if not body or 'MYEDrama' not in body or body.lstrip().lower().startswith(('<!doctype', '<html')):
         raise SystemExit('BUILD BLOCKED: %s did not return the drama player' % url)
     dest = os.path.join(OUT, 'drama', 'drama.js')
@@ -82,30 +153,31 @@ def sync_drama():
     print('drama.js synced from the site (%d bytes, sha256 %s)'
           % (len(body.encode()), __import__('hashlib').sha256(on_disk.encode()).hexdigest()))
 
-
 def main():
     os.makedirs(OUT, exist_ok=True)
-    html = get(SITE + '/')
-    app = get(SITE + '/js/app.js')
+    apk, ver = fetch_base()
+    base_files = pull_previous_assets(apk)
 
-    # the tag carries a cache-buster whose value is not always hex (?v=qw40bff74, ?r=...):
-    # match any query string, and allow the path with or without a leading slash.
+    html = get_text(SITE + '/')
+    app = get_text(SITE + '/js/app.js')
+
+    # the cache token is whatever the site uses today: hex, alnum, or a hashed filename
     m = re.search(r'<script src="/?js/app\.js(\?[^"]*)?"[^>]*>', html)
     if not m:
-        print('app.js tag not found in index.html', file=sys.stderr)
-        return 1
+        die('app.js tag not found in index.html - the site markup changed, look at the tag before building')
+    print('inline: %s (%d chars)' % (m.group(0)[:80], len(app)))
     html = html[:m.start()] + '<script>' + app + '</script>' + html[m.end():]
 
     def css_inline(mo):
         try:
-            return '<style>' + get(SITE + '/' + mo.group(1).lstrip('/')) + '</style>'
+            return '<style>' + get_text(SITE + '/' + mo.group(1).lstrip('/')) + '</style>'
         except Exception as e:
             print('css skip %s: %s' % (mo.group(1), e), file=sys.stderr)
             return mo.group(0)
 
     html = re.sub(r'<link rel="stylesheet" href="([^"]+)">', css_inline, html)
 
-    # service worker API is unavailable on file://
+    # service worker API is unavailable on file:// (the last-resort path)
     stub = ('<script>if(/^file:/.test(location.protocol)){try{var __sw={register:function(){return new Promise(function(){})},'
             'getRegistrations:function(){return Promise.resolve([])},getRegistration:function(){return Promise.resolve(null)},'
             'ready:new Promise(function(){}),controller:null,addEventListener:function(){},removeEventListener:function(){}};'
@@ -126,23 +198,36 @@ def main():
     if old_note in html:
         html = html.replace(old_note, 'function note(m){try{var s=dd(m);if(!s)return;window.__mmErr.push(s.slice(0,200));')
 
-    data = get(SITE + '/practical/data.json')
-    cat = get(SITE + '/practical/catalog.json')
-    shim = ('<script>window.__OFF={"/practical/data.json":' + data + ',"/practical/catalog.json":' + cat + '};'
-            '(function(){if(!/^file:/.test(location.protocol))return;var of=window.fetch;'
-            'window.fetch=function(u,o){try{var s=String((u&&u.url)||u).replace(/^https?:\\/\\/[^\\/]+/,"");'
-            'var k="/"+s.replace(/^\\.?\\//,"");var q=k.split("?")[0];'
-            'if(Object.prototype.hasOwnProperty.call(window.__OFF,q))return Promise.resolve(new Response(JSON.stringify(window.__OFF[q]),{status:200,headers:{"Content-Type":"application/json"}}))}catch(e){}'
-            'return of.apply(this,arguments)};})();</script>')
+    # on the last-resort file:// path a relative payload has no origin to resolve against: point it
+    # at the site, which the WebView client already answers from these same assets
+    rel = ('<script>if(/^file:/.test(location.protocol)){(function(){var f=window.fetch;'
+           'window.fetch=function(u,o){try{var s=String((u&&u.url)||u);if(s.charAt(0)==="/")s="' + SITE + '"+s;}'
+           'catch(e){}return f.call(this,s,o)};})()}</script>')
     j = html.find('</head>')
-    html = html[:j] + shim + html[j:]
+    html = html[:j] + rel + html[j:]
+
+    payload = 0
+    payload += write_payload('/practical/data.json', 'practical/data.json')
+    payload += write_payload('/practical/catalog.json', 'practical/catalog.json')
+    sync_drama()
 
     path = os.path.join(OUT, 'index.html')
-    with open(path, 'w', encoding='utf-8') as f:
-        f.write(html)
-    print('wrote %s (%d bytes)' % (path, len(html.encode())))
-    pull_previous_assets()
-    sync_drama()
+    raw = html.encode('utf-8')
+    if len(raw) > MAX_INDEX_BYTES:
+        die('index.html came out %d bytes (limit %d): something is being inlined that belongs in a file'
+            % (len(raw), MAX_INDEX_BYTES))
+    with open(path, 'wb') as f:
+        f.write(raw)
+
+    files = sum(len(fs) for _, _, fs in os.walk(OUT))
+    total = sum(os.path.getsize(os.path.join(dp, f)) for dp, _, fs in os.walk(OUT) for f in fs)
+    print('==== assembled from base %s' % ver)
+    print('index.html   %d bytes' % len(raw))
+    print('payload      %d bytes in 2 files (fetched, not inlined)' % payload)
+    print('tree         %d files, %.1f MB' % (files, total / 1048576.0))
+    if files <= base_files:
+        die('the assembled tree has no more files than the base (%d) - the payload did not land' % base_files)
+    print('make_assets: OK')
     return 0
 
 
