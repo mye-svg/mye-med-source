@@ -1,0 +1,15 @@
+name = "mye-ctl-02372ecdc6cf"
+pages_build_output_dir = "."
+compatibility_date = "2026-11-28"
+
+[[kv_namespaces]]
+binding = "ERRKV"
+id = "948f6010758d495896d37b5e63ba9c38"
+
+[[kv_namespaces]]
+binding = "QREPKV"
+id = "d7ea16cccc264361978c1d645ee25200"
+
+[[kv_namespaces]]
+binding = "PAIDKV"
+id = "86cadc82bde646d089bcf54799da57d3"
