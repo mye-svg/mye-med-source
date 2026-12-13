@@ -8,6 +8,13 @@
 #  2. A deploy that drops a route looks like a success. So this checks the routes the
 #     app depends on afterwards, and fails loudly if any of them is not answering.
 #
+# 2026-12-13, this is exactly what happened: `wrangler pages deploy /tmp/msk22` run from
+# /tmp uploaded static files only, and every /pf route answered 404 for about twenty
+# seconds until the deployment was rolled back. wrangler resolves functions/ from the
+# working directory, so a deploy that passes a tree path from somewhere else ships
+# static files only and says it succeeded. cd into the tree and deploy `.`, which is
+# what this script does - do not call wrangler directly.
+#
 #   usage: tools/deploy/pages_deploy.sh <tree> [project-name]
 set -u
 TREE="${1:?usage: pages_deploy.sh <tree> [project] [--manual]}"
