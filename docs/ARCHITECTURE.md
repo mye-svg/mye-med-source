@@ -410,6 +410,50 @@ Two things this dry run established about the pipeline itself:
   passes silently when it has no manifest to compare. Those are defects in the checks, not in the
   content, and they are why a publish stops today for reasons that are not the deploy's fault.
 
+### Second dry run, after the four fixes, 2026-12-14
+
+Same procedure, clean mirror built by `tools/rebuild_deploy_dir.py` itself from production deployment
+`869e2500` (2026-12-14T08:20:25Z, 16,252 files). The rebuild wrote its own fetch-failure list, so every
+gate read the same record the mirror was built from. `publish.sh check` **exits 0**, and the statement
+after that exit is the deploy wrapper: on a clean mirror the pipeline reaches the deploy step.
+
+| Gate | Verdict | What it measured |
+| --- | --- | --- |
+| shell overlay | pass, 27 files, 0 changed | the repo's shell against live |
+| fingerprint + verdict | pass | the tree against a **stub** verdict (`pass: true`, fingerprint taken after the overlay). The browser gate itself was not exercised; that part of this run is adjacent to the product |
+| `credit_audit.py` | pass: 17,017 images, 5,448 under CC BY or CC BY-SA, all credited, 53 with no licence value | the product. 161 carry a credit line with no link to the material; reported, not blocking |
+| `verify_manifest_hashes.py` | pass: 11 fields, 2 keys, 2 signatures | the release signing material, not the deploy |
+| index guard | pass: `packs/index/anat.json`, 403 rows, 403 measured, 357 of them out of a part's pack zip | the product |
+| lessons guard | pass: 180 rows, 149 measured, 31 could not be fetched (all `/dl/msk`, http-401), 0 problems | the product |
+| part gate | pass: 23 parts, 18 whole, 5 warned, 0 blocked | the product, partly adjacent: a stale catalogue warns |
+| deletion gate | pass: 16,252 live, 16,005 in tree, 9 new, 256 could not be fetched, 0 would be deleted | the product. The 9 new files are site config the rebuild copies from the repo (`functions/`, `_headers`, `_routes.json`, `_redirects`), absent from Cloudflare's file list by design |
+
+What the four fixes changed, and what each one was hiding:
+
+1. `rebuild_deploy_dir.py` pins `environment: production` and refuses when there is none. A preview
+   could otherwise supply the file list a production deploy was built from.
+2. The deletion gate has a third answer. `COULD NOT FETCH` is separate from `MISSING FROM TREE`, the
+   rebuild records that list at `<mirror>.fetch-failures.json`, and a missing manifest exits 4 instead
+   of passing over nothing. Live paths carry a leading slash and a tree walk does not, so both sides
+   are normalised: before that, all 16,252 files read as both new and deleted at once.
+3. `check_lessons.py` reports the 31 `/dl/msk` rows as paths the pipeline could not fetch.
+   `--write-count` fixes the count a catalogue states about itself from the rows present.
+4. `check_index.py` resolves a row in the tree **or** inside the part's own pack zip. 357 of the 403
+   anatomy rows name zip members (`Lessons/Anatomy_Ch2_Part2_L01_EN.pdf` inside
+   `packs/anat-ch2-p2.zip`), so the guard called them missing and refused to write. With that fixed,
+   `--write` regenerated the index from the files: 403 rows measured, 180 changed, 372 `words_ar`
+   values dropped because no row names an Arabic file behind them.
+
+Two content defects the run found, both live, neither fixed here because both are app content:
+
+- `lessons.json` declares `count: 177` over 180 rows. It says that on the site, not only in the mirror.
+- The anatomy index's word counts were wrong by up to 2.5x: `ch1 p2 L1` said 10,122 words / 23 pages
+  where the file measures 13,462 / 44, and `ch2 p2 L1` said 3,783 where the file says 9,614. The page
+  counts were right. The regenerated `anat.json` exists only in the dry-run mirror.
+
+95 other indexes still carry numbers nobody can verify. `publish.sh` prints them as `INDEX DEBT` and
+does not enforce them.
+
 **The Android APK.** Build through the workflow, then `tools/deploy/publish_apk.sh <version> <apk>
 <sha256> --yes`: a **non-draft** release `v<version>` holding an asset named
 `mye-med-android-<version>.apk`. Then sign the manifest with `tools/deploy/sign_manifest.sh` where
