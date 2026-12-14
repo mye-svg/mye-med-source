@@ -53,7 +53,8 @@ def main():
         hashes = [c for c in cells if HASH_CELL.match(c) and not c.isdigit()]
         if page is None or not hashes:
             continue
-        rows.append({'file': fname, 'pages': page, 'hash': hashes[-1].lower()})
+        mark = 'WITHDRAWN' if 'WITHDRAWN' in line.upper() else ('HELD' if re.search(r'\|\s*HELD\b', line) else '')
+        rows.append({'file': fname, 'pages': page, 'hash': hashes[-1].lower(), 'mark': mark})
     seen = set(); ok = []; bad = []
     for r in rows:
         if r['file'] in seen:
@@ -82,10 +83,16 @@ def main():
     print('red:               %d' % len(bad))
     for f, why in bad:
         print('  RED %s - %s' % (f, why))
-    print('lessons (pdf rows, excluding the book chapters and the notes files):')
-    books = [f for f, _, _ in ok if f.startswith('MYE-pat-ch')]
-    notes = [f for f, _, _ in ok if f.startswith('MYE-pharm-ch')]
-    lessons = [f for f, _, _ in ok if f not in books and f not in notes]
+    marks = {r['file']: r['mark'] for r in rows}
+    off = [(f, marks.get(f, '')) for f, _, _ in ok if marks.get(f)]
+    shipping = [f for f, _, _ in ok if not marks.get(f)]
+    print('not shipping tonight (verified, but the list marks them off):')
+    for f, m in off:
+        print('  %-9s %s' % (m, os.path.basename(f)))
+    print('lessons (pdf rows, excluding the book chapters and the notes files, and the rows marked off):')
+    books = [f for f in shipping if f.startswith('MYE-pat-ch')]
+    notes = [f for f in shipping if f.startswith('MYE-pharm-ch')]
+    lessons = [f for f in shipping if f not in books and f not in notes]
     print('  lessons %d   book chapters %d   notes files %d' % (len(lessons), len(books), len(notes)))
     return 0 if not bad else 1
 

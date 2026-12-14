@@ -18,6 +18,7 @@ SUBJ = {'path': 'pat', 'clin': 'pgclinicalpathology', 'pgclin': 'pgclinicalpatho
         'chest': 'pgchest', 'fami': 'pgfamilymedicine'}
 NAME = re.compile(r'([a-z]+)-ch(\d+)-p(\d+)-L(\d+)|([a-z]+)-ch(\d+)-p(\d+)-(\d+)|([a-z]+)-ch(\d+)-L(\d+)', re.I)
 BOOK = re.compile(r'^MYE-(pat|pharm)-ch(\d+)', re.I)
+HELD = re.compile(r'\|\s*HELD\b')
 
 
 def lesson_no(n):
@@ -114,7 +115,7 @@ def main():
     idx = json.load(open(idx_path, encoding='utf-8'))
     plan = []
     for line in open(a.doc, encoding='utf-8'):
-        if not line.strip().startswith('|') or 'WITHDRAWN' in line:
+        if not line.strip().startswith('|') or 'WITHDRAWN' in line or HELD.search(line):
             continue
         m = re.search(r'([A-Za-z0-9._\-]+\.(?:pdf|zip))', line)
         if not m:
