@@ -537,3 +537,12 @@ version before touching it.
 
 Do not go looking for `mye-svg/mye-med-media`: it is not a repository, it is a name the panel was
 written against.
+
+**A panel control that points at something that does not exist fails silently, in the owner's own hands,
+with no error he can act on.** He has no log and no way to tell a broken button from a slow one. That is
+the worst place for a silent failure, and it is why a control that cannot work is worse than no control.
+
+Open after the window: one line each for the six `mye-med-media` references - what the control does and
+what it tries to reach - and then a decision, not a blind fix. If that repository existed under another
+name the fix is a rename; if it never existed, those controls are aspirational and go, or point at
+whatever does the job now. The build button is removed, not re-pointed.
