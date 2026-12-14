@@ -56,3 +56,33 @@ avoid.
 
 All 27 are in `/tmp/split/` with `manifest.json` holding the slot, section, page range and hash. They are
 not placed anywhere and nothing in the tree was touched.
+
+## How thin are they, in words rather than pages
+
+The page count is the wrong unit across two layouts, and this is the measurement that shows it.
+
+- The **16 lessons already live** in part 1: 7,728 words over 43 pages = **180 words a page**, median
+  **472 words** a lesson, range 409 to 636.
+- The **new chapter**: 43,756 words over 115 pages = **380 words a page**, more than twice the density.
+- The **27 split lessons**: 447 to 2,001 words, median about **950** - roughly twice the words of a live
+  lesson, on fewer pages.
+
+So the six that look thin by page count are not thin by words:
+
+| slot | title | pages | words |
+|---|---|---|---|
+| p2 L02 | Type I Hypersensitivity | 1 | 447 |
+| p3 L01 | Cytokines in Disease | 1 | 450 |
+| p3 L18 | Tumor Immunity | 1 | 482 |
+| p2 L03 | Allergy and Anaphylaxis | 1 | 489 |
+| p2 L06 | Type IV Hypersensitivity | 1 | 500 |
+| p3 L14 | Immune Testing | 1 | 548 |
+
+Every one of those is at or above the median live lesson (472 words). The thinnest file in the set is
+within 25 words of the median of the 16 lessons already being served in this chapter.
+
+**The consequence for the threshold:** 1.5 pages of this chapter is about 570 words, which is more than a
+whole live lesson. The nine slots left as stubs were rejected on a page count that overstates thinness by
+about two times. If the threshold were read in words, several of them - the large vessel half of 3.6, the
+IgG4 half of 3.8, the psoriasis half of 3.9, the Guillain-Barre half of 3.10, the vaccines half of 3.11 -
+would come out at 300 to 400 words, which is still less than a live lesson but not by much.
