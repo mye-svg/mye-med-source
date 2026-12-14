@@ -104,6 +104,54 @@ def rewrite_pack(zpath, member_path, data, add=False):
     os.replace(tmp, zpath)
 
 
+
+def place_book(tree, downloads, op):
+    """Put a chapter beside the old one and move the link to the new file. Nothing is deleted.
+
+    books.json is the only place a notes chapter is addressed from: content-index.json carries no
+    notes reference at all. A row is {n, t, ar, p, f, s}, and the three fields that must move with a
+    new build are f (the file), p (its page count) and s (its size as the reader prints it). A row
+    whose page count still describes the file it no longer points at is the fault this exists to
+    prevent: the chapter reads as having grown with nothing declaring why.
+    """
+    src = os.path.join(downloads, op['file'])
+    if not os.path.exists(src):
+        raise SystemExit('BOOK REFUSED: %s is not on disk' % src)
+    dst_dir = os.path.join(tree, 'notes')
+    os.makedirs(dst_dir, exist_ok=True)
+    dst = os.path.join(dst_dir, op['file'])
+    if os.path.abspath(src) != os.path.abspath(dst):
+        shutil.copy2(src, dst)
+    data = open(dst, 'rb').read()
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from merge_lessons import pages as count_pages
+    n = count_pages(data)
+    if n is None or n <= 0:
+        raise SystemExit('BOOK REFUSED: cannot count the pages of %s' % dst)
+    size = '%.1f MB' % (len(data) / 1e6)
+    bpath = os.path.join(tree, 'notes', 'books.json')
+    books = json.load(open(bpath, encoding='utf-8'))
+    hit = None
+    for subj in books.get('subjects', []):
+        if subj.get('id') != op['subj']:
+            continue
+        for ch in subj.get('chapters', []):
+            if ch.get('n') == op['ch']:
+                hit = ch
+    if hit is None:
+        raise SystemExit('BOOK REFUSED: books.json has no %s chapter %d' % (op['subj'], op['ch']))
+    was = (hit.get('f'), hit.get('p'), hit.get('s'))
+    hit['f'] = 'notes/' + op['file']
+    hit['p'] = n
+    hit['s'] = size
+    tmp = bpath + '.tmp'
+    json.dump(books, open(tmp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.load(open(tmp, encoding='utf-8'))          # re-read before it replaces the real file
+    os.replace(tmp, bpath)
+    print('  BOOK %s -> notes/%s  %d pages  %s  (was %s, %s pages, %s)' % (
+        op['file'], op['file'], n, size, was[0], was[1], was[2]))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--doc', required=True)
@@ -155,7 +203,9 @@ def main():
         if p.get('in_zip'):
             pass
         if BOOK.match(f):
-            ops.append({'kind': 'book', 'file': f}); continue
+            mb = BOOK.match(f)
+            ops.append({'kind': 'book', 'file': f, 'subj': mb.group(1).lower(), 'ch': int(mb.group(2))})
+            continue
         m = NAME.match(f)
         if not m:
             ops.append({'kind': 'unknown', 'file': f}); continue
@@ -226,7 +276,12 @@ def main():
     if not a.apply:
         print('\nDRY RUN: nothing written. %d operations.' % len(ops))
         return 0
+    placed_books = 0
     for o in ops:
+        if o['kind'] == 'book':
+            place_book(a.tree, a.downloads, o)
+            placed_books += 1
+            continue
         if o['kind'] in ('replace', 'replace-position', 'add'):
             if o.get('in_zip'):
                 with zipfile.ZipFile(o['in_zip']) as z:
@@ -239,7 +294,7 @@ def main():
                 if row.get('n') == o['pos']:
                     row['en'] = o['member']
     json.dump(idx, open(idx_path, 'w', encoding='utf-8'), ensure_ascii=False)
-    print('applied %d operations' % len(ops))
+    print('applied %d operations (%d book chapter(s) copied and linked)' % (len(ops), placed_books))
     return 0
 
 
