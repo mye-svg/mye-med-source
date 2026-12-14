@@ -402,3 +402,34 @@ title, two the same topics in the same sequence. Writing them would have produce
 five duplicate lessons. Before calling a row missing, compare its title against
 the titles the part's own lesson PDFs carry - exact, truncated, or strong word
 overlap - and call the rest unclear rather than missing.
+
+## 9. A removal and a re-key are one state, and the count is read back from the site
+
+On 14 Dec 2026 the qbank held 407 records with no question text - 393 in phys,
+9 in bio, 5 in community. They were empty stubs, and they inflated the bank:
+the real total is **143,363 questions across 77 subject files, not 143,770**.
+The 407 were removed, and the same deploy carried a periodic-key re-key of 117
+chapters across 10 subject files: 6,157 answer positions moved, every answer's
+option text followed its option, and the per-position distributions of all ten
+files were identical before and after.
+
+Deployed as one state (removal and re-key together) at deployment `7b521b8e`.
+Read back over HTTP from `mye-med.pages.dev` with a cache-buster:
+
+* `pgclinicalhematology.json`: 1,296 questions, 961 answer positions moved,
+  1,296 explanations intact and unchanged, 0 mismatches on answer text, option
+  set, or explanation.
+* `index.json` sums to 143,363 across 76 subject entries.
+
+Three index counts and two chapter counts were stale against the files after the
+removal (phys 5414 to 5021, bio 3668 to 3659, community 2394 to 2389; phys ch1
+648 to 610, ch2 648 to 588). They are recomputed from the files, not adjusted by
+hand - a stale count shows a student "question 400 of 407" on a 400-question
+chapter.
+
+**Two files stay skewed and a shuffle cannot fix a skew.** `pganes` answers B on
+474 of 1,296 questions and runs of the same answer reach 30; `pger` answers B on
+316 of 648 and reaches 59. Re-keying lifted their agreement with the previous
+question from 0.344 to 0.345 and 0.462 to 0.462 - a shuffle changes which answer
+a question has, never how often the bank answers B. That is a content fix, not a
+deploy fix.
