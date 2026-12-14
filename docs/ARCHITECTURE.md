@@ -360,11 +360,26 @@ The gates were not wrong. They were never on the path. A statement that "the gat
 deploy in that window describes nothing, and the content that reached users in it was never checked
 by anything in `tools/gate` or `tools/deploy`.
 
-**Two gates in step 6 call helpers that are not in this repository**, so `publish.sh` stops before
-it can deploy: `credit_audit.py` (exit 14, the CC BY / CC BY-SA credit line check) and
-`verify_manifest_hashes.py` (exit 1, the release manifest hash check). They encode real rules and are
-not reconstructible from the repo, so they are named here instead of guessed. Until they are
-restored, a publish runs by hand and every gate before them is skipped with it.
+**Both of those gates now exist.** `publish.sh` has called `tools/deploy/credit_audit.py` and
+`tools/deploy/verify_manifest_hashes.py` since 12 December; neither had ever been written. They are
+written now, each with a test that fails when its rule is broken
+(`tools/deploy/test_credit_audit.py`, `tools/deploy/test_verify_manifest_hashes.py`).
+
+- `credit_audit.py` audits `practical/data.json`: every image under CC BY or CC BY-SA must name its
+author, which is the line the app renders under the image. It prints how many images it examined and
+refuses to pass when that count is zero. Against the live data on 2026-12-14: 17,017 images examined,
+5,459 under CC BY or CC BY-SA, all 5,459 credited, 53 with no licence value (counted, not failed).
+- `verify_manifest_hashes.py` verifies the release signing material: `version.json` parses and carries
+the fields `docs/RELEASE-KEYS.md` names, `version.json.pub` and `version.json.rsa.pub` match their
+pinned SPKI fingerprints, and both signatures verify over the exact `version.json` bytes. A bad
+Ed25519 signature stops the deploy (exit 1). A bad RSA signature warns and does not block, because
+`docs/RELEASE-RESIGN.md` records that pair as inconsistent and the app never reads it.
+
+Its name overstates it, so be exact about the scope: it checks the **signing material**, not the
+contents of the deploy. It does not download the exe or the apk and compare them to `winSha256` /
+`apkSha256` (that is `scripts/verify-release.mjs`, run against the published site), and no manifest in
+the tree records a hash per file. "The manifest's hashes match the files" is a rule that does not
+exist yet; it has to be written before it can be checked, and nothing here covers it.
 
 **The Android APK.** Build through the workflow, then `tools/deploy/publish_apk.sh <version> <apk>
 <sha256> --yes`: a **non-draft** release `v<version>` holding an asset named

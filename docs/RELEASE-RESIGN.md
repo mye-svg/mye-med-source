@@ -1,5 +1,13 @@
 # The published verification material (corrected 13 Dec 2026)
 
+> **Correction, 14 Dec 2026.** The RSA row below says the pair cannot verify. It can. Measured on the
+> live site that day: `version.json.rsa.sig` is 512 characters of **base64**, which decode to a
+> 384-byte signature, and it verifies under the 3072-bit key in `version.json.rsa.pub` (SPKI
+> `27df86af…`). `512` was the length of the text, not of the signature, which is the same
+> byte-count mistake this document was written to correct. `tools/deploy/verify_manifest_hashes.py`
+> checks both signatures on every deploy, and the RSA one passes. The `version.json.pub` staleness
+> below is the part that was real.
+
 ## What is actually wrong
 
 Earlier the same night this document said the desktop update path was blocked. **That was
