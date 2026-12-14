@@ -49,6 +49,14 @@ if [ -n "$LEGACY_INDEX" ]; then
   echo "INDEX DEBT: these indexes still carry numbers nobody can verify (not enforced):$LEGACY_INDEX"
 fi
 
+# The master index names a file for every lesson the app offers, across every subject. It was never
+# checked against the files, and it drifted: on 2026-12-14 it named 31 anatomy English lessons by a
+# name nothing serves and advertised Arabic lessons that exist nowhere. A name here that resolves
+# nowhere is a lesson a student can see and cannot open, so it blocks.
+if ! MYE_MIRROR="$MIRROR" python3 "$(dirname "$0")/../index/check_content_index.py" --root "$MIRROR"; then
+  echo "PUBLISH REFUSED: packs/content-index.json names files that do not resolve"; exit 21
+fi
+
 # Catalogue guard: every row in lessons.json must match the file it names.
 # A row whose file is missing shows the student a lesson that 404s; a row with the
 # wrong page count describes a version that is not the one being served.

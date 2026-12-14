@@ -1,0 +1,2713 @@
+{
+ "index": "packs/index/anat.json",
+ "recorded_on": "2026-12-14",
+ "source": "the served anat.json on production deployment 869e2500, before it was regenerated from the files",
+ "note": "These word counts were carried by the index with no Arabic file behind them, so they could not be measured and were not written into the index. Nothing in the repo reads words_ar. They are kept here so a future gate can reconstruct them rather than assume they are lost.",
+ "count": 338,
+ "rows": [
+  {
+   "chapter": "1",
+   "part": "3",
+   "n": 1,
+   "en": "Lessons/anat-ch1-p3-L1.pdf",
+   "words_ar": 59,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "1",
+   "part": "3",
+   "n": 2,
+   "en": "Lessons/anat-ch1-p3-L2.pdf",
+   "words_ar": 53,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "1",
+   "part": "3",
+   "n": 3,
+   "en": "Lessons/anat-ch1-p3-L3.pdf",
+   "words_ar": 54,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "1",
+   "part": "3",
+   "n": 4,
+   "en": "Lessons/anat-ch1-p3-L4.pdf",
+   "words_ar": 50,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "1",
+   "part": "3",
+   "n": 5,
+   "en": "Lessons/anat-ch1-p3-L5.pdf",
+   "words_ar": 50,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "1",
+   "part": "3",
+   "n": 6,
+   "en": "Lessons/anat-ch1-p3-L6.pdf",
+   "words_ar": 60,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "1",
+   "part": "3",
+   "n": 7,
+   "en": "Lessons/anat-ch1-p3-L7.pdf",
+   "words_ar": 50,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "1",
+   "part": "3",
+   "n": 8,
+   "en": "Lessons/anat-ch1-p3-L8.pdf",
+   "words_ar": 42,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "1",
+   "part": "3",
+   "n": 9,
+   "en": "Lessons/anat-ch1-p3-L9.pdf",
+   "words_ar": 53,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "1",
+   "part": "3",
+   "n": 10,
+   "en": "Lessons/anat-ch1-p3-L10.pdf",
+   "words_ar": 43,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "1",
+   "part": "3",
+   "n": 11,
+   "en": "Lessons/anat-ch1-p3-L11.pdf",
+   "words_ar": 53,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "1",
+   "part": "3",
+   "n": 12,
+   "en": "Lessons/anat-ch1-p3-L12.pdf",
+   "words_ar": 49,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "1",
+   "part": "3",
+   "n": 13,
+   "en": "Lessons/anat-ch1-p3-L13.pdf",
+   "words_ar": 45,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "1",
+   "part": "3",
+   "n": 14,
+   "en": "Lessons/anat-ch1-p3-L14.pdf",
+   "words_ar": 47,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "1",
+   "part": "3",
+   "n": 15,
+   "en": "Lessons/anat-ch1-p3-L15.pdf",
+   "words_ar": 41,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "1",
+   "part": "3",
+   "n": 16,
+   "en": "Lessons/anat-ch1-p3-L16.pdf",
+   "words_ar": 42,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "1",
+   "part": "3",
+   "n": 17,
+   "en": "Lessons/anat-ch1-p3-L17.pdf",
+   "words_ar": 43,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "1",
+   "part": "3",
+   "n": 18,
+   "en": "Lessons/anat-ch1-p3-L18.pdf",
+   "words_ar": 63,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "1",
+   "n": 1,
+   "en": "Lessons/Anatomy_Ch2_Part1_L01_EN.pdf",
+   "words_ar": 367,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "1",
+   "n": 2,
+   "en": "Lessons/Anatomy_Ch2_Part1_L02_EN.pdf",
+   "words_ar": 338,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "1",
+   "n": 3,
+   "en": "Lessons/Anatomy_Ch2_Part1_L03_EN.pdf",
+   "words_ar": 364,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "1",
+   "n": 4,
+   "en": "Lessons/Anatomy_Ch2_Part1_L04_EN.pdf",
+   "words_ar": 320,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "1",
+   "n": 5,
+   "en": "Lessons/Anatomy_Ch2_Part1_L05_EN.pdf",
+   "words_ar": 309,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "1",
+   "n": 6,
+   "en": "Lessons/Anatomy_Ch2_Part1_L06_EN.pdf",
+   "words_ar": 339,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "1",
+   "n": 7,
+   "en": "Lessons/Anatomy_Ch2_Part1_L07_EN.pdf",
+   "words_ar": 361,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "1",
+   "n": 8,
+   "en": "Lessons/Anatomy_Ch2_Part1_L08_EN.pdf",
+   "words_ar": 299,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "1",
+   "n": 9,
+   "en": "Lessons/Anatomy_Ch2_Part1_L09_EN.pdf",
+   "words_ar": 340,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "1",
+   "n": 10,
+   "en": "Lessons/Anatomy_Ch2_Part1_L10_EN.pdf",
+   "words_ar": 291,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "1",
+   "n": 11,
+   "en": "Lessons/Anatomy_Ch2_Part1_L11_EN.pdf",
+   "words_ar": 303,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "1",
+   "n": 12,
+   "en": "Lessons/Anatomy_Ch2_Part1_L12_EN.pdf",
+   "words_ar": 355,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "1",
+   "n": 13,
+   "en": "Lessons/Anatomy_Ch2_Part1_L13_EN.pdf",
+   "words_ar": 284,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "1",
+   "n": 14,
+   "en": "Lessons/Anatomy_Ch2_Part1_L14_EN.pdf",
+   "words_ar": 294,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "1",
+   "n": 15,
+   "en": "Lessons/Anatomy_Ch2_Part1_L15_EN.pdf",
+   "words_ar": 336,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "1",
+   "n": 16,
+   "en": "Lessons/Anatomy_Ch2_Part1_L16_EN.pdf",
+   "words_ar": 313,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "2",
+   "n": 1,
+   "en": "Lessons/Anatomy_Ch2_Part2_L01_EN.pdf",
+   "words_ar": 443,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "2",
+   "n": 2,
+   "en": "Lessons/Anatomy_Ch2_Part2_L02_EN.pdf",
+   "words_ar": 402,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "2",
+   "n": 3,
+   "en": "Lessons/Anatomy_Ch2_Part2_L03_EN.pdf",
+   "words_ar": 416,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "2",
+   "n": 4,
+   "en": "Lessons/Anatomy_Ch2_Part2_L04_EN.pdf",
+   "words_ar": 372,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "2",
+   "n": 5,
+   "en": "Lessons/Anatomy_Ch2_Part2_L05_EN.pdf",
+   "words_ar": 445,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "2",
+   "n": 6,
+   "en": "Lessons/Anatomy_Ch2_Part2_L06_EN.pdf",
+   "words_ar": 361,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "2",
+   "n": 7,
+   "en": "Lessons/Anatomy_Ch2_Part2_L07_EN.pdf",
+   "words_ar": 405,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "2",
+   "n": 8,
+   "en": "Lessons/Anatomy_Ch2_Part2_L08_EN.pdf",
+   "words_ar": 322,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "2",
+   "n": 9,
+   "en": "Lessons/Anatomy_Ch2_Part2_L09_EN.pdf",
+   "words_ar": 375,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "2",
+   "n": 10,
+   "en": "Lessons/Anatomy_Ch2_Part2_L10_EN.pdf",
+   "words_ar": 382,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "2",
+   "n": 11,
+   "en": "Lessons/Anatomy_Ch2_Part2_L11_EN.pdf",
+   "words_ar": 361,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "2",
+   "n": 12,
+   "en": "Lessons/Anatomy_Ch2_Part2_L12_EN.pdf",
+   "words_ar": 373,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "2",
+   "n": 13,
+   "en": "Lessons/Anatomy_Ch2_Part2_L13_EN.pdf",
+   "words_ar": 352,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "2",
+   "n": 14,
+   "en": "Lessons/Anatomy_Ch2_Part2_L14_EN.pdf",
+   "words_ar": 370,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "2",
+   "n": 15,
+   "en": "Lessons/Anatomy_Ch2_Part2_L15_EN.pdf",
+   "words_ar": 358,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "2",
+   "part": "2",
+   "n": 16,
+   "en": "Lessons/Anatomy_Ch2_Part2_L16_EN.pdf",
+   "words_ar": 356,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "1",
+   "n": 1,
+   "en": "Lessons/Anatomy_Ch3_Part1_L01_EN.pdf",
+   "words_ar": 244,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "1",
+   "n": 2,
+   "en": "Lessons/Anatomy_Ch3_Part1_L02_EN.pdf",
+   "words_ar": 285,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "1",
+   "n": 3,
+   "en": "Lessons/Anatomy_Ch3_Part1_L03_EN.pdf",
+   "words_ar": 295,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "1",
+   "n": 4,
+   "en": "Lessons/Anatomy_Ch3_Part1_L04_EN.pdf",
+   "words_ar": 302,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "1",
+   "n": 5,
+   "en": "Lessons/Anatomy_Ch3_Part1_L05_EN.pdf",
+   "words_ar": 333,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "1",
+   "n": 6,
+   "en": "Lessons/Anatomy_Ch3_Part1_L06_EN.pdf",
+   "words_ar": 314,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "1",
+   "n": 7,
+   "en": "Lessons/Anatomy_Ch3_Part1_L07_EN.pdf",
+   "words_ar": 309,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "1",
+   "n": 8,
+   "en": "Lessons/Anatomy_Ch3_Part1_L08_EN.pdf",
+   "words_ar": 296,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "1",
+   "n": 9,
+   "en": "Lessons/Anatomy_Ch3_Part1_L09_EN.pdf",
+   "words_ar": 291,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "1",
+   "n": 10,
+   "en": "Lessons/Anatomy_Ch3_Part1_L10_EN.pdf",
+   "words_ar": 290,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "1",
+   "n": 11,
+   "en": "Lessons/Anatomy_Ch3_Part1_L11_EN.pdf",
+   "words_ar": 238,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "1",
+   "n": 12,
+   "en": "Lessons/Anatomy_Ch3_Part1_L12_EN.pdf",
+   "words_ar": 260,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "1",
+   "n": 13,
+   "en": "Lessons/Anatomy_Ch3_Part1_L13_EN.pdf",
+   "words_ar": 249,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "1",
+   "n": 14,
+   "en": "Lessons/Anatomy_Ch3_Part1_L14_EN.pdf",
+   "words_ar": 232,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "1",
+   "n": 15,
+   "en": "Lessons/Anatomy_Ch3_Part1_L15_EN.pdf",
+   "words_ar": 241,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "1",
+   "n": 16,
+   "en": "Lessons/Anatomy_Ch3_Part1_L16_EN.pdf",
+   "words_ar": 195,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "2",
+   "n": 1,
+   "en": "Lessons/Anatomy_Ch3_Part2_L01_EN.pdf",
+   "words_ar": 309,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "2",
+   "n": 2,
+   "en": "Lessons/Anatomy_Ch3_Part2_L02_EN.pdf",
+   "words_ar": 234,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "2",
+   "n": 3,
+   "en": "Lessons/Anatomy_Ch3_Part2_L03_EN.pdf",
+   "words_ar": 220,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "2",
+   "n": 4,
+   "en": "Lessons/Anatomy_Ch3_Part2_L04_EN.pdf",
+   "words_ar": 253,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "2",
+   "n": 5,
+   "en": "Lessons/Anatomy_Ch3_Part2_L05_EN.pdf",
+   "words_ar": 230,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "2",
+   "n": 6,
+   "en": "Lessons/Anatomy_Ch3_Part2_L06_EN.pdf",
+   "words_ar": 236,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "2",
+   "n": 7,
+   "en": "Lessons/Anatomy_Ch3_Part2_L07_EN.pdf",
+   "words_ar": 250,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "2",
+   "n": 8,
+   "en": "Lessons/Anatomy_Ch3_Part2_L08_EN.pdf",
+   "words_ar": 253,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "2",
+   "n": 9,
+   "en": "Lessons/Anatomy_Ch3_Part2_L09_EN.pdf",
+   "words_ar": 234,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "2",
+   "n": 10,
+   "en": "Lessons/Anatomy_Ch3_Part2_L10_EN.pdf",
+   "words_ar": 267,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "2",
+   "n": 11,
+   "en": "Lessons/Anatomy_Ch3_Part2_L11_EN.pdf",
+   "words_ar": 240,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "2",
+   "n": 12,
+   "en": "Lessons/Anatomy_Ch3_Part2_L12_EN.pdf",
+   "words_ar": 256,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "2",
+   "n": 13,
+   "en": "Lessons/Anatomy_Ch3_Part2_L13_EN.pdf",
+   "words_ar": 220,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "2",
+   "n": 14,
+   "en": "Lessons/Anatomy_Ch3_Part2_L14_EN.pdf",
+   "words_ar": 279,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "2",
+   "n": 15,
+   "en": "Lessons/Anatomy_Ch3_Part2_L15_EN.pdf",
+   "words_ar": 266,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "2",
+   "n": 16,
+   "en": "Lessons/Anatomy_Ch3_Part2_L16_EN.pdf",
+   "words_ar": 266,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "3",
+   "n": 1,
+   "en": "Lessons/L01_EN.pdf",
+   "words_ar": 61,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "3",
+   "n": 2,
+   "en": "Lessons/L02_EN.pdf",
+   "words_ar": 63,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "3",
+   "n": 3,
+   "en": "Lessons/L03_EN.pdf",
+   "words_ar": 45,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "3",
+   "n": 4,
+   "en": "Lessons/L04_EN.pdf",
+   "words_ar": 50,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "3",
+   "n": 5,
+   "en": "Lessons/L05_EN.pdf",
+   "words_ar": 42,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "3",
+   "n": 6,
+   "en": "Lessons/L06_EN.pdf",
+   "words_ar": 57,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "3",
+   "n": 7,
+   "en": "Lessons/L07_EN.pdf",
+   "words_ar": 49,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "3",
+   "n": 8,
+   "en": "Lessons/L08_EN.pdf",
+   "words_ar": 49,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "3",
+   "n": 9,
+   "en": "Lessons/L09_EN.pdf",
+   "words_ar": 50,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "3",
+   "n": 10,
+   "en": "Lessons/L10_EN.pdf",
+   "words_ar": 48,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "3",
+   "n": 11,
+   "en": "Lessons/L11_EN.pdf",
+   "words_ar": 44,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "3",
+   "n": 12,
+   "en": "Lessons/L12_EN.pdf",
+   "words_ar": 47,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "3",
+   "n": 13,
+   "en": "Lessons/L13_EN.pdf",
+   "words_ar": 50,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "3",
+   "n": 14,
+   "en": "Lessons/L14_EN.pdf",
+   "words_ar": 43,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "3",
+   "n": 15,
+   "en": "Lessons/L15_EN.pdf",
+   "words_ar": 43,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "3",
+   "n": 16,
+   "en": "Lessons/L16_EN.pdf",
+   "words_ar": 52,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "3",
+   "n": 17,
+   "en": "Lessons/L17_EN.pdf",
+   "words_ar": 48,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "3",
+   "part": "3",
+   "n": 18,
+   "en": "Lessons/L18_EN.pdf",
+   "words_ar": 64,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "1",
+   "n": 1,
+   "en": "/dl/anat-ch4-p1-L01.pdf",
+   "words_ar": 288,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "1",
+   "n": 2,
+   "en": "/dl/anat-ch4-p1-L02.pdf",
+   "words_ar": 207,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "1",
+   "n": 3,
+   "en": "/dl/anat-ch4-p1-L03.pdf",
+   "words_ar": 266,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "1",
+   "n": 4,
+   "en": "/dl/anat-ch4-p1-L04.pdf",
+   "words_ar": 223,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "1",
+   "n": 5,
+   "en": "/dl/anat-ch4-p1-L05.pdf",
+   "words_ar": 274,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "1",
+   "n": 6,
+   "en": "/dl/anat-ch4-p1-L6.pdf",
+   "words_ar": 248,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "1",
+   "n": 7,
+   "en": "/dl/anat-ch4-p1-L07.pdf",
+   "words_ar": 177,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "1",
+   "n": 8,
+   "en": "Lessons/Anatomy_Ch4_Part1_L08_EN.pdf",
+   "words_ar": 244,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "1",
+   "n": 9,
+   "en": "/dl/anat-ch4-p1-L09.pdf",
+   "words_ar": 286,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "1",
+   "n": 10,
+   "en": "/dl/anat-ch4-p1-L10.pdf",
+   "words_ar": 199,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "1",
+   "n": 11,
+   "en": "/dl/anat-ch4-p1-L11.pdf",
+   "words_ar": 290,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "1",
+   "n": 12,
+   "en": "/dl/anat-ch4-p1-L12.pdf",
+   "words_ar": 329,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "1",
+   "n": 13,
+   "en": "/dl/anat-ch4-p1-L13.pdf",
+   "words_ar": 290,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "1",
+   "n": 14,
+   "en": "/dl/anat-ch4-p1-L14.pdf",
+   "words_ar": 248,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "1",
+   "n": 15,
+   "en": "/dl/anat-ch4-p1-L15.pdf",
+   "words_ar": 247,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "1",
+   "n": 16,
+   "en": "/dl/anat-ch4-p1-L16.pdf",
+   "words_ar": 246,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "2",
+   "n": 1,
+   "en": "Lessons/Anatomy_Ch4_Part2_L01_EN.pdf",
+   "words_ar": 255,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "2",
+   "n": 2,
+   "en": "Lessons/Anatomy_Ch4_Part2_L02_EN.pdf",
+   "words_ar": 241,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "2",
+   "n": 3,
+   "en": "Lessons/Anatomy_Ch4_Part2_L03_EN.pdf",
+   "words_ar": 219,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "2",
+   "n": 4,
+   "en": "Lessons/Anatomy_Ch4_Part2_L04_EN.pdf",
+   "words_ar": 269,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "2",
+   "n": 5,
+   "en": "Lessons/Anatomy_Ch4_Part2_L05_EN.pdf",
+   "words_ar": 244,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "2",
+   "n": 6,
+   "en": "Lessons/Anatomy_Ch4_Part2_L06_EN.pdf",
+   "words_ar": 202,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "2",
+   "n": 7,
+   "en": "Lessons/Anatomy_Ch4_Part2_L07_EN.pdf",
+   "words_ar": 243,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "2",
+   "n": 8,
+   "en": "Lessons/Anatomy_Ch4_Part2_L08_EN.pdf",
+   "words_ar": 248,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "2",
+   "n": 9,
+   "en": "Lessons/Anatomy_Ch4_Part2_L09_EN.pdf",
+   "words_ar": 257,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "2",
+   "n": 10,
+   "en": "Lessons/Anatomy_Ch4_Part2_L10_EN.pdf",
+   "words_ar": 244,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "2",
+   "n": 11,
+   "en": "Lessons/Anatomy_Ch4_Part2_L11_EN.pdf",
+   "words_ar": 241,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "2",
+   "n": 12,
+   "en": "Lessons/Anatomy_Ch4_Part2_L12_EN.pdf",
+   "words_ar": 269,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "2",
+   "n": 13,
+   "en": "Lessons/Anatomy_Ch4_Part2_L13_EN.pdf",
+   "words_ar": 254,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "2",
+   "n": 14,
+   "en": "Lessons/Anatomy_Ch4_Part2_L14_EN.pdf",
+   "words_ar": 285,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "2",
+   "n": 15,
+   "en": "Lessons/Anatomy_Ch4_Part2_L15_EN.pdf",
+   "words_ar": 319,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "2",
+   "n": 16,
+   "en": "Lessons/Anatomy_Ch4_Part2_L16_EN.pdf",
+   "words_ar": 255,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "3",
+   "n": 1,
+   "en": "Lessons/L01_EN.pdf",
+   "words_ar": 53,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "3",
+   "n": 2,
+   "en": "Lessons/L02_EN.pdf",
+   "words_ar": 47,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "3",
+   "n": 3,
+   "en": "Lessons/L03_EN.pdf",
+   "words_ar": 46,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "3",
+   "n": 4,
+   "en": "Lessons/L04_EN.pdf",
+   "words_ar": 47,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "3",
+   "n": 5,
+   "en": "Lessons/L05_EN.pdf",
+   "words_ar": 51,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "3",
+   "n": 6,
+   "en": "Lessons/L06_EN.pdf",
+   "words_ar": 51,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "3",
+   "n": 7,
+   "en": "Lessons/L07_EN.pdf",
+   "words_ar": 51,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "3",
+   "n": 8,
+   "en": "Lessons/L08_EN.pdf",
+   "words_ar": 49,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "3",
+   "n": 9,
+   "en": "Lessons/L09_EN.pdf",
+   "words_ar": 45,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "3",
+   "n": 10,
+   "en": "Lessons/L10_EN.pdf",
+   "words_ar": 41,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "3",
+   "n": 11,
+   "en": "Lessons/L11_EN.pdf",
+   "words_ar": 53,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "3",
+   "n": 12,
+   "en": "Lessons/L12_EN.pdf",
+   "words_ar": 43,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "3",
+   "n": 13,
+   "en": "Lessons/L13_EN.pdf",
+   "words_ar": 53,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "3",
+   "n": 14,
+   "en": "Lessons/L14_EN.pdf",
+   "words_ar": 47,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "3",
+   "n": 15,
+   "en": "Lessons/L15_EN.pdf",
+   "words_ar": 49,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "3",
+   "n": 16,
+   "en": "Lessons/L16_EN.pdf",
+   "words_ar": 47,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "3",
+   "n": 17,
+   "en": "Lessons/L17_EN.pdf",
+   "words_ar": 54,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "4",
+   "part": "3",
+   "n": 18,
+   "en": "Lessons/L18_EN.pdf",
+   "words_ar": 65,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "1",
+   "n": 1,
+   "en": "Lessons/Anatomy_Ch5_Part1_L01_EN.pdf",
+   "words_ar": 242,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "1",
+   "n": 2,
+   "en": "Lessons/Anatomy_Ch5_Part1_L02_EN.pdf",
+   "words_ar": 214,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "1",
+   "n": 3,
+   "en": "Lessons/Anatomy_Ch5_Part1_L03_EN.pdf",
+   "words_ar": 209,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "1",
+   "n": 4,
+   "en": "Lessons/Anatomy_Ch5_Part1_L04_EN.pdf",
+   "words_ar": 240,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "1",
+   "n": 5,
+   "en": "Lessons/Anatomy_Ch5_Part1_L05_EN.pdf",
+   "words_ar": 227,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "1",
+   "n": 6,
+   "en": "Lessons/Anatomy_Ch5_Part1_L06_EN.pdf",
+   "words_ar": 236,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "1",
+   "n": 7,
+   "en": "Lessons/Anatomy_Ch5_Part1_L07_EN.pdf",
+   "words_ar": 232,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "1",
+   "n": 8,
+   "en": "Lessons/Anatomy_Ch5_Part1_L08_EN.pdf",
+   "words_ar": 214,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "1",
+   "n": 9,
+   "en": "Lessons/Anatomy_Ch5_Part1_L09_EN.pdf",
+   "words_ar": 241,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "1",
+   "n": 10,
+   "en": "Lessons/Anatomy_Ch5_Part1_L10_EN.pdf",
+   "words_ar": 230,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "1",
+   "n": 11,
+   "en": "Lessons/Anatomy_Ch5_Part1_L11_EN.pdf",
+   "words_ar": 226,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "1",
+   "n": 12,
+   "en": "Lessons/Anatomy_Ch5_Part1_L12_EN.pdf",
+   "words_ar": 229,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "1",
+   "n": 13,
+   "en": "Lessons/Anatomy_Ch5_Part1_L13_EN.pdf",
+   "words_ar": 238,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "1",
+   "n": 14,
+   "en": "Lessons/Anatomy_Ch5_Part1_L14_EN.pdf",
+   "words_ar": 251,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "1",
+   "n": 15,
+   "en": "Lessons/Anatomy_Ch5_Part1_L15_EN.pdf",
+   "words_ar": 235,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "1",
+   "n": 16,
+   "en": "Lessons/Anatomy_Ch5_Part1_L16_EN.pdf",
+   "words_ar": 236,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "2",
+   "n": 1,
+   "en": "Lessons/Anatomy_Ch5_Part2_L01_EN.pdf",
+   "words_ar": 240,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "2",
+   "n": 2,
+   "en": "Lessons/Anatomy_Ch5_Part2_L02_EN.pdf",
+   "words_ar": 221,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "2",
+   "n": 3,
+   "en": "Lessons/Anatomy_Ch5_Part2_L03_EN.pdf",
+   "words_ar": 236,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "2",
+   "n": 4,
+   "en": "Lessons/Anatomy_Ch5_Part2_L04_EN.pdf",
+   "words_ar": 213,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "2",
+   "n": 5,
+   "en": "Lessons/Anatomy_Ch5_Part2_L05_EN.pdf",
+   "words_ar": 199,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "2",
+   "n": 6,
+   "en": "Lessons/Anatomy_Ch5_Part2_L06_EN.pdf",
+   "words_ar": 232,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "2",
+   "n": 7,
+   "en": "Lessons/Anatomy_Ch5_Part2_L07_EN.pdf",
+   "words_ar": 207,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "2",
+   "n": 8,
+   "en": "Lessons/Anatomy_Ch5_Part2_L08_EN.pdf",
+   "words_ar": 210,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "2",
+   "n": 9,
+   "en": "Lessons/Anatomy_Ch5_Part2_L09_EN.pdf",
+   "words_ar": 254,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "2",
+   "n": 10,
+   "en": "Lessons/Anatomy_Ch5_Part2_L10_EN.pdf",
+   "words_ar": 233,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "2",
+   "n": 11,
+   "en": "Lessons/Anatomy_Ch5_Part2_L11_EN.pdf",
+   "words_ar": 214,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "2",
+   "n": 12,
+   "en": "Lessons/Anatomy_Ch5_Part2_L12_EN.pdf",
+   "words_ar": 214,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "2",
+   "n": 13,
+   "en": "Lessons/Anatomy_Ch5_Part2_L13_EN.pdf",
+   "words_ar": 214,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "2",
+   "n": 14,
+   "en": "Lessons/Anatomy_Ch5_Part2_L14_EN.pdf",
+   "words_ar": 230,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "2",
+   "n": 15,
+   "en": "Lessons/Anatomy_Ch5_Part2_L15_EN.pdf",
+   "words_ar": 230,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "2",
+   "n": 16,
+   "en": "Lessons/Anatomy_Ch5_Part2_L16_EN.pdf",
+   "words_ar": 233,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "3",
+   "n": 1,
+   "en": "Lessons/L01_EN.pdf",
+   "words_ar": 49,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "3",
+   "n": 2,
+   "en": "Lessons/L02_EN.pdf",
+   "words_ar": 47,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "3",
+   "n": 3,
+   "en": "Lessons/L03_EN.pdf",
+   "words_ar": 47,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "3",
+   "n": 4,
+   "en": "Lessons/L04_EN.pdf",
+   "words_ar": 43,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "3",
+   "n": 5,
+   "en": "Lessons/L05_EN.pdf",
+   "words_ar": 39,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "3",
+   "n": 6,
+   "en": "Lessons/L06_EN.pdf",
+   "words_ar": 46,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "3",
+   "n": 7,
+   "en": "Lessons/L07_EN.pdf",
+   "words_ar": 42,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "3",
+   "n": 8,
+   "en": "Lessons/L08_EN.pdf",
+   "words_ar": 36,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "3",
+   "n": 9,
+   "en": "Lessons/L09_EN.pdf",
+   "words_ar": 45,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "3",
+   "n": 10,
+   "en": "Lessons/L10_EN.pdf",
+   "words_ar": 45,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "3",
+   "n": 11,
+   "en": "Lessons/L11_EN.pdf",
+   "words_ar": 43,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "3",
+   "n": 12,
+   "en": "Lessons/L12_EN.pdf",
+   "words_ar": 50,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "3",
+   "n": 13,
+   "en": "Lessons/L13_EN.pdf",
+   "words_ar": 41,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "3",
+   "n": 14,
+   "en": "Lessons/L14_EN.pdf",
+   "words_ar": 36,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "3",
+   "n": 15,
+   "en": "Lessons/L15_EN.pdf",
+   "words_ar": 42,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "3",
+   "n": 16,
+   "en": "Lessons/L16_EN.pdf",
+   "words_ar": 44,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "3",
+   "n": 17,
+   "en": "Lessons/L17_EN.pdf",
+   "words_ar": 43,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "5",
+   "part": "3",
+   "n": 18,
+   "en": "Lessons/L18_EN.pdf",
+   "words_ar": 61,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "1",
+   "n": 1,
+   "en": "Lessons/Anatomy_Ch6_Part1_L01_EN.pdf",
+   "words_ar": 265,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "1",
+   "n": 2,
+   "en": "Lessons/Anatomy_Ch6_Part1_L02_EN.pdf",
+   "words_ar": 251,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "1",
+   "n": 3,
+   "en": "Lessons/Anatomy_Ch6_Part1_L03_EN.pdf",
+   "words_ar": 263,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "1",
+   "n": 4,
+   "en": "Lessons/Anatomy_Ch6_Part1_L04_EN.pdf",
+   "words_ar": 277,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "1",
+   "n": 5,
+   "en": "Lessons/Anatomy_Ch6_Part1_L05_EN.pdf",
+   "words_ar": 257,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "1",
+   "n": 6,
+   "en": "Lessons/Anatomy_Ch6_Part1_L06_EN.pdf",
+   "words_ar": 275,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "1",
+   "n": 7,
+   "en": "Lessons/Anatomy_Ch6_Part1_L07_EN.pdf",
+   "words_ar": 255,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "1",
+   "n": 8,
+   "en": "Lessons/Anatomy_Ch6_Part1_L08_EN.pdf",
+   "words_ar": 271,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "1",
+   "n": 9,
+   "en": "Lessons/Anatomy_Ch6_Part1_L09_EN.pdf",
+   "words_ar": 235,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "1",
+   "n": 10,
+   "en": "Lessons/Anatomy_Ch6_Part1_L10_EN.pdf",
+   "words_ar": 253,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "1",
+   "n": 11,
+   "en": "Lessons/Anatomy_Ch6_Part1_L11_EN.pdf",
+   "words_ar": 277,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "1",
+   "n": 12,
+   "en": "Lessons/Anatomy_Ch6_Part1_L12_EN.pdf",
+   "words_ar": 239,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "1",
+   "n": 13,
+   "en": "Lessons/Anatomy_Ch6_Part1_L13_EN.pdf",
+   "words_ar": 224,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "1",
+   "n": 14,
+   "en": "Lessons/Anatomy_Ch6_Part1_L14_EN.pdf",
+   "words_ar": 212,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "1",
+   "n": 15,
+   "en": "Lessons/Anatomy_Ch6_Part1_L15_EN.pdf",
+   "words_ar": 216,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "1",
+   "n": 16,
+   "en": "Lessons/Anatomy_Ch6_Part1_L16_EN.pdf",
+   "words_ar": 244,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "2",
+   "n": 1,
+   "en": "Lessons/Anatomy_Ch6_Part2_L01_EN.pdf",
+   "words_ar": 272,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "2",
+   "n": 2,
+   "en": "Lessons/Anatomy_Ch6_Part2_L02_EN.pdf",
+   "words_ar": 264,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "2",
+   "n": 3,
+   "en": "Lessons/Anatomy_Ch6_Part2_L03_EN.pdf",
+   "words_ar": 277,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "2",
+   "n": 4,
+   "en": "Lessons/Anatomy_Ch6_Part2_L04_EN.pdf",
+   "words_ar": 261,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "2",
+   "n": 5,
+   "en": "Lessons/Anatomy_Ch6_Part2_L05_EN.pdf",
+   "words_ar": 274,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "2",
+   "n": 6,
+   "en": "Lessons/Anatomy_Ch6_Part2_L06_EN.pdf",
+   "words_ar": 253,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "2",
+   "n": 7,
+   "en": "Lessons/Anatomy_Ch6_Part2_L07_EN.pdf",
+   "words_ar": 251,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "2",
+   "n": 8,
+   "en": "Lessons/Anatomy_Ch6_Part2_L08_EN.pdf",
+   "words_ar": 246,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "2",
+   "n": 9,
+   "en": "Lessons/Anatomy_Ch6_Part2_L09_EN.pdf",
+   "words_ar": 267,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "2",
+   "n": 10,
+   "en": "Lessons/Anatomy_Ch6_Part2_L10_EN.pdf",
+   "words_ar": 230,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "2",
+   "n": 11,
+   "en": "Lessons/Anatomy_Ch6_Part2_L11_EN.pdf",
+   "words_ar": 266,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "2",
+   "n": 12,
+   "en": "Lessons/Anatomy_Ch6_Part2_L12_EN.pdf",
+   "words_ar": 278,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "2",
+   "n": 13,
+   "en": "Lessons/Anatomy_Ch6_Part2_L13_EN.pdf",
+   "words_ar": 236,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "2",
+   "n": 14,
+   "en": "Lessons/Anatomy_Ch6_Part2_L14_EN.pdf",
+   "words_ar": 237,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "2",
+   "n": 15,
+   "en": "Lessons/Anatomy_Ch6_Part2_L15_EN.pdf",
+   "words_ar": 250,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "2",
+   "n": 16,
+   "en": "Lessons/Anatomy_Ch6_Part2_L16_EN.pdf",
+   "words_ar": 270,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "3",
+   "n": 1,
+   "en": "Lessons/L01_EN.pdf",
+   "words_ar": 52,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "3",
+   "n": 2,
+   "en": "Lessons/L02_EN.pdf",
+   "words_ar": 48,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "3",
+   "n": 3,
+   "en": "Lessons/L03_EN.pdf",
+   "words_ar": 49,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "3",
+   "n": 4,
+   "en": "Lessons/L04_EN.pdf",
+   "words_ar": 42,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "3",
+   "n": 5,
+   "en": "Lessons/L05_EN.pdf",
+   "words_ar": 51,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "3",
+   "n": 6,
+   "en": "Lessons/L06_EN.pdf",
+   "words_ar": 42,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "3",
+   "n": 7,
+   "en": "Lessons/L07_EN.pdf",
+   "words_ar": 51,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "3",
+   "n": 8,
+   "en": "Lessons/L08_EN.pdf",
+   "words_ar": 52,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "3",
+   "n": 9,
+   "en": "Lessons/L09_EN.pdf",
+   "words_ar": 51,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "3",
+   "n": 10,
+   "en": "Lessons/L10_EN.pdf",
+   "words_ar": 47,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "3",
+   "n": 11,
+   "en": "Lessons/L11_EN.pdf",
+   "words_ar": 48,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "3",
+   "n": 12,
+   "en": "Lessons/L12_EN.pdf",
+   "words_ar": 50,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "3",
+   "n": 13,
+   "en": "Lessons/L13_EN.pdf",
+   "words_ar": 48,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "3",
+   "n": 14,
+   "en": "Lessons/L14_EN.pdf",
+   "words_ar": 49,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "3",
+   "n": 15,
+   "en": "Lessons/L15_EN.pdf",
+   "words_ar": 43,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "3",
+   "n": 16,
+   "en": "Lessons/L16_EN.pdf",
+   "words_ar": 41,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "3",
+   "n": 17,
+   "en": "Lessons/L17_EN.pdf",
+   "words_ar": 44,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "6",
+   "part": "3",
+   "n": 18,
+   "en": "Lessons/L18_EN.pdf",
+   "words_ar": 68,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "1",
+   "n": 1,
+   "en": "Lessons/Anatomy_Ch7_Part1_L01_EN.pdf",
+   "words_ar": 251,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "1",
+   "n": 2,
+   "en": "Lessons/Anatomy_Ch7_Part1_L02_EN.pdf",
+   "words_ar": 207,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "1",
+   "n": 3,
+   "en": "Lessons/Anatomy_Ch7_Part1_L03_EN.pdf",
+   "words_ar": 232,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "1",
+   "n": 4,
+   "en": "Lessons/Anatomy_Ch7_Part1_L04_EN.pdf",
+   "words_ar": 228,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "1",
+   "n": 5,
+   "en": "Lessons/Anatomy_Ch7_Part1_L05_EN.pdf",
+   "words_ar": 211,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "1",
+   "n": 6,
+   "en": "Lessons/Anatomy_Ch7_Part1_L06_EN.pdf",
+   "words_ar": 224,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "1",
+   "n": 7,
+   "en": "Lessons/Anatomy_Ch7_Part1_L07_EN.pdf",
+   "words_ar": 215,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "1",
+   "n": 8,
+   "en": "Lessons/Anatomy_Ch7_Part1_L08_EN.pdf",
+   "words_ar": 165,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "1",
+   "n": 9,
+   "en": "Lessons/Anatomy_Ch7_Part1_L09_EN.pdf",
+   "words_ar": 243,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "1",
+   "n": 10,
+   "en": "Lessons/Anatomy_Ch7_Part1_L10_EN.pdf",
+   "words_ar": 224,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "1",
+   "n": 11,
+   "en": "Lessons/Anatomy_Ch7_Part1_L11_EN.pdf",
+   "words_ar": 221,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "1",
+   "n": 12,
+   "en": "Lessons/Anatomy_Ch7_Part1_L12_EN.pdf",
+   "words_ar": 205,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "1",
+   "n": 13,
+   "en": "Lessons/Anatomy_Ch7_Part1_L13_EN.pdf",
+   "words_ar": 222,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "1",
+   "n": 14,
+   "en": "Lessons/Anatomy_Ch7_Part1_L14_EN.pdf",
+   "words_ar": 233,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "1",
+   "n": 15,
+   "en": "Lessons/Anatomy_Ch7_Part1_L15_EN.pdf",
+   "words_ar": 211,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "1",
+   "n": 16,
+   "en": "Lessons/Anatomy_Ch7_Part1_L16_EN.pdf",
+   "words_ar": 232,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "3",
+   "n": 1,
+   "en": "Lessons/L01_EN.pdf",
+   "words_ar": 58,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "3",
+   "n": 2,
+   "en": "Lessons/L02_EN.pdf",
+   "words_ar": 55,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "3",
+   "n": 3,
+   "en": "Lessons/L03_EN.pdf",
+   "words_ar": 52,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "3",
+   "n": 4,
+   "en": "Lessons/L04_EN.pdf",
+   "words_ar": 55,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "3",
+   "n": 5,
+   "en": "Lessons/L05_EN.pdf",
+   "words_ar": 59,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "3",
+   "n": 6,
+   "en": "Lessons/L06_EN.pdf",
+   "words_ar": 58,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "3",
+   "n": 7,
+   "en": "Lessons/L07_EN.pdf",
+   "words_ar": 50,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "3",
+   "n": 8,
+   "en": "Lessons/L08_EN.pdf",
+   "words_ar": 57,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "3",
+   "n": 9,
+   "en": "Lessons/L09_EN.pdf",
+   "words_ar": 47,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "3",
+   "n": 10,
+   "en": "Lessons/L10_EN.pdf",
+   "words_ar": 46,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "3",
+   "n": 11,
+   "en": "Lessons/L11_EN.pdf",
+   "words_ar": 47,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "3",
+   "n": 12,
+   "en": "Lessons/L12_EN.pdf",
+   "words_ar": 51,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "3",
+   "n": 13,
+   "en": "Lessons/L13_EN.pdf",
+   "words_ar": 51,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "3",
+   "n": 14,
+   "en": "Lessons/L14_EN.pdf",
+   "words_ar": 51,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "3",
+   "n": 15,
+   "en": "Lessons/L15_EN.pdf",
+   "words_ar": 48,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "3",
+   "n": 16,
+   "en": "Lessons/L16_EN.pdf",
+   "words_ar": 55,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "3",
+   "n": 17,
+   "en": "Lessons/L17_EN.pdf",
+   "words_ar": 51,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "7",
+   "part": "3",
+   "n": 18,
+   "en": "Lessons/L18_EN.pdf",
+   "words_ar": 79,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "1",
+   "n": 1,
+   "en": "Lessons/Anatomy_Ch8_Part1_L01_EN.pdf",
+   "words_ar": 263,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "1",
+   "n": 2,
+   "en": "Lessons/Anatomy_Ch8_Part1_L02_EN.pdf",
+   "words_ar": 270,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "1",
+   "n": 3,
+   "en": "Lessons/Anatomy_Ch8_Part1_L03_EN.pdf",
+   "words_ar": 252,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "1",
+   "n": 4,
+   "en": "Lessons/Anatomy_Ch8_Part1_L04_EN.pdf",
+   "words_ar": 258,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "1",
+   "n": 5,
+   "en": "Lessons/Anatomy_Ch8_Part1_L05_EN.pdf",
+   "words_ar": 238,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "1",
+   "n": 6,
+   "en": "Lessons/Anatomy_Ch8_Part1_L06_EN.pdf",
+   "words_ar": 233,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "1",
+   "n": 7,
+   "en": "Lessons/Anatomy_Ch8_Part1_L07_EN.pdf",
+   "words_ar": 266,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "1",
+   "n": 8,
+   "en": "Lessons/Anatomy_Ch8_Part1_L08_EN.pdf",
+   "words_ar": 251,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "1",
+   "n": 9,
+   "en": "Lessons/Anatomy_Ch8_Part1_L09_EN.pdf",
+   "words_ar": 294,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "1",
+   "n": 10,
+   "en": "Lessons/Anatomy_Ch8_Part1_L10_EN.pdf",
+   "words_ar": 257,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "1",
+   "n": 11,
+   "en": "Lessons/Anatomy_Ch8_Part1_L11_EN.pdf",
+   "words_ar": 285,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "1",
+   "n": 12,
+   "en": "Lessons/Anatomy_Ch8_Part1_L12_EN.pdf",
+   "words_ar": 261,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "1",
+   "n": 13,
+   "en": "Lessons/Anatomy_Ch8_Part1_L13_EN.pdf",
+   "words_ar": 284,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "1",
+   "n": 14,
+   "en": "Lessons/Anatomy_Ch8_Part1_L14_EN.pdf",
+   "words_ar": 282,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "1",
+   "n": 15,
+   "en": "Lessons/Anatomy_Ch8_Part1_L15_EN.pdf",
+   "words_ar": 275,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "1",
+   "n": 16,
+   "en": "Lessons/Anatomy_Ch8_Part1_L16_EN.pdf",
+   "words_ar": 305,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "1",
+   "n": 17,
+   "en": "Lessons/L17_Prenatal_Screening_and_Diagnosis_Embryology_in_t_EN.pdf",
+   "words_ar": 1715,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "1",
+   "n": 18,
+   "en": "Lessons/L18_Early_Development_Clinical_Cases_and_Revision_EN.pdf",
+   "words_ar": 1599,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "2",
+   "n": 1,
+   "en": "Lessons/Anatomy_Ch8_Part2_L01_EN.pdf",
+   "words_ar": 288,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "2",
+   "n": 2,
+   "en": "Lessons/Anatomy_Ch8_Part2_L02_EN.pdf",
+   "words_ar": 261,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "2",
+   "n": 3,
+   "en": "Lessons/Anatomy_Ch8_Part2_L03_EN.pdf",
+   "words_ar": 243,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "2",
+   "n": 4,
+   "en": "Lessons/Anatomy_Ch8_Part2_L04_EN.pdf",
+   "words_ar": 263,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "2",
+   "n": 5,
+   "en": "Lessons/Anatomy_Ch8_Part2_L05_EN.pdf",
+   "words_ar": 276,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "2",
+   "n": 6,
+   "en": "Lessons/Anatomy_Ch8_Part2_L06_EN.pdf",
+   "words_ar": 243,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "2",
+   "n": 7,
+   "en": "Lessons/Anatomy_Ch8_Part2_L07_EN.pdf",
+   "words_ar": 257,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "2",
+   "n": 8,
+   "en": "Lessons/Anatomy_Ch8_Part2_L08_EN.pdf",
+   "words_ar": 260,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "2",
+   "n": 9,
+   "en": "Lessons/Anatomy_Ch8_Part2_L09_EN.pdf",
+   "words_ar": 259,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "2",
+   "n": 10,
+   "en": "Lessons/Anatomy_Ch8_Part2_L10_EN.pdf",
+   "words_ar": 267,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "2",
+   "n": 11,
+   "en": "Lessons/Anatomy_Ch8_Part2_L11_EN.pdf",
+   "words_ar": 255,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "2",
+   "n": 12,
+   "en": "Lessons/Anatomy_Ch8_Part2_L12_EN.pdf",
+   "words_ar": 260,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "2",
+   "n": 13,
+   "en": "Lessons/Anatomy_Ch8_Part2_L13_EN.pdf",
+   "words_ar": 244,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "2",
+   "n": 14,
+   "en": "Lessons/Anatomy_Ch8_Part2_L14_EN.pdf",
+   "words_ar": 240,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "2",
+   "n": 15,
+   "en": "Lessons/Anatomy_Ch8_Part2_L15_EN.pdf",
+   "words_ar": 254,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "2",
+   "n": 16,
+   "en": "Lessons/Anatomy_Ch8_Part2_L16_EN.pdf",
+   "words_ar": 266,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "2",
+   "n": 17,
+   "en": "Lessons/L17_Neck_Anomalies_from_the_Pharyngeal_Apparatus_EN.pdf",
+   "words_ar": 1655,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "2",
+   "n": 18,
+   "en": "Lessons/L18_Organogenesis_Clinical_Cases_and_Revision_EN.pdf",
+   "words_ar": 1643,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "3",
+   "n": 1,
+   "en": "Lessons/L01_EN.pdf",
+   "words_ar": 60,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "3",
+   "n": 2,
+   "en": "Lessons/L02_EN.pdf",
+   "words_ar": 56,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "3",
+   "n": 3,
+   "en": "Lessons/L03_EN.pdf",
+   "words_ar": 49,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "3",
+   "n": 4,
+   "en": "Lessons/L04_EN.pdf",
+   "words_ar": 52,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "3",
+   "n": 5,
+   "en": "Lessons/L05_EN.pdf",
+   "words_ar": 46,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "3",
+   "n": 6,
+   "en": "Lessons/L06_EN.pdf",
+   "words_ar": 55,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "3",
+   "n": 7,
+   "en": "Lessons/L07_EN.pdf",
+   "words_ar": 47,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "3",
+   "n": 8,
+   "en": "Lessons/L08_EN.pdf",
+   "words_ar": 47,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "3",
+   "n": 9,
+   "en": "Lessons/L09_EN.pdf",
+   "words_ar": 53,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "3",
+   "n": 10,
+   "en": "Lessons/L10_EN.pdf",
+   "words_ar": 49,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "3",
+   "n": 11,
+   "en": "Lessons/L11_EN.pdf",
+   "words_ar": 43,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "3",
+   "n": 12,
+   "en": "Lessons/L12_EN.pdf",
+   "words_ar": 48,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "3",
+   "n": 13,
+   "en": "Lessons/L13_EN.pdf",
+   "words_ar": 48,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "3",
+   "n": 14,
+   "en": "Lessons/L14_EN.pdf",
+   "words_ar": 48,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "3",
+   "n": 15,
+   "en": "Lessons/L15_EN.pdf",
+   "words_ar": 53,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "3",
+   "n": 16,
+   "en": "Lessons/L16_EN.pdf",
+   "words_ar": 54,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "3",
+   "n": 17,
+   "en": "Lessons/L17_EN.pdf",
+   "words_ar": 46,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  },
+  {
+   "chapter": "8",
+   "part": "3",
+   "n": 18,
+   "en": "Lessons/L18_EN.pdf",
+   "words_ar": 87,
+   "why": "the row names no Arabic file, in the tree or in the part pack zip"
+  }
+ ]
+}
