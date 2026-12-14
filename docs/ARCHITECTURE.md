@@ -581,6 +581,24 @@ is right for a week and wrong after. A separate case lives in `phys ch2 p3`: the
 `/dl/phys-ch2-p3-L1.pdf` is 26 pages and the pack member 20, sharing 99 percent of their words, so
 the pack holds a shorter edition of a lesson the site serves in full.
 
+## 13d. A manifest key is not a title
+
+The fifth instance of one shape in a single day. A rebuild wrote 207 lesson rows with the title taken
+from the pack manifest's key, and the key is the string `lessons`. So in 207 parts across 20 subjects a
+student has been reading a lesson whose title is the word "lessons". All 207 were lesson 1, one per
+part, which is the signature of a build reading the first entry of a manifest structure rather than the
+lesson it describes.
+
+**The rule for every index builder.** A row's title comes from the lesson: the largest text on page 1
+of the file the row names. Not from the manifest, not from another index, not from a file name. A build
+that cannot find a lesson's title must fail on that row rather than write whatever the manifest key
+happens to hold. A field that is a key in one context and a title in another is exactly how this
+happens, and the failure is invisible in every count: the row is present, the file is right, only the
+words a student reads are wrong.
+
+The 207 replacements, each with the file that was read and the heading taken from it, are in
+`tools/index/retitled-lessons.json`.
+
 ## 14. Not documented, do not invent
 
 These are real gaps. Each one was checked before it was written here, and none of them has an answer
