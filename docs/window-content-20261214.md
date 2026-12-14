@@ -31,12 +31,13 @@ must never go out again.
 | clin-ch3-p1-L2-b30d5c4f.pdf | 22 | 294e28a6...0aed | 6.110, 28 pass / 0 fail, declared page move 21 to 22 (two sections to clear the word floor); three CC BY reviews |
 | clin-ch3-p1-L3-f61c3df2.pdf | 22 | de6cf9de...12a5 | 6.114, 28 pass / 0 fail, declared page move 20 to 22 (three sections to clear the word floor); three CC BY reviews, plate drawn |
 
-## msk ch1 p3
+## msk ch1 p3 - complete at eighteen lessons, no StatPearls and no Wikimedia page in it
 
 | file | pages | sha256 | note |
 | --- | --- | --- | --- |
 | msk-ch1-p3-L13-c50915cb.pdf | 29 | 4f63c8f3...715a | 6.106 rebuild, supersedes the 6.104 build 65cd2a5a |
 | msk-ch1-p3-L14-85251019.pdf | 27 | 58a93a52...f074 | 6.107 first build, 27 pass / 1 expected skip |
+| msk-ch1-p3-L18-164a2bc1.pdf | 32 | 15d65cec...8944 | 6.114, 27 pass / 1 expected skip. Closes msk ch1 p3 at eighteen lessons |
 | msk-ch1-p3-L17-287c69eb.pdf | 31 | b73ef2e7...e5b4 | 6.114, 27 pass / 1 expected skip. Seven StatPearls citations gone (text scan finds none); cites four CC BY-NC reviews for facts with nothing reproduced, two CC BY, one all-rights-reserved cited only. No declared absence left |
 | msk-ch1-p3-L16-acc1976b.pdf | 26 | e3dc4ba8...a486 | Supersedes the 1f54ca2b build (28 pages). Re-sourced: nine sentences once declared absence now come from the 1918 Internet Archive scan, so the reference list shrank to 26 pages. Its one red is the known typesize fault - the gate measures a plate caption (9.41 pt) and take-away (9.96 pt) as body prose |
 | msk-ch1-p3-L15-4ffd30d9.pdf | 38 | 3e8b06c1...ac3f | 6.110, supersedes the 6.109 build a687df43; cord anatomy now sourced from Gray's 1918, two sentences left as declared absence |
