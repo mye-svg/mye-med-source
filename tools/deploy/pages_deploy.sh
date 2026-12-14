@@ -96,17 +96,84 @@ if ! python3 "$(dirname "$0")/check_index_parity.py" --tree .; then
   echo "PUBLISH REFUSED: a part this deploy touches carries a lesson file no row names, or a row that names no file"; exit 28
 fi
 
+# The app loads /practical/d/<subject>.json and falls back to /practical/data.json. A fallback
+# that silently disagrees with the thing it is a fallback for is worse than no fallback: a
+# student sees whichever copy answered. 293 cards had drifted between the two stores on
+# 13 Dec 2026 - credit, licence, image and title among them - so the two are compared on every
+# deploy and the deploy stops when any card differs in a field a student sees.
+# A part whose merged_EN.pdf is not a merge of its own lessons shows a student the wrong
+# document: phys ch3 p3 was reported on 14 Dec 2026 with a merge that was a byte copy of
+# 1_Explanation_EN.pdf, five pages of contents over eighteen lessons. The tree was clean and
+# nothing in the tree could say so, which is why this reads the bytes rather than the counts.
+if ! python3 "$(dirname "$0")/check_merged_identity.py" --tree . --json-out /tmp/mye/merged-identity.json; then
+  echo "PUBLISH REFUSED: a part's merged_EN.pdf is not a merge of its own lessons (see the FAIL lines above)"; exit 31
+fi
+
+if ! python3 "$(dirname "$0")/check_practical_parity.py" --tree .; then
+  echo "PUBLISH REFUSED: practical/d/*.json and practical/data.json disagree on a field a student sees"; exit 30
+fi
+
+# Every row that names a file must name a file that exists at one of its two doors. Two
+# content-index rows named a merged document that was in neither the pack nor the loose tree
+# on 14 Dec 2026 (msk/2/1 and msk/2/2), which reads as a working part and is a 503. This
+# WARNS rather than blocks while the tree is still being filled: an unwritten lesson is
+# expected to have no file, and the validator reports those separately as not-written.
+if ! python3 "$(dirname "$0")/../index/check_row_files.py" --tree .; then
+  echo "DEPLOY WARNING: rows above name a file that exists at neither door (phantom rows) - continuing"
+fi
+
 if ! python3 "$(dirname "$0")/check_img_assets.py" --tree . --cache /tmp/mye/img-check-cache.json; then
     echo "DEPLOY REFUSED: a practical card advertises an image that does not resolve (see the ids above)"; exit 26
   fi
+fi
+
+# The /dl/ door: a file in dl/ that data/dl-map.json does not name answers 404 while the
+# deploy looks healthy. Eleven files shipped that way in one deploy on 13 Dec 2026, because
+# the map was maintained by hand. It is now derived from the index rows on every deploy, and
+# this step refuses rather than let a published file be unreachable.
+DLSNAP=/tmp/mye/dl-snapshot.json
+DLPROBE=/tmp/mye/dl-probe.txt
+if ! python3 "$(dirname "$0")/gen_dl_map.py" --tree . --snapshot "$DLSNAP" --probe-out "$DLPROBE"; then
+  echo "PUBLISH REFUSED: data/dl-map.json and the files in dl/ disagree (see above)"; exit 29
 fi
 
 OUT=$("$WR" pages deploy . --project-name="$PROJ" --branch main --commit-dirty=true 2>&1)
 RC=$?
 echo "$OUT" | tail -12
 [ "$RC" = "0" ] || { echo "DEPLOY FAILED: wrangler exited $RC"; exit 19; }
-if ! echo "$OUT" | grep -q "Functions bundle"; then
-  echo "DEPLOY FAILED: no functions bundle was uploaded - the proxied routes (/exe /apk /dl /pf) would 404"
+# The old guard here was `grep -q "Functions bundle"`, which also matches wrangler's
+# negative line ("No Functions bundle..."). On 13 Dec 2026 a publish that uploaded no
+# Functions passed it, and the account had no pages-worker--mye-med-production at all:
+# /pf, /apk and /exe answered the site's own static 404 for two and a half hours while
+# every static file served normally. Text from wrangler is a claim; the account is the
+# fact. So the guard asks Cloudflare whether the project's Functions worker exists, and
+# refuses the publish when it does not - however wrangler worded its output.
+if echo "$OUT" | grep -qiE 'no functions bundle|skipping functions'; then
+  echo "DEPLOY FAILED: wrangler reported no Functions bundle - the proxied routes (/exe /apk /dl /pf) would 404"
+  exit 21
+fi
+# Text from wrangler is a claim, and the account API does not list a Pages project's
+# Functions worker either - so the only honest check is the deployed route itself. A
+# static 404 from /apk means the Functions layer is not running, whatever the upload
+# said: that is exactly the state this project sat in for two and a half hours on
+# 13 Dec 2026 while every static file served normally.
+sleep 3
+FNOK=0
+for try in 1 2 3 4 5 6 7 8 9 10; do
+  code=$(curl -s -o /tmp/fn-probe.bin -w '%{http_code}' --max-time 15 "https://mye-med.pages.dev/apk?cb=fnprobe$try")
+  size=$(wc -c < /tmp/fn-probe.bin 2>/dev/null || echo 0)
+  # The static 404 page is ~537 bytes of HTML; a Function answers with the APK or an error
+  # of its own. Anything that is not the static 404 counts as the layer running.
+  if [ "$code" != "404" ] || [ "$size" -gt 2000 ]; then FNOK=1; break; fi
+  sleep 3
+done
+if [ "$FNOK" != "1" ]; then
+  echo "DEPLOY FAILED: /apk still answers the static 404 after this publish - the Functions layer is not running, so /pf /apk /exe /dl are dead"
+  exit 21
+fi
+echo "functions layer verified live: /apk answers (not the static 404)"
+if ! echo "$OUT" | grep -qiE '(uploading|uploaded|compiled|bundling)[^\n]{0,40}functions bundle|functions bundle[^\n]{0,40}(uploaded|success)'; then
+  echo "DEPLOY FAILED: wrangler did not report uploading a Functions bundle - the proxied routes (/exe /apk /dl /pf) would 404"
   exit 21
 fi
 
@@ -143,8 +210,24 @@ if [ -n "${MYE_EXPECT_ROWS:-}" ] || [ -n "${MYE_PREV_LESSONS:-}" ]; then
     fail=1
   fi
 fi
+# Read back every /dl/ file this deploy added or changed. 200 is a free file, 401 is the paid
+# gate answering - both prove the name resolves. 404 means the file is not reachable at all.
+if [ -s "$DLPROBE" ]; then
+  dl_ok=0; dl_n=0
+  while read -r n; do
+    [ -z "$n" ] && continue
+    dl_n=$((dl_n+1))
+    code=$(curl -s -r 0-64 -o /dev/null -w '%{http_code}' "$BASE/dl/$n?cb=$RANDOM")
+    case "$code" in
+      200|206|401) dl_ok=$((dl_ok+1));;
+      *) echo "SMOKE FAIL: /dl/$n answered $code"; fail=1;;
+    esac
+  done < "$DLPROBE"
+  echo "dl probe: $dl_ok of $dl_n new or changed file(s) answered"
+fi
 [ "$fail" = "0" ] || { echo "DEPLOY SMOKE FAILED: the site is deployed but a route the app needs is not answering"; exit 22; }
 # What is published now becomes the baseline the next deploy compares against, so a pack
 # whose lessons change without being declared still gets caught.
+python3 "$(dirname "$0")/gen_dl_map.py" --tree . --snapshot "$DLSNAP" --commit-snapshot >/dev/null
 python3 "$(dirname "$0")/merge_lessons.py" --tree . --manifest "$MANIFEST" --record-packs
 echo "DEPLOY OK: files + functions uploaded, routes verified"

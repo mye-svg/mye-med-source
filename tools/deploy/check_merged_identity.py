@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""Refuse a deploy when a part's merged_EN.pdf is not a merge of its own lessons.
+
+Two faults this catches, both seen on 13-14 Dec 2026:
+
+  1. merged_EN.pdf is missing while the part holds real lessons. The pack then serves
+     nothing for the part document.
+  2. merged_EN.pdf is a byte copy of 1_Explanation_EN.pdf and smaller than the sum of the
+     part's lessons. The part a student opens is the table of contents, and the eighteen
+     lessons it holds are unreachable. phys ch3 p3 was reported this way from a lane's copy;
+     the tree was clean, but nothing in the tree would have said so.
+
+It WARNS, and does not block, on the two shapes that are not student-facing faults yet:
+  * a stub part (every English member 2 pages or fewer) whose merge is the contents page -
+    there is no content to hide until the lessons are built;
+  * a merge that is correct but whose explanation slot is a byte copy of the whole merge.
+
+Reads every zip in packs/ and paid-packs/. Prints what it measured on this run, so a pass
+says what it compared.
+"""
+import argparse, hashlib, io, json, os, re, sys, zipfile
+
+DUPSUF = re.compile(r'-[0-9a-f]{8}\.zip$')
+
+
+def pages(data):
+    try:
+        from pypdf import PdfReader
+        return len(PdfReader(io.BytesIO(data)).pages)
+    except Exception:
+        return None
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--tree', default='.')
+    ap.add_argument('--json-out', default='')
+    a = ap.parse_args()
+
+    zips = []
+    for base in ('packs', 'paid-packs'):
+        d = os.path.join(a.tree, base)
+        if os.path.isdir(d):
+            zips.extend(sorted(os.path.join(d, f) for f in os.listdir(d) if f.endswith('.zip')))
+    canonical = [z for z in zips if not DUPSUF.search(os.path.basename(z))]
+
+    fails, warns, checked = [], [], 0
+    for zp in canonical:
+        name = os.path.relpath(zp, a.tree)
+        try:
+            with open(zp, 'rb') as fh:
+                raw = fh.read()
+            z = zipfile.ZipFile(io.BytesIO(raw))
+            names = [n for n in z.namelist() if n.lower().endswith('.pdf')]
+            en = {}
+            for n in names:
+                if n.startswith('Lessons/') and '_AR' not in n.upper():
+                    p = pages(z.read(n))
+                    if p:
+                        en[n] = p
+            if not en:
+                continue
+            checked += 1
+            merged_raw = z.read('merged_EN.pdf') if 'merged_EN.pdf' in names else None
+            merged_pages = pages(merged_raw) if merged_raw is not None else None
+            total = sum(en.values())
+            real = max(en.values()) > 2
+            exp = z.read('1_Explanation_EN.pdf') if '1_Explanation_EN.pdf' in names else None
+
+            if merged_raw is None:
+                if real:
+                    fails.append('%s: %d real lessons (%d pages) and no merged_EN.pdf' % (name, len(en), total))
+                else:
+                    warns.append('%s: stub part, no merged_EN.pdf' % name)
+                continue
+            if exp is not None and hashlib.md5(merged_raw).hexdigest() == hashlib.md5(exp).hexdigest():
+                if merged_pages is not None and merged_pages < total:
+                    if real:
+                        fails.append('%s: merged_EN.pdf IS the explanation file (%d pp) while the part holds %d lessons of %d pages'
+                                     % (name, merged_pages, len(en), total))
+                    else:
+                        warns.append('%s: stub part, merge is the contents page (%d pp over %d pages of stubs)'
+                                     % (name, merged_pages, total))
+                elif merged_pages == total:
+                    warns.append('%s: merge equals its lessons exactly (%d pp) but 1_Explanation_EN.pdf is a byte copy of it'
+                                 % (name, merged_pages))
+                else:
+                    warns.append('%s: merge is %d pp against %d pages of lessons and is a byte copy of 1_Explanation_EN.pdf'
+                                 % (name, merged_pages, total))
+                continue
+            if merged_pages is not None and merged_pages != total:
+                warns.append('%s: merge %d pp against %d pages of lessons' % (name, merged_pages, total))
+
+        except Exception as e:
+            fails.append('%s: unreadable (%s)' % (name, e))
+
+    print('merged identity: %d canonical packs checked, %d refusals, %d warnings'
+          % (checked, len(fails), len(warns)))
+    for w in warns[:20]:
+        print('  WARN  ' + w)
+    if len(warns) > 20:
+        print('  WARN  ... %d more' % (len(warns) - 20))
+    for f in fails:
+        print('  FAIL  ' + f)
+    if a.json_out:
+        json.dump({'checked': checked, 'fails': fails, 'warns': warns}, open(a.json_out, 'w'))
+    return 1 if fails else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
