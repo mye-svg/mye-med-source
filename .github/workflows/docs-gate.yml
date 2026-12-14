@@ -1,0 +1,33 @@
+# NOT ACTIVE YET. This file must be copied to .github/workflows/docs-gate.yml by someone whose token
+# has the `workflow` scope; the token this repository's automation uses is refused by GitHub for any
+# change under .github/workflows/. Until it is copied, the docs gate runs only as the pre-commit hook
+# installed by tools/deploy/install_hooks.sh, which a lane can skip.
+#
+#   cp tools/deploy/docs-gate.workflow.yml .github/workflows/docs-gate.yml && git commit -m "ci: docs gate"
+#
+name: docs-gate
+
+# The two documents a lane is supposed to read before writing code: docs/ARCHITECTURE.md and
+# docs/DESIGN-SYSTEM.md. Nothing made a lane read them until this job existed, and a document nobody
+# is required to open is a hope.
+#
+# This is the gate, not the courtesy: a local hook can be skipped by anyone's setup, CI cannot.
+# A push that changes how the app behaves must also touch a document, or its head commit must carry
+#   Docs-Reviewed: ARCHITECTURE DESIGN-SYSTEM
+# which leaves a line in the log saying someone claimed to have read them.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Every behaviour change touches a document, or says it was reviewed
+        run: python3 tools/deploy/check_docs_gate.py
