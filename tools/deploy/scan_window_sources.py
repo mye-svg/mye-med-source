@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Scan the window's PDFs for sources the project has ruled out.
 
+A BY-SA hit is not automatically a fault - an attribution for a photograph that is still in the book
+is a licence claim that has to be read, not a rule breach - but it is the licence the pathology book
+was rebuilt to remove, so it must be seen and decided rather than pass silently.
+
 Each of these is out for a licence reason, not a quality one, so a hit is a stop rather than a
 preference: EAU (commercial use and AI use forbidden), USPSTF (profit-making venture needs
 permission), StatPearls and Wikipedia/Wikimedia (the lanes are replacing both), and any mention of
@@ -15,6 +19,10 @@ BANNED = {
     'USPSTF': re.compile(r'\bUSPSTF\b|U\.?S\.? Preventive Services Task Force', re.I),
     'StatPearls': re.compile(r'statpearls', re.I),
     'Wikipedia/Wikimedia': re.compile(r'wikipedia|wikimedia', re.I),
+    # Share-alike is its own category because it is the licence the pathology book was rebuilt to
+    # remove and the one a scan for host names does not catch: a chapter can credit "Korinna, CC BY-SA
+    # 4.0" without naming the host at all.
+    'BY-SA': re.compile(r'\bCC[ -]?BY[ -]?SA\b|share[ -]?alike', re.I),
 }
 
 
