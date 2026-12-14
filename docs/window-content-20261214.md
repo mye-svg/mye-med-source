@@ -34,6 +34,7 @@ must never go out again.
 | clin-ch3-p1-L5-22d069a2.pdf | 22 | 8e8aed45...a5f7 | 6.117 replacement, supersedes the 67096ae3 copy: rebuilt after the top-token gate was fixed and the substituted wording restored |
 | clin-ch3-p1-L6-d10391f5.pdf | 22 | b6dac473...167f |
 | pgclin-ch4-p1-L1-db1ab0cd.pdf | 27 | 2abf0d6a...cc55 | 6.118, 27 pass / 1 expected skip. New part 4/1; the longer page count is deliberate (ten parts, 33 sections, ten tables, a plate) and the lane was told not to pad or merge to a uniform length | 6.117, new. Closes pgclinicalpathology 3/1 at six lessons |
+| pgclin-ch4-p1-L2-44d21afb.pdf | 24 | 470e59e6...b6c2 | 6.119, 27 pass / 1 expected skip. First build, no page move |
 
 ## msk ch1 p3 - complete at eighteen lessons, no StatPearls and no Wikimedia page in it
 
