@@ -1,0 +1,1012 @@
+{
+ "collapsed": [
+  {
+   "part": "pgchest ch2 p3",
+   "lesson": 2,
+   "kept": "Lessons/L02_EN.pdf",
+   "dropped": [
+    "/dl/pgchest-ch2-p3-L2.pdf"
+   ],
+   "bytes": 1855939
+  },
+  {
+   "part": "phys ch1 p1",
+   "lesson": 1,
+   "kept": "Lessons/L01_Overview_and_functional_anatomy_of_cardiac_muscl_EN.pdf",
+   "dropped": [
+    "/dl/phys-ch1-p1-L1.pdf"
+   ],
+   "bytes": 2807003
+  },
+  {
+   "part": "phys ch1 p1",
+   "lesson": 2,
+   "kept": "Lessons/L02_Resting_membrane_potential_and_the_ventricular_a_EN.pdf",
+   "dropped": [
+    "/dl/phys-ch1-p1-L2.pdf"
+   ],
+   "bytes": 1657504
+  },
+  {
+   "part": "phys ch1 p1",
+   "lesson": 6,
+   "kept": "Lessons/L06_The_electrocardiogram_ECG_EN.pdf",
+   "dropped": [
+    "/dl/phys-ch1-p1-L6.pdf"
+   ],
+   "bytes": 1562264
+  },
+  {
+   "part": "phys ch1 p1",
+   "lesson": 13,
+   "kept": "Lessons/L13_Valvular_Disease_Physiology_Pressure_and_Volume_EN.pdf",
+   "dropped": [
+    "/dl/phys-ch1-p1-L13.pdf"
+   ],
+   "bytes": 1736052
+  },
+  {
+   "part": "phys ch1 p1",
+   "lesson": 17,
+   "kept": "Lessons/L17_Assessing_Cardiac_Function_From_Ejection_Fractio_EN.pdf",
+   "dropped": [
+    "/dl/phys-ch1-p1-L17.pdf"
+   ],
+   "bytes": 1624538
+  }
+ ],
+ "different_bytes": [
+  {
+   "part": "chest ch5 p2",
+   "lesson": null,
+   "rows": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "sizes": [
+    480318,
+    506475,
+    575463,
+    499621,
+    557342,
+    514716
+   ],
+   "paths": [
+    "/dl/chest-ch5-p2-01.pdf",
+    "/dl/chest-ch5-p2-02.pdf",
+    "/dl/chest-ch5-p2-03.pdf",
+    "/dl/chest-ch5-p2-04.pdf",
+    "/dl/chest-ch5-p2-05.pdf",
+    "/dl/chest-ch5-p2-06.pdf"
+   ]
+  },
+  {
+   "part": "chest ch5 p3",
+   "lesson": null,
+   "rows": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "sizes": [
+    612608,
+    610172,
+    570837,
+    623910,
+    4579650,
+    3823207
+   ],
+   "paths": [
+    "/dl/chest-ch5-p3-01.pdf",
+    "/dl/chest-ch5-p3-02.pdf",
+    "/dl/chest-ch5-p3-03.pdf",
+    "/dl/chest-ch5-p3-04.pdf",
+    "/dl/chest-ch5-p3-05.pdf",
+    "/dl/chest-ch5-p3-06.pdf"
+   ]
+  },
+  {
+   "part": "cvs ch1 p1",
+   "lesson": 1,
+   "rows": [
+    1,
+    19
+   ],
+   "sizes": [
+    79478,
+    37608
+   ],
+   "paths": [
+    "Lessons/L01_Overview_of_the_Cardiovascular_System_the_Mediastinum_EN.pdf",
+    "Lessons/L01_Overview_of_the_Cardiovascular_System_the_Medias_EN.pdf"
+   ]
+  },
+  {
+   "part": "cvs ch1 p1",
+   "lesson": 11,
+   "rows": [
+    11,
+    20
+   ],
+   "sizes": [
+    89725,
+    37445
+   ],
+   "paths": [
+    "Lessons/L11_Coronary_Arteries_I_Origin_Course_and_the_Right_Coronary_Art_EN.pdf",
+    "Lessons/L11_Coronary_Arteries_I_Origin_Course_and_the_Right_EN.pdf"
+   ]
+  },
+  {
+   "part": "cvs ch1 p1",
+   "lesson": 12,
+   "rows": [
+    12,
+    21
+   ],
+   "sizes": [
+    94161,
+    37440
+   ],
+   "paths": [
+    "Lessons/L12_Coronary_Arteries_II_Left_Coronary_Artery_Dominance_and_Coll_EN.pdf",
+    "Lessons/L12_Coronary_Arteries_II_Left_Coronary_Artery_Domina_EN.pdf"
+   ]
+  },
+  {
+   "part": "cvs ch1 p2",
+   "lesson": 1,
+   "rows": [
+    1,
+    19
+   ],
+   "sizes": [
+    83557,
+    36910
+   ],
+   "paths": [
+    "Lessons/L01_The_Aorta_Ascending_Aorta_Arch_and_Descending_Aorta_EN.pdf",
+    "Lessons/L01_The_Aorta_Ascending_Aorta_Arch_and_Descending_Ao_EN.pdf"
+   ]
+  },
+  {
+   "part": "cvs ch1 p2",
+   "lesson": 2,
+   "rows": [
+    2,
+    20
+   ],
+   "sizes": [
+    95806,
+    37270
+   ],
+   "paths": [
+    "Lessons/L02_Branches_of_the_Aortic_Arch_and_Arteries_of_the_Head_and_Nec_EN.pdf",
+    "Lessons/L02_Branches_of_the_Aortic_Arch_and_Arteries_of_the_EN.pdf"
+   ]
+  },
+  {
+   "part": "cvs ch1 p3",
+   "lesson": 3,
+   "rows": [
+    3,
+    19
+   ],
+   "sizes": [
+    91642,
+    37401
+   ],
+   "paths": [
+    "Lessons/L03_Coronary_Arteries_II_Dominance_Territories_and_MI_Localizati_EN.pdf",
+    "Lessons/L03_Coronary_Arteries_II_Dominance_Territories_and_M_EN.pdf"
+   ]
+  },
+  {
+   "part": "cvs ch1 p3",
+   "lesson": 8,
+   "rows": [
+    8,
+    20
+   ],
+   "sizes": [
+    93784,
+    39549
+   ],
+   "paths": [
+    "Lessons/L08_Congenital_Heart_Defects_I_Left_to_Right_Shunts_ASD_VSD_PDA__EN.pdf",
+    "Lessons/L08_Congenital_Heart_Defects_I_Left_to_Right_Shunts_EN.pdf"
+   ]
+  },
+  {
+   "part": "cvs ch1 p3",
+   "lesson": 18,
+   "rows": [
+    18,
+    21
+   ],
+   "sizes": [
+    83423,
+    40508
+   ],
+   "paths": [
+    "Lessons/L18_Whole_System_Review_Heart_Vessels_Nerves_and_Lymph_in_One_Ma_EN.pdf",
+    "Lessons/L18_Whole_System_Review_Heart_Vessels_Nerves_and_Lym_EN.pdf"
+   ]
+  },
+  {
+   "part": "cvs ch3 p3",
+   "lesson": 3,
+   "rows": [
+    3,
+    19
+   ],
+   "sizes": [
+    86462,
+    41006
+   ],
+   "paths": [
+    "Lessons/L03_Aneurysm_and_Dissection_When_the_Wall_Fails_Outward_and_Inwa_EN.pdf",
+    "Lessons/L03_Aneurysm_and_Dissection_When_the_Wall_Fails_Outw_EN.pdf"
+   ]
+  },
+  {
+   "part": "cvs ch3 p3",
+   "lesson": 5,
+   "rows": [
+    5,
+    20
+   ],
+   "sizes": [
+    86758,
+    43382
+   ],
+   "paths": [
+    "Lessons/L05_Valve_Disease_Histology_Calcific_Myxomatous_Rheumatic_Infect_EN.pdf",
+    "Lessons/L05_Valve_Disease_Histology_Calcific_Myxomatous_Rheu_EN.pdf"
+   ]
+  },
+  {
+   "part": "cvs ch3 p3",
+   "lesson": 7,
+   "rows": [
+    7,
+    21
+   ],
+   "sizes": [
+    75902,
+    40408
+   ],
+   "paths": [
+    "Lessons/L07_Hypertension_in_the_Vessel_Wall_Hyaline_and_Hyperplastic_Art_EN.pdf",
+    "Lessons/L07_Hypertension_in_the_Vessel_Wall_Hyaline_and_Hype_EN.pdf"
+   ]
+  },
+  {
+   "part": "cvs ch3 p3",
+   "lesson": 14,
+   "rows": [
+    14,
+    22
+   ],
+   "sizes": [
+    88797,
+    41671
+   ],
+   "paths": [
+    "Lessons/L14_Rheumatic_Heart_Disease_From_Aschoff_Body_to_Fish_Mouth_Valv_EN.pdf",
+    "Lessons/L14_Rheumatic_Heart_Disease_From_Aschoff_Body_to_Fis_EN.pdf"
+   ]
+  },
+  {
+   "part": "cvs ch3 p3",
+   "lesson": 18,
+   "rows": [
+    18,
+    23
+   ],
+   "sizes": [
+    79115,
+    41052
+   ],
+   "paths": [
+    "Lessons/L18_Infiltrative_and_Storage_Disease_Amyloid_Iron_and_the_Stiff__EN.pdf",
+    "Lessons/L18_Infiltrative_and_Storage_Disease_Amyloid_Iron_an_EN.pdf"
+   ]
+  },
+  {
+   "part": "cvs ch4 p3",
+   "lesson": 1,
+   "rows": [
+    1,
+    19
+   ],
+   "sizes": [
+    74003,
+    40715
+   ],
+   "paths": [
+    "Lessons/L01_Rheumatologic_Disease_and_the_Heart_Lupus_Rheumatoid_Sclerod_EN.pdf",
+    "Lessons/L01_Rheumatologic_Disease_and_the_Heart_Lupus_Rheuma_EN.pdf"
+   ]
+  },
+  {
+   "part": "cvs ch4 p3",
+   "lesson": 2,
+   "rows": [
+    2,
+    20
+   ],
+   "sizes": [
+    86014,
+    42217
+   ],
+   "paths": [
+    "Lessons/L02_Endocrine_Heart_Disease_Thyroid_Diabetes_Acromegaly_Pheochro_EN.pdf",
+    "Lessons/L02_Endocrine_Heart_Disease_Thyroid_Diabetes_Acromeg_EN.pdf"
+   ]
+  },
+  {
+   "part": "cvs ch4 p3",
+   "lesson": 3,
+   "rows": [
+    3,
+    21
+   ],
+   "sizes": [
+    86745,
+    41069
+   ],
+   "paths": [
+    "Lessons/L03_Infiltrative_and_Storage_Disease_Amyloid_Sarcoid_Hemochromat_EN.pdf",
+    "Lessons/L03_Infiltrative_and_Storage_Disease_Amyloid_Sarcoid_EN.pdf"
+   ]
+  },
+  {
+   "part": "cvs ch4 p3",
+   "lesson": 4,
+   "rows": [
+    4,
+    22
+   ],
+   "sizes": [
+    74675,
+    42608
+   ],
+   "paths": [
+    "Lessons/L04_Myocarditis_and_Infectious_Heart_Disease_Viruses_Chagas_Lyme_EN.pdf",
+    "Lessons/L04_Myocarditis_and_Infectious_Heart_Disease_Viruses_EN.pdf"
+   ]
+  },
+  {
+   "part": "cvs ch4 p3",
+   "lesson": 5,
+   "rows": [
+    5,
+    23
+   ],
+   "sizes": [
+    86090,
+    41713
+   ],
+   "paths": [
+    "Lessons/L05_The_Kidney_Heart_Axis_Uremic_Pericarditis_CKD_MBD_and_Electr_EN.pdf",
+    "Lessons/L05_The_Kidney_Heart_Axis_Uremic_Pericarditis_CKD_MB_EN.pdf"
+   ]
+  },
+  {
+   "part": "cvs ch4 p3",
+   "lesson": 13,
+   "rows": [
+    13,
+    24
+   ],
+   "sizes": [
+    75559,
+    42876
+   ],
+   "paths": [
+    "Lessons/L13_Chemotherapy_Cardiotoxicity_Anthracyclines_Trastuzumab_and_t_EN.pdf",
+    "Lessons/L13_Chemotherapy_Cardiotoxicity_Anthracyclines_Trast_EN.pdf"
+   ]
+  },
+  {
+   "part": "cvs ch4 p3",
+   "lesson": 18,
+   "rows": [
+    18,
+    25
+   ],
+   "sizes": [
+    79694,
+    41622
+   ],
+   "paths": [
+    "Lessons/L18_Devices_and_Interventions_Prosthetic_Valves_Stents_Pacemaker_EN.pdf",
+    "Lessons/L18_Devices_and_Interventions_Prosthetic_Valves_Sten_EN.pdf"
+   ]
+  },
+  {
+   "part": "pall ch2 p3",
+   "lesson": 1,
+   "rows": [
+    1,
+    11
+   ],
+   "sizes": [
+    23297,
+    73247
+   ],
+   "paths": [
+    "Lessons/L01_Constipation_Diarrhoea_and_Bowel_Obstruction_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  },
+  {
+   "part": "pall ch3 p1",
+   "lesson": 1,
+   "rows": [
+    1,
+    11
+   ],
+   "sizes": [
+    23823,
+    73595
+   ],
+   "paths": [
+    "Lessons/L01_Recognising_the_Dying_Phase_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  },
+  {
+   "part": "pall ch3 p2",
+   "lesson": 1,
+   "rows": [
+    1,
+    11
+   ],
+   "sizes": [
+    23371,
+    72755
+   ],
+   "paths": [
+    "Lessons/L01_Place_of_Care_and_Hospice_Services_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  },
+  {
+   "part": "pall ch3 p3",
+   "lesson": 1,
+   "rows": [
+    1,
+    11
+   ],
+   "sizes": [
+    23694,
+    73411
+   ],
+   "paths": [
+    "Lessons/L01_Bereavement_and_Complicated_Grief_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  },
+  {
+   "part": "pall ch4 p1",
+   "lesson": 1,
+   "rows": [
+    1,
+    11
+   ],
+   "sizes": [
+    23691,
+    75082
+   ],
+   "paths": [
+    "Lessons/L01_Breaking_Bad_News_the_SPIKES_Approach_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  },
+  {
+   "part": "pall ch4 p2",
+   "lesson": 1,
+   "rows": [
+    1,
+    11
+   ],
+   "sizes": [
+    23668,
+    74031
+   ],
+   "paths": [
+    "Lessons/L01_Difficult_Conversations_Anger_Collusion_and_Hint_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  },
+  {
+   "part": "pall ch4 p3",
+   "lesson": 1,
+   "rows": [
+    1,
+    11
+   ],
+   "sizes": [
+    22979,
+    74023
+   ],
+   "paths": [
+    "Lessons/L01_Shared_Decision_Making_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  },
+  {
+   "part": "pall ch5 p1",
+   "lesson": 1,
+   "rows": [
+    1,
+    11
+   ],
+   "sizes": [
+    23184,
+    76171
+   ],
+   "paths": [
+    "Lessons/L01_Principles_of_Paediatric_Palliative_Care_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  },
+  {
+   "part": "pall ch5 p2",
+   "lesson": 1,
+   "rows": [
+    1,
+    11
+   ],
+   "sizes": [
+    23869,
+    75879
+   ],
+   "paths": [
+    "Lessons/L01_Palliative_Care_in_Older_Adults_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  },
+  {
+   "part": "pall ch5 p3",
+   "lesson": 1,
+   "rows": [
+    1,
+    11
+   ],
+   "sizes": [
+    23262,
+    76211
+   ],
+   "paths": [
+    "Lessons/L01_Pain_Management_in_Palliative_Care_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  },
+  {
+   "part": "pall ch6 p1",
+   "lesson": 1,
+   "rows": [
+    1,
+    11
+   ],
+   "sizes": [
+    23672,
+    76484
+   ],
+   "paths": [
+    "Lessons/L01_Spirituality_and_Meaning_in_Cancer_Care_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  },
+  {
+   "part": "pall ch6 p2",
+   "lesson": 1,
+   "rows": [
+    1,
+    11
+   ],
+   "sizes": [
+    23622,
+    78214
+   ],
+   "paths": [
+    "Lessons/L01_How_Children_Show_Grief_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  },
+  {
+   "part": "pall ch6 p3",
+   "lesson": 1,
+   "rows": [
+    1,
+    11
+   ],
+   "sizes": [
+    23260,
+    76045
+   ],
+   "paths": [
+    "Lessons/L01_Deciding_About_Further_Treatment_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  },
+  {
+   "part": "pgchest ch3 p1",
+   "lesson": 1,
+   "rows": [
+    1,
+    2
+   ],
+   "sizes": [
+    629350,
+    461976
+   ],
+   "paths": [
+    "Lessons/L1_EN.pdf",
+    "Lessons/chest-ch3-p1-L1.pdf"
+   ]
+  },
+  {
+   "part": "pgchest ch5 p3",
+   "lesson": null,
+   "rows": [
+    1,
+    2
+   ],
+   "sizes": [
+    612608,
+    610172
+   ],
+   "paths": [
+    "/dl/chest-ch5-p3-01.pdf",
+    "/dl/chest-ch5-p3-02.pdf"
+   ]
+  },
+  {
+   "part": "phys ch1 p2",
+   "lesson": 9,
+   "rows": [
+    4,
+    6
+   ],
+   "sizes": [
+    2156556,
+    1960225
+   ],
+   "paths": [
+    "Lessons/L9_EN.pdf",
+    "Lessons/L09_Local_Control_of_Blood_Flow_and_Autoregulation_EN.pdf"
+   ]
+  },
+  {
+   "part": "phys ch1 p2",
+   "lesson": 10,
+   "rows": [
+    10,
+    12
+   ],
+   "sizes": [
+    2108333,
+    1996159
+   ],
+   "paths": [
+    "Lessons/L10_EN.pdf",
+    "Lessons/L10_The_Endothelium_as_an_Organ_EN.pdf"
+   ]
+  },
+  {
+   "part": "phys ch2 p2",
+   "lesson": 10,
+   "rows": [
+    10,
+    19
+   ],
+   "sizes": [
+    25580,
+    39295
+   ],
+   "paths": [
+    "Lessons/L10_Oxygen_Delivery_Consumption_and_the_Critical_Thr_EN.pdf",
+    "Lessons/L10_EN.pdf"
+   ]
+  },
+  {
+   "part": "phys ch2 p3",
+   "lesson": 1,
+   "rows": [
+    1,
+    19
+   ],
+   "sizes": [
+    1983133,
+    220208
+   ],
+   "paths": [
+    "/dl/phys-ch2-p3-L1.pdf",
+    "Lessons/L01_The_pulmonary_circulation_pressures_and_resistan_EN.pdf"
+   ]
+  },
+  {
+   "part": "phys ch2 p3",
+   "lesson": 2,
+   "rows": [
+    2,
+    20
+   ],
+   "sizes": [
+    1647670,
+    223652
+   ],
+   "paths": [
+    "/dl/phys-ch2-p3-L2.pdf",
+    "Lessons/L02_Distribution_of_blood_flow_and_ventilation_West_EN.pdf"
+   ]
+  },
+  {
+   "part": "phys ch2 p3",
+   "lesson": 3,
+   "rows": [
+    3,
+    21
+   ],
+   "sizes": [
+    1984515,
+    243972
+   ],
+   "paths": [
+    "/dl/phys-ch2-p3-L3.pdf",
+    "Lessons/L03_Hypoxic_pulmonary_vasoconstriction_and_pulmonary_EN.pdf"
+   ]
+  },
+  {
+   "part": "phys ch2 p3",
+   "lesson": 5,
+   "rows": [
+    5,
+    22
+   ],
+   "sizes": [
+    1831967,
+    268599
+   ],
+   "paths": [
+    "/dl/phys-ch2-p3-L5.pdf",
+    "Lessons/L05_Pulmonary_function_testing_flow_volume_loops_and_EN.pdf"
+   ]
+  },
+  {
+   "part": "phys ch2 p3",
+   "lesson": 7,
+   "rows": [
+    7,
+    23
+   ],
+   "sizes": [
+    1811463,
+    256208
+   ],
+   "paths": [
+    "/dl/phys-ch2-p3-L7.pdf",
+    "Lessons/L07_Asthma_physiology_of_reversible_airway_obstructi_EN.pdf"
+   ]
+  },
+  {
+   "part": "phys ch2 p3",
+   "lesson": 10,
+   "rows": [
+    10,
+    24
+   ],
+   "sizes": [
+    1576680,
+    287280
+   ],
+   "paths": [
+    "/dl/phys-ch2-p3-L10.pdf",
+    "Lessons/L10_Respiratory_failure_and_the_acute_respiratory_di_EN.pdf"
+   ]
+  },
+  {
+   "part": "phys ch2 p3",
+   "lesson": 12,
+   "rows": [
+    12,
+    25
+   ],
+   "sizes": [
+    1561958,
+    345691
+   ],
+   "paths": [
+    "/dl/phys-ch2-p3-L12.pdf",
+    "Lessons/L12_Sleep_and_breathing_obstructive_sleep_apnoea_and_EN.pdf"
+   ]
+  },
+  {
+   "part": "phys ch2 p3",
+   "lesson": 14,
+   "rows": [
+    14,
+    26
+   ],
+   "sizes": [
+    2116672,
+    388524
+   ],
+   "paths": [
+    "/dl/phys-ch2-p3-L14.pdf",
+    "Lessons/L14_The_lung_through_life_ageing_pregnancy_smoking_a_EN.pdf"
+   ]
+  },
+  {
+   "part": "phys ch2 p3",
+   "lesson": 17,
+   "rows": [
+    17,
+    27
+   ],
+   "sizes": [
+    1991528,
+    273698
+   ],
+   "paths": [
+    "/dl/phys-ch2-p3-L17.pdf",
+    "Lessons/L17_Arterial_blood_gas_interpretation_worked_example_EN.pdf"
+   ]
+  },
+  {
+   "part": "phys ch2 p3",
+   "lesson": 18,
+   "rows": [
+    18,
+    28
+   ],
+   "sizes": [
+    2172011,
+    299210
+   ],
+   "paths": [
+    "/dl/phys-ch2-p3-L18.pdf",
+    "Lessons/L18_Clinical_correlations_and_exam_pearls_respirator_EN.pdf"
+   ]
+  },
+  {
+   "part": "phys ch3 p1",
+   "lesson": 10,
+   "rows": [
+    10,
+    19
+   ],
+   "sizes": [
+    26072,
+    41731
+   ],
+   "paths": [
+    "Lessons/L10_Renal_Endocrine_Functions_EN.pdf",
+    "Lessons/L10_EN.pdf"
+   ]
+  },
+  {
+   "part": "phys ch3 p2",
+   "lesson": 8,
+   "rows": [
+    8,
+    20
+   ],
+   "sizes": [
+    25449,
+    39576
+   ],
+   "paths": [
+    "Lessons/L08_Tubular_Transport_Mechanisms_by_Segment_EN.pdf",
+    "Lessons/L8_EN.pdf"
+   ]
+  },
+  {
+   "part": "phys ch3 p2",
+   "lesson": 9,
+   "rows": [
+    9,
+    21
+   ],
+   "sizes": [
+    25692,
+    40945
+   ],
+   "paths": [
+    "Lessons/L09_Urea_Recycling_and_the_Medullary_Osmotic_Gradien_EN.pdf",
+    "Lessons/L9_EN.pdf"
+   ]
+  },
+  {
+   "part": "phys ch3 p2",
+   "lesson": 10,
+   "rows": [
+    10,
+    19
+   ],
+   "sizes": [
+    25310,
+    41014
+   ],
+   "paths": [
+    "Lessons/L10_Free_Water_Clearance_and_Urine_Osmolality_EN.pdf",
+    "Lessons/L10_EN.pdf"
+   ]
+  },
+  {
+   "part": "phys ch5 p1",
+   "lesson": 9,
+   "rows": [
+    9,
+    20
+   ],
+   "sizes": [
+    26133,
+    40412
+   ],
+   "paths": [
+    "Lessons/L09_Haemoglobin_Variants_and_Sickle_Cell_Physiology_EN.pdf",
+    "Lessons/L9_EN.pdf"
+   ]
+  },
+  {
+   "part": "phys ch5 p1",
+   "lesson": 10,
+   "rows": [
+    10,
+    19
+   ],
+   "sizes": [
+    25541,
+    40869
+   ],
+   "paths": [
+    "Lessons/L10_Thalassaemia_Physiology_EN.pdf",
+    "Lessons/L10_EN.pdf"
+   ]
+  },
+  {
+   "part": "phys ch5 p2",
+   "lesson": 9,
+   "rows": [
+    9,
+    20
+   ],
+   "sizes": [
+    25287,
+    41005
+   ],
+   "paths": [
+    "Lessons/L09_Neutrophil_Function_and_Phagocyte_Disorders_EN.pdf",
+    "Lessons/L9_EN.pdf"
+   ]
+  },
+  {
+   "part": "phys ch5 p2",
+   "lesson": 10,
+   "rows": [
+    10,
+    19
+   ],
+   "sizes": [
+    25108,
+    41438
+   ],
+   "paths": [
+    "Lessons/L10_The_Complement_System_EN.pdf",
+    "Lessons/L10_EN.pdf"
+   ]
+  }
+ ]
+}

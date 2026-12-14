@@ -1,0 +1,753 @@
+[
+ {
+  "part": "cvs ch1 p1",
+  "rows": 21,
+  "extra_rows": 3,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "1": [
+    1,
+    19
+   ],
+   "11": [
+    11,
+    20
+   ],
+   "12": [
+    12,
+    21
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "1": [
+    "Lessons/L01_Overview_of_the_Cardiovascular_System_the_Mediastinum_EN.pdf",
+    "Lessons/L01_Overview_of_the_Cardiovascular_System_the_Medias_EN.pdf"
+   ],
+   "11": [
+    "Lessons/L11_Coronary_Arteries_I_Origin_Course_and_the_Right_Coronary_Art_EN.pdf",
+    "Lessons/L11_Coronary_Arteries_I_Origin_Course_and_the_Right_EN.pdf"
+   ],
+   "12": [
+    "Lessons/L12_Coronary_Arteries_II_Left_Coronary_Artery_Domina_EN.pdf",
+    "Lessons/L12_Coronary_Arteries_II_Left_Coronary_Artery_Dominance_and_Coll_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "cvs ch1 p2",
+  "rows": 20,
+  "extra_rows": 2,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "1": [
+    1,
+    19
+   ],
+   "2": [
+    2,
+    20
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "1": [
+    "Lessons/L01_The_Aorta_Ascending_Aorta_Arch_and_Descending_Ao_EN.pdf",
+    "Lessons/L01_The_Aorta_Ascending_Aorta_Arch_and_Descending_Aorta_EN.pdf"
+   ],
+   "2": [
+    "Lessons/L02_Branches_of_the_Aortic_Arch_and_Arteries_of_the_EN.pdf",
+    "Lessons/L02_Branches_of_the_Aortic_Arch_and_Arteries_of_the_Head_and_Nec_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "cvs ch1 p3",
+  "rows": 21,
+  "extra_rows": 3,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "3": [
+    3,
+    19
+   ],
+   "8": [
+    8,
+    20
+   ],
+   "18": [
+    18,
+    21
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "3": [
+    "Lessons/L03_Coronary_Arteries_II_Dominance_Territories_and_M_EN.pdf",
+    "Lessons/L03_Coronary_Arteries_II_Dominance_Territories_and_MI_Localizati_EN.pdf"
+   ],
+   "8": [
+    "Lessons/L08_Congenital_Heart_Defects_I_Left_to_Right_Shunts_EN.pdf",
+    "Lessons/L08_Congenital_Heart_Defects_I_Left_to_Right_Shunts_ASD_VSD_PDA__EN.pdf"
+   ],
+   "18": [
+    "Lessons/L18_Whole_System_Review_Heart_Vessels_Nerves_and_Lym_EN.pdf",
+    "Lessons/L18_Whole_System_Review_Heart_Vessels_Nerves_and_Lymph_in_One_Ma_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "cvs ch3 p3",
+  "rows": 23,
+  "extra_rows": 5,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "3": [
+    3,
+    19
+   ],
+   "5": [
+    5,
+    20
+   ],
+   "7": [
+    7,
+    21
+   ],
+   "14": [
+    14,
+    22
+   ],
+   "18": [
+    18,
+    23
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "3": [
+    "Lessons/L03_Aneurysm_and_Dissection_When_the_Wall_Fails_Outw_EN.pdf",
+    "Lessons/L03_Aneurysm_and_Dissection_When_the_Wall_Fails_Outward_and_Inwa_EN.pdf"
+   ],
+   "5": [
+    "Lessons/L05_Valve_Disease_Histology_Calcific_Myxomatous_Rheu_EN.pdf",
+    "Lessons/L05_Valve_Disease_Histology_Calcific_Myxomatous_Rheumatic_Infect_EN.pdf"
+   ],
+   "7": [
+    "Lessons/L07_Hypertension_in_the_Vessel_Wall_Hyaline_and_Hype_EN.pdf",
+    "Lessons/L07_Hypertension_in_the_Vessel_Wall_Hyaline_and_Hyperplastic_Art_EN.pdf"
+   ],
+   "14": [
+    "Lessons/L14_Rheumatic_Heart_Disease_From_Aschoff_Body_to_Fis_EN.pdf",
+    "Lessons/L14_Rheumatic_Heart_Disease_From_Aschoff_Body_to_Fish_Mouth_Valv_EN.pdf"
+   ],
+   "18": [
+    "Lessons/L18_Infiltrative_and_Storage_Disease_Amyloid_Iron_an_EN.pdf",
+    "Lessons/L18_Infiltrative_and_Storage_Disease_Amyloid_Iron_and_the_Stiff__EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "cvs ch4 p3",
+  "rows": 25,
+  "extra_rows": 7,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "1": [
+    1,
+    19
+   ],
+   "2": [
+    2,
+    20
+   ],
+   "3": [
+    3,
+    21
+   ],
+   "4": [
+    4,
+    22
+   ],
+   "5": [
+    5,
+    23
+   ],
+   "13": [
+    13,
+    24
+   ],
+   "18": [
+    18,
+    25
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "1": [
+    "Lessons/L01_Rheumatologic_Disease_and_the_Heart_Lupus_Rheuma_EN.pdf",
+    "Lessons/L01_Rheumatologic_Disease_and_the_Heart_Lupus_Rheumatoid_Sclerod_EN.pdf"
+   ],
+   "2": [
+    "Lessons/L02_Endocrine_Heart_Disease_Thyroid_Diabetes_Acromeg_EN.pdf",
+    "Lessons/L02_Endocrine_Heart_Disease_Thyroid_Diabetes_Acromegaly_Pheochro_EN.pdf"
+   ],
+   "3": [
+    "Lessons/L03_Infiltrative_and_Storage_Disease_Amyloid_Sarcoid_EN.pdf",
+    "Lessons/L03_Infiltrative_and_Storage_Disease_Amyloid_Sarcoid_Hemochromat_EN.pdf"
+   ],
+   "4": [
+    "Lessons/L04_Myocarditis_and_Infectious_Heart_Disease_Viruses_EN.pdf",
+    "Lessons/L04_Myocarditis_and_Infectious_Heart_Disease_Viruses_Chagas_Lyme_EN.pdf"
+   ],
+   "5": [
+    "Lessons/L05_The_Kidney_Heart_Axis_Uremic_Pericarditis_CKD_MB_EN.pdf",
+    "Lessons/L05_The_Kidney_Heart_Axis_Uremic_Pericarditis_CKD_MBD_and_Electr_EN.pdf"
+   ],
+   "13": [
+    "Lessons/L13_Chemotherapy_Cardiotoxicity_Anthracyclines_Trast_EN.pdf",
+    "Lessons/L13_Chemotherapy_Cardiotoxicity_Anthracyclines_Trastuzumab_and_t_EN.pdf"
+   ],
+   "18": [
+    "Lessons/L18_Devices_and_Interventions_Prosthetic_Valves_Sten_EN.pdf",
+    "Lessons/L18_Devices_and_Interventions_Prosthetic_Valves_Stents_Pacemaker_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "pall ch2 p3",
+  "rows": 11,
+  "extra_rows": 1,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "1": [
+    1,
+    11
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "1": [
+    "Lessons/L01_Constipation_Diarrhoea_and_Bowel_Obstruction_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "pall ch3 p1",
+  "rows": 11,
+  "extra_rows": 1,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "1": [
+    1,
+    11
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "1": [
+    "Lessons/L01_Recognising_the_Dying_Phase_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "pall ch3 p2",
+  "rows": 11,
+  "extra_rows": 1,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "1": [
+    1,
+    11
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "1": [
+    "Lessons/L01_Place_of_Care_and_Hospice_Services_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "pall ch3 p3",
+  "rows": 11,
+  "extra_rows": 1,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "1": [
+    1,
+    11
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "1": [
+    "Lessons/L01_Bereavement_and_Complicated_Grief_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "pall ch4 p1",
+  "rows": 11,
+  "extra_rows": 1,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "1": [
+    1,
+    11
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "1": [
+    "Lessons/L01_Breaking_Bad_News_the_SPIKES_Approach_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "pall ch4 p2",
+  "rows": 11,
+  "extra_rows": 1,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "1": [
+    1,
+    11
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "1": [
+    "Lessons/L01_Difficult_Conversations_Anger_Collusion_and_Hint_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "pall ch4 p3",
+  "rows": 11,
+  "extra_rows": 1,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "1": [
+    1,
+    11
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "1": [
+    "Lessons/L01_Shared_Decision_Making_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "pall ch5 p1",
+  "rows": 11,
+  "extra_rows": 1,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "1": [
+    1,
+    11
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "1": [
+    "Lessons/L01_Principles_of_Paediatric_Palliative_Care_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "pall ch5 p2",
+  "rows": 11,
+  "extra_rows": 1,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "1": [
+    1,
+    11
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "1": [
+    "Lessons/L01_Palliative_Care_in_Older_Adults_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "pall ch5 p3",
+  "rows": 11,
+  "extra_rows": 1,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "1": [
+    1,
+    11
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "1": [
+    "Lessons/L01_Pain_Management_in_Palliative_Care_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "pall ch6 p1",
+  "rows": 11,
+  "extra_rows": 1,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "1": [
+    1,
+    11
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "1": [
+    "Lessons/L01_Spirituality_and_Meaning_in_Cancer_Care_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "pall ch6 p2",
+  "rows": 11,
+  "extra_rows": 1,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "1": [
+    1,
+    11
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "1": [
+    "Lessons/L01_How_Children_Show_Grief_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "pall ch6 p3",
+  "rows": 11,
+  "extra_rows": 1,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "1": [
+    1,
+    11
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "1": [
+    "Lessons/L01_Deciding_About_Further_Treatment_EN.pdf",
+    "Lessons/L1_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "pgchest ch2 p3",
+  "rows": 5,
+  "extra_rows": 1,
+  "kind": "index has two rows per lesson",
+  "numbers": {
+   "2": [
+    2,
+    5
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "2": [
+    "Lessons/L02_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "pgchest ch3 p1",
+  "rows": 5,
+  "extra_rows": 1,
+  "kind": "index has two rows per lesson",
+  "numbers": {
+   "1": [
+    1,
+    2
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "1": [
+    "Lessons/L1_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "phys ch1 p1",
+  "rows": 23,
+  "extra_rows": 5,
+  "kind": "index has two rows per lesson",
+  "numbers": {
+   "1": [
+    1,
+    19
+   ],
+   "2": [
+    2,
+    20
+   ],
+   "6": [
+    6,
+    21
+   ],
+   "13": [
+    13,
+    22
+   ],
+   "17": [
+    17,
+    23
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "1": [
+    "Lessons/L01_Overview_and_functional_anatomy_of_cardiac_muscl_EN.pdf"
+   ],
+   "2": [
+    "Lessons/L02_Resting_membrane_potential_and_the_ventricular_a_EN.pdf"
+   ],
+   "6": [
+    "Lessons/L06_The_electrocardiogram_ECG_EN.pdf"
+   ],
+   "13": [
+    "Lessons/L13_Valvular_Disease_Physiology_Pressure_and_Volume_EN.pdf"
+   ],
+   "17": [
+    "Lessons/L17_Assessing_Cardiac_Function_From_Ejection_Fractio_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "phys ch1 p2",
+  "rows": 20,
+  "extra_rows": 2,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "9": [
+    4,
+    6
+   ],
+   "10": [
+    10,
+    12
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "9": [
+    "Lessons/L9_EN.pdf",
+    "Lessons/L09_Local_Control_of_Blood_Flow_and_Autoregulation_EN.pdf"
+   ],
+   "10": [
+    "Lessons/L10_EN.pdf",
+    "Lessons/L10_The_Endothelium_as_an_Organ_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "phys ch2 p2",
+  "rows": 19,
+  "extra_rows": 1,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "10": [
+    10,
+    19
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "10": [
+    "Lessons/L10_Oxygen_Delivery_Consumption_and_the_Critical_Thr_EN.pdf",
+    "Lessons/L10_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "phys ch2 p3",
+  "rows": 28,
+  "extra_rows": 10,
+  "kind": "index has two rows per lesson",
+  "numbers": {
+   "1": [
+    1,
+    19
+   ],
+   "2": [
+    2,
+    20
+   ],
+   "3": [
+    3,
+    21
+   ],
+   "5": [
+    5,
+    22
+   ],
+   "7": [
+    7,
+    23
+   ],
+   "10": [
+    10,
+    24
+   ],
+   "12": [
+    12,
+    25
+   ],
+   "14": [
+    14,
+    26
+   ],
+   "17": [
+    17,
+    27
+   ],
+   "18": [
+    18,
+    28
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "1": [
+    "Lessons/L01_The_pulmonary_circulation_pressures_and_resistan_EN.pdf"
+   ],
+   "2": [
+    "Lessons/L02_Distribution_of_blood_flow_and_ventilation_West_EN.pdf"
+   ],
+   "3": [
+    "Lessons/L03_Hypoxic_pulmonary_vasoconstriction_and_pulmonary_EN.pdf"
+   ],
+   "5": [
+    "Lessons/L05_Pulmonary_function_testing_flow_volume_loops_and_EN.pdf"
+   ],
+   "7": [
+    "Lessons/L07_Asthma_physiology_of_reversible_airway_obstructi_EN.pdf"
+   ],
+   "10": [
+    "Lessons/L10_Respiratory_failure_and_the_acute_respiratory_di_EN.pdf"
+   ],
+   "12": [
+    "Lessons/L12_Sleep_and_breathing_obstructive_sleep_apnoea_and_EN.pdf"
+   ],
+   "14": [
+    "Lessons/L14_The_lung_through_life_ageing_pregnancy_smoking_a_EN.pdf"
+   ],
+   "17": [
+    "Lessons/L17_Arterial_blood_gas_interpretation_worked_example_EN.pdf"
+   ],
+   "18": [
+    "Lessons/L18_Clinical_correlations_and_exam_pearls_respirator_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "phys ch3 p1",
+  "rows": 19,
+  "extra_rows": 1,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "10": [
+    10,
+    19
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "10": [
+    "Lessons/L10_Renal_Endocrine_Functions_EN.pdf",
+    "Lessons/L10_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "phys ch3 p2",
+  "rows": 21,
+  "extra_rows": 3,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "8": [
+    8,
+    20
+   ],
+   "9": [
+    9,
+    21
+   ],
+   "10": [
+    10,
+    19
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "8": [
+    "Lessons/L08_Tubular_Transport_Mechanisms_by_Segment_EN.pdf",
+    "Lessons/L8_EN.pdf"
+   ],
+   "9": [
+    "Lessons/L09_Urea_Recycling_and_the_Medullary_Osmotic_Gradien_EN.pdf",
+    "Lessons/L9_EN.pdf"
+   ],
+   "10": [
+    "Lessons/L10_Free_Water_Clearance_and_Urine_Osmolality_EN.pdf",
+    "Lessons/L10_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "phys ch5 p1",
+  "rows": 20,
+  "extra_rows": 2,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "9": [
+    9,
+    20
+   ],
+   "10": [
+    10,
+    19
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "9": [
+    "Lessons/L09_Haemoglobin_Variants_and_Sickle_Cell_Physiology_EN.pdf",
+    "Lessons/L9_EN.pdf"
+   ],
+   "10": [
+    "Lessons/L10_Thalassaemia_Physiology_EN.pdf",
+    "Lessons/L10_EN.pdf"
+   ]
+  }
+ },
+ {
+  "part": "phys ch5 p2",
+  "rows": 20,
+  "extra_rows": 2,
+  "kind": "pack has two files per lesson",
+  "numbers": {
+   "9": [
+    9,
+    20
+   ],
+   "10": [
+    10,
+    19
+   ]
+  },
+  "pack_files_for_those_numbers": {
+   "9": [
+    "Lessons/L09_Neutrophil_Function_and_Phagocyte_Disorders_EN.pdf",
+    "Lessons/L9_EN.pdf"
+   ],
+   "10": [
+    "Lessons/L10_The_Complement_System_EN.pdf",
+    "Lessons/L10_EN.pdf"
+   ]
+  }
+ }
+]
