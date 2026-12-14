@@ -115,6 +115,7 @@ All eight chapters are now in: ch6 and ch7 came in a second hand-over and were s
 | pgfamilymedicine-ch4-p1-L3-8b5ad8c0.zip (part3/fami-ch4-p1-L3.pdf) | 34 | 3f942978...823d | 6.118, 24 pass / 4 declared skips. Source NICE PH38, facts-only on the UK-only basis; the diagnosis-day content was left uncoded rather than asserted from an NG28 chapter the lane could not read | 6.117, 24 pass / 4 declared skips. One source, NICE NG238, facts-only with the UK-only licence recorded; the corpus is truncated at 50,000 characters and sources.json says so | 6.116, 24 pass / 4 declared skips / 0 fail. Arrived as a full package with its gate outputs. NICE NG136 checked for verbatim reproduction: no 8-word phrase in common, longest shared run is the guideline's own title (6 words) |
 | pgfamilymedicine-ch4-p1-L4-6c032ca9.zip (fami-ch4-p1-L4.pdf) | 34 | 2406b147...8ee0 | 6.121, 24 pass / 4 declared skips. The parasplit failure was a container boundary; rebuilt without touching a word of the answer |
 | pgfamilymedicine-ch4-p1-L5-a14a0676.zip (fami-ch4-p1-L5.pdf) | 34 | b978276c...83eb | 6.121, same gate shape. Sources NG238, NG136, PH38 and the NCSCT VBA model, facts-only |
+| pgfamilymedicine-ch4-p1-L6-e50da27e.zip (fami-ch4-p1-L6.pdf) | 34 | 5ef5ba64...6c26 | 6.121, 24 pass / 4 declared skips. Closes 4/1 at six of six |
 
 ## chest ch5 p3
 
