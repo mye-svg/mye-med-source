@@ -38,6 +38,7 @@ must never go out again.
 | pgclin-ch4-p1-L3-f16a0909.pdf | 23 | c46464f0...2d22 | 6.119, 27 pass / 1 expected skip. Page move 22 to 23 declared: a new section 2.3 fills a half-blank plate page |
 | pgclin-ch4-p1-L4-105b2728.pdf | 24 | e489c466...f0e3 | 6.119, 27 pass / 1 expected skip. First build, no page move |
 | pgclin-ch4-p1-L5-dec535c7.pdf | 23 | 53102ec5...8488 | 6.121, 27 pass / 1 expected skip. Page move 21 to 23 declared with its reason |
+| pgclin-ch4-p1-L6-eecec20a.pdf | 25 | 1768707c...f560 | 6.121, 27 pass / 1 expected skip. Closes pgclinicalpathology 4/1 at six of six |
 
 ## msk ch1 p3 - complete at eighteen lessons, no StatPearls and no Wikimedia page in it
 
