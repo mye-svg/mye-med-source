@@ -15,7 +15,9 @@ edited as rows, and notes/books.json rows carry the new file, page count and siz
 import argparse, hashlib, json, os, re, shutil, sys, tempfile, zipfile
 
 SUBJ = {'path': 'pat', 'clin': 'pgclinicalpathology', 'pgclin': 'pgclinicalpathology',
-        'chest': 'pgchest', 'fami': 'pgfamilymedicine'}
+        'chest': 'pgchest', 'fami': 'pgfamilymedicine',
+        # the paediatrics lane names its files paed-*, the site's subject key is peds
+        'paed': 'peds', 'paeds': 'peds'}
 NAME = re.compile(r'([a-z]+)-ch(\d+)-p(\d+)-L(\d+)|([a-z]+)-ch(\d+)-p(\d+)-(\d+)|([a-z]+)-ch(\d+)-L(\d+)', re.I)
 BOOK = re.compile(r'^MYE-(pat|pharm)-ch(\d+)', re.I)
 HELD = re.compile(r'\|\s*HELD\b')
@@ -165,7 +167,8 @@ def main():
     for line in open(a.doc, encoding='utf-8'):
         if not line.strip().startswith('|') or 'WITHDRAWN' in line or HELD.search(line):
             continue
-        m = re.search(r'([A-Za-z0-9._\-]+\.(?:pdf|zip))', line)
+        first = line.strip().strip('|').split('|')[0]
+        m = re.search(r'([A-Za-z0-9._\-]+\.(?:pdf|zip))', first)
         if not m:
             continue
         f = m.group(1)

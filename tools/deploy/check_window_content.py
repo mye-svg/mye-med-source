@@ -42,11 +42,14 @@ def main():
         if not line.startswith('|'):
             continue
         cells = [c.strip() for c in line.strip('|').split('|')]
+        # The file name must be the FIRST cell. A documentation table in the same document can name a
+        # file in its second cell ("| n=7 | Renal handling ... | Lessons/L07_..._EN.pdf, resolves |"),
+        # and reading any cell turned those notes into two phantom rows in the plan.
         fname = None
-        for c in cells:
-            m = FILE_CELL.search(c)
+        if cells:
+            m = FILE_CELL.search(cells[0])
             if m:
-                fname = m.group(1); break
+                fname = m.group(1)
         if not fname:
             continue
         page = next((int(c) for c in cells if c.isdigit()), None)
@@ -55,6 +58,10 @@ def main():
             continue
         mark = 'WITHDRAWN' if 'WITHDRAWN' in line.upper() else ('HELD' if re.search(r'\|\s*HELD\b', line) else '')
         rows.append({'file': fname, 'pages': page, 'hash': hashes[-1].lower(), 'mark': mark})
+    if len(rows) < 10:
+        print('REFUSING: the list parsed to %d row(s), which is not a window list.' % len(rows))
+        print('  A checker that examines nothing and reports zero red is a checker that passes.')
+        return 2
     seen = set(); ok = []; bad = []
     for r in rows:
         if r['file'] in seen:

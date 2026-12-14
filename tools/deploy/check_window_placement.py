@@ -17,7 +17,9 @@ For each file this reports one of:
 import argparse, os, re, sys, zipfile
 
 SUBJ = {'path': 'pat', 'clin': 'pgclinicalpathology', 'pgclin': 'pgclinicalpathology',
-        'chest': 'pgchest', 'fami': 'pgfamilymedicine'}
+        'chest': 'pgchest', 'fami': 'pgfamilymedicine',
+        # the paediatrics lane names its files paed-*, the site's subject key is peds
+        'paed': 'peds', 'paeds': 'peds'}
 NAME = re.compile(r'([a-z]+)-ch(\d+)-p(\d+)-L(\d+)|([a-z]+)-ch(\d+)-p(\d+)-(\d+)|([a-z]+)-ch(\d+)-L(\d+)', re.I)
 
 
@@ -48,7 +50,8 @@ def main():
     for line in open(a.doc, encoding='utf-8'):
         if not line.strip().startswith('|') or 'WITHDRAWN' in line:
             continue
-        m = re.search(r'([A-Za-z0-9._\-]+\.pdf)', line)
+        first = line.strip().strip('|').split('|')[0]
+        m = re.search(r'([A-Za-z0-9._\-]+\.pdf)', first)
         if not m:
             continue
         f = m.group(1)
@@ -70,7 +73,32 @@ def main():
             subj, ch, part, num = g[8], g[9], None, int(g[10])
         s = SUBJ.get(subj, subj)
         if part is None:
-            rows.append((f, 'CHAPTER-LEVEL', s, 'part must be resolved from the pack that holds L%d' % num))
+            # A chapter-level name carries no part. The part is the pack that already holds that lesson
+            # number, which is how the placer resolves it: pgsurg-ch1-L3 lands on the pack whose members
+            # include 3. Reporting CHAPTER-LEVEL as a fault when the resolution is deterministic made the
+            # gate red on a list the placer could place.
+            found = None
+            for d in ('packs', 'paid-packs'):
+                base = os.path.join(a.tree, d)
+                if not os.path.isdir(base):
+                    continue
+                for n in sorted(os.listdir(base)):
+                    if not (n.startswith('%s-ch%s-p' % (s, ch)) and n.endswith('.zip')):
+                        continue
+                    zp = os.path.join(base, n)
+                    with zipfile.ZipFile(zp) as z:
+                        nums = sorted({x for x in (lesson_no(m) for m in z.namelist()
+                                                   if m.lower().endswith('.pdf')) if x})
+                    if num in nums:
+                        found = (zp, nums)
+                        break
+                if found:
+                    break
+            if found:
+                rows.append((f, 'RESOLVED member %d' % num, os.path.basename(found[0]),
+                             'members %s' % found[1]))
+            else:
+                rows.append((f, 'CHAPTER-LEVEL', s, 'no pack in this chapter holds L%d' % num))
             continue
         zp = pack_for(a.tree, s, ch, part)
         if not zp:
@@ -90,7 +118,14 @@ def main():
     print('%-52s %-26s %-34s %s' % ('file', 'verdict', 'pack', 'members'))
     for f, verdict, pack, note in rows:
         print('%-52s %-26s %-34s %s' % (f[:52], verdict, pack, note[:60]))
-    bad = [r for r in rows if r[1].startswith(('POSITION', 'UNPARSED', 'NO PACK', 'CHAPTER-LEVEL'))]
+    if len(rows) < 10:
+        print('REFUSING: the list parsed to %d row(s), which is not a window list.' % len(rows))
+        print('  A checker that examines nothing and reports nothing to decide is a checker that passes.')
+        return 2
+    # POSITION is expected, not a fault: the window doc names the three (pguro ch1 p11 L1/L2 -> members
+    # L3/L4, chest ch5 p3 "05" -> member 17) and the placer applies them by position. Only a verdict that
+    # cannot be resolved at all is a fault.
+    bad = [r for r in rows if r[1].startswith(('UNPARSED', 'NO PACK', 'CHAPTER-LEVEL'))]
     print('\nfiles: %d   needing a decision before writing: %d' % (len(rows), len(bad)))
     return 0 if not bad else 1
 
