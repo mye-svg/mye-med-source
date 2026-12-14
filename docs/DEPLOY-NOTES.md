@@ -433,3 +433,37 @@ chapter.
 question from 0.344 to 0.345 and 0.462 to 0.462 - a shuffle changes which answer
 a question has, never how often the bank answers B. That is a content fix, not a
 deploy fix.
+
+## 10. A row must be true about the file behind it, and the gate that says so now exists
+
+`publish.sh` has called `tools/index/check_lessons.py` since the pipeline was written.
+That file did not exist, so the catalogue guard could never pass and every deploy went
+through `pages_deploy.sh --manual` with the gates skipped. The guard is written now:
+for every row in `lessons.json` it checks the file exists, its byte count and page count
+match the row, the row's title equals the title the file prints on page 1, and the
+file's sha256 equals the accepted build recorded in `data/accepted-builds.json`.
+
+The first run found what the missing guard had been letting through:
+
+* 61 of 177 rows carried the wrong byte or page count for their file - phys-ch3-p3-L14
+  claimed 333,756 bytes and 39 pages for a file of 2,624,191 bytes and 29 pages.
+* 16 rows disagreed with the page-1 title, six of them in phys ch3 p3 where the row
+  described a different lesson than the PDF ("Disorders of water and sodium
+  concentration" for a file printing "Renal handling of water and the concentration of
+  the urine"), two with an empty title, and several chopped mid-word at 48 characters.
+* 5 rows name a file that is not in the tree at all: msk ch1 p2 L9 to L13. They answer
+  401 without a session and 404 with one. The repair is the files or the rows, and both
+  are the owner's call.
+* 16 files print a clipped page-1 header, so the full title never appears on the page.
+  The row keeps the full title and the gate reports the files every run: shortening a
+  row to match a broken header would make the catalogue agree with a fault.
+
+**The rule for the sync script.** `sync_lesson_rows.py` used to fill a title only when a
+row had none, which is how six rows kept a title their file never printed. It now takes
+the title from the file every time, reports a clipped header instead of copying it, and
+reports a file with no row instead of inventing one - a row is a promise, and a promise
+is not made on a guess.
+
+**A 401 is not a missing file.** /dl/ answers 401 before it looks for the asset, so five
+rows pointing at absent files look healthy to an anonymous probe. Only a check against
+the tree can tell a gated file from a missing one.
