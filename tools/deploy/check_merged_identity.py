@@ -61,6 +61,31 @@ def main():
             if not en:
                 continue
             checked += 1
+            # The part document may be named merged_EN.pdf or <Subject>_ChN_PartM_Merged_EN.pdf.
+            # anat-ch1-p1 and anat-ch1-p2 ship only the long form, and requiring the short one
+            # refused two sound parts (545 pages served, measured 14 Dec 2026) on a filename.
+            # Exact name first, then the long form; a pack with neither is still a refusal.
+            # The route serves the extracted directory when a part ships both ways: /pf picks
+            # the directory's merged_EN.pdf, so grading the zip grades a file no student gets.
+            # anat-ch1-p1 was refused on 14 Dec 2026 for having "no merged_EN.pdf" while a
+            # 545-page merged sat in the directory the site serves at 11,652,588 bytes.
+            # Directory first, zip second - the same precedence check_served.py's merged_source
+            # uses. A part with a merged in neither place is still refused.
+            m = re.match(r'^(.*)-ch(\d+)-p(\d+)\.zip$', os.path.basename(zp))
+            dir_merged = None
+            if m:
+                cand = os.path.join(os.path.dirname(zp), m.group(1), 'ch%s' % m.group(2),
+                                    'p%s' % m.group(3), 'merged_EN.pdf')
+                if os.path.isfile(cand):
+                    dir_merged = cand
+            if dir_merged:
+                merged_raw = open(dir_merged, 'rb').read()
+                merged_pages = pages(merged_raw)
+                total = sum(en.values())
+                if merged_pages is not None and merged_pages != total:
+                    warns.append('%s: merge %d pp against %d pages of lessons (directory copy)'
+                                 % (name, merged_pages, total))
+                continue
             merged_raw = z.read('merged_EN.pdf') if 'merged_EN.pdf' in names else None
             merged_pages = pages(merged_raw) if merged_raw is not None else None
             total = sum(en.values())

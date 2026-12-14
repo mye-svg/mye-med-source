@@ -188,6 +188,12 @@ def main():
     ap.add_argument('--csv', default='', help='write one row per part: subject,chapter,part,packed,served,direction,status')
     ap.add_argument('--live', default='https://mye-med.pages.dev')
     ap.add_argument('--limit', type=int, default=0)
+    ap.add_argument('--findings-json', default='',
+                    help='write every finding as JSON: part, class, values, so two runs can be '
+                         'diffed. A finding is a fact about the catalogue; the baseline file is '
+                         'the debt list, and only NEW or WORSE findings should stop a deploy.')
+    ap.add_argument('--baseline', default='',
+                    help='refuse only on findings absent from, or worse than, this baseline file')
     a = ap.parse_args()
     root = a.root
     if a.all:
@@ -253,6 +259,50 @@ def main():
         for f in fails:
             if 'SERVED SIZE' in f and shown >= 6: continue
             print('  FAIL ' + f); shown += 1
+
+        # A finding is a fact about the catalogue, not about this change. The baseline is the
+        # debt list; a deploy is refused only for a finding that is NEW or that got WORSE,
+        # because a gate that blocks on debt the change did not cause gets bypassed and then
+        # protects nothing. Values are compared, not just counts.
+        def fkey(f):
+            m = re.match(r'^(\S+ ch\d+ p\d+): (.*)$', f)
+            part = m.group(1) if m else '?'
+            body = m.group(2) if m else f
+            nums = [int(x) for x in re.findall(r'\d+', body)]
+            if 'SERVED SIZE' in body: return (part, 'size', tuple(nums[:2]))
+            if 'pack lists' in body: return (part, 'count', tuple(nums[:2]))
+            if 'match no lesson' in body: return (part, 'title', (nums[0] if nums else 0,))
+            if 'no pack in the tree' in body: return (part, 'nopack', ())
+            return (part, 'other', (body[:40],))
+        keys = [fkey(f) for f in fails]
+        if a.findings_json:
+            with open(a.findings_json, 'w', encoding='utf-8') as fh:
+                json.dump([{'part': k[0], 'class': k[1], 'value': list(k[2])} for k in keys], fh, indent=0)
+            print('FINDINGS: %d written to %s' % (len(keys), a.findings_json))
+        if a.baseline:
+            if not os.path.isfile(a.baseline):
+                print('BASELINE: %s does not exist - refusing, because an empty baseline would make every finding new' % a.baseline)
+                return 1
+            base = json.load(open(a.baseline, encoding='utf-8'))
+            bmap = {(b['part'], b['class']): tuple(b['value']) for b in base}
+            newf = []
+            for part, cls, val in keys:
+                old = bmap.get((part, cls))
+                if old is None:
+                    newf.append((part, cls, val, 'new'))
+                elif cls == 'size' and len(val) >= 2 and len(old) >= 2 and val[0] > old[0]:
+                    newf.append((part, cls, val, 'worse: served grew %s -> %s' % (old[0], val[0])))
+                elif cls == 'count' and len(val) >= 2 and len(old) >= 2 and abs(val[0] - val[1]) > abs(old[0] - old[1]):
+                    newf.append((part, cls, val, 'worse: count gap %s -> %s' % (abs(old[0] - old[1]), abs(val[0] - val[1]))))
+                elif cls == 'title' and val and old and val[0] > old[0]:
+                    newf.append((part, cls, val, 'worse: unmatched rows %s -> %s' % (old[0], val[0])))
+            print('BASELINE: %d finding(s) recorded %s | now %d | NEW OR WORSE %d'
+                  % (len(base), os.path.basename(a.baseline), len(keys), len(newf)))
+            print('DEBT: %d pre-existing finding(s) carried from the baseline, unchanged or improved'
+                  % (len(keys) - len(newf)))
+            for part, cls, val, why in newf:
+                print('  NEW-FINDING %s [%s] %s (%s)' % (part, cls, val, why))
+            return 1 if newf else 0
         return 1 if fails else 0
     subj = os.path.basename(a.index)[:-5]
     d = json.load(open(os.path.join(root, a.index), encoding='utf-8'))

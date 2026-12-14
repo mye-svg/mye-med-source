@@ -108,11 +108,18 @@ if [ "$D" != pass ]; then
 fi
 cp "${VERDICT%.json}.attempt$ATTEMPT.log" "${VERDICT%.json}.log"
 if [ "$D" = pass ]; then PASS=true; else PASS=false; fi
-python3 - "$URL" "$FPR" "$PASS" "$VERDICT" "$ATTEMPT" "$RETRY" <<'PY'
+# A check that could not reach its host tested nothing. It is neither a pass nor a failure,
+# so the verdict file carries the reason and publish.sh prints it as UNVERIFIED rather than
+# letting the run be summarised later as a clean pass.
+UNVERIFIED="$(grep '^  UNVERIFIED ' "${VERDICT%.json}.attempt$ATTEMPT.log" | sed 's/^  UNVERIFIED  //' | paste -sd ';' - || true)"
+python3 - "$URL" "$FPR" "$PASS" "$VERDICT" "$ATTEMPT" "$RETRY" "$UNVERIFIED" <<'PY'
 import json,sys,time
 url,fpr,p,v,att,retry=sys.argv[1],sys.argv[2],sys.argv[3]=="true",sys.argv[4],int(sys.argv[5]),sys.argv[6]=="true"
-json.dump({"url":url,"fingerprint":fpr,"pass":p,"attempts":att,"retried":retry,
-           "at":time.strftime("%Y-%m-%dT%H:%M:%S")},open(v,'w'))
+unv=sys.argv[7] if len(sys.argv)>7 else ""
+d={"url":url,"fingerprint":fpr,"pass":p,"attempts":att,"retried":retry,
+   "at":time.strftime("%Y-%m-%dT%H:%M:%S")}
+if unv: d["unverified"]=unv
+json.dump(d,open(v,'w'))
 PY
 echo "GATE VERDICT pass=$PASS url=$URL fingerprint=$FPR attempts=$ATTEMPT retried=$RETRY"
 [ "$PASS" = "true" ] || exit 20

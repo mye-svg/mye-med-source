@@ -16,7 +16,8 @@ For each file this reports one of:
 """
 import argparse, os, re, sys, zipfile
 
-SUBJ = {'path': 'pat', 'clin': 'pgclinicalpathology', 'chest': 'pgchest', 'fami': 'pgfamilymedicine'}
+SUBJ = {'path': 'pat', 'clin': 'pgclinicalpathology', 'pgclin': 'pgclinicalpathology',
+        'chest': 'pgchest', 'fami': 'pgfamilymedicine'}
 NAME = re.compile(r'([a-z]+)-ch(\d+)-p(\d+)-L(\d+)|([a-z]+)-ch(\d+)-p(\d+)-(\d+)|([a-z]+)-ch(\d+)-L(\d+)', re.I)
 
 

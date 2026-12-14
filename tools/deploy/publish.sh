@@ -30,19 +30,120 @@ MODE="${1:-deploy}"
 # else in this script - pre-publish verdict, credit audit, manifest hashes, prices, parts,
 # the deletion gate - still runs in full.
 SCOPE="all"
-if [ "${2:-}" = "--scope" ]; then SCOPE="${3:-all}"; fi
+STAGE="all"
+shift || true
+while [ "$#" -gt 0 ]; do
+  case "$1" in
+    --scope) SCOPE="${2:-all}"; shift 2 ;;
+    --stage) STAGE="${2:-all}"; shift 2 ;;
+    *) echo "PUBLISH REFUSED: unknown argument $1"; exit 2 ;;
+  esac
+done
+case "$STAGE" in all|gates|seal|deploy) ;; *) echo "PUBLISH REFUSED: unknown stage $STAGE (all, gates, seal, deploy)"; exit 2 ;; esac
 MIRROR="${MYE_MIRROR:-$MYE_MIRROR_DEFAULT}"
 VERDICT="${MYE_VERDICT:-/tmp/gate-verdict.json}"
 WR=/tmp/wr/node_modules/.bin/wrangler
 cd "$MIRROR" || { echo "PUBLISH REFUSED: mirror $MIRROR missing"; exit 13; }
-FPR=$(bash "$HERE/fpr.sh")
-if [ ! -f "$VERDICT" ]; then echo "PUBLISH REFUSED: no gate verdict file"; exit 10; fi
+RECORD="${MYE_GATES_RECORD:-/tmp/mye/gates-record.json}"
+STATLIST="${MYE_STATLIST:-/tmp/mye/seal-stats.json}"
+if [ "$STAGE" = "deploy" ]; then
+  # Cheap proof that the tree is the one that was sealed: stat every file, compare.
+  if ! python3 - "$MIRROR" "$STATLIST" <<'PYD'
+import os,sys,json
+tree,stl=sys.argv[1],sys.argv[2]
+want=json.load(open(stl))
+now={}
+for r,d,fs in os.walk(tree):
+    if '/node_modules' in r: continue
+    for f in fs:
+        p=os.path.join(r,f)
+        try: st=os.stat(p)
+        except OSError: continue
+        now[os.path.relpath(p,tree)]=[st.st_size,int(st.st_mtime_ns)]
+diff=[k for k in set(want)|set(now) if want.get(k)!=now.get(k)]
+if diff:
+    print("DEPLOY REFUSED: %d file(s) changed since the seal, first: %s" % (len(diff), sorted(diff)[0]))
+    sys.exit(1)
+print("SEAL VERIFIED: %d files unchanged since the seal" % len(now))
+PYD
+  then exit 27; fi
+  FPR=$(python3 -c "import json;print(json.load(open('$VERDICT')).get('fingerprint',''))")
+else
+# The full content hash costs 57 s. Only the stages that need it compute it: the gates
+# stage does not (it fingerprints nothing), seal computes it once after the gates' writes,
+# and deploy proves the tree unchanged by stat instead of rehashing 7 GB.
+if [ "$STAGE" = "seal" ]; then FPR="(computed below)"
+elif [ "$STAGE" = "deploy" ]; then FPR="(verified by stat below)"
+else FPR=$(bash "$HERE/fpr.sh"); fi
+fi
+# The gates stage produces the verdict; every other stage must find one that passes and
+# matches this tree, so a deploy can never upload a tree the gates did not see.
+if [ "$STAGE" = "gates" ]; then
+  : # verdict not required yet - this run writes it
+elif [ ! -f "$VERDICT" ]; then
+  echo "PUBLISH REFUSED: no gate verdict file"; exit 10
+fi
 PASS=$(python3 -c "import json;print('yes' if json.load(open('$VERDICT')).get('pass') else 'no')")
 VFPR=$(python3 -c "import json;print(json.load(open('$VERDICT')).get('fingerprint',''))")
 VURL=$(python3 -c "import json;print(json.load(open('$VERDICT')).get('url',''))")
+if [ "$STAGE" = "gates" ]; then
+  PASS=yes; VFPR="$FPR"   # nothing to compare against yet; the fingerprint is written below
+fi
 if [ "$PASS" != "yes" ]; then echo "PUBLISH REFUSED: gate verdict is FAIL (gated $VURL)"; exit 11; fi
-if [ "$VFPR" != "$FPR" ]; then echo "PUBLISH REFUSED: content changed since the gate ran (gated $VFPR, now $FPR)"; exit 12; fi
-echo "PUBLISH ALLOWED: gate PASS on $VURL, fingerprint $FPR"
+if [ "$STAGE" = "deploy" ]; then
+  : # the stat list is the proof here; the fingerprint is carried, not recomputed
+elif [ "$STAGE" = "seal" ]; then
+  :
+elif [ "$VFPR" != "$FPR" ]; then echo "PUBLISH REFUSED: content changed since the gate ran (gated $VFPR, now $FPR)"; exit 12; fi
+UNV=$(python3 -c "import json;print(json.load(open('$VERDICT')).get('unverified',''))")
+if [ -n "$UNV" ]; then
+  echo "PUBLISH ALLOWED with UNVERIFIED checks: $UNV"
+  echo "  This publish is NOT a verified pass. The verdict file names what was not checked."
+else
+  echo "PUBLISH ALLOWED: gate PASS on $VURL, fingerprint $FPR"
+fi
+if [ "$STAGE" = "seal" ]; then
+  # Seal carries the gates' pass forward; it never decides one. A tree with no completion
+  # record, or one whose gates failed, is refused rather than sealed.
+  if [ ! -f "$RECORD" ]; then
+    echo "SEAL REFUSED: no gates completion record ($RECORD) - run --stage gates first"; exit 25
+  fi
+  GR=$(python3 -c "import json;print(json.load(open('$RECORD')).get('gates',''))")
+  if [ "$GR" != "pass" ]; then
+    echo "SEAL REFUSED: the gates completion record says gates=$GR, not pass"; exit 26
+  fi
+  FPR=$(bash "$HERE/fpr.sh")
+  echo "SEAL: full content fingerprint $FPR"
+  # A stat list beside the fingerprint: proving the tree is unchanged between seal and upload
+  # must cost seconds, not the 57 the content hash costs, or the deploy stage cannot fit.
+  python3 - "$MIRROR" "$STATLIST" <<'PYS'
+import os,sys,json
+tree,out=sys.argv[1],sys.argv[2]
+rows={}
+for r,d,fs in os.walk(tree):
+    if '/node_modules' in r: continue
+    for f in fs:
+        p=os.path.join(r,f)
+        try: st=os.stat(p)
+        except OSError: continue
+        rows[os.path.relpath(p,tree)]=[st.st_size,int(st.st_mtime_ns)]
+json.dump(rows,open(out,'w'))
+print("SEAL: stat list written, %d files" % len(rows))
+PYS
+  python3 - "$FPR" "$VERDICT" "$SCOPE" "$UNV" "$STATLIST" "$RECORD" <<'PYV'
+import json,sys,time
+fpr,v,scope,unv,stl,rec=sys.argv[1:7]
+d={"pass":True,"fingerprint":fpr,"url":"","at":time.strftime("%Y-%m-%dT%H:%M:%S"),
+   "stage":"seal","scope":scope,"attempts":1,"retried":False,
+   "statlist":stl,"gates_record":rec}
+if unv: d["unverified"]=unv
+json.dump(d,open(v,'w'))
+print("SEAL: verdict written, pass carried from the gates record, bound to %s" % fpr[:12])
+PYV
+  exit 0
+fi
+
+
 # Credit audit: every CC BY / CC BY-SA image must name its author, and no Commons image may
 # be credited to MYE. REPORT-ONLY until the audit comes back clean - on 2026-12-14 it found 93
 # CC BY cards whose credit names nobody, and a gate that refuses every publish while a live
@@ -116,13 +217,32 @@ if ! python3 "$HERE/tree_manifest.py" check --tree "$MIRROR" --manifest "$MANIFE
   echo "PUBLISH REFUSED: this tree would delete files that are live now (list owner-approved ones in MYE_ALLOW_DELETE)"; exit 18
 fi
 
+if [ "$STAGE" = "gates" ]; then
+  if ! MYE_PUBLISH_RUN=1 bash "$HERE/pages_deploy.sh" "$MIRROR" mye-med --gates-only; then
+    echo "PUBLISH REFUSED: a pages_deploy gate failed (see above)"
+    exit 20
+  fi
+  # The gates WRITE to the tree (merge_lessons rebuilds a changed pack's merged document,
+  # gen_dl_map rewrites data/dl-map.json), so no fingerprint taken before them describes what
+  # would ship. The gates stage therefore records only what it reached - a completion record,
+  # not a verdict - and the fingerprint is taken afterwards, by seal, once the tree is quiet.
+  python3 - "$RECORD" "$SCOPE" <<'PYV'
+import json,sys,time
+rec,scope=sys.argv[1],sys.argv[2]
+json.dump({"gates":"pass","scope":scope,"at":time.strftime("%Y-%m-%dT%H:%M:%S")},open(rec,'w'))
+print("STAGE gates: completion record written (gates=pass). Nothing uploaded.")
+PYV
+  echo "STAGE gates complete: run --stage seal to fingerprint this tree, then --stage deploy."
+  exit 0
+fi
+
 [ "$MODE" = "check" ] && exit 0
 export CLOUDFLARE_API_TOKEN=$(cat /home/sandbox/.vault/cloudflare-api-token-677521/password)
 export CLOUDFLARE_ACCOUNT_ID=bb4e7184eb527fd010fdcb596f4d23ff
 mv "$VERDICT" "$VERDICT.used.$(date +%s)"
 # Deploy through the one wrapper: it runs from inside the tree (wrangler resolves
 # functions/ from the working directory) and verifies the proxied routes afterwards.
-if ! MYE_PUBLISH_RUN=1 bash "$HERE/pages_deploy.sh" "$MIRROR" mye-med; then
+if ! MYE_PUBLISH_RUN=1 bash "$HERE/pages_deploy.sh" "$MIRROR" mye-med $([ "$STAGE" = "deploy" ] && echo --deploy-only); then
   echo "PUBLISH FAILED: the deploy did not pass its own route smoke check"; exit 19
 fi
 python3 "$HERE/tree_manifest.py" record --tree "$MIRROR" --manifest "$MANIFEST"

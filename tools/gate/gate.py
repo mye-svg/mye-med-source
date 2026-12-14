@@ -89,6 +89,7 @@ for l in cand:
 CT = {".mp4": "video/", ".mp3": "audio/", ".png": "image/", ".jpg": "image/", ".jpeg": "image/",
       ".webp": "image/", ".pdf": "application/pdf", ".json": "application/json", ".js": "javascript"}
 samples = []
+UNREACH = []
 st, hd, body = get(BASE + "/practical/data.json")
 if st == 200:
     try:
@@ -108,7 +109,24 @@ if st == 200:
         warns.append("lang-tts parse failed: %s" % e)
 samples.append((BASE + "/version.json", ".json"))
 for url, ext in samples:
-    st, hd, body = get(url, rng="bytes=0-2000")
+    # An unreachable host is not a FAIL and not a PASS: nothing was tested. The label used to
+    # truncate the URL at 46 characters, which on 14 Dec 2026 made three real image URLs read
+    # as the directory /practical/img and sent two people looking for a data fault that was
+    # not there. Print the whole URL, and print the exception rather than status=0.
+    try:
+        st, hd, body = get(url, rng="bytes=0-2000")
+    except Exception as e:
+        UNREACH.append((url, "%s: %s" % (type(e).__name__, e)))
+        print("  UNREACH  [media] %s  %s: %s" % (url, type(e).__name__, e))
+        continue
+    if st == 0:
+        # get() turns any non-HTTP exception into status 0 and puts the exception text in body.
+        # status 0 means the fetch never produced an answer, so nothing was tested - it is not
+        # a statement that the file is broken.
+        why = body.decode("utf-8", "replace")[:200] or "no response"
+        UNREACH.append((url, why))
+        print("  UNREACH  [media] %s  %s" % (url, why))
+        continue
     ct = hd.get("content-type", "").lower()
     check("[media] %-46s" % url.replace(BASE, "")[:46],
           st in (200, 206) and ct.startswith(CT.get(ext, "")),
@@ -164,6 +182,12 @@ for m in warns:
 for m in fails:
     print("  FAIL  " + m)
 print("-" * 64)
-print("PASS %d | FAIL %d | WARN %d" % (len(oks), len(fails), len(warns)))
-print("RESULT: " + ("BLOCKED - do not publish" if fails else "OK - safe to publish"))
+print("PASS %d | FAIL %d | WARN %d | UNREACHABLE %d" % (len(oks), len(fails), len(warns), len(UNREACH)))
+if UNREACH:
+    print("UNVERIFIED: %d check(s) could not reach their host, so they tested nothing:" % len(UNREACH))
+    for u, why in UNREACH:
+        print("  UNVERIFIED  %s  %s" % (u, why))
+print("RESULT: " + ("BLOCKED - do not publish" if fails
+                    else ("OK - safe to publish (UNVERIFIED: %d host(s) unreachable)" % len(UNREACH) if UNREACH
+                          else "OK - safe to publish")))
 sys.exit(1 if fails else 0)

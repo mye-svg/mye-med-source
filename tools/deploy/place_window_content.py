@@ -14,7 +14,8 @@ edited as rows, and notes/books.json rows carry the new file, page count and siz
 """
 import argparse, hashlib, json, os, re, shutil, sys, tempfile, zipfile
 
-SUBJ = {'path': 'pat', 'clin': 'pgclinicalpathology', 'chest': 'pgchest', 'fami': 'pgfamilymedicine'}
+SUBJ = {'path': 'pat', 'clin': 'pgclinicalpathology', 'pgclin': 'pgclinicalpathology',
+        'chest': 'pgchest', 'fami': 'pgfamilymedicine'}
 NAME = re.compile(r'([a-z]+)-ch(\d+)-p(\d+)-L(\d+)|([a-z]+)-ch(\d+)-p(\d+)-(\d+)|([a-z]+)-ch(\d+)-L(\d+)', re.I)
 BOOK = re.compile(r'^MYE-(pat|pharm)-ch(\d+)', re.I)
 
