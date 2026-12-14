@@ -51,6 +51,21 @@ def scan_json(path):
     walk(json.load(open(path, encoding='utf-8')))
     return hits
 
+def scan_json_any(path):
+    """Every string in the file, wherever it sits: other surfaces do not use by/credit."""
+    hits = []
+    def walk(o, p=''):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                walk(v, p + '/' + str(k))
+        elif isinstance(o, list):
+            for i, v in enumerate(o):
+                walk(v, p + '[%d]' % i)
+        elif isinstance(o, str) and artifact(o):
+            hits.append((p, o, artifact(o)))
+    walk(json.load(open(path, encoding='utf-8')))
+    return hits
+
 def scan_html(path, ids):
     """Rows on the credits page whose first cell starts with a card id we care about."""
     s = open(path, encoding='utf-8').read()
@@ -135,21 +150,28 @@ def main():
         return 1
     print('CREDITS OK: no doubled author or credit in %d card file(s).' % len(card_files(a.tree)))
     if a.all:
+        # The same artifact on the surfaces outside the card stores. Named explicitly rather
+        # than walked: a walk over this tree parses gigabytes and times out.
         print('\n--all, other surfaces (report only):')
+        others = [os.path.join(a.tree, 'data', 'horror-videos.json')] + \
+                 sorted(glob.glob(os.path.join(a.tree, 'dis', '*.json'))) + \
+                 [os.path.join(a.tree, 'vendor', 'bg', 'list.json')]
         n = 0
-        for f in all_files(a.tree):
-            try:
-                if f.endswith('.json'):
-                    hits = scan_json(f)
-                else:
-                    s = open(f, encoding='utf-8').read()
-                    hits = [(f, 'html', m, artifact(m)) for m in re.findall(r'[^<>]*Unknown author[^<>]*', s) if artifact(m)]
-            except Exception:
+        for f in others:
+            if not os.path.exists(f):
                 continue
-            if hits and 'practical/' not in f:
+            try:
+                hits = scan_json_any(f)
+            except Exception as e:
+                print('  %-40s unreadable: %s' % (os.path.relpath(f, a.tree), e)); continue
+            if hits:
                 print('  %-40s %d' % (os.path.relpath(f, a.tree), len(hits)))
                 n += len(hits)
-        print('  total outside the card stores: %d' % n)
+        ch = os.path.join(a.tree, 'practical', 'credits.html')
+        s2 = open(ch, encoding='utf-8').read()
+        gal = [m for m in re.findall(r'<td>([^<]*Unknown author[^<]*)</td>', s2) if artifact(m)]
+        print('  %-40s %d (gallery rows on the credits page)' % ('practical/credits.html', len(gal)))
+        print('  total outside the card stores: %d' % (n + len(gal)))
     return 0
 
 if __name__ == '__main__':
