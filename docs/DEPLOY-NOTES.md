@@ -507,3 +507,11 @@ ten are not dead: they point into the pack and answer 200 - L01 at 2,120,108 byt
 27 to 28 KB and two pages each. So a student can open eighteen lessons and nothing on
 the page says which of them is two pages long. No row was invented for a stub, and no
 index row was removed: which of the two honest repairs to make is the owner's call.
+
+**Page-count census, 14 Dec 2026.** The live store (180 rows) holds nothing under six
+pages: 0 under 6, 21 at 6 to 19, 159 at 20 or more. The packs behind the part views hold
+16,152 lesson files under six pages out of 17,151 (1 page 7,951; 2 pages 6,801; 3 pages
+1,181; 4 pages 101; 5 pages 118), spread over 1,717 of the 2,011 packs, median 501 words.
+So the stub problem is not in the catalogue; it is in what a part page shows. A student
+cannot tell a 36-page lesson from a two-page stub on that page, and nothing in the data
+or the UI marks the difference.
