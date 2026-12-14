@@ -1,0 +1,203 @@
+{
+ "recorded_on": "2026-12-14",
+ "why": "Two extraction engines over the same 19 files, to prove the instrument before rewriting 2,898 numbers. They disagree on 8, hugely on 2 single-page files, so nothing was rewritten and the definition of words_en is an open decision.",
+ "method": "pdftotext <file> - (the gate engine, whitespace tokens) against PyMuPDF page.get_text() (whitespace tokens), same file, same rows the sweep flagged.",
+ "totals": {
+  "rows": 19,
+  "agree": 11,
+  "disagree": 8
+ },
+ "open_decision": "which engine defines words_en, and whether Arabic tokens on an English page count. Recommended: PyMuPDF, Latin tokens only, and any row where the engines differ by more than 5 percent is unmeasurable rather than written.",
+ "rows": [
+  {
+   "index": "fam.json",
+   "row": "ch1 p1 L1",
+   "file": "Lessons/L01_What_Continuity_of_Care_Means_EN.pdf",
+   "index_says": 301,
+   "pdftotext": 583,
+   "pymupdf": 330,
+   "pymupdf_pages": 1,
+   "arabic_tokens_in_pdftotext": 0
+  },
+  {
+   "index": "pharm.json",
+   "row": "ch1 p1 L1",
+   "file": "Lessons/L01_Scope_of_pharmacology_drug_names_and_routes_of_a_EN.pdf",
+   "index_says": 377,
+   "pdftotext": 581,
+   "pymupdf": 580,
+   "pymupdf_pages": 3,
+   "arabic_tokens_in_pdftotext": 0
+  },
+  {
+   "index": "pharm.json",
+   "row": "ch8 p1 L1",
+   "file": "/dl/pharm-ch8-p1-L1.pdf",
+   "index_says": null,
+   "pdftotext": 1860,
+   "pymupdf": 1860,
+   "pymupdf_pages": 8,
+   "arabic_tokens_in_pdftotext": 0
+  },
+  {
+   "index": "radio.json",
+   "row": "ch1 p1 L1",
+   "file": "Lessons/L01_EN.pdf",
+   "index_says": 536,
+   "pdftotext": 595,
+   "pymupdf": 595,
+   "pymupdf_pages": 2,
+   "arabic_tokens_in_pdftotext": 0
+  },
+  {
+   "index": "radio.json",
+   "row": "ch1 p2 L1",
+   "file": "Lessons/L01_Contrast_Reactions_and_Premedication_EN.pdf",
+   "index_says": 512,
+   "pdftotext": 512,
+   "pymupdf": 512,
+   "pymupdf_pages": 2,
+   "arabic_tokens_in_pdftotext": 0
+  },
+  {
+   "index": "community.json",
+   "row": "ch1 p2 L1",
+   "file": "Lessons/L01_EN.pdf",
+   "index_says": 678,
+   "pdftotext": 735,
+   "pymupdf": 735,
+   "pymupdf_pages": 2,
+   "arabic_tokens_in_pdftotext": 0
+  },
+  {
+   "index": "community.json",
+   "row": "ch1 p1 L1",
+   "file": "Lessons/L01_EN.pdf",
+   "index_says": 523,
+   "pdftotext": 523,
+   "pymupdf": 523,
+   "pymupdf_pages": 3,
+   "arabic_tokens_in_pdftotext": 0
+  },
+  {
+   "index": "onco.json",
+   "row": "ch1 p1 L1",
+   "file": "Lessons/L01_Cell_Cycle_and_Hallmarks_of_Cancer_EN.pdf",
+   "index_says": 311,
+   "pdftotext": 534,
+   "pymupdf": 340,
+   "pymupdf_pages": 1,
+   "arabic_tokens_in_pdftotext": 21
+  },
+  {
+   "index": "onco.json",
+   "row": "ch5 p2 L1",
+   "file": "Lessons/L01_EN.pdf",
+   "index_says": 539,
+   "pdftotext": 539,
+   "pymupdf": 539,
+   "pymupdf_pages": 1,
+   "arabic_tokens_in_pdftotext": 0
+  },
+  {
+   "index": "anes.json",
+   "row": "ch1 p2 L10",
+   "file": "Lessons/L10_EN.pdf",
+   "index_says": 546,
+   "pdftotext": 552,
+   "pymupdf": 546,
+   "pymupdf_pages": 2,
+   "arabic_tokens_in_pdftotext": 0
+  },
+  {
+   "index": "anes.json",
+   "row": "ch1 p1 L1",
+   "file": "Lessons/L01_Upper_Airway_Anatomy_EN.pdf",
+   "index_says": 0,
+   "pdftotext": 472,
+   "pymupdf": 472,
+   "pymupdf_pages": 1,
+   "arabic_tokens_in_pdftotext": 0
+  },
+  {
+   "index": "parasit.json",
+   "row": "ch1 p1 L1",
+   "file": "Lessons/L01_Introduction_to_medical_parasitology_and_the_pro_EN.pdf",
+   "index_says": 446,
+   "pdftotext": 713,
+   "pymupdf": 704,
+   "pymupdf_pages": 3,
+   "arabic_tokens_in_pdftotext": 0
+  },
+  {
+   "index": "parasit.json",
+   "row": "ch1 p1 L17",
+   "file": "Lessons/L17_Trichomoniasis_in_Depth_Sexual_Health_Pregnancy_EN.pdf",
+   "index_says": 592,
+   "pdftotext": 592,
+   "pymupdf": 592,
+   "pymupdf_pages": 1,
+   "arabic_tokens_in_pdftotext": 0
+  },
+  {
+   "index": "hist.json",
+   "row": "ch1 p2 L1",
+   "file": "Lessons/L01_EN.pdf",
+   "index_says": 677,
+   "pdftotext": 738,
+   "pymupdf": 738,
+   "pymupdf_pages": 3,
+   "arabic_tokens_in_pdftotext": 0
+  },
+  {
+   "index": "hist.json",
+   "row": "ch1 p1 L1",
+   "file": "Lessons/Histology_Ch01_Part1_L01_EN.pdf",
+   "index_says": 719,
+   "pdftotext": 719,
+   "pymupdf": 716,
+   "pymupdf_pages": 3,
+   "arabic_tokens_in_pdftotext": 0
+  },
+  {
+   "index": "pat.json",
+   "row": "ch1 p1 L1",
+   "file": "Lessons/L01_Pathology_scope_cell_stress_and_the_responses_to_EN.pdf",
+   "index_says": 354,
+   "pdftotext": 564,
+   "pymupdf": 541,
+   "pymupdf_pages": 3,
+   "arabic_tokens_in_pdftotext": 0
+  },
+  {
+   "index": "pat.json",
+   "row": "ch1 p1 L17",
+   "file": "Lessons/L17_Ischaemia_Reperfusion_Injury_and_Oxidative_Stres_EN.pdf",
+   "index_says": 651,
+   "pdftotext": 651,
+   "pymupdf": 651,
+   "pymupdf_pages": 1,
+   "arabic_tokens_in_pdftotext": 0
+  },
+  {
+   "index": "surg.json",
+   "row": "ch1 p1 L1",
+   "file": "/dl/surg-ch1-p1-L1.pdf",
+   "index_says": 827,
+   "pdftotext": 11895,
+   "pymupdf": 12055,
+   "pymupdf_pages": 29,
+   "arabic_tokens_in_pdftotext": 0
+  },
+  {
+   "index": "surg.json",
+   "row": "ch1 p1 L9",
+   "file": "Lessons/L09_Ward_Rounds_Documentation_and_Handover_EN.pdf",
+   "index_says": 566,
+   "pdftotext": 566,
+   "pymupdf": 566,
+   "pymupdf_pages": 2,
+   "arabic_tokens_in_pdftotext": 0
+  }
+ ]
+}
