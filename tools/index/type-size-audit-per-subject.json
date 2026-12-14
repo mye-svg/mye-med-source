@@ -1,0 +1,655 @@
+{
+ "bio": {
+  "lessons": 511,
+  "pages": 585,
+  "failing": 303,
+  "failpages": 303,
+  "rewrite": 303
+ },
+ "cvs": {
+  "lessons": 432,
+  "pages": 496,
+  "failing": 432,
+  "failpages": 481,
+  "rewrite": 432
+ },
+ "imed": {
+  "lessons": 607,
+  "pages": 977,
+  "failing": 221,
+  "failpages": 383,
+  "rewrite": 221
+ },
+ "metab": {
+  "lessons": 324,
+  "pages": 1019,
+  "failing": 144,
+  "failpages": 272,
+  "rewrite": 143,
+  "rerender": 1
+ },
+ "pat": {
+  "lessons": 370,
+  "pages": 531,
+  "failing": 287,
+  "failpages": 287,
+  "rewrite": 287
+ },
+ "pgchildpsych": {
+  "lessons": 369,
+  "pages": 404,
+  "failing": 9,
+  "failpages": 18,
+  "rerender": 9
+ },
+ "pgclinicalpathology": {
+  "lessons": 384,
+  "pages": 741,
+  "failing": 21,
+  "failpages": 356,
+  "rerender": 21
+ },
+ "pgpedonc": {
+  "lessons": 450,
+  "pages": 450
+ },
+ "pgtransfusion": {
+  "lessons": 420,
+  "pages": 620
+ },
+ "resp": {
+  "lessons": 450,
+  "pages": 486,
+  "failing": 3,
+  "failpages": 3,
+  "rewrite": 3
+ },
+ "anat": {
+  "lessons": 502,
+  "pages": 5633,
+  "failing": 102,
+  "failpages": 2395,
+  "rerender": 102
+ },
+ "anes": {
+  "lessons": 180,
+  "pages": 279,
+  "failing": 72,
+  "failpages": 75,
+  "rewrite": 72
+ },
+ "community": {
+  "lessons": 286,
+  "pages": 842,
+  "failing": 20,
+  "failpages": 282,
+  "rewrite": 11,
+  "rerender": 9
+ },
+ "ctsurg": {
+  "lessons": 184,
+  "pages": 864,
+  "failing": 18,
+  "failpages": 298,
+  "rerender": 18
+ },
+ "derm": {
+  "lessons": 318,
+  "pages": 954,
+  "failing": 113,
+  "failpages": 528,
+  "rewrite": 101,
+  "rerender": 12
+ },
+ "endo": {
+  "lessons": 288,
+  "pages": 304,
+  "failing": 270,
+  "failpages": 286,
+  "rewrite": 270
+ },
+ "ent": {
+  "lessons": 180,
+  "pages": 340,
+  "failing": 1,
+  "failpages": 1,
+  "rewrite": 1
+ },
+ "er": {
+  "lessons": 180,
+  "pages": 360
+ },
+ "fam": {
+  "lessons": 200,
+  "pages": 301,
+  "failing": 96,
+  "failpages": 97,
+  "rewrite": 96
+ },
+ "forensic": {
+  "lessons": 208,
+  "pages": 438,
+  "failing": 155,
+  "failpages": 295,
+  "rewrite": 155
+ },
+ "genmed": {
+  "lessons": 200,
+  "pages": 312,
+  "failing": 5,
+  "failpages": 5,
+  "rewrite": 5
+ },
+ "geri": {
+  "lessons": 180,
+  "pages": 340,
+  "failing": 178,
+  "failpages": 338,
+  "rewrite": 178
+ },
+ "git": {
+  "lessons": 270,
+  "pages": 407,
+  "failing": 252,
+  "failpages": 389,
+  "rewrite": 252
+ },
+ "heme": {
+  "lessons": 270,
+  "pages": 462,
+  "failing": 208,
+  "failpages": 387,
+  "rewrite": 208
+ },
+ "hist": {
+  "lessons": 288,
+  "pages": 723,
+  "failing": 19,
+  "failpages": 19,
+  "rewrite": 19
+ },
+ "micro": {
+  "lessons": 352,
+  "pages": 930,
+  "failing": 224,
+  "failpages": 630,
+  "rewrite": 214,
+  "rerender": 10
+ },
+ "nerv": {
+  "lessons": 270,
+  "pages": 299,
+  "failing": 202,
+  "failpages": 202,
+  "rewrite": 202
+ },
+ "neuro": {
+  "lessons": 180,
+  "pages": 360
+ },
+ "nsurg": {
+  "lessons": 180,
+  "pages": 325,
+  "failing": 108,
+  "failpages": 181,
+  "rewrite": 108
+ },
+ "nucmed": {
+  "lessons": 180,
+  "pages": 327,
+  "failing": 97,
+  "failpages": 105,
+  "rewrite": 97
+ },
+ "msk": {
+  "lessons": 288,
+  "pages": 2655,
+  "failing": 288,
+  "failpages": 2655,
+  "rerender": 114,
+  "rewrite": 174
+ },
+ "obgyn": {
+  "lessons": 180,
+  "pages": 244,
+  "failing": 6,
+  "failpages": 10,
+  "rewrite": 6
+ },
+ "onco": {
+  "lessons": 180,
+  "pages": 245,
+  "failing": 113,
+  "failpages": 122,
+  "rewrite": 113
+ },
+ "ophth": {
+  "lessons": 180,
+  "pages": 340,
+  "failing": 15,
+  "failpages": 15,
+  "rewrite": 15
+ },
+ "ortho": {
+  "lessons": 180,
+  "pages": 280,
+  "failing": 56,
+  "failpages": 56,
+  "rewrite": 56
+ },
+ "pall": {
+  "lessons": 180,
+  "pages": 180,
+  "failing": 180,
+  "failpages": 180,
+  "rewrite": 180
+ },
+ "parasit": {
+  "lessons": 216,
+  "pages": 502,
+  "failing": 113,
+  "failpages": 188,
+  "rewrite": 113
+ },
+ "peds": {
+  "lessons": 190,
+  "pages": 386,
+  "failing": 99,
+  "failpages": 205,
+  "rerender": 5,
+  "rewrite": 94
+ },
+ "pedsg": {
+  "lessons": 180,
+  "pages": 229,
+  "failing": 127,
+  "failpages": 127,
+  "rewrite": 127
+ },
+ "pganatpath": {
+  "lessons": 46,
+  "pages": 72,
+  "failing": 6,
+  "failpages": 12,
+  "rerender": 6
+ },
+ "pgandrology": {
+  "lessons": 9,
+  "pages": 40,
+  "failing": 9,
+  "failpages": 18,
+  "rerender": 9
+ },
+ "pganes": {
+  "lessons": 115,
+  "pages": 442,
+  "failing": 61,
+  "failpages": 281,
+  "rerender": 61
+ },
+ "pganesicu": {
+  "lessons": 96,
+  "pages": 406,
+  "failing": 63,
+  "failpages": 329,
+  "rerender": 63
+ },
+ "pgappliedepi": {
+  "lessons": 6,
+  "pages": 24,
+  "failing": 6,
+  "failpages": 12,
+  "rerender": 3,
+  "rewrite": 3
+ },
+ "pgaudiovest": {
+  "lessons": 189,
+  "pages": 1075,
+  "failing": 39,
+  "failpages": 671,
+  "rerender": 39
+ },
+ "pgcard": {
+  "lessons": 113,
+  "pages": 395,
+  "failing": 113,
+  "failpages": 355,
+  "rerender": 113
+ },
+ "pgcardsurg": {
+  "lessons": 205,
+  "pages": 226,
+  "failing": 5,
+  "failpages": 10,
+  "rerender": 5
+ },
+ "pgchest": {
+  "lessons": 101,
+  "pages": 1408,
+  "failing": 38,
+  "failpages": 1177,
+  "rerender": 38
+ },
+ "pgclinicalhematology": {
+  "lessons": 109,
+  "pages": 245
+ },
+ "pgclinicalinfectiousdiseases": {
+  "lessons": 99,
+  "pages": 360,
+  "failing": 62,
+  "failpages": 148,
+  "rerender": 62
+ },
+ "pgcriticalcare": {
+  "lessons": 100,
+  "pages": 415,
+  "failing": 61,
+  "failpages": 156,
+  "rerender": 61
+ },
+ "pgdermatology": {
+  "lessons": 106,
+  "pages": 356,
+  "failing": 106,
+  "failpages": 352,
+  "rerender": 106
+ },
+ "pgdiagnosticradiology": {
+  "lessons": 85,
+  "pages": 466,
+  "failing": 85,
+  "failpages": 407,
+  "rerender": 85
+ },
+ "pgemer": {
+  "lessons": 88,
+  "pages": 198,
+  "failing": 72,
+  "failpages": 144,
+  "rerender": 72
+ },
+ "pgent": {
+  "lessons": 113,
+  "pages": 374,
+  "failing": 113,
+  "failpages": 370,
+  "rerender": 113
+ },
+ "pgep": {
+  "lessons": 209,
+  "pages": 245,
+  "failing": 9,
+  "failpages": 18,
+  "rerender": 9
+ },
+ "pger": {
+  "lessons": 116,
+  "pages": 453,
+  "failing": 14,
+  "failpages": 216,
+  "rerender": 14
+ },
+ "pgfamilymedicine": {
+  "lessons": 97,
+  "pages": 336,
+  "failing": 58,
+  "failpages": 254,
+  "rerender": 58
+ },
+ "pgfamplan": {
+  "lessons": 205,
+  "pages": 224,
+  "failing": 5,
+  "failpages": 10,
+  "rerender": 5
+ },
+ "pgforensic": {
+  "lessons": 205,
+  "pages": 225,
+  "failing": 5,
+  "failpages": 10,
+  "rerender": 5
+ },
+ "pggihepatology": {
+  "lessons": 51,
+  "pages": 221,
+  "failing": 3,
+  "failpages": 7,
+  "rerender": 3
+ },
+ "pgimed": {
+  "lessons": 118,
+  "pages": 376,
+  "failing": 106,
+  "failpages": 314,
+  "rerender": 106
+ },
+ "pginfcontrol": {
+  "lessons": 9,
+  "pages": 39,
+  "failing": 9,
+  "failpages": 19,
+  "rerender": 9
+ },
+ "pgmedicaloncology": {
+  "lessons": 65,
+  "pages": 236,
+  "failing": 4,
+  "failpages": 8,
+  "rerender": 4
+ },
+ "pgneo": {
+  "lessons": 138,
+  "pages": 275,
+  "failing": 94,
+  "failpages": 213,
+  "rewrite": 78,
+  "rerender": 16
+ },
+ "pgneph": {
+  "lessons": 112,
+  "pages": 360,
+  "failing": 112,
+  "failpages": 326,
+  "rerender": 112
+ },
+ "pgneurology": {
+  "lessons": 73,
+  "pages": 230,
+  "failing": 3,
+  "failpages": 6,
+  "rerender": 3
+ },
+ "pgneurosurgery": {
+  "lessons": 85,
+  "pages": 468,
+  "failing": 81,
+  "failpages": 392,
+  "rerender": 81
+ },
+ "pgobgyn": {
+  "lessons": 183,
+  "pages": 438,
+  "failing": 183,
+  "failpages": 430,
+  "rerender": 13,
+  "rewrite": 170
+ },
+ "pgophthalmology": {
+  "lessons": 113,
+  "pages": 404,
+  "failing": 113,
+  "failpages": 399,
+  "rerender": 113
+ },
+ "pgortho": {
+  "lessons": 126,
+  "pages": 777,
+  "failing": 126,
+  "failpages": 732,
+  "rerender": 126
+ },
+ "pgpediatricsurgery": {
+  "lessons": 83,
+  "pages": 393,
+  "failing": 77,
+  "failpages": 334,
+  "rerender": 77
+ },
+ "pgnutrition": {
+  "lessons": 6,
+  "pages": 29,
+  "failing": 6,
+  "failpages": 13,
+  "rerender": 6
+ },
+ "pgpeds": {
+  "lessons": 124,
+  "pages": 230,
+  "failing": 124,
+  "failpages": 211,
+  "rerender": 18,
+  "rewrite": 106
+ },
+ "pgplastic": {
+  "lessons": 9,
+  "pages": 45,
+  "failing": 9,
+  "failpages": 18,
+  "rerender": 9
+ },
+ "pgpsych": {
+  "lessons": 122,
+  "pages": 653,
+  "failing": 14,
+  "failpages": 333,
+  "rerender": 14
+ },
+ "pgradonc": {
+  "lessons": 205,
+  "pages": 226,
+  "failing": 5,
+  "failpages": 10,
+  "rerender": 5
+ },
+ "pgrheumpmr": {
+  "lessons": 99,
+  "pages": 350,
+  "failing": 60,
+  "failpages": 143,
+  "rerender": 60
+ },
+ "pgsurg": {
+  "lessons": 126,
+  "pages": 768,
+  "failing": 126,
+  "failpages": 720,
+  "rerender": 126
+ },
+ "pgsurgonc": {
+  "lessons": 91,
+  "pages": 95,
+  "failing": 1,
+  "failpages": 2,
+  "rerender": 1
+ },
+ "pgthoracic": {
+  "lessons": 205,
+  "pages": 225,
+  "failing": 5,
+  "failpages": 10,
+  "rerender": 5
+ },
+ "pguro": {
+  "lessons": 124,
+  "pages": 695,
+  "failing": 124,
+  "failpages": 663,
+  "rerender": 124
+ },
+ "pgvascular": {
+  "lessons": 9,
+  "pages": 46,
+  "failing": 9,
+  "failpages": 18,
+  "rerender": 9
+ },
+ "pharm": {
+  "lessons": 471,
+  "pages": 1388,
+  "failing": 25,
+  "failpages": 25,
+  "rewrite": 24,
+  "rerender": 1
+ },
+ "phys": {
+  "lessons": 507,
+  "pages": 3427,
+  "failing": 250,
+  "failpages": 2913,
+  "rerender": 118,
+  "rewrite": 132
+ },
+ "plastics": {
+  "lessons": 180,
+  "pages": 191,
+  "failing": 112,
+  "failpages": 112,
+  "rewrite": 112
+ },
+ "postgrad": {
+  "lessons": 162,
+  "pages": 264,
+  "failing": 162,
+  "failpages": 264,
+  "rewrite": 162
+ },
+ "psych": {
+  "lessons": 180,
+  "pages": 350,
+  "failing": 10,
+  "failpages": 10,
+  "rewrite": 10
+ },
+ "radio": {
+  "lessons": 180,
+  "pages": 360
+ },
+ "renal": {
+  "lessons": 270,
+  "pages": 270,
+  "failing": 270,
+  "failpages": 270,
+  "rewrite": 270
+ },
+ "repro": {
+  "lessons": 270,
+  "pages": 270,
+  "failing": 165,
+  "failpages": 165,
+  "rewrite": 165
+ },
+ "rheum": {
+  "lessons": 180,
+  "pages": 240,
+  "failing": 62,
+  "failpages": 122,
+  "rewrite": 62
+ },
+ "surg": {
+  "lessons": 230,
+  "pages": 694,
+  "failing": 26,
+  "failpages": 292,
+  "rerender": 8,
+  "rewrite": 18
+ },
+ "trop": {
+  "lessons": 180,
+  "pages": 240,
+  "failing": 61,
+  "failpages": 111,
+  "rewrite": 61
+ }
+}
