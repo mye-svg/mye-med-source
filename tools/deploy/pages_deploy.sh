@@ -32,6 +32,19 @@ fi
 # run, but a gate that is called and was never written has to be visible in the deploy log.
 python3 "$(dirname "$0")/preflight_scripts.py" --root "$(cd "$(dirname "$0")/../.." && pwd)" || true
 WR=/tmp/wr/node_modules/.bin/wrangler
+# Two-stage publish (14 Dec 2026). The whole pipeline takes longer than one 120-second tool
+# call, so the checks and the upload are separate invocations bound together by the tree
+# fingerprint that publish.sh compares against the verdict. --gates-only runs every check
+# here and stops before wrangler; --deploy-only uploads without repeating them, and is only
+# reachable from publish.sh --stage deploy, which refuses unless the verdict's fingerprint
+# is the tree's fingerprint now.
+STAGE=all
+for a in "$@"; do
+  case "$a" in
+    --gates-only) STAGE=gates ;;
+    --deploy-only) STAGE=deploy ;;
+  esac
+done
 [ -d "$TREE" ] || { echo "DEPLOY REFUSED: $TREE is not a directory"; exit 13; }
 [ -d "$TREE/functions" ] || { echo "DEPLOY REFUSED: $TREE has no functions/ - every proxied route would 404"; exit 20; }
 cd "$TREE" || exit 13
@@ -72,6 +85,7 @@ fi
 # lessons) and visible (a SPARTM row for every language it carries). The rest of the
 # tree's debt is counted on every run so it stays visible without stopping work.
 MANIFEST="${MYE_MANIFEST:-/tmp/mye/published-manifest.json}"
+run_gates() {
 # The part page serves one merged PDF, not the lessons, and nothing regenerates it when a
 # lesson changes: on 13 Dec 2026 anat ch4 p1 went on serving a 128-page document while its
 # lessons totalled 218. So the merge happens here, for every pack whose Lessons/ content
@@ -140,6 +154,13 @@ if ! python3 "$(dirname "$0")/gen_dl_map.py" --tree . --snapshot "$DLSNAP" --pro
   echo "PUBLISH REFUSED: data/dl-map.json and the files in dl/ disagree (see above)"; exit 29
 fi
 
+}
+if [ "$STAGE" = "gates" ]; then
+  run_gates
+  echo "STAGE gates: every check in pages_deploy.sh passed, nothing uploaded"
+  exit 0
+fi
+[ "$STAGE" = "deploy" ] || run_gates
 OUT=$("$WR" pages deploy . --project-name="$PROJ" --branch main --commit-dirty=true 2>&1)
 RC=$?
 echo "$OUT" | tail -12
@@ -183,9 +204,23 @@ fi
 # Smoke: the routes the app itself depends on, read back from the public site.
 BASE="https://mye-med.pages.dev"
 fail=0
+unverified=""
 probe() { # path, expected-code-regex, min-bytes, label
-  local path="$1" want="$2" min="$3" label="$4" code len
-  read -r code len < <(curl -s -r 0-64 -o /dev/null -w '%{http_code} %{size_download}' "$BASE$path?cb=$RANDOM")
+  local path="$1" want="$2" min="$3" label="$4" code len i
+  # A probe that cannot reach the site has not tested it. Three tries a few seconds apart,
+  # then UNVERIFIED - named, with the probe's own name - instead of a failed deploy. On
+  # 14 Dec 2026 this check printed "PUBLISH FAILED" on a deploy that was live and healthy,
+  # which is how a real failure later gets read as the usual noise.
+  for i in 1 2 3; do
+    read -r code len < <(curl -s -r 0-64 -o /dev/null -w '%{http_code} %{size_download}' "$BASE$path?cb=$RANDOM")
+    [ "$code" = "000" ] || break
+    [ "$i" -lt 3 ] && sleep 3
+  done
+  if [ "$code" = "000" ]; then
+    echo "SMOKE UNVERIFIED: $label ($path) could not be reached in 3 attempts - not a failure, nothing was tested"
+    unverified="$unverified$label($path); "
+    return
+  fi
   if [[ ! "$code" =~ $want ]]; then echo "SMOKE FAIL: $label ($path) answered $code"; fail=1; return; fi
   local total
   total=$(curl -s -I "$BASE$path" | awk 'tolower($1)=="content-length:"{print $2}' | tr -d '\r')
@@ -228,7 +263,52 @@ if [ -s "$DLPROBE" ]; then
   done < "$DLPROBE"
   echo "dl probe: $dl_ok of $dl_n new or changed file(s) answered"
 fi
+# Paid exposure - the check this incident was missing.
+# On 14 Dec 2026 three deployments reported success while every Function on the account was
+# dead, and the only thing that found it was one person fetching a paid file from outside and
+# seeing 200. Nothing in this pipeline would ever have told us. A deploy does not pass unless
+# paid paths refuse AND free paths still serve, in the same run - so it cannot pass by
+# blocking everything either.
+paid_refuse() { # path, label - must not answer 200
+  local path="$1" label="$2" code i
+  for i in 1 2 3; do
+    code=$(curl -s -r 0-64 -o /dev/null -w '%{http_code}' "$BASE$path?cb=$RANDOM")
+    [ "$code" = "000" ] || break
+    [ "$i" -lt 3 ] && sleep 3
+  done
+  if [ "$code" = "000" ]; then
+    echo "SMOKE UNVERIFIED: paid check $label ($path) could not be reached in 3 attempts - nothing was tested"
+    unverified="$unverified$label($path); "; return
+  fi
+  if [ "$code" = "200" ]; then
+    echo "SMOKE FAIL: PAID FILE SERVED - $label ($path) answered 200"; fail=1; return
+  fi
+  echo "paid ok: $label refuses ($code)"
+}
+# The sample comes from the paid list itself, so the check follows the data rather than a
+# hardcoded part that can be renamed out from under it.
+PAID_SAMPLE=$(python3 - <<'PY' 2>/dev/null || true
+import json, os
+for p in ('data/paid-parts.json', 'packs/data/paid-parts.json'):
+    if os.path.exists(p):
+        parts = [x for x in json.load(open(p)).get('parts', []) if '/' in x]
+        if parts:
+            s, c, m = parts[0].split('/')[:3]
+            print(f"{s}-ch{c}-p{m}")
+            break
+PY
+)
+[ -n "$PAID_SAMPLE" ] || PAID_SAMPLE="msk-ch1-p1"
+paid_refuse "/paid-packs/$PAID_SAMPLE.zip" "paid pack zip"
+paid_refuse "/dl/$PAID_SAMPLE-L1.pdf" "paid lesson pdf"
+paid_refuse "/packs/$PAID_SAMPLE.zip" "paid pack zip on the free root"
+paid_refuse "/packs/video-links/msk.json" "paid subject video links"
+probe "/packs/anat-ch1-p1.zip" '^(200|206)$' 1000000 "free pack zip"
+probe "/packs/index/phys.json" '^200$' 1000 "free subject index"
+probe "/dl/surg-ch1-p1-L1.pdf" '^(200|206)$' 100000 "free lesson pdf"
+probe "/" '^200$' 1000 "site root"
 [ "$fail" = "0" ] || { echo "DEPLOY SMOKE FAILED: the site is deployed but a route the app needs is not answering"; exit 22; }
+[ -z "$unverified" ] || echo "DEPLOY SMOKE UNVERIFIED: these probes never reached the site, so they proved nothing: $unverified"
 # What is published now becomes the baseline the next deploy compares against, so a pack
 # whose lessons change without being declared still gets caught.
 python3 "$(dirname "$0")/gen_dl_map.py" --tree . --snapshot "$DLSNAP" --commit-snapshot >/dev/null

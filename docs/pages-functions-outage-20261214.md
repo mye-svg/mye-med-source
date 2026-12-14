@@ -49,9 +49,30 @@ Two things to know before touching it:
    the rest exist only inside the pack zips, which is what the function unpacked on
    demand.
 
+## Silent degradation is how a dead endpoint stays invisible
+
+The /pf function also answered `/pf/<key>/__langs` with a JSON language map, and the reader
+calls it before marking a part EN-only. With Functions down that call returns 404, and the
+app reads a non-ok response as "no answer" and carries on. Nothing logs, nothing fails, the
+only symptom is a feature quietly not happening. Any endpoint whose failure the client
+treats as an empty answer needs to say so somewhere a person can see it.
+
 ## The check this incident says we were missing
 
 Three deployments reported success, the project object said Functions were on, and the
 only way anyone found out was fetching a paid file from outside and seeing 200.
 The pipeline must assert, after every deploy, that a paid path does not answer 200.
 That check belongs in `pages_deploy.sh` and it outranks everything else queued.
+
+## The sentence to keep
+
+The pipeline reported success three times while every Function was dead, and the thing that
+caught it was one person fetching a paid file from outside and seeing 200.
+
+Implemented 14 Dec 2026 in tools/deploy/pages_deploy.sh: `paid_refuse` fails the deploy if
+/paid-packs/<paid-part>.zip, /dl/<paid-part>-L1.pdf, /packs/<paid-part>.zip or
+/packs/video-links/msk.json answer 200, and the same run requires /packs/anat-ch1-p1.zip,
+/packs/index/phys.json, /dl/surg-ch1-p1-L1.pdf and / to answer 200, so the deploy cannot
+pass by blocking everything. Proven both ways: passes against the live site, and forced onto
+a free part it fails with "PAID FILE SERVED". The sample part is read from
+data/paid-parts.json so the check follows the data instead of a hardcoded id.
