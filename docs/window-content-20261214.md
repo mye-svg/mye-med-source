@@ -29,8 +29,10 @@ must never go out again.
 | clin-ch2-p1-L1-f2a61872.pdf | 22 | 6106a857...97d0 | 28 pass / 0 fail, declared page move 21 to 22, ADA 2026 thresholds cited with nothing reproduced |
 | clin-ch3-p1-L1-0c5cc91d.pdf | 22 | cb6fcd99...4794 | 6.110, 28 pass / 0 fail, declared page move 20 to 22 (two sections and a drawn plate); three CC BY reviews |
 | clin-ch3-p1-L2-b30d5c4f.pdf | 22 | 294e28a6...0aed | 6.110, 28 pass / 0 fail, declared page move 21 to 22 (two sections to clear the word floor); three CC BY reviews |
-| clin-ch3-p1-L3-f61c3df2.pdf | 22 | de6cf9de...12a5 |
-| clin-ch3-p1-L4-c6b5cdab.pdf | 23 | 598a706f...28bf | 6.115, 28 pass / 0 fail. Page move 21 to 23 for two declared reasons: a word-floor fill of five sections, and the new 6.115 plate behaviour where a plate opening a page starts at the top margin instead of being pinned to the bottom | 6.114, 28 pass / 0 fail, declared page move 20 to 22 (three sections to clear the word floor); three CC BY reviews, plate drawn |
+| clin-ch3-p1-L3-f61c3df2.pdf | 22 | de6cf9de...12a5 | 6.114, 28 pass / 0 fail, declared page move 20 to 22 (three sections to clear the word floor); three CC BY reviews, plate drawn |
+| clin-ch3-p1-L4-c6b5cdab.pdf | 23 | 598a706f...28bf | 6.115, 28 pass / 0 fail. Page move 21 to 23 for two declared reasons: a word-floor fill of five sections, and the new 6.115 plate behaviour where a plate opening a page starts at the top margin instead of being pinned to the bottom |
+| clin-ch3-p1-L5-22d069a2.pdf | 22 | 8e8aed45...a5f7 | 6.117 replacement, supersedes the 67096ae3 copy: rebuilt after the top-token gate was fixed and the substituted wording restored |
+| clin-ch3-p1-L6-d10391f5.pdf | 22 | b6dac473...167f | 6.117, new. Closes pgclinicalpathology 3/1 at six lessons |
 
 ## msk ch1 p3 - complete at eighteen lessons, no StatPearls and no Wikimedia page in it
 
