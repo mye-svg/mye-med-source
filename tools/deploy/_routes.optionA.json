@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "include": [
+  "/",
+  "/apk/*",
+  "/dl/*",
+  "/dlc",
+  "/exe/*",
+  "/gha",
+  "/lv",
+  "/media/manifest",
+  "/packs/*",
+  "/paid-packs/*",
+  "/pf/*",
+  "/pv",
+  "/report",
+  "/tools-audit/*"
+ ],
+ "exclude": []
+}
