@@ -196,3 +196,28 @@ Order matters. Nothing here starts until /apk/mye-med-android-9.0.86.apk answers
    publish, not before it.
 5. changelog_android_en/ar still describe 9.0.86 and are NOT rewritten here: the Arabic is the
    owner's and the English should say what changed in 9.0.89.
+
+## 16:46 EET - credit addendum: merged but NOT applied
+
+`/downloads/card-credit-clearing-patch-a18c3f77.json`, version `91e1cf39ba6d6d30`, class
+`credit_cleared_for_original_plate`, 254 cards. It merges into `practical/plate-patches.json` cleanly
+(103 -> 300 entries, 197 added, 57 updated, no duplicate card ids, every one of the 254 ending with an
+empty `by` and `credit`, 253 of them clearing a real photographer's name).
+
+It is NOT applied, and the staged tree stays at 103 patch entries with `check_plate_credits.py`
+exiting 0. Merging the patch alone makes the gate exit 1 with **106 disagreements**, because the patch
+file then says "recorded as original work" for cards whose rows in `practical/d/<subject>.json` and
+`practical/data.json` still say "CC BY 2.0 by Ed Uthman". A patch record with no card row behind it is
+the disagreement the gate exists to catch.
+
+Applying it is a card-data pass: structural edits to rows in both files, 254 cards, 106 of which
+currently disagree, with the gate and the licence tally before and after. It runs after the window, on
+the dup-image lane's machine-readable row edits where they exist.
+
+## Functions requests per day, for the closeout
+
+7 Dec 86,925 | 8 Dec 81,093 | 9 Dec 62,113 | 10 Dec 67,363 | 11 Dec 80,316 | 12 Dec 84,269 |
+13 Dec 103,740 (over the cap) | 14 Dec 111,112 (froze). A week between 60 and 110 thousand a day,
+crossing the cap on the 13th: structural, not a bad day. The update check reads a static
+`version.json`, so the traffic is the media proxy - `/gha`, `/lv`, `/media` - where
+`LocalServer.java` serving 206 partial responses makes one play many invocations.
