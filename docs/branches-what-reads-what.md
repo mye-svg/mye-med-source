@@ -17,10 +17,10 @@ So the two branches are two lanes, not a stale copy of one:
 
 ## The divergence, measured
 
-`git rev-list --left-right --count main...build` = **165 214 on main only / 165 214 on build only**.
+`git rev-list --left-right --count main...build` = **165 on `main` only / 214 on `build` only**.
 
-- The 165 214 commits on `main` that are not on `build` are mostly the Android line: 9.0.87 through 9.0.89, the gate work, the first-run off-device proof, plus `docs-gate.yml` and `index-check.yml`.
-- The 165 214 commits on `build` that are not on `main` are the site, index and deploy tooling: the window list and its tools, the index classification, the pack manifest repair, the type-size audit, and tonight's deploy docs.
+- The 165 commits on `main` that are not on `build` are mostly the Android line: 9.0.87 through 9.0.89, the gate work, the first-run off-device proof, plus `docs-gate.yml` and `index-check.yml`.
+- The 214 commits on `build` that are not on `main` are the site, index and deploy tooling: the window list and its tools, the index classification, the pack manifest repair, the type-size audit, and tonight's deploy docs.
 - `android-app/**` differs between the two in 39 files. `build` last touched it on 13 Dec 05:24 (`9e076b9`), before `main`'s 19:20 Android commit, so `build`'s copy of the app is the older one.
 
 ## What this means for the merge
