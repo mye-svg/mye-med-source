@@ -1,129 +1,35 @@
-part,class,lesson,title,title_ar,count
-pgpediatricsurgery/1/1,"catalogue lists it, pack does not hold it",2,Prenatal Diagnosis and Delivery Planning,,0
-pgpediatricsurgery/1/1,"catalogue lists it, pack does not hold it",3,Stabilisation and Transport of the Surgical Neonate,,0
-pgpediatricsurgery/1/1,"catalogue lists it, pack does not hold it",4,"Fluids, Thermoregulation and Glucose",,0
-pgpediatricsurgery/1/1,"catalogue lists it, pack does not hold it",5,Nutrition and Vascular Access,,0
-pgpediatricsurgery/1/1,"catalogue lists it, pack does not hold it",6,"Neonatal Pain, Anaesthesia and Family-Centred Care",,0
-pgpediatricsurgery/1/12,"catalogue lists it, pack does not hold it",1,Necrotizing Enterocolitis: Pathogenesis and Prevention,التهاب الأمعاء والقولون الناخر: النشوء والوقاية,0
-pgpediatricsurgery/1/12,"catalogue lists it, pack does not hold it",2,Necrotizing Enterocolitis: Staging and Medical Management,التهاب الأمعاء والقولون الناخر: تحديد المرحلة والعلاج الدوائي,0
-pgpediatricsurgery/1/13,"catalogue lists it, pack does not hold it",1,Malrotation and Midgut Volvulus,سوء الدوران المعوي والانفتال المعوي الأوسط,0
-pgpediatricsurgery/1/13,"catalogue lists it, pack does not hold it",2,Bilious Vomiting: Evaluation and Decision-Making,القيء الصفراوي: التقييم واتخاذ القرار,0
-pgpediatricsurgery/1/13,"catalogue lists it, pack does not hold it",3,"Duodenal Obstruction: Atresia, Web and Annular Pancreas",انسداد الاثني عشر: الرتق والغشاء والبنكرياس الحلقي,0
-pgpediatricsurgery/1/13,"catalogue lists it, pack does not hold it",4,Jejunoileal and Colonic Atresia,رتق الصائم واللفائفي والقولوني,0
-pgpediatricsurgery/1/13,"catalogue lists it, pack does not hold it",5,"Meconium Ileus, Plug and Peritonitis",العلوص العقيّ والسدادة والتهاب البريتوان,0
-pgpediatricsurgery/1/13,"catalogue lists it, pack does not hold it",6,Hirschsprung Disease as Neonatal Obstruction,داء هيرشسبرونغ كانسداد عند حديثي الولادة,0
-pgpediatricsurgery/2/11,"catalogue lists it, pack does not hold it",2,Presentation and Diagnosis,الأعراض والتشخيص,0
-pgpediatricsurgery/2/11,"catalogue lists it, pack does not hold it",3,Associated Anomalies and Preoperative Care,الشذوذات المصاحبة والرعاية قبل الجراحة,0
-pgpediatricsurgery/2/11,"catalogue lists it, pack does not hold it",4,Surgical Repair,الإصلاح الجراحي,0
-pgpediatricsurgery/2/11,"catalogue lists it, pack does not hold it",5,Early Postoperative Complications,المضاعفات المبكرة بعد الجراحة,0
-pgpediatricsurgery/2/11,"catalogue lists it, pack does not hold it",6,Long-Term Outcomes,النتائج طويلة الأمد,0
-pgpediatricsurgery/2/12,"catalogue lists it, pack does not hold it",1,Congenital Diaphragmatic Hernia: Embryology and Types,الفتق الحجابي الخلقي: علم الأجنة والأنواع,0
-pgpediatricsurgery/2/12,"catalogue lists it, pack does not hold it",2,CDH: Presentation and Diagnosis,الفتق الحجابي الخلقي: الأعراض والتشخيص,0
-pgpediatricsurgery/2/12,"catalogue lists it, pack does not hold it",3,CDH: Resuscitation and Perioperative Management,الفتق الحجابي الخلقي: الإنعاش والإدارة حول الجراحة,0
-pgpediatricsurgery/2/12,"catalogue lists it, pack does not hold it",4,Congenital Pulmonary Airway Malformation,التشوه الخلقي لمجرى الهواء الرئوي,0
-pgpediatricsurgery/2/12,"catalogue lists it, pack does not hold it",5,Bronchopulmonary Sequestration,العزل القصبي الرئوي,0
-pgpediatricsurgery/2/12,"catalogue lists it, pack does not hold it",6,Congenital Lobar Emphysema and Bronchogenic Cysts,انتفاخ الفص الخلقي والأكياس القصبية المنشأ,0
-pgpediatricsurgery/2/13,"catalogue lists it, pack does not hold it",1,Thyroglossal Duct Cyst,كيس القناة الدرقية اللسانية,0
-pgpediatricsurgery/2/13,"catalogue lists it, pack does not hold it",2,Branchial Cleft Anomalies,شذوذات الشق الغلصمي,0
-pgpediatricsurgery/2/13,"catalogue lists it, pack does not hold it",3,Lymphatic Malformations,التشوهات اللمفاوية,0
-pgpediatricsurgery/2/13,"catalogue lists it, pack does not hold it",4,The Infected and Enlarged Lymph Node,العقدة اللمفاوية الملتهبة والمتضخمة,0
-pgpediatricsurgery/2/13,"catalogue lists it, pack does not hold it",5,Torticollis and Midline Masses,الصعر وكتل خط الوسط,0
-pgpediatricsurgery/2/13,"catalogue lists it, pack does not hold it",6,Malignant Neck Masses in Children,كتل الرقبة الخبيثة عند الأطفال,0
-pgpediatricsurgery/3/1,"catalogue lists it, pack does not hold it",2,Hypertrophic Pyloric Stenosis: Management,تضيق البواب الضخامي: العلاج,0
-pgpediatricsurgery/3/1,"catalogue lists it, pack does not hold it",3,Intussusception: Presentation and Diagnosis,الانغلاف المعوي: الأعراض والتشخيص,0
-pgpediatricsurgery/3/1,"catalogue lists it, pack does not hold it",4,Intussusception: Management,الانغلاف المعوي: العلاج,0
-pgpediatricsurgery/3/1,"catalogue lists it, pack does not hold it",5,Malrotation and Midgut Volvulus: Embryology and Presentation,سوء الدوران المعوي والانفتال المعوي الأوسط: علم الأجنة والأعراض,0
-pgpediatricsurgery/3/1,"catalogue lists it, pack does not hold it",6,Malrotation: Diagnosis and the Ladd Procedure,سوء الدوران: التشخيص وعملية لاد,0
-pgpediatricsurgery/3/3,"catalogue lists it, pack does not hold it",1,Neonatal Cholestasis and the Biliary Atresia Diagnosis,ركود الصفراء عند حديثي الولادة وتشخيص رتق القنوات الصفراوية,0
-pgpediatricsurgery/3/3,"catalogue lists it, pack does not hold it",2,Biliary Atresia: Kasai Portoenterostomy and Beyond,رتق القنوات الصفراوية: عملية كاساي وما بعدها,0
-pgpediatricsurgery/3/3,"catalogue lists it, pack does not hold it",3,Choledochal Cyst,كيس القناة الصفراوية الجامعة,0
-pgpediatricsurgery/3/3,"catalogue lists it, pack does not hold it",4,Appendicitis in Children: Diagnosis,التهاب الزائدة الدودية عند الأطفال: التشخيص,0
-pgpediatricsurgery/3/3,"catalogue lists it, pack does not hold it",5,Appendicitis: Management and Complicated Disease,التهاب الزائدة: العلاج والمرض المعقد,0
-pgpediatricsurgery/3/3,"catalogue lists it, pack does not hold it",6,The Acute Abdomen in Childhood: Mimics and Workflow,البطن الحادة في الطفولة: المشابهات وسير العمل,0
-pgpediatricsurgery/4/1,"catalogue lists it, pack does not hold it",2,UPJ Obstruction and the Pyeloplasty Decision,انسداد وصلة الحويضة والحالب وقرار رأب الحويضة,0
-pgpediatricsurgery/4/1,"catalogue lists it, pack does not hold it",3,Vesicoureteral Reflux: Grades and the Reflux Paradigm,الارتجاع المثاني الحالبي: الدرجات ونموذج الارتجاع,0
-pgpediatricsurgery/4/1,"catalogue lists it, pack does not hold it",4,Urinary Tract Infection in Children: The First Infection Done Right,عدوى المسالك البولية عند الأطفال: الإصابة الأولى بشكل صحيح,0
-pgpediatricsurgery/4/1,"catalogue lists it, pack does not hold it",5,Imaging the Urinary Tract and the Long Game,تصوير المسالك البولية واللعبة الطويلة,0
-pgpediatricsurgery/4/1,"catalogue lists it, pack does not hold it",6,Prevention and Follow-Up: Keeping the Second Infection From Happening,الوقاية والمتابعة: منع حدوث العدوى الثانية,0
-pgpediatricsurgery/4/2,"catalogue lists it, pack does not hold it",1,The Undescended Testis: Embryology and Evaluation,الخصية المعلقة: علم الأجنة والتقييم,0
-pgpediatricsurgery/4/2,"catalogue lists it, pack does not hold it",2,Orchiopexy and the Impalpable Testis,تثبيت الخصية والخصية غير المجسوسة,0
-pgpediatricsurgery/4/2,"catalogue lists it, pack does not hold it",3,"Hypospadias: Anatomy, Classification and Work-up",الإحليل التحتاني: التشريح والتصنيف والفحص,0
-pgpediatricsurgery/4/2,"catalogue lists it, pack does not hold it",4,Hypospadias Repair Techniques and Complications,تقنيات إصلاح الإحليل التحتاني ومضاعفاته,0
-pgpediatricsurgery/4/2,"catalogue lists it, pack does not hold it",5,Inguinal Hernia and Hydrocele in Children,الفتق الإربي والقيلة المائية عند الأطفال,0
-pgpediatricsurgery/4/2,"catalogue lists it, pack does not hold it",6,The Acute Scrotum: Torsion and Its Mimics,الصفن الحاد: الالتواء ومشابهاته,0
-pgpediatricsurgery/4/3,"catalogue lists it, pack does not hold it",1,Antenatal Hydronephrosis and Obstructive Uropathy,استسقاء الكلية قبل الولادة واعتلال المسالك الانسدادي,0
-pgpediatricsurgery/4/3,"catalogue lists it, pack does not hold it",2,Posterior Urethral Valves: Diagnosis and Early Management,صمامات الإحليل الخلفية: التشخيص والإدارة المبكرة,0
-pgpediatricsurgery/4/3,"catalogue lists it, pack does not hold it",3,"Valve Bladder, Reflux and Long Term Outcomes",مثانة الصمامات والارتجاع والنتائج طويلة الأمد,0
-pgpediatricsurgery/4/3,"catalogue lists it, pack does not hold it",4,Neurogenic Bladder in Spina Bifida,المثانة العصبية في السنسنة المشقوقة,0
-pgpediatricsurgery/4/3,"catalogue lists it, pack does not hold it",5,"Continence Surgery: Catheterisable Channels, Augmentation and Bladder Neck Procedures",جراحة التحكم في البول: القنوات القابلة للقسطرة والتوسيع وإجراءات عنق المثانة,0
-pgpediatricsurgery/4/3,"catalogue lists it, pack does not hold it",6,The Bladder Exstrophy-Epispadias Complex,مركب انقلاب المثانة والإحليل العلوي,0
-pgpediatricsurgery/5/1,"catalogue lists it, pack does not hold it",2,"Wilms Tumour: Biology, Presentation and Imaging",ورم ويلمز: البيولوجيا والأعراض والتصوير,0
-pgpediatricsurgery/5/1,"catalogue lists it, pack does not hold it",3,Wilms Tumour: Staging and Nephrectomy,ورم ويلمز: تحديد المرحلة واستئصال الكلية,0
-pgpediatricsurgery/5/1,"catalogue lists it, pack does not hold it",4,"Wilms Tumour: Chemotherapy, Bilateral Disease and Outcomes",ورم ويلمز: العلاج الكيميائي والمرض الثنائي والنتائج,0
-pgpediatricsurgery/5/1,"catalogue lists it, pack does not hold it",5,"Neuroblastoma: Biology, Presentation and Staging",الورم الأرومي العصبي: البيولوجيا والأعراض وتحديد المرحلة,0
-pgpediatricsurgery/5/1,"catalogue lists it, pack does not hold it",6,"Neuroblastoma: Risk Stratification, Treatment and Surgery",الورم الأرومي العصبي: تصنيف الخطورة والعلاج والجراحة,0
-pgpediatricsurgery/5/2,"catalogue lists it, pack does not hold it",1,"Hepatoblastoma: Biology, Presentation and Staging",الورم الأرومي الكبدي: البيولوجيا والأعراض وتحديد المرحلة,0
-pgpediatricsurgery/5/2,"catalogue lists it, pack does not hold it",2,"Hepatoblastoma: Chemotherapy, Resection and Transplantation",الورم الأرومي الكبدي: العلاج الكيميائي والاستئصال والزراعة,0
-pgpediatricsurgery/5/2,"catalogue lists it, pack does not hold it",3,Rhabdomyosarcoma: Biology and Presentation,الساركوما العضلية المخططة: البيولوجيا والأعراض,0
-pgpediatricsurgery/5/2,"catalogue lists it, pack does not hold it",4,Rhabdomyosarcoma: Multimodal Treatment and Outcomes,الساركوما العضلية المخططة: العلاج متعدد الأنماط والنتائج,0
-pgpediatricsurgery/5/2,"catalogue lists it, pack does not hold it",5,Teratomas in Children,الأورام المسخية عند الأطفال,0
-pgpediatricsurgery/5/2,"catalogue lists it, pack does not hold it",6,Gonadal and Malignant Germ Cell Tumours,أورام الخلايا الجرثومية الغدية والخبيثة,0
-pgpediatricsurgery/5/3,"catalogue lists it, pack does not hold it",1,Pediatric Trauma: Epidemiology and Initial Resuscitation,إصابات الأطفال: الوبائيات والإنعاش الأولي,0
-pgpediatricsurgery/5/3,"catalogue lists it, pack does not hold it",2,Blunt Liver and Spleen Injury: Nonoperative Management,إصابة الكبد والطحال الكليلة: العلاج غير الجراحي,0
-pgpediatricsurgery/5/3,"catalogue lists it, pack does not hold it",3,"Blunt Intestinal, Pancreatic and Renal Injuries",إصابات الأمعاء والبنكرياس والكلى الكليلة,0
-pgpediatricsurgery/5/3,"catalogue lists it, pack does not hold it",4,"Pediatric Head, Cervical Spine and Thoracic Trauma",إصابات الرأس والفقرات العنقية والصدر عند الأطفال,0
-pgpediatricsurgery/5/3,"catalogue lists it, pack does not hold it",5,Pediatric Burns: Assessment and Resuscitation,حروق الأطفال: التقييم والإنعاش,0
-pgpediatricsurgery/5/3,"catalogue lists it, pack does not hold it",6,Child Abuse and Nonaccidental Trauma: The Surgeon's Role,إساءة معاملة الطفل والإصابات غير العرضية: دور الجراح,0
-pgpediatricsurgery/6/1,"catalogue lists it, pack does not hold it",2,"Open Inguinal Hernia Repair, Incarceration and Timing",إصلاح الفتق الإربي المفتوح والاختناق والتوقيت,0
-pgpediatricsurgery/6/1,"catalogue lists it, pack does not hold it",3,Laparoscopic Hernia Repair and the Contralateral Side,إصلاح الفتق بالمنظار والجانب المقابل,0
-pgpediatricsurgery/6/1,"catalogue lists it, pack does not hold it",4,"Hydrocele: Types, Diagnosis and Management",القيلة المائية: الأنواع والتشخيص والعلاج,0
-pgpediatricsurgery/6/1,"catalogue lists it, pack does not hold it",5,Epididymal and Spermatic Cord Swellings and Types of Hydrocele,تورمات البربخ والحبل المنوي وأنواع القيلة المائية,0
-pgpediatricsurgery/6/1,"catalogue lists it, pack does not hold it",6,Umbilical Hernia and Midline Abdominal Wall Defects,الفتق السري وعيوب جدار البطن المتوسطة,0
-pgpediatricsurgery/6/2,"catalogue lists it, pack does not hold it",1,Infantile Hemangioma: Natural History and Treatment,الورم الوعائي الدموي الرضعي: التاريخ الطبيعي والعلاج,0
-pgpediatricsurgery/6/2,"catalogue lists it, pack does not hold it",2,"Vascular Tumors: Congenital Hemangioma, Kaposiform Hemangioendothelioma and Classification",الأورام الوعائية: الورم الوعائي الخلقي والورم البطاني الوعائي الكابوزي الشكل والتصنيف,0
-pgpediatricsurgery/6/2,"catalogue lists it, pack does not hold it",3,"Venous, Capillary and Arteriovenous Malformations",التشوهات الوريدية والشعرية والشريانية الوريدية,0
-pgpediatricsurgery/6/2,"catalogue lists it, pack does not hold it",4,Lymphatic Malformations and Sclerotherapy Outcomes,التشوهات اللمفاوية ونتائج العلاج التصلبي,0
-pgpediatricsurgery/6/2,"catalogue lists it, pack does not hold it",5,Pilonidal Disease in Children and Adolescents,الناسور الشعري العصعصي عند الأطفال والمراهقين,0
-pgpediatricsurgery/6/2,"catalogue lists it, pack does not hold it",6,"Congenital Nevi, Dermoid Cysts and Common Soft Tissue Lumps",الوحمات الخلقية والأكياس الجلدانية والكتل الرخوة الشائعة,0
-pgpediatricsurgery/6/3,"catalogue lists it, pack does not hold it",1,Principles of Minimally Invasive Surgery in Infants and Children,مبادئ الجراحة قليلة التدخل عند الرضع والأطفال,0
-pgpediatricsurgery/6/3,"catalogue lists it, pack does not hold it",2,Common Laparoscopic Procedures in Children,الإجراءات المنظارية الشائعة عند الأطفال,0
-pgpediatricsurgery/6/3,"catalogue lists it, pack does not hold it",3,Advanced Laparoscopic and Robotic Procedures,الإجراءات المنظارية المتقدمة والروبوتية,0
-pgpediatricsurgery/6/3,"catalogue lists it, pack does not hold it",4,Thoracoscopy in Infants and Children,تنظير الصدر عند الرضع والأطفال,0
-pgpediatricsurgery/6/3,"catalogue lists it, pack does not hold it",5,Gastrointestinal Endoscopy and Foreign Body Ingestion,تنظير الجهاز الهضمي وابتلاع الأجسام الغريبة,0
-pgpediatricsurgery/6/3,"catalogue lists it, pack does not hold it",6,"Airway Endoscopy: Bronchoscopy, Laryngoscopy and Airway Foreign Bodies",تنظير مجرى الهواء: القصبات والحنجرة والأجسام الغريبة,0
-pgpediatricsurgery/1/13,"gap with no catalogue row, do not write",7,,,0
-pgpediatricsurgery/1/13,"gap with no catalogue row, do not write",8,,,0
-pgpediatricsurgery/2/12,"gap with no catalogue row, do not write",7,,,0
-pgpediatricsurgery/2/12,"gap with no catalogue row, do not write",8,,,0
-pgpediatricsurgery/2/13,"gap with no catalogue row, do not write",7,,,0
-pgpediatricsurgery/2/13,"gap with no catalogue row, do not write",8,,,0
-pgpediatricsurgery/2/13,"gap with no catalogue row, do not write",9,,,0
-pgpediatricsurgery/2/13,"gap with no catalogue row, do not write",10,,,0
-pgpediatricsurgery/2/13,"gap with no catalogue row, do not write",11,,,0
-pgpediatricsurgery/2/13,"gap with no catalogue row, do not write",12,,,0
-pgpediatricsurgery/2/13,"gap with no catalogue row, do not write",13,,,0
-pgpediatricsurgery/2/13,"gap with no catalogue row, do not write",14,,,0
-pgpediatricsurgery/3/3,"gap with no catalogue row, do not write",7,,,0
-pgpediatricsurgery/3/3,"gap with no catalogue row, do not write",8,,,0
-pgpediatricsurgery/3/3,"gap with no catalogue row, do not write",9,,,0
-pgpediatricsurgery/3/3,"gap with no catalogue row, do not write",10,,,0
-pgpediatricsurgery/3/3,"gap with no catalogue row, do not write",11,,,0
-pgpediatricsurgery/3/3,"gap with no catalogue row, do not write",12,,,0
-pgpediatricsurgery/4/3,"gap with no catalogue row, do not write",7,,,0
-pgpediatricsurgery/4/3,"gap with no catalogue row, do not write",8,,,0
-pgpediatricsurgery/4/3,"gap with no catalogue row, do not write",9,,,0
-pgpediatricsurgery/4/3,"gap with no catalogue row, do not write",10,,,0
-pgpediatricsurgery/4/3,"gap with no catalogue row, do not write",11,,,0
-pgpediatricsurgery/4/3,"gap with no catalogue row, do not write",12,,,0
-pgpediatricsurgery/5/3,"gap with no catalogue row, do not write",7,,,0
-pgpediatricsurgery/5/3,"gap with no catalogue row, do not write",8,,,0
-pgpediatricsurgery/5/3,"gap with no catalogue row, do not write",9,,,0
-pgpediatricsurgery/5/3,"gap with no catalogue row, do not write",10,,,0
-pgpediatricsurgery/5/3,"gap with no catalogue row, do not write",11,,,0
-pgpediatricsurgery/5/3,"gap with no catalogue row, do not write",12,,,0
-pgpediatricsurgery/6/3,"gap with no catalogue row, do not write",7,,,0
-pgpediatricsurgery/6/3,"gap with no catalogue row, do not write",8,,,0
-pgpediatricsurgery/6/3,"gap with no catalogue row, do not write",9,,,0
-pgpediatricsurgery/6/3,"gap with no catalogue row, do not write",10,,,0
-pgpediatricsurgery/6/3,"gap with no catalogue row, do not write",11,,,0
-pgpediatricsurgery/6/3,"gap with no catalogue row, do not write",12,,,0
+part,class,lesson,title,title_ar
+pgpediatricsurgery/1/1,genuinely missing,2,Prenatal Diagnosis and Delivery Planning,
+pgpediatricsurgery/1/1,genuinely missing,3,Stabilisation and Transport of the Surgical Neonate,
+pgpediatricsurgery/1/1,genuinely missing,4,"Fluids, Thermoregulation and Glucose",
+pgpediatricsurgery/1/1,genuinely missing,5,Nutrition and Vascular Access,
+pgpediatricsurgery/1/1,genuinely missing,6,"Neonatal Pain, Anaesthesia and Family-Centred Care",
+pgpediatricsurgery/2/11,genuinely missing,2,Presentation and Diagnosis,الأعراض والتشخيص
+pgpediatricsurgery/2/11,genuinely missing,3,Associated Anomalies and Preoperative Care,الشذوذات المصاحبة والرعاية قبل الجراحة
+pgpediatricsurgery/2/11,genuinely missing,4,Surgical Repair,الإصلاح الجراحي
+pgpediatricsurgery/2/11,genuinely missing,5,Early Postoperative Complications,المضاعفات المبكرة بعد الجراحة
+pgpediatricsurgery/2/11,genuinely missing,6,Long-Term Outcomes,النتائج طويلة الأمد
+pgpediatricsurgery/3/1,genuinely missing,1,Hypertrophic Pyloric Stenosis: Presentation and Diagnosis,تضيق البواب الضخامي: الأعراض والتشخيص
+pgpediatricsurgery/3/1,genuinely missing,2,Hypertrophic Pyloric Stenosis: Management,تضيق البواب الضخامي: العلاج
+pgpediatricsurgery/3/1,genuinely missing,3,Intussusception: Presentation and Diagnosis,الانغلاف المعوي: الأعراض والتشخيص
+pgpediatricsurgery/3/1,genuinely missing,4,Intussusception: Management,الانغلاف المعوي: العلاج
+pgpediatricsurgery/3/1,genuinely missing,5,Malrotation and Midgut Volvulus: Embryology and Presentation,سوء الدوران المعوي والانفتال المعوي الأوسط: علم الأجنة والأعراض
+pgpediatricsurgery/3/1,genuinely missing,6,Malrotation: Diagnosis and the Ladd Procedure,سوء الدوران: التشخيص وعملية لاد
+pgpediatricsurgery/4/1,genuinely missing,1,The Dilated Kidney: Antenatal Hydronephrosis and Its Vocabulary,الكلية المتوسعة: استسقاء الكلية قبل الولادة ومصطلحاته
+pgpediatricsurgery/4/1,genuinely missing,2,UPJ Obstruction and the Pyeloplasty Decision,انسداد وصلة الحويضة والحالب وقرار رأب الحويضة
+pgpediatricsurgery/4/1,genuinely missing,3,Vesicoureteral Reflux: Grades and the Reflux Paradigm,الارتجاع المثاني الحالبي: الدرجات ونموذج الارتجاع
+pgpediatricsurgery/4/1,genuinely missing,4,Urinary Tract Infection in Children: The First Infection Done Right,عدوى المسالك البولية عند الأطفال: الإصابة الأولى بشكل صحيح
+pgpediatricsurgery/4/1,genuinely missing,5,Imaging the Urinary Tract and the Long Game,تصوير المسالك البولية واللعبة الطويلة
+pgpediatricsurgery/4/1,genuinely missing,6,Prevention and Follow-Up: Keeping the Second Infection From Happening,الوقاية والمتابعة: منع حدوث العدوى الثانية
+pgpediatricsurgery/5/1,genuinely missing,1,The Child with an Abdominal Mass: Approach to Solid Tumours,الطفل ذو الكتلة البطنية: منهجية الأورام الصلبة
+pgpediatricsurgery/5/1,genuinely missing,2,"Wilms Tumour: Biology, Presentation and Imaging",ورم ويلمز: البيولوجيا والأعراض والتصوير
+pgpediatricsurgery/5/1,genuinely missing,3,Wilms Tumour: Staging and Nephrectomy,ورم ويلمز: تحديد المرحلة واستئصال الكلية
+pgpediatricsurgery/5/1,genuinely missing,4,"Wilms Tumour: Chemotherapy, Bilateral Disease and Outcomes",ورم ويلمز: العلاج الكيميائي والمرض الثنائي والنتائج
+pgpediatricsurgery/5/1,genuinely missing,5,"Neuroblastoma: Biology, Presentation and Staging",الورم الأرومي العصبي: البيولوجيا والأعراض وتحديد المرحلة
+pgpediatricsurgery/5/1,genuinely missing,6,"Neuroblastoma: Risk Stratification, Treatment and Surgery",الورم الأرومي العصبي: تصنيف الخطورة والعلاج والجراحة
+pgpediatricsurgery/6/1,genuinely missing,1,Embryology and Anatomy of the Groin and Classification of Hernias,علم الأجنة وتشريح الإربية وتصنيف الفتوق
+pgpediatricsurgery/6/1,genuinely missing,2,"Open Inguinal Hernia Repair, Incarceration and Timing",إصلاح الفتق الإربي المفتوح والاختناق والتوقيت
+pgpediatricsurgery/6/1,genuinely missing,3,Laparoscopic Hernia Repair and the Contralateral Side,إصلاح الفتق بالمنظار والجانب المقابل
+pgpediatricsurgery/6/1,genuinely missing,4,"Hydrocele: Types, Diagnosis and Management",القيلة المائية: الأنواع والتشخيص والعلاج
+pgpediatricsurgery/6/1,genuinely missing,5,Epididymal and Spermatic Cord Swellings and Types of Hydrocele,تورمات البربخ والحبل المنوي وأنواع القيلة المائية
+pgpediatricsurgery/6/1,genuinely missing,6,Umbilical Hernia and Midline Abdominal Wall Defects,الفتق السري وعيوب جدار البطن المتوسطة

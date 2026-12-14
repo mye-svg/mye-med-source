@@ -1,95 +1,110 @@
-part,class,lesson,title,title_ar,count
-pggihepatology/1/1,"catalogue lists it, pack does not hold it",2,"GERD: mechanisms, syndromes and clinical presentation",,0
-pggihepatology/1/1,"catalogue lists it, pack does not hold it",3,"Diagnosis: endoscopy, pH-impedance and manometry",,0
-pggihepatology/1/1,"catalogue lists it, pack does not hold it",4,"Erosive oesophagitis, strictures and Barrett oesophagus",,0
-pggihepatology/1/1,"catalogue lists it, pack does not hold it",5,"Treating GERD: lifestyle, acid suppression and surgery",,0
-pggihepatology/1/1,"catalogue lists it, pack does not hold it",6,Oesophageal motility disorders,,0
-pggihepatology/1/2,"catalogue lists it, pack does not hold it",3,Peptic ulcer disease: presentation and complications,,0
-pggihepatology/1/2,"catalogue lists it, pack does not hold it",4,Diagnosing Helicobacter pylori,,0
-pggihepatology/1/2,"catalogue lists it, pack does not hold it",5,Eradication therapy and resistance,,0
-pggihepatology/1/2,"catalogue lists it, pack does not hold it",6,"NSAIDs, stress ulceration and prophylaxis",,0
-pggihepatology/1/3,"catalogue lists it, pack does not hold it",3,"Gastric cancer: risk, subtypes and presentation",,0
-pggihepatology/1/3,"catalogue lists it, pack does not hold it",4,Gastric cancer: staging and treatment principles,,0
-pggihepatology/1/3,"catalogue lists it, pack does not hold it",5,Upper gastrointestinal bleeding: assessment and resuscitation,,0
-pggihepatology/1/3,"catalogue lists it, pack does not hold it",6,Endoscopic haemostasis and prevention of rebleeding,,0
-pggihepatology/2/1,"catalogue lists it, pack does not hold it",2,Coeliac disease: pathogenesis and clinical forms,,0
-pggihepatology/2/1,"catalogue lists it, pack does not hold it",3,"Coeliac disease: serology, histology and diagnosis",,0
-pggihepatology/2/1,"catalogue lists it, pack does not hold it",4,Coeliac disease: treatment and complications,,0
-pggihepatology/2/1,"catalogue lists it, pack does not hold it",5,Small intestinal bacterial overgrowth,,0
-pggihepatology/2/1,"catalogue lists it, pack does not hold it",6,"Pancreatic insufficiency, bile acid diarrhoea and short bowel",,0
-pggihepatology/2/2,"catalogue lists it, pack does not hold it",5,Acute severe colitis,,0
-pggihepatology/2/2,"catalogue lists it, pack does not hold it",6,Extraintestinal disease and surveillance,,0
-pggihepatology/2/3,"catalogue lists it, pack does not hold it",5,Colorectal cancer screening,,0
-pggihepatology/2/3,"catalogue lists it, pack does not hold it",6,Colorectal cancer: staging and treatment,,0
-pggihepatology/3/1,"catalogue lists it, pack does not hold it",2,Acute liver injury,,0
-pggihepatology/3/1,"catalogue lists it, pack does not hold it",3,Acute viral hepatitis A and E,,0
-pggihepatology/3/1,"catalogue lists it, pack does not hold it",4,Hepatitis B: serology and phases,,0
-pggihepatology/3/1,"catalogue lists it, pack does not hold it",5,Hepatitis C and chronic injury,,0
-pggihepatology/3/1,"catalogue lists it, pack does not hold it",6,Severity assessment and referral,,0
-pggihepatology/3/2,"catalogue lists it, pack does not hold it",2,Portal hypertension and varices,,0
-pggihepatology/3/2,"catalogue lists it, pack does not hold it",3,Acute variceal bleeding,,0
-pggihepatology/3/2,"catalogue lists it, pack does not hold it",4,Other consequences of portal hypertension,,0
-pggihepatology/3/2,"catalogue lists it, pack does not hold it",5,"Decompensation, nutrition and drugs to avoid",,0
-pggihepatology/3/2,"catalogue lists it, pack does not hold it",6,"Prognosis, transplant and palliative care",,0
-pggihepatology/3/3,"catalogue lists it, pack does not hold it",1,Ascites: mechanism and diagnosis,,0
-pggihepatology/3/3,"catalogue lists it, pack does not hold it",3,Spontaneous bacterial peritonitis,,0
-pggihepatology/3/3,"catalogue lists it, pack does not hold it",4,Hepatic encephalopathy: mechanism,,0
-pggihepatology/3/3,"catalogue lists it, pack does not hold it",5,Hepatic encephalopathy: treatment,,0
-pggihepatology/3/3,"catalogue lists it, pack does not hold it",6,Hepatorenal syndrome and hyponatraemia,,0
-pggihepatology/4/1,"catalogue lists it, pack does not hold it",2,Biliary colic and acute cholecystitis,,0
-pggihepatology/4/1,"catalogue lists it, pack does not hold it",3,Imaging in gallstone disease,,0
-pggihepatology/4/1,"catalogue lists it, pack does not hold it",4,Choledocholithiasis: presentation and diagnosis,,0
-pggihepatology/4/1,"catalogue lists it, pack does not hold it",5,Management of acute cholecystitis,,0
-pggihepatology/4/1,"catalogue lists it, pack does not hold it",6,Management of choledocholithiasis,,0
-pggihepatology/4/2,"catalogue lists it, pack does not hold it",2,Acute cholangitis: diagnosis and severity,,0
-pggihepatology/4/2,"catalogue lists it, pack does not hold it",3,Acute cholangitis: antibiotics and drainage,,0
-pggihepatology/4/2,"catalogue lists it, pack does not hold it",4,Post-ERCP complications,,0
-pggihepatology/4/2,"catalogue lists it, pack does not hold it",5,Obstructive jaundice: benign and malignant strictures,,0
-pggihepatology/4/2,"catalogue lists it, pack does not hold it",6,Pancreaticobiliary imaging and drainage techniques,,0
-pggihepatology/4/3,"catalogue lists it, pack does not hold it",1,Acute pancreatitis: causes and pathogenesis,,0
-pggihepatology/4/3,"catalogue lists it, pack does not hold it",3,Acute pancreatitis: early management,,0
-pggihepatology/4/3,"catalogue lists it, pack does not hold it",4,Local complications of pancreatitis,,0
-pggihepatology/4/3,"catalogue lists it, pack does not hold it",5,Chronic pancreatitis,,0
-pggihepatology/4/3,"catalogue lists it, pack does not hold it",6,Preventing recurrence and special situations,,0
-pggihepatology/5/1,"catalogue lists it, pack does not hold it",2,Acute appendicitis: imaging and management,,0
-pggihepatology/5/1,"catalogue lists it, pack does not hold it",3,Diverticular disease: uncomplicated diverticulitis,,0
-pggihepatology/5/1,"catalogue lists it, pack does not hold it",4,Complicated diverticulitis,,0
-pggihepatology/5/1,"catalogue lists it, pack does not hold it",5,Diverticular bleeding and its mimics,,0
-pggihepatology/5/1,"catalogue lists it, pack does not hold it",6,Special populations and pitfalls,,0
-pggihepatology/5/2,"catalogue lists it, pack does not hold it",2,Small bowel obstruction: assessment and management,,0
-pggihepatology/5/2,"catalogue lists it, pack does not hold it",3,Large bowel obstruction and volvulus,,0
-pggihepatology/5/2,"catalogue lists it, pack does not hold it",4,Acute mesenteric ischaemia,,0
-pggihepatology/5/2,"catalogue lists it, pack does not hold it",5,Chronic mesenteric ischaemia and ischaemic colitis,,0
-pggihepatology/5/2,"catalogue lists it, pack does not hold it",6,"Ileus, pseudo-obstruction and nutritional consequences",,0
-pggihepatology/5/3,"catalogue lists it, pack does not hold it",1,Perforated peptic ulcer,,0
-pggihepatology/5/3,"catalogue lists it, pack does not hold it",3,Intra-abdominal abscess and tertiary peritonitis,,0
-pggihepatology/5/3,"catalogue lists it, pack does not hold it",4,Inguinal hernia: anatomy and presentation,,0
-pggihepatology/5/3,"catalogue lists it, pack does not hold it",5,Complicated hernia: obstruction and strangulation,,0
-pggihepatology/5/3,"catalogue lists it, pack does not hold it",6,"Femoral, incisional and other hernias",,0
-pggihepatology/6/1,"catalogue lists it, pack does not hold it",2,Clinical features and pathophysiology,,0
-pggihepatology/6/1,"catalogue lists it, pack does not hold it",3,Management of acute liver failure,,0
-pggihepatology/6/1,"catalogue lists it, pack does not hold it",4,Prognosis and transplantation,,0
-pggihepatology/6/1,"catalogue lists it, pack does not hold it",5,Complications of acute liver failure,,0
-pggihepatology/6/1,"catalogue lists it, pack does not hold it",6,Special situations,,0
-pggihepatology/6/3,"catalogue lists it, pack does not hold it",1,Indications and timing,الدواعي والتوقيت,0
-pggihepatology/6/3,"catalogue lists it, pack does not hold it",2,Contraindications and evaluation,موانع الزراعة والتقييم,0
-pggihepatology/6/3,"catalogue lists it, pack does not hold it",3,"Donors, allocation and organ preservation",المتبرعون والتوزيع وحفظ الأعضاء,0
-pggihepatology/6/3,"catalogue lists it, pack does not hold it",4,Early complications after transplantation,المضاعفات المبكرة بعد الزراعة,0
-pggihepatology/6/3,"catalogue lists it, pack does not hold it",5,Immunosuppression and rejection,كبت المناعة والرفض,0
-pggihepatology/6/3,"catalogue lists it, pack does not hold it",6,Long-term outcomes and complications,النتائج طويلة الأمد والمضاعفات,0
-pggihepatology/7/1,"catalogue lists it, pack does not hold it",2,Therapeutic Upper Gastrointestinal Endoscopy,,0
-pggihepatology/7/1,"catalogue lists it, pack does not hold it",3,"Pre Procedure Assessment, Consent, Sedation and Antithrombotics",,0
-pggihepatology/7/1,"catalogue lists it, pack does not hold it",4,"Colonoscopy, Polypectomy and Screening",,0
-pggihepatology/7/1,"catalogue lists it, pack does not hold it",5,"Endoscopic Retrograde Cholangiopancreatography, Endoscopic Ultrasound and Small Bowel Endoscopy",,0
-pggihepatology/7/1,"catalogue lists it, pack does not hold it",6,"Complications, Quality, Safety and Competence",,0
-pggihepatology/8/1,"catalogue lists it, pack does not hold it",2,Gut Brain Interaction and the Positive Diagnosis of Functional Disorders,,0
-pggihepatology/8/1,"catalogue lists it, pack does not hold it",3,Oesophageal Motility Disorders and Reflux Disease,,0
-pggihepatology/8/1,"catalogue lists it, pack does not hold it",4,Gastric Motility and Functional Dyspepsia,,0
-pggihepatology/8/1,"catalogue lists it, pack does not hold it",5,Irritable Bowel Syndrome and Diarrhoea,,0
-pggihepatology/8/1,"catalogue lists it, pack does not hold it",6,"Constipation, Defecatory Disorders and Complex Motility Problems",,0
-pggihepatology/9/1,"catalogue lists it, pack does not hold it",2,"Nutritional Assessment, Requirements and Micronutrients",,0
-pggihepatology/9/1,"catalogue lists it, pack does not hold it",3,Enteral and Parenteral Nutrition and Refeeding Syndrome,,0
-pggihepatology/9/1,"catalogue lists it, pack does not hold it",4,Nutrition in Liver Disease,,0
-pggihepatology/9/1,"catalogue lists it, pack does not hold it",5,"Nutrition in Pancreatic, Inflammatory and Intestinal Disease",,0
-pggihepatology/9/1,"catalogue lists it, pack does not hold it",6,"Nutrition Support in Practice: Surgery, Dysphagia, Ethics and Quality",,0
-pggihepatology/6/3,"gap with no catalogue row, do not write",7,,,0
+part,class,lesson,title,title_ar
+pggihepatology/1/1,genuinely missing,2,"GERD: mechanisms, syndromes and clinical presentation",
+pggihepatology/1/1,genuinely missing,3,"Diagnosis: endoscopy, pH-impedance and manometry",
+pggihepatology/1/1,genuinely missing,4,"Erosive oesophagitis, strictures and Barrett oesophagus",
+pggihepatology/1/1,genuinely missing,5,"Treating GERD: lifestyle, acid suppression and surgery",
+pggihepatology/1/1,genuinely missing,6,Oesophageal motility disorders,
+pggihepatology/1/2,genuinely missing,1,Gastric acid secretion and mucosal defence,
+pggihepatology/1/2,genuinely missing,2,Helicobacter pylori: biology and disease,
+pggihepatology/1/2,genuinely missing,3,Peptic ulcer disease: presentation and complications,
+pggihepatology/1/2,genuinely missing,4,Diagnosing Helicobacter pylori,
+pggihepatology/1/2,genuinely missing,5,Eradication therapy and resistance,
+pggihepatology/1/2,genuinely missing,6,"NSAIDs, stress ulceration and prophylaxis",
+pggihepatology/1/3,genuinely missing,1,"Oesophageal cancer: types, risk and presentation",
+pggihepatology/1/3,genuinely missing,2,Oesophageal cancer: staging and management principles,
+pggihepatology/1/3,genuinely missing,3,"Gastric cancer: risk, subtypes and presentation",
+pggihepatology/1/3,genuinely missing,4,Gastric cancer: staging and treatment principles,
+pggihepatology/1/3,genuinely missing,5,Upper gastrointestinal bleeding: assessment and resuscitation,
+pggihepatology/1/3,genuinely missing,6,Endoscopic haemostasis and prevention of rebleeding,
+pggihepatology/2/1,genuinely missing,1,Approach to malabsorption,
+pggihepatology/2/1,genuinely missing,2,Coeliac disease: pathogenesis and clinical forms,
+pggihepatology/2/1,genuinely missing,3,"Coeliac disease: serology, histology and diagnosis",
+pggihepatology/2/1,genuinely missing,4,Coeliac disease: treatment and complications,
+pggihepatology/2/1,genuinely missing,5,Small intestinal bacterial overgrowth,
+pggihepatology/2/1,genuinely missing,6,"Pancreatic insufficiency, bile acid diarrhoea and short bowel",
+pggihepatology/2/2,genuinely missing,1,Epidemiology and pathogenesis,
+pggihepatology/2/2,genuinely missing,2,Ulcerative colitis,
+pggihepatology/2/2,genuinely missing,3,Crohn disease,
+pggihepatology/2/2,genuinely missing,4,Diagnosis and excluding mimics,
+pggihepatology/2/2,genuinely missing,5,Acute severe colitis,
+pggihepatology/2/2,genuinely missing,6,Extraintestinal disease and surveillance,
+pggihepatology/2/3,genuinely missing,1,Acute diarrhoea: assessment and fluids,
+pggihepatology/2/3,genuinely missing,2,Specific pathogens,
+pggihepatology/2/3,genuinely missing,3,Special settings,
+pggihepatology/2/3,genuinely missing,4,Chronic diarrhoea and the colon,
+pggihepatology/2/3,genuinely missing,5,Colorectal cancer screening,
+pggihepatology/2/3,genuinely missing,6,Colorectal cancer: staging and treatment,
+pggihepatology/3/1,genuinely missing,1,Reading liver tests,
+pggihepatology/3/1,genuinely missing,2,Acute liver injury,
+pggihepatology/3/1,genuinely missing,3,Acute viral hepatitis A and E,
+pggihepatology/3/1,genuinely missing,4,Hepatitis B: serology and phases,
+pggihepatology/3/1,genuinely missing,5,Hepatitis C and chronic injury,
+pggihepatology/3/1,genuinely missing,6,Severity assessment and referral,
+pggihepatology/3/2,genuinely missing,1,Recognising cirrhosis and grading severity,
+pggihepatology/3/2,genuinely missing,2,Portal hypertension and varices,
+pggihepatology/3/2,genuinely missing,3,Acute variceal bleeding,
+pggihepatology/3/2,genuinely missing,4,Other consequences of portal hypertension,
+pggihepatology/3/2,genuinely missing,5,"Decompensation, nutrition and drugs to avoid",
+pggihepatology/3/2,genuinely missing,6,"Prognosis, transplant and palliative care",
+pggihepatology/3/3,genuinely missing,1,Ascites: mechanism and diagnosis,
+pggihepatology/3/3,genuinely missing,2,Ascites: management,
+pggihepatology/3/3,genuinely missing,3,Spontaneous bacterial peritonitis,
+pggihepatology/3/3,genuinely missing,4,Hepatic encephalopathy: mechanism,
+pggihepatology/3/3,genuinely missing,5,Hepatic encephalopathy: treatment,
+pggihepatology/3/3,genuinely missing,6,Hepatorenal syndrome and hyponatraemia,
+pggihepatology/4/1,genuinely missing,1,"Gallstone disease: types, risk factors and natural history",
+pggihepatology/4/1,genuinely missing,2,Biliary colic and acute cholecystitis,
+pggihepatology/4/1,genuinely missing,3,Imaging in gallstone disease,
+pggihepatology/4/1,genuinely missing,4,Choledocholithiasis: presentation and diagnosis,
+pggihepatology/4/1,genuinely missing,5,Management of acute cholecystitis,
+pggihepatology/4/1,genuinely missing,6,Management of choledocholithiasis,
+pggihepatology/4/2,genuinely missing,1,Acute cholangitis: pathogenesis and presentation,
+pggihepatology/4/2,genuinely missing,2,Acute cholangitis: diagnosis and severity,
+pggihepatology/4/2,genuinely missing,3,Acute cholangitis: antibiotics and drainage,
+pggihepatology/4/2,genuinely missing,4,Post-ERCP complications,
+pggihepatology/4/2,genuinely missing,5,Obstructive jaundice: benign and malignant strictures,
+pggihepatology/4/2,genuinely missing,6,Pancreaticobiliary imaging and drainage techniques,
+pggihepatology/4/3,genuinely missing,1,Acute pancreatitis: causes and pathogenesis,
+pggihepatology/4/3,genuinely missing,2,Acute pancreatitis: diagnosis and severity,
+pggihepatology/4/3,genuinely missing,3,Acute pancreatitis: early management,
+pggihepatology/4/3,genuinely missing,4,Local complications of pancreatitis,
+pggihepatology/4/3,genuinely missing,5,Chronic pancreatitis,
+pggihepatology/4/3,genuinely missing,6,Preventing recurrence and special situations,
+pggihepatology/5/1,genuinely missing,1,Acute appendicitis: presentation and assessment,
+pggihepatology/5/1,genuinely missing,2,Acute appendicitis: imaging and management,
+pggihepatology/5/1,genuinely missing,3,Diverticular disease: uncomplicated diverticulitis,
+pggihepatology/5/1,genuinely missing,4,Complicated diverticulitis,
+pggihepatology/5/1,genuinely missing,5,Diverticular bleeding and its mimics,
+pggihepatology/5/1,genuinely missing,6,Special populations and pitfalls,
+pggihepatology/5/2,genuinely missing,1,Small bowel obstruction: causes and consequences,
+pggihepatology/5/2,genuinely missing,2,Small bowel obstruction: assessment and management,
+pggihepatology/5/2,genuinely missing,3,Large bowel obstruction and volvulus,
+pggihepatology/5/2,genuinely missing,4,Acute mesenteric ischaemia,
+pggihepatology/5/2,genuinely missing,5,Chronic mesenteric ischaemia and ischaemic colitis,
+pggihepatology/5/2,genuinely missing,6,"Ileus, pseudo-obstruction and nutritional consequences",
+pggihepatology/5/3,genuinely missing,1,Perforated peptic ulcer,
+pggihepatology/5/3,genuinely missing,2,Secondary peritonitis and source control,
+pggihepatology/5/3,genuinely missing,3,Intra-abdominal abscess and tertiary peritonitis,
+pggihepatology/5/3,genuinely missing,4,Inguinal hernia: anatomy and presentation,
+pggihepatology/5/3,genuinely missing,5,Complicated hernia: obstruction and strangulation,
+pggihepatology/5/3,genuinely missing,6,"Femoral, incisional and other hernias",
+pggihepatology/6/1,genuinely missing,1,Definition and causes of acute liver failure,
+pggihepatology/6/1,genuinely missing,2,Clinical features and pathophysiology,
+pggihepatology/6/1,genuinely missing,3,Management of acute liver failure,
+pggihepatology/6/1,genuinely missing,4,Prognosis and transplantation,
+pggihepatology/6/1,genuinely missing,5,Complications of acute liver failure,
+pggihepatology/6/1,genuinely missing,6,Special situations,
+pggihepatology/7/1,genuinely missing,2,Therapeutic Upper Gastrointestinal Endoscopy,
+pggihepatology/7/1,genuinely missing,3,"Pre Procedure Assessment, Consent, Sedation and Antithrombotics",
+pggihepatology/7/1,genuinely missing,4,"Colonoscopy, Polypectomy and Screening",
+pggihepatology/7/1,genuinely missing,5,"Endoscopic Retrograde Cholangiopancreatography, Endoscopic Ultrasound and Small Bowel Endoscopy",
+pggihepatology/7/1,genuinely missing,6,"Complications, Quality, Safety and Competence",
+pggihepatology/8/1,genuinely missing,2,Gut Brain Interaction and the Positive Diagnosis of Functional Disorders,
+pggihepatology/8/1,genuinely missing,3,Oesophageal Motility Disorders and Reflux Disease,
+pggihepatology/8/1,genuinely missing,4,Gastric Motility and Functional Dyspepsia,
+pggihepatology/8/1,genuinely missing,5,Irritable Bowel Syndrome and Diarrhoea,
+pggihepatology/8/1,genuinely missing,6,"Constipation, Defecatory Disorders and Complex Motility Problems",
+pggihepatology/9/1,genuinely missing,2,"Nutritional Assessment, Requirements and Micronutrients",
+pggihepatology/9/1,genuinely missing,3,Enteral and Parenteral Nutrition and Refeeding Syndrome,
+pggihepatology/9/1,genuinely missing,5,"Nutrition in Pancreatic, Inflammatory and Intestinal Disease",
+pggihepatology/9/1,genuinely missing,6,"Nutrition Support in Practice: Surgery, Dysphagia, Ethics and Quality",

@@ -1,106 +1,89 @@
-part,class,lesson,title,title_ar,count
-pgchest/1/1,"catalogue lists it, pack does not hold it",2,"Diagnosis: spirometry, reversibility and provocation",,0
-pgchest/1/1,"catalogue lists it, pack does not hold it",3,Acute asthma: assessment and severity,,0
-pgchest/1/1,"catalogue lists it, pack does not hold it",4,Treating the acute attack,,0
-pgchest/1/1,"catalogue lists it, pack does not hold it",5,Chronic asthma: controller therapy,,0
-pgchest/1/1,"catalogue lists it, pack does not hold it",6,Severe and difficult-to-treat asthma,,0
-pgchest/1/2,"catalogue lists it, pack does not hold it",3,Stable COPD: smoking cessation and inhaled therapy,,0
-pgchest/1/2,"catalogue lists it, pack does not hold it",4,"Non-pharmacological care: oxygen, rehabilitation and surgery",,0
-pgchest/1/2,"catalogue lists it, pack does not hold it",5,Acute exacerbation of COPD,,0
-pgchest/1/2,"catalogue lists it, pack does not hold it",6,"Comorbidities, prognosis and supportive care",,0
-pgchest/1/3,"catalogue lists it, pack does not hold it",3,Cystic fibrosis: genetics and multisystem disease,,0
-pgchest/1/3,"catalogue lists it, pack does not hold it",4,Cystic fibrosis: pulmonary care and advanced disease,,0
-pgchest/1/3,"catalogue lists it, pack does not hold it",5,Allergic bronchopulmonary aspergillosis,,0
-pgchest/1/3,"catalogue lists it, pack does not hold it",6,Small-airway disease and obstruction that is not asthma or COPD,,0
-pgchest/2/1,"catalogue lists it, pack does not hold it",2,Clinical assessment and severity scoring,,0
-pgchest/2/1,"catalogue lists it, pack does not hold it",3,Diagnosis: imaging and microbiology,,0
-pgchest/2/1,"catalogue lists it, pack does not hold it",4,Site of care and empirical treatment,,0
-pgchest/2/1,"catalogue lists it, pack does not hold it",5,Non-resolving and recurrent pneumonia,,0
-pgchest/2/1,"catalogue lists it, pack does not hold it",6,Prevention and special hosts,,0
-pgchest/2/2,"catalogue lists it, pack does not hold it",5,Drug resistance,,0
-pgchest/2/2,"catalogue lists it, pack does not hold it",6,"HIV, infection control and public health",,0
-pgchest/2/3,"catalogue lists it, pack does not hold it",5,MYE MED · Page 1,,0
-pgchest/2/3,"catalogue lists it, pack does not hold it",6,Special settings and follow-up,,0
-pgchest/3/1,"catalogue lists it, pack does not hold it",5,"Oxygen, Rehabilitation, Transplant and Infection",,0
-pgchest/3/1,"catalogue lists it, pack does not hold it",6,Monitoring and prognosis,,0
-pgchest/3/2,"catalogue lists it, pack does not hold it",2,Sarcoidosis: treatment and organ-specific disease,,0
-pgchest/3/2,"catalogue lists it, pack does not hold it",3,Connective tissue disease-associated interstitial lung disease,,0
-pgchest/3/2,"catalogue lists it, pack does not hold it",4,Systemic sclerosis and pulmonary vascular disease,,0
-pgchest/3/2,"catalogue lists it, pack does not hold it",5,Assessment and multidisciplinary diagnosis,,0
-pgchest/3/2,"catalogue lists it, pack does not hold it",6,Managing connective tissue disease-associated disease,,0
-pgchest/3/3,"catalogue lists it, pack does not hold it",1,Occupational asthma and the pneumoconioses,,0
-pgchest/3/3,"catalogue lists it, pack does not hold it",3,Hypersensitivity pneumonitis and other occupational lung disease,,0
-pgchest/3/3,"catalogue lists it, pack does not hold it",4,Drug-induced lung disease: patterns and culprits,,0
-pgchest/3/3,"catalogue lists it, pack does not hold it",5,Diagnosis and management of drug-induced lung disease,,0
-pgchest/3/3,"catalogue lists it, pack does not hold it",6,"Prevention, surveillance and compensation",,0
-pgchest/4/1,"catalogue lists it, pack does not hold it",2,Clinical presentation and pretest probability,,0
-pgchest/4/1,"catalogue lists it, pack does not hold it",3,D-dimer testing,,0
-pgchest/4/1,"catalogue lists it, pack does not hold it",4,Imaging: CT pulmonary angiography and alternatives,,0
-pgchest/4/1,"catalogue lists it, pack does not hold it",5,Risk stratification after diagnosis,,0
-pgchest/4/1,"catalogue lists it, pack does not hold it",6,Diagnostic pitfalls and follow-up,,0
-pgchest/4/2,"catalogue lists it, pack does not hold it",2,Thrombolysis and reperfusion,,0
-pgchest/4/2,"catalogue lists it, pack does not hold it",3,Risk-adjusted care and low-risk pulmonary embolism,,0
-pgchest/4/2,"catalogue lists it, pack does not hold it",4,Duration of anticoagulation,,0
-pgchest/4/2,"catalogue lists it, pack does not hold it",5,Thrombophilia testing,,0
-pgchest/4/2,"catalogue lists it, pack does not hold it",6,Special situations,,0
-pgchest/4/3,"catalogue lists it, pack does not hold it",1,Classification of pulmonary hypertension,,0
-pgchest/4/3,"catalogue lists it, pack does not hold it",3,Treatment of pulmonary arterial hypertension,,0
-pgchest/4/3,"catalogue lists it, pack does not hold it",4,Chronic thromboembolic pulmonary hypertension,,0
-pgchest/4/3,"catalogue lists it, pack does not hold it",5,Pulmonary hypertension from left heart and lung disease,,0
-pgchest/4/3,"catalogue lists it, pack does not hold it",6,Special situations and pregnancy,,0
-pgchest/5/2,"catalogue lists it, pack does not hold it",1,Physiology of positive pressure ventilation,فسيولوجيا التهوية بالضغط الإيجابي,0
-pgchest/5/2,"catalogue lists it, pack does not hold it",2,"Ventilator modes, initial settings and dyssynchrony",أنماط جهاز التنفس والإعدادات الأولية وعدم التزامن,0
-pgchest/5/2,"catalogue lists it, pack does not hold it",3,Lung-protective ventilation and ARDS management,التهوية الحامية للرئة وإدارة متلازمة الضائقة التنفسية الحادة,0
-pgchest/5/2,"catalogue lists it, pack does not hold it",4,"Sedation, neuromuscular blockade, prone positioning and ECMO",التهدئة والحصار العصبي العضلي والوضع على البطن والأكسجة الغشائية,0
-pgchest/5/2,"catalogue lists it, pack does not hold it",5,"Weaning, extubation and prolonged ventilation",الفطام وإزالة الأنبوب والتهوية المطولة,0
-pgchest/5/2,"catalogue lists it, pack does not hold it",6,Complications of mechanical ventilation,مضاعفات التنفس الصناعي,0
-pgchest/5/3,"catalogue lists it, pack does not hold it",1,Sleep physiology and the language of sleep studies,فسيولوجيا النوم ولغة دراسات النوم,0
-pgchest/5/3,"catalogue lists it, pack does not hold it",2,"Obstructive sleep apnoea: mechanism, phenotypes and consequences",انقطاع النفس الانسدادي النومي: الآلية والأنماط والعواقب,0
-pgchest/5/3,"catalogue lists it, pack does not hold it",3,"Diagnosis, severity assessment and differential diagnosis",التشخيص وتقدير الشدة والتشخيص التفريقي,0
-pgchest/5/3,"catalogue lists it, pack does not hold it",4,Treating obstructive sleep apnoea,علاج انقطاع النفس الانسدادي النومي,0
-pgchest/5/3,"catalogue lists it, pack does not hold it",5,Obesity hypoventilation syndrome,متلازمة نقص التهوية بالسمنة,0
-pgchest/5/3,"catalogue lists it, pack does not hold it",6,"Central sleep apnoea, overlap syndromes and special situations",انقطاع النفس النومي المركزي ومتلازمات التداخل والحالات الخاصة,0
-pgchest/5/3,"catalogue lists it, pack does not hold it",7,Sleep physiology and the language of sleep,,0
-pgchest/5/3,"catalogue lists it, pack does not hold it",8,"Obstructive sleep apnoea: mechanism,",,0
-pgchest/6/2,"catalogue lists it, pack does not hold it",1,"Treatment planning: stage, fitness and the multidisciplinary decision",تخطيط العلاج: المرحلة واللياقة والقرار متعدد التخصصات,0
-pgchest/6/2,"catalogue lists it, pack does not hold it",2,Surgery for non-small cell lung cancer,جراحة سرطان الرئة غير صغير الخلايا,0
-pgchest/6/2,"catalogue lists it, pack does not hold it",3,Radiotherapy and chemoradiation,العلاج الإشعاعي والكيميائي الإشعاعي,0
-pgchest/6/2,"catalogue lists it, pack does not hold it",4,"Systemic therapy: chemotherapy, targeted agents and immunotherapy",العلاج الجهازي: الكيميائي والأدوية الموجهة والعلاج المناعي,0
-pgchest/6/2,"catalogue lists it, pack does not hold it",5,Treating small cell lung cancer,علاج سرطان الرئة صغير الخلايا,0
-pgchest/6/2,"catalogue lists it, pack does not hold it",6,Complications of lung cancer and their emergencies,مضاعفات سرطان الرئة وطوارئه,0
-pgchest/6/3,"catalogue lists it, pack does not hold it",1,Approach to the patient with a pleural effusion,منهجية المريض المصاب بانصباب جنبي,0
-pgchest/6/3,"catalogue lists it, pack does not hold it",2,Malignant pleural effusion and mesothelioma,الانصباب الجنبي الخبيث والورم المتوسطة,0
-pgchest/6/3,"catalogue lists it, pack does not hold it",3,Parapneumonic effusion and empyema,الانصباب جنب الالتهاب الرئوي والدبيلة,0
-pgchest/6/3,"catalogue lists it, pack does not hold it",4,Pneumothorax,الاسترواح الصدري,0
-pgchest/6/3,"catalogue lists it, pack does not hold it",5,Pleural procedures and their complications,إجراءات الجنبة ومضاعفاتها,0
-pgchest/6/3,"catalogue lists it, pack does not hold it",6,Tuberculous and other specific pleural diseases,أمراض الجنبة الدرنية والنوعية الأخرى,0
-pgchest/7/1,"catalogue lists it, pack does not hold it",2,"Pneumoconioses: Silica, Coal and Asbestos",,0
-pgchest/7/1,"catalogue lists it, pack does not hold it",3,Occupational Asthma and Hypersensitivity Pneumonitis,,0
-pgchest/7/1,"catalogue lists it, pack does not hold it",4,Environmental and Inhalational Lung Disease,,0
-pgchest/7/1,"catalogue lists it, pack does not hold it",5,Other Occupational Lung Diseases and Lung Cancer,,0
-pgchest/7/1,"catalogue lists it, pack does not hold it",6,"Prevention, Surveillance and Medicolegal Practice",,0
-pgchest/8/1,"catalogue lists it, pack does not hold it",2,Spirometry and Flow Volume Loops,,0
-pgchest/8/1,"catalogue lists it, pack does not hold it",3,"Lung Volumes, Diffusing Capacity and Blood Gases",,0
-pgchest/8/1,"catalogue lists it, pack does not hold it",4,"Provocation, Exercise and Functional Tests",,0
-pgchest/8/1,"catalogue lists it, pack does not hold it",5,Chest Radiography and Computed Tomography Patterns,,0
-pgchest/8/1,"catalogue lists it, pack does not hold it",6,"Other Imaging, Radiation Safety and Test Selection",,0
-pgchest/9/1,"catalogue lists it, pack does not hold it",2,"Congenital Lung and Airway Disorders, Cystic Fibrosis and Ciliary Disease",,0
-pgchest/9/1,"catalogue lists it, pack does not hold it",3,Neuromuscular Respiratory Failure,,0
-pgchest/9/1,"catalogue lists it, pack does not hold it",4,Non Invasive Ventilation and Cough Assistance,,0
-pgchest/9/1,"catalogue lists it, pack does not hold it",5,"Chest Wall Disease, Obesity Hypoventilation and Reduced Reserve",,0
-pgchest/9/1,"catalogue lists it, pack does not hold it",6,"Emergency Planning, Transition and Palliative Care",,0
-pgchest/10/1,"catalogue lists it, pack does not hold it",2,Oxygen Therapy and Ventilatory Support Safety,,0
-pgchest/10/1,"catalogue lists it, pack does not hold it",3,"Medication, Inhaler and Device Safety",,0
-pgchest/10/1,"catalogue lists it, pack does not hold it",4,Procedural Safety and Consent,,0
-pgchest/10/1,"catalogue lists it, pack does not hold it",5,Infection Control and Antimicrobial Stewardship,,0
-pgchest/10/1,"catalogue lists it, pack does not hold it",6,"Candour, Error Reporting, End of Life and Professional Conduct",,0
-pgchest/5/3,"gap with no catalogue row, do not write",9,,,0
-pgchest/5/3,"gap with no catalogue row, do not write",10,,,0
-pgchest/5/3,"gap with no catalogue row, do not write",11,,,0
-pgchest/5/3,"gap with no catalogue row, do not write",12,,,0
-pgchest/6/3,"gap with no catalogue row, do not write",7,,,0
-pgchest/6/3,"gap with no catalogue row, do not write",8,,,0
-pgchest/6/3,"gap with no catalogue row, do not write",9,,,0
-pgchest/6/3,"gap with no catalogue row, do not write",10,,,0
-pgchest/6/3,"gap with no catalogue row, do not write",11,,,0
-pgchest/6/3,"gap with no catalogue row, do not write",12,,,0
+part,class,lesson,title,title_ar
+pgchest/1/1,genuinely missing,1,Airway inflammation and asthma phenotypes,
+pgchest/1/1,genuinely missing,2,"Diagnosis: spirometry, reversibility and provocation",
+pgchest/1/1,genuinely missing,3,Acute asthma: assessment and severity,
+pgchest/1/1,genuinely missing,4,Treating the acute attack,
+pgchest/1/1,genuinely missing,5,Chronic asthma: controller therapy,
+pgchest/1/1,genuinely missing,6,Severe and difficult-to-treat asthma,
+pgchest/1/2,genuinely missing,1,Chronic obstructive pulmonary disease: definition and pathology,
+pgchest/1/2,genuinely missing,2,"Diagnosis, spirometry and assessment",
+pgchest/1/2,genuinely missing,3,Stable COPD: smoking cessation and inhaled therapy,
+pgchest/1/2,genuinely missing,4,"Non-pharmacological care: oxygen, rehabilitation and surgery",
+pgchest/1/2,genuinely missing,5,Acute exacerbation of COPD,
+pgchest/1/2,genuinely missing,6,"Comorbidities, prognosis and supportive care",
+pgchest/1/3,genuinely missing,1,Bronchiectasis: pathogenesis and causes,
+pgchest/1/3,genuinely missing,2,"Bronchiectasis: diagnosis, clearance and exacerbations",
+pgchest/1/3,genuinely missing,3,Cystic fibrosis: genetics and multisystem disease,
+pgchest/1/3,genuinely missing,4,Cystic fibrosis: pulmonary care and advanced disease,
+pgchest/1/3,genuinely missing,5,Allergic bronchopulmonary aspergillosis,
+pgchest/1/3,genuinely missing,6,Small-airway disease and obstruction that is not asthma or COPD,
+pgchest/2/1,genuinely missing,1,"Epidemiology, pathogens and pathogenesis",
+pgchest/2/1,genuinely missing,2,Clinical assessment and severity scoring,
+pgchest/2/1,genuinely missing,3,Diagnosis: imaging and microbiology,
+pgchest/2/1,genuinely missing,4,Site of care and empirical treatment,
+pgchest/2/1,genuinely missing,5,Non-resolving and recurrent pneumonia,
+pgchest/2/1,genuinely missing,6,Prevention and special hosts,
+pgchest/2/2,genuinely missing,1,"Transmission, latency and risk groups",
+pgchest/2/2,genuinely missing,2,Microbiological diagnosis,
+pgchest/2/2,genuinely missing,3,Radiology and extrapulmonary disease,
+pgchest/2/2,genuinely missing,4,Standard treatment and adherence,
+pgchest/2/2,genuinely missing,5,Drug resistance,
+pgchest/2/2,genuinely missing,6,"HIV, infection control and public health",
+pgchest/2/3,genuinely missing,1,Parapneumonic effusion and empyema,
+pgchest/2/3,genuinely missing,2,Pleural fluid analysis,
+pgchest/2/3,genuinely missing,3,Drainage and intrapleural therapy,
+pgchest/2/3,genuinely missing,4,Lung abscess: presentation,
+pgchest/2/3,genuinely missing,5,Lung abscess: management,
+pgchest/2/3,genuinely missing,5,MYE MED · Page 1,
+pgchest/2/3,genuinely missing,6,Special settings and follow-up,
+pgchest/3/1,genuinely missing,5,Non-fibrotic interstitial disease,
+pgchest/3/1,genuinely missing,6,Monitoring and prognosis,
+pgchest/3/2,genuinely missing,1,Sarcoidosis: presentation and diagnosis,
+pgchest/3/2,genuinely missing,2,Sarcoidosis: treatment and organ-specific disease,
+pgchest/3/2,genuinely missing,3,Connective tissue disease-associated interstitial lung disease,
+pgchest/3/2,genuinely missing,4,Systemic sclerosis and pulmonary vascular disease,
+pgchest/3/2,genuinely missing,5,Assessment and multidisciplinary diagnosis,
+pgchest/3/2,genuinely missing,6,Managing connective tissue disease-associated disease,
+pgchest/3/3,genuinely missing,1,Occupational asthma and the pneumoconioses,
+pgchest/3/3,genuinely missing,2,Asbestos-related disease and other fibres,
+pgchest/3/3,genuinely missing,3,Hypersensitivity pneumonitis and other occupational lung disease,
+pgchest/3/3,genuinely missing,4,Drug-induced lung disease: patterns and culprits,
+pgchest/3/3,genuinely missing,5,Diagnosis and management of drug-induced lung disease,
+pgchest/3/3,genuinely missing,6,"Prevention, surveillance and compensation",
+pgchest/4/1,genuinely missing,1,Pulmonary embolism: risk factors and pathophysiology,
+pgchest/4/1,genuinely missing,2,Clinical presentation and pretest probability,
+pgchest/4/1,genuinely missing,3,D-dimer testing,
+pgchest/4/1,genuinely missing,4,Imaging: CT pulmonary angiography and alternatives,
+pgchest/4/1,genuinely missing,5,Risk stratification after diagnosis,
+pgchest/4/1,genuinely missing,6,Diagnostic pitfalls and follow-up,
+pgchest/4/2,genuinely missing,1,Immediate anticoagulation for pulmonary embolism,
+pgchest/4/2,genuinely missing,2,Thrombolysis and reperfusion,
+pgchest/4/2,genuinely missing,3,Risk-adjusted care and low-risk pulmonary embolism,
+pgchest/4/2,genuinely missing,4,Duration of anticoagulation,
+pgchest/4/2,genuinely missing,5,Thrombophilia testing,
+pgchest/4/2,genuinely missing,6,Special situations,
+pgchest/4/3,genuinely missing,1,Classification of pulmonary hypertension,
+pgchest/4/3,genuinely missing,2,Pulmonary arterial hypertension: diagnosis,
+pgchest/4/3,genuinely missing,3,Treatment of pulmonary arterial hypertension,
+pgchest/4/3,genuinely missing,4,Chronic thromboembolic pulmonary hypertension,
+pgchest/4/3,genuinely missing,5,Pulmonary hypertension from left heart and lung disease,
+pgchest/4/3,genuinely missing,6,Special situations and pregnancy,
+pgchest/7/1,genuinely missing,2,"Pneumoconioses: Silica, Coal and Asbestos",
+pgchest/7/1,genuinely missing,3,Occupational Asthma and Hypersensitivity Pneumonitis,
+pgchest/7/1,genuinely missing,5,Other Occupational Lung Diseases and Lung Cancer,
+pgchest/7/1,genuinely missing,6,"Prevention, Surveillance and Medicolegal Practice",
+pgchest/8/1,genuinely missing,2,Spirometry and Flow Volume Loops,
+pgchest/8/1,genuinely missing,3,"Lung Volumes, Diffusing Capacity and Blood Gases",
+pgchest/8/1,genuinely missing,4,"Provocation, Exercise and Functional Tests",
+pgchest/8/1,genuinely missing,5,Chest Radiography and Computed Tomography Patterns,
+pgchest/8/1,genuinely missing,6,"Other Imaging, Radiation Safety and Test Selection",
+pgchest/9/1,genuinely missing,2,"Congenital Lung and Airway Disorders, Cystic Fibrosis and Ciliary Disease",
+pgchest/9/1,genuinely missing,3,Neuromuscular Respiratory Failure,
+pgchest/9/1,genuinely missing,4,Non Invasive Ventilation and Cough Assistance,
+pgchest/9/1,genuinely missing,5,"Chest Wall Disease, Obesity Hypoventilation and Reduced Reserve",
+pgchest/9/1,genuinely missing,6,"Emergency Planning, Transition and Palliative Care",
+pgchest/10/1,genuinely missing,2,Oxygen Therapy and Ventilatory Support Safety,
+pgchest/10/1,genuinely missing,3,"Medication, Inhaler and Device Safety",
+pgchest/10/1,genuinely missing,4,Procedural Safety and Consent,
+pgchest/10/1,genuinely missing,5,Infection Control and Antimicrobial Stewardship,
+pgchest/10/1,genuinely missing,6,"Candour, Error Reporting, End of Life and Professional Conduct",
