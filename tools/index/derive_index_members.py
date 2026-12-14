@@ -57,7 +57,7 @@ def find_zip(tree, subj, c, p):
     return None
 
 
-def derive(tree, index_path, write=False):
+def derive(tree, index_path, write=False, add_missing_rows=False):
     with open(index_path, encoding='utf-8') as f:
         idx = json.load(f)
     rep = {
@@ -66,6 +66,7 @@ def derive(tree, index_path, write=False):
         'aux_removed': 0, 'aux_added': 0, 'aux_unchanged': 0,
         'non_member_entries_left': 0,
         'unmatched': [], 'changed': [], 'non_member_examples': [],
+        'parts_extended': 0, 'rows_added': 0, 'added_titles_derived': 0,
     }
     for subj, s in idx.get('subjects', {}).items():
         for c, ch in s.get('chapters', {}).items():
@@ -106,12 +107,46 @@ def derive(tree, index_path, write=False):
 
                 rows = {r['n']: r for r in part.get('lessons', []) if isinstance(r.get('n'), int)}
                 extra = sorted(set(lessons) - set(rows))
-                if extra:
+                if extra and not add_missing_rows:
                     rep['parts_unmatched'] += 1
                     rep['unmatched'].append({'part': key,
                                              'reason': 'zip carries lesson numbers the index has no row for: %s'
                                                        % extra[:10]})
                     continue
+                if extra:
+                    # The pack exists, so the catalogue is the thing that is short. The row is
+                    # added from the member the pack carries; the English title is DERIVED from
+                    # that member's own name and is marked as derived, and no Arabic title is
+                    # written - that is the owner's language and his call.
+                    for n in extra:
+                        member = lessons[n].get('en') or lessons[n].get('ar')
+                        base = member.split('/')[-1]
+                        base = re.sub(r'\.pdf$', '', base, flags=re.I)
+                        base = re.sub(r'_(en|ar)$', '', base, flags=re.I)
+                        base = re.sub(r'^L\d{1,3}[_.]?', '', base)
+                        title = re.sub(r'[_]+', ' ', base).strip()
+                        # A blank name shows a student an empty line, which reads as broken;
+                        # the lesson's own number is a label from the pack, not an invention.
+                        # No Arabic title is ever written here.
+                        derived = bool(title)
+                        if not title:
+                            title = 'Lesson %d' % n
+                        row = {'n': n, 'title_en': title}
+                        if lessons[n].get('en'):
+                            row['en'] = lessons[n]['en']
+                        if lessons[n].get('ar'):
+                            row['ar'] = lessons[n]['ar']
+                        row['title_source'] = ('derived from the pack member name' if derived
+                                               else 'number only - title still to be written')
+                        part.setdefault('lessons', []).append(row)
+                        rows[n] = row
+                        rep['rows_added'] += 1
+                        if derived:
+                            rep['added_titles_derived'] += 1
+                        else:
+                            rep['added_titles_number_only'] = rep.get('added_titles_number_only', 0) + 1
+                    part['lessons'].sort(key=lambda r: r.get('n', 0))
+                    rep['parts_extended'] += 1
                 # The other direction matters just as much: a row whose number the zip does not
                 # carry promises a lesson that is not in the pack. Leaving those rows alone and
                 # still calling the part rewritten left 772 recorded paths pointing at members
@@ -181,14 +216,19 @@ def main():
     ap.add_argument('--index', default='content-index.json')
     ap.add_argument('--write', action='store_true')
     ap.add_argument('--report', default=None)
+    ap.add_argument('--add-missing-rows', action='store_true',
+                    help='add a row for every lesson number the pack carries and the index does '
+                         'not, with the English title derived from the member name')
     a = ap.parse_args()
     ipath = os.path.join(a.tree, a.index)
-    rep = derive(a.tree, ipath, write=a.write)
+    rep = derive(a.tree, ipath, write=a.write, add_missing_rows=a.add_missing_rows)
     print('parts: %d' % rep['parts'])
     print('rewritten: %d   left unmatched: %d' % (rep['parts_rewritten'], rep['parts_unmatched']))
     print('lesson paths fixed: %d (unchanged %d)' % (rep['lesson_paths_fixed'], rep['lesson_paths_unchanged']))
     print('aux paths removed: %d   added: %d   unchanged: %d' % (rep['aux_removed'], rep['aux_added'], rep['aux_unchanged']))
     print('non-member entries left untouched: %d' % rep['non_member_entries_left'])
+    print('rows added for packs the catalogue was short of: %d across %d parts (English titles derived from member names)'
+          % (rep['rows_added'], rep['parts_extended']))
     print('ten largest parts changed:')
     for c in rep['changed'][:10]:
         print('  %-14s lesson_paths %3d  aux -%3d +%3d' % (c['part'], c['lesson_paths'], c['aux_removed'], c['aux_added']))
