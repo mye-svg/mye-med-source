@@ -175,10 +175,22 @@ Every button, including chips and submit inputs, also gets the theme edge from t
 
 ## 7. Type
 
-**Family** (`identity`): `"IBM Plex Sans Arabic", "IBM Plex Sans", NEM, CairoVar, Cairo, system-ui,
-sans-serif`, with emoji fallbacks. It is self-hosted, not fetched from a CDN: nine `woff2` files in
-`/vendor/`, split by script and weight, `plexar-400/500/700.woff2` and `plexar-ar-400/700.woff2` for
-Arabic, `plexlat-400/500/700.woff2` and `plexsans-la-400-700.woff2` for Latin.
+**Family** (`identity`, the inline style block in `index.html`): `"IBM Plex Sans Arabic", "IBM Plex
+Sans", NEM, CairoVar, Cairo, system-ui, sans-serif`, with emoji fallbacks. It is self-hosted, not
+fetched from a CDN: seven `woff2` files under `/vendor/`. `plexar-400/500/700.woff2` cover the
+Arabic range (U+0600-06FF and the Arabic presentation forms), `plexlat-400/500/700.woff2` cover
+Latin, and `noto-emoji.woff2` covers symbols.
+
+Where the face is actually declared matters. `css/app-66770de752.css` carries only the Latin display
+families (IBM Plex Mono, Space Grotesk, Source Serif 4, Newsreader, Inter, IBM Plex Sans), and
+`stylec2.css` declares no `font-family` at all. The Arabic face comes from the identity layer in
+`index.html`, which sets `--font` with `!important` on `:root:root:root` and applies it to `html,
+body,button,input,select,textarea`. A screen that puts one of the Latin families on an element that
+contains Arabic drops that text to the device font.
+
+Checked in Chrome against the live site on 2026-12-14: `body` computes to the stack above, the 400
+and 700 Arabic faces are requested and return 200, and every Arabic string on the home page resolves
+to the same stack.
 
 **Weights**: `400`, `500` and `700` ship. The interface works in two of them: body and metadata at
 500, headings and row titles at 700. Nothing in the interface uses 900.
@@ -293,10 +305,38 @@ Listed, not resolved. Nothing here is a decision for this document.
 8. **Two header treatments.** `identity` paints a navy band with a flat green logo and rectangular
    chips; `style-c` repaints it to the page background with a lime logo, `9px` radius, and pill
    chips. Only the second is visible.
-9. **The font question is open in the code.** The shipped stack is IBM Plex Sans Arabic at weights
-   500 and 700. The owner asked on 2026-12-10 for the face from the app-tour reel, recorded at the
-   time as Noto Naskh Arabic Bold. The app ships the former; the request is on record for the
-   latter.
+9. **The font he approved is not in the product.** See the open item in section 12. The shipped
+   surfaces do not agree with each other either: the site loads IBM Plex Sans Arabic, the Android APK
+   carries no font files at all, and the admin panel names Noto Naskh Arabic in its stack without
+   shipping it.
 10. **Dead theme data still ships.** The page still carries the old teal `:root` block and a list of
     theme presets (`T4b` Ocean Glass, `T7` Violet Night and others) that no picker exposes. A screen
     that reads `--accent` gets teal, not lime.
+
+## 12. Open item: the font he approved is not in the product
+
+On 2026-12-10 the owner asked for the typeface from the app-tour reel, exactly
+(`عاوز الخط زي الفيديو`). It was identified at the time as Noto Naskh Arabic Bold, and he answered
+(`جامده`). That face is not in the product on any surface.
+
+What each surface actually loads, checked on 2026-12-14:
+
+| Surface | Arabic face that renders | How it was checked |
+| --- | --- | --- |
+| Site | IBM Plex Sans Arabic 400 and 700, from `/vendor/plexar-400.woff2` and `-700.woff2` | Chrome against the live site: `body` computes to the IBM Plex stack, both Arabic faces are requested and return 200, and every Arabic string on the home page resolves to that stack |
+| Windows | the same face, because the shell loads the live site (`winapp/main.js` loads `https://mye-med.pages.dev/`) | the shell's source |
+| Android, shipped (9.0.86) | the device's own Arabic font | unzipped the APK: zero `.woff2`, `.ttf` or `.otf` files inside it, while the bundled page asks for `/vendor/plexar-400/500/700.woff2`; there is no `data:` font inlining either |
+| Android, native (held back) | the system face: the layouts set `android:fontFamily="sans-serif-condensed"` and there are no font resources | `android-native/app/src/main/res/layout` and `res/values` |
+| Admin panel | Segoe UI, Tahoma, system-ui, with `"Noto Naskh Arabic"` named as a fallback that exists only if the device has it | the font stack in `panel/index.html`, no `@font-face` |
+
+Noto Naskh Arabic Bold exists nowhere in the product: no `@font-face` on the site, no file in the
+APK, and `/vendor/notonaskh-ar-400-700.woff2` returns 404. The name survives in two places that do
+not load it: a dead home layout in `index.html` (`body.on-home[data-ly="L4"]`, from the
+layout-picker era) and the panel's font stack.
+
+So the question for him is not "which font do you want". It is "the face you approved on 10 December
+is not in the app: do we bundle Noto Naskh Arabic Bold, or keep IBM Plex Sans Arabic and change the
+record". That is his decision, and this document does not make it.
+
+The Android gap stands on its own as a defect: the APK ships no fonts at all, so Android renders in
+the device face while the site renders in IBM Plex Sans Arabic, and the two do not match.
