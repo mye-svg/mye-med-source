@@ -366,3 +366,30 @@ watching the gate refuse.
 **Rule:** a gate that refuses the mechanism the code provides will keep doing
 it. When a platform limit forces a structural change, the gate is part of the
 change, and it needs a case that must still fail.
+
+## 8. A row carries the path of the file it means
+
+On 14 Dec 2026, 1,324 lesson rows named a lesson number their pack had no file
+for. They were not missing lessons: in 245 of the 281 parts the part held exactly
+as many files as rows, and the row's `en` field pointed at the right file. Only
+the `n` number disagreed - pgneurology ch5 p2 had rows numbered 1 to 6 pointing
+at `Lessons/L7_EN.pdf` through `L12_EN.pdf`.
+
+That made the repair exact rather than a guess: set each row's number from the
+lesson number in its own path, never by matching titles. 1,480 rows were
+corrected across 25 stores, and the field is present on every row in the tree
+(17,225 rows, none without `en`), so the rule holds for any future pass.
+
+Two things to know before repeating it:
+
+* A part whose pack holds two files with the same lesson number cannot be
+  repaired this way - the number is not the identity there. 62 rows in 32 parts
+  are left alone for that reason, and a duplicate lesson number inside a pack is
+  a pack-level fault that no row repair can settle.
+* A repair that makes two rows share a lesson number has broken something. Four
+  parts were reverted for exactly that after the first pass. Check for duplicates
+  before and after, not only after.
+
+190 rows still name an `en` path that is not in their pack. Those are the
+genuine "listed but not served" rows: a lesson nobody wrote, which is a content
+gap to fill rather than a row to delete.
