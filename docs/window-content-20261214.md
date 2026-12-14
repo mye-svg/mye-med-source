@@ -169,4 +169,4 @@ resolve to the new members and no row may lose a path it already had.
 
 | pgclin-ch5-p1-L1-82d39642.pdf | 22 | ddfbcebb...b9a4 | 6.123, 27 pass / 1 expected skip. New part 5/1, first of six planned. ADD-ONLY: the pack holds a 5-page chapter-level Lessons/L1_EN.pdf that no row points at, and adding the lesson over it would destroy the only copy of that overview, so the lesson goes in beside it under a free name and row 1 points at the new member |
 
-| pgclin-ch5-p1-L2-cb0735d3.pdf | 23 | 93be8c2c...a164 | 6.123, 27 pass / 1 expected skip. New row, part 5/1. The lane found and did not use the StatPearls Gram Staining chapter, which the scan confirms |
+| pgclin-ch5-p1-L2-cb0735d3.pdf | 23 | 93be8c2c...164a | 6.123, 27 pass / 1 expected skip. New row, part 5/1. The lane found and did not use the StatPearls Gram Staining chapter, which the scan confirms |

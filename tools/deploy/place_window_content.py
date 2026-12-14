@@ -204,6 +204,17 @@ def main():
         else:
             ops.append(dict({'kind': 'add', 'file': f, 'pack': zp, 'member': new_member_name(zp, num),
                              'subj': s, 'ch': ch, 'part': part, 'pos': num}, **extra))
+    # Two packages can carry the same lesson (5/1 arrived as L1-L2 and then as L1-L3), so the same
+    # member would be written twice. Keep the first op per pack+member.
+    seen_ops = set(); unique = []
+    for o in ops:
+        key = (o.get('pack'), o.get('member'))
+        if key[0] and key in seen_ops:
+            continue
+        seen_ops.add(key); unique.append(o)
+    if len(unique) != len(ops):
+        print('dropped %d duplicate operation(s)' % (len(ops) - len(unique)))
+    ops = unique
     for o in ops:
         print('%-16s %-46s %s' % (o['kind'], o['file'][:46], o.get('member', '')))
     if not a.apply:
