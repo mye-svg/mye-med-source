@@ -1,64 +1,21 @@
-part,class,lesson,title,title_ar,count
-pgemer/1/2,"catalogue lists it, pack does not hold it",1,Bradycardia and Pacing Emergencies,بطء القلب وطوارئ التنظيم,0
-pgemer/1/2,"catalogue lists it, pack does not hold it",2,Tachycardia with a Pulse: Narrow and Wide Complex,تسرع القلب مع وجود نبض: ضيق وواسع المركب,0
-pgemer/1/2,"catalogue lists it, pack does not hold it",3,Rapid Sequence Intubation and the Difficult Airway in the ED,التنبيب السريع التتابع ومجرى الهواء الصعب في الطوارئ,0
-pgemer/1/2,"catalogue lists it, pack does not hold it",4,Point-of-Care Ultrasound in Resuscitation,الموجات فوق الصوتية عند السرير أثناء الإنعاش,0
-pgemer/1/2,"catalogue lists it, pack does not hold it",5,"Monitoring the Resuscitated Patient: End-Tidal CO2, Lactate and Hemodynamics",مراقبة المريض بعد الإنعاش: ثاني أكسيد الكربون النهائي واللاكتات والديناميكا الدموية,0
-pgemer/1/2,"catalogue lists it, pack does not hold it",6,"Resuscitation Leadership, Communication and Human Factors",قيادة الإنعاش والتواصل والعوامل البشرية,0
-pgemer/1/3,"catalogue lists it, pack does not hold it",1,The Deteriorating Patient: Early Warning Scores and Rapid Response,المريض المتدهور: درجات الإنذار المبكر والاستجابة السريعة,0
-pgemer/1/3,"catalogue lists it, pack does not hold it",2,Sepsis and Septic Shock: Resuscitation in the First Hour,الإنتان والصدمة الإنتانية: الإنعاش في الساعة الأولى,0
-pgemer/1/3,"catalogue lists it, pack does not hold it",3,"Acute Respiratory Failure: Oxygen, High-Flow and Noninvasive Ventilation",فشل الجهاز التنفسي الحاد: الأكسجين والتدفق العالي والتهوية غير الباضعة,0
-pgemer/1/3,"catalogue lists it, pack does not hold it",4,Anaphylaxis and Angioedema: Emergency Management,التأق والوذمة الوعائية: الإدارة الطارئة,0
-pgemer/1/3,"catalogue lists it, pack does not hold it",5,Procedural Sedation and Analgesia in the Emergency Department,التهدئة والتسكين الإجرائي في الطوارئ,0
-pgemer/1/3,"catalogue lists it, pack does not hold it",6,"Decisions Around Resuscitation: DNAR, Goals of Care and Breaking Bad News",قرارات الإنعاش: عدم الإنعاش وأهداف الرعاية وإبلاغ الأخبار السيئة,0
-pgemer/2/2,"catalogue lists it, pack does not hold it",1,Chest Trauma: From Rib Fractures to Great Vessel Injury,إصابات الصدر: من كسور الضلوع إلى إصابة الأوعية الكبيرة,0
-pgemer/2/2,"catalogue lists it, pack does not hold it",2,Abdominal and Pelvic Trauma: Blunt and Penetrating,إصابات البطن والحوض: الكليلة والنافذة,0
-pgemer/2/2,"catalogue lists it, pack does not hold it",3,Traumatic Brain Injury: Early Assessment and Management,إصابة الدماغ الرضحية: التقييم والإدارة المبكرة,0
-pgemer/2/2,"catalogue lists it, pack does not hold it",4,Spinal Cord Injury and Neurogenic Shock,إصابة الحبل الشوكي والصدمة العصبية,0
-pgemer/2/2,"catalogue lists it, pack does not hold it",5,Neck and Maxillofacial Trauma: The Danger Zones,إصابات الرقبة والوجه والفكين: مناطق الخطر,0
-pgemer/2/2,"catalogue lists it, pack does not hold it",6,"Extremity Trauma, Crush Injury and Compartment Syndrome",إصابات الأطراف والسحق ومتلازمة الحيز العضلي,0
-pgemer/2/3,"catalogue lists it, pack does not hold it",1,"Trauma in Pregnancy: Two Patients, One Resuscitation",الإصابات أثناء الحمل: مريضان وإنعاش واحد,0
-pgemer/2/3,"catalogue lists it, pack does not hold it",2,"Pediatric Trauma: Small Bodies, Different Rules",إصابات الأطفال: أجسام صغيرة وقواعد مختلفة,0
-pgemer/2/3,"catalogue lists it, pack does not hold it",3,"Geriatric Trauma: Frailty, Falls and Hidden Shock",إصابات المسنين: الهشاشة والسقوط والصدمة الخفية,0
-pgemer/2/3,"catalogue lists it, pack does not hold it",4,Disaster Medicine and Mass Casualty Triage,طب الكوارث وفرز الإصابات الجماعية,0
-pgemer/2/3,"catalogue lists it, pack does not hold it",5,"Trauma Systems, Scoring and Prehospital Care",أنظمة الإصابات والتسجيل والرعاية قبل المستشفى,0
-pgemer/2/3,"catalogue lists it, pack does not hold it",6,Damage Control Surgery and Advanced Hemorrhage Control,جراحة السيطرة على الضرر والسيطرة المتقدمة على النزيف,0
-pgemer/3/2,"catalogue lists it, pack does not hold it",1,Bradycardia and Heart Block in the ED,بطء القلب وحصار القلب في الطوارئ,0
-pgemer/3/2,"catalogue lists it, pack does not hold it",2,Narrow Complex Tachycardia: SVT in the ED,تسرع القلب ضيق المركب: التسرع فوق البطيني في الطوارئ,0
-pgemer/3/2,"catalogue lists it, pack does not hold it",3,"Atrial Fibrillation and Flutter: Rate, Rhythm and Stroke Prevention",الرجفان الأذيني والرفرفة: المعدل والإيقاع والوقاية من السكتة,0
-pgemer/3/2,"catalogue lists it, pack does not hold it",4,Wide Complex Tachycardia and Ventricular Tachycardia,تسرع القلب واسع المركب والتسرع البطيني,0
-pgemer/3/2,"catalogue lists it, pack does not hold it",5,Hypertensive Emergencies: When Pressure Injures Now,الطوارئ الضغطية: عندما يؤذي الضغط فورًا,0
-pgemer/3/2,"catalogue lists it, pack does not hold it",6,Electrolyte ECG Emergencies and the Inherited Rhythms,طوارئ تخطيط القلب بسبب الأملاح والإيقاعات الوراثية,0
-pgemer/4/1,"catalogue lists it, pack does not hold it",2,COPD Exacerbation in the Emergency Department,,0
-pgemer/4/1,"catalogue lists it, pack does not hold it",3,Community-Acquired Pneumonia,,0
-pgemer/4/1,"catalogue lists it, pack does not hold it",4,Pulmonary Embolism: Diagnostic Workup,,0
-pgemer/4/1,"catalogue lists it, pack does not hold it",5,Pneumothorax: Spontaneous and Tension,,0
-pgemer/4/1,"catalogue lists it, pack does not hold it",6,Acute Respiratory Failure and Oxygen Support,,0
-pgemer/5/3,"catalogue lists it, pack does not hold it",1,"Pediatric Ingestions: Button Batteries, Magnets and One-Pill Killers",ابتلاع الأطفال: بطاريات الأزرار والمغناطيسات والحبة القاتلة,0
-pgemer/6/1,"catalogue lists it, pack does not hold it",2,"Bowel Obstruction, Ileus and Pseudo-obstruction",,0
-pgemer/6/1,"catalogue lists it, pack does not hold it",3,Mesenteric Ischaemia and Ruptured Aortic Aneurysm,,0
-pgemer/6/1,"catalogue lists it, pack does not hold it",4,Gastrointestinal Bleeding,,0
-pgemer/6/1,"catalogue lists it, pack does not hold it",5,Acute Pancreatitis,,0
-pgemer/6/1,"catalogue lists it, pack does not hold it",6,Biliary Emergencies: Cholecystitis and Cholangitis,,0
-pgemer/6/2,"catalogue lists it, pack does not hold it",2,Hyperosmolar Hyperglycaemic State,,0
-pgemer/6/2,"catalogue lists it, pack does not hold it",3,Hypoglycaemia,,0
-pgemer/6/2,"catalogue lists it, pack does not hold it",4,Sodium Disorders,,0
-pgemer/6/2,"catalogue lists it, pack does not hold it",5,Potassium and Calcium Emergencies,,0
-pgemer/6/2,"catalogue lists it, pack does not hold it",6,"Acid-Base Emergencies: Lactate, Toxic Alcohols and Bicarbonate",,0
-pgemer/6/3,"catalogue lists it, pack does not hold it",1,Urinary Tract Infections and Urosepsis,,0
-pgemer/6/3,"catalogue lists it, pack does not hold it",3,Febrile Neutropenia,,0
-pgemer/6/3,"catalogue lists it, pack does not hold it",4,Septic Arthritis,,0
-pgemer/6/3,"catalogue lists it, pack does not hold it",5,Clostridioides difficile Infection,,0
-pgemer/6/3,"catalogue lists it, pack does not hold it",6,Fever in the Returned Traveller,,0
-pgemer/1/3,"gap with no catalogue row, do not write",7,,,0
-pgemer/1/3,"gap with no catalogue row, do not write",8,,,0
-pgemer/1/3,"gap with no catalogue row, do not write",9,,,0
-pgemer/1/3,"gap with no catalogue row, do not write",10,,,0
-pgemer/1/3,"gap with no catalogue row, do not write",11,,,0
-pgemer/1/3,"gap with no catalogue row, do not write",12,,,0
-pgemer/2/3,"gap with no catalogue row, do not write",7,,,0
-pgemer/2/3,"gap with no catalogue row, do not write",8,,,0
-pgemer/2/3,"gap with no catalogue row, do not write",9,,,0
-pgemer/2/3,"gap with no catalogue row, do not write",10,,,0
-pgemer/2/3,"gap with no catalogue row, do not write",11,,,0
-pgemer/2/3,"gap with no catalogue row, do not write",12,,,0
+part,class,lesson,title,title_ar
+pgemer/4/1,genuinely missing,2,COPD Exacerbation in the Emergency Department,
+pgemer/4/1,genuinely missing,3,Community-Acquired Pneumonia,
+pgemer/4/1,genuinely missing,4,Pulmonary Embolism: Diagnostic Workup,
+pgemer/4/1,genuinely missing,5,Pneumothorax: Spontaneous and Tension,
+pgemer/4/1,genuinely missing,6,Acute Respiratory Failure and Oxygen Support,
+pgemer/6/1,genuinely missing,2,"Bowel Obstruction, Ileus and Pseudo-obstruction",
+pgemer/6/1,genuinely missing,3,Mesenteric Ischaemia and Ruptured Aortic Aneurysm,
+pgemer/6/1,genuinely missing,4,Gastrointestinal Bleeding,
+pgemer/6/1,genuinely missing,5,Acute Pancreatitis,
+pgemer/6/1,genuinely missing,6,Biliary Emergencies: Cholecystitis and Cholangitis,
+pgemer/6/2,genuinely missing,2,Hyperosmolar Hyperglycaemic State,
+pgemer/6/2,genuinely missing,3,Hypoglycaemia,
+pgemer/6/2,genuinely missing,4,Sodium Disorders,
+pgemer/6/2,genuinely missing,5,Potassium and Calcium Emergencies,
+pgemer/6/2,genuinely missing,6,"Acid-Base Emergencies: Lactate, Toxic Alcohols and Bicarbonate",
+pgemer/6/3,genuinely missing,1,Urinary Tract Infections and Urosepsis,
+pgemer/6/3,genuinely missing,3,Febrile Neutropenia,
+pgemer/6/3,genuinely missing,4,Septic Arthritis,
+pgemer/6/3,genuinely missing,5,Clostridioides difficile Infection,
+pgemer/6/3,genuinely missing,6,Fever in the Returned Traveller,

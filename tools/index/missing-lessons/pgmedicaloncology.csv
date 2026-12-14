@@ -1,112 +1,93 @@
-part,class,lesson,title,title_ar,count
-pgmedicaloncology/1/1,"catalogue lists it, pack does not hold it",2,Drug classes and mechanisms,,0
-pgmedicaloncology/1/1,"catalogue lists it, pack does not hold it",3,"Dosing, pharmacokinetics and schedules",,0
-pgmedicaloncology/1/1,"catalogue lists it, pack does not hold it",4,Resistance and treatment failure,,0
-pgmedicaloncology/1/1,"catalogue lists it, pack does not hold it",5,Toxicity profiles and supportive care,,0
-pgmedicaloncology/1/1,"catalogue lists it, pack does not hold it",6,Special situations and patient selection,,0
-pgmedicaloncology/1/2,"catalogue lists it, pack does not hold it",3,Immune-related adverse events,,0
-pgmedicaloncology/1/2,"catalogue lists it, pack does not hold it",4,Endocrine therapy and bone health,,0
-pgmedicaloncology/1/2,"catalogue lists it, pack does not hold it",5,Assessing response and recognising resistance,,0
-pgmedicaloncology/1/2,"catalogue lists it, pack does not hold it",6,Supportive care and survivorship on systemic therapy,,0
-pgmedicaloncology/1/3,"catalogue lists it, pack does not hold it",3,Intrathecal chemotherapy and CNS-directed delivery,,0
-pgmedicaloncology/1/3,"catalogue lists it, pack does not hold it",4,Drug interactions in systemic therapy,,0
-pgmedicaloncology/1/3,"catalogue lists it, pack does not hold it",5,Gonadal toxicity and fertility preservation,,0
-pgmedicaloncology/1/3,"catalogue lists it, pack does not hold it",6,"Late effects, second cancers and stopping safely",,0
-pgmedicaloncology/2/1,"catalogue lists it, pack does not hold it",2,Triple assessment and pathology,,0
-pgmedicaloncology/2/1,"catalogue lists it, pack does not hold it",3,Staging and prognosis in breast cancer,,0
-pgmedicaloncology/2/1,"catalogue lists it, pack does not hold it",4,Hereditary breast and ovarian cancer,,0
-pgmedicaloncology/2/1,"catalogue lists it, pack does not hold it",5,Endometrial and cervical cancer,,0
-pgmedicaloncology/2/1,"catalogue lists it, pack does not hold it",6,Ovarian cancer: diagnosis and staging,,0
-pgmedicaloncology/2/2,"catalogue lists it, pack does not hold it",5,Ovarian cancer systemic therapy,,0
-pgmedicaloncology/2/2,"catalogue lists it, pack does not hold it",6,"Endometrial, cervical cancer and survivorship",,0
-pgmedicaloncology/2/3,"catalogue lists it, pack does not hold it",1,Ovarian cancer: who it affects and how it presents,,0
-pgmedicaloncology/2/3,"catalogue lists it, pack does not hold it",3,Ovarian cancer: systemic therapy and relapse,,0
-pgmedicaloncology/2/3,"catalogue lists it, pack does not hold it",4,Cervical cancer: prevention and screening,,0
-pgmedicaloncology/2/3,"catalogue lists it, pack does not hold it",5,"Cervical cancer: diagnosis, staging and treatment",,0
-pgmedicaloncology/2/3,"catalogue lists it, pack does not hold it",6,"Special situations, heredity and survivorship",,0
-pgmedicaloncology/3/1,"catalogue lists it, pack does not hold it",2,Staging and prognosis,,0
-pgmedicaloncology/3/1,"catalogue lists it, pack does not hold it",3,Early-stage non-small-cell lung cancer,,0
-pgmedicaloncology/3/1,"catalogue lists it, pack does not hold it",4,Locally advanced non-small-cell lung cancer,,0
-pgmedicaloncology/3/1,"catalogue lists it, pack does not hold it",5,Metastatic non-small-cell lung cancer,,0
-pgmedicaloncology/3/1,"catalogue lists it, pack does not hold it",6,Small-cell lung cancer,,0
-pgmedicaloncology/3/2,"catalogue lists it, pack does not hold it",2,"Diagnosis, staging and molecular testing",,0
-pgmedicaloncology/3/2,"catalogue lists it, pack does not hold it",3,Early colon cancer: surgery and adjuvant treatment,,0
-pgmedicaloncology/3/2,"catalogue lists it, pack does not hold it",4,Rectal cancer: neoadjuvant treatment,,0
-pgmedicaloncology/3/2,"catalogue lists it, pack does not hold it",5,Metastatic colorectal cancer: systemic therapy,,0
-pgmedicaloncology/3/2,"catalogue lists it, pack does not hold it",6,Oligometastatic disease and palliation,,0
-pgmedicaloncology/3/3,"catalogue lists it, pack does not hold it",1,Oesophageal cancer: risk factors and presentation,,0
-pgmedicaloncology/3/3,"catalogue lists it, pack does not hold it",3,"Gastric cancer: risk, pathology and diagnosis",,0
-pgmedicaloncology/3/3,"catalogue lists it, pack does not hold it",4,Gastric cancer: treatment and targeted therapy,,0
-pgmedicaloncology/3/3,"catalogue lists it, pack does not hold it",5,"Hepatocellular carcinoma: surveillance, diagnosis and staging",,0
-pgmedicaloncology/3/3,"catalogue lists it, pack does not hold it",6,Hepatocellular and biliary tract cancer: treatment,,0
-pgmedicaloncology/4/1,"catalogue lists it, pack does not hold it",2,"Hodgkin lymphoma: pathology, presentation and staging",,0
-pgmedicaloncology/4/1,"catalogue lists it, pack does not hold it",3,Hodgkin lymphoma: treatment and late effects,,0
-pgmedicaloncology/4/1,"catalogue lists it, pack does not hold it",4,Aggressive non-Hodgkin lymphoma,,0
-pgmedicaloncology/4/1,"catalogue lists it, pack does not hold it",5,Indolent lymphomas and chronic lymphocytic leukaemia,,0
-pgmedicaloncology/4/1,"catalogue lists it, pack does not hold it",6,Lymphoma emergencies and supportive care,,0
-pgmedicaloncology/4/2,"catalogue lists it, pack does not hold it",2,AML: diagnosis and risk stratification,,0
-pgmedicaloncology/4/2,"catalogue lists it, pack does not hold it",3,"AML: treatment, APL and supportive care",,0
-pgmedicaloncology/4/2,"catalogue lists it, pack does not hold it",4,Adult acute lymphoblastic leukaemia,,0
-pgmedicaloncology/4/2,"catalogue lists it, pack does not hold it",5,Chronic myeloid leukaemia,,0
-pgmedicaloncology/4/2,"catalogue lists it, pack does not hold it",6,Measurable residual disease in leukaemia,,0
-pgmedicaloncology/4/3,"catalogue lists it, pack does not hold it",1,Multiple myeloma: diagnosis and clinical features,,0
-pgmedicaloncology/4/3,"catalogue lists it, pack does not hold it",3,Myeloma complications,,0
-pgmedicaloncology/4/3,"catalogue lists it, pack does not hold it",4,Amyloidosis and other plasma cell disorders,,0
-pgmedicaloncology/4/3,"catalogue lists it, pack does not hold it",5,Supportive care in haematological malignancy,,0
-pgmedicaloncology/4/3,"catalogue lists it, pack does not hold it",6,"Survivorship, late effects and palliative care",,0
-pgmedicaloncology/5/2,"catalogue lists it, pack does not hold it",1,"Tumour lysis syndrome: definitions, mechanisms and risk",متلازمة انحلال الورم: التعريفات والآليات والخطورة,0
-pgmedicaloncology/5/2,"catalogue lists it, pack does not hold it",2,Prevention and treatment of tumour lysis syndrome,الوقاية من متلازمة انحلال الورم وعلاجها,0
-pgmedicaloncology/5/2,"catalogue lists it, pack does not hold it",3,Hypercalcaemia of malignancy: mechanisms and diagnosis,ارتفاع الكالسيوم الخبيث: الآليات والتشخيص,0
-pgmedicaloncology/5/2,"catalogue lists it, pack does not hold it",4,Treatment of hypercalcaemia of malignancy,علاج ارتفاع الكالسيوم الخبيث,0
-pgmedicaloncology/5/2,"catalogue lists it, pack does not hold it",5,Hyponatraemia and SIADH in the cancer patient,نقص صوديوم الدم ومتلازمة إفراز الهرمون المضاد للإدرار في مريض السرطان,0
-pgmedicaloncology/5/2,"catalogue lists it, pack does not hold it",6,Other metabolic emergencies and metabolic monitoring,الطوارئ الأيضية الأخرى والمراقبة الأيضية,0
-pgmedicaloncology/5/3,"catalogue lists it, pack does not hold it",1,Malignant spinal cord compression: recognition,انضغاط الحبل الشوكي الخبيث: التعرف,0
-pgmedicaloncology/5/3,"catalogue lists it, pack does not hold it",2,Management of malignant spinal cord compression,علاج انضغاط الحبل الشوكي الخبيث,0
-pgmedicaloncology/5/3,"catalogue lists it, pack does not hold it",3,Superior vena cava obstruction,انسداد الوريد الأجوف العلوي,0
-pgmedicaloncology/5/3,"catalogue lists it, pack does not hold it",4,Brain metastases: presentation and diagnosis,نقائل الدماغ: الأعراض والتشخيص,0
-pgmedicaloncology/5/3,"catalogue lists it, pack does not hold it",5,Treatment of brain metastases,علاج نقائل الدماغ,0
-pgmedicaloncology/5/3,"catalogue lists it, pack does not hold it",6,"Raised intracranial pressure, herniation and leptomeningeal disease",ارتفاع الضغط داخل القحف والانفتاق ومرض السحايا النقيلي,0
-pgmedicaloncology/6/2,"catalogue lists it, pack does not hold it",1,Chemotherapy-induced nausea and vomiting: mechanisms and risk,الغثيان والقيء المحدثان بالعلاج الكيميائي: الآليات والخطورة,0
-pgmedicaloncology/6/2,"catalogue lists it, pack does not hold it",2,Antiemetic prophylaxis: the regimens,الوقاية بمضادات القيء: البروتوكولات,0
-pgmedicaloncology/6/2,"catalogue lists it, pack does not hold it",3,"Breakthrough, refractory and anticipatory nausea",الغثيان الاختراقي والمقاوم والاستباقي,0
-pgmedicaloncology/6/2,"catalogue lists it, pack does not hold it",4,Oral mucositis and gastrointestinal mucosal injury,التهاب الغشاء المخاطي الفموي وإصابة مخاطية الجهاز الهضمي,0
-pgmedicaloncology/6/2,"catalogue lists it, pack does not hold it",5,Cancer-related fatigue: assessment,الإرهاق المرتبط بالسرطان: التقييم,0
-pgmedicaloncology/6/2,"catalogue lists it, pack does not hold it",6,"Treating fatigue, and cancer cachexia",علاج الإرهاق والهزال السرطاني,0
-pgmedicaloncology/6/3,"catalogue lists it, pack does not hold it",1,Breaking bad news and talking about prognosis,إبلاغ الأخبار السيئة والحديث عن الإنذار,0
-pgmedicaloncology/6/3,"catalogue lists it, pack does not hold it",2,Advance care planning and goals of care,التخطيط المسبق للرعاية وأهداف الرعاية,0
-pgmedicaloncology/6/3,"catalogue lists it, pack does not hold it",3,Care in the last days of life,الرعاية في الأيام الأخيرة من الحياة,0
-pgmedicaloncology/6/3,"catalogue lists it, pack does not hold it",4,"Palliative care services, hospice and the family caregiver",خدمات الرعاية التلطيفية والمستشفيات الخاصة بالمحتضرين ومقدم الرعاية الأسري,0
-pgmedicaloncology/6/3,"catalogue lists it, pack does not hold it",5,Survivorship: the long-term and late effects of treatment,البقاء على قيد الحياة بعد السرطان: الآثار طويلة الأمد والمتأخرة للعلاج,0
-pgmedicaloncology/6/3,"catalogue lists it, pack does not hold it",6,The survivorship visit and the practical aftermath,زيارة المتابعة بعد العلاج والجوانب العملية,0
-pgmedicaloncology/7/1,"catalogue lists it, pack does not hold it",2,"Prostate Cancer: Screening, Diagnosis and Risk Stratification",,0
-pgmedicaloncology/7/1,"catalogue lists it, pack does not hold it",3,"Localised Prostate Cancer: Surveillance, Surgery and Radiotherapy",,0
-pgmedicaloncology/7/1,"catalogue lists it, pack does not hold it",4,Advanced and Metastatic Prostate Cancer,,0
-pgmedicaloncology/7/1,"catalogue lists it, pack does not hold it",5,Kidney and Bladder Cancer,,0
-pgmedicaloncology/7/1,"catalogue lists it, pack does not hold it",6,"Testicular and Penile Cancer, Survivorship and Practice",,0
-pgmedicaloncology/8/1,"catalogue lists it, pack does not hold it",2,Head and Neck Squamous Carcinoma: Assessment and Staging,,0
-pgmedicaloncology/8/1,"catalogue lists it, pack does not hold it",3,Treatment of Head and Neck Cancer,,0
-pgmedicaloncology/8/1,"catalogue lists it, pack does not hold it",4,Nasopharyngeal Carcinoma and Thyroid Cancer,,0
-pgmedicaloncology/8/1,"catalogue lists it, pack does not hold it",5,Primary Brain Tumours,,0
-pgmedicaloncology/8/1,"catalogue lists it, pack does not hold it",6,"Supportive Care, Treatment Choices and Dental Planning",,0
-pgmedicaloncology/9/1,"catalogue lists it, pack does not hold it",2,Soft Tissue Sarcoma: Diagnosis and Local Treatment,,0
-pgmedicaloncology/9/1,"catalogue lists it, pack does not hold it",3,Gastrointestinal Stromal Tumour and Sarcoma Follow Up,,0
-pgmedicaloncology/9/1,"catalogue lists it, pack does not hold it",4,Melanoma,,0
-pgmedicaloncology/9/1,"catalogue lists it, pack does not hold it",5,Neuroendocrine Tumours,,0
-pgmedicaloncology/9/1,"catalogue lists it, pack does not hold it",6,Cancer of Unknown Primary and Follow Up,,0
-pgmedicaloncology/10/1,"catalogue lists it, pack does not hold it",2,Tumour Biology and the Hallmarks of Cancer,,0
-pgmedicaloncology/10/1,"catalogue lists it, pack does not hold it",3,"Oncogenes, Tumour Suppressors and Genome Instability",,0
-pgmedicaloncology/10/1,"catalogue lists it, pack does not hold it",4,Germline Genetics and Genetic Testing,,0
-pgmedicaloncology/10/1,"catalogue lists it, pack does not hold it",5,Radiotherapy Principles and Radiobiology,,0
-pgmedicaloncology/10/1,"catalogue lists it, pack does not hold it",6,"Toxicity, Palliative Radiotherapy and Practice",,0
-pgmedicaloncology/5/3,"gap with no catalogue row, do not write",7,,,0
-pgmedicaloncology/5/3,"gap with no catalogue row, do not write",8,,,0
-pgmedicaloncology/5/3,"gap with no catalogue row, do not write",9,,,0
-pgmedicaloncology/5/3,"gap with no catalogue row, do not write",10,,,0
-pgmedicaloncology/5/3,"gap with no catalogue row, do not write",11,,,0
-pgmedicaloncology/5/3,"gap with no catalogue row, do not write",12,,,0
-pgmedicaloncology/6/3,"gap with no catalogue row, do not write",7,,,0
-pgmedicaloncology/6/3,"gap with no catalogue row, do not write",8,,,0
-pgmedicaloncology/6/3,"gap with no catalogue row, do not write",9,,,0
-pgmedicaloncology/6/3,"gap with no catalogue row, do not write",10,,,0
-pgmedicaloncology/6/3,"gap with no catalogue row, do not write",11,,,0
-pgmedicaloncology/6/3,"gap with no catalogue row, do not write",12,,,0
+part,class,lesson,title,title_ar
+pgmedicaloncology/1/1,genuinely missing,1,"Cell cycle, growth fraction and log kill",
+pgmedicaloncology/1/1,genuinely missing,2,Drug classes and mechanisms,
+pgmedicaloncology/1/1,genuinely missing,3,"Dosing, pharmacokinetics and schedules",
+pgmedicaloncology/1/1,genuinely missing,4,Resistance and treatment failure,
+pgmedicaloncology/1/1,genuinely missing,5,Toxicity profiles and supportive care,
+pgmedicaloncology/1/1,genuinely missing,6,Special situations and patient selection,
+pgmedicaloncology/1/2,genuinely missing,1,Targeted therapy and oncogene addiction,
+pgmedicaloncology/1/2,genuinely missing,2,Monoclonal antibodies and antibody-drug conjugates,
+pgmedicaloncology/1/2,genuinely missing,3,Immune-related adverse events,
+pgmedicaloncology/1/2,genuinely missing,4,Endocrine therapy and bone health,
+pgmedicaloncology/1/2,genuinely missing,5,Assessing response and recognising resistance,
+pgmedicaloncology/1/2,genuinely missing,6,Supportive care and survivorship on systemic therapy,
+pgmedicaloncology/1/3,genuinely missing,1,Extravasation and vesicant injury,
+pgmedicaloncology/1/3,genuinely missing,2,"Oral anticancer therapy: adherence, interactions and home safety",
+pgmedicaloncology/1/3,genuinely missing,3,Intrathecal chemotherapy and CNS-directed delivery,
+pgmedicaloncology/1/3,genuinely missing,4,Drug interactions in systemic therapy,
+pgmedicaloncology/1/3,genuinely missing,5,Gonadal toxicity and fertility preservation,
+pgmedicaloncology/1/3,genuinely missing,6,"Late effects, second cancers and stopping safely",
+pgmedicaloncology/2/1,genuinely missing,1,Breast cancer risk and screening,
+pgmedicaloncology/2/1,genuinely missing,2,Triple assessment and pathology,
+pgmedicaloncology/2/1,genuinely missing,3,Staging and prognosis in breast cancer,
+pgmedicaloncology/2/1,genuinely missing,4,Hereditary breast and ovarian cancer,
+pgmedicaloncology/2/1,genuinely missing,5,Endometrial and cervical cancer,
+pgmedicaloncology/2/1,genuinely missing,6,Ovarian cancer: diagnosis and staging,
+pgmedicaloncology/2/2,genuinely missing,1,Choosing systemic therapy by subtype,
+pgmedicaloncology/2/2,genuinely missing,2,Endocrine therapy and CDK4/6 inhibition,
+pgmedicaloncology/2/2,genuinely missing,3,HER2-directed therapy,
+pgmedicaloncology/2/2,genuinely missing,4,Triple-negative disease and germline mutations,
+pgmedicaloncology/2/2,genuinely missing,5,Ovarian cancer systemic therapy,
+pgmedicaloncology/2/2,genuinely missing,6,"Endometrial, cervical cancer and survivorship",
+pgmedicaloncology/2/3,genuinely missing,1,Ovarian cancer: who it affects and how it presents,
+pgmedicaloncology/2/3,genuinely missing,2,Ovarian cancer: staging and surgery,
+pgmedicaloncology/2/3,genuinely missing,3,Ovarian cancer: systemic therapy and relapse,
+pgmedicaloncology/2/3,genuinely missing,4,Cervical cancer: prevention and screening,
+pgmedicaloncology/2/3,genuinely missing,5,"Cervical cancer: diagnosis, staging and treatment",
+pgmedicaloncology/2/3,genuinely missing,6,"Special situations, heredity and survivorship",
+pgmedicaloncology/3/1,genuinely missing,1,Presentation and tissue diagnosis,
+pgmedicaloncology/3/1,genuinely missing,2,Staging and prognosis,
+pgmedicaloncology/3/1,genuinely missing,3,Early-stage non-small-cell lung cancer,
+pgmedicaloncology/3/1,genuinely missing,4,Locally advanced non-small-cell lung cancer,
+pgmedicaloncology/3/1,genuinely missing,5,Metastatic non-small-cell lung cancer,
+pgmedicaloncology/3/1,genuinely missing,6,Small-cell lung cancer,
+pgmedicaloncology/3/2,genuinely missing,1,Screening and prevention,
+pgmedicaloncology/3/2,genuinely missing,2,"Diagnosis, staging and molecular testing",
+pgmedicaloncology/3/2,genuinely missing,3,Early colon cancer: surgery and adjuvant treatment,
+pgmedicaloncology/3/2,genuinely missing,4,Rectal cancer: neoadjuvant treatment,
+pgmedicaloncology/3/2,genuinely missing,5,Metastatic colorectal cancer: systemic therapy,
+pgmedicaloncology/3/2,genuinely missing,6,Oligometastatic disease and palliation,
+pgmedicaloncology/3/3,genuinely missing,1,Oesophageal cancer: risk factors and presentation,
+pgmedicaloncology/3/3,genuinely missing,2,"Oesophageal cancer: diagnosis, staging and treatment",
+pgmedicaloncology/3/3,genuinely missing,3,"Gastric cancer: risk, pathology and diagnosis",
+pgmedicaloncology/3/3,genuinely missing,4,Gastric cancer: treatment and targeted therapy,
+pgmedicaloncology/3/3,genuinely missing,5,"Hepatocellular carcinoma: surveillance, diagnosis and staging",
+pgmedicaloncology/3/3,genuinely missing,6,Hepatocellular and biliary tract cancer: treatment,
+pgmedicaloncology/4/1,genuinely missing,1,Lymphoma: classification and clinical approach,
+pgmedicaloncology/4/1,genuinely missing,2,"Hodgkin lymphoma: pathology, presentation and staging",
+pgmedicaloncology/4/1,genuinely missing,3,Hodgkin lymphoma: treatment and late effects,
+pgmedicaloncology/4/1,genuinely missing,4,Aggressive non-Hodgkin lymphoma,
+pgmedicaloncology/4/1,genuinely missing,5,Indolent lymphomas and chronic lymphocytic leukaemia,
+pgmedicaloncology/4/1,genuinely missing,6,Lymphoma emergencies and supportive care,
+pgmedicaloncology/4/2,genuinely missing,1,Leukaemia: classification and clinical presentation,
+pgmedicaloncology/4/2,genuinely missing,2,AML: diagnosis and risk stratification,
+pgmedicaloncology/4/2,genuinely missing,3,"AML: treatment, APL and supportive care",
+pgmedicaloncology/4/2,genuinely missing,4,Adult acute lymphoblastic leukaemia,
+pgmedicaloncology/4/2,genuinely missing,5,Chronic myeloid leukaemia,
+pgmedicaloncology/4/2,genuinely missing,6,Measurable residual disease in leukaemia,
+pgmedicaloncology/4/3,genuinely missing,1,Multiple myeloma: diagnosis and clinical features,
+pgmedicaloncology/4/3,genuinely missing,2,Myeloma: risk and treatment,
+pgmedicaloncology/4/3,genuinely missing,3,Myeloma complications,
+pgmedicaloncology/4/3,genuinely missing,4,Amyloidosis and other plasma cell disorders,
+pgmedicaloncology/4/3,genuinely missing,5,Supportive care in haematological malignancy,
+pgmedicaloncology/4/3,genuinely missing,6,"Survivorship, late effects and palliative care",
+pgmedicaloncology/7/1,genuinely missing,2,"Prostate Cancer: Screening, Diagnosis and Risk Stratification",
+pgmedicaloncology/7/1,genuinely missing,3,"Localised Prostate Cancer: Surveillance, Surgery and Radiotherapy",
+pgmedicaloncology/7/1,genuinely missing,4,Advanced and Metastatic Prostate Cancer,
+pgmedicaloncology/7/1,genuinely missing,5,Kidney and Bladder Cancer,
+pgmedicaloncology/7/1,genuinely missing,6,"Testicular and Penile Cancer, Survivorship and Practice",
+pgmedicaloncology/8/1,genuinely missing,2,Head and Neck Squamous Carcinoma: Assessment and Staging,
+pgmedicaloncology/8/1,genuinely missing,3,Treatment of Head and Neck Cancer,
+pgmedicaloncology/8/1,genuinely missing,4,Nasopharyngeal Carcinoma and Thyroid Cancer,
+pgmedicaloncology/8/1,genuinely missing,5,Primary Brain Tumours,
+pgmedicaloncology/8/1,genuinely missing,6,"Supportive Care, Treatment Choices and Dental Planning",
+pgmedicaloncology/9/1,genuinely missing,2,Soft Tissue Sarcoma: Diagnosis and Local Treatment,
+pgmedicaloncology/9/1,genuinely missing,3,Gastrointestinal Stromal Tumour and Sarcoma Follow Up,
+pgmedicaloncology/9/1,genuinely missing,4,Melanoma,
+pgmedicaloncology/9/1,genuinely missing,5,Neuroendocrine Tumours,
+pgmedicaloncology/9/1,genuinely missing,6,Cancer of Unknown Primary and Follow Up,
+pgmedicaloncology/10/1,genuinely missing,2,Tumour Biology and the Hallmarks of Cancer,
+pgmedicaloncology/10/1,genuinely missing,3,"Oncogenes, Tumour Suppressors and Genome Instability",
+pgmedicaloncology/10/1,genuinely missing,4,Germline Genetics and Genetic Testing,
+pgmedicaloncology/10/1,genuinely missing,5,Radiotherapy Principles and Radiobiology,
+pgmedicaloncology/10/1,genuinely missing,6,"Toxicity, Palliative Radiotherapy and Practice",

@@ -1,128 +1,25 @@
-part,class,lesson,title,title_ar,count
-pgclinicalhematology/1/3,"catalogue lists it, pack does not hold it",1,Hemolysis and Hemolytic Anemia: The Big Picture,الانحلال والأنيميا الانحلالية: الصورة الكبرى,0
-pgclinicalhematology/1/11,"catalogue lists it, pack does not hold it",1,Reading the Blood Count,قراءة تعداد الدم,0
-pgclinicalhematology/1/11,"catalogue lists it, pack does not hold it",2,Iron Deficiency Anemia,أنيميا نقص الحديد,0
-pgclinicalhematology/1/11,"catalogue lists it, pack does not hold it",3,Thalassemia Trait,سمة الثلاسيميا,0
-pgclinicalhematology/1/11,"catalogue lists it, pack does not hold it",4,Anemia of Chronic Inflammation,أنيميا الالتهاب المزمن,0
-pgclinicalhematology/1/11,"catalogue lists it, pack does not hold it",5,Sideroblastic Anemia and Lead,الأنيميا الأرومية الحديدية والرصاص,0
-pgclinicalhematology/1/11,"catalogue lists it, pack does not hold it",6,The Microcytosis Workup,منهجية الكريات الصغيرة,0
-pgclinicalhematology/1/12,"catalogue lists it, pack does not hold it",1,The MCV Map: Sorting Anemias by Red Cell Size,خريطة حجم الكرية: تصنيف الأنيميات حسب حجم الكرات الحمراء,0
-pgclinicalhematology/1/12,"catalogue lists it, pack does not hold it",2,Macrocytic Anemia: Vitamin B12 Deficiency and Pernicious Anemia,الأنيميا كبيرة الكريات: نقص فيتامين ب12 والأنيميا الخبيثة,0
-pgclinicalhematology/1/12,"catalogue lists it, pack does not hold it",3,"Folate, the B-Vitamin Test, and Finding the Deficiency",الفولات واختبار فيتامين ب وإيجاد النقص,0
-pgclinicalhematology/1/12,"catalogue lists it, pack does not hold it",4,Normocytic Anemias: When Size Stays Normal,الأنيميات طبيعية الحجم: عندما يبقى الحجم طبيعيًا,0
-pgclinicalhematology/1/12,"catalogue lists it, pack does not hold it",5,The Reticulocyte Count: Is the Marrow Responding?,عدد الشبكيات: هل يستجيب النقي؟,0
-pgclinicalhematology/1/12,"catalogue lists it, pack does not hold it",6,Reading the Indices Together: A Workup Synthesis,قراءة المؤشرات معًا: خلاصة المنهجية,0
-pgclinicalhematology/2/11,"catalogue lists it, pack does not hold it",1,Thalassemia: The Genetics at the Bedside,الثلاسيميا: الوراثة عند السرير,0
-pgclinicalhematology/2/11,"catalogue lists it, pack does not hold it",2,Diagnosing the Thalassemias,تشخيص الثلاسيميا,0
-pgclinicalhematology/2/11,"catalogue lists it, pack does not hold it",3,Treating Thalassemia: Transfusion and Its Price,علاج الثلاسيميا: نقل الدم وثمنه,0
-pgclinicalhematology/2/11,"catalogue lists it, pack does not hold it",4,Sickle Cell Disease: The Hemoglobin That Bends,مرض الخلية المنجلية: الهيموغلوبين الذي ينحني,0
-pgclinicalhematology/2/11,"catalogue lists it, pack does not hold it",5,The Sickle Cell Workup and the Crisis Plan,فحص الخلية المنجلية وخطة الأزمة,0
-pgclinicalhematology/2/11,"catalogue lists it, pack does not hold it",6,"Prevention, Vaccination, and the Long View",الوقاية والتطعيم والنظرة الطويلة,0
-pgclinicalhematology/2/12,"catalogue lists it, pack does not hold it",1,Hemoglobin S: The Cell That Sickles,الهيموغلوبين S: الخلية التي تتحول لمنجل,0
-pgclinicalhematology/2/12,"catalogue lists it, pack does not hold it",2,The Pain Crisis: The Signature Event,أزمة الألم: الحدث المميز,0
-pgclinicalhematology/2/12,"catalogue lists it, pack does not hold it",3,Emergencies Beyond Pain,الطوارئ بخلاف الألم,0
-pgclinicalhematology/2/12,"catalogue lists it, pack does not hold it",4,The Chronic Ledger: Organs Over Years,الحصيلة المزمنة: الأعضاء عبر السنين,0
-pgclinicalhematology/2/12,"catalogue lists it, pack does not hold it",5,"Changing the Disease: Drugs, Transfusion, Transplant",تغيير المرض: الأدوية ونقل الدم والزراعة,0
-pgclinicalhematology/2/12,"catalogue lists it, pack does not hold it",6,"Prevention, Screening, and the Long View",الوقاية والفحص والنظرة الطويلة,0
-pgclinicalhematology/3/2,"catalogue lists it, pack does not hold it",2,"Diagnosing ALL: Blood, Marrow and Chromosomes",تشخيص ابيضاض الدم اللمفاوي الحاد: الدم والنقي والصبغيات,0
-pgclinicalhematology/3/2,"catalogue lists it, pack does not hold it",3,Prognosis: Reading the Road Ahead,الإنذار: قراءة الطريق القادم,0
-pgclinicalhematology/3/2,"catalogue lists it, pack does not hold it",4,The Treatment Architecture: Phases and Sanctuaries,بنية العلاج: المراحل والملاذات,0
-pgclinicalhematology/3/2,"catalogue lists it, pack does not hold it",5,"Transplant, Targeted Drugs and Immune Therapy",الزراعة والأدوية الموجهة والعلاج المناعي,0
-pgclinicalhematology/3/2,"catalogue lists it, pack does not hold it",6,Living Through Treatment and Beyond,العيش خلال العلاج وما بعده,0
-pgclinicalhematology/3/3,"catalogue lists it, pack does not hold it",1,CML: A Slow Leukemia Driven by One Fusion Gene,ابيضاض الدم النقوي المزمن: ابيضاض بطيء يقوده جين اندماجي واحد,0
-pgclinicalhematology/3/3,"catalogue lists it, pack does not hold it",2,Diagnosing CML and Reading Its Three Phases,تشخيص ابيضاض الدم النقوي المزمن وقراءة مراحله الثلاث,0
-pgclinicalhematology/3/3,"catalogue lists it, pack does not hold it",3,"CML Treatment: TKIs First, Transplant When Needed",علاج ابيضاض الدم النقوي المزمن: مثبطات التيروزين كيناز أولًا والزراعة عند الحاجة,0
-pgclinicalhematology/3/3,"catalogue lists it, pack does not hold it",4,CLL: A Slow Lymphocyte Leukemia Found by Chance,ابيضاض الدم اللمفاوي المزمن: ابيضاض لمفاوي بطيء يُكتشف مصادفة,0
-pgclinicalhematology/3/3,"catalogue lists it, pack does not hold it",5,Staging CLL and Reading Prognosis,تحديد مرحلة ابيضاض الدم اللمفاوي المزمن وقراءة الإنذار,0
-pgclinicalhematology/3/3,"catalogue lists it, pack does not hold it",6,"CLL Treatment: Watchful Waiting, Targeted Drugs and Beyond",علاج ابيضاض الدم اللمفاوي المزمن: الانتظار اليقظ والأدوية الموجهة وما بعدها,0
-pgclinicalhematology/4/1,"catalogue lists it, pack does not hold it",2,Hodgkin Lymphoma: The Reed-Sternberg Cell and Who Gets It,لمفوما هودجكن: خلية ريد-ستيرنبرغ ومن يصاب بها,0
-pgclinicalhematology/4/1,"catalogue lists it, pack does not hold it",3,"Signs, Symptoms and the B-Symptom Question",العلامات والأعراض وسؤال أعراض B,0
-pgclinicalhematology/4/1,"catalogue lists it, pack does not hold it",4,"Diagnosing and Staging: Biopsy, Imaging and Ann Arbor",التشخيص وتحديد المرحلة: الخزعة والتصوير وتصنيف آن آربر,0
-pgclinicalhematology/4/1,"catalogue lists it, pack does not hold it",5,"Treating Hodgkin Lymphoma: Chemotherapy, Radiation and the Scan That Steers",علاج لمفوما هودجكن: العلاج الكيميائي والإشعاعي والمسح الذي يوجه العلاج,0
-pgclinicalhematology/4/1,"catalogue lists it, pack does not hold it",6,"Prognosis, Survivorship and the Late Price of Cure",الإنذار والبقاء والثمن المتأخر للشفاء,0
-pgclinicalhematology/4/2,"catalogue lists it, pack does not hold it",1,"The Non-Hodgkin Map: B-Cell, T-Cell, Indolent and Aggressive",خريطة اللمفوما اللاهودجكينية: الخلايا البائية والتائية والبطيئة والعدوانية,0
-pgclinicalhematology/4/2,"catalogue lists it, pack does not hold it",2,Diffuse Large B-Cell Lymphoma: The Common Aggressive One,اللمفوما الكبيرة الخلايا البائية المنتشرة: العدوانية الشائعة,0
-pgclinicalhematology/4/2,"catalogue lists it, pack does not hold it",3,Follicular Lymphoma: The Common Indolent One,اللمفوما الجريبية: البطيئة الشائعة,0
-pgclinicalhematology/4/2,"catalogue lists it, pack does not hold it",4,Burkitt and the Very Fast Lymphomas,لمفوما بوركيت واللمفومات سريعة النمو جدًا,0
-pgclinicalhematology/4/2,"catalogue lists it, pack does not hold it",5,"Marginal Zone, MALT and Mantle Cell: The Named Cousins",المنطقة الهامشية وMALT وخلايا الوشاح: الأقارب المسماة,0
-pgclinicalhematology/4/2,"catalogue lists it, pack does not hold it",6,"NHL Treatment Principles: Rituximab, Watch-and-Wait and the Long Game",مبادئ علاج اللمفوما اللاهودجكينية: الريتوكسيماب والانتظار اليقظ واللعبة الطويلة,0
-pgclinicalhematology/4/3,"catalogue lists it, pack does not hold it",1,The Plasma Cell Map: From MGUS to Myeloma,خريطة الخلايا البلازمية: من MGUS إلى الورم النقوي,0
-pgclinicalhematology/4/3,"catalogue lists it, pack does not hold it",2,Multiple Myeloma: CRAB and the Diagnosis,الورم النقوي المتعدد: CRAB والتشخيص,0
-pgclinicalhematology/4/3,"catalogue lists it, pack does not hold it",3,"Myeloma Workup: Marrow, Proteins and Staging",فحوصات الورم النقوي: النقي والبروتينات وتحديد المرحلة,0
-pgclinicalhematology/4/3,"catalogue lists it, pack does not hold it",4,"Treating Myeloma: Induction, Transplant and Maintenance",علاج الورم النقوي: الاستهلال والزراعة والصيانة,0
-pgclinicalhematology/4/3,"catalogue lists it, pack does not hold it",5,"Myeloma's Complications: Bones, Kidneys, Calcium, Infection",مضاعفات الورم النقوي: العظام والكلى والكالسيوم والعدوى,0
-pgclinicalhematology/4/3,"catalogue lists it, pack does not hold it",6,"Waldenstrom, Amyloidosis and Living With the Disease",والدنستروم والداء النشواني والعيش مع المرض,0
-pgclinicalhematology/5/1,"catalogue lists it, pack does not hold it",2,The Bleeding History and Examination,تاريخ النزيف والفحص,0
-pgclinicalhematology/5/1,"catalogue lists it, pack does not hold it",3,Thrombocytopenia: ITP and the Falling Platelet,نقص الصفائح: فرفرية نقص الصفائح المناعية وهبوط الصفائح,0
-pgclinicalhematology/5/1,"catalogue lists it, pack does not hold it",4,Von Willebrand Disease: The Common Inheritance,داء فون ويلبراند: الوراثة الشائعة,0
-pgclinicalhematology/5/1,"catalogue lists it, pack does not hold it",5,The Hemophilias: Factor Eight and Nine,الهيموفيليا: العامل الثامن والتاسع,0
-pgclinicalhematology/5/1,"catalogue lists it, pack does not hold it",6,DIC and the Coagulation System in Crisis,التخثر المنتثر داخل الأوعية ونظام التخثر في الأزمة,0
-pgclinicalhematology/5/2,"catalogue lists it, pack does not hold it",1,The Liver and Clotting: The Rebalanced Bleeder,الكبد والتخثر: النازف المعاد توازنه,0
-pgclinicalhematology/5/2,"catalogue lists it, pack does not hold it",2,"Vitamin K, Warfarin and the Anticoagulant Bleed",فيتامين ك والوارفارين والنزف الناتج عن مضادات التخثر,0
-pgclinicalhematology/5/2,"catalogue lists it, pack does not hold it",3,The New Oral Anticoagulants and Their Reversal,مضادات التخثر الفموية الجديدة وعكس مفعولها,0
-pgclinicalhematology/5/2,"catalogue lists it, pack does not hold it",4,Platelet Function Disorders: When the Count Is Normal,اضطرابات وظيفة الصفائح: عندما يكون العدد طبيعيًا,0
-pgclinicalhematology/5/2,"catalogue lists it, pack does not hold it",5,The Vascular Purpuras and Small-Vessel Bleeding,الفرفريات الوعائية والنزف من الأوعية الدقيقة,0
-pgclinicalhematology/5/2,"catalogue lists it, pack does not hold it",6,Bleeding Around Surgery and Transfusion: The Practical Playbook,النزف حول الجراحة ونقل الدم: الدليل العملي,0
-pgclinicalhematology/5/3,"catalogue lists it, pack does not hold it",1,The Rare Factor Deficiencies,عوز عوامل التخثر النادرة,0
-pgclinicalhematology/5/3,"catalogue lists it, pack does not hold it",2,Bleeding in Childhood: The Pediatric Map,النزف في الطفولة: الخريطة الطبية للأطفال,0
-pgclinicalhematology/5/3,"catalogue lists it, pack does not hold it",3,Obstetric Bleeding and the Pregnant Patient,النزف التوليدي والمريضة الحامل,0
-pgclinicalhematology/5/3,"catalogue lists it, pack does not hold it",4,The Bleeding Laboratory in Depth,مختبر النزف بالتفصيل,0
-pgclinicalhematology/5/3,"catalogue lists it, pack does not hold it",5,Acquired Inhibitors and Acquired Hemophilia,المثبطات المكتسبة والهيموفيليا المكتسبة,0
-pgclinicalhematology/5/3,"catalogue lists it, pack does not hold it",6,Consultative Hemostasis: Answering the Referral,الإرقاء الاستشاري: الرد على الإحالة,0
-pgclinicalhematology/6/1,"catalogue lists it, pack does not hold it",2,Deep Vein Thrombosis: The Swollen Leg,الجلطة الوريدية العميقة: الساق المتورمة,0
-pgclinicalhematology/6/1,"catalogue lists it, pack does not hold it",3,Pulmonary Embolism: The Moved Clot,الانصمام الرئوي: الجلطة المتحركة,0
-pgclinicalhematology/6/1,"catalogue lists it, pack does not hold it",4,The Inherited Thrombophilias,أمراض فرط التخثر الوراثية,0
-pgclinicalhematology/6/1,"catalogue lists it, pack does not hold it",5,The Acquired Prothrombotic States,حالات فرط التخثر المكتسبة,0
-pgclinicalhematology/6/1,"catalogue lists it, pack does not hold it",6,"Diagnosing VTE: Scores, D-dimers and Imaging",تشخيص الجلطات الوريدية: المقاييس وD-dimer والتصوير,0
-pgclinicalhematology/6/2,"catalogue lists it, pack does not hold it",1,Heparin and Its Family: The Injectable Anticoagulants,الهيبارين وعائلته: مضادات التخثر القابلة للحقن,0
-pgclinicalhematology/6/2,"catalogue lists it, pack does not hold it",2,Warfarin in VTE: The Long Game,الوارفارين في الجلطات الوريدية: اللعبة الطويلة,0
-pgclinicalhematology/6/2,"catalogue lists it, pack does not hold it",3,The Direct Oral Anticoagulants in VTE,مضادات التخثر الفموية المباشرة في الجلطات الوريدية,0
-pgclinicalhematology/6/2,"catalogue lists it, pack does not hold it",4,Duration Decisions: Three Months or Longer,قرارات المدة: ثلاثة أشهر أم أكثر,0
-pgclinicalhematology/6/2,"catalogue lists it, pack does not hold it",5,"Advanced PE Therapy: Lysis, Catheters and Filters",علاج الانصمام الرئوي المتقدم: إذابة الجلطات والقسطرة والمرشحات,0
-pgclinicalhematology/6/2,"catalogue lists it, pack does not hold it",6,Anticoagulation in Special Situations,مضادات التخثر في الحالات الخاصة,0
-pgclinicalhematology/6/3,"catalogue lists it, pack does not hold it",1,Arterial Thrombosis: The White Clot,الجلطة الشريانية: الجلطة البيضاء,0
-pgclinicalhematology/6/3,"catalogue lists it, pack does not hold it",2,Antiplatelet Therapy in Practice,العلاج بمضادات الصفائح في الممارسة,0
-pgclinicalhematology/6/3,"catalogue lists it, pack does not hold it",3,Unusual Sites I: Cerebral and Splanchnic Veins,المواضع غير المعتادة I: الأوردة المخية والحشوية,0
-pgclinicalhematology/6/3,"catalogue lists it, pack does not hold it",4,"Unusual Sites II: Upper Limb, Retinal and Superficial",المواضع غير المعتادة II: الطرف العلوي والشبكية والسطحية,0
-pgclinicalhematology/6/3,"catalogue lists it, pack does not hold it",5,Prophylaxis in Hospital: The Daily Question,الوقاية في المستشفى: السؤال اليومي,0
-pgclinicalhematology/6/3,"catalogue lists it, pack does not hold it",6,"Prophylaxis Beyond the Ward: Travel, Outpatients and the High-Risk Life",الوقاية خارج الجناح: السفر والعيادات الخارجية وحياة الخطر العالي,0
-pgclinicalhematology/1/11,"gap with no catalogue row, do not write",7,,,0
-pgclinicalhematology/1/12,"gap with no catalogue row, do not write",7,,,0
-pgclinicalhematology/1/12,"gap with no catalogue row, do not write",8,,,0
-pgclinicalhematology/1/12,"gap with no catalogue row, do not write",9,,,0
-pgclinicalhematology/1/12,"gap with no catalogue row, do not write",10,,,0
-pgclinicalhematology/1/12,"gap with no catalogue row, do not write",11,,,0
-pgclinicalhematology/1/12,"gap with no catalogue row, do not write",12,,,0
-pgclinicalhematology/1/12,"gap with no catalogue row, do not write",13,,,0
-pgclinicalhematology/2/11,"gap with no catalogue row, do not write",7,,,0
-pgclinicalhematology/2/12,"gap with no catalogue row, do not write",7,,,0
-pgclinicalhematology/2/12,"gap with no catalogue row, do not write",8,,,0
-pgclinicalhematology/2/12,"gap with no catalogue row, do not write",9,,,0
-pgclinicalhematology/2/12,"gap with no catalogue row, do not write",10,,,0
-pgclinicalhematology/2/12,"gap with no catalogue row, do not write",11,,,0
-pgclinicalhematology/2/12,"gap with no catalogue row, do not write",12,,,0
-pgclinicalhematology/2/12,"gap with no catalogue row, do not write",13,,,0
-pgclinicalhematology/3/3,"gap with no catalogue row, do not write",7,,,0
-pgclinicalhematology/3/3,"gap with no catalogue row, do not write",8,,,0
-pgclinicalhematology/3/3,"gap with no catalogue row, do not write",9,,,0
-pgclinicalhematology/3/3,"gap with no catalogue row, do not write",10,,,0
-pgclinicalhematology/3/3,"gap with no catalogue row, do not write",11,,,0
-pgclinicalhematology/3/3,"gap with no catalogue row, do not write",12,,,0
-pgclinicalhematology/4/3,"gap with no catalogue row, do not write",7,,,0
-pgclinicalhematology/4/3,"gap with no catalogue row, do not write",8,,,0
-pgclinicalhematology/4/3,"gap with no catalogue row, do not write",9,,,0
-pgclinicalhematology/4/3,"gap with no catalogue row, do not write",10,,,0
-pgclinicalhematology/4/3,"gap with no catalogue row, do not write",11,,,0
-pgclinicalhematology/4/3,"gap with no catalogue row, do not write",12,,,0
-pgclinicalhematology/5/3,"gap with no catalogue row, do not write",7,,,0
-pgclinicalhematology/5/3,"gap with no catalogue row, do not write",8,,,0
-pgclinicalhematology/5/3,"gap with no catalogue row, do not write",9,,,0
-pgclinicalhematology/5/3,"gap with no catalogue row, do not write",10,,,0
-pgclinicalhematology/5/3,"gap with no catalogue row, do not write",11,,,0
-pgclinicalhematology/5/3,"gap with no catalogue row, do not write",12,,,0
-pgclinicalhematology/6/3,"gap with no catalogue row, do not write",7,,,0
-pgclinicalhematology/6/3,"gap with no catalogue row, do not write",8,,,0
-pgclinicalhematology/6/3,"gap with no catalogue row, do not write",9,,,0
-pgclinicalhematology/6/3,"gap with no catalogue row, do not write",10,,,0
-pgclinicalhematology/6/3,"gap with no catalogue row, do not write",11,,,0
-pgclinicalhematology/6/3,"gap with no catalogue row, do not write",12,,,0
+part,class,lesson,title,title_ar
+pgclinicalhematology/3/2,genuinely missing,1,ALL: When the Lymphoid Line Turns Malignant,ابيضاض الدم اللمفاوي الحاد: عندما تصبح السلالة اللمفاوية خبيثة
+pgclinicalhematology/3/2,genuinely missing,2,"Diagnosing ALL: Blood, Marrow and Chromosomes",تشخيص ابيضاض الدم اللمفاوي الحاد: الدم والنقي والصبغيات
+pgclinicalhematology/3/2,genuinely missing,3,Prognosis: Reading the Road Ahead,الإنذار: قراءة الطريق القادم
+pgclinicalhematology/3/2,genuinely missing,4,The Treatment Architecture: Phases and Sanctuaries,بنية العلاج: المراحل والملاذات
+pgclinicalhematology/3/2,genuinely missing,5,"Transplant, Targeted Drugs and Immune Therapy",الزراعة والأدوية الموجهة والعلاج المناعي
+pgclinicalhematology/3/2,genuinely missing,6,Living Through Treatment and Beyond,العيش خلال العلاج وما بعده
+pgclinicalhematology/4/1,genuinely missing,1,The Lymphoid System and Its Cancers,الجهاز اللمفاوي وسرطاناته
+pgclinicalhematology/4/1,genuinely missing,2,Hodgkin Lymphoma: The Reed-Sternberg Cell and Who Gets It,لمفوما هودجكن: خلية ريد-ستيرنبرغ ومن يصاب بها
+pgclinicalhematology/4/1,genuinely missing,3,"Signs, Symptoms and the B-Symptom Question",العلامات والأعراض وسؤال أعراض B
+pgclinicalhematology/4/1,genuinely missing,4,"Diagnosing and Staging: Biopsy, Imaging and Ann Arbor",التشخيص وتحديد المرحلة: الخزعة والتصوير وتصنيف آن آربر
+pgclinicalhematology/4/1,genuinely missing,5,"Treating Hodgkin Lymphoma: Chemotherapy, Radiation and the Scan That Steers",علاج لمفوما هودجكن: العلاج الكيميائي والإشعاعي والمسح الذي يوجه العلاج
+pgclinicalhematology/4/1,genuinely missing,6,"Prognosis, Survivorship and the Late Price of Cure",الإنذار والبقاء والثمن المتأخر للشفاء
+pgclinicalhematology/5/1,genuinely missing,1,"The Hemostasis Map: Vessels, Platelets and Clotting",خريطة الإرقاء: الأوعية والصفائح والتخثر
+pgclinicalhematology/5/1,genuinely missing,2,The Bleeding History and Examination,تاريخ النزيف والفحص
+pgclinicalhematology/5/1,genuinely missing,3,Thrombocytopenia: ITP and the Falling Platelet,نقص الصفائح: فرفرية نقص الصفائح المناعية وهبوط الصفائح
+pgclinicalhematology/5/1,genuinely missing,4,Von Willebrand Disease: The Common Inheritance,داء فون ويلبراند: الوراثة الشائعة
+pgclinicalhematology/5/1,genuinely missing,5,The Hemophilias: Factor Eight and Nine,الهيموفيليا: العامل الثامن والتاسع
+pgclinicalhematology/5/1,genuinely missing,6,DIC and the Coagulation System in Crisis,التخثر المنتثر داخل الأوعية ونظام التخثر في الأزمة
+pgclinicalhematology/6/1,genuinely missing,1,Virchow's Triad and the Thrombosis Map,ثالوث فيرشو وخريطة الجلطات
+pgclinicalhematology/6/1,genuinely missing,2,Deep Vein Thrombosis: The Swollen Leg,الجلطة الوريدية العميقة: الساق المتورمة
+pgclinicalhematology/6/1,genuinely missing,3,Pulmonary Embolism: The Moved Clot,الانصمام الرئوي: الجلطة المتحركة
+pgclinicalhematology/6/1,genuinely missing,4,The Inherited Thrombophilias,أمراض فرط التخثر الوراثية
+pgclinicalhematology/6/1,genuinely missing,5,The Acquired Prothrombotic States,حالات فرط التخثر المكتسبة
+pgclinicalhematology/6/1,genuinely missing,6,"Diagnosing VTE: Scores, D-dimers and Imaging",تشخيص الجلطات الوريدية: المقاييس وD-dimer والتصوير

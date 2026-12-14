@@ -1,46 +1,51 @@
-part,class,lesson,title,title_ar,count
-pgep/1/1,"catalogue lists it, pack does not hold it",2,Ion Channels and Currents,,0
-pgep/1/1,"catalogue lists it, pack does not hold it",3,The Conduction System: SA Node to Purkinje Fibres,,0
-pgep/1/1,"catalogue lists it, pack does not hold it",4,Autonomic Control of Heart Rhythm,,0
-pgep/1/1,"catalogue lists it, pack does not hold it",5,Mechanisms of Arrhythmia,,0
-pgep/1/1,"catalogue lists it, pack does not hold it",6,Studying the Heart's Electrical System,,0
-pgep/2/1,"catalogue lists it, pack does not hold it",2,Rate and Rhythm: The First Questions,,0
-pgep/2/1,"catalogue lists it, pack does not hold it",3,"Axis, Hypertrophy and Bundle Branch Blocks",,0
-pgep/2/1,"catalogue lists it, pack does not hold it",4,ST Segment and T Wave: Reading Ischaemia,,0
-pgep/2/1,"catalogue lists it, pack does not hold it",5,Ambulatory Monitoring: Choosing the Tool,,0
-pgep/2/1,"catalogue lists it, pack does not hold it",6,Exercise Testing and Signal-Averaged ECG,,0
-pgep/3/1,"catalogue lists it, pack does not hold it",2,Atrioventricular Block: The Degrees and Their Meaning,,0
-pgep/3/1,"catalogue lists it, pack does not hold it",3,Escape Rhythms and the Backup Systems,,0
-pgep/3/1,"catalogue lists it, pack does not hold it",4,The Patient with a Slow Pulse: Assessment,,0
-pgep/3/1,"catalogue lists it, pack does not hold it",5,Temporary Pacing: The Bridge,,0
-pgep/3/1,"catalogue lists it, pack does not hold it",6,Permanent Pacing: The Hardware and the Choice,,0
-pgep/4/1,"catalogue lists it, pack does not hold it",2,AVRT and the Accessory Pathway,,0
-pgep/4/1,"catalogue lists it, pack does not hold it",3,Atrial Tachycardia: The Focal Fires,,0
-pgep/4/1,"catalogue lists it, pack does not hold it",4,The EP Study: Mapping the Circuit,,0
-pgep/4/1,"catalogue lists it, pack does not hold it",5,Catheter Ablation: Energy and Lesions,,0
-pgep/4/1,"catalogue lists it, pack does not hold it",6,SVT in Special Circumstances,,0
-pgep/5/1,"catalogue lists it, pack does not hold it",2,Triggers and Substrate: The Pulmonary Veins and Beyond,,0
-pgep/5/1,"catalogue lists it, pack does not hold it",3,Epidemiology and Consequences,,0
-pgep/5/1,"catalogue lists it, pack does not hold it",4,Diagnosis and Documentation,,0
-pgep/5/1,"catalogue lists it, pack does not hold it",5,Symptoms and the EHRA Score,,0
-pgep/5/1,"catalogue lists it, pack does not hold it",6,The First Consultation: Framing the Management,,0
-pgep/6/1,"catalogue lists it, pack does not hold it",2,Premature Ventricular Complexes and Idiopathic Ventricular Tachycardia,,0
-pgep/6/1,"catalogue lists it, pack does not hold it",3,Ventricular Tachycardia in Structural Heart Disease,,0
-pgep/6/1,"catalogue lists it, pack does not hold it",4,Long QT Syndrome and Torsades de Pointes,,0
-pgep/6/1,"catalogue lists it, pack does not hold it",5,"Brugada Syndrome, CPVT and Other Inherited Conditions",,0
-pgep/6/1,"catalogue lists it, pack does not hold it",6,"Implantable Defibrillators, Genetics and Shared Decisions",,0
-pgep/7/1,"catalogue lists it, pack does not hold it",2,Classification and Pathophysiology of Syncope,,0
-pgep/7/1,"catalogue lists it, pack does not hold it",3,Diagnostic Assessment of Syncope,,0
-pgep/7/1,"catalogue lists it, pack does not hold it",4,Risk Stratification and Disposition,,0
-pgep/7/1,"catalogue lists it, pack does not hold it",5,"Treatment of Syncope: Reflex, Orthostatic and Cardiac",,0
-pgep/7/1,"catalogue lists it, pack does not hold it",6,"Sudden Cardiac Death Prevention, Sport, Driving and Occupation",,0
-pgep/8/1,"catalogue lists it, pack does not hold it",2,"Electrophysiology, Mechanisms and Drug Classes",,0
-pgep/8/1,"catalogue lists it, pack does not hold it",3,Sodium Channel Blockers and Potassium Channel Blockers,,0
-pgep/8/1,"catalogue lists it, pack does not hold it",4,"Beta Blockers, Calcium Blockers, Adenosine and Other Agents",,0
-pgep/8/1,"catalogue lists it, pack does not hold it",5,"Proarrhythmia, Interactions and Special Situations",,0
-pgep/8/1,"catalogue lists it, pack does not hold it",6,"Safe Prescribing, Monitoring and Deprescribing",,0
-pgep/9/1,"catalogue lists it, pack does not hold it",2,"Pacing: Indications, Modes and Device Types",,0
-pgep/9/1,"catalogue lists it, pack does not hold it",3,Implantable Defibrillators and Resynchronisation,,0
-pgep/9/1,"catalogue lists it, pack does not hold it",4,"Follow Up, Interrogation and Troubleshooting",,0
-pgep/9/1,"catalogue lists it, pack does not hold it",5,Complications of Implantation and Infection,,0
-pgep/9/1,"catalogue lists it, pack does not hold it",6,"Interference, Imaging, Surgery and Special Situations",,0
+part,class,lesson,title,title_ar
+pgep/1/1,genuinely missing,1,Cardiac Myocytes and the Action Potential,
+pgep/1/1,genuinely missing,2,Ion Channels and Currents,
+pgep/1/1,genuinely missing,3,The Conduction System: SA Node to Purkinje Fibres,
+pgep/1/1,genuinely missing,4,Autonomic Control of Heart Rhythm,
+pgep/1/1,genuinely missing,5,Mechanisms of Arrhythmia,
+pgep/1/1,genuinely missing,6,Studying the Heart's Electrical System,
+pgep/2/1,genuinely missing,1,Systematic ECG Reading,
+pgep/2/1,genuinely missing,2,Rate and Rhythm: The First Questions,
+pgep/2/1,genuinely missing,3,"Axis, Hypertrophy and Bundle Branch Blocks",
+pgep/2/1,genuinely missing,4,ST Segment and T Wave: Reading Ischaemia,
+pgep/2/1,genuinely missing,5,Ambulatory Monitoring: Choosing the Tool,
+pgep/2/1,genuinely missing,6,Exercise Testing and Signal-Averaged ECG,
+pgep/3/1,genuinely missing,1,Sinus Node Disease: The Failing Clock,
+pgep/3/1,genuinely missing,2,Atrioventricular Block: The Degrees and Their Meaning,
+pgep/3/1,genuinely missing,3,Escape Rhythms and the Backup Systems,
+pgep/3/1,genuinely missing,4,The Patient with a Slow Pulse: Assessment,
+pgep/3/1,genuinely missing,5,Temporary Pacing: The Bridge,
+pgep/3/1,genuinely missing,6,Permanent Pacing: The Hardware and the Choice,
+pgep/4/1,genuinely missing,1,AVNRT: The Commonest Circuit,
+pgep/4/1,genuinely missing,2,AVRT and the Accessory Pathway,
+pgep/4/1,genuinely missing,3,Atrial Tachycardia: The Focal Fires,
+pgep/4/1,genuinely missing,4,The EP Study: Mapping the Circuit,
+pgep/4/1,genuinely missing,5,Catheter Ablation: Energy and Lesions,
+pgep/4/1,genuinely missing,6,SVT in Special Circumstances,
+pgep/5/1,genuinely missing,1,What Atrial Fibrillation Is,
+pgep/5/1,genuinely missing,2,Triggers and Substrate: The Pulmonary Veins and Beyond,
+pgep/5/1,genuinely missing,3,Epidemiology and Consequences,
+pgep/5/1,genuinely missing,4,Diagnosis and Documentation,
+pgep/5/1,genuinely missing,5,Symptoms and the EHRA Score,
+pgep/5/1,genuinely missing,6,The First Consultation: Framing the Management,
+pgep/6/1,genuinely missing,2,Premature Ventricular Complexes and Idiopathic Ventricular Tachycardia,
+pgep/6/1,genuinely missing,3,Ventricular Tachycardia in Structural Heart Disease,
+pgep/6/1,genuinely missing,4,Long QT Syndrome and Torsades de Pointes,
+pgep/6/1,genuinely missing,5,"Brugada Syndrome, CPVT and Other Inherited Conditions",
+pgep/6/1,genuinely missing,6,"Implantable Defibrillators, Genetics and Shared Decisions",
+pgep/7/1,genuinely missing,2,Classification and Pathophysiology of Syncope,
+pgep/7/1,genuinely missing,3,Diagnostic Assessment of Syncope,
+pgep/7/1,genuinely missing,4,Risk Stratification and Disposition,
+pgep/7/1,genuinely missing,5,"Treatment of Syncope: Reflex, Orthostatic and Cardiac",
+pgep/7/1,genuinely missing,6,"Sudden Cardiac Death Prevention, Sport, Driving and Occupation",
+pgep/8/1,genuinely missing,2,"Electrophysiology, Mechanisms and Drug Classes",
+pgep/8/1,genuinely missing,3,Sodium Channel Blockers and Potassium Channel Blockers,
+pgep/8/1,genuinely missing,4,"Beta Blockers, Calcium Blockers, Adenosine and Other Agents",
+pgep/8/1,genuinely missing,5,"Proarrhythmia, Interactions and Special Situations",
+pgep/8/1,genuinely missing,6,"Safe Prescribing, Monitoring and Deprescribing",
+pgep/9/1,genuinely missing,2,"Pacing: Indications, Modes and Device Types",
+pgep/9/1,genuinely missing,3,Implantable Defibrillators and Resynchronisation,
+pgep/9/1,genuinely missing,4,"Follow Up, Interrogation and Troubleshooting",
+pgep/9/1,genuinely missing,5,Complications of Implantation and Infection,
+pgep/9/1,genuinely missing,6,"Interference, Imaging, Surgery and Special Situations",
