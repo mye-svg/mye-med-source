@@ -171,6 +171,14 @@ if ! python3 "$HERE/check_routes.py" --tree "$TREE"; then
   echo "DEPLOY FAILED: the tree's _routes.json is not the canonical list (tools/deploy/_routes.canonical.json)"
   exit 23
 fi
+# A doubled author or credit must not ship. Commons' {{Unknown}} author template renders twice
+# on some file pages, so the Artist field itself can read "Unknown authorUnknown author"; the
+# import copies it faithfully and the credits page prints it. The rule is narrow on purpose:
+# real usernames double too (CFCF, ZngZng), so a short repeat is not an artifact.
+if ! python3 "$HERE/check_credit_doubling.py" --tree "$TREE"; then
+  echo "DEPLOY FAILED: a card's author or credit repeats itself (tools/deploy/check_credit_doubling.py)"
+  exit 24
+fi
 OUT=$("$WR" pages deploy . --project-name="$PROJ" --branch main --commit-dirty=true 2>&1)
 RC=$?
 echo "$OUT" | tail -12
