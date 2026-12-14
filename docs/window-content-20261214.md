@@ -59,3 +59,21 @@ The earlier msk L13 built on 6.104 (65cd2a5a) and the Wikipedia-sourced version 
 | file | pages | sha256 | note |
 | --- | --- | --- | --- |
 | anat-ch5-p2-L14-5175f106.pdf | 22 | a044f7e4...26a0 | 6.110, 24 pass / 4 skip / 0 fail. The four skips are the network gates run offline after the live refs sweep timed out on five hosts, so the reference urls are UNCHECKED, not passed - declared in the lane's folder |
+
+## Pathology book - six chapters rebuilt with every CC BY-SA photograph removed
+
+Replace the live files. Pages and hashes verified on arrival; a text scan of all six finds no
+"BY-SA" and no "ShareAlike" anywhere in them, which agrees with the lane's claim that zero
+share-alike images remain.
+
+| file | pages | was | sha256 (first 16) |
+| --- | --- | --- | --- |
+| MYE-pat-ch1-Cell-Injury-59cb3f6b.pdf | 106 | 107 | 17df760e418239f9 |
+| MYE-pat-ch2-Inflammation-and-Repair-1cdc938b.pdf | 120 | 121 | 782acda8d0376c80 |
+| MYE-pat-ch8-Gastrointestinal-and-Hepatobiliary-Pathology-39833f00.pdf | 102 | 102 | 7993dabe1f1ef6bc |
+| MYE-pat-ch9-Renal-and-Genitourinary-Pathology-5a762e1a.pdf | 101 | 102 | f2a9eabd1dd6fbd2 |
+| MYE-pat-ch11-Breast-Pathology-a0d844f5.pdf | 100 | 100 | 5ed37f715c135cc8 |
+| MYE-pat-ch12-Endocrine-Pathology-bd54479a.pdf | 100 | 102 | 543d22825f42a7cb |
+
+Every page move is declared with its reason: a share-alike photograph was removed or replaced and the
+prose that pointed at it rewritten. ch6 and ch7 follow in a second hand-over.
