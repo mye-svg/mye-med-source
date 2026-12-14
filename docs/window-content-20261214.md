@@ -79,14 +79,16 @@ share-alike images remain.
 | MYE-pat-ch1-Cell-Injury-59cb3f6b.pdf | 106 | 107 | 17df760e418239f9 |
 | MYE-pat-ch2-Inflammation-and-Repair-1cdc938b.pdf | 120 | 121 | 782acda8d0376c80 |
 | MYE-pat-ch8-Gastrointestinal-and-Hepatobiliary-Pathology-39833f00.pdf | 102 | 102 | 7993dabe1f1ef6bc |
-| MYE-pat-ch9-Renal-and-Genitourinary-Pathology-5a762e1a.pdf | 101 | 102 | f2a9eabd1dd6fbd2 |
+| MYE-pat-ch9-Renal-and-Genitourinary-Pathology-fbdab9e1.pdf | 101 | 101 | 73c522c4c8ff50a8 |
 | MYE-pat-ch11-Breast-Pathology-a0d844f5.pdf | 100 | 100 | 5ed37f715c135cc8 |
 | MYE-pat-ch12-Endocrine-Pathology-bd54479a.pdf | 100 | 102 | 543d22825f42a7cb |
 | MYE-pat-ch7-Pulmonary-Pathology-43ee4c07.pdf | 114 | 114 | db9c3f121be4423a |
 | MYE-pat-ch6-Medical-Genetics-61316e4c.pdf | 118 | 118 | 5637b6624bbef98f |
 
 Every page move is declared with its reason: a share-alike photograph was removed or replaced and the
-prose that pointed at it rewritten. All eight chapters are now in: ch6 and ch7 came in a second hand-over and were scanned the same way - no BY-SA and no ShareAlike in either.
+prose that pointed at it rewritten. ch9 was rebuilt again for a licence reason: the EAU guideline was the book's only EAU citation, at section 5.5 on CA 125, and EAU's terms forbid AI use without written permission. The claim moved to Robbins and no wording changed. Text scan of the new file: no "EAU", no "European Association of Urology", no "uroweb". f2a9eabd (which still cites EAU) and d6cefe24 are must-not-deploy.
+
+All eight chapters are now in: ch6 and ch7 came in a second hand-over and were scanned the same way - no BY-SA and no ShareAlike in either.
 
 ## msk ch2 p3
 
