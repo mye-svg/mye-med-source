@@ -1,0 +1,1810 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "1": {
+     "part_en": "Anaemias",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalhematology11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Clinical Hematology (Postgraduate) — Anemias (Part 1/3)",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1171,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34770,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json",
+       "question_bank_EN.pdf",
+       "question_bank_AR.pdf"
+      ],
+      "bilingual": true
+     },
+     "title_provenance": "title-tranche-4",
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Anemias",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalhematology12",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Anemias (part 1–2)",
+       "title_ar": "أمراض فقر الدم (الجزء 1–2)",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4509,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 82115,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Haemolytic Anaemia",
+     "files": [
+      "2_Explanation_EN.pdf",
+      "3_Explanation_EN.pdf",
+      "4_Explanation_EN.pdf",
+      "5_Explanation_EN.pdf",
+      "6_Explanation_EN.pdf",
+      "7_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalhematology13",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Hemolysis and Hemolytic Anemia: The Big Picture",
+       "title_ar": "Hemolysis and Hemolytic Anemia: The Big Picture",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1205,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34800,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "G6PD Deficiency and the G6PD Test",
+       "title_ar": "G6PD Deficiency and the G6PD Test",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1172,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34466,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Hereditary Spherocytosis",
+       "title_ar": "Hereditary Spherocytosis",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1201,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34701,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Immune Hemolysis and the RBC Antibody Screen",
+       "title_ar": "Immune Hemolysis and the RBC Antibody Screen",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1208,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34404,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Diagnosing Hemolytic Anemia",
+       "title_ar": "Diagnosing Hemolytic Anemia",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34700,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Treatment and What Happens If Untreated",
+       "title_ar": "Treatment and What Happens If Untreated",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34797,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "13_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalhematology11",
+     "lessons": [
+      {
+       "n": 8,
+       "title_en": "Reading the Blood Count",
+       "title_ar": "Reading the Blood Count",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1189,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35319,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Iron Deficiency Anemia",
+       "title_ar": "Iron Deficiency Anemia",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1199,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35092,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Thalassemia Trait",
+       "title_ar": "Thalassemia Trait",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1171,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34770,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Anemia of Chronic Inflammation",
+       "title_ar": "Anemia of Chronic Inflammation",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1196,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35048,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Sideroblastic Anemia and Lead",
+       "title_ar": "Sideroblastic Anemia and Lead",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1168,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34957,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "The Microcytosis Workup",
+       "title_ar": "The Microcytosis Workup",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1205,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35186,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "19_Explanation_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalhematology12",
+     "lessons": [
+      {
+       "n": 14,
+       "title_en": "The MCV Map: Sorting Anemias by Red Cell Size",
+       "title_ar": "The MCV Map: Sorting Anemias by Red Cell Size",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1182,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34983,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Macrocytic Anemia: Vitamin B12 Deficiency and Pernicious Anemia",
+       "title_ar": "Macrocytic Anemia: Vitamin B12 Deficiency and Pernicious Anemia",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1173,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35374,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Folate, the B-Vitamin Test, and Finding the Deficiency",
+       "title_ar": "Folate, the B-Vitamin Test, and Finding the Deficiency",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1166,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35178,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Normocytic Anemias: When Size Stays Normal",
+       "title_ar": "Normocytic Anemias: When Size Stays Normal",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1195,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34954,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "The Reticulocyte Count: Is the Marrow Responding?",
+       "title_ar": "The Reticulocyte Count: Is the Marrow Responding?",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1192,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34972,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Reading the Indices Together: A Workup Synthesis",
+       "title_ar": "Reading the Indices Together: A Workup Synthesis",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1199,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35033,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "1": {
+     "part_en": "Haemoglobinopathies",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalhematology21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Clinical Hematology (Postgraduate) — Hemoglobinopathies",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35167,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json",
+       "question_bank_EN.pdf",
+       "question_bank_AR.pdf"
+      ],
+      "bilingual": true
+     },
+     "title_provenance": "title-tranche-4",
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2: Sickle Cell Disease, from the Gene to the Clinic",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgclinicalhematology22",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "The Gene, the Haemoglobin and the Sickling",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 1220,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 34939,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "The Painful Crisis",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 1243,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 34716,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Acute Complications: Chest, Stroke and Infection",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 1244,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 34917,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "The Organs Over Time",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 1182,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 34647,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Treatment Between Crises",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 1187,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 34649,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Vaccines, Newborn Screening and Prenatal Diagnosis",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 1188,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 34663,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Part 3: Transfusion, Iron and the Long-Term Care of the Haemoglobinopathies",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgclinicalhematology23",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Chronic Transfusion in Thalassaemia and Sickle Cell Disease",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 1258,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 35197,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Matching, Alloimmunisation and the Difficult Crossmatch",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 1358,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 35642,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Iron Overload and Chelation",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 1149,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34081,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Haemoglobin Variants Beyond Sickle Cell and Thalassaemia",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 1183,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 34892,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Pregnancy, the Newborn and the First Year",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 1194,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 34672,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "The Multidisciplinary Clinic, Transition and Adherence",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 1198,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34187,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 16,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "13_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalhematology21",
+     "lessons": [
+      {
+       "n": 8,
+       "title_en": "Thalassemia: The Genetics at the Bedside",
+       "title_ar": "Thalassemia: The Genetics at the Bedside",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1192,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35141,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Diagnosing the Thalassemias",
+       "title_ar": "Diagnosing the Thalassemias",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35095,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Treating Thalassemia: Transfusion and Its Price",
+       "title_ar": "Treating Thalassemia: Transfusion and Its Price",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35167,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Sickle Cell Disease: The Hemoglobin That Bends",
+       "title_ar": "Sickle Cell Disease: The Hemoglobin That Bends",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1174,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35210,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "The Sickle Cell Workup and the Crisis Plan",
+       "title_ar": "The Sickle Cell Workup and the Crisis Plan",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35090,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Prevention, Vaccination, and the Long View",
+       "title_ar": "Prevention, Vaccination, and the Long View",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1193,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35227,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "19_Explanation_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalhematology22",
+     "lessons": [
+      {
+       "n": 14,
+       "title_en": "Hemoglobin S: The Cell That Sickles",
+       "title_ar": "Hemoglobin S: The Cell That Sickles",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1193,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35106,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "The Pain Crisis: The Signature Event",
+       "title_ar": "The Pain Crisis: The Signature Event",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1223,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35592,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Emergencies Beyond Pain",
+       "title_ar": "Emergencies Beyond Pain",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1177,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35448,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "The Chronic Ledger: Organs Over Years",
+       "title_ar": "The Chronic Ledger: Organs Over Years",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35286,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Changing the Disease: Drugs, Transfusion, Transplant",
+       "title_ar": "Changing the Disease: Drugs, Transfusion, Transplant",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1175,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35405,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Prevention, Screening, and the Long View",
+       "title_ar": "Prevention, Screening, and the Long View",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1170,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35428,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "1": {
+     "part_en": "Acute Myeloid Leukaemia",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "2_Explanation_EN.pdf",
+      "3_Explanation_EN.pdf",
+      "4_Explanation_EN.pdf",
+      "5_Explanation_EN.pdf",
+      "6_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalhematology31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "What AML Is and Who Gets It",
+       "title_ar": "What AML Is and Who Gets It",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1213,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35041,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Signs and Symptoms",
+       "title_ar": "Signs and Symptoms",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1176,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35166,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "How AML Is Diagnosed",
+       "title_ar": "How AML Is Diagnosed",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1214,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35058,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Subtypes, APL and How AML Is Classified",
+       "title_ar": "Subtypes, APL and How AML Is Classified",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1180,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34983,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Treatment of AML",
+       "title_ar": "Treatment of AML",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1194,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35263,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Prognosis, Follow-up and Living Through Treatment",
+       "title_ar": "Prognosis, Follow-up and Living Through Treatment",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1201,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35210,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Leukaemias",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalhematology32",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Clinical Hematology (Postgraduate) — Leukemias (Part 2/3)",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1196,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35141,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Chronic Leukaemias",
+     "files": [
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalhematology33",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "CML: A Slow Leukemia Driven by One Fusion Gene",
+       "title_ar": "CML: A Slow Leukemia Driven by One Fusion Gene",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1274,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34988,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Diagnosing CML and Reading Its Three Phases",
+       "title_ar": "Diagnosing CML and Reading Its Three Phases",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1264,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35023,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "CML Treatment: TKIs First, Transplant When Needed",
+       "title_ar": "CML Treatment: TKIs First, Transplant When Needed",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1219,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34912,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "CLL: A Slow Lymphocyte Leukemia Found by Chance",
+       "title_ar": "CLL: A Slow Lymphocyte Leukemia Found by Chance",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1229,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34941,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Staging CLL and Reading Prognosis",
+       "title_ar": "Staging CLL and Reading Prognosis",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1215,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34693,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "CLL Treatment: Watchful Waiting, Targeted Drugs and Beyond",
+       "title_ar": "CLL Treatment: Watchful Waiting, Targeted Drugs and Beyond",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1230,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35070,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Lymphomas",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalhematology41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Clinical Hematology (Postgraduate) — Lymphomas and",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1178,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35152,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Non-Hodgkin Lymphomas",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "7_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalhematology42",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "The Non-Hodgkin Map: B-Cell, T-Cell, Indolent and Aggressive",
+       "title_ar": "The Non-Hodgkin Map: B-Cell, T-Cell, Indolent and Aggressive",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1212,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35177,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Diffuse Large B-Cell Lymphoma: The Common Aggressive One",
+       "title_ar": "Diffuse Large B-Cell Lymphoma: The Common Aggressive One",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1194,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35389,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Follicular Lymphoma: The Common Indolent One",
+       "title_ar": "Follicular Lymphoma: The Common Indolent One",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1168,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35214,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Burkitt and the Very Fast Lymphomas",
+       "title_ar": "Burkitt and the Very Fast Lymphomas",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1178,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35152,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Marginal Zone, MALT and Mantle Cell: The Named Cousins",
+       "title_ar": "Marginal Zone, MALT and Mantle Cell: The Named Cousins",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35201,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "NHL Treatment Principles: Rituximab, Watch-and-Wait and the Long Game",
+       "title_ar": "NHL Treatment Principles: Rituximab, Watch-and-Wait and the Long Game",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1176,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35158,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Plasma Cell Disorders",
+     "files": [
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalhematology43",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "The Plasma Cell Map: From MGUS to Myeloma",
+       "title_ar": "The Plasma Cell Map: From MGUS to Myeloma",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1247,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35235,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Multiple Myeloma: CRAB and the Diagnosis",
+       "title_ar": "Multiple Myeloma: CRAB and the Diagnosis",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1186,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35157,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Myeloma Workup: Marrow, Proteins and Staging",
+       "title_ar": "Myeloma Workup: Marrow, Proteins and Staging",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1196,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35237,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Treating Myeloma: Induction, Transplant and Maintenance",
+       "title_ar": "Treating Myeloma: Induction, Transplant and Maintenance",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1173,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35410,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Myeloma's Complications: Bones, Kidneys, Calcium, Infection",
+       "title_ar": "Myeloma's Complications: Bones, Kidneys, Calcium, Infection",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1169,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35590,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Waldenstrom, Amyloidosis and Living With the Disease",
+       "title_ar": "Waldenstrom, Amyloidosis and Living With the Disease",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1169,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35275,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Haemostasis",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalhematology51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Clinical Hematology (Postgraduate) — Hemostasis and",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35178,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Acquired Bleeding and Anticoagulants",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "7_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalhematology52",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "The Liver and Clotting: The Rebalanced Bleeder",
+       "title_ar": "The Liver and Clotting: The Rebalanced Bleeder",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1174,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35100,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Vitamin K, Warfarin and the Anticoagulant Bleed",
+       "title_ar": "Vitamin K, Warfarin and the Anticoagulant Bleed",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1177,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35184,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "The New Oral Anticoagulants and Their Reversal",
+       "title_ar": "The New Oral Anticoagulants and Their Reversal",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1168,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35188,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Platelet Function Disorders: When the Count Is Normal",
+       "title_ar": "Platelet Function Disorders: When the Count Is Normal",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35178,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "The Vascular Purpuras and Small-Vessel Bleeding",
+       "title_ar": "The Vascular Purpuras and Small-Vessel Bleeding",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1160,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35047,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Bleeding Around Surgery and Transfusion: The Practical Playbook",
+       "title_ar": "Bleeding Around Surgery and Transfusion: The Practical Playbook",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35218,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Specialist Bleeding Disorders",
+     "files": [
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalhematology53",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "The Rare Factor Deficiencies",
+       "title_ar": "The Rare Factor Deficiencies",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1181,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35155,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Bleeding in Childhood: The Pediatric Map",
+       "title_ar": "Bleeding in Childhood: The Pediatric Map",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1173,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35092,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Obstetric Bleeding and the Pregnant Patient",
+       "title_ar": "Obstetric Bleeding and the Pregnant Patient",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1177,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35104,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "The Bleeding Laboratory in Depth",
+       "title_ar": "The Bleeding Laboratory in Depth",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1170,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35018,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Acquired Inhibitors and Acquired Hemophilia",
+       "title_ar": "Acquired Inhibitors and Acquired Hemophilia",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1196,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35108,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Consultative Hemostasis: Answering the Referral",
+       "title_ar": "Consultative Hemostasis: Answering the Referral",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34860,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Thrombosis",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalhematology61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Clinical Hematology (Postgraduate) — Thrombosis and",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1177,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34901,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Venous Thrombosis and Anticoagulation",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "7_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalhematology62",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Heparin and Its Family: The Injectable Anticoagulants",
+       "title_ar": "Heparin and Its Family: The Injectable Anticoagulants",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35197,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Warfarin in VTE: The Long Game",
+       "title_ar": "Warfarin in VTE: The Long Game",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34787,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "The Direct Oral Anticoagulants in VTE",
+       "title_ar": "The Direct Oral Anticoagulants in VTE",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1187,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34981,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Duration Decisions: Three Months or Longer",
+       "title_ar": "Duration Decisions: Three Months or Longer",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1177,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34901,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Advanced PE Therapy: Lysis, Catheters and Filters",
+       "title_ar": "Advanced PE Therapy: Lysis, Catheters and Filters",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1172,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34952,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Anticoagulation in Special Situations",
+       "title_ar": "Anticoagulation in Special Situations",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1174,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35088,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Arterial and Unusual-Site Thrombosis",
+     "files": [
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalhematology63",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Arterial Thrombosis: The White Clot",
+       "title_ar": "Arterial Thrombosis: The White Clot",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1168,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35030,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Antiplatelet Therapy in Practice",
+       "title_ar": "Antiplatelet Therapy in Practice",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35110,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Unusual Sites I: Cerebral and Splanchnic Veins",
+       "title_ar": "Unusual Sites I: Cerebral and Splanchnic Veins",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1170,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34897,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Unusual Sites II: Upper Limb, Retinal and Superficial",
+       "title_ar": "Unusual Sites II: Upper Limb, Retinal and Superficial",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1190,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34982,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Prophylaxis in Hospital: The Daily Question",
+       "title_ar": "Prophylaxis in Hospital: The Daily Question",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1189,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34889,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Prophylaxis Beyond the Ward: Travel, Outpatients and the High-Risk Life",
+       "title_ar": "Prophylaxis Beyond the Ward: Travel, Outpatients and the High-Risk Life",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1188,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34936,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

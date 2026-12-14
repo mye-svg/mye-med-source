@@ -1,0 +1,2017 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "1": {
+     "part_en": "Early Pregnancy",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgobgyn11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Postgraduate Obstetrics & Gynaecology — Early Pregnancy &",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3007,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 91885,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json",
+       "question_bank_EN.pdf",
+       "question_bank_AR.pdf"
+      ],
+      "bilingual": true
+     },
+     "title_provenance": "title-tranche-3",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Antenatal Screening and Risk",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "Lessons/L07_EN.pdf",
+      "Lessons/L08_EN.pdf",
+      "Lessons/L09_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgobgyn12",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "The Purpose of Antenatal Care and How Risk Is Assessed",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 649,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47047,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "The Booking Visit and the Antenatal Record",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 641,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47097,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Screening and Diagnosis: What a Result Actually Means",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 650,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46825,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Aneuploidy Screening: Combined Testing and Cell-Free DNA",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 636,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46797,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Invasive Diagnostic Testing and Counselling",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 605,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46763,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Early Ultrasound: Viability, Dating and the First Anomaly Scan",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 605,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46767,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "The Antenatal Visit: Growth, Pre-eclampsia and What to Measure",
+       "title_ar": "",
+       "en": "Lessons/L07_EN.pdf",
+       "ar": "",
+       "words_en": 576,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46783,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Fetal Wellbeing, Reduced Movements and Gestational Diabetes Screening",
+       "title_ar": "",
+       "en": "Lessons/L08_EN.pdf",
+       "ar": "",
+       "words_en": 586,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46846,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Infection Screening at Booking",
+       "title_ar": "",
+       "en": "Lessons/L09_EN.pdf",
+       "ar": "",
+       "words_en": 576,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46659,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Pre-eclampsia: Recognition, Escalation and Prevention",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 542,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46768,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "title_provenance": "title-tranche-3",
+     "pages": 20,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Miscarriage and Ectopic Pregnancy",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "Lessons/L07_EN.pdf",
+      "Lessons/L08_EN.pdf",
+      "Lessons/L09_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgobgyn13",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Miscarriage: Definitions and Types",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 659,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47064,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Managing Miscarriage: Expectant, Medical and Surgical",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 638,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46998,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Ectopic Pregnancy: Risk Factors and Presentation",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 642,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46954,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Ectopic Pregnancy: Diagnosis and Treatment",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 630,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47068,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Gestational Trophoblastic Disease: Molar Pregnancy",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 652,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47074,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Hyperemesis Gravidarum: Assessment and Consequences",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 585,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46997,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Hyperemesis: Treatment and Support",
+       "title_ar": "",
+       "en": "Lessons/L07_EN.pdf",
+       "ar": "",
+       "words_en": 578,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47023,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Recurrent Miscarriage: Investigation and the Next Pregnancy",
+       "title_ar": "",
+       "en": "Lessons/L08_EN.pdf",
+       "ar": "",
+       "words_en": 584,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46915,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Early Pregnancy Loss: Care of the Woman",
+       "title_ar": "",
+       "en": "Lessons/L09_EN.pdf",
+       "ar": "",
+       "words_en": 631,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47005,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Early Pregnancy Assessment: Putting the Unit Together",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 617,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46921,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "title_provenance": "title-tranche-3",
+     "pages": 20,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "1": {
+     "part_en": "Medical Disorders in Pregnancy",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgobgyn21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Postgraduate Obstetrics & Gynaecology — Medical Disorders in",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1989,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 82688,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json",
+       "question_bank_EN.pdf",
+       "question_bank_AR.pdf"
+      ],
+      "bilingual": true
+     },
+     "title_provenance": "title-tranche-3",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Cardiorespiratory Disease in Pregnancy",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "Lessons/L07_EN.pdf",
+      "Lessons/L08_EN.pdf",
+      "Lessons/L09_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgobgyn22",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Cardiac Disease in Pregnancy: Physiology and Risk",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 604,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46985,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Cardiac Disease: Managing Pregnancy, Labour and Delivery",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 553,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46833,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Asthma in Pregnancy",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 603,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46970,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Venous Thromboembolism: Risk and Prevention in Pregnancy",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 551,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46815,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Diagnosing and Treating Venous Thromboembolism in Pregnancy",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 576,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46821,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Urinary Tract Infection in Pregnancy",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 546,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46824,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Intrahepatic Cholestasis of Pregnancy",
+       "title_ar": "",
+       "en": "Lessons/L07_EN.pdf",
+       "ar": "",
+       "words_en": 590,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46741,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Lupus and Other Connective Tissue Disease in Pregnancy",
+       "title_ar": "",
+       "en": "Lessons/L08_EN.pdf",
+       "ar": "",
+       "words_en": 565,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46892,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Preconception Care for Women with Medical Disease",
+       "title_ar": "",
+       "en": "Lessons/L09_EN.pdf",
+       "ar": "",
+       "words_en": 590,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46728,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Sepsis and Acute Deterioration in Pregnancy",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 537,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46778,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "title_provenance": "title-tranche-3",
+     "pages": 20,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Pregnancy Infection and Systemic Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "Lessons/L07_EN.pdf",
+      "Lessons/L08_EN.pdf",
+      "Lessons/L09_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgobgyn23",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Infections That Cross the Placenta",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 587,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47045,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Rubella, Cytomegalovirus and the Vaccine-Preventable Infections",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 539,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46569,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "HIV in Pregnancy: Screening, Treatment and Prevention",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 586,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46747,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Group B Streptococcus and Neonatal Infection",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 598,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46782,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Mental Health in Pregnancy and the Postpartum Period",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 577,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46773,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Substance Use in Pregnancy",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 563,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46827,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Epilepsy and Neurological Disease in Pregnancy",
+       "title_ar": "",
+       "en": "Lessons/L07_EN.pdf",
+       "ar": "",
+       "words_en": 538,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46607,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Thyroid Disease and Other Endocrine Conditions in Pregnancy",
+       "title_ar": "",
+       "en": "Lessons/L08_EN.pdf",
+       "ar": "",
+       "words_en": 544,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46718,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Renal and Autoimmune Disease in Pregnancy",
+       "title_ar": "",
+       "en": "Lessons/L09_EN.pdf",
+       "ar": "",
+       "words_en": 498,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46633,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Haematological Disease in Pregnancy",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 546,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46668,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "title_provenance": "title-tranche-3",
+     "pages": 20,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "1": {
+     "part_en": "Late Pregnancy and Fetal Care",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgobgyn31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Postgraduate Obstetrics & Gynaecology — Late Pregnancy & Fetal",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 2083,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 84627,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json",
+       "question_bank_EN.pdf",
+       "question_bank_AR.pdf"
+      ],
+      "bilingual": true
+     },
+     "title_provenance": "title-tranche-3",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Fetal Growth and Multiple Pregnancy",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "Lessons/L07_EN.pdf",
+      "Lessons/L08_EN.pdf",
+      "Lessons/L09_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgobgyn32",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Fetal Growth Restriction: Definition and Causes",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 605,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46956,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Monitoring Growth Restriction: Doppler and Surveillance",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 578,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46647,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Multiple Pregnancy: Chorionicity and Complications",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 572,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46820,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Twin-Twin Transfusion Syndrome",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 492,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46564,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Rhesus Disease: Pathophysiology and Prevention",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 551,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46730,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Hydrops Fetalis: Causes and Investigation",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 546,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46691,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Fetal Anaemia and Intrauterine Transfusion",
+       "title_ar": "",
+       "en": "Lessons/L07_EN.pdf",
+       "ar": "",
+       "words_en": 511,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46545,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Pre-eclampsia and Placental Complications in Late Pregnancy",
+       "title_ar": "",
+       "en": "Lessons/L08_EN.pdf",
+       "ar": "",
+       "words_en": 514,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46606,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Preterm Prelabour Rupture of Membranes and Late Pregnancy Emergencies",
+       "title_ar": "",
+       "en": "Lessons/L09_EN.pdf",
+       "ar": "",
+       "words_en": 558,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46704,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Counselling and Support After a Complicated Pregnancy",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 559,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46655,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "title_provenance": "title-tranche-3",
+     "pages": 20,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Preterm Labour, Rupture of Membranes, Post-term Pregnancy and Stillbirth",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "Lessons/L07_EN.pdf",
+      "Lessons/L08_EN.pdf",
+      "Lessons/L09_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_pgobgyn33",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Preterm Labour: Definition, Causes and Prediction",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 595,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46934,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Preterm Labour: Diagnosis and Immediate Management",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 552,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46760,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Tocolysis: What It Can and Cannot Do",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 537,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46758,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Antenatal Corticosteroids and Fetal Neuroprotection",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 518,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46587,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Preterm Prelabour Rupture of Membranes: Diagnosis",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 501,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46575,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Preterm Rupture of Membranes: Management",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 480,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46463,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Post-term Pregnancy: Risks and Management",
+       "title_ar": "",
+       "en": "Lessons/L07_EN.pdf",
+       "ar": "",
+       "words_en": 500,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46419,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Induction of Labour: Methods and Safety",
+       "title_ar": "",
+       "en": "Lessons/L08_EN.pdf",
+       "ar": "",
+       "words_en": 516,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46564,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Stillbirth: Causes and Investigation",
+       "title_ar": "",
+       "en": "Lessons/L09_EN.pdf",
+       "ar": "",
+       "words_en": 510,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46541,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Care After Stillbirth and in the Next Pregnancy",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 537,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46509,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 20,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Labour and Delivery",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgobgyn41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Postgraduate Obstetrics & Gynaecology — Labour, Delivery &",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3243,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 92883,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json",
+       "question_bank_EN.pdf",
+       "question_bank_AR.pdf"
+      ],
+      "bilingual": true
+     },
+     "title_provenance": "title-tranche-3",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Malpresentation and Shoulder Dystocia",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "Lessons/L07_EN.pdf",
+      "Lessons/L08_EN.pdf",
+      "Lessons/L09_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgobgyn42",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Breech Presentation: Types and Diagnosis",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 592,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46648,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Breech: External Cephalic Version and Mode of Delivery",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 606,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46659,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Transverse and Unstable Lie",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 555,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46377,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Instrumental Delivery: Indications and Prerequisites",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 580,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46523,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Instrumental Delivery: Complications and Aftercare",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 495,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46458,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Caesarean Section: Indications and Categories",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 543,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46587,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Caesarean Section: Technique and Postoperative Care",
+       "title_ar": "",
+       "en": "Lessons/L07_EN.pdf",
+       "ar": "",
+       "words_en": 512,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46513,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Vaginal Birth After Caesarean Section",
+       "title_ar": "",
+       "en": "Lessons/L08_EN.pdf",
+       "ar": "",
+       "words_en": 552,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46498,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Shoulder Dystocia: Recognition",
+       "title_ar": "",
+       "en": "Lessons/L09_EN.pdf",
+       "ar": "",
+       "words_en": 542,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46421,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Shoulder Dystocia: Manoeuvres and Aftercare",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 563,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46540,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "title_provenance": "title-tranche-3",
+     "pages": 20,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "The Puerperium: Haemorrhage, Hypertension, Feeding and Mental Health",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "Lessons/L07_EN.pdf",
+      "Lessons/L08_EN.pdf",
+      "Lessons/L09_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgobgyn43",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "The Puerperium: Normal Physiology and Involution",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 605,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46800,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Primary Postpartum Haemorrhage: Causes",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 546,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46627,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Primary Postpartum Haemorrhage: Management",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 532,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46655,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Secondary Postpartum Haemorrhage",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 498,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46440,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Postnatal Hypertension and Pre-eclampsia After Delivery",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 507,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46496,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Breastfeeding: Establishment and Common Problems",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 520,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46444,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Mastitis and Breast Abscess",
+       "title_ar": "",
+       "en": "Lessons/L07_EN.pdf",
+       "ar": "",
+       "words_en": 487,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46342,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Baby Blues and Postnatal Depression",
+       "title_ar": "",
+       "en": "Lessons/L08_EN.pdf",
+       "ar": "",
+       "words_en": 521,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46511,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Puerperal Sepsis and Postnatal Emergencies",
+       "title_ar": "",
+       "en": "Lessons/L09_EN.pdf",
+       "ar": "",
+       "words_en": 481,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46486,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Contraception and Planning the Next Pregnancy",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 498,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46442,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 20,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Benign Gynaecology, Menopause and Urogynaecology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgobgyn51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Postgraduate Obstetrics & Gynaecology — Benign Gynaecology,",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4199,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 101594,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json",
+       "question_bank_EN.pdf",
+       "question_bank_AR.pdf"
+      ],
+      "bilingual": true
+     },
+     "title_provenance": "title-single-lesson-52",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Fibroids, Adnexal Masses, Vulval Disease, Discharge and Cervical Screening",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "Lessons/L07_EN.pdf",
+      "Lessons/L08_EN.pdf",
+      "Lessons/L09_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgobgyn52",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Uterine Fibroids: Presentation and Assessment",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 599,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46951,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Fibroids: Medical and Surgical Management",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 553,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46629,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Benign Ovarian Cysts: Types and Diagnosis",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 564,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46724,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Adnexal Masses: Assessing Malignancy Risk and Referral",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 539,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46687,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Ovarian Torsion and Acute Pelvic Pain",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 548,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46486,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Vulval Dermatoses: Lichen Sclerosus and Lichen Planus",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 631,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47170,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Vaginal Discharge: Physiological and Infective",
+       "title_ar": "",
+       "en": "Lessons/L07_EN.pdf",
+       "ar": "",
+       "words_en": 554,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46841,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Cervical Screening, HPV and Colposcopy",
+       "title_ar": "",
+       "en": "Lessons/L08_EN.pdf",
+       "ar": "",
+       "words_en": 560,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46665,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Vulval Intraepithelial Neoplasia and Vulval Lesions",
+       "title_ar": "",
+       "en": "Lessons/L09_EN.pdf",
+       "ar": "",
+       "words_en": 512,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46420,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Pelvic Inflammatory Disease and Chronic Pelvic Pain",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 544,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46769,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 20,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Benign Gynaecology, Menopause and Urogynaecology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgobgyn53",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Benign Gynaecology, Menopause & Urogynaecology (part 1–3)",
+       "title_ar": "أمراض النساء الحميدة وسن الإياس والمسالك البولية النسائية (الجزء 1–3)",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4199,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 101594,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Reproductive Endocrinology, Infertility and Gynaecological Oncology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgobgyn61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Postgraduate Obstetrics & Gynaecology — Reproductive",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3441,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 95004,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Reproductive Endocrinology, Infertility and Gynaecological Oncology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgobgyn62",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Reproductive Endocrinology, Infertility & Gynae-Oncology (part 1–3)",
+       "title_ar": "الغدد الصم التناسلية والعقم وأورام النساء (الجزء 1–3)",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3441,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 95004,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Reproductive Endocrinology, Infertility and Gynaecological Oncology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgobgyn63",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Reproductive Endocrinology, Infertility & Gynae-Oncology (part 1–3)",
+       "title_ar": "الغدد الصم التناسلية والعقم وأورام النساء (الجزء 1–3)",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3441,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 95004,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "7": {
+   "parts": {
+    "1": {
+     "part_en": "Perioperative Gynaecological Care",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgobgyn71",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Perioperative Management for Gynaecological Surgery",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 803,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 81308,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "8": {
+   "parts": {
+    "1": {
+     "part_en": "Contraception and Preventive Care",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgobgyn81",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Contraception, Screening and Preventive Women's",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 762,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 79129,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "9": {
+   "parts": {
+    "1": {
+     "part_en": "Gynaecological Oncology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgobgyn91",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Gynaecological Oncology: Cervix, Uterus, Ovary, Vulva",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 782,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 81711,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "10": {
+   "parts": {
+    "1": {
+     "part_en": "Obstetric Patient Safety and Ethics",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgobgyn101",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Patient Safety, Professionalism and Ethics in",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 775,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 80722,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

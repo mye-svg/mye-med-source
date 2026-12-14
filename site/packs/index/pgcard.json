@@ -1,0 +1,1839 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcard11",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Systematic ECG Interpretation",
+       "title_ar": "قراءة تخطيط القلب المنهجية",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1188,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Supraventricular Tachycardias",
+       "title_ar": "تسرعات فوق بطينية",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1250,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50355,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Atrial Fibrillation and Flutter",
+       "title_ar": "الرجفان الأذيني والرفرفة الأذينية",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1213,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 53682,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Ventricular Arrhythmias and Sudden Death",
+       "title_ar": "الاضطرابات البطينية والموت المفاجئ",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 52539,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Bradycardia and Conduction Disease",
+       "title_ar": "بطء القلب وأمراض التوصيل",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1181,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51940,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Antiarrhythmic Drugs and Channelopathies",
+       "title_ar": "مضادات اضطراب النظم واعتلالات القنوات",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1188,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 52288,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcard12",
+     "lessons": [
+      {
+       "n": 8,
+       "title_en": "Bundle Branch and Fascicular Blocks",
+       "title_ar": "حصار الحزيمتين والحصار الفصي",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1233,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "ECG in Ischaemia and Infarction",
+       "title_ar": "التخطيط في نقص التروية والاحتشاء",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1190,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "ECG Effects of Electrolytes and Drugs",
+       "title_ar": "تأثير الإلكتروليتات والأدوية على التخطيط",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1192,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Cardiac Arrest and Post-Arrest Care",
+       "title_ar": "السكتة القلبية والرعاية بعد الإنعاش",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1204,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Pacemakers and Implantable Defibrillators",
+       "title_ar": "منظمات النظم ومزيلات الرجفان المزروعة",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1191,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "ECG and Arrhythmia Case Practice",
+       "title_ar": "تدريب حالات على التخطيط واضطراب النظم",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1175,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcard13",
+     "lessons": [
+      {
+       "n": 14,
+       "title_en": "Ambulatory Monitoring and Exercise Testing",
+       "title_ar": "المراقبة المتنقلة واختبار الجهد",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1177,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Inherited Cardiomyopathies and Sudden Death Risk",
+       "title_ar": "اعتلالات عضلة القلب الوراثية وخطر الموت المفاجئ",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Catheter Ablation and Electrophysiology Studies",
+       "title_ar": "الاستئصال بالقسطرة ودراسات الفسيولوجيا الكهربائية",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1166,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Atrial Fibrillation in Special Settings",
+       "title_ar": "الرجفان الأذيني في الحالات الخاصة",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1160,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Peri-Arrest Algorithms and Resuscitation Drugs",
+       "title_ar": "خوارزميات ما حول السكتة القلبية وأدوية الإنعاش",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1180,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Arrhythmia Syndromes: Case Applications",
+       "title_ar": "متلازمات اضطراب النظم: تطبيقات حالات",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1193,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgcard11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4991,
+       "words_ar": 0,
+       "pages": 36,
+       "bytes": 423244,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 36,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgcard12",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4712,
+       "words_ar": 0,
+       "pages": 35,
+       "bytes": 424168,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 35,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgcard13",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4768,
+       "words_ar": 0,
+       "pages": 36,
+       "bytes": 422172,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 36,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "2": {
+     "part_en": "Coronary Revascularisation and Antithrombotics",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcard22",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Antithrombotic Therapy Around PCI",
+       "title_ar": "العلاج المضاد للتخثر حول القسطرة الإكليلية",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1342,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Lipid-Lowering Beyond Statins",
+       "title_ar": "خفض الدهون بما يتجاوز الستاتينات",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1251,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50999,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Coronary Physiology and Intravascular Imaging",
+       "title_ar": "فسيولوجيا الشرايين الإكليلية والتصوير داخل الأوعية",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1225,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50448,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Revascularisation Strategy: PCI Versus CABG",
+       "title_ar": "استراتيجية إعادة التروية: القسطرة مقابل المجازة",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1229,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49333,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Universal Definition of Myocardial Infarction and Biomarkers",
+       "title_ar": "التعريف العالمي لاحتشاء عضلة القلب والدلالات الحيوية",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1236,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49694,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Cardiac Risk in Non-Cardiac Surgery",
+       "title_ar": "الخطورة القلبية في جراحات غير القلب",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1211,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49356,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Stable Angina and Post-Infarct Care",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcard23",
+     "lessons": [
+      {
+       "n": 8,
+       "title_en": "Stress Testing and Non-Invasive Imaging for Coronary Disease",
+       "title_ar": "اختبار الجهد والتصوير غير الباضع لمرض الإكليلية",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1208,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Stable Angina Pharmacotherapy and Refractory Angina",
+       "title_ar": "علاج الذبحة المستقرة والذبحة المتمردة",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1208,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Antithrombotic Therapy in Patients with Atrial Fibrillation and Coronary Disease",
+       "title_ar": "العلاج المضاد للتخثر في الرجفان الأذيني مع مرض الإكليلية",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1224,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Cardiac Arrest and Post-Resuscitation Care",
+       "title_ar": "السكتة القلبية والرعاية بعد الإنعاش",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1208,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Cardiac Rehabilitation and Long-Term Post-Infarction Management",
+       "title_ar": "التأهيل القلبي والمتابعة طويلة المدى بعد الاحتشاء",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1173,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Coronary Disease in Diabetes, Kidney Disease, Women and the Elderly",
+       "title_ar": "مرض الإكليلية في السكري والكلى والنساء وكبار السن",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1194,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcard21",
+     "lessons": [
+      {
+       "n": 14,
+       "title_en": "STEMI Diagnosis and Reperfusion",
+       "title_ar": "تشخيص الاحتشاء بموجة ST وإعادة التروية",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1288,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "NSTE-ACS Risk Stratification",
+       "title_ar": "تقييم خطورة المتلازمة الإكليلية الحادة بدون ارتفاع ST",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1184,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Complications of Myocardial Infarction",
+       "title_ar": "مضاعفات احتشاء عضلة القلب",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1186,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Secondary Prevention after ACS",
+       "title_ar": "الوقاية الثانوية بعد المتلازمة الإكليلية الحادة",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1170,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Chronic Coronary Syndromes",
+       "title_ar": "المتلازمات الإكليلية المزمنة",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1170,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Special Presentations of Coronary Disease",
+       "title_ar": "صور خاصة لمرض الشرايين الإكليلية",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1173,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgcard21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4403,
+       "words_ar": 0,
+       "pages": 36,
+       "bytes": 419416,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 36,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "2": {
+     "part_en": "Cardiomyopathies and Genetic Testing",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcard32",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Hypertrophic Cardiomyopathy",
+       "title_ar": "اعتلال عضلة القلب الضخامي",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1174,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Cardiac Amyloidosis, Restrictive and Infiltrative Cardiomyopathies",
+       "title_ar": "داء النشواني القلبي والاعتلالات المقيدة والارتشاحية",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1182,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50840,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Dilated Cardiomyopathy, Arrhythmogenic Cardiomyopathy and Genetic Testing",
+       "title_ar": "اعتلال العضلة المتوسع والاعتلال المسبب للنظم والفحص الجيني",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1187,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51097,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Cardio-Oncology",
+       "title_ar": "أمراض القلب في مرضى الأورام",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1189,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51348,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Heart Disease in Pregnancy",
+       "title_ar": "أمراض القلب في الحمل",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1173,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51945,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Heart Failure Comorbidities, Palliative Care and Advanced Therapies",
+       "title_ar": "الأمراض المصاحبة لهبوط القلب والرعاية التلطيفية والعلاجات المتقدمة",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1177,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49245,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Bradyarrhythmias, Pacing and Syncope",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcard33",
+     "lessons": [
+      {
+       "n": 8,
+       "title_en": "Bradyarrhythmias and Conduction Disease",
+       "title_ar": "بطء النظم وأمراض التوصيل",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1249,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Cardiac Pacing: Devices, Modes and Complications",
+       "title_ar": "تنظيم القلب: الأجهزة والأنماط والمضاعفات",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1235,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Syncope: Evaluation and Risk Stratification",
+       "title_ar": "الإغماء: التقييم وتحديد الخطورة",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1257,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Inherited Arrhythmia Syndromes",
+       "title_ar": "متلازمات اضطراب النظم الوراثية",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1209,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Sudden Cardiac Death, ICDs and Pre-excitation",
+       "title_ar": "الموت القلبي المفاجئ ومزيلات الرجفان والتنشيط المبكر",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1156,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Myocarditis, Pericardial Disease and Pericardial Syndromes",
+       "title_ar": "التهاب عضلة القلب وأمراض التامور ومتلازمات التامور",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcard31",
+     "lessons": [
+      {
+       "n": 14,
+       "title_en": "Acute Heart Failure and Cardiogenic Shock",
+       "title_ar": "هبوط القلب الحاد والصدمة القلبية",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1168,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Chronic Heart Failure with Reduced Ejection Fraction",
+       "title_ar": "هبوط القلب المزمن بكسر قذف منخفض",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1197,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "HFpEF and Cardiomyopathies",
+       "title_ar": "هبوط القلب بكسر قذف محفوظ واعتلالات العضلة",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1160,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Cardiac Resynchronisation, Arrhythmic Risk and Advanced Heart Failure",
+       "title_ar": "إعادة التزامن القلبي وخطر النظم وهبوط القلب المتقدم",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1192,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Atrial Fibrillation Management",
+       "title_ar": "تدبير الرجفان الأذيني",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1194,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Supraventricular and Ventricular Tachycardia",
+       "title_ar": "التسرع فوق البطيني والبطيني",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1209,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgcard31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4242,
+       "words_ar": 0,
+       "pages": 36,
+       "bytes": 404661,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 36,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Valvular Heart Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcard41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Aortic Stenosis and Aortic Regurgitation",
+       "title_ar": "ضيق الأبهر وارتجاع الأبهر",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1206,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50681,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Mitral Stenosis and Mitral Regurgitation",
+       "title_ar": "ضيق المترالي وارتجاع المترالي",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1216,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51110,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Right-Sided Valve Disease, Prosthetic Valves and Rheumatic Fever",
+       "title_ar": "أمراض الصمامات اليمنى والصمامات الصناعية والحمى الروماتيزمية",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1213,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 52073,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Infective Endocarditis: Pathogenesis, Diagnosis and Microbiology",
+       "title_ar": "التهاب الشغاف الجرثومي: الإمراض والتشخيص والميكروبيولوجيا",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1186,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51047,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Infective Endocarditis: Treatment, Complications, Surgery and Prevention",
+       "title_ar": "التهاب الشغاف الجرثومي: العلاج والمضاعفات والجراحة والوقاية",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1184,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50553,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Valve Disease Imaging, Haemodynamics and Cardiac Catheterisation",
+       "title_ar": "تصوير أمراض الصمامات والديناميكا الدموية والقسطرة القلبية",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1190,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51115,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Valve Interventions and Anticoagulation",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcard42",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Transcatheter and Surgical Aortic Valve Replacement",
+       "title_ar": "استبدال الصمام الأبهري بالقسطرة والجراحة",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1160,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Mitral and Tricuspid Valve Interventions",
+       "title_ar": "تدخلات الصمام المترالي والثلاثي الشرف",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1179,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Valvular Heart Disease in Pregnancy",
+       "title_ar": "أمراض الصمامات في الحمل",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Non-Cardiac Surgery, Anticoagulation and Dental Care in Valve Disease",
+       "title_ar": "الجراحات غير القلبية ومضادات التخثر ورعاية الأسنان في أمراض الصمامات",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1168,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Heart Failure, Arrhythmias and Pulmonary Hypertension in Valve Disease",
+       "title_ar": "هبوط القلب واضطراب النظم وارتفاع ضغط الشريان الرئوي في أمراض الصمامات",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Connective Tissue, Drug-Induced, Radiation and Rare Valve Disorders",
+       "title_ar": "أمراض النسيج الضام والصمامات الدوائية والإشعاعية والنادرة",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1168,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Valve Disease Case Decisions",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcard43",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Aortic Valve Disease: Case-Based Decision Making",
+       "title_ar": "مرض الصمام الأبهري: اتخاذ القرار بالحالات",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1200,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Mitral and Tricuspid Disease: Case-Based Decision Making",
+       "title_ar": "أمراض المترالي والثلاثي: اتخاذ القرار بالحالات",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1204,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Prosthetic Valve Dysfunction, Thrombosis and Structural Deterioration",
+       "title_ar": "خلل الصمام الصناعي والتخثر والتدهور البنيوي",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1179,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Rheumatic Fever and Rheumatic Heart Disease Control",
+       "title_ar": "الحمى الروماتيزمية ومكافحة مرض القلب الروماتيزمي",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1196,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Device-Related and Prosthetic Valve Infection",
+       "title_ar": "العدوى المتعلقة بالأجهزة والصمامات الصناعية",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Valve Disease in the Elderly, Frailty and Palliative Decisions",
+       "title_ar": "أمراض الصمامات في كبار السن والهشاشة والقرارات التلطيفية",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Resistant and Severe Hypertension",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcard51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Hypertension: Diagnosis, Risk Assessment and First- Line Treatment",
+       "title_ar": "ارتفاع ضغط الدم: التشخيص وتقييم الخطورة والعلاج الأولي",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1186,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51487,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Resistant and Secondary Hypertension",
+       "title_ar": "ارتفاع الضغط المقاوم والثانوي",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1172,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51614,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Hypertensive Emergencies, Urgencies and Malignant Hypertension",
+       "title_ar": "طوارئ الضغط والحالات العاجلة والضغط الخبيث",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1158,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51198,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Pulmonary Hypertension: Classification, Haemodynamics and Diagnosis",
+       "title_ar": "ارتفاع ضغط الشريان الرئوي: التصنيف والديناميكا والتشخيص",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1240,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 52135,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Pulmonary Arterial Hypertension: Treatment and Chronic Thromboembolic Disease",
+       "title_ar": "ارتفاع الضغط الشرياني الرئوي: العلاج ومرض الانسداد الخثري المزمن",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1204,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 52449,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Acute Aortic Syndromes: Dissection, Intramural Haematoma and Aneurysm Emergencies",
+       "title_ar": "متلازمات الأبهر الحادة: السلخ والورم الدموي الجداري وطوارئ التمدد",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1163,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50995,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Arterial and Thromboembolic Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcard52",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Hypertensive Disorders of Pregnancy",
+       "title_ar": "اضطرابات الضغط في الحمل",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Acute Pulmonary Embolism and Venous Thromboembolism",
+       "title_ar": "الانصمام الرئوي الحاد والجلطات الوريدية",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1202,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Aortic Aneurysm and Heritable Aortopathies",
+       "title_ar": "تمدد الأبهر واعتلالات الأبهر الوراثية",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1204,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Peripheral Artery Disease and Chronic Limb- Threatening Ischaemia",
+       "title_ar": "مرض الشرايين الطرفية ونقص التروية المهدد للطرف",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1171,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Carotid, Renal and Mesenteric Arterial Disease",
+       "title_ar": "أمراض الشرايين السباتية والكلوية والمساريقية",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1188,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Vasculitis and Inflammatory Large Vessel Disease",
+       "title_ar": "الالتهاب الوعائي وأمراض الأوعية الكبيرة الالتهابية",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1176,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Vascular Risk and Venous Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcard53",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Dyslipidaemia and Atherosclerotic Risk Reduction",
+       "title_ar": "اضطراب الدهون وخفض خطر التصلب العصيدي",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1179,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Chronic Venous Disease, Deep Vein Thrombosis and Post-Thrombotic Syndrome",
+       "title_ar": "مرض الأوردة المزمن والجلطة الوريدية العميقة ومتلازمة ما بعد الجلطة",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Hypertension in Special Populations",
+       "title_ar": "ارتفاع الضغط في فئات خاصة",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Right Ventricular Failure and Pulmonary Hypertension in Left Heart and Lung Disease",
+       "title_ar": "فشل البطين الأيمن وارتفاع الضغط الرئوي في أمراض القلب الأيسر والرئة",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1158,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Aortic Trauma, Infection and Perioperative Aortic Care",
+       "title_ar": "إصابات الأبهر والعدوى والرعاية المحيطة بجراحة الأبهر",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Raynaud Phenomenon, Digital Ischaemia and Systemic Sclerosis Vascular Disease",
+       "title_ar": "ظاهرة رينو ونقص تروية الأصابع وأمراض الأوعية في التصلب الجهازي",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Congenital Heart Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcard61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Atrial Septal Defect, Ventricular Septal Defect and Patent Ductus Arteriosus",
+       "title_ar": "عيب الحاجز الأذيني وعيب الحاجز البطيني والقناة الشريانية السالكة",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1188,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50098,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Coarctation of the Aorta and Left-Sided Obstructive Lesions",
+       "title_ar": "تضيق الأبهر والآفات الانسدادية اليسرى",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1223,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51217,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Tetralogy of Fallot and Right-Sided Lesions",
+       "title_ar": "رباعية فالو والآفات اليمنى",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51439,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Transposition of the Great Arteries and Congenitally Corrected Transposition",
+       "title_ar": "انقلاب الشرايين الكبرى والانقلاب المصحح خلقيًا",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1188,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51237,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Single Ventricle Circulation and the Fontan Operation",
+       "title_ar": "الدوران وحيد البطين وعملية فونتان",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51412,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Eisenmenger Syndrome, Cyanotic Congenital Heart Disease and Transition of Care",
+       "title_ar": "متلازمة أيزنمنغر وأمراض القلب الخلقية المزرقة وانتقال الرعاية",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51236,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Multimodality Cardiac Imaging",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcard62",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Echocardiography: Doppler, Strain, Contrast and Three- Dimensional Imaging",
+       "title_ar": "تخطيط القلب بالصدى: الدوبلر والانفعال والصبغة والتصوير ثلاثي الأبعاد",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1166,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Cardiac Computed Tomography",
+       "title_ar": "التصوير المقطعي القلبي",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1166,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Cardiac Magnetic Resonance Imaging",
+       "title_ar": "التصوير بالرنين المغناطيسي القلبي",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1158,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Nuclear Cardiology and Molecular Imaging Beyond Perfusion",
+       "title_ar": "طب القلب النووي والتصوير الجزيئي بما يتجاوز التروية",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1169,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Cardiac Masses, Tumours and Sources of Embolism",
+       "title_ar": "كتل القلب والأورام ومصادر الانصمام",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1221,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Radiation Safety, Contrast, Appropriateness and Choosing the Right Cardiac Test",
+       "title_ar": "السلامة الإشعاعية والصبغة وملاءمة الاختبار واختيار الفحص القلبي المناسب",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Cardiac Catheterisation and Revascularisation",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcard63",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Cardiac Catheterisation, Coronary Angiography and Invasive Haemodynamics",
+       "title_ar": "قسطرة القلب وتصوير الشرايين الإكليلية والديناميكا الباضعة",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1201,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Percutaneous Coronary Intervention: Technique, Devices and Complications",
+       "title_ar": "التدخل الإكليلي عبر الجلد: التقنية والأجهزة والمضاعفات",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1160,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Coronary Artery Bypass Grafting and Cardiac Surgery",
+       "title_ar": "المجازة الإكليلية وجراحة القلب",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Heart Transplantation and Mechanical Circulatory Support",
+       "title_ar": "زراعة القلب والدعم الدوري الميكانيكي",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1174,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Perioperative Cardiac Risk, Rehabilitation and Anaesthesia in Heart Disease",
+       "title_ar": "الخطورة القلبية المحيطة بالجراحة والتأهيل والتخدير في أمراض القلب",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1160,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Pericardiocentesis, Septal Reduction, Left Atrial Appendage Occlusion and PFO Closure",
+       "title_ar": "بزل التامور وتقليل الحاجز وسد الأذين الأيسر وإغلاق الثقبة البيضية",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

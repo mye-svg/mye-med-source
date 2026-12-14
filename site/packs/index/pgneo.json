@@ -1,0 +1,1788 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "1": {
+     "part_en": "Advanced Neonatal Resuscitation",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "5_MindMap.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_Fetal_to_Neonatal_Cardiorespiratory_Transition_EN.pdf",
+      "Lessons/L02_Preparation_and_Assessment_at_Delivery_EN.pdf",
+      "Lessons/L03_The_Newborn_Resuscitation_Algorithm_EN.pdf",
+      "Lessons/L04_Apgar_Scoring_and_Umbilical_Cord_Gases_EN.pdf",
+      "Lessons/L05_Special_Situations_Meconium_Preterm_and_Maternal_EN.pdf",
+      "Lessons/L06_Post_Resuscitation_Care_and_Therapeutic_Decision_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "Lessons/lesson_mcq.json",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneo11",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "lessons",
+       "title_ar": "",
+       "en": "Lessons/L01_Fetal_to_Neonatal_Cardiorespiratory_Transition_EN.pdf",
+       "ar": "",
+       "words_en": 678,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 25741,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Preparation and Assessment at Delivery",
+       "title_ar": "",
+       "en": "Lessons/L02_Preparation_and_Assessment_at_Delivery_EN.pdf",
+       "ar": "",
+       "words_en": 634,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 25632,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "The Newborn Resuscitation Algorithm",
+       "title_ar": "",
+       "en": "Lessons/L03_The_Newborn_Resuscitation_Algorithm_EN.pdf",
+       "ar": "",
+       "words_en": 654,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 25376,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Apgar Scoring and Umbilical Cord Gases",
+       "title_ar": "",
+       "en": "Lessons/L04_Apgar_Scoring_and_Umbilical_Cord_Gases_EN.pdf",
+       "ar": "",
+       "words_en": 633,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 25165,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Special Situations: Meconium, Preterm and Maternal Factors",
+       "title_ar": "",
+       "en": "Lessons/L05_Special_Situations_Meconium_Preterm_and_Maternal_EN.pdf",
+       "ar": "",
+       "words_en": 613,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 25778,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Post-Resuscitation Care and Therapeutic Decisions",
+       "title_ar": "",
+       "en": "Lessons/L06_Post_Resuscitation_Care_and_Therapeutic_Decision_EN.pdf",
+       "ar": "",
+       "words_en": 603,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 26144,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Communication, Documentation and Debriefing After",
+       "en": "Lessons/L10_EN.pdf",
+       "words_en": 482,
+       "pages": 2,
+       "bytes": 4403,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Vascular Access and Drugs in Neonatal Resuscitation",
+       "en": "Lessons/L7_EN.pdf",
+       "words_en": 472,
+       "pages": 2,
+       "bytes": 4410,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Hypoxic-Ischaemic Encephalopathy and Therapeutic",
+       "en": "Lessons/L8_EN.pdf",
+       "words_en": 476,
+       "pages": 2,
+       "bytes": 4657,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Neonatal Transport and Stabilisation Overview",
+       "en": "Lessons/L9_EN.pdf",
+       "words_en": 460,
+       "pages": 2,
+       "bytes": 4488,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "title_provenance": "title-tranche-4",
+     "pages": 14,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2 · Immediate Newborn Care, the Examination and Newborn Screening",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Bank/question_bank_EN.pdf",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "Lessons/L07_EN.pdf",
+      "Lessons/L08_EN.pdf",
+      "Lessons/L09_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_pgneo12",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "question_bank_AR.pdf",
+       "question_bank_EN.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "The First Minutes: Warmth, Drying and Stimulation",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 698,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 46131,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Delayed Cord Clamping and What It Buys",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 622,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45809,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Skin-to-Skin Contact and Early Feeding",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 621,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45839,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Vitamin K and the Prevention of Bleeding",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 602,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45799,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Cord Care and the Prevention of Infection",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 565,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45763,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "The Newborn Examination: Sequence and Measurements",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 688,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 46088,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "The Eyes, the Red Reflex and Hearing Screening",
+       "title_ar": "",
+       "en": "Lessons/L07_EN.pdf",
+       "ar": "",
+       "words_en": 629,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45984,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "The Heart: Pulses, Murmurs and Pulse Oximetry Screening",
+       "title_ar": "",
+       "en": "Lessons/L08_EN.pdf",
+       "ar": "",
+       "words_en": 593,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45744,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Hips, Spine and Limbs",
+       "title_ar": "",
+       "en": "Lessons/L09_EN.pdf",
+       "ar": "",
+       "words_en": 635,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45881,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Blood Spot Screening and What Happens After a Positive Result",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 597,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45828,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Part 3 · Birth Injuries and the Consequences of a Difficult Delivery",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Bank/question_bank_EN.pdf",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "Lessons/L07_EN.pdf",
+      "Lessons/L08_EN.pdf",
+      "Lessons/L09_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_pgneo13",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "question_bank_AR.pdf",
+       "question_bank_EN.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Caput Succedaneum and Cephalhaematoma",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 594,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45793,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Subgaleal Haemorrhage: The Emergency",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 564,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45788,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Forceps Marks, Vacuum Extraction and Bruising",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 616,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45965,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Intraventricular Haemorrhage in the Newborn",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 561,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45793,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Brachial Plexus Injury",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 541,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45516,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Facial Nerve Palsy and Other Nerve Injuries",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 638,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45833,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Clavicle and Long Bone Fractures",
+       "title_ar": "",
+       "en": "Lessons/L07_EN.pdf",
+       "ar": "",
+       "words_en": 541,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45596,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Limb Asymmetry in the Newborn",
+       "title_ar": "",
+       "en": "Lessons/L08_EN.pdf",
+       "ar": "",
+       "words_en": 531,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45541,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Hypoxic-Ischaemic Encephalopathy: Recognition and Support",
+       "title_ar": "",
+       "en": "Lessons/L09_EN.pdf",
+       "ar": "",
+       "words_en": 570,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45854,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Talking to the Family After a Difficult Delivery",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 578,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45685,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "1": {
+     "part_en": "Prematurity and Respiratory Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneo21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Postgraduate Neonatology — Prematurity & Respiratory (Part 1/3)",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1788,
+       "words_ar": 0,
+       "pages": 6,
+       "bytes": 80208,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json",
+       "question_bank_EN.pdf",
+       "question_bank_AR.pdf"
+      ],
+      "bilingual": true
+     },
+     "title_provenance": "title-tranche-4",
+     "pages": 6,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Neonatal Apnoea and Pulmonary Hypertension",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgneo22",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Apnoea of Prematurity: Types and Mechanisms",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 580,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45836,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Caffeine and the Treatment of Apnoea",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 644,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46798,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Monitoring, Bradycardia and the Discharge Decision",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 643,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46574,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Pneumothorax in the Ventilated Neonate",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 637,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46721,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Persistent Pulmonary Hypertension: Why the Circulation Does Not Change",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 634,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46778,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Managing Persistent Pulmonary Hypertension",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 656,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46818,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "title_provenance": "title-tranche-4",
+     "pages": 11,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Part 3 · Fluids, Nutrition and Necrotising Enterocolitis",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgneo23",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Fluid and Electrolyte Balance in the Preterm Infant",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 606,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45776,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Parenteral Nutrition: What It Provides and What It Costs",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 573,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45681,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Human Milk for the Preterm Infant",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 616,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46464,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Trophic Feeds and the Introduction of Enteral Feeding",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 637,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46522,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Necrotising Enterocolitis: Recognition",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 632,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46677,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Necrotising Enterocolitis: Management and Prevention",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 662,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46835,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "1": {
+     "part_en": "Neonatal Jaundice and Haematology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneo31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Postgraduate Neonatology — Jaundice & Hematology (Part 1/3)",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 2519,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 87664,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json",
+       "question_bank_EN.pdf",
+       "question_bank_AR.pdf"
+      ],
+      "bilingual": true
+     },
+     "title_provenance": "title-tranche-4",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2 · Prolonged Jaundice and Neonatal Cholestasis",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgneo32",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Prolonged Jaundice and the First Step",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 598,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45773,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Biliary Atresia",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 585,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45920,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Other Causes of Neonatal Cholestasis",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 622,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46777,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Galactosaemia and the Metabolic Emergencies",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 644,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46652,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Prolonged Unconjugated Jaundice",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 609,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46592,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "The Pathway and the Cost of Delay",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 634,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46609,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Part 3 · Anaemia, Polycythaemia, Thrombocytopenia and Bleeding",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgneo33",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Physiological Anaemia and Its Nadir",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 641,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46523,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Immune Haemolysis and Other Causes of Neonatal Anaemia",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 582,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46438,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Neonatal Transfusion: Thresholds and Products",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 638,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46663,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Polycythaemia and Hyperviscosity",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 605,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46645,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Thrombocytopenia in the Newborn",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 592,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46351,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Vitamin K Deficiency Bleeding and Other Coagulopathies",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 658,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46719,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Neonatal Infections and Neurology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneo41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Postgraduate Neonatology — Infections & Neurology (Part 1/3)",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3087,
+       "words_ar": 0,
+       "pages": 8,
+       "bytes": 91978,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json",
+       "question_bank_EN.pdf",
+       "question_bank_AR.pdf"
+      ],
+      "bilingual": true
+     },
+     "title_provenance": "title-tranche-4",
+     "pages": 8,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2 · Congenital Infections",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgneo42",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Congenital Cytomegalovirus",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 569,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45831,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Congenital Rubella",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 629,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46506,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Varicella and Herpes Simplex in the Newborn",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 548,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45680,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Congenital Toxoplasmosis",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 604,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45975,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Congenital Syphilis",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 530,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45775,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "The Investigation of a Suspected Congenital Infection",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 552,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45800,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 7,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Part 3 · Hypoxic-Ischaemic Encephalopathy and Neonatal Seizures",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgneo43",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Hypoxic-Ischaemic Encephalopathy and the Patterns of Injury",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 630,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46514,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Staging the Encephalopathy",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 622,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46363,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Therapeutic Hypothermia",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 553,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45784,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Supportive Care During and After Cooling",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 596,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45808,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Neonatal Seizures: Why They Are Missed",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 532,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45763,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Treating Neonatal Seizures",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 535,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45635,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 8,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Cardiac, Metabolic and Surgical Conditions",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneo51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Postgraduate Neonatology — Cardiac, Metabolic & Surgical",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4182,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 100907,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json",
+       "question_bank_EN.pdf",
+       "question_bank_AR.pdf"
+      ],
+      "bilingual": true
+     },
+     "title_provenance": "title-single-lesson-52",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Cardiac, Metabolic and Surgical Conditions",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneo52",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Cardiac, Metabolic & Surgical Conditions (part 1–3)",
+       "title_ar": "الحالات القلبية والاستقلابية والجراحية (الجزء 1–3)",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4182,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 100907,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Cardiac, Metabolic and Surgical Conditions",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneo53",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Cardiac, Metabolic & Surgical Conditions (part 1–3)",
+       "title_ar": "الحالات القلبية والاستقلابية والجراحية (الجزء 1–3)",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4182,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 100907,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "NICU Care, Pharmacology and Follow-Up",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneo61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Postgraduate Neonatology — NICU Care, Pharmacology & Follow-",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3364,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 94792,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "NICU Care, Pharmacology and Follow-Up",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneo62",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "NICU Care, Pharmacology & Follow-up (part 1–3)",
+       "title_ar": "رعاية وحدة الوليد والدوائيات والمتابعة (الجزء 1–3)",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3364,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 94792,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "NICU Care, Pharmacology and Follow-Up",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneo63",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "NICU Care, Pharmacology & Follow-up (part 1–3)",
+       "title_ar": "رعاية وحدة الوليد والدوائيات والمتابعة (الجزء 1–3)",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3364,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 94792,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "7": {
+   "parts": {
+    "1": {
+     "part_en": "Neonatal Genetics and Dysmorphology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgneo71",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Genetics, Dysmorphology and Orthopaedic Conditions",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 763,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 80273,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "8": {
+   "parts": {
+    "1": {
+     "part_en": "Neonatal Nutrition and Growth",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgneo81",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Neonatal Nutrition, Feeding and Growth",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 791,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 80420,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "9": {
+   "parts": {
+    "1": {
+     "part_en": "Neonatal Endocrine and Skin Disorders",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneo91",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Endocrine and Skin Conditions in the Newborn",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 788,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 80941,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "10": {
+   "parts": {
+    "1": {
+     "part_en": "Neonatal Renal Disorders",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneo101",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Renal Disorders in the Newborn",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 754,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 78376,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "11": {
+   "parts": {
+    "1": {
+     "part_en": "Neonatal Eye and Ear Disorders",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneo111",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Eye and Ear Disorders in the Newborn",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 778,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 78700,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "12": {
+   "parts": {
+    "1": {
+     "part_en": "Neonatal Gastrointestinal Disorders",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneo121",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Medical Gastrointestinal Conditions in the Newborn",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 778,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 80005,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "13": {
+   "parts": {
+    "1": {
+     "part_en": "Neonatal Research Methods",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneo131",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Statistics and Research Methods for Neonatology",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 842,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 80762,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

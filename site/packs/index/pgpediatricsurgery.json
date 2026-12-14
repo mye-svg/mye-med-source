@@ -1,0 +1,1593 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "1": {
+     "part_en": "Neonatal Surgery",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgpediatricsurgery11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Pediatric Surgery (Postgraduate) — Neonatal Surgery and",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1804,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10150,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json",
+       "question_bank_EN.pdf",
+       "question_bank_AR.pdf"
+      ],
+      "bilingual": true
+     },
+     "title_provenance": "title-tranche-4",
+     "pages": 3,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "3_Explanation_EN.pdf",
+      "4_Explanation_EN.pdf",
+      "5_Explanation_EN.pdf",
+      "6_Explanation_EN.pdf",
+      "7_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgpediatricsurgery12",
+     "lessons": [
+      {
+       "n": 3,
+       "title_en": "Necrotizing Enterocolitis: Pathogenesis and Prevention",
+       "title_ar": "Necrotizing Enterocolitis: Pathogenesis and Prevention",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1811,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10564,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Necrotizing Enterocolitis: Staging and Medical Management",
+       "title_ar": "Necrotizing Enterocolitis: Staging and Medical Management",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1810,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10262,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Necrotizing Enterocolitis: Surgery and Late Complications",
+       "title_ar": "Necrotizing Enterocolitis: Surgery and Late Complications",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1829,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10316,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Gastroschisis",
+       "title_ar": "Gastroschisis",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1804,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10363,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Omphalocele",
+       "title_ar": "Omphalocele",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1813,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10095,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Short Bowel Syndrome and Intestinal Failure",
+       "title_ar": "Short Bowel Syndrome and Intestinal Failure",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1815,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10538,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgpediatricsurgery13",
+     "lessons": [
+      {
+       "n": 9,
+       "title_en": "Malrotation and Midgut Volvulus",
+       "title_ar": "Malrotation and Midgut Volvulus",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1821,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10172,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Bilious Vomiting: Evaluation and Decision-Making",
+       "title_ar": "Bilious Vomiting: Evaluation and Decision-Making",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1804,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10150,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Duodenal Obstruction: Atresia, Web and Annular Pancreas",
+       "title_ar": "Duodenal Obstruction: Atresia, Web and Annular Pancreas",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1808,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10211,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Jejunoileal and Colonic Atresia",
+       "title_ar": "Jejunoileal and Colonic Atresia",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1793,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10123,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Meconium Ileus, Plug and Peritonitis",
+       "title_ar": "Meconium Ileus, Plug and Peritonitis",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1801,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10164,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Hirschsprung Disease as Neonatal Obstruction",
+       "title_ar": "Hirschsprung Disease as Neonatal Obstruction",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1812,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10286,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgpediatricsurgery12",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10395,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 299561,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgpediatricsurgery13",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 9848,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 295865,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgpediatricsurgery21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Pediatric Surgery (Postgraduate) — Head, Neck and Thoracic",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1546,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 8977,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgpediatricsurgery22",
+     "lessons": [
+      {
+       "n": 9,
+       "title_en": "Congenital Diaphragmatic Hernia: Embryology and Types",
+       "title_ar": "Congenital Diaphragmatic Hernia: Embryology and Types",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1697,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10157,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "CDH: Presentation and Diagnosis",
+       "title_ar": "CDH: Presentation and Diagnosis",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1546,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 8977,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "CDH: Resuscitation and Perioperative Management",
+       "title_ar": "CDH: Resuscitation and Perioperative Management",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1561,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10015,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Congenital Pulmonary Airway Malformation",
+       "title_ar": "Congenital Pulmonary Airway Malformation",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1594,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9713,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Bronchopulmonary Sequestration",
+       "title_ar": "Bronchopulmonary Sequestration",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1599,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9645,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Congenital Lobar Emphysema and Bronchogenic Cysts",
+       "title_ar": "Congenital Lobar Emphysema and Bronchogenic Cysts",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1606,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9817,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 17,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "19_Explanation_EN.pdf",
+      "20_Explanation_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "Lessons/L20_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgpediatricsurgery23",
+     "lessons": [
+      {
+       "n": 15,
+       "title_en": "Thyroglossal Duct Cyst",
+       "title_ar": "Thyroglossal Duct Cyst",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1728,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9669,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Branchial Cleft Anomalies",
+       "title_ar": "Branchial Cleft Anomalies",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1708,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9685,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Lymphatic Malformations",
+       "title_ar": "Lymphatic Malformations",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1701,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10278,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "The Infected and Enlarged Lymph Node",
+       "title_ar": "The Infected and Enlarged Lymph Node",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1730,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10317,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Torticollis and Midline Masses",
+       "title_ar": "Torticollis and Midline Masses",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1719,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9975,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 20,
+       "title_en": "Malignant Neck Masses in Children",
+       "title_ar": "Malignant Neck Masses in Children",
+       "en": "Lessons/L20_EN.pdf",
+       "ar": "",
+       "words_en": 1745,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10206,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgpediatricsurgery21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 9426,
+       "words_ar": 0,
+       "pages": 33,
+       "bytes": 292201,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 33,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgpediatricsurgery22",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 9419,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 292162,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgpediatricsurgery23",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 8973,
+       "words_ar": 0,
+       "pages": 33,
+       "bytes": 286754,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 33,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "1": {
+     "part_en": "Paediatric Gastrointestinal Surgery",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgpediatricsurgery31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Pediatric Surgery (Postgraduate) — Pediatric Gastrointestinal",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1245,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 7944,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2: Hirschsprung Disease and Anorectal Malformations",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_pgpediatricsurgery32",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Hirschsprung Disease: Embryology and Presentation",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 1895,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10234,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Hirschsprung Disease: Diagnosis",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 1853,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10069,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Hirschsprung Disease: Pull-through and Its Aftermath",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 1813,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10201,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Anorectal Malformations: Anatomy and Presentation",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 1814,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9715,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Anorectal Malformations: Management",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 1793,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9733,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Function After Repair and the Bowel Program",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 1796,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10007,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Paediatric Biliary Disease and Appendicitis",
+     "files": [
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgpediatricsurgery33",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Neonatal Cholestasis and the Biliary Atresia Diagnosis",
+       "title_ar": "Neonatal Cholestasis and the Biliary Atresia Diagnosis",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1823,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 11295,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Biliary Atresia: Kasai Portoenterostomy and Beyond",
+       "title_ar": "Biliary Atresia: Kasai Portoenterostomy and Beyond",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1755,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10855,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Choledochal Cyst",
+       "title_ar": "Choledochal Cyst",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1793,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10809,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Appendicitis in Children: Diagnosis",
+       "title_ar": "Appendicitis in Children: Diagnosis",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1612,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10232,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Appendicitis: Management and Complicated Disease",
+       "title_ar": "Appendicitis: Management and Complicated Disease",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1590,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10158,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "The Acute Abdomen in Childhood: Mimics and Workflow",
+       "title_ar": "The Acute Abdomen in Childhood: Mimics and Workflow",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1728,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10470,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Paediatric Urology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgpediatricsurgery41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Pediatric Surgery (Postgraduate) — Pediatric Urology:",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1647,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9408,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 3,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Paediatric Genital and Inguinal Surgery",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "7_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgpediatricsurgery42",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "The Undescended Testis: Embryology and Evaluation",
+       "title_ar": "The Undescended Testis: Embryology and Evaluation",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1630,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9819,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Orchiopexy and the Impalpable Testis",
+       "title_ar": "Orchiopexy and the Impalpable Testis",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1546,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 8417,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Hypospadias: Anatomy, Classification and Work-up",
+       "title_ar": "Hypospadias: Anatomy, Classification and Work-up",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1626,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9346,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Hypospadias Repair Techniques and Complications",
+       "title_ar": "Hypospadias Repair Techniques and Complications",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1647,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9408,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Inguinal Hernia and Hydrocele in Children",
+       "title_ar": "Inguinal Hernia and Hydrocele in Children",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1678,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9525,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "The Acute Scrotum: Torsion and Its Mimics",
+       "title_ar": "The Acute Scrotum: Torsion and Its Mimics",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1662,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9654,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 17,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Congenital Urinary Obstruction and Reconstruction",
+     "files": [
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgpediatricsurgery43",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Antenatal Hydronephrosis and Obstructive Uropathy",
+       "title_ar": "Antenatal Hydronephrosis and Obstructive Uropathy",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1557,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9496,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Posterior Urethral Valves: Diagnosis and Early Management",
+       "title_ar": "Posterior Urethral Valves: Diagnosis and Early Management",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1562,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9370,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Valve Bladder, Reflux and Long Term Outcomes",
+       "title_ar": "Valve Bladder, Reflux and Long Term Outcomes",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1584,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9536,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Neurogenic Bladder in Spina Bifida",
+       "title_ar": "Neurogenic Bladder in Spina Bifida",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1550,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9242,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Continence Surgery: Catheterisable Channels, Augmentation and Bladder Neck Procedures",
+       "title_ar": "Continence Surgery: Catheterisable Channels, Augmentation and Bladder Neck Procedures",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1573,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9284,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "The Bladder Exstrophy-Epispadias Complex",
+       "title_ar": "The Bladder Exstrophy-Epispadias Complex",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1673,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9656,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Paediatric Surgical Oncology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgpediatricsurgery51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Pediatric Surgery (Postgraduate) — Pediatric Surgical Oncology:",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1693,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10057,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 3,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Paediatric Solid Tumour Surgery",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "7_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgpediatricsurgery52",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Hepatoblastoma: Biology, Presentation and Staging",
+       "title_ar": "Hepatoblastoma: Biology, Presentation and Staging",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1690,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10140,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Hepatoblastoma: Chemotherapy, Resection and Transplantation",
+       "title_ar": "Hepatoblastoma: Chemotherapy, Resection and Transplantation",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1702,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10050,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Rhabdomyosarcoma: Biology and Presentation",
+       "title_ar": "Rhabdomyosarcoma: Biology and Presentation",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1669,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9816,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Rhabdomyosarcoma: Multimodal Treatment and Outcomes",
+       "title_ar": "Rhabdomyosarcoma: Multimodal Treatment and Outcomes",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1693,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10057,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Teratomas in Children",
+       "title_ar": "Teratomas in Children",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1711,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9889,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Gonadal and Malignant Germ Cell Tumours",
+       "title_ar": "Gonadal and Malignant Germ Cell Tumours",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1716,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9795,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Paediatric Trauma and Burns",
+     "files": [
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgpediatricsurgery53",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Pediatric Trauma: Epidemiology and Initial Resuscitation",
+       "title_ar": "Pediatric Trauma: Epidemiology and Initial Resuscitation",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1609,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10083,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Blunt Liver and Spleen Injury: Nonoperative Management",
+       "title_ar": "Blunt Liver and Spleen Injury: Nonoperative Management",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1628,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9657,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Blunt Intestinal, Pancreatic and Renal Injuries",
+       "title_ar": "Blunt Intestinal, Pancreatic and Renal Injuries",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1582,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9707,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Pediatric Head, Cervical Spine and Thoracic Trauma",
+       "title_ar": "Pediatric Head, Cervical Spine and Thoracic Trauma",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1618,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9856,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Pediatric Burns: Assessment and Resuscitation",
+       "title_ar": "Pediatric Burns: Assessment and Resuscitation",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1688,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9914,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Child Abuse and Nonaccidental Trauma: The Surgeon's Role",
+       "title_ar": "Child Abuse and Nonaccidental Trauma: The Surgeon's Role",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1661,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9868,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Paediatric Skin and Vascular Surgery",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgpediatricsurgery61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Pediatric Surgery (Postgraduate) — Skin, Soft Tissue and Vascular",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1597,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10067,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 3,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Paediatric Vascular and Skin Lesions",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "7_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgpediatricsurgery62",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Infantile Hemangioma: Natural History and Treatment",
+       "title_ar": "Infantile Hemangioma: Natural History and Treatment",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1598,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10217,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Vascular Tumors: Congenital Hemangioma, Kaposiform Hemangioendothelioma and Classification",
+       "title_ar": "Vascular Tumors: Congenital Hemangioma, Kaposiform Hemangioendothelioma and Classification",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1570,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10159,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Venous, Capillary and Arteriovenous Malformations",
+       "title_ar": "Venous, Capillary and Arteriovenous Malformations",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1620,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10274,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Lymphatic Malformations and Sclerotherapy Outcomes",
+       "title_ar": "Lymphatic Malformations and Sclerotherapy Outcomes",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1597,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10067,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Pilonidal Disease in Children and Adolescents",
+       "title_ar": "Pilonidal Disease in Children and Adolescents",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1659,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10001,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Congenital Nevi, Dermoid Cysts and Common Soft Tissue Lumps",
+       "title_ar": "Congenital Nevi, Dermoid Cysts and Common Soft Tissue Lumps",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1722,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10349,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Minimally Invasive Paediatric Surgery",
+     "files": [
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgpediatricsurgery63",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Principles of Minimally Invasive Surgery in Infants and Children",
+       "title_ar": "Principles of Minimally Invasive Surgery in Infants and Children",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1721,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10526,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Common Laparoscopic Procedures in Children",
+       "title_ar": "Common Laparoscopic Procedures in Children",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1665,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10329,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Advanced Laparoscopic and Robotic Procedures",
+       "title_ar": "Advanced Laparoscopic and Robotic Procedures",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1679,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10217,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Thoracoscopy in Infants and Children",
+       "title_ar": "Thoracoscopy in Infants and Children",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1676,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10464,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Gastrointestinal Endoscopy and Foreign Body Ingestion",
+       "title_ar": "Gastrointestinal Endoscopy and Foreign Body Ingestion",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1736,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10226,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Airway Endoscopy: Bronchoscopy, Laryngoscopy and Airway Foreign Bodies",
+       "title_ar": "Airway Endoscopy: Bronchoscopy, Laryngoscopy and Airway Foreign Bodies",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1748,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10340,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

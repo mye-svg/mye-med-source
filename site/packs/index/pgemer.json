@@ -1,0 +1,1582 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "1": {
+     "part_en": "Cardiac Arrest and ALS",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgemer11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Cardiac Arrest: Recognition and the Chain of Survival",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1218,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49249,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "High-Quality CPR and Defibrillation",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1230,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50453,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "The ALS Algorithm and Reversible Causes",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1237,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50807,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Airway and Ventilation During Resuscitation",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1236,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50712,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Post-Cardiac Arrest Syndrome and Targeted Temperature Management",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1235,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50710,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Special Arrest Situations and Pediatric Resuscitation Essentials",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1206,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49954,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Peri-Arrest Arrhythmias and Airway",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgemer12",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Bradycardia and Pacing Emergencies",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1229,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Tachycardia with a Pulse: Narrow and Wide Complex",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1234,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Rapid Sequence Intubation and the Difficult Airway in the ED",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1233,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Point-of-Care Ultrasound in Resuscitation",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Monitoring the Resuscitated Patient: End-Tidal CO2, Lactate and Hemodynamics",
+       "title_ar": "",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Resuscitation Leadership, Communication and Human Factors",
+       "title_ar": "",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1156,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Acute Deterioration and Stabilisation",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgemer13",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "The Deteriorating Patient: Early Warning Scores and Rapid Response",
+       "title_ar": "",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1225,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Sepsis and Septic Shock: Resuscitation in the First Hour",
+       "title_ar": "",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1223,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Acute Respiratory Failure: Oxygen, High-Flow and Noninvasive Ventilation",
+       "title_ar": "",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1235,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Anaphylaxis and Angioedema: Emergency Management",
+       "title_ar": "",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1235,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Procedural Sedation and Analgesia in the Emergency Department",
+       "title_ar": "",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1156,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Decisions Around Resuscitation: DNAR, Goals of Care and Breaking Bad News",
+       "title_ar": "",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1233,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "1": {
+     "part_en": "Shock and Trauma Resuscitation",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgemer21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Shock: Classification and First Assessment in the Emergency Department",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1212,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49191,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Hemorrhagic Shock and Damage Control Resuscitation",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1236,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49291,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Cardiogenic and Obstructive Shock in the Emergency Department",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1234,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49616,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Vasopressors and Inotropes in the Emergency Department",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1235,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49136,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Primary Survey and Trauma Resuscitation",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1229,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49587,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Massive Transfusion, Coagulopathy and the Bleeding Patient on Anticoagulants",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1160,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48492,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Regional Trauma Assessment",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgemer22",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Chest Trauma: From Rib Fractures to Great Vessel Injury",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1174,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Abdominal and Pelvic Trauma: Blunt and Penetrating",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1202,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Traumatic Brain Injury: Early Assessment and Management",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1203,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Spinal Cord Injury and Neurogenic Shock",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1232,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Neck and Maxillofacial Trauma: The Danger Zones",
+       "title_ar": "",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1156,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Extremity Trauma, Crush Injury and Compartment Syndrome",
+       "title_ar": "",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1179,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Trauma in Special Populations",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgemer23",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Trauma in Pregnancy: Two Patients, One Resuscitation",
+       "title_ar": "",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1235,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Pediatric Trauma: Small Bodies, Different Rules",
+       "title_ar": "",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1229,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Geriatric Trauma: Frailty, Falls and Hidden Shock",
+       "title_ar": "",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Disaster Medicine and Mass Casualty Triage",
+       "title_ar": "",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Trauma Systems, Scoring and Prehospital Care",
+       "title_ar": "",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1156,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Damage Control Surgery and Advanced Hemorrhage Control",
+       "title_ar": "",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1168,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "1": {
+     "part_en": "Acute Coronary and Aortic Syndromes",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgemer31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Chest Pain in the ED: Assessment and Risk Stratification",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1214,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50932,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "STEMI: Recognition, Reperfusion and Complications",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1183,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51737,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "NSTEMI and Unstable Angina: Strategy, Drugs and Timing",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1160,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51304,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Acute Heart Failure and Pulmonary Edema",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1237,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51126,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Cardiogenic Shock: The Heart as a Failing Pump",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1180,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50385,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Acute Aortic Syndrome: Dissection and Its Mimics",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1200,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50653,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Emergency Arrhythmias and ECG",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgemer32",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Bradycardia and Heart Block in the ED",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Narrow Complex Tachycardia: SVT in the ED",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Atrial Fibrillation and Flutter: Rate, Rhythm and Stroke Prevention",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1179,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Wide Complex Tachycardia and Ventricular Tachycardia",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1156,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Hypertensive Emergencies: When Pressure Injures Now",
+       "title_ar": "",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Electrolyte ECG Emergencies and the Inherited Rhythms",
+       "title_ar": "",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1175,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Part 3 · Pericarditis, Tamponade, Myocarditis and the Cardiomyopathies",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_pgemer33",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Acute Pericarditis: Recognition and Treatment",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 1141,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 85167,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Cardiac Tamponade",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 1168,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 85262,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Myocarditis",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 1212,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 85250,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Hypertrophic Cardiomyopathy and the Collapsed Athlete",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 1222,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 85641,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Takotsubo and Peripartum Cardiomyopathy",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 1104,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 85007,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Infective Endocarditis in the Emergency Department",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 1127,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 85124,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Respiratory and Neurological Emergencies",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgemer41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Emergency Medicine: Respiratory and Neurological Emergencies (Part",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 5213,
+       "words_ar": 0,
+       "pages": 10,
+       "bytes": 157555,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json",
+       "question_bank_EN.pdf",
+       "question_bank_AR.pdf"
+      ],
+      "bilingual": true
+     },
+     "title_provenance": "title-tranche-4",
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2 · Acute Stroke: Recognition, Imaging, Reperfusion and Haemorrhage",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_pgemer42",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Recognising Stroke and the First Ten Minutes",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 884,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 33103,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Imaging: What Each Scan Answers",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 871,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 32876,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Thrombolysis: Who, When and How",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 874,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 33029,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Thrombectomy: The Second Chance",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 928,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 33096,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Intracerebral Haemorrhage",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 903,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 33217,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Secondary Prevention and the Discharge That Prevents the Next Stroke",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 899,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 33100,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Part 3 · Altered Consciousness, Delirium, Vertigo and Transient Ischaemic Attack",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_pgemer43",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "The Patient With an Altered Level of Consciousness",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 887,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 33106,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Delirium in the Emergency Department",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 847,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 32993,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Coma That Does Not Explain Itself",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 878,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 33020,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Vertigo: The Timing and Triggers Approach",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 844,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 33004,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "HINTS and the Central Causes",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 887,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 32869,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Transient Ischaemic Attack",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 854,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 32865,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Part 1 · The Poisoned Patient: Assessment, Decontamination and Common Drug Overdoses",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Bank/question_bank_EN.pdf",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_pgemer51",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "question_bank_AR.pdf",
+       "question_bank_EN.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "The Poisoned Patient at the Front Door: Assessment, Toxidrome and Investigation",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 1288,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 85840,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Decontamination and Enhanced Elimination",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 1238,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 85298,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Cholinergic and Anticholinergic Poisoning",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 1088,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 85067,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Sympathomimetic, Serotonergic and Tricyclic Toxicity",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 1210,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 85291,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Paracetamol Poisoning",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 1193,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 84958,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Salicylate Poisoning",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 1146,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 84981,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2 · Inhaled Poisons, Withdrawal States and Envenomation",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Bank/question_bank_EN.pdf",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_pgemer52",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "question_bank_AR.pdf",
+       "question_bank_EN.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Carbon Monoxide: The Poison Behind a Normal Oximeter",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 1234,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 85488,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Cyanide and the Fire Victim",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 1108,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 85007,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Methaemoglobinaemia",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 1195,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 85374,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Alcohol Withdrawal: Seizures, Delirium and the Escalation Ladder",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 1216,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 85713,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Opioid Withdrawal and the Reachable Moment",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 1171,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 85069,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Envenomation: Snakes, Scorpions, Spiders and the Sea",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 1112,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 84898,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Environmental and Toxic Exposures",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgemer53",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Pediatric Ingestions: Button Batteries, Magnets and One-Pill Killers",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1202,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Mushroom and Plant Poisoning",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1179,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51094,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Pesticides and Herbicides: Paraquat, Rodenticides and Pyrethroids",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1156,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49878,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Radiation Exposure and Radiological Incidents",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1160,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51325,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Altitude, Diving and Dysbarism",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50779,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Electrical and Lightning Injuries",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1160,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50543,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Abdominal, Metabolic and Infectious Emergencies",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgemer61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Emergency Medicine: Abdominal, Metabolic and Infectious",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4518,
+       "words_ar": 0,
+       "pages": 8,
+       "bytes": 109264,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 8,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Abdominal, Metabolic and Infectious Emergencies",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgemer62",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Abdominal, Metabolic and Infectious Emergencies (part 1–2)",
+       "title_ar": "طوارئ البطن والاستقلاب والعدوى (الجزء 1–2)",
+       "en": "Lessons/L1_EN.pdf",
+       "words_en": 4518,
+       "words_ar": 3741,
+       "pages": 8,
+       "bytes": 109264,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 8,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 1
+    },
+    "3": {
+     "part_en": "Abdominal, Metabolic and Infectious Emergencies",
+     "files": [
+      "2_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgemer63",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Abdominal, Metabolic and Infectious Emergencies (part 3)",
+       "title_ar": "طوارئ البطن والاستقلاب والعدوى (الجزء 3)",
+       "en": "Lessons/L2_EN.pdf",
+       "words_en": 2321,
+       "words_ar": 1888,
+       "pages": 4,
+       "bytes": 55144,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 1
+    }
+   }
+  }
+ }
+}

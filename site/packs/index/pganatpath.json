@@ -1,0 +1,798 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "1": {
+     "part_en": "Specimen Handling and Grossing",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pganatpath11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Specimen Handling, Fixation and Grossing",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1099,
+       "words_ar": 0,
+       "pages": 6,
+       "bytes": 105528,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 6,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2 · Fixatives, Fixation and Artefact",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pganatpath12",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "The purpose of fixation",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 440,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21371,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "The handling before fixation",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 447,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21246,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "The common fixatives",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 451,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21577,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "The process of fixation",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 447,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21114,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "The artefacts of fixation",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 426,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21351,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "The artefacts of processing",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 419,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21141,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "The pigment and the deposit",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 435,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 20838,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "The safety of fixatives",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 430,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21224,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "The choice of fixative",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 447,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21242,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "The quality of fixation",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 443,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21357,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Part 3 · Grossing Technique by Organ System",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pganatpath13",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "The purpose of grossing",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 414,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 20911,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "The tools and the bench",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 418,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 20755,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Describing the specimen",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 413,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21161,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Sampling the specimen",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 423,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21079,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "The breast and the skin",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 421,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 20692,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "The gastrointestinal tract",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 414,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 20554,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "The lung and the pleura",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 413,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 20642,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "The kidney and the urinary tract",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 431,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 20952,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "The uterus and the ovary",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 414,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 20693,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "The record and the block key",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 426,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21085,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "4": {
+     "part_en": "Part 4 · Frozen Section, Cytology and Special Specimens",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pganatpath14",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "The frozen section",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 420,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21008,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "The indications for a frozen section",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 425,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21168,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "The technique of the frozen section",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 422,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21117,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "The artefacts of the frozen section",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 415,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 20924,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "The cytology specimen",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 412,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21050,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "The fluid specimen",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 416,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 20902,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "The bone and the calcified specimen",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 418,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 20830,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "The small and the urgent specimen",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 412,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21041,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "The special tests",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 427,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 20952,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "The communication of the result",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 415,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 20979,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "5": {
+     "part_en": "Part 5 · Laboratory Workflow, Safety and Specimen Quality",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pganatpath15",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "The laboratory workflow",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 499,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21701,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Accession and labelling",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 494,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21482,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "The specimen journey",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 484,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21670,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Turnaround and prioritisation",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 478,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21398,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Safety and the laboratory environment",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 489,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22243,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Personal protection and hygiene",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 489,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21565,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Chemical hazards and fixatives",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 466,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21498,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Infection risk and specimen handling",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 499,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21912,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Specimen quality and error",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 479,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21230,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Audit and improvement",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 469,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 21058,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "1": {
+     "part_en": "Cell Injury and Neoplasia",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pganatpath21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Cell Injury, Inflammation and Neoplasia: Principles",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 912,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 95994,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "1": {
+     "part_en": "Histology and Staining",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pganatpath31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Histology, Routine and Special Stains",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 802,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 92453,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Immunohistochemistry and Molecular Pathology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pganatpath41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Immunohistochemistry and Molecular Pathology Basics",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 812,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 94479,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Cytopathology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pganatpath51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Cytopathology",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 705,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 87813,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Autopsy and Quality Assurance",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pganatpath61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Autopsy, Reporting Standards and Quality Assurance",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 875,
+       "words_ar": 0,
+       "pages": 6,
+       "bytes": 98780,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 6,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

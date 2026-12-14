@@ -1,0 +1,1356 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "1": {
+     "part_en": "Airflow Obstruction",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgchest11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Pulmonology (Postgraduate) — Airflow Obstruction (Part 1/3)",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 2397,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 460675,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json",
+       "question_bank_EN.pdf",
+       "question_bank_AR.pdf"
+      ],
+      "bilingual": true
+     },
+     "title_provenance": "title-tranche-3",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2: Chronic Obstructive Pulmonary Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgchest12",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Chronic Obstructive Pulmonary Disease: Pathology and Physiology",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 2359,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 41587,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Diagnosing, Assessing and Treating Chronic Obstructive Pulmonary Disease",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 2327,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 40434,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Part 3: Bronchiectasis, Cystic Fibrosis and Unusual Obstruction",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgchest13",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Bronchiectasis and Cystic Fibrosis",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 1263,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 35888,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Allergic Bronchopulmonary Aspergillosis and Other Obstructions",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 1206,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 35250,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 6,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "1": {
+     "part_en": "Respiratory Infections",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgchest21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Chest and Respiratory Medicine (Postgraduate) — Infection",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4544,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 845861,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json",
+       "question_bank_EN.pdf",
+       "question_bank_AR.pdf"
+      ],
+      "bilingual": true
+     },
+     "title_provenance": "title-tranche-4",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2: Tuberculosis, from Transmission to Treatment",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgchest22",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Tuberculosis: Transmission, Latency and Reactivation",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 1191,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34366,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Diagnosing Tuberculosis: Microbiology, Imaging and Extrapulmonary Disease",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 1133,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34196,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Treating Drug-Susceptible Tuberculosis",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 1035,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 33748,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Drug Resistance, HIV and Public Health",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 1186,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 35174,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Part 3: Screening, Contact Tracing, Latent Infection and the Public Health Response",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_pgchest23",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Screening for Tuberculosis: Who, With What, and Why",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 1081,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 33708,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Contact Tracing and the Public Health Response",
+       "title_ar": "",
+       "en": "/dl/pgchest-ch2-p3-L2.pdf",
+       "ar": "",
+       "words_en": 15145,
+       "words_ar": 0,
+       "pages": 38,
+       "bytes": 1855939,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Latent Tuberculosis: Diagnosis, Regimens and Completion",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 1057,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 33494,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "The Tuberculosis Service and the Public Health Frame",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 1072,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 33640,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "MYE MED · Page 1",
+       "en": "Lessons/L02_EN.pdf",
+       "words_en": 15145,
+       "pages": 38,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 44,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "1": {
+     "part_en": "Interstitial Lung Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgchest31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Chest — Chapter 3: Interstitial lung disease (Part 1/3)",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3314,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 629350,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Recognising Interstitial Lung Disease",
+       "en": "Lessons/chest-ch3-p1-L1.pdf",
+       "words_en": 13066,
+       "pages": 37,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Idiopathic Pulmonary Fibrosis: Presentation,",
+       "en": "Lessons/chest-ch3-p1-L2.pdf",
+       "words_en": 12619,
+       "pages": 37,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Other Fibrotic and Inflammatory Patterns:",
+       "en": "Lessons/chest-ch3-p1-L3.pdf",
+       "words_en": 14362,
+       "pages": 39,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Oxygen, Rehabilitation, Transplant and Infection",
+       "en": "Lessons/chest-ch3-p1-L4.pdf",
+       "words_en": 12527,
+       "pages": 33,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 118,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Interstitial Lung Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgchest32",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Chapter 3: Interstitial lung disease (part 1–2)",
+       "title_ar": "الفصل الثالث: أمراض الرئة الخلالية (الجزء 1–2)",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3314,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 629350,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Interstitial Lung Disease",
+     "files": [
+      "2_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgchest33",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Chapter 3: Interstitial lung disease (part 3)",
+       "title_ar": "الفصل الثالث: أمراض الرئة الخلالية (الجزء 3)",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1596,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 318570,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Pulmonary Vascular and Thromboembolic Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgchest41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Chest — Chapter 4: Pulmonary vascular and thromboembolic",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3101,
+       "words_ar": 0,
+       "pages": 8,
+       "bytes": 598047,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 8,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Pulmonary Vascular and Thromboembolic Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgchest42",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Chapter 4: Pulmonary vascular and thromboembolic disease (part 1–2)",
+       "title_ar": "الفصل الرابع: أمراض الأوعية الرئوية والانصمام (الجزء 1–2)",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3101,
+       "words_ar": 0,
+       "pages": 8,
+       "bytes": 598047,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 8,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Pulmonary Vascular and Thromboembolic Disease",
+     "files": [
+      "2_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgchest43",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Chapter 4: Pulmonary vascular and thromboembolic disease (part 3)",
+       "title_ar": "الفصل الرابع: أمراض الأوعية الرئوية والانصمام (الجزء 3)",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1488,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 308448,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Respiratory Failure and Hypoventilation",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgchest51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Arterial blood gases and the mechanisms of hypoxia",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1525,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 271809,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Type 1 respiratory failure",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1470,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 262427,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Type 2 respiratory failure and non-invasive ventilation",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1584,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 285576,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Acute respiratory distress syndrome",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1521,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 277939,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Obstructive sleep apnoea",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1476,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 266526,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Obesity hypoventilation and sleep studies",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1444,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 265885,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Mechanical Ventilation and Weaning",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgchest52",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Physiology of positive pressure ventilation",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1504,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Ventilator modes, initial settings and dyssynchrony",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1533,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Lung-protective ventilation and ARDS management",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1455,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Sedation, neuromuscular blockade, prone positioning and ECMO",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1467,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Weaning, extubation and prolonged ventilation",
+       "title_ar": "",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1436,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Complications of mechanical ventilation",
+       "title_ar": "",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1377,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Sleep-Disordered Breathing",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgchest53",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Sleep physiology and the language of sleep studies",
+       "title_ar": "",
+       "en": "/dl/chest-ch5-p3-01.pdf",
+       "ar": "",
+       "words_en": 20183,
+       "words_ar": 0,
+       "pages": 43,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Obstructive sleep apnoea: mechanism, phenotypes and consequences",
+       "title_ar": "",
+       "en": "/dl/chest-ch5-p3-02.pdf",
+       "ar": "",
+       "words_en": 24304,
+       "words_ar": 0,
+       "pages": 43,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Diagnosis, severity assessment and differential diagnosis",
+       "title_ar": "",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 22066,
+       "words_ar": 0,
+       "pages": 40,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Treating obstructive sleep apnoea",
+       "title_ar": "",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 26244,
+       "words_ar": 0,
+       "pages": 47,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Obesity hypoventilation syndrome",
+       "title_ar": "",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 17795,
+       "words_ar": 0,
+       "pages": 38,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Central sleep apnoea, overlap syndromes and special situations",
+       "title_ar": "",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 13466,
+       "words_ar": 0,
+       "pages": 32,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Sleep physiology and the language of sleep",
+       "en": "Lessons/L13_EN.pdf",
+       "words_en": 20183,
+       "pages": 43,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Obstructive sleep apnoea: mechanism,",
+       "en": "Lessons/L14_EN.pdf",
+       "words_en": 24304,
+       "pages": 43,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "title_provenance": "title-tranche-4",
+     "pages_en": 329,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0,
+     "pages": 329
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Lung Cancer Diagnosis and Staging",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgchest61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "The solitary pulmonary nodule: first decisions",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 13714,
+       "words_ar": 0,
+       "pages": 32,
+       "bytes": 4274594,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Imaging and risk stratification of the nodule",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 14545,
+       "words_ar": 0,
+       "pages": 33,
+       "bytes": 4473631,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Tissue diagnosis: which test, in which order",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 15922,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 4464189,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Histology and molecular testing in lung cancer",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 16292,
+       "words_ar": 0,
+       "pages": 37,
+       "bytes": 5081068,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Staging lung cancer",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 17609,
+       "words_ar": 0,
+       "pages": 37,
+       "bytes": 2295232,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Screening, surveillance and the follow-up plan",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 20353,
+       "words_ar": 0,
+       "pages": 41,
+       "bytes": 4986850,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 214,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Lung Cancer Treatment",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgchest62",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Treatment planning: stage, fitness and the multidisciplinary decision",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 20605,
+       "words_ar": 0,
+       "pages": 41,
+       "bytes": 5232645,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Surgery for non-small cell lung cancer",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 18378,
+       "words_ar": 0,
+       "pages": 39,
+       "bytes": 5134898,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Radiotherapy and chemoradiation",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 17870,
+       "words_ar": 0,
+       "pages": 39,
+       "bytes": 4859988,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Systemic therapy: chemotherapy, targeted agents and immunotherapy",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1394,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Treating small cell lung cancer",
+       "title_ar": "",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1313,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Complications of lung cancer and their emergencies",
+       "title_ar": "",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1417,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 128,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Pleural Effusions and Empyema",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgchest63",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Approach to the patient with a pleural effusion",
+       "title_ar": "",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1433,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Malignant pleural effusion and mesothelioma",
+       "title_ar": "",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1344,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Parapneumonic effusion and empyema",
+       "title_ar": "",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1357,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Pneumothorax",
+       "title_ar": "",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1365,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Pleural procedures and their complications",
+       "title_ar": "",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1334,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Tuberculous and other specific pleural diseases",
+       "title_ar": "",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1328,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "7": {
+   "parts": {
+    "1": {
+     "part_en": "Occupational and Environmental Lung Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgchest71",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Occupational and Environmental Lung Disease",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 837,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 79902,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "8": {
+   "parts": {
+    "1": {
+     "part_en": "Lung Function and Chest Imaging",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgchest81",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Pulmonary Function Testing and Chest Imaging in",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 865,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 82714,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "9": {
+   "parts": {
+    "1": {
+     "part_en": "Neuromuscular and Chest Wall Disorders",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgchest91",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Congenital, Neuromuscular and Chest Wall Disorders",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 774,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 79727,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "10": {
+   "parts": {
+    "1": {
+     "part_en": "Respiratory Patient Safety",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgchest101",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Patient Safety and Professionalism in Respiratory",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 845,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 82199,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

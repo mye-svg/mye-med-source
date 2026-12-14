@@ -1,0 +1,1812 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneph11",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Definition and Staging of AKI",
+       "title_ar": "تعريف وتصنيف إصابة الكلى الحادة",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1218,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Prerenal Azotaemia and Haemodynamic AKI",
+       "title_ar": "الآزوتيميا قبل الكلوية وإصابة الكلى الحادة الديناميكية الدموية",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1174,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51643,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Acute Tubular Necrosis and Intrinsic AKI",
+       "title_ar": "نخر الأنابيب الحاد وإصابة الكلى الحادة الكلوية المنشأ",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1142,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 53068,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Post-renal Obstruction",
+       "title_ar": "الانسداد بعد الكلوي",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1148,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 52563,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Acute Interstitial Nephritis and Contrast Injury",
+       "title_ar": "التهاب الكلى الخلالي الحاد وإصابة الصبغة",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51244,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Management of Complications and Renal Replacement",
+       "title_ar": "علاج المضاعفات والعلاج التعويضي الكلوي",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1185,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 52879,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneph12",
+     "lessons": [
+      {
+       "n": 8,
+       "title_en": "Hepatorenal Syndrome",
+       "title_ar": "المتلازمة الكبدية الكلوية",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1194,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Cardiorenal Syndrome",
+       "title_ar": "المتلازمة القلبية الكلوية",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1149,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "AKI in Sepsis and Critical Illness",
+       "title_ar": "إصابة الكلى الحادة في الإنتان والمرض الحرج",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1158,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Thrombotic Microangiopathy and Rapidly Progressive Glomerulonephritis",
+       "title_ar": "اعتلال الأوعية الدقيقة الخثاري والتهاب كبيبات الكلى سريع التفاقم",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1119,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Rhabdomyolysis and Tumour Lysis Syndrome",
+       "title_ar": "انحلال الربيدات ومتلازمة انحلال الورم",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Biomarkers, Urinalysis and Drug Dosing in AKI",
+       "title_ar": "المؤشرات الحيوية وتحليل البول وضبط جرعات الأدوية في إصابة الكلى الحادة",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1182,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneph13",
+     "lessons": [
+      {
+       "n": 14,
+       "title_en": "Renal Replacement Modalities",
+       "title_ar": "أنماط العلاج التعويضي الكلوي",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1175,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "AKI in Pregnancy",
+       "title_ar": "إصابة الكلى الحادة في الحمل",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Drug-Induced Nephrotoxicity",
+       "title_ar": "السمية الكلوية الدوائية",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1160,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Vascular Causes of AKI",
+       "title_ar": "الأسباب الوعائية لإصابة الكلى الحادة",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Renal Biopsy and Diagnostic Work-up",
+       "title_ar": "خزعة الكلى والمنهجية التشخيصية",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "AKI Recovery, AKD and Transition to CKD",
+       "title_ar": "التعافي من إصابة الكلى الحادة ومرض الكلى الحاد والتحول للمرض المزمن",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgneph11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4777,
+       "words_ar": 0,
+       "pages": 36,
+       "bytes": 412167,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 36,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgneph12",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4637,
+       "words_ar": 0,
+       "pages": 36,
+       "bytes": 416950,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 36,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgneph13",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4470,
+       "words_ar": 0,
+       "pages": 36,
+       "bytes": 414663,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 36,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "2": {
+     "part_en": "Diabetic and Hypertensive Kidney Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneph22",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Diabetic Kidney Disease",
+       "title_ar": "مرض الكلى السكري",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1328,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Hypertension in Chronic Kidney Disease",
+       "title_ar": "ارتفاع الضغط في مرض الكلى المزمن",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1385,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49862,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Uraemic Syndrome and Symptom Management",
+       "title_ar": "المتلازمة البولينية وعلاج الأعراض",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1259,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50357,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Cardiorenal Syndromes",
+       "title_ar": "المتلازمات القلبية الكلوية",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1331,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49911,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Planning for Kidney Replacement Therapy",
+       "title_ar": "التخطيط للعلاج التعويضي الكلوي",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1249,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51375,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Chronic Kidney Disease in Special Populations",
+       "title_ar": "مرض الكلى المزمن في الفئات الخاصة",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1241,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48680,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Chronic Kidney Disease Support",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneph23",
+     "lessons": [
+      {
+       "n": 8,
+       "title_en": "Nutrition and Dietary Management in CKD",
+       "title_ar": "التغذية والإدارة الغذائية في مرض الكلى المزمن",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1193,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Conservative Kidney Management, Prognosis and Palliative Care",
+       "title_ar": "الإدارة المحافظة للكلى والإنذار والرعاية التلطيفية",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1197,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Infection, Vaccination and Cancer in CKD",
+       "title_ar": "العدوى والتطعيم والسرطان في مرض الكلى المزمن",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1172,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Neurological, Endocrine and Sexual Complications of CKD",
+       "title_ar": "المضاعفات العصبية والهرمونية والجنسية لمرض الكلى المزمن",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1175,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Cardiovascular Risk Management, Lipids and Anticoagulation in CKD",
+       "title_ar": "إدارة المخاطر القلبية الوعائية والدهون ومضادات التخثر في مرض الكلى المزمن",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1182,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "CKD of Unknown Aetiology, Environmental and Regionally Common Causes",
+       "title_ar": "مرض الكلى المزمن مجهول السبب والأسباب البيئية والشائعة إقليميًا",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1169,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneph21",
+     "lessons": [
+      {
+       "n": 14,
+       "title_en": "Definition and Staging of CKD",
+       "title_ar": "تعريف وتصنيف مرض الكلى المزمن",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Progression and Risk Factors",
+       "title_ar": "التفاقم وعوامل الخطورة",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1152,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Slowing Progression",
+       "title_ar": "إبطاء تفاقم المرض",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1168,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Anaemia and Iron in CKD",
+       "title_ar": "الأنيميا والحديد في مرض الكلى المزمن",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1163,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Mineral and Bone Disorder",
+       "title_ar": "اضطرابات المعادن والعظام",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1158,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Metabolic, Cardiovascular and Drug Issues in CKD",
+       "title_ar": "المشكلات الأيضية والقلبية الوعائية والدوائية في مرض الكلى المزمن",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1166,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgneph21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4305,
+       "words_ar": 0,
+       "pages": 36,
+       "bytes": 404368,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 36,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "1": {
+     "part_en": "Primary Glomerular Disorders",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneph31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Approach to Haematuria, Proteinuria and the Nephritic and Nephrotic Syndromes",
+       "title_ar": "منهجية التعامل مع بيلة الدم والبيلة البروتينية والمتلازمة الكلائية والكلَوية",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1175,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51221,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Minimal Change Disease and Focal Segmental Glomerulosclerosis",
+       "title_ar": "مرض التغيرات الطفيفة وتصلب كبيبات الكلى البؤري المقطعي",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1168,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 53268,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Membranous Nephropathy",
+       "title_ar": "اعتلال الكلى الغشائي",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1156,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51860,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "IgA Nephropathy and IgA Vasculitis",
+       "title_ar": "اعتلال الكلى بغلوبولين IgA والتهاب الأوعية بـIgA",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1171,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 53614,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Infection-Related Glomerulonephritis and Viral Nephropathies",
+       "title_ar": "التهاب كبيبات الكلى المرتبط بالعدوى وأمراض الكلى الفيروسية",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 53152,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Membranoproliferative Glomerulonephritis and C3 Glomerulopathy",
+       "title_ar": "التهاب كبيبات الكلى الغشائي التكاثري واعتلال كبيبات C3",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1178,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 53395,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Kidney Disease in Systemic Disorders",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneph32",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Lupus Nephritis",
+       "title_ar": "التهاب الكلى الذئبي",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "ANCA-Associated Glomerulonephritis and Anti-GBM Disease",
+       "title_ar": "التهاب كبيبات الكلى المصاحب لأجسام ANCA وداء الأجسام المضادة للغشاء القاعدي",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1151,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Amyloidosis, Myeloma Kidney and Paraprotein-Related Renal Disease",
+       "title_ar": "الداء النشواني وكلى الورم النقوي وأمراض الكلى المرتبطة بالبروتينات المرضية",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1156,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Thrombotic Microangiopathies: TTP, HUS and Complement-Mediated Disease",
+       "title_ar": "اعتلالات الأوعية الدقيقة الخثارية: فرفرية نقص الصفائح الخثارية ومتلازمة انحلال الدم البولية والأمراض المتممة",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1160,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Pre-eclampsia, Pregnancy and the Kidney",
+       "title_ar": "ما قبل تسمم الحمل والحمل والكلى",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1175,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Renal Involvement in Systemic Rheumatic Disease and Sickle Cell Disease",
+       "title_ar": "إصابة الكلى في أمراض الروماتيزم الجهازية وفقر الدم المنجلي",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Glomerular Diagnosis and Treatment",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneph33",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Immunosuppressive Drugs in Glomerular Disease",
+       "title_ar": "الأدوية المثبطة للمناعة في أمراض كبيبات الكلى",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1173,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Complications and Supportive Management of the Nephrotic Syndrome",
+       "title_ar": "مضاعفات المتلازمة الكلوية وإدارتها الداعمة",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1163,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Glomerular Disease in Children and Adolescents",
+       "title_ar": "أمراض كبيبات الكلى في الأطفال والمراهقين",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1185,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Drug-Induced and Malignancy-Associated Glomerular Disease",
+       "title_ar": "أمراض كبيبات الكلى الدوائية والمصاحبة للأورام",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Renal Biopsy Interpretation and Histological Patterns",
+       "title_ar": "قراءة خزعة الكلى والأنماط النسيجية",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1178,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Prognosis, Response Criteria and Recurrence After Transplantation",
+       "title_ar": "الإنذار ومعايير الاستجابة والانتكاس بعد الزراعة",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Electrolyte Disorders",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneph41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Hyponatraemia: Physiology, Diagnosis and Treatment",
+       "title_ar": "نقص صوديوم الدم: الفسيولوجيا والتشخيص والعلاج",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49982,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Hypernatraemia, Diabetes Insipidus and Polyuric States",
+       "title_ar": "ارتفاع صوديوم الدم والسكري الكاذب وحالات كثرة البول",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49162,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Hypokalaemia: Causes, Consequences and Management",
+       "title_ar": "نقص بوتاسيوم الدم: الأسباب والعواقب والعلاج",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 53115,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Hyperkalaemia: Recognition and Emergency Management",
+       "title_ar": "ارتفاع بوتاسيوم الدم: التعرف والعلاج الطارئ",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49335,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Disorders of Calcium: Hypercalcaemia and Hypocalcaemia",
+       "title_ar": "اضطرابات الكالسيوم: ارتفاع ونقص كالسيوم الدم",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1163,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49701,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Magnesium and Phosphate Disorders",
+       "title_ar": "اضطرابات المغنيسيوم والفوسفات",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48978,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Acid–Base Disorders",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneph42",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Approach to Acid-Base Disorders: Blood Gases, Compensation and Mixed Disorders",
+       "title_ar": "منهجية اضطرابات الحموضة والقلوية: غازات الدم والتعويض والاضطرابات المختلطة",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1234,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "High Anion Gap Metabolic Acidosis: Lactate, Ketones and Uraemia",
+       "title_ar": "الحماض الأيضي عالي الفجوة الأنيونية: اللاكتات والكيتونات والبولينية",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Normal Anion Gap Acidosis and Renal Tubular Acidosis",
+       "title_ar": "الحماض طبيعي الفجوة الأنيونية والحماض الأنبوبي الكلوي",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1171,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Metabolic Alkalosis: Generation, Maintenance and Treatment",
+       "title_ar": "القلاء الأيضي: النشوء والاستمرار والعلاج",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Respiratory Acid-Base Disorders and Mixed Disturbances in Critical Illness",
+       "title_ar": "اضطرابات الحموضة والقلوية التنفسية والمختلطة في المرض الحرج",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Toxic Alcohols, Salicylates, Metformin and Extracorporeal Treatment of Poisoning",
+       "title_ar": "الكحوليات السامة والساليسيلات والميتفورمين والعلاج خارج الجسم للتسمم",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1171,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Diuretics and Fluid Balance",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneph43",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Diuretics: Pharmacology, Resistance and Complications",
+       "title_ar": "المدرات: علم الأدوية والمقاومة والمضاعفات",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1160,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Oedema, Ascites and Clinical Assessment of Volume Status",
+       "title_ar": "الوذمة والاستسقاء والتقييم الإكلينيكي لحالة حجم الدم",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1158,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Parenteral Fluid Therapy and Resuscitation",
+       "title_ar": "العلاج بالسوائل الوريدية والإنعاش",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1171,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Fluid and Electrolyte Problems in Special Populations",
+       "title_ar": "مشكلات السوائل والأملاح في الفئات الخاصة",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1169,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Hyperglycaemic Crises, Osmotic Diuresis and Hypertonic States",
+       "title_ar": "أزمات ارتفاع السكر وإدرار البول الأسمولي والحالات مفرطة التوتر",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Clinical Integration: Urine Indices, Volume Assessment and Case-Based Electrolyte Interpretation",
+       "title_ar": "التكامل الإكلينيكي: مؤشرات البول وتقييم الحجم وقراءة الأملاح بالحالات",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1160,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Haemodialysis and Vascular Access",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneph51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Haemodialysis: Principles, Prescription and Adequacy",
+       "title_ar": "الغسيل الكلوي الدموي: المبادئ والوصفة والكفاية",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50617,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Vascular Access for Haemodialysis",
+       "title_ar": "الوصول الوعائي للغسيل الكلوي",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49400,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Intradialytic Complications and Dialysis-Related Syndromes",
+       "title_ar": "مضاعفات جلسة الغسيل والمتلازمات المرتبطة بالغسيل",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1156,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49282,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Peritoneal Dialysis: Principles, Prescription, Peritonitis and Complications",
+       "title_ar": "الغسيل البريتواني: المبادئ والوصفة والتهاب البريتوان والمضاعفات",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49274,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Home Dialysis, Modality Choice, Conservative Care and Withdrawal",
+       "title_ar": "الغسيل المنزلي واختيار النمط والرعاية المحافظة والانسحاب من العلاج",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1172,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50620,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Drug Dosing, Nutrition and Special Populations on Dialysis",
+       "title_ar": "ضبط جرعات الأدوية والتغذية والفئات الخاصة على الغسيل",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1171,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50720,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Kidney Transplantation and Rejection",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneph52",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Kidney Transplantation: Recipient Evaluation, Donor Types and Allocation",
+       "title_ar": "زراعة الكلى: تقييم المتلقي وأنواع المتبرعين والتوزيع",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1160,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Transplant Immunology: HLA, Crossmatch, Sensitisation and Incompatible Transplantation",
+       "title_ar": "مناعة الزراعة: HLA والاختبار المتصالب والتحسس والزراعة غير المتوافقة",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Transplant Surgery and Perioperative Management",
+       "title_ar": "جراحة الزراعة والإدارة حول الجراحة",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Immunosuppression in Kidney Transplantation",
+       "title_ar": "تثبيط المناعة في زراعة الكلى",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Rejection: Diagnosis, Banff Classification and Treatment",
+       "title_ar": "الرفض: التشخيص وتصنيف بانف والعلاج",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Delayed Graft Function and Early Posttransplant Medical Complications",
+       "title_ar": "تأخر وظيفة الطعم والمضاعفات الطبية المبكرة بعد الزراعة",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1163,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Kidney Transplant Follow-Up",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneph53",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Infections After Kidney Transplantation: CMV, BK, PJP, EBV and Hepatitis",
+       "title_ar": "العدوى بعد زراعة الكلى: الفيروس المضخم للخلايا وفيروس BK والمتكيسة الجؤجؤية وفيروس إبشتاين-بار والتهاب الكبد",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1217,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Malignancy, Cardiovascular Disease and Diabetes After Transplantation",
+       "title_ar": "الأورام وأمراض القلب والأوعية والسكري بعد الزراعة",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Chronic Allograft Dysfunction and Recurrent Disease After Transplantation",
+       "title_ar": "الخلل المزمن للطعم وعودة المرض بعد الزراعة",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1171,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Pregnancy, Children and Special Populations in Transplantation",
+       "title_ar": "الحمل والأطفال والفئات الخاصة في الزراعة",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1168,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Living Kidney Donation: Donor Outcomes, Paired Exchange and Ethics",
+       "title_ar": "التبرع الحي بالكلى: نتائج المتبرع والتبادل المزدوج والأخلاق",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1178,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Pancreas-Kidney Transplantation, Retransplantation and Resource-Limited Settings",
+       "title_ar": "زراعة البنكرياس والكلى وإعادة الزراعة والأماكن محدودة الموارد",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Genetic and Congenital Kidney Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneph61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Chronic Tubulointerstitial Nephritis and Interstitial Disease",
+       "title_ar": "التهاب الكلى الأنبوبي الخلالي المزمن وأمراض الخلال",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1171,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51563,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Autosomal Dominant Polycystic Kidney Disease and Other Cystic Disorders",
+       "title_ar": "مرض تكيس الكلى الصبغي الجسدي وأمراض الأكياس الأخرى",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49625,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Alport Syndrome, Thin Basement Membrane Nephropathy and Fabry Disease",
+       "title_ar": "متلازمة ألبورت واعتلال الغشاء القاعدي الرقيق وداء فابري",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51481,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Inherited Tubulopathies: Bartter, Gitelman, Liddle and Renal Tubular Acidosis",
+       "title_ar": "الأنبوبيات الوراثية: بارتر وجيتلمان وليدل والحماض الأنبوبي الكلوي",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 52389,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Congenital Anomalies of the Kidney and Urinary Tract and Nephronophthisis",
+       "title_ar": "الشذوذات الخلقية للكلى والمسالك البولية وضمور النيفرون",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51865,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Rare Genetic and Metabolic Kidney Diseases: Cystinosis, Dent Disease, Hyperoxaluria and Genetic Testing",
+       "title_ar": "أمراض الكلى الوراثية والأيضية النادرة: الداء السيستيني وداء دنت وفرط أوكسالات البول والاختبار الوراثي",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 52469,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Kidney Stones and Obstruction",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneph62",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Nephrolithiasis: Epidemiology, Pathophysiology and Metabolic Evaluation",
+       "title_ar": "حصوات الكلى: الوبائيات والفسيولوجيا المرضية والتقييم الأيضي",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1166,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Acute Renal Colic and Surgical Management of Stones",
+       "title_ar": "المغص الكلوي الحاد والعلاج الجراحي للحصوات",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Stone Prevention: Dietary and Medical Therapy and Nephrocalcinosis",
+       "title_ar": "الوقاية من الحصوات: العلاج الغذائي والدوائي وتكلس الكلى",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Urinary Tract Infection: Cystitis, Pyelonephritis, Complicated and Recurrent Infection",
+       "title_ar": "عدوى المسالك البولية: التهاب المثانة والتهاب الحويضة والكلية والعدوى المعقدة والمتكررة",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Obstructive Uropathy, Hydronephrosis and Post- Obstructive Diuresis",
+       "title_ar": "اعتلال المسالك الانسدادي واستسقاء الكلية وإدرار البول بعد الانسداد",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Special Urinary Tract Infections: Schistosomiasis, Tuberculosis, Emphysematous Pyelonephritis and Abscess",
+       "title_ar": "عدوى المسالك البولية الخاصة: البلهارسيا والدرن والتهاب الحويضة والكلية الغازي والخراج",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1172,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Primary and Secondary Hypertension",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneph63",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Primary Hypertension: Diagnosis, Evaluation and Drug Treatment",
+       "title_ar": "ارتفاع الضغط الأولي: التشخيص والتقييم والعلاج الدوائي",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Secondary Hypertension: When to Look and How to Screen",
+       "title_ar": "ارتفاع الضغط الثانوي: متى نبحث وكيف نفحص",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Primary Aldosteronism, Phaeochromocytoma and Cushing Syndrome",
+       "title_ar": "فرط الألدوستيرونية الأولي وورم القواتم ومتلازمة كوشينغ",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Renovascular Disease: Atherosclerotic Renal Artery Stenosis and Fibromuscular Dysplasia",
+       "title_ar": "المرض الوعائي الكلوي: تضيق الشريان الكلوي بتصلب الشرايين والتنسج الليفي العضلي",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1160,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Resistant Hypertension, Hypertensive Emergencies and Malignant Hypertension",
+       "title_ar": "ارتفاع الضغط المقاوم والطوارئ الضغطية وارتفاع الضغط الخبيث",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1171,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Hypertension in Pregnancy, Children, Older Adults and the Egyptian Context",
+       "title_ar": "ارتفاع الضغط في الحمل والأطفال وكبار السن والسياق المصري",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

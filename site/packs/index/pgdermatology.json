@@ -1,0 +1,1738 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdermatology11",
+     "lessons": [
+      {
+       "n": 3,
+       "title_en": "Psoriasis: Pathophysiology and Clinical Variants",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1337,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Psoriasis: Topical Therapy and Phototherapy",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1330,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Psoriasis: Systemic and Biologic Therapy",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1338,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21592,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Psoriatic Arthritis and Comorbidities",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1353,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20048,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Lichen Planus and Lichenoid Dermatoses",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1365,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21301,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Pityriasis Rosea and Papulosquamous Mimics",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1376,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20726,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdermatology12",
+     "lessons": [
+      {
+       "n": 9,
+       "title_en": "Atopic Dermatitis: Pathogenesis and Diagnosis",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1338,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Atopic Dermatitis: Treatment",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1353,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Contact Dermatitis",
+       "title_ar": "",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1351,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Seborrheic, Nummular, Dyshidrotic and Stasis Dermatitis",
+       "title_ar": "",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1332,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Complications and Mimics of Eczema",
+       "title_ar": "",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1329,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Hand Eczema, Occupational Dermatitis and Special Types",
+       "title_ar": "",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1348,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "Lessons/L20_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdermatology13",
+     "lessons": [
+      {
+       "n": 15,
+       "title_en": "Urticaria: Acute and Chronic",
+       "title_ar": "",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1275,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Angioedema",
+       "title_ar": "",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1284,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Cutaneous Drug Eruptions: Common Patterns",
+       "title_ar": "",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1310,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Stevens-Johnson Syndrome and Toxic Epidermal Necrolysis",
+       "title_ar": "",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1324,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "DRESS, AGEP and Other Severe Reactions",
+       "title_ar": "",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1292,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 20,
+       "title_en": "Erythema Multiforme, Erythema Nodosum and Cutaneous Vasculitis",
+       "title_ar": "",
+       "en": "Lessons/L20_EN.pdf",
+       "ar": "",
+       "words_en": 1288,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgdermatology11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 6910,
+       "words_ar": 0,
+       "pages": 38,
+       "bytes": 233482,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 38,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgdermatology12",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 6235,
+       "words_ar": 0,
+       "pages": 38,
+       "bytes": 224722,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 38,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgdermatology13",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 6009,
+       "words_ar": 0,
+       "pages": 38,
+       "bytes": 223577,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 38,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "2": {
+     "part_en": "Dermatophyte Infections",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdermatology22",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Dermatophyte Infections",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1435,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Fungal and Parasitic Dermatoses",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdermatology23",
+     "lessons": [
+      {
+       "n": 3,
+       "title_en": "Yeast Infections: Candidiasis and Malassezia Disorders",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1363,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Tinea Capitis and Onychomycosis",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1353,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21757,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Subcutaneous and Deep Fungal Infections",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1366,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21137,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Scabies, Pediculosis and Other Parasitic Infestations",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1452,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20981,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Laboratory Diagnosis and Antifungal and Antiparasitic Therapy",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1365,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20787,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdermatology21",
+     "lessons": [
+      {
+       "n": 8,
+       "title_en": "Impetigo, Folliculitis and Superficial Bacterial Infections",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1377,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Cellulitis, Erysipelas and Necrotizing Infections",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1376,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Toxin-Mediated Bacterial Skin Diseases",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1366,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Leprosy (Hansen Disease)",
+       "title_ar": "",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1370,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Cutaneous Tuberculosis and Nontuberculous Mycobacteria",
+       "title_ar": "",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1412,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Syphilis and Other Spirochetal and Rickettsial Infections",
+       "title_ar": "",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1397,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgdermatology21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 5760,
+       "words_ar": 0,
+       "pages": 38,
+       "bytes": 216336,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 38,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "1": {
+     "part_en": "Autoimmune Blistering Diseases",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdermatology31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Pemphigus Vulgaris: Pathogenesis and Clinical Features",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1329,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20816,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Pemphigus Foliaceus and Other Superficial Variants",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1362,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20604,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Bullous Pemphigoid",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1336,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20706,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Mucous Membrane Pemphigoid and Other Subepidermal Blistering Diseases",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1361,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21219,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Diagnosing Autoimmune Bullous Disease",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1357,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21322,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Treatment of Autoimmune Bullous Disease and Its Complications",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1382,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21510,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Cutaneous Connective Tissue Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdermatology32",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Cutaneous Lupus Erythematosus",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1346,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Systemic Lupus Erythematosus: Skin and Systemic Features",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1348,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Dermatomyositis and Related Myopathies",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1342,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Morphea and Systemic Sclerosis",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1334,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Cutaneous Vasculitis",
+       "title_ar": "",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1326,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Neutrophilic Dermatoses, Behcet Disease and Sarcoidosis",
+       "title_ar": "",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1352,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Blistering and Inflammatory Dermatoses",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdermatology33",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Dermatitis Herpetiformis and Linear IgA Disease",
+       "title_ar": "",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1295,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Pregnancy Dermatoses and Epidermolysis Bullosa Acquisita",
+       "title_ar": "",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1320,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Hereditary Epidermolysis Bullosa and Genodermatoses with Blistering",
+       "title_ar": "",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1311,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Stevens-Johnson Syndrome, Toxic Epidermal Necrolysis and Severe Drug Reactions",
+       "title_ar": "",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1333,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Sjogren Syndrome, Antiphospholipid Syndrome and Other Autoimmune Connective Tissue Disease",
+       "title_ar": "",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1369,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Chronic Urticaria, Angioedema and Autoinflammatory Skin Syndromes",
+       "title_ar": "",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1311,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Skin Cancer and Precursors",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdermatology41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Actinic Keratosis and Field Cancerisation",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1349,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20906,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Basal Cell Carcinoma",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1351,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21255,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Cutaneous Squamous Cell Carcinoma",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1334,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21075,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Melanoma: Risk, Clinical Recognition and Dermoscopy",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1419,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21697,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Melanoma: Staging, Surgery and Systemic Therapy",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1420,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21548,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Skin Cancer Prevention, Screening and High-Risk Patients",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1370,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21455,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Cutaneous Excision and Mohs",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdermatology42",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Preoperative Assessment, Anaesthesia and Anatomy for Cutaneous Surgery",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1290,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Excision Planning, Margins and Suturing Technique",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1279,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Mohs Micrographic Surgery",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1281,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Flaps and Grafts in Cutaneous Surgery by Site",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1304,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Destructive and Non-Excisional Treatments",
+       "title_ar": "",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1276,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Perioperative Management, Complications and Special Populations",
+       "title_ar": "",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1286,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Rare Skin Malignancies",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdermatology43",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Merkel Cell Carcinoma",
+       "title_ar": "",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1267,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Dermatofibrosarcoma Protuberans, Atypical Fibroxanthoma and Cutaneous Sarcomas",
+       "title_ar": "",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1277,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Cutaneous T-Cell Lymphoma and Other Primary Cutaneous Lymphomas",
+       "title_ar": "",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1296,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Kaposi Sarcoma, Extramammary Paget Disease and Adnexal Carcinomas",
+       "title_ar": "",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1290,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Laser and Light Therapy: Principles, Vascular and Pigmented Lesions",
+       "title_ar": "",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1291,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Laser Resurfacing, Safety and Complications",
+       "title_ar": "",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1277,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Alopecia and Nail Disorders",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdermatology51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Hair Biology and Alopecia Areata",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1295,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20381,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Androgenetic Alopecia and Telogen Effluvium",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1285,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20268,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Scarring (Cicatricial) Alopecias",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1288,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20744,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Hirsutism, Hypertrichosis and Hair Shaft Disorders",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1270,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20544,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Nail Anatomy and Common Nail Disorders",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1276,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 19370,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Nail Tumours, Pigmented Nail Lesions and Nail Surgery",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1278,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 19390,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Pigment Disorders and Photoprotection",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdermatology52",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Vitiligo: Pathogenesis, Clinical Types and Diagnosis",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1284,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Melasma and Acquired Hyperpigmentation",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1284,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Hypopigmentation, Albinism and Hereditary Pigment Disorders",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1286,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Melanocytic Naevi and Benign Pigmented Lesions",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1278,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Neurocutaneous Syndromes and Genetic Pigmentary Disorders",
+       "title_ar": "",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1281,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Photoprotection, Depigmenting Agents and Procedures in Pigmentary Disease",
+       "title_ar": "",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1283,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Specialist Hair and Nail Care",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdermatology53",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Hair Disorders in Children and in Skin of Colour",
+       "title_ar": "",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1301,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Hair Restoration and Procedural Hair Treatments",
+       "title_ar": "",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1319,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Nail Therapy: Topical, Systemic and Procedural Management",
+       "title_ar": "",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1287,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Photodermatoses and Porphyrias",
+       "title_ar": "",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1279,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Mastocytosis, Histiocytoses, Amyloidosis and Xanthomas",
+       "title_ar": "",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1286,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Hair and Nail Changes in Pregnancy, Ageing, Systemic Disease and Cosmetic Practice",
+       "title_ar": "",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1293,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Paediatric Dermatology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdermatology61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Neonatal Skin: Transient Conditions, Infections and Skin Care",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1336,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20649,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Infantile Haemangiomas and Vascular Anomalies",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1294,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20987,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Ichthyoses, Keratodermas and Genodermatoses of Infancy",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1275,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20390,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Common Dermatoses of Infancy and Childhood",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1296,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20977,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Cutaneous Emergencies in Children: Vasculitis, Kawasaki Disease and Skin Signs of Abuse",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1316,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21607,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Paediatric Dermatology Therapeutics and Psychosocial Care",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1316,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20683,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Skin Signs of Systemic Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdermatology62",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Cutaneous Manifestations of Diabetes, Thyroid and Endocrine Disease",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1347,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Skin Signs of Gastrointestinal, Hepatic and Renal Disease",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1344,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Cutaneous Paraneoplastic Syndromes and Skin Signs of Internal Malignancy",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1353,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Nutritional Deficiency, Haematological Disease and the Skin",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1285,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Cutaneous Signs of Cardiovascular, Pulmonary and Heritable Connective-Tissue Disease",
+       "title_ar": "",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1321,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Graft-versus-Host Disease, Transplant Dermatology and the Skin in Older and Critically Ill Patients",
+       "title_ar": "",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1312,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Cosmetic and Diagnostic Procedures",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdermatology63",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Botulinum Toxin: Pharmacology, Injection Technique and Complications",
+       "title_ar": "",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1301,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Dermal Fillers and Soft-Tissue Augmentation",
+       "title_ar": "",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1291,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Chemical Peels, Microneedling and Skin Rejuvenation",
+       "title_ar": "",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1292,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Wound Healing, Hypertrophic Scars, Keloids and Scar Revision",
+       "title_ar": "",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1291,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Skin Biopsy Techniques, Specimen Handling and Dermatopathology Correlation",
+       "title_ar": "",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1311,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Sclerotherapy, Tumescent Anaesthesia and Body Contouring",
+       "title_ar": "",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1299,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

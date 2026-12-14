@@ -1,0 +1,2177 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgsurg11",
+     "lessons": [
+      {
+       "n": 3,
+       "title_en": "Preoperative Assessment and Risk Stratification",
+       "title_ar": "التقييم قبل الجراحة وتصنيف المخاطر",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1299,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Cardiac and Pulmonary Risk in Non-cardiac Surgery",
+       "title_ar": "المخاطر القلبية والرئوية في الجراحات غير القلبية",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1235,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Shock: Classification, Recognition and Resuscitation",
+       "title_ar": "الصدمة: التصنيف والتعرف عليها والإنعاش",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1229,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50066,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Fluid and Electrolyte Therapy in the Surgical Patient",
+       "title_ar": "العلاج بالسوائل والأملاح في المريض الجراحي",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1281,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49801,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Blood Transfusion and Coagulation Management",
+       "title_ar": "نقل الدم وضبط التخثر",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1201,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49873,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Perioperative Drug Management, Consent and Surgical Governance",
+       "title_ar": "ضبط الأدوية حول الجراحة والموافقة وحوكمة الجراحة",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1194,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49904,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgsurg12",
+     "lessons": [
+      {
+       "n": 9,
+       "title_en": "Nutritional Assessment and Malnutrition in Surgery",
+       "title_ar": "التقييم الغذائي وسوء التغذية في الجراحة",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1218,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Enteral Nutrition and Refeeding Syndrome",
+       "title_ar": "التغذية المعوية ومتلازمة إعادة التغذية",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1169,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Parenteral Nutrition",
+       "title_ar": "التغذية الوريدية",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1185,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Surgical Sepsis and Source Control",
+       "title_ar": "الإنتان الجراحي والسيطرة على بؤرة العدوى",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1169,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Postoperative Complications: Fever, Infection and Anastomotic Leak",
+       "title_ar": "مضاعفات ما بعد الجراحة: الحمى والعدوى وتسرب التوصيلة",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1169,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Enhanced Recovery After Surgery",
+       "title_ar": "برامج التعافي المعجل بعد الجراحة",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1178,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "Lessons/L20_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgsurg13",
+     "lessons": [
+      {
+       "n": 15,
+       "title_en": "Acute Kidney Injury in the Surgical Patient",
+       "title_ar": "إصابة الكلى الحادة في المريض الجراحي",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1170,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Perioperative Glycaemic Control and the Diabetic Surgical Patient",
+       "title_ar": "ضبط السكر حول الجراحة والمريض السكري الجراحي",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Venous Thromboembolism: Risk Assessment and Prophylaxis",
+       "title_ar": "الجلطات الوريدية: تقييم المخاطر والوقاية",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1275,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Surgical Site Infection: Prevention and Wound Care",
+       "title_ar": "عدوى موضع الجراحة: الوقاية والعناية بالجرح",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1237,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "The Frail Elderly Surgical Patient",
+       "title_ar": "المريض الجراحي المسن الهش",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1221,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 20,
+       "title_en": "Perioperative Hypothermia, Nausea and Postoperative Ileus",
+       "title_ar": "انخفاض حرارة الجسم حول الجراحة والغثيان والعلوص بعد الجراحة",
+       "en": "Lessons/L20_EN.pdf",
+       "ar": "",
+       "words_en": 1179,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgsurg11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "الكتاب · الجزء الأول",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 12556,
+       "words_ar": 0,
+       "pages": 33,
+       "bytes": 464399,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 33,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgsurg12",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "الكتاب · الجزء الثاني",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10877,
+       "words_ar": 0,
+       "pages": 32,
+       "bytes": 454037,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 32,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgsurg13",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "الكتاب · الجزء الثالث",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 13748,
+       "words_ar": 0,
+       "pages": 33,
+       "bytes": 473117,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 33,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgsurg21",
+     "lessons": [
+      {
+       "n": 3,
+       "title_en": "Gallstones and Acute Cholecystitis",
+       "title_ar": "حصوات المرارة والتهاب المرارة الحاد",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1209,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Ascending Cholangitis and Other Gallstone Complications",
+       "title_ar": "التهاب القنوات الصفراوية الصاعد ومضاعفات الحصوات الأخرى",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1170,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Laparoscopic Cholecystectomy and Bile Duct Injury",
+       "title_ar": "استئصال المرارة بالمنظار وإصابة القناة الصفراوية",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1194,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49638,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "The Jaundiced Patient: Investigation and Causes",
+       "title_ar": "المريض المصاب باليرقان: الفحوصات والأسباب",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1195,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49429,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Acute Pancreatitis",
+       "title_ar": "التهاب البنكرياس الحاد",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1184,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49357,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Chronic Pancreatitis and Pancreatic Cysts",
+       "title_ar": "التهاب البنكرياس المزمن وأكياس البنكرياس",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49603,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgsurg22",
+     "lessons": [
+      {
+       "n": 9,
+       "title_en": "Pancreatic Adenocarcinoma: Epidemiology, Presentation and Diagnosis",
+       "title_ar": "السرطانة الغدية للبنكرياس: الوبائيات والأعراض والتشخيص",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1136,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Staging and Resectability Assessment",
+       "title_ar": "تحديد المرحلة وتقييم قابلية الاستئصال",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1186,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Pancreaticoduodenectomy: Technique and Complications",
+       "title_ar": "استئصال رأس البنكرياس والاثني عشر: التقنية والمضاعفات",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1174,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Neoadjuvant, Adjuvant and Palliative Therapy",
+       "title_ar": "العلاج المساعد القبلي والبعدي والتلطيفي",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1174,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Pancreatic Cystic Neoplasms",
+       "title_ar": "الأورام الكيسية للبنكرياس",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1231,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Periampullary Tumours and Pancreatic Neuroendocrine Tumours",
+       "title_ar": "أورام ما حول أمبولة فاتر والأورام العصبية الصماوية للبنكرياس",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "Lessons/L20_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgsurg23",
+     "lessons": [
+      {
+       "n": 15,
+       "title_en": "Gallbladder Cancer",
+       "title_ar": "سرطان المرارة",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1207,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Cholangiocarcinoma and Preoperative Biliary Drainage",
+       "title_ar": "سرطان القنوات الصفراوية وتصريف الصفراء قبل الجراحة",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1218,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Hepatocellular Carcinoma",
+       "title_ar": "سرطان خلايا الكبد",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1220,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Colorectal Liver Metastases and Principles of Hepatic Resection",
+       "title_ar": "ثانويات سرطان القولون في الكبد ومبادئ استئصال الكبد",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1273,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Benign Liver Lesions, Abscess and Hydatid Disease",
+       "title_ar": "أورام الكبد الحميدة والخراج والداء الكيسي المائي",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1271,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 20,
+       "title_en": "Benign Biliary Strictures, Reconstruction and Choledochal Cysts",
+       "title_ar": "تضيقات القنوات الصفراوية الحميدة وإعادة التوصيل وأكياس القناة الصفراوية الجامعة",
+       "en": "Lessons/L20_EN.pdf",
+       "ar": "",
+       "words_en": 1219,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgsurg21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "الكتاب · الجزء الأول",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 11837,
+       "words_ar": 0,
+       "pages": 33,
+       "bytes": 461166,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 33,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgsurg22",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "الكتاب · الجزء الثاني",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10993,
+       "words_ar": 0,
+       "pages": 30,
+       "bytes": 395528,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 30,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgsurg23",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "الكتاب · الجزء الثالث",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 13190,
+       "words_ar": 0,
+       "pages": 30,
+       "bytes": 403521,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 30,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgsurg31",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Colorectal Cancer: Epidemiology, Screening and Genetics",
+       "title_ar": "سرطان القولون والمستقيم: الوبائيات والفحص المبكر والوراثة",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Colorectal Cancer: Presentation, Investigation and Staging",
+       "title_ar": "سرطان القولون والمستقيم: الأعراض والفحوصات وتحديد المرحلة",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1163,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49476,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Colon Cancer: Surgical Management and Adjuvant Therapy",
+       "title_ar": "سرطان القولون: العلاج الجراحي والعلاج المساعد",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1160,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49307,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Rectal Cancer: Neoadjuvant Treatment and Surgical Strategy",
+       "title_ar": "سرطان المستقيم: العلاج المساعد القبلي والاستراتيجية الجراحية",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49363,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Metastatic Colorectal Cancer and Post-Treatment Surveillance",
+       "title_ar": "سرطان القولون والمستقيم المنتشر والمتابعة بعد العلاج",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1239,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49325,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Anal Cancer: Biology, Chemoradiation and Salvage Surgery",
+       "title_ar": "سرطان الشرج: البيولوجيا والعلاج الكيميائي الإشعاعي وجراحة الإنقاذ",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49736,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgsurg32",
+     "lessons": [
+      {
+       "n": 8,
+       "title_en": "Diverticular Disease: Acute Diverticulitis and Its Complications",
+       "title_ar": "مرض الرتوج: الرتج الملتهب الحاد ومضاعفاته",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Inflammatory Bowel Disease: Surgical Indications and Techniques",
+       "title_ar": "أمراض الأمعاء الالتهابية: دواعي الجراحة وتقنياتها",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1176,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Intestinal Obstruction and Adhesions",
+       "title_ar": "انسداد الأمعاء والالتصاقات",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1168,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Large Bowel Emergencies: Perforation, Volvulus and Bleeding",
+       "title_ar": "طوارئ الأمعاء الغليظة: الانثقاب والانفتال والنزيف",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Anorectal Conditions: Haemorrhoids, Fissure and Fistula",
+       "title_ar": "أمراض الشرج والمستقيم: البواسير والشق الشرجي والناسور",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Stoma Formation, Complications and Perioperative Care",
+       "title_ar": "إنشاء الفغرة ومضاعفاتها والعناية حول الجراحة",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgsurg33",
+     "lessons": [
+      {
+       "n": 14,
+       "title_en": "Principles of Surgical Oncology: Staging, Margins and Lymphadenectomy",
+       "title_ar": "مبادئ جراحة الأورام: تحديد المرحلة وحواف الاستئصال واستئصال العقد اللمفاوية",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Colorectal Polyps and Hereditary Cancer Syndromes",
+       "title_ar": "سلائل القولون والمستقيم ومتلازمات السرطان الوراثية",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1173,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Neuroendocrine Tumours and GIST",
+       "title_ar": "الأورام العصبية الصماوية وأورام اللحمة المعدية المعوية",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1176,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Small Bowel Tumours and Peritoneal Malignancy",
+       "title_ar": "أورام الأمعاء الدقيقة وأورام البريتوان الخبيثة",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Palliative and End-of-Life Surgical Care",
+       "title_ar": "الرعاية الجراحية التلطيفية ورعاية نهاية الحياة",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1181,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Enhanced Recovery After Colorectal Surgery",
+       "title_ar": "التعافي المعجل بعد جراحة القولون والمستقيم",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgsurg31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "الكتاب · الجزء الأول",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 12125,
+       "words_ar": 0,
+       "pages": 30,
+       "bytes": 396804,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 30,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgsurg32",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "الكتاب · الجزء الثاني",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 11138,
+       "words_ar": 0,
+       "pages": 29,
+       "bytes": 392890,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 29,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgsurg33",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "الكتاب · الجزء الثالث",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10646,
+       "words_ar": 0,
+       "pages": 29,
+       "bytes": 390738,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 29,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgsurg41",
+     "lessons": [
+      {
+       "n": 3,
+       "title_en": "Oesophagus: Reflux, Hiatus Hernia and Motility",
+       "title_ar": "المريء: الارتجاع وفتق الحجاب الحاجز واضطرابات الحركة",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1222,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Oesophageal Cancer: Staging and Resection",
+       "title_ar": "سرطان المريء: تحديد المرحلة والاستئصال",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Gastric Cancer: Presentation, Staging and Gastrectomy",
+       "title_ar": "سرطان المعدة: الأعراض وتحديد المرحلة واستئصال المعدة",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1155,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49576,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Peptic Ulcer Disease and Its Complications",
+       "title_ar": "القرحة الهضمية ومضاعفاتها",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49454,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Bariatric Surgery: Indications, Procedures and Complications",
+       "title_ar": "جراحات السمنة: الدواعي والإجراءات والمضاعفات",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49454,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Upper GI Emergencies and Post-Gastrectomy Syndromes",
+       "title_ar": "طوارئ الجهاز الهضمي العلوي ومتلازمات ما بعد استئصال المعدة",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1158,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49407,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgsurg42",
+     "lessons": [
+      {
+       "n": 9,
+       "title_en": "Benign Oesophageal Strictures and Caustic Injury",
+       "title_ar": "تضيقات المريء الحميدة والإصابة بالمواد الكاوية",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Achalasia and Motility Disorders: Definitive Treatment",
+       "title_ar": "تعذر الارتخاء المريئي واضطرابات الحركة: العلاج الجذري",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Gastric Outlet Obstruction, Volvulus and Gastroparesis",
+       "title_ar": "انسداد مخرج المعدة وانفتال المعدة وخزل المعدة",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1136,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Upper GI Bleeding: Risk, Endoscopic Control and Salvage",
+       "title_ar": "نزيف الجهاز الهضمي العلوي: تقييم المخاطر والسيطرة بالمنظار وجراحة الإنقاذ",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1158,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Bariatric Surgery: Outcomes, Metabolic Effects and Nutrition",
+       "title_ar": "جراحات السمنة: النتائج والتأثيرات الأيضية والتغذية",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1155,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Dumping, Post-Gastrectomy Syndromes and Revisional Surgery",
+       "title_ar": "متلازمة الإغراق ومتلازمات ما بعد استئصال المعدة والجراحة التصحيحية",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1151,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "Lessons/L20_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgsurg43",
+     "lessons": [
+      {
+       "n": 15,
+       "title_en": "Oesophagectomy: Conduit, Leak and Late Problems",
+       "title_ar": "استئصال المريء: القناة البديلة والتسرب والمشكلات المتأخرة",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1170,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Gastrectomy: Extent, Reconstruction and Complications",
+       "title_ar": "استئصال المعدة: مدى الاستئصال وإعادة التوصيل والمضاعفات",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1169,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Perioperative Care, Prehabilitation and VTE",
+       "title_ar": "العناية حول الجراحة والتأهيل المسبق والجلطات الوريدية",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1169,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Nutrition Support and Refeeding Risk",
+       "title_ar": "دعم التغذية وخطورة إعادة التغذية",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1176,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Palliation of Advanced Oesophageal and Gastric Cancer",
+       "title_ar": "التلطيف في سرطان المريء والمعدة المتقدم",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 20,
+       "title_en": "Bariatric Complications and Long-Term Follow-Up",
+       "title_ar": "مضاعفات جراحات السمنة والمتابعة طويلة الأمد",
+       "en": "Lessons/L20_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgsurg41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "الكتاب · الجزء الأول",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10174,
+       "words_ar": 0,
+       "pages": 29,
+       "bytes": 386523,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 29,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgsurg42",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "الكتاب · الجزء الثاني",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 13417,
+       "words_ar": 0,
+       "pages": 30,
+       "bytes": 405808,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 30,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgsurg43",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "الكتاب · الجزء الثالث",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 12919,
+       "words_ar": 0,
+       "pages": 30,
+       "bytes": 402468,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 30,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgsurg51",
+     "lessons": [
+      {
+       "n": 3,
+       "title_en": "Triple Assessment of a Breast Symptom",
+       "title_ar": "التقييم الثلاثي لأعراض الثدي",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1190,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Benign Breast Disease, Mastalgia and Breast Infection",
+       "title_ar": "أمراض الثدي الحميدة وألم الثدي وعدوى الثدي",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Nipple Discharge, Paget's Disease and Skin Changes",
+       "title_ar": "إفرازات الحلمة وداء باجيت وتغيرات الجلد",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1215,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49216,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Breast Cancer Pathology and Biology",
+       "title_ar": "باثولوجيا وبيولوجيا سرطان الثدي",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1206,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49191,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Staging, Axillary Assessment and Staging Investigations",
+       "title_ar": "تحديد المرحلة وتقييم الإبط وفحوصات تحديد المرحلة",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49396,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "High-Risk Lesions and Genetic Predisposition",
+       "title_ar": "الآفات عالية الخطورة والاستعداد الوراثي",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1155,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49415,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgsurg52",
+     "lessons": [
+      {
+       "n": 9,
+       "title_en": "Assessment of the Thyroid Nodule and Bethesda Cytology",
+       "title_ar": "تقييم عقيدة الدرقية وتصنيف بيثيسدا للخلايا",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1180,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Hyperthyroidism: Graves Disease, Toxic Nodule and Thyroidectomy",
+       "title_ar": "فرط نشاط الدرقية: داء جريفز والعقدة السامة واستئصال الدرقية",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Differentiated Thyroid Cancer: Papillary and Follicular",
+       "title_ar": "سرطان الدرقية المتمايز: الحليمي والجريبي",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Medullary and Anaplastic Thyroid Cancer",
+       "title_ar": "سرطان الدرقية النخاعي وغير المتمايز",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1209,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Primary Hyperparathyroidism and Parathyroidectomy",
+       "title_ar": "فرط جارات الدرقية الأولي واستئصال جارات الدرقية",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1174,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Adrenal Incidentaloma and Functioning Adrenal Tumours",
+       "title_ar": "الورم الكظري المكتشف مصادفة والأورام الكظرية الوظيفية",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1207,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "Lessons/L20_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgsurg53",
+     "lessons": [
+      {
+       "n": 15,
+       "title_en": "Thyroid Storm and Myxoedema Coma",
+       "title_ar": "العاصفة الدرقية وغيبوبة الوذمة المخاطية",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1235,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Complications of Thyroidectomy",
+       "title_ar": "مضاعفات استئصال الدرقية",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1270,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Multinodular and Retrosternal Goitre",
+       "title_ar": "التضخم الدرقي متعدد العقيدات وخلف القص",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1262,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Gastroenteropancreatic Neuroendocrine Tumours",
+       "title_ar": "الأورام العصبية الصماوية المعدية المعوية البنكرياسية",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1210,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Multiple Endocrine Neoplasia",
+       "title_ar": "الأورام الصماوية المتعددة",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1259,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 20,
+       "title_en": "Adrenal Crisis and Perioperative Steroid Cover",
+       "title_ar": "الأزمة الكظرية والتغطية بالكورتيزون حول الجراحة",
+       "en": "Lessons/L20_EN.pdf",
+       "ar": "",
+       "words_en": 1262,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgsurg51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "الكتاب · الجزء الأول",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 12719,
+       "words_ar": 0,
+       "pages": 30,
+       "bytes": 396904,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 30,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgsurg52",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "الكتاب · الجزء الثاني",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 12546,
+       "words_ar": 0,
+       "pages": 30,
+       "bytes": 397165,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 30,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgsurg53",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "الكتاب · الجزء الثالث",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 14469,
+       "words_ar": 0,
+       "pages": 31,
+       "bytes": 406257,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 31,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgsurg61",
+     "lessons": [
+      {
+       "n": 3,
+       "title_en": "Peripheral Arterial Disease",
+       "title_ar": "مرض الشرايين الطرفية",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1262,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Acute Limb Ischaemia",
+       "title_ar": "نقص التروية الحاد للطرف",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1241,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Abdominal Aortic Aneurysm",
+       "title_ar": "تمدد الشريان الأورطي البطني",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1297,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49571,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Carotid Disease",
+       "title_ar": "مرض الشريان السباتي",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1229,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49585,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Chronic Venous Insufficiency",
+       "title_ar": "القصور الوريدي المزمن",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1224,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49691,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "The Diabetic Foot",
+       "title_ar": "القدم السكرية",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1207,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49429,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgsurg62",
+     "lessons": [
+      {
+       "n": 9,
+       "title_en": "Acute Mesenteric Ischaemia",
+       "title_ar": "نقص التروية المساريقي الحاد",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1331,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Chronic Mesenteric Ischaemia",
+       "title_ar": "نقص التروية المساريقي المزمن",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1317,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Vascular Trauma",
+       "title_ar": "إصابات الأوعية الدموية",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1291,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Vascular Access for Dialysis",
+       "title_ar": "الوصول الوعائي للغسيل الكلوي",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1320,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Upper Limb Ischaemia and Vasculitic Disease",
+       "title_ar": "نقص تروية الطرف العلوي وأمراض التهاب الأوعية",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1253,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Amputation and Rehabilitation",
+       "title_ar": "البتر والتأهيل",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1239,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "Lessons/L20_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgsurg63",
+     "lessons": [
+      {
+       "n": 15,
+       "title_en": "Renal Transplantation",
+       "title_ar": "زراعة الكلى",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1261,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Immunosuppression and Rejection",
+       "title_ar": "كبت المناعة والرفض",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1238,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Liver Transplantation",
+       "title_ar": "زراعة الكبد",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1222,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Inguinal Hernia",
+       "title_ar": "الفتق الإربي",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1253,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Ventral and Incisional Hernia",
+       "title_ar": "الفتق البطني والفتق الجراحي",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1213,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 20,
+       "title_en": "Emergency Hernia: Strangulation and Obstruction",
+       "title_ar": "الفتق الطارئ: الاختناق والانسداد",
+       "en": "Lessons/L20_EN.pdf",
+       "ar": "",
+       "words_en": 1156,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgsurg61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "الكتاب · الجزء الأول",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 14153,
+       "words_ar": 0,
+       "pages": 31,
+       "bytes": 401697,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 31,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgsurg62",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "الكتاب · الجزء الثاني",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 13641,
+       "words_ar": 0,
+       "pages": 31,
+       "bytes": 399527,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 31,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgsurg63",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "الكتاب · الجزء الثالث",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 12769,
+       "words_ar": 0,
+       "pages": 31,
+       "bytes": 394798,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 31,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

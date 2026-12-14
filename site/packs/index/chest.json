@@ -1,0 +1,493 @@
+{
+ "chapters": {
+  "1": {
+   "app_chapter_en": "Airflow Obstruction and COPD",
+   "parts": {
+    "1": {
+     "part_en": "Airflow obstruction",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Airflow obstruction: the asthmatic airway from mechanism to treatment",
+       "title_ar": "",
+       "en": "/dl/chest-ch1-p1-L1.pdf",
+       "words_en": 11464,
+       "pages": 29,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "files": [],
+     "questions": [],
+     "source_zip": null,
+     "bank": null,
+     "pages": 5,
+     "pages_note": "no pack in the tree"
+    },
+    "2": {
+     "part_en": "COPD",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Chronic obstructive pulmonary disease: pathology and physiology",
+       "title_ar": "",
+       "en": "/dl/chest-ch1-p2-L1.pdf",
+       "words_en": 9576,
+       "pages": 25,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Diagnosing, assessing and treating chronic obstructive pulmonary disease",
+       "title_ar": "",
+       "en": "/dl/chest-ch1-p2-L2.pdf",
+       "words_en": 8107,
+       "pages": 22,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "files": [],
+     "questions": [],
+     "source_zip": null,
+     "bank": null,
+     "pages": 9,
+     "pages_note": "no pack in the tree"
+    },
+    "3": {
+     "part_en": "Bronchiectasis and other obstructions",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Bronchiectasis and cystic fibrosis",
+       "title_ar": "",
+       "en": "/dl/chest-ch1-p3-L1.pdf",
+       "words_en": 7726,
+       "pages": 21,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Allergic bronchopulmonary aspergillosis and the other obstructions",
+       "title_ar": "",
+       "en": "/dl/chest-ch1-p3-L2.pdf",
+       "words_en": 7544,
+       "pages": 21,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "files": [],
+     "questions": [],
+     "source_zip": null,
+     "bank": null,
+     "pages": 6,
+     "pages_note": "no pack in the tree"
+    }
+   }
+  },
+  "2": {
+   "app_chapter_en": "Infection and Tuberculosis",
+   "parts": {
+    "1": {
+     "part_en": "Infection",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Infection: from the community to the hospital",
+       "title_ar": "",
+       "en": "/dl/chest-ch2-p1-L1.pdf",
+       "words_en": 16639,
+       "pages": 41,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "files": [],
+     "questions": [],
+     "source_zip": null,
+     "bank": null,
+     "pages": 9,
+     "pages_note": "no pack in the tree"
+    },
+    "2": {
+     "part_en": "Tuberculosis",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Tuberculosis: transmission, latency and reactivation",
+       "title_ar": "",
+       "en": "/dl/chest-ch2-p2-L1.pdf",
+       "words_en": 15245,
+       "pages": 37,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Diagnosing tuberculosis: microbiology, imaging and extrapulmonary disease",
+       "title_ar": "",
+       "en": "/dl/chest-ch2-p2-L2.pdf",
+       "words_en": 15201,
+       "pages": 37,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Treating drug-susceptible tuberculosis",
+       "title_ar": "",
+       "en": "/dl/chest-ch2-p2-L3.pdf",
+       "words_en": 14657,
+       "pages": 36,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Drug resistance, HIV and public health",
+       "title_ar": "",
+       "en": "/dl/chest-ch2-p2-L4.pdf",
+       "words_en": 14122,
+       "pages": 35,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "files": [],
+     "questions": [],
+     "source_zip": null,
+     "bank": null,
+     "pages": 9,
+     "pages_note": "no pack in the tree"
+    },
+    "3": {
+     "part_en": "Tuberculosis service and public health",
+     "files": [],
+     "questions": [],
+     "source_zip": null,
+     "bank": null,
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Screening for Tuberculosis: Who, With What, and Why",
+       "en": "/dl/chest-ch2-p3-L1.pdf",
+       "words_en": 15935,
+       "pages": 36,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Contact Tracing and the Public Health Response",
+       "en": "/dl/chest-ch2-p3-L2.pdf",
+       "words_en": 15145,
+       "pages": 38,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Latent Tuberculosis: Diagnosis, Regimens and Completion",
+       "title_ar": "",
+       "en": "/dl/chest-ch2-p3-L3.pdf",
+       "words_en": 16703,
+       "pages": 43,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "The Tuberculosis Service and the Public Health Frame",
+       "title_ar": "",
+       "en": "/dl/chest-ch2-p3-L4.pdf",
+       "words_en": 14399,
+       "pages": 38,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 44,
+     "pages_note": "no pack in the tree"
+    }
+   }
+  },
+  "3": {
+   "app_chapter_en": "Interstitial Lung Disease",
+   "parts": {
+    "1": {
+     "part_en": "Interstitial lung disease",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Recognising Interstitial Lung Disease",
+       "title_ar": "",
+       "words_en": 13066,
+       "words_ar": 0,
+       "en": "/dl/chest-ch3-p1-L1.pdf",
+       "pages": 37,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Idiopathic Pulmonary Fibrosis: Presentation, Treatment and Exacerbation",
+       "title_ar": "",
+       "words_en": 12619,
+       "words_ar": 0,
+       "en": "/dl/chest-ch3-p1-L2.pdf",
+       "pages": 37,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Other Fibrotic and Inflammatory Patterns: Hypersensitivity, Connective Tissue, Drugs and Radiation",
+       "title_ar": "",
+       "words_en": 14362,
+       "words_ar": 0,
+       "en": "/dl/chest-ch3-p1-L3.pdf",
+       "pages": 39,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Oxygen, Rehabilitation, Transplant and Infection Prevention",
+       "title_ar": "",
+       "words_en": 12527,
+       "words_ar": 0,
+       "en": "/dl/chest-ch3-p1-L4.pdf",
+       "pages": 33,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Non-Fibrotic Interstitial Disease: Sarcoidosis and Connective Tissue Disease",
+       "en": "/dl/chest-ch3-p1-L5.pdf",
+       "words_en": 11536,
+       "pages": 33,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "files": [],
+     "questions": [],
+     "source_zip": null,
+     "bank": null,
+     "pages": 118,
+     "pages_note": "no pack in the tree"
+    },
+    "3": {
+     "part_en": "Occupational and Drug-Induced Lung Disease",
+     "source_zip": null,
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Occupational Lung Disease: Asthma, Dusts and Asbestos",
+       "title_ar": "",
+       "en": "/dl/chest-ch3-p3-L1.pdf",
+       "ar": "",
+       "words_en": 11186,
+       "words_ar": 0,
+       "pages": 31,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Hypersensitivity Pneumonitis and Drug-Induced Lung Disease",
+       "title_ar": "",
+       "en": "/dl/chest-ch3-p3-L2.pdf",
+       "ar": "",
+       "words_en": 10227,
+       "words_ar": 0,
+       "pages": 30,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "title_provenance": "title-tranche-1",
+     "pages": 4,
+     "pages_note": "no pack in the tree"
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Pulmonary Embolism",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Pulmonary Embolism: Risk, Presentation, Diagnosis and Risk Stratification",
+       "en": "/dl/chest-ch4-p1-L1.pdf",
+       "words_en": 10688,
+       "pages": 30,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Treating Pulmonary Embolism: Anticoagulation, Reperfusion and Special Situations",
+       "en": "/dl/chest-ch4-p1-L2.pdf",
+       "words_en": 9809,
+       "pages": 31,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "files": [],
+     "questions": [],
+     "source_zip": null,
+     "bank": null,
+     "pages": 8,
+     "pages_note": "no pack in the tree"
+    },
+    "3": {
+     "part_en": "Pulmonary Hypertension",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Pulmonary Hypertension: Classification, Diagnosis and Treating Pulmonary Arterial Hypertension",
+       "en": "/dl/chest-ch4-p3-L1.pdf",
+       "words_en": 9755,
+       "pages": 29,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "files": [],
+     "questions": [],
+     "source_zip": null,
+     "bank": null,
+     "pages": 4,
+     "pages_note": "no pack in the tree"
+    }
+   }
+  },
+  "5": {
+   "app_chapter_en": "Respiratory Failure and Sleep Disordered Breathing",
+   "parts": {
+    "2": {
+     "part_en": "Mechanical ventilation",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Physiology of positive pressure ventilation",
+       "en": "/dl/chest-ch5-p2-01.pdf",
+       "words_en": 19862,
+       "pages": 41,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Ventilator modes, initial settings and dyssynchrony",
+       "en": "/dl/chest-ch5-p2-02.pdf",
+       "words_en": 22298,
+       "pages": 44,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Lung-protective ventilation and ARDS management",
+       "en": "/dl/chest-ch5-p2-03.pdf",
+       "words_en": 26475,
+       "pages": 49,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Sedation, neuromuscular blockade, prone positioning and ECMO",
+       "en": "/dl/chest-ch5-p2-04.pdf",
+       "words_en": 24836,
+       "pages": 46,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Weaning, extubation and prolonged ventilation",
+       "en": "/dl/chest-ch5-p2-05.pdf",
+       "words_en": 27264,
+       "pages": 52,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Complications of mechanical ventilation",
+       "en": "/dl/chest-ch5-p2-06.pdf",
+       "words_en": 24423,
+       "pages": 48,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "files": [],
+     "questions": [],
+     "source_zip": null,
+     "bank": null,
+     "pages": 18,
+     "pages_note": "no pack in the tree"
+    },
+    "3": {
+     "part_en": "Sleep-Disordered Breathing",
+     "files": [],
+     "questions": [],
+     "source_zip": null,
+     "bank": null,
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Sleep physiology and the language of sleep studies",
+       "title_ar": "",
+       "en": "/dl/chest-ch5-p3-01.pdf",
+       "ar": "",
+       "words_en": 20183,
+       "words_ar": 0,
+       "pages": 43,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Obstructive sleep apnoea: mechanism, phenotypes and consequences",
+       "title_ar": "",
+       "en": "/dl/chest-ch5-p3-02.pdf",
+       "ar": "",
+       "words_en": 24304,
+       "words_ar": 0,
+       "pages": 43,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_ar": "",
+       "ar": "",
+       "words_ar": 0,
+       "title_en": "Diagnosis, severity assessment and differential diagnosis",
+       "en": "/dl/chest-ch5-p3-03.pdf",
+       "pages": 40,
+       "words_en": 22066,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_ar": "",
+       "ar": "",
+       "words_ar": 0,
+       "title_en": "Treating obstructive sleep apnoea",
+       "en": "/dl/chest-ch5-p3-04.pdf",
+       "pages": 47,
+       "words_en": 26244,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_ar": "",
+       "ar": "",
+       "words_ar": 0,
+       "title_en": "Obesity hypoventilation syndrome",
+       "en": "/dl/chest-ch5-p3-05.pdf",
+       "pages": 37,
+       "words_en": 17787,
+       "bytes": 4579650,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_ar": "",
+       "ar": "",
+       "words_ar": 0,
+       "title_en": "Central sleep apnoea, overlap syndromes and special situations",
+       "en": "/dl/chest-ch5-p3-06.pdf",
+       "pages": 31,
+       "words_en": 13457,
+       "bytes": 3823207,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "title_provenance": "title-tranche-1",
+     "pages": 329,
+     "pages_note": "no pack in the tree"
+    }
+   }
+  }
+ }
+}

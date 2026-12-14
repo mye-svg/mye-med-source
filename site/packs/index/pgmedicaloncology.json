@@ -1,0 +1,1240 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "1": {
+     "part_en": "Principles of Systemic Therapy",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgmedicaloncology11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Medical Oncology (Postgraduate) — Principles of Systemic",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 2517,
+       "words_ar": 0,
+       "pages": 6,
+       "bytes": 465929,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json",
+       "question_bank_EN.pdf",
+       "question_bank_AR.pdf"
+      ],
+      "bilingual": true
+     },
+     "title_provenance": "title-tranche-3",
+     "pages": 6,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2: Targeted Agents, Immunotherapy and Supportive Care",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgmedicaloncology12",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Targeted Agents and Antibody-Based Therapy",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 2487,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 41441,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Immunotherapy, Endocrine Treatment and Supportive Care",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 2461,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 41409,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Cytotoxic Drug Safety",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgmedicaloncology13",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Safe Use of Cytotoxic Drugs",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 1282,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 34941,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Metabolism, Interactions and Organ Toxicity",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 1224,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 34864,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "title_provenance": "title-tranche-3",
+     "pages": 6,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "1": {
+     "part_en": "Breast and Gynaecological Cancer",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgmedicaloncology21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Medical Oncology — Breast and Gynaecologic Cancer (Part",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4362,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 807034,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json",
+       "question_bank_EN.pdf",
+       "question_bank_AR.pdf"
+      ],
+      "bilingual": true
+     },
+     "title_provenance": "title-single-lesson-52",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2: Breast Cancer Treatment and Gynaecological Systemic Therapy",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgmedicaloncology22",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Early Breast Cancer: Work-Up and Prognosis",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 1013,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 33498,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Endocrine Therapy and HER2 Positive Disease",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 1026,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 33605,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Triple Negative and Metastatic Breast Cancer",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 993,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 33342,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Gynaecological Cancers: Ovarian and Endometrial Systemic Treatment",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 1320,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 35259,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Breast and Gynaecological Cancer",
+     "files": [
+      "2_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgmedicaloncology23",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Chapter 2: Breast and gynaecological cancer (part 3)",
+       "title_ar": "الفصل الثاني: سرطان الثدي والأورام النسائية (الجزء 3)",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 2037,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 392984,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "1": {
+     "part_en": "Thoracic and Gastrointestinal Oncology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgmedicaloncology31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Medical Oncology — Chapter 3: Thoracic and gastrointestinal",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3349,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 635853,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Thoracic and Gastrointestinal Oncology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgmedicaloncology32",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Chapter 3: Thoracic and gastrointestinal oncology (part 1–2)",
+       "title_ar": "الفصل الثالث: أورام الصدر والجهاز الهضمي (الجزء 1–2)",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3349,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 635853,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Thoracic and Gastrointestinal Oncology",
+     "files": [
+      "2_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgmedicaloncology33",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Chapter 3: Thoracic and gastrointestinal oncology (part 3)",
+       "title_ar": "الفصل الثالث: أورام الصدر والجهاز الهضمي (الجزء 3)",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1569,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 318225,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Haematological Malignancies",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgmedicaloncology41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Medical Oncology — Chapter 4: Haematological malignancies",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3184,
+       "words_ar": 0,
+       "pages": 8,
+       "bytes": 619644,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 8,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Haematological Malignancies",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgmedicaloncology42",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Chapter 4: Haematological malignancies (part 1–2)",
+       "title_ar": "الفصل الرابع: الخباثات الدموية (الجزء 1–2)",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3184,
+       "words_ar": 0,
+       "pages": 8,
+       "bytes": 619644,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 8,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Haematological Malignancies",
+     "files": [
+      "2_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgmedicaloncology43",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Chapter 4: Haematological malignancies (part 3)",
+       "title_ar": "الفصل الرابع: الخباثات الدموية (الجزء 3)",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1581,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 323799,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Febrile Neutropenia and Sepsis",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgmedicaloncology51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Neutropenia and febrile neutropenia: definitions and risk",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1653,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 302620,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Empiric treatment of the febrile neutropenic patient",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1576,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 296486,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Low-risk febrile neutropenia and outpatient management",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1533,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 283864,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Specific syndromes: line infection, typhlitis and invasive fungal infection",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1558,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 305084,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Sepsis and septic shock in the cancer patient",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1539,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 287446,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Prevention: growth factors, prophylaxis and stewardship",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1535,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 291968,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Metabolic Oncology Emergencies",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgmedicaloncology52",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Tumour lysis syndrome: definitions, mechanisms and risk",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1562,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Prevention and treatment of tumour lysis syndrome",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1517,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Hypercalcaemia of malignancy: mechanisms and diagnosis",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1523,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Treatment of hypercalcaemia of malignancy",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1530,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Hyponatraemia and SIADH in the cancer patient",
+       "title_ar": "",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1578,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Other metabolic emergencies and metabolic monitoring",
+       "title_ar": "",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1554,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Oncologic Compression Emergencies",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgmedicaloncology53",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Malignant spinal cord compression: recognition",
+       "title_ar": "",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1524,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Management of malignant spinal cord compression",
+       "title_ar": "",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1445,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Superior vena cava obstruction",
+       "title_ar": "",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1455,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Brain metastases: presentation and diagnosis",
+       "title_ar": "",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1480,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Treatment of brain metastases",
+       "title_ar": "",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1415,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Raised intracranial pressure, herniation and leptomeningeal disease",
+       "title_ar": "",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1506,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Cancer Pain Management",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgmedicaloncology61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Cancer pain: assessment and mechanisms",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1465,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 268266,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Starting opioids: the ladder and the first prescription",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1487,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 268455,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Titration, conversion and rotation",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1469,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 269355,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Opioid adverse effects and opioid-induced problems",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1429,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 271188,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Neuropathic pain and the adjuvant analgesics",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1437,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 271582,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Breakthrough pain and special situations",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1496,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 269892,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Cancer Treatment Symptom Control",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgmedicaloncology62",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Chemotherapy-induced nausea and vomiting: mechanisms and risk",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1450,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Antiemetic prophylaxis: the regimens",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1406,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Breakthrough, refractory and anticipatory nausea",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1359,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Oral mucositis and gastrointestinal mucosal injury",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1488,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Cancer-related fatigue: assessment",
+       "title_ar": "",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1443,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Treating fatigue, and cancer cachexia",
+       "title_ar": "",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1512,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "End-of-Life Care and Survivorship",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgmedicaloncology63",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Breaking bad news and talking about prognosis",
+       "title_ar": "",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1561,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Advance care planning and goals of care",
+       "title_ar": "",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1540,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Care in the last days of life",
+       "title_ar": "",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1520,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Palliative care services, hospice and the family caregiver",
+       "title_ar": "",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1532,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Survivorship: the long-term and late effects of treatment",
+       "title_ar": "",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1451,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "The survivorship visit and the practical aftermath",
+       "title_ar": "",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1432,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "7": {
+   "parts": {
+    "1": {
+     "part_en": "Genitourinary Cancer",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgmedicaloncology71",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Genitourinary Cancer",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 806,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 79132,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "8": {
+   "parts": {
+    "1": {
+     "part_en": "Head, Neck and CNS Tumours",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgmedicaloncology81",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Head and Neck, Thyroid and Primary CNS Tumours",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 797,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 80773,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "9": {
+   "parts": {
+    "1": {
+     "part_en": "Sarcoma, Melanoma and Neuroendocrine Tumours",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgmedicaloncology91",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Sarcoma, Melanoma, Neuroendocrine Tumours and",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 795,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 81585,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "10": {
+   "parts": {
+    "1": {
+     "part_en": "Cancer Genetics and Radiotherapy",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgmedicaloncology101",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Cancer Genetics, Tumour Biology and Radiotherapy Basics",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 750,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 78827,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

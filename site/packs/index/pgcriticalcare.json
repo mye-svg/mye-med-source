@@ -1,0 +1,1760 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcriticalcare11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Critical Care Medicine (Postgraduate) — Shock and",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1225,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35283,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcriticalcare12",
+     "lessons": [
+      {
+       "n": 10,
+       "title_en": "Vasopressor Pharmacology: Receptors and Agents",
+       "title_ar": "Vasopressor Pharmacology: Receptors and Agents",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1225,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35283,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Inotropes and Vasoactive Combinations",
+       "title_ar": "Inotropes and Vasoactive Combinations",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1180,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35128,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Fluid Responsiveness: Static and Dynamic Assessment",
+       "title_ar": "Fluid Responsiveness: Static and Dynamic Assessment",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1232,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34776,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Choosing Fluids and De-resuscitation",
+       "title_ar": "Choosing Fluids and De-resuscitation",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1172,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35057,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Hemodynamic Monitoring Tools",
+       "title_ar": "Hemodynamic Monitoring Tools",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34667,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Practical Vasopressor Use and Titration",
+       "title_ar": "Practical Vasopressor Use and Titration",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1166,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34528,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "19_Explanation_EN.pdf",
+      "20_Explanation_EN.pdf",
+      "21_Explanation_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "Lessons/L20_EN.pdf",
+      "Lessons/L21_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcriticalcare13",
+     "lessons": [
+      {
+       "n": 16,
+       "title_en": "Arterial Lines and Pressure Waveform Analysis",
+       "title_ar": "Arterial Lines and Pressure Waveform Analysis",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1169,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34966,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Central Venous Pressure: Uses and Limits",
+       "title_ar": "Central Venous Pressure: Uses and Limits",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1174,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34395,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Cardiac Output Measurement Techniques",
+       "title_ar": "Cardiac Output Measurement Techniques",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1180,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34834,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Markers of Tissue Perfusion",
+       "title_ar": "Markers of Tissue Perfusion",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34513,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 20,
+       "title_en": "Microcirculation and Perfusion-Guided Resuscitation",
+       "title_ar": "Microcirculation and Perfusion-Guided Resuscitation",
+       "en": "Lessons/L20_EN.pdf",
+       "ar": "",
+       "words_en": 1183,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34773,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 21,
+       "title_en": "Shock Phenotypes and Hemodynamic Profiles",
+       "title_ar": "Shock Phenotypes and Hemodynamic Profiles",
+       "en": "Lessons/L21_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34798,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgcriticalcare11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 14394,
+       "words_ar": 0,
+       "pages": 37,
+       "bytes": 338503,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 37,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgcriticalcare12",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 13993,
+       "words_ar": 0,
+       "pages": 37,
+       "bytes": 319692,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 37,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgcriticalcare13",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 15253,
+       "words_ar": 0,
+       "pages": 36,
+       "bytes": 343269,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 36,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcriticalcare21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Critical Care (Postgraduate) — Mechanical Ventilation and",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1206,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34949,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcriticalcare22",
+     "lessons": [
+      {
+       "n": 9,
+       "title_en": "Recognizing ARDS at the Bedside",
+       "title_ar": "Recognizing ARDS at the Bedside",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1248,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34971,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "What Triggers ARDS",
+       "title_ar": "What Triggers ARDS",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1206,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34949,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Lung-Protective Ventilation",
+       "title_ar": "Lung-Protective Ventilation",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1228,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35035,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "When Oxygen Stays Low: Escalation",
+       "title_ar": "When Oxygen Stays Low: Escalation",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1241,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34942,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "The ICU Around the ARDS Patient",
+       "title_ar": "The ICU Around the ARDS Patient",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1221,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34911,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Recovery, Complications, and the Long Tail",
+       "title_ar": "Recovery, Complications, and the Long Tail",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1188,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34930,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "19_Explanation_EN.pdf",
+      "20_Explanation_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "Lessons/L20_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcriticalcare23",
+     "lessons": [
+      {
+       "n": 15,
+       "title_en": "The Idea of Weaning",
+       "title_ar": "The Idea of Weaning",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1179,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34815,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "The Trial on the Machine",
+       "title_ar": "The Trial on the Machine",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1178,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34614,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Coming Off: Extubation and After",
+       "title_ar": "Coming Off: Extubation and After",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1193,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34834,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Complications of the Machine",
+       "title_ar": "Complications of the Machine",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1186,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35038,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "The Long Road: Tracheostomy and Home",
+       "title_ar": "The Long Road: Tracheostomy and Home",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1172,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34846,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 20,
+       "title_en": "When the Ventilator Is Not Enough",
+       "title_ar": "When the Ventilator Is Not Enough",
+       "en": "Lessons/L20_EN.pdf",
+       "ar": "",
+       "words_en": 1201,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35158,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgcriticalcare21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10440,
+       "words_ar": 0,
+       "pages": 27,
+       "bytes": 221199,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 27,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgcriticalcare22",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10876,
+       "words_ar": 0,
+       "pages": 31,
+       "bytes": 281981,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 31,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgcriticalcare23",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10042,
+       "words_ar": 0,
+       "pages": 29,
+       "bytes": 269967,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 29,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "2": {
+     "part_en": "Sepsis and Septic Shock",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcriticalcare32",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Critical Care Medicine (Postgraduate) — Sepsis & Septic Shock",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1215,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35733,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Refractory Septic Shock",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "13_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcriticalcare33",
+     "lessons": [
+      {
+       "n": 8,
+       "title_en": "When Shock Does Not Reverse: Recognizing Refractory Septic Shock",
+       "title_ar": "When Shock Does Not Reverse: Recognizing Refractory Septic Shock",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1260,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35699,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Vasopressors Done Right",
+       "title_ar": "Vasopressors Done Right",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1198,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35663,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Fluids After the Rescue: From Liters to Balance",
+       "title_ar": "Fluids After the Rescue: From Liters to Balance",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1215,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35733,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Steroids in Refractory Septic Shock",
+       "title_ar": "Steroids in Refractory Septic Shock",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1196,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35379,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Adjuncts: Transfusion, Bicarbonate, Beta-Blockers and Machines",
+       "title_ar": "Adjuncts: Transfusion, Bicarbonate, Beta-Blockers and Machines",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1219,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35406,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Watching the Response: Monitoring and the Road Out",
+       "title_ar": "Watching the Response: Monitoring and the Road Out",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1216,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35710,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "19_Explanation_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcriticalcare31",
+     "lessons": [
+      {
+       "n": 14,
+       "title_en": "What Sepsis Is",
+       "title_ar": "What Sepsis Is",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1188,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34818,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Where It Starts",
+       "title_ar": "Where It Starts",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1180,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34876,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Who Is at Risk, and How Often",
+       "title_ar": "Who Is at Risk, and How Often",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1175,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34865,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Early Recognition: The Signs",
+       "title_ar": "Early Recognition: The Signs",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1168,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34798,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Confirming the Diagnosis",
+       "title_ar": "Confirming the Diagnosis",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1184,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34893,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Acting Fast - and the Antibiotic Balance",
+       "title_ar": "Acting Fast - and the Antibiotic Balance",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1204,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35340,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgcriticalcare31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 11539,
+       "words_ar": 0,
+       "pages": 32,
+       "bytes": 283581,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 32,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Acute Kidney Injury in ICU",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcriticalcare41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Definition and Staging of Acute Kidney Injury in the ICU",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1260,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49126,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Causes of ICU Acute Kidney Injury: Sepsis, Nephrotoxins and Rhabdomyolysis",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1271,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49907,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Fluids, Diuretics and Haemodynamic Management in AKI",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1274,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49470,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Indications and Timing of Renal Replacement Therapy",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1181,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48508,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "CRRT Modalities, Prescription and Anticoagulation",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1166,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48302,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Drug Dosing, Nutrition and Recovery in Kidney Injury",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1170,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48485,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "ICU Electrolytes and Acid–Base",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcriticalcare42",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "A Stepwise Approach to Arterial Blood Gases",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1238,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Metabolic Acidosis: Anion Gap, Lactate and Ketoacids",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1204,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Sodium Disorders: Hyponatraemia and Hypernatraemia",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1200,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Potassium Disorders: Hyperkalaemia and Hypokalaemia",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1192,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Calcium, Magnesium and Phosphate",
+       "title_ar": "",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1163,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Metabolic Alkalosis, Respiratory Disorders and Mixed Disturbances",
+       "title_ar": "",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1186,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Endocrine and Abdominal Emergencies",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcriticalcare43",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Diabetic Ketoacidosis",
+       "title_ar": "",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1209,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Hyperosmolar Hyperglycaemic State and Glycaemic Control in the ICU",
+       "title_ar": "",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1237,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Adrenal Crisis and Critical Illness-Related Corticosteroid Insufficiency",
+       "title_ar": "",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1178,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Thyroid Storm and Myxoedema Coma",
+       "title_ar": "",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Acute Liver Failure in the ICU",
+       "title_ar": "",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1204,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Severe Acute Pancreatitis in Intensive Care",
+       "title_ar": "",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1245,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "ICU Analgesia and Sedation",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcriticalcare51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Pain Assessment and Analgesia in the Critically Ill",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1170,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49244,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Sedative Drugs: Propofol, Dexmedetomidine and Benzodiazepines",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1156,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49102,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Sedation Targets, Interruption and the ABCDEF Bundle",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1210,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48727,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Delirium in the Intensive Care Unit",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1190,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48649,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Neuromuscular Blockade and ICU-Acquired Weakness",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49780,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Withdrawal, Tolerance and Sedation-Related Syndromes",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1178,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49366,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Neurocritical Care",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcriticalcare52",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Traumatic Brain Injury and Raised Intracranial Pressure",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1221,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Acute Ischaemic Stroke and Intracerebral Haemorrhage",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1211,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Subarachnoid Haemorrhage",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1174,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Status Epilepticus",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1187,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Brain Death and Determination of Death by Neurological Criteria",
+       "title_ar": "",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1215,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Coma, Hypoxic-Ischaemic Injury and Neuroprognostication",
+       "title_ar": "",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Cardiac Arrest and Resuscitation",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcriticalcare53",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Recognition, Basic Life Support and High-Quality CPR",
+       "title_ar": "",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1198,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Advanced Life Support: Rhythms, Drugs and Airway",
+       "title_ar": "",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1208,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Reversible Causes and Special Circumstances",
+       "title_ar": "",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1203,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Post-Cardiac Arrest Syndrome and Care",
+       "title_ar": "",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1224,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Targeted Temperature Management and Extracorporeal CPR",
+       "title_ar": "",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Peri-arrest Arrhythmias: Bradycardia, Tachycardia and Pacing",
+       "title_ar": "",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1176,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Poisoning and Toxicology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcriticalcare61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "General Approach to the Poisoned Patient",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1173,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48775,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Paracetamol and Salicylate Poisoning",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1202,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48848,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Cardiotoxic Overdoses: Beta-blockers, Calcium Channel Blockers, Digoxin and Tricyclics",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1216,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49287,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Toxic Alcohols, Carbon Monoxide and Cyanide",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1236,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49183,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Opioids, Stimulants and Drug-Induced Hyperthermia Syndromes",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1198,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49324,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Organophosphates, Envenomation and Environmental Emergencies",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1216,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49517,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "ICU Nutrition and Prophylaxis",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcriticalcare62",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Nutrition Assessment and Enteral Feeding in the ICU",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1210,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Parenteral Nutrition, Refeeding Syndrome and Micronutrients",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1207,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Glycaemic Control and Metabolic Management in the ICU",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1188,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Upper and Lower Gastrointestinal Bleeding in the ICU",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1196,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Stress Ulcer Prophylaxis and Other Gastrointestinal Problems in the ICU",
+       "title_ar": "",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1191,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Venous Thromboembolism and Pulmonary Embolism in the ICU",
+       "title_ar": "",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1183,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "ICU Transfusion and Coagulopathy",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgcriticalcare63",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Blood Transfusion and Massive Haemorrhage",
+       "title_ar": "",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1229,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Coagulopathy, DIC and Thrombocytopenia in the ICU",
+       "title_ar": "",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1174,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Haematological Emergencies: Neutropenic Sepsis, Tumour Lysis and Sickle Cell Crisis",
+       "title_ar": "",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1171,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "End-of-Life Care and Withdrawal of Treatment in the ICU",
+       "title_ar": "",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1184,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Ethics, Capacity, Consent and Communication in the ICU",
+       "title_ar": "",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1175,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Organ Donation and Care of the Donor",
+       "title_ar": "",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1206,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

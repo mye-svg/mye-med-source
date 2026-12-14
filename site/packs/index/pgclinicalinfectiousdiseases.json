@@ -1,0 +1,1732 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalinfectiousdiseases11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Clinical Infectious Diseases (Postgraduate) — Fever and",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35623,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalinfectiousdiseases12",
+     "lessons": [
+      {
+       "n": 9,
+       "title_en": "How Antibiotics Kill: Targets and Mechanisms",
+       "title_ar": "How Antibiotics Kill: Targets and Mechanisms",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1178,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35475,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Beta-Lactams and Cell-Wall Agents",
+       "title_ar": "Beta-Lactams and Cell-Wall Agents",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35623,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Protein-Synthesis Inhibitors",
+       "title_ar": "Protein-Synthesis Inhibitors",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35545,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Fluoroquinolones, Antimetabolites, and Reserve Agents",
+       "title_ar": "Fluoroquinolones, Antimetabolites, and Reserve Agents",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35567,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Pharmacokinetics and Pharmacodynamics",
+       "title_ar": "Pharmacokinetics and Pharmacodynamics",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1237,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35577,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Applying PK/PD at the Bedside",
+       "title_ar": "Applying PK/PD at the Bedside",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1225,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35512,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "19_Explanation_EN.pdf",
+      "20_Explanation_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "Lessons/L20_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalinfectiousdiseases13",
+     "lessons": [
+      {
+       "n": 15,
+       "title_en": "How Resistance Emerges and Spreads",
+       "title_ar": "How Resistance Emerges and Spreads",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1178,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35643,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Reading the Culture Report and the Antibiogram",
+       "title_ar": "Reading the Culture Report and the Antibiogram",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1172,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35164,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "The Headline Resistant Pathogens",
+       "title_ar": "The Headline Resistant Pathogens",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1168,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35551,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Principles of Antimicrobial Stewardship",
+       "title_ar": "Principles of Antimicrobial Stewardship",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1153,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35206,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Stewardship Tools in Daily Practice",
+       "title_ar": "Stewardship Tools in Daily Practice",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1151,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35267,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 20,
+       "title_en": "Resistance and Stewardship Beyond the Hospital",
+       "title_ar": "Resistance and Stewardship Beyond the Hospital",
+       "en": "Lessons/L20_EN.pdf",
+       "ar": "",
+       "words_en": 1188,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35302,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgclinicalinfectiousdiseases11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 12783,
+       "words_ar": 0,
+       "pages": 31,
+       "bytes": 270160,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 31,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgclinicalinfectiousdiseases12",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10741,
+       "words_ar": 0,
+       "pages": 30,
+       "bytes": 245962,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 30,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgclinicalinfectiousdiseases13",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10879,
+       "words_ar": 0,
+       "pages": 31,
+       "bytes": 244711,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 31,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalinfectiousdiseases21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Clinical Infectious Diseases (Postgraduate) — Respiratory and",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1170,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35030,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalinfectiousdiseases22",
+     "lessons": [
+      {
+       "n": 9,
+       "title_en": "The Germ and the Two Conditions",
+       "title_ar": "The Germ and the Two Conditions",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1169,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34956,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "The Symptoms and the Story",
+       "title_ar": "The Symptoms and the Story",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1170,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35030,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "How It Spreads and Who Is at Risk",
+       "title_ar": "How It Spreads and Who Is at Risk",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1163,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35088,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Testing: Skin, Blood, Film, and Sputum",
+       "title_ar": "Testing: Skin, Blood, Film, and Sputum",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1197,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34950,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Treating Latent and Active TB",
+       "title_ar": "Treating Latent and Active TB",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1170,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35045,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Side Effects, Isolation, and the Law",
+       "title_ar": "Side Effects, Isolation, and the Law",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1178,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35009,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "19_Explanation_EN.pdf",
+      "20_Explanation_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "Lessons/L20_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalinfectiousdiseases23",
+     "lessons": [
+      {
+       "n": 15,
+       "title_en": "The Syndrome: Lining on Fire",
+       "title_ar": "The Syndrome: Lining on Fire",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1155,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34805,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "The Cause List and Why It Matters",
+       "title_ar": "The Cause List and Why It Matters",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1152,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35025,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Bacterial Meningitis: The Emergency",
+       "title_ar": "Bacterial Meningitis: The Emergency",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1155,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35021,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Viral Meningitis: The Common One",
+       "title_ar": "Viral Meningitis: The Common One",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1141,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35018,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Prevention: Vaccines, Screening, Habits",
+       "title_ar": "Prevention: Vaccines, Screening, Habits",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35205,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 20,
+       "title_en": "From Suspicion to Answer",
+       "title_ar": "From Suspicion to Answer",
+       "en": "Lessons/L20_EN.pdf",
+       "ar": "",
+       "words_en": 1122,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34883,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgclinicalinfectiousdiseases21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10009,
+       "words_ar": 0,
+       "pages": 28,
+       "bytes": 223513,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 28,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgclinicalinfectiousdiseases22",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10322,
+       "words_ar": 0,
+       "pages": 27,
+       "bytes": 216717,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 27,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgclinicalinfectiousdiseases23",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 9279,
+       "words_ar": 0,
+       "pages": 25,
+       "bytes": 210762,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 25,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "1": {
+     "part_en": "Infective Endocarditis",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalinfectiousdiseases31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Clinical Infectious Diseases (Postgraduate) — Endocarditis,",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1245,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35875,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Bone and Joint Infections",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "7_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalinfectiousdiseases32",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "How Bone Gets Infected: The Making of Osteomyelitis",
+       "title_ar": "How Bone Gets Infected: The Making of Osteomyelitis",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1201,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35699,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Diagnosing Bone Infection: Criteria, Cultures and Imaging",
+       "title_ar": "Diagnosing Bone Infection: Criteria, Cultures and Imaging",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1197,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35628,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Treating Osteomyelitis and Fracture-Related Infection",
+       "title_ar": "Treating Osteomyelitis and Fracture-Related Infection",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1187,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35860,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "The Hot Joint: Recognizing and Sampling Septic Arthritis",
+       "title_ar": "The Hot Joint: Recognizing and Sampling Septic Arthritis",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1245,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35875,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Treating the Infected Joint",
+       "title_ar": "Treating the Infected Joint",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1188,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35747,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Special Situations and the Big Picture",
+       "title_ar": "Special Situations and the Big Picture",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1181,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35715,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Skin and Soft-Tissue Infections",
+     "files": [
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalinfectiousdiseases33",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "The Skin Infection Spectrum: Cellulitis, Erysipelas and Abscess",
+       "title_ar": "The Skin Infection Spectrum: Cellulitis, Erysipelas and Abscess",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1214,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35793,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Necrotizing Soft Tissue Infection: Types and Microbiology",
+       "title_ar": "Necrotizing Soft Tissue Infection: Types and Microbiology",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1288,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 36008,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Recognizing Necrotizing Infection Early",
+       "title_ar": "Recognizing Necrotizing Infection Early",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1236,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35761,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Treating Necrotizing Infection: Surgery, Antibiotics and Intensive Care",
+       "title_ar": "Treating Necrotizing Infection: Surgery, Antibiotics and Intensive Care",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1289,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 36692,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Diabetic Foot Infection: Classification and Diagnosis",
+       "title_ar": "Diabetic Foot Infection: Classification and Diagnosis",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1219,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35908,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Managing the Diabetic Foot and Preventing the Next One",
+       "title_ar": "Managing the Diabetic Foot and Preventing the Next One",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1236,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 36561,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 14,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "HIV Assessment and Treatment",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalinfectiousdiseases41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "HIV Virology, Transmission and Natural History",
+       "title_ar": "فيروس نقص المناعة البشرية: الفيروسية والانتقال والتاريخ الطبيعي",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1188,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49979,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Diagnosis, Staging and Baseline Assessment",
+       "title_ar": "التشخيص وتحديد المرحلة والتقييم الأساسي",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1187,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51398,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Antiretroviral Therapy: Classes and Regimens",
+       "title_ar": "العلاج المضاد للفيروسات الرجعية: الفئات والأنظمة",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1192,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50291,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Monitoring Treatment, Resistance and Switching",
+       "title_ar": "مراقبة العلاج والمقاومة والتبديل",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1182,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50256,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "HIV in Pregnancy, Children and Special Populations",
+       "title_ar": "الإيدز في الحمل والأطفال والفئات الخاصة",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1180,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49727,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "HIV Prevention: PrEP, PEP, Treatment as Prevention and STIs",
+       "title_ar": "الوقاية من الإيدز: الوقاية قبل التعرض وبعده والعلاج كوقاية والأمراض المنقولة جنسيًا",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1173,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49894,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "HIV Opportunistic Infections",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalinfectiousdiseases42",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Pneumocystis Pneumonia and Respiratory Opportunistic Infections",
+       "title_ar": "الالتهاب الرئوي بالمتكيسة الجؤجؤية والعدوى الانتهازية التنفسية",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1175,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Central Nervous System Opportunistic Infections",
+       "title_ar": "العدوى الانتهازية في الجهاز العصبي المركزي",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1180,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Gastrointestinal, Eye and Systemic Opportunistic Infections",
+       "title_ar": "العدوى الانتهازية الهضمية والعينية والجهازية",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1183,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "HIV and Tuberculosis",
+       "title_ar": "الإيدز والدرن",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1172,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "HIV-Associated Malignancy and Other Complications",
+       "title_ar": "الأورام المرتبطة بالإيدز والمضاعفات الأخرى",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Prophylaxis, Vaccination and Care of the Advanced HIV Patient",
+       "title_ar": "الوقاية الدوائية والتطعيم ورعاية مريض الإيدز المتقدم",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1180,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Infection in Immunocompromised Patients",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalinfectiousdiseases43",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Sexually Transmitted Infections Beyond HIV",
+       "title_ar": "العدوى المنقولة جنسيًا بخلاف الإيدز",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1278,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Hepatitis Coinfection and Comorbidity in HIV",
+       "title_ar": "التهاب الكبد المصاحب والأمراض المصاحبة في الإيدز",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1228,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Febrile Neutropenia and Infection in Cancer Patients",
+       "title_ar": "الحمى مع نقص العدلات والعدوى في مرضى السرطان",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1217,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Infections in Solid Organ and Stem Cell Transplant Recipients",
+       "title_ar": "العدوى في متلقي زراعة الأعضاء الصلبة والخلايا الجذعية",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1221,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Infection Risk with Biologics, Steroids, Asplenia and Other Special Hosts",
+       "title_ar": "خطر العدوى مع البيولوجيات والكورتيزون وانعدام الطحال والمضيفين الخاصين",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1256,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Vaccination and Travel Medicine in the Immunocompromised",
+       "title_ar": "التطعيم وطب السفر في ناقصي المناعة",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1238,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Enteric and Abdominal Infections",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalinfectiousdiseases51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Acute Infectious Diarrhoea and Food Poisoning",
+       "title_ar": "الإسهال المعدي الحاد والتسمم الغذائي",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1234,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48184,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Typhoid and Paratyphoid Fever",
+       "title_ar": "الحمى التيفودية وشبه التيفودية",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1202,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48450,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Cholera and Bacillary Dysentery",
+       "title_ar": "الكوليرا والزحار العصوي",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1219,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49480,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Helicobacter pylori Infection",
+       "title_ar": "عدوى الجرثومة الحلزونية",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1196,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47732,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Clostridioides difficile Infection",
+       "title_ar": "عدوى المطثية العسيرة",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1201,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48393,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Intra-abdominal and Hepatobiliary Infections",
+       "title_ar": "العدوى داخل البطن والكبدية الصفراوية",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1196,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48671,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Malaria and Tropical Parasites",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalinfectiousdiseases52",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Malaria: Diagnosis and Uncomplicated Treatment",
+       "title_ar": "الملاريا: التشخيص والعلاج غير المعقد",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1166,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Severe Malaria and Prevention",
+       "title_ar": "الملاريا الشديدة والوقاية",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1185,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Schistosomiasis and Liver Flukes",
+       "title_ar": "البلهارسيا والديدان المثقوبة الكبدية",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1183,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Leishmaniasis and Trypanosomiasis",
+       "title_ar": "اللشمانيا وداء المثقبيات",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Intestinal Helminths and Hydatid Disease",
+       "title_ar": "الديدان المعوية والداء الكيسي المائي",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1168,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Brucellosis, Leptospirosis and Rickettsial Infections",
+       "title_ar": "حمى مالطا وداء اللولبيات النحيفة والعدوى الريكتسية",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1176,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Viral Hepatitis and Febrile Illness",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalinfectiousdiseases53",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Acute Viral Hepatitis: Hepatitis A and E",
+       "title_ar": "التهاب الكبد الفيروسي الحاد: أ وهـ",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1248,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Hepatitis B Virus Infection",
+       "title_ar": "عدوى فيروس التهاب الكبد ب",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1180,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Hepatitis C Virus Infection",
+       "title_ar": "عدوى فيروس التهاب الكبد سي",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1182,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Dengue, Viral Haemorrhagic Fevers and Arboviruses",
+       "title_ar": "حمى الضنك والحميات النزفية الفيروسية والفيروسات المنقولة بالمفصليات",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1207,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Rabies and Tetanus",
+       "title_ar": "السعار والكزاز",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1187,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Fever of Unknown Origin and the Returning Traveller",
+       "title_ar": "الحمى مجهولة السبب والمسافر العائد",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1247,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Tuberculosis and Other Mycobacteria",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalinfectiousdiseases61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Pulmonary Tuberculosis: Pathogenesis and Diagnosis",
+       "title_ar": "الدرن الرئوي: النشوء والتشخيص",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1182,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48411,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Treatment of Tuberculosis and Drug Resistance",
+       "title_ar": "علاج الدرن ومقاومة الأدوية",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1199,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49173,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Extrapulmonary Tuberculosis",
+       "title_ar": "الدرن خارج الرئة",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1221,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48356,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Latent Tuberculosis Infection and Prevention",
+       "title_ar": "عدوى الدرن الكامنة والوقاية",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1171,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48781,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Tuberculosis in HIV and Special Populations",
+       "title_ar": "الدرن في الإيدز والفئات الخاصة",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1199,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48711,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Non-tuberculous Mycobacteria and Leprosy",
+       "title_ar": "المتفطرات غير السلية والجذام",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1175,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48370,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Fungal Infections",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalinfectiousdiseases62",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Candidiasis: Mucosal and Invasive Disease",
+       "title_ar": "المبيضات: المرض المخاطي والغازي",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1168,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Aspergillosis and Mucormycosis",
+       "title_ar": "الرشاشيات والفطار الغشائي",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1179,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Cryptococcosis and Endemic Mycoses",
+       "title_ar": "الكريبتوكوكس والفطريات المتوطنة",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1230,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Antifungal Drugs: Mechanisms, Toxicity and Interactions",
+       "title_ar": "أدوية مضادات الفطريات: الآليات والسمية والتداخلات",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Superficial and Subcutaneous Mycoses",
+       "title_ar": "الفطريات السطحية وتحت الجلد",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1178,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Fungal Diagnostics, Prophylaxis and Stewardship",
+       "title_ar": "التشخيص الفطري والوقاية والإدارة الرشيدة",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1168,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Healthcare Infections and Resistance",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgclinicalinfectiousdiseases63",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Antimicrobial Resistance and Resistant Gram-negative Bacteria",
+       "title_ar": "مقاومة المضادات الميكروبية والبكتيريا سالبة الجرام المقاومة",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1204,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "MRSA, VRE and Resistant Gram-positive Infections",
+       "title_ar": "المكورات العنقودية الذهبية المقاومة للميثيسيلين والمكورات المعوية المقاومة للفانكومايسين وعدوى إيجابية الجرام المقاومة",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1180,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Hospital-acquired and Ventilator-associated Pneumonia",
+       "title_ar": "الالتهاب الرئوي المكتسب من المستشفى والمرتبط بالتنفس الصناعي",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1215,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Catheter-associated and Complicated Urinary Tract Infection",
+       "title_ar": "عدوى المسالك البولية المرتبطة بالقسطرة والمعقدة",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1213,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Central Line, Surgical Site and Device-related Infections",
+       "title_ar": "عدوى القسطرة المركزية وموضع الجراحة والأجهزة",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1227,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Infection Control and Antimicrobial Stewardship",
+       "title_ar": "مكافحة العدوى والإدارة الرشيدة للمضادات الميكروبية",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1194,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

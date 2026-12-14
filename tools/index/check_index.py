@@ -27,7 +27,7 @@ import tempfile
 import zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from words import pdf_stats  # noqa: E402
+from measure import measure  # noqa: E402
 
 MEASURED = ("words_en", "words_ar", "pages")
 
@@ -80,6 +80,7 @@ def check(root, index_path, write):
     problems = []
     rows = 0
     measured = 0
+    unverified = 0
     changed = 0
     from_zip = 0
     dropped_ar = 0
@@ -101,16 +102,22 @@ def check(root, index_path, write):
                     if tmp:
                         from_zip += 1
                     try:
-                        st = pdf_stats(path)
+                        st = measure(path)
+                        if st.get("why"):
+                            # One definition for the whole library: when the two engines disagree by
+                            # more than 5 percent the row is unverifiable, keeps whatever it holds,
+                            # and is not a failure. Writing either engine's number there is a guess.
+                            unverified += 1
+                            continue
                         measured += 1
                         was = (lesson.get("words_en"), lesson.get("pages"))
                         if write:
-                            lesson["words_en"] = st["words"]
+                            lesson["words_en"] = st["words_en"]
                             lesson["pages"] = st["pages"]
-                            if was != (st["words"], st["pages"]):
+                            if was != (st["words_en"], st["pages"]):
                                 changed += 1
                         else:
-                            for key, val in (("words_en", st["words"]), ("pages", st["pages"])):
+                            for key, val in (("words_en", st["words_en"]), ("pages", st["pages"])):
                                 if key not in lesson:
                                     problems.append("%s: %s missing (measured %s)" % (where, key, val))
                                 elif lesson[key] != val:
@@ -125,12 +132,12 @@ def check(root, index_path, write):
                             else:
                                 if atmp:
                                     from_zip += 1
-                                a = pdf_stats(apath)
+                                a = measure(apath) or {}
                                 if atmp:
                                     os.unlink(apath)
                                 if write:
-                                    lesson["words_ar"] = a["words"]
-                                elif lesson.get("words_ar") != a["words"]:
+                                    lesson["words_ar"] = a.get("words_ar")
+                                elif lesson.get("words_ar") != a.get("words_ar"):
                                     problems.append("%s: words_ar is %s, file says %s"
                                                     % (where, lesson.get("words_ar"), a["words"]))
                         elif "words_ar" in lesson:
@@ -153,17 +160,17 @@ def check(root, index_path, write):
             f.write("\n")
         # The enumeration matters as much as the write: a run that changed nothing and a run that
         # changed everything look the same without it.
-        print("wrote %s: %d rows read, %d files measured (%d from pack zips), %d rows changed, "
-              "%d unmeasured words_ar dropped"
-              % (index_path, rows, measured, from_zip, changed, dropped_ar))
+        print("wrote %s: %d rows read, %d files measured (%d from pack zips), %d unverifiable, "
+              "%d rows changed, %d unmeasured words_ar dropped"
+              % (index_path, rows, measured, from_zip, unverified, changed, dropped_ar))
         return 0
     for p in problems[:40]:
         print("FAIL " + p)
     if problems:
         print("%d problem(s) in %d rows" % (len(problems), rows))
         return 1
-    print("OK: %d rows, every number measured from its file (%d measured out of a pack zip)"
-          % (rows, from_zip))
+    print("OK: %d rows, every number measured from its file (%d measured out of a pack zip, "
+          "%d unverifiable and left as they are)" % (rows, from_zip, unverified))
     return 0
 
 

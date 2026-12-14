@@ -1,0 +1,1635 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneurosurgery11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Neurosurgery (Postgraduate) — Neurosurgical Anatomy,",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1673,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10071,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 3,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneurosurgery12",
+     "lessons": [
+      {
+       "n": 9,
+       "title_en": "Intracranial Pressure and the Monro-Kellie Doctrine",
+       "title_ar": "Intracranial Pressure and the Monro-Kellie Doctrine",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1741,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10343,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Cerebral Blood Flow and Autoregulation",
+       "title_ar": "Cerebral Blood Flow and Autoregulation",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1673,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10071,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Cerebral Perfusion Pressure and Herniation Syndromes",
+       "title_ar": "Cerebral Perfusion Pressure and Herniation Syndromes",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1730,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10191,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Cerebral Oedema: Types and Management",
+       "title_ar": "Cerebral Oedema: Types and Management",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1729,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10195,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Raised Intracranial Pressure: Recognition and Stabilization",
+       "title_ar": "Raised Intracranial Pressure: Recognition and Stabilization",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1726,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10352,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Surgical Control of Intracranial Pressure",
+       "title_ar": "Surgical Control of Intracranial Pressure",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1713,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10181,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "19_Explanation_EN.pdf",
+      "20_Explanation_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "Lessons/L20_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneurosurgery13",
+     "lessons": [
+      {
+       "n": 15,
+       "title_en": "Intracranial Pressure Monitoring in the ICU",
+       "title_ar": "Intracranial Pressure Monitoring in the ICU",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1766,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10167,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Brain Oxygenation and Metabolic Monitoring",
+       "title_ar": "Brain Oxygenation and Metabolic Monitoring",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1740,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10096,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Seizures and EEG Monitoring in the Neuro-ICU",
+       "title_ar": "Seizures and EEG Monitoring in the Neuro-ICU",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1739,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10212,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Sedation, Analgesia and Neuromuscular Blockade",
+       "title_ar": "Sedation, Analgesia and Neuromuscular Blockade",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1745,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10338,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Systemic Care and Neuroprotection",
+       "title_ar": "Systemic Care and Neuroprotection",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1771,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10323,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 20,
+       "title_en": "Brain Death: Diagnosis and Testing",
+       "title_ar": "Brain Death: Diagnosis and Testing",
+       "en": "Lessons/L20_EN.pdf",
+       "ar": "",
+       "words_en": 1769,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10080,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgneurosurgery11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10754,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 301182,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgneurosurgery12",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10775,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 304821,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgneurosurgery13",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10057,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 306291,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneurosurgery21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Neurosurgery (Postgraduate) — Traumatic Brain and Spinal Injury",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1711,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9964,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 3,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneurosurgery22",
+     "lessons": [
+      {
+       "n": 9,
+       "title_en": "Initial Management of Spinal Cord Injury",
+       "title_ar": "Initial Management of Spinal Cord Injury",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1714,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10411,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Incomplete Cord Syndromes",
+       "title_ar": "Incomplete Cord Syndromes",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1711,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9964,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Spinal Fractures and Stability",
+       "title_ar": "Spinal Fractures and Stability",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1699,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9767,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Surgical Decompression and Stabilization",
+       "title_ar": "Surgical Decompression and Stabilization",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1698,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10269,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Complications of Cord Injury",
+       "title_ar": "Complications of Cord Injury",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1689,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10694,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Prognosis, Rehabilitation and Special Situations",
+       "title_ar": "Prognosis, Rehabilitation and Special Situations",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1702,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10053,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "19_Explanation_EN.pdf",
+      "20_Explanation_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "Lessons/L20_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneurosurgery23",
+     "lessons": [
+      {
+       "n": 15,
+       "title_en": "The Neurosurgical Patient in Polytrauma",
+       "title_ar": "The Neurosurgical Patient in Polytrauma",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1751,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10476,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Classification of Peripheral Nerve Injury",
+       "title_ar": "Classification of Peripheral Nerve Injury",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1698,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9603,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Named Peripheral Nerve Injuries",
+       "title_ar": "Named Peripheral Nerve Injuries",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1731,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9516,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Brachial Plexus Injuries",
+       "title_ar": "Brachial Plexus Injuries",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1702,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9904,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Nerve Repair and Regeneration",
+       "title_ar": "Nerve Repair and Regeneration",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1700,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9690,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 20,
+       "title_en": "Neurorehabilitation after Brain and Spinal Injury",
+       "title_ar": "Neurorehabilitation after Brain and Spinal Injury",
+       "en": "Lessons/L20_EN.pdf",
+       "ar": "",
+       "words_en": 1689,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10394,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgneurosurgery21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 9710,
+       "words_ar": 0,
+       "pages": 33,
+       "bytes": 294949,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 33,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgneurosurgery22",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 9819,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 300108,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgneurosurgery23",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 9207,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 290316,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "2": {
+     "part_en": "Part 2: Skull Base and Sellar Tumors",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_pgneurosurgery32",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Meningioma: Biology and Imaging",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 1752,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10009,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Meningioma: Management",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 1729,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9671,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Pituitary Adenoma and the Sella",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 1697,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9965,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "The Sellar and Parasellar Differential",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 1730,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9712,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Vestibular Schwannoma and the CPA",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 1719,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9661,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Skull Base Tumors and the Neurosurgical Workflow",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 1723,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9858,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Neuro-Oncology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneurosurgery33",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Neurosurgery (Postgraduate) — Neuro-oncology (Part 3/3)",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1551,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9618,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 3,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "19_Explanation_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneurosurgery31",
+     "lessons": [
+      {
+       "n": 14,
+       "title_en": "Classifying the Diffuse Gliomas",
+       "title_ar": "Classifying the Diffuse Gliomas",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1682,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10022,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Glioblastoma: Presentation and Imaging",
+       "title_ar": "Glioblastoma: Presentation and Imaging",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1705,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10288,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Glioblastoma: Treatment and Course",
+       "title_ar": "Glioblastoma: Treatment and Course",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1705,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10146,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Low-Grade Diffuse Gliomas",
+       "title_ar": "Low-Grade Diffuse Gliomas",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1704,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10234,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Oligodendroglioma",
+       "title_ar": "Oligodendroglioma",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1684,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10045,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Surgery, Adjuncts and Follow-up",
+       "title_ar": "Surgery, Adjuncts and Follow-up",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1713,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10047,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgneurosurgery31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10273,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 300909,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Vascular Neurosurgery",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneurosurgery41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Neurosurgery (Postgraduate) — Vascular Neurosurgery: AVMs,",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1717,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9993,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 3,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "AVMs and Vascular Malformations",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "7_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneurosurgery42",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Brain AVMs: Anatomy, Presentation and Natural History",
+       "title_ar": "Brain AVMs: Anatomy, Presentation and Natural History",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1712,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10172,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "AVM Imaging and the Spetzler-Martin Grade",
+       "title_ar": "AVM Imaging and the Spetzler-Martin Grade",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1703,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10025,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Microsurgical Resection of AVMs",
+       "title_ar": "Microsurgical Resection of AVMs",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1667,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9885,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Embolization, Radiosurgery and the ARUBA Trial",
+       "title_ar": "Embolization, Radiosurgery and the ARUBA Trial",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1717,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9993,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Cavernous Malformations and Venous Anomalies",
+       "title_ar": "Cavernous Malformations and Venous Anomalies",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1697,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9964,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Dural Arteriovenous Fistulas",
+       "title_ar": "Dural Arteriovenous Fistulas",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1677,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9812,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Stroke and Neurovascular Surgery",
+     "files": [
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneurosurgery43",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Ischemic Stroke: Mechanisms, Penumbra and Imaging",
+       "title_ar": "Ischemic Stroke: Mechanisms, Penumbra and Imaging",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1565,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9553,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Intravenous Thrombolysis and Mechanical Thrombectomy",
+       "title_ar": "Intravenous Thrombolysis and Mechanical Thrombectomy",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1563,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9614,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Malignant Infarction, Cerebral Oedema and Decompressive Surgery",
+       "title_ar": "Malignant Infarction, Cerebral Oedema and Decompressive Surgery",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1573,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9594,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Spontaneous Intracerebral Haemorrhage",
+       "title_ar": "Spontaneous Intracerebral Haemorrhage",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1569,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9732,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Subarachnoid Haemorrhage and Intracranial Aneurysms",
+       "title_ar": "Subarachnoid Haemorrhage and Intracranial Aneurysms",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1559,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9809,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Carotid Disease, Intracranial Stenosis and Moyamoya: Revascularisation",
+       "title_ar": "Carotid Disease, Intracranial Stenosis and Moyamoya: Revascularisation",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1568,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9748,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Spinal Tumour Surgery",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneurosurgery51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Neurosurgery (Postgraduate) — Spine Surgery: Spinal Tumours",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1656,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10123,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 3,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Spinal Tumours and Infection",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "7_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneurosurgery52",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Spinal Tumours: Classification and Clinical Approach",
+       "title_ar": "Spinal Tumours: Classification and Clinical Approach",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1599,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9950,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Intradural Extramedullary Tumours",
+       "title_ar": "Intradural Extramedullary Tumours",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1654,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10099,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Intramedullary Spinal Cord Tumours",
+       "title_ar": "Intramedullary Spinal Cord Tumours",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1659,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10151,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Metastatic Spinal Disease and Cord Compression",
+       "title_ar": "Metastatic Spinal Disease and Cord Compression",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1656,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10123,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Spinal Epidural Abscess and Vertebral Osteomyelitis",
+       "title_ar": "Spinal Epidural Abscess and Vertebral Osteomyelitis",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1722,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10143,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Spinal Tuberculosis and Granulomatous Infections",
+       "title_ar": "Spinal Tuberculosis and Granulomatous Infections",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1674,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10212,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Spinal Deformity and Trauma",
+     "files": [
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneurosurgery53",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Spinal Deformity: Assessment and Sagittal Balance",
+       "title_ar": "Spinal Deformity: Assessment and Sagittal Balance",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1755,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9871,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Adolescent Idiopathic Scoliosis Surgery and Surgical Techniques",
+       "title_ar": "Adolescent Idiopathic Scoliosis Surgery and Surgical Techniques",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1750,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10087,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Spondylolysis, Spondylolisthesis and Degenerative Instability",
+       "title_ar": "Spondylolysis, Spondylolisthesis and Degenerative Instability",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1757,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9907,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Principles of Spinal Instrumentation and Fusion",
+       "title_ar": "Principles of Spinal Instrumentation and Fusion",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1753,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10124,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Cervical Spine Trauma",
+       "title_ar": "Cervical Spine Trauma",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1760,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10012,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Thoracolumbar Trauma and Spinal Cord Injury Surgery",
+       "title_ar": "Thoracolumbar Trauma and Spinal Cord Injury Surgery",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1747,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9778,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Epilepsy and Movement Disorders",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneurosurgery61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Neurosurgery (Postgraduate) — Epilepsy, Movement Disorders and",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1643,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10297,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 3,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Epilepsy Surgery and Neuromodulation",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "7_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneurosurgery62",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Seizure Classification and Epilepsy Syndromes",
+       "title_ar": "Seizure Classification and Epilepsy Syndromes",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1618,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10244,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Presurgical Evaluation and Resective Epilepsy Surgery",
+       "title_ar": "Presurgical Evaluation and Resective Epilepsy Surgery",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1630,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10355,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Neuromodulation and Minimally Invasive Treatment of Epilepsy",
+       "title_ar": "Neuromodulation and Minimally Invasive Treatment of Epilepsy",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1614,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9904,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Parkinson Disease and Deep Brain Stimulation",
+       "title_ar": "Parkinson Disease and Deep Brain Stimulation",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1643,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10297,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Tremor, Dystonia and Other Movement Disorders: Lesioning and Focused Ultrasound",
+       "title_ar": "Tremor, Dystonia and Other Movement Disorders: Lesioning and Focused Ultrasound",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1646,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10276,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Neurosurgical Treatment of Pain",
+       "title_ar": "Neurosurgical Treatment of Pain",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1630,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10189,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Peripheral Nerve Surgery",
+     "files": [
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgneurosurgery63",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Peripheral Nerve Anatomy, Injury and Repair",
+       "title_ar": "Peripheral Nerve Anatomy, Injury and Repair",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1623,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9963,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Entrapment Neuropathies",
+       "title_ar": "Entrapment Neuropathies",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1667,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10045,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Brachial Plexus Injuries and Nerve Transfers",
+       "title_ar": "Brachial Plexus Injuries and Nerve Transfers",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1656,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9751,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Neural Tube Defects and Spinal Dysraphism",
+       "title_ar": "Neural Tube Defects and Spinal Dysraphism",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1671,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10112,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Craniosynostosis and Other Congenital Cranial Anomalies",
+       "title_ar": "Craniosynostosis and Other Congenital Cranial Anomalies",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1658,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10115,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Central Nervous System Infections in Neurosurgical Practice",
+       "title_ar": "Central Nervous System Infections in Neurosurgical Practice",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1662,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10443,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,1840 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgent11",
+     "lessons": [
+      {
+       "n": 3,
+       "title_en": "Hearing Assessment and Audiometry",
+       "title_ar": "تقييم السمع وقياس السمع",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1434,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Otitis Media and Its Complications",
+       "title_ar": "التهاب الأذن الوسطى ومضاعفاته",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1404,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Sudden Sensorineural Hearing Loss and Ototoxicity",
+       "title_ar": "فقدان السمع الحساسي المفاجئ والسمية الأذنية",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1390,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20837,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Otosclerosis and Conductive Hearing Loss",
+       "title_ar": "تصلب الركاب وفقدان السمع التوصيلي",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1393,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21422,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Tinnitus and Hyperacusis",
+       "title_ar": "طنين الأذن وفرط الحساسية للأصوات",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1334,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20833,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Otitis Externa and Diseases of the Pinna",
+       "title_ar": "التهاب الأذن الخارجية وأمراض صيوان الأذن",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1424,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20935,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgent12",
+     "lessons": [
+      {
+       "n": 9,
+       "title_en": "Vestibular Anatomy and Evaluation of the Dizzy Patient",
+       "title_ar": "تشريح الجهاز الدهليزي وتقييم مريض الدوخة",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1427,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Benign Paroxysmal Positional Vertigo",
+       "title_ar": "الدوار الانتيابي الحميد الوضعي",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1434,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Meniere Disease",
+       "title_ar": "داء مينيير",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1406,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Vestibular Neuritis and Labyrinthitis",
+       "title_ar": "التهاب العصب الدهليزي والتهاب التيه",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1350,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Central Vertigo and Vestibular Migraine",
+       "title_ar": "الدوار المركزي وصداع الدوار النصفي",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1389,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Other Peripheral Vestibular Disorders and Rehabilitation",
+       "title_ar": "اضطرابات الدهليز الطرفية الأخرى والتأهيل",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1386,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "Lessons/L20_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgent13",
+     "lessons": [
+      {
+       "n": 15,
+       "title_en": "Facial Nerve Anatomy and Evaluation of Facial Palsy",
+       "title_ar": "تشريح عصب الوجه وتقييم شلل الوجه",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1426,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Bell Palsy and Ramsay Hunt Syndrome",
+       "title_ar": "شلل بيل ومتلازمة رامزي هنت",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1412,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Traumatic and Other Facial Nerve Injury",
+       "title_ar": "إصابة عصب الوجه الرضحية وغيرها",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1417,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Vestibular Schwannoma and Cerebellopontine Angle Lesions",
+       "title_ar": "الورم الشواني الدهليزي وآفات الزاوية المخيخية الجسرية",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1370,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Temporal Bone and Middle Ear Tumors",
+       "title_ar": "أورام العظم الصدغي والأذن الوسطى",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1411,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 20,
+       "title_en": "Tumors and Lesions of the External Ear",
+       "title_ar": "أورام وآفات الأذن الخارجية",
+       "en": "Lessons/L20_EN.pdf",
+       "ar": "",
+       "words_en": 1367,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgent11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 6130,
+       "words_ar": 0,
+       "pages": 37,
+       "bytes": 219786,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 37,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgent12",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 6060,
+       "words_ar": 0,
+       "pages": 38,
+       "bytes": 221145,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 38,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgent13",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 5809,
+       "words_ar": 0,
+       "pages": 37,
+       "bytes": 214991,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 37,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "2": {
+     "part_en": "Rhinology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgent22",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Rhinology (part 1–2)",
+       "title_ar": "أمراض الأنف (الجزء 1–2)",
+       "en": "Lessons/L1_EN.pdf",
+       "words_en": 2677,
+       "words_ar": 2387,
+       "pages": 8,
+       "bytes": 54285,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 8,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 1
+    },
+    "3": {
+     "part_en": "Sinonasal Tumours and CSF Leaks",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgent23",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Benign Sinonasal Tumors",
+       "title_ar": "أورام الأنف والجيوب الحميدة",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1328,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Malignant Sinonasal Tumors",
+       "title_ar": "أورام الأنف والجيوب الخبيثة",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1316,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21494,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Evaluation and Treatment of Sinonasal Malignancy",
+       "title_ar": "تقييم وعلاج أورام الأنف والجيوب الخبيثة",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1344,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20488,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "CSF Rhinorrhea: Causes and Diagnosis",
+       "title_ar": "سيلان السائل النخاعي من الأنف: الأسباب والتشخيص",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1312,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21655,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Management of CSF Leaks",
+       "title_ar": "علاج تسرب السائل النخاعي",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1334,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20596,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Nasopharyngeal Carcinoma, Mucoceles and Congenital Midline Lesions",
+       "title_ar": "سرطان البلعوم الأنفي والأكياس المخاطية والآفات الخلقية في خط المنتصف",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1333,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20881,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgent21",
+     "lessons": [
+      {
+       "n": 8,
+       "title_en": "Nasal Anatomy, Physiology and Allergic Rhinitis",
+       "title_ar": "تشريح الأنف وفسيولوجيته والتهاب الأنف التحسسي",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1389,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Nonallergic Rhinitis and Nasal Obstruction Mimics",
+       "title_ar": "التهاب الأنف غير التحسسي ومشابهات انسداد الأنف",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1344,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Acute and Chronic Rhinosinusitis",
+       "title_ar": "التهاب الأنف والجيوب الحاد والمزمن",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1378,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Complications and Special Forms of Sinusitis",
+       "title_ar": "مضاعفات وأشكال خاصة من التهاب الجيوب",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1349,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Nasal Polyps, Smell Disorders and Granulomatous Disease",
+       "title_ar": "سلائل الأنف واضطرابات الشم والأمراض الحبيبومية",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1329,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Rhinologic Emergencies, Septal Disease and Surgery",
+       "title_ar": "طوارئ الأنف وأمراض الحاجز الأنفي وجراحته",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1342,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgent22",
+     "lessons": [
+      {
+       "n": 14,
+       "title_en": "Epistaxis: Anatomy and Etiology",
+       "title_ar": "الرعاف: التشريح والأسباب",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1302,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "First Aid and Initial Management of Epistaxis",
+       "title_ar": "الإسعاف الأولي والإدارة الأولية للرعاف",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1382,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Posterior Epistaxis and Refractory Bleeding",
+       "title_ar": "الرعاف الخلفي والنزيف المقاوم للعلاج",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1306,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Hereditary Hemorrhagic Telangiectasia and Bleeding Disorders",
+       "title_ar": "توسع الشعيرات النزفي الوراثي واضطرابات النزيف",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1267,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Facial and Nasal Fractures",
+       "title_ar": "كسور الوجه والأنف",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1383,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Rhinoplasty, Septoplasty and Complications",
+       "title_ar": "تجميل الأنف وجراحة الحاجز الأنفي ومضاعفاتهما",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1316,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgent21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 6088,
+       "words_ar": 0,
+       "pages": 38,
+       "bytes": 218674,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 38,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "1": {
+     "part_en": "Vocal Fold Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgent31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Laryngeal Anatomy, Voice Physiology and Evaluation of Hoarseness",
+       "title_ar": "تشريح الحنجرة وفسيولوجية الصوت وتقييم البحة",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1328,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20474,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Benign Vocal Fold Lesions",
+       "title_ar": "آفات الأحبال الصوتية الحميدة",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1335,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20777,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Vocal Fold Paralysis",
+       "title_ar": "شلل الأحبال الصوتية",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1334,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20587,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Laryngitis, Reflux and Functional Voice Disorders",
+       "title_ar": "التهاب الحنجرة والارتجاع واضطرابات الصوت الوظيفية",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1323,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21167,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Premalignant Laryngeal Lesions and Recurrent Respiratory Papillomatosis",
+       "title_ar": "آفات الحنجرة ما قبل السرطانية والورم الحليمي التنفسي المتكرر",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1345,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21136,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Voice Therapy, Phonosurgery and Management Pathways",
+       "title_ar": "علاج الصوت وجراحة الصوت ومسارات الإدارة",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1332,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20639,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Airway Obstruction and Tracheostomy",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgent32",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Stridor and Acute Upper Airway Obstruction",
+       "title_ar": "الصرير وانسداد مجرى الهواء العلوي الحاد",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1326,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Laryngeal and Neck Trauma",
+       "title_ar": "إصابات الحنجرة والرقبة",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1299,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Tracheostomy and Airway Care",
+       "title_ar": "فغر القصبة الهوائية والعناية بمجرى الهواء",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1320,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Laryngotracheal Stenosis",
+       "title_ar": "تضيق الحنجرة والقصبة الهوائية",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1283,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Dysphagia and Aspiration",
+       "title_ar": "صعوبة البلع والشفط",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1322,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Congenital Laryngeal Anomalies and Neurogenic Voice Disorders",
+       "title_ar": "شذوذات الحنجرة الخلقية واضطرابات الصوت العصبية",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1326,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Specialist Voice and Airway Care",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgent33",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Laryngeal Manifestations of Systemic Disease",
+       "title_ar": "مظاهر الحنجرة في الأمراض الجهازية",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1365,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "The Professional Voice and the Singer",
+       "title_ar": "الصوت المهني والمغني",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1424,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Voice Care for Transgender and Gender-Diverse People",
+       "title_ar": "العناية بالصوت للأشخاص المتحولين جنسيًا ومتنوعي الهوية الجندرية",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1363,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Laryngeal Cancer: Presentation, Staging and Treatment Principles",
+       "title_ar": "سرطان الحنجرة: الأعراض وتحديد المرحلة ومبادئ العلاج",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1409,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Paediatric Airway and Voice Endoscopy",
+       "title_ar": "منظار مجرى الهواء والصوت عند الأطفال",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1389,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Voice Assessment: Perceptual, Acoustic and Aerodynamic Measures",
+       "title_ar": "تقييم الصوت: القياسات الإدراكية والصوتية والديناميكية الهوائية",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1376,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Oral and Pharyngeal Cancers",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgent41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Head and Neck Cancer: Epidemiology, Assessment and Staging",
+       "title_ar": "سرطان الرأس والرقبة: الوبائيات والتقييم وتحديد المرحلة",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1369,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20603,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Oral Cavity Cancer",
+       "title_ar": "سرطان تجويف الفم",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1322,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20017,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Oropharyngeal Cancer and the HPV Era",
+       "title_ar": "سرطان البلعوم الفموي وعصر فيروس الورم الحليمي البشري",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1334,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20660,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Nasopharyngeal Carcinoma",
+       "title_ar": "سرطان البلعوم الأنفي",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1295,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20834,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Hypopharyngeal Cancer",
+       "title_ar": "سرطان البلعوم السفلي",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1332,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20580,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Neck Nodes, Neck Dissection and Cancer of Unknown Primary",
+       "title_ar": "العقد اللمفاوية للرقبة واستئصال عقد الرقبة والسرطان مجهول المنشأ",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1382,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21520,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Head and Neck Cancer Treatment",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgent42",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Nasal Cavity and Paranasal Sinus Tumours",
+       "title_ar": "أورام تجويف الأنف والجيوب جانب الأنفية",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1271,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Radiotherapy, Chemotherapy and Immunotherapy in Head and Neck Cancer",
+       "title_ar": "العلاج الإشعاعي والكيميائي والمناعي في سرطان الرأس والرقبة",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1307,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Reconstruction after Head and Neck Cancer Surgery",
+       "title_ar": "إعادة البناء بعد جراحة سرطان الرأس والرقبة",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1291,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Laryngectomy, Voice Rehabilitation and Swallowing",
+       "title_ar": "استئصال الحنجرة وتأهيل الصوت والبلع",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1290,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Cutaneous Malignancy of the Head and Neck",
+       "title_ar": "الأورام الجلدية الخبيثة في الرأس والرقبة",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1295,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Tumours of the Ear, Temporal Bone and Skull Base",
+       "title_ar": "أورام الأذن والعظم الصدغي وقاع القحف",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1325,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Rare Cancers and Supportive Care",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgent43",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Oral Potentially Malignant Disorders and Early Detection",
+       "title_ar": "الآفات الفموية المحتملة الخباثة والكشف المبكر",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1307,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Lymphoma, Sarcoma and Rare Head and Neck Tumours",
+       "title_ar": "اللمفوما والساركوما وأورام الرأس والرقبة النادرة",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1312,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Transoral Laser and Robotic Surgery",
+       "title_ar": "الجراحة عبر الفم بالليزر والروبوت",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1289,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Imaging, Endoscopy and Pathology in Head and Neck Cancer",
+       "title_ar": "التصوير والمنظار والباثولوجيا في سرطان الرأس والرقبة",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1327,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Nutrition, Supportive and Palliative Care in Head and Neck Cancer",
+       "title_ar": "التغذية والرعاية الداعمة والتلطيفية في سرطان الرأس والرقبة",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1309,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Emergencies in Head and Neck Oncology",
+       "title_ar": "الطوارئ في أورام الرأس والرقبة",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1313,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Paediatric Airway Emergencies",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgent51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Paediatric Airway Anatomy and Neonatal Airway Obstruction",
+       "title_ar": "تشريح مجرى الهواء عند الأطفال وانسداده عند حديثي الولادة",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1294,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20772,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Croup, Epiglottitis and Bacterial Tracheitis",
+       "title_ar": "الخناق والتهاب لسان المزمار والتهاب القصبة الجرثومي",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1308,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20329,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Foreign Bodies of the Airway, Oesophagus, Ear and Nose in Children",
+       "title_ar": "الأجسام الغريبة في مجرى الهواء والمريء والأذن والأنف عند الأطفال",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1299,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20207,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Adenotonsillar Disease and Tonsillectomy",
+       "title_ar": "أمراض اللوزتين واللحمية واستئصال اللوزتين",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1305,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20729,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Paediatric Obstructive Sleep Apnoea and Sleep- Disordered Breathing",
+       "title_ar": "انقطاع النفس الانسدادي النومي واضطرابات التنفس أثناء النوم عند الأطفال",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1319,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21562,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Paediatric Neck Infections, Lymphadenitis and Neck Masses",
+       "title_ar": "عدوى الرقبة والتهاب العقد اللمفاوية وكتل الرقبة عند الأطفال",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1293,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20238,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Paediatric Hearing and Sleep Disorders",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgent52",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Paediatric Hearing Loss: Screening, Causes and Diagnosis",
+       "title_ar": "فقدان السمع عند الأطفال: المسح والأسباب والتشخيص",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1322,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Cochlear Implants and Hearing Rehabilitation in Children",
+       "title_ar": "زراعة القوقعة وتأهيل السمع عند الأطفال",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1331,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Otitis Media with Effusion and Grommets in Children",
+       "title_ar": "التهاب الأذن الوسطى بانصباب وأنابيب التهوية عند الأطفال",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1356,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Adult Obstructive Sleep Apnoea: Diagnosis and Positive Airway Pressure",
+       "title_ar": "انقطاع النفس الانسدادي النومي عند البالغين: التشخيص وضغط مجرى الهواء الإيجابي",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1311,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Surgery for Snoring and Obstructive Sleep Apnoea",
+       "title_ar": "جراحة الشخير وانقطاع النفس الانسدادي النومي",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1316,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Paediatric Rhinosinusitis, Nasal Masses and Orbital Complications",
+       "title_ar": "التهاب الأنف والجيوب وكتل الأنف ومضاعفات محجر العين عند الأطفال",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1345,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Cleft and Congenital ENT Disorders",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgent53",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Cleft Lip and Palate: The ENT Perspective",
+       "title_ar": "شفة وحنك مشقوقان: منظور الأنف والأذن والحنجرة",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1315,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Velopharyngeal Insufficiency and Paediatric Speech Disorders",
+       "title_ar": "قصور الانسدال البلعومي الحنكي واضطرابات الكلام عند الأطفال",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1296,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Congenital Ear Anomalies, Microtia and Atresia",
+       "title_ar": "شذوذات الأذن الخلقية وصغر الصيوان ورتق القناة السمعية",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1352,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Paediatric ENT Trauma and Caustic Injury",
+       "title_ar": "إصابات الأنف والأذن والحنجرة والإصابات الكاوية عند الأطفال",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1307,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Infant Reflux, Feeding Problems and Brief Resolved Unexplained Events",
+       "title_ar": "ارتجاع الرضع ومشكلات التغذية والأحداث المحلولة قصيرة الأمد غير المفسرة",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1359,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Dizziness and Balance Disorders in Children",
+       "title_ar": "الدوخة واضطرابات التوازن عند الأطفال",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1309,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Salivary Gland Disorders",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgent61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Salivary Gland Anatomy, Physiology and Evaluation",
+       "title_ar": "تشريح الغدد اللعابية وفسيولوجيتها وتقييمها",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1315,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20660,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Sialolithiasis, Sialadenitis and Salivary Infection",
+       "title_ar": "حصوات اللعاب والتهاب الغدد اللعابية والعدوى اللعابية",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1320,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21005,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Benign Salivary Gland Tumours",
+       "title_ar": "أورام الغدد اللعابية الحميدة",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1302,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20294,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Malignant Salivary Gland Tumours",
+       "title_ar": "أورام الغدد اللعابية الخبيثة",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1339,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21131,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Parapharyngeal Space Tumours, Submandibular Surgery and Complications of Salivary Surgery",
+       "title_ar": "أورام المسافة جانب البلعومية وجراحة الغدة تحت الفك ومضاعفات جراحة اللعاب",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1297,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 19218,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Xerostomia, Sjogren Syndrome, Drooling, Ranula and Mucocele",
+       "title_ar": "جفاف الفم ومتلازمة شوغرن وسيلان اللعاب والرانيولا والكيس المخاطي",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1306,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20845,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Thyroid and Parathyroid Surgery",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgent62",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Thyroid and Parathyroid Anatomy, Physiology and Investigation",
+       "title_ar": "تشريح الغدة الدرقية وجارات الدرقية وفسيولوجيتهما وفحوصاتهما",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1308,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Goitre, Thyroid Nodules and Fine Needle Aspiration",
+       "title_ar": "تضخم الغدة الدرقية وعقيداتها والشفط بإبرة رفيعة",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1327,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Differentiated Thyroid Cancer: Papillary and Follicular Carcinoma",
+       "title_ar": "سرطان الدرقية المتمايز: الحليمي والجريبي",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1298,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Medullary, Anaplastic and Rare Thyroid Malignancy, and Endocrine Syndromes",
+       "title_ar": "سرطان الدرقية النخاعي وغير المتمايز والأورام النادرة والمتلازمات الهرمونية",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1294,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Thyroid Surgery, Hyperthyroidism and Perioperative Care",
+       "title_ar": "جراحة الدرقية وفرط نشاطها والعناية حول الجراحة",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1317,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Hyperparathyroidism and Parathyroid Surgery",
+       "title_ar": "فرط جارات الدرقية وجراحتها",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1294,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Facial Soft-Tissue Reconstruction",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgent63",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Skin Anatomy, Wound Healing and Scar Management",
+       "title_ar": "تشريح الجلد والتئام الجروح وعلاج الندبات",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1301,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Facial Soft-Tissue Injury, Lacerations, Bites and Burns",
+       "title_ar": "إصابات الأنسجة الرخوة بالوجه والجروح القطعية والعض والحروق",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1306,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Local Flaps and Skin Grafts in Facial Reconstruction",
+       "title_ar": "السدائل الموضعية وطعوم الجلد في إعادة بناء الوجه",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1291,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Aesthetic Facial Surgery: Eyelids, Facelift, Fillers and Resurfacing",
+       "title_ar": "جراحة تجميل الوجه: الجفون وشد الوجه والحشوات وتجديد سطح الجلد",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1295,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Otoplasty, Ear Reconstruction and Facial Reanimation",
+       "title_ar": "تجميل الأذن وإعادة بنائها وإعادة تحريك الوجه",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1306,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Vascular Anomalies, Benign Skin Lesions and Hair Restoration of the Head and Neck",
+       "title_ar": "الشذوذات الوعائية وآفات الجلد الحميدة واستعادة الشعر في الرأس والرقبة",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1298,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

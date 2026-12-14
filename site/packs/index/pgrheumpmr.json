@@ -1,0 +1,1732 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgrheumpmr11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Rheumatology and PMR (Postgraduate) — Joint Pain Approach",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1106,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34985,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgrheumpmr12",
+     "lessons": [
+      {
+       "n": 9,
+       "title_en": "Autoantibodies: The Concept",
+       "title_ar": "Autoantibodies: The Concept",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1135,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34952,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "The ANA Test",
+       "title_ar": "The ANA Test",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1106,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34985,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Reading the ANA Result",
+       "title_ar": "Reading the ANA Result",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1158,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35082,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Rheumatoid Factor",
+       "title_ar": "Rheumatoid Factor",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1152,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35015,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "The Anti-CCP Test",
+       "title_ar": "The Anti-CCP Test",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1122,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34841,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Putting the Panel Together",
+       "title_ar": "Putting the Panel Together",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1127,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35022,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "19_Explanation_EN.pdf",
+      "20_Explanation_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "Lessons/L20_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgrheumpmr13",
+     "lessons": [
+      {
+       "n": 15,
+       "title_en": "Inflammation and Its Two Blood Sentinels",
+       "title_ar": "Inflammation and Its Two Blood Sentinels",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1121,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34961,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "The ESR Test",
+       "title_ar": "The ESR Test",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1100,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34795,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "The CRP Test",
+       "title_ar": "The CRP Test",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35155,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Synovial Fluid and Arthrocentesis",
+       "title_ar": "Synovial Fluid and Arthrocentesis",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1158,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35109,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "What the Fluid Shows",
+       "title_ar": "What the Fluid Shows",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1113,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34989,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 20,
+       "title_en": "Reading the Trio Together",
+       "title_ar": "Reading the Trio Together",
+       "en": "Lessons/L20_EN.pdf",
+       "ar": "",
+       "words_en": 1099,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34729,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgrheumpmr11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10313,
+       "words_ar": 0,
+       "pages": 27,
+       "bytes": 237208,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 27,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgrheumpmr12",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10983,
+       "words_ar": 0,
+       "pages": 28,
+       "bytes": 220988,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 28,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgrheumpmr13",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10215,
+       "words_ar": 0,
+       "pages": 27,
+       "bytes": 219071,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 27,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgrheumpmr21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Rheumatology and Physical Medicine (Postgraduate) —",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1124,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34993,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "13_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgrheumpmr22",
+     "lessons": [
+      {
+       "n": 8,
+       "title_en": "Biologics: What They Are and When They Enter",
+       "title_ar": "Biologics: What They Are and When They Enter",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1114,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35036,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "The Safety Watch on Biologics",
+       "title_ar": "The Safety Watch on Biologics",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1135,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34969,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "The Organ Map: Lungs and Vessels",
+       "title_ar": "The Organ Map: Lungs and Vessels",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1124,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34993,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "The Organ Map: Blood, Eyes, Nerves, Skin",
+       "title_ar": "The Organ Map: Blood, Eyes, Nerves, Skin",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1133,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35004,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "The Structural Endgame: Damage, Deformity, Surgery",
+       "title_ar": "The Structural Endgame: Damage, Deformity, Surgery",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1104,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34937,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "The Long Game: Flares, Monitoring, Remission",
+       "title_ar": "The Long Game: Flares, Monitoring, Remission",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1139,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34849,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "19_Explanation_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgrheumpmr23",
+     "lessons": [
+      {
+       "n": 14,
+       "title_en": "The Spondyloarthritis Thread",
+       "title_ar": "The Spondyloarthritis Thread",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1124,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34919,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Ankylosing Spondylitis: The Spine Itself",
+       "title_ar": "Ankylosing Spondylitis: The Spine Itself",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1108,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34783,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "The Pain Signature and the Whole Body",
+       "title_ar": "The Pain Signature and the Whole Body",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1118,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35016,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Reactive Arthritis: The Infection's Echo",
+       "title_ar": "Reactive Arthritis: The Infection's Echo",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1146,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34998,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Reactive Arthritis: Workup, Treatment, Course",
+       "title_ar": "Reactive Arthritis: Workup, Treatment, Course",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1101,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34906,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Psoriatic Arthritis: The Skin-Joint Bridge",
+       "title_ar": "Psoriatic Arthritis: The Skin-Joint Bridge",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1120,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35011,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgrheumpmr21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10234,
+       "words_ar": 0,
+       "pages": 30,
+       "bytes": 223804,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 30,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgrheumpmr22",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 8962,
+       "words_ar": 0,
+       "pages": 25,
+       "bytes": 208620,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 25,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgrheumpmr23",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 9597,
+       "words_ar": 0,
+       "pages": 27,
+       "bytes": 214754,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 27,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "1": {
+     "part_en": "SLE and Connective Tissue Diseases",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgrheumpmr31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Rheumatology & Musculoskeletal Medicine (Postgraduate) —",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1151,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35557,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Lupus Nephritis",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "7_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgrheumpmr32",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "From SLE to Lupus Nephritis: Who Gets It and How It Announces Itself",
+       "title_ar": "From SLE to Lupus Nephritis: Who Gets It and How It Announces Itself",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35485,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "The ISN/RPS Classes: Reading the Biopsy",
+       "title_ar": "The ISN/RPS Classes: Reading the Biopsy",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1169,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35238,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Treating Proliferative Lupus Nephritis: Induction and Maintenance",
+       "title_ar": "Treating Proliferative Lupus Nephritis: Induction and Maintenance",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35636,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Class V, the New Biologics and the Pregnancy Question",
+       "title_ar": "Class V, the New Biologics and the Pregnancy Question",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1151,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35557,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Monitoring, Relapse and the Prognosis Horizon",
+       "title_ar": "Monitoring, Relapse and the Prognosis Horizon",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1155,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35444,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Special Populations and the Big Picture",
+       "title_ar": "Special Populations and the Big Picture",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1170,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35268,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Sjogren Disease and Systemic Sclerosis",
+     "files": [
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgrheumpmr33",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Sjogren's Disease: The Autoimmune Attack on Moisture",
+       "title_ar": "Sjogren's Disease: The Autoimmune Attack on Moisture",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1160,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35245,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Diagnosing Sjogren's: No Single Test",
+       "title_ar": "Diagnosing Sjogren's: No Single Test",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1169,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35296,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Treating Sjogren's: Moisture First, Immunity When Needed",
+       "title_ar": "Treating Sjogren's: Moisture First, Immunity When Needed",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1163,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35442,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Systemic Sclerosis: Vessels First, Then Fibrosis",
+       "title_ar": "Systemic Sclerosis: Vessels First, Then Fibrosis",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35232,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Systemic Sclerosis: The Organ Inventory",
+       "title_ar": "Systemic Sclerosis: The Organ Inventory",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35363,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Treatment, Overlap and the Big Picture",
+       "title_ar": "Treatment, Overlap and the Big Picture",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1166,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35485,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Systemic Vasculitis and Classification",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgrheumpmr41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Systemic Vasculitis: Classification, Pathogenesis and Approach",
+       "title_ar": "التهاب الأوعية الجهازي: التصنيف والفسيولوجيا المرضية والمنهجية",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50117,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Giant Cell Arteritis: Presentation, Diagnosis and Treatment",
+       "title_ar": "التهاب الشريان ذو الخلايا العملاقة: الأعراض والتشخيص والعلاج",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1183,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50581,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Takayasu Arteritis and Large-Vessel Disease",
+       "title_ar": "التهاب شريان تاكاياسو وأمراض الأوعية الكبيرة",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1172,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50536,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Polymyalgia Rheumatica: Diagnosis and Management",
+       "title_ar": "الألم العضلي الروماتزمي: التشخيص والعلاج",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1156,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49756,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Polyarteritis Nodosa and Kawasaki Disease: Medium- Vessel Vasculitis",
+       "title_ar": "التهاب الشرايين العقدي ومرض كاواساكي: التهاب الأوعية متوسطة الحجم",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1175,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49964,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Behcet Disease: Variable-Vessel Vasculitis",
+       "title_ar": "داء بهجت: التهاب أوعية متغيرة الحجم",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49724,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "ANCA and Small-Vessel Vasculitis",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgrheumpmr42",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "ANCA Testing and Pathogenesis of ANCA-Associated Vasculitis",
+       "title_ar": "اختبار ANCA ونشوء التهاب الأوعية المرتبط بـANCA",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1179,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Granulomatosis with Polyangiitis",
+       "title_ar": "الورم الحبيبي مع التهاب الأوعية المتعدد",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1179,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Microscopic Polyangiitis",
+       "title_ar": "التهاب الأوعية المجهري المتعدد",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1166,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Eosinophilic Granulomatosis with Polyangiitis",
+       "title_ar": "الورم الحبيبي اليوزيني مع التهاب الأوعية المتعدد",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1184,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Treatment of ANCA-Associated Vasculitis: Induction and Maintenance",
+       "title_ar": "علاج التهاب الأوعية المرتبط بـANCA: الاستهلال والصيانة",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "IgA Vasculitis, Cryoglobulinaemic Vasculitis and Other Small-Vessel Disorders",
+       "title_ar": "التهاب الأوعية بـIgA والتهاب الأوعية بالغلوبولينات البردية واضطرابات الأوعية الصغيرة الأخرى",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1171,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Inflammatory Myopathies",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgrheumpmr43",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Idiopathic Inflammatory Myopathies: Classification and Clinical Approach",
+       "title_ar": "اعتلالات العضلات الالتهابية مجهولة السبب: التصنيف والمنهجية الإكلينيكية",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1188,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Dermatomyositis: Skin, Muscle and Cancer",
+       "title_ar": "التهاب الجلد والعضلات: الجلد والعضلة والسرطان",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1204,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Antisynthetase Syndrome and Interstitial Lung Disease in Myositis",
+       "title_ar": "متلازمة الأجسام المضادة لسنثيتاز ومرض الرئة الخلالي في التهاب العضلات",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1186,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Immune-Mediated Necrotising Myopathy and Polymyositis",
+       "title_ar": "اعتلال العضلات النخري المناعي والتهاب العضلات المتعدد",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1192,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Inclusion Body Myositis and Myositis Overlap Syndromes",
+       "title_ar": "التهاب العضلات بالأجسام الاشتمالية ومتلازمات التداخل",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1179,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Myositis Treatment, Monitoring and Complications",
+       "title_ar": "علاج التهاب العضلات ومراقبته ومضاعفاته",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1169,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Gout and Crystal Arthritis",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgrheumpmr51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Gout: Pathogenesis, Clinical Features and Diagnosis",
+       "title_ar": "النقرس: النشوء والأعراض والتشخيص",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1206,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49367,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Gout: Management of Acute Attacks and Urate- Lowering Therapy",
+       "title_ar": "النقرس: علاج النوبات الحادة والعلاج الخافض لليورات",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1204,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50729,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Lifestyle, Comorbidity and Special Situations in Gout",
+       "title_ar": "نمط الحياة والأمراض المصاحبة والحالات الخاصة في النقرس",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1208,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50167,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Calcium Pyrophosphate Deposition Disease",
+       "title_ar": "داء ترسب بيروفوسفات الكالسيوم",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1201,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50001,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Septic Arthritis and Crystal Arthritis Differentials",
+       "title_ar": "التهاب المفصل الإنتاني والتشخيص التفريقي لالتهاب المفاصل البلوري",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1217,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50170,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Basic Calcium Phosphate, Oxalate and Metabolic Crystal Arthropathies",
+       "title_ar": "اعتلالات المفاصل البلورية: فوسفات الكالسيوم القاعدي والأوكسالات والأيضية",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1200,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50308,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Osteoarthritis and Osteoporosis",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgrheumpmr52",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Osteoarthritis: Pathogenesis, Features and Diagnosis",
+       "title_ar": "خشونة المفاصل: النشوء والأعراض والتشخيص",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1190,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Osteoarthritis: Management",
+       "title_ar": "خشونة المفاصل: العلاج",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1197,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Osteoporosis: Diagnosis, Fracture Risk and Evaluation",
+       "title_ar": "هشاشة العظام: التشخيص وخطر الكسر والتقييم",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1197,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Osteoporosis Treatment, Paget Disease and Osteomalacia",
+       "title_ar": "علاج هشاشة العظام وداء باجيت ولين العظام",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1208,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Fibromyalgia and Chronic Widespread Pain",
+       "title_ar": "الألم العضلي الليفي والألم المنتشر المزمن",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1191,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Back Pain, Soft-Tissue Rheumatism and Regional Pain Syndromes",
+       "title_ar": "ألم الظهر وروماتيزم الأنسجة الرخوة ومتلازمات الألم الموضعي",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1195,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Autoinflammatory and Rare Systemic Diseases",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgrheumpmr53",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Adult-Onset Still Disease and the Autoinflammatory Concept",
+       "title_ar": "داء ستيل لدى البالغين ومفهوم الالتهاب الذاتي",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1243,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Familial Mediterranean Fever and Periodic Fever Syndromes",
+       "title_ar": "حمى البحر المتوسط العائلية ومتلازمات الحمى الدورية",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1254,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "IgG4-Related Disease",
+       "title_ar": "المرض المرتبط بـIgG4",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1197,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Sarcoidosis: Rheumatological Features and Management",
+       "title_ar": "الساركويد: المظاهر الروماتيزمية والعلاج",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1210,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Relapsing Polychondritis, Cogan Syndrome and Related Disorders",
+       "title_ar": "التهاب الغضروف الناكس ومتلازمة كوغان والاضطرابات المرتبطة",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1181,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Amyloidosis and Systemic Disease in Rheumatology Practice",
+       "title_ar": "الداء النشواني والأمراض الجهازية في الممارسة الروماتيزمية",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1175,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Juvenile Idiopathic Arthritis",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgrheumpmr61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Juvenile Idiopathic Arthritis: Classification and Oligoarticular Disease",
+       "title_ar": "التهاب المفاصل مجهول السبب عند الأطفال: التصنيف والمرض قليل المفاصل",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1181,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50308,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Systemic JIA and Macrophage Activation Syndrome",
+       "title_ar": "التهاب المفاصل مجهول السبب الجهازي ومتلازمة تنشيط البلاعم",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1184,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50651,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Polyarticular JIA, Enthesitis-Related Arthritis and Psoriatic JIA",
+       "title_ar": "التهاب المفاصل مجهول السبب المتعدد المفاصل والتهاب المفاصل المرتبط بالأوتار والصدفي",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1193,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51334,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Disease-Modifying Antirheumatic Drugs",
+       "title_ar": "الأدوية المعدلة لمسار الأمراض الروماتيزمية",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1204,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50829,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Biologic and Targeted Synthetic Therapies",
+       "title_ar": "العلاجات البيولوجية والمصنعة الموجهة",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1204,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51465,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Glucocorticoids, Pregnancy, Vaccination and Special Populations",
+       "title_ar": "الكورتيكوستيرويدات والحمل والتطعيم والفئات الخاصة",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1212,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50926,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Rheumatology Procedures and Emergencies",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgrheumpmr62",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Rheumatological Emergencies",
+       "title_ar": "الطوارئ الروماتيزمية",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1190,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Synovial Fluid Analysis, Aspiration and Joint Injection",
+       "title_ar": "تحليل السائل الزليلي والبزل وحقن المفاصل",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1179,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Imaging in Rheumatology",
+       "title_ar": "التصوير في أمراض الروماتيزم",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Hypermobility, Ehlers-Danlos Syndromes and Heritable Connective Tissue Disorders",
+       "title_ar": "فرط حركة المفاصل ومتلازمات إهلرز-دانلوس واضطرابات النسيج الضام الوراثية",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1170,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Mixed Connective Tissue Disease, Undifferentiated CTD and Overlap Syndromes",
+       "title_ar": "مرض النسيج الضام المختلط والنسيج الضام غير المتمايز ومتلازمات التداخل",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1175,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Chronic Pain, Rehabilitation and Long-Term Care in Rheumatology",
+       "title_ar": "الألم المزمن والتأهيل والرعاية طويلة الأمد في الروماتيزم",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1176,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Infectious and Reactive Arthritis",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgrheumpmr63",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Viral and Reactive Arthritis",
+       "title_ar": "التهاب المفاصل الفيروسي والتفاعلي",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Brucellosis, Tuberculous and Lyme Arthritis",
+       "title_ar": "التهاب المفاصل البروسيلي والدرني ومرض لايم",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1163,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Drug-Induced and Paraneoplastic Rheumatic Syndromes",
+       "title_ar": "المتلازمات الروماتيزمية الدوائية والمصاحبة للأورام",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1182,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Lung, Heart and Eye Involvement in Rheumatic Disease",
+       "title_ar": "إصابة الرئة والقلب والعين في الأمراض الروماتيزمية",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1175,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Skin and Kidney Involvement in Rheumatic Disease",
+       "title_ar": "إصابة الجلد والكلى في الأمراض الروماتيزمية",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1171,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Outcome Measures, Treat-to-Target and Evidence in Rheumatology",
+       "title_ar": "مقاييس النتائج والعلاج الموجه للهدف والأدلة في الروماتيزم",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

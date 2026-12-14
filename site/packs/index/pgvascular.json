@@ -1,0 +1,319 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "1": {
+     "part_en": "Vascular Assessment and Imaging",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgvascular11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Vascular Assessment, Imaging and Risk Factor",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 770,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 88901,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "1": {
+     "part_en": "Peripheral Arterial Disease and Revascularisation",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgvascular21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Peripheral Arterial Disease, Revascularisation and",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 769,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 87811,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "1": {
+     "part_en": "Aortic Aneurysm and Dissection",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgvascular31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Aortic Aneurysm and Aortic Dissection",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 810,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 88981,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Carotid Disease and Surgery",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgvascular41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Carotid Disease and Cerebrovascular Surgery",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 753,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 86848,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Varicose Veins and Venous Insufficiency",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgvascular51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Varicose Veins and Chronic Venous Insufficiency",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 745,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 89539,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Venous Ulcers and Lymphoedema",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgvascular61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Venous Ulceration and Lymphoedema",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 776,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 88983,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "7": {
+   "parts": {
+    "1": {
+     "part_en": "Venous Thrombosis and Anticoagulation",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgvascular71",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Deep Vein Thrombosis, Anticoagulation and Inferior",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 816,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 91468,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "8": {
+   "parts": {
+    "1": {
+     "part_en": "Dialysis and Central Vascular Access",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgvascular81",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Vascular Access for Dialysis and Central Venous Access",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 747,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 88214,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "9": {
+   "parts": {
+    "1": {
+     "part_en": "Vascular Trauma",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgvascular91",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Vascular Trauma and Miscellaneous Vascular Disorders",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 890,
+       "words_ar": 0,
+       "pages": 6,
+       "bytes": 96936,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 6,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

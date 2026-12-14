@@ -1,0 +1,1622 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdiagnosticradiology11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Diagnostic Radiology (Postgraduate) — Imaging Physics, Contrast",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1668,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10073,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 3,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdiagnosticradiology12",
+     "lessons": [
+      {
+       "n": 9,
+       "title_en": "Ultrasound Wave Physics",
+       "title_ar": "Ultrasound Wave Physics",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1616,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9909,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Transducers and Image Formation",
+       "title_ar": "Transducers and Image Formation",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1668,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10073,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Doppler Ultrasound",
+       "title_ar": "Doppler Ultrasound",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1641,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9878,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "MRI Physics: Signals and Sequences",
+       "title_ar": "MRI Physics: Signals and Sequences",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1650,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9796,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "MRI Weighting and Common Sequences",
+       "title_ar": "MRI Weighting and Common Sequences",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1633,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10017,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "MRI Safety and Artefacts",
+       "title_ar": "MRI Safety and Artefacts",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1662,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10029,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "19_Explanation_EN.pdf",
+      "20_Explanation_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "Lessons/L20_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdiagnosticradiology13",
+     "lessons": [
+      {
+       "n": 15,
+       "title_en": "Iodinated Contrast Media: Types and Pharmacology",
+       "title_ar": "Iodinated Contrast Media: Types and Pharmacology",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1658,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10092,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Contrast Reactions and Their Management",
+       "title_ar": "Contrast Reactions and Their Management",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1679,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10109,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Contrast-Induced Nephropathy and Metformin",
+       "title_ar": "Contrast-Induced Nephropathy and Metformin",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1721,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10296,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Gadolinium-Based Contrast and Nephrogenic Systemic Fibrosis",
+       "title_ar": "Gadolinium-Based Contrast and Nephrogenic Systemic Fibrosis",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1769,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10205,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Radiation Dose and Measurement",
+       "title_ar": "Radiation Dose and Measurement",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1795,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10290,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 20,
+       "title_en": "Radiation Protection and Dose Optimization",
+       "title_ar": "Radiation Protection and Dose Optimization",
+       "en": "Lessons/L20_EN.pdf",
+       "ar": "",
+       "words_en": 1771,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10474,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgdiagnosticradiology11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 12034,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 318707,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgdiagnosticradiology12",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10046,
+       "words_ar": 0,
+       "pages": 33,
+       "bytes": 297097,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 33,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgdiagnosticradiology13",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10325,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 301381,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdiagnosticradiology21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Diagnostic Radiology (Postgraduate) — Chest and Cardiac Imaging",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1753,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10792,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 3,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdiagnosticradiology22",
+     "lessons": [
+      {
+       "n": 9,
+       "title_en": "High-Resolution CT Technique and the Normal Lobule",
+       "title_ar": "High-Resolution CT Technique and the Normal Lobule",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1766,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10400,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Patterns of Interstitial Lung Disease",
+       "title_ar": "Patterns of Interstitial Lung Disease",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1753,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10792,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "The Major Interstitial Diagnoses",
+       "title_ar": "The Major Interstitial Diagnoses",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1760,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10854,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "CT of Infection and Airway Disease",
+       "title_ar": "CT of Infection and Airway Disease",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1776,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10804,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Pulmonary Embolism and CT Pulmonary Angiography",
+       "title_ar": "Pulmonary Embolism and CT Pulmonary Angiography",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1787,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10616,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Lung Cancer on CT and Staging Basics",
+       "title_ar": "Lung Cancer on CT and Staging Basics",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1800,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10603,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "19_Explanation_EN.pdf",
+      "20_Explanation_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "Lessons/L20_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdiagnosticradiology23",
+     "lessons": [
+      {
+       "n": 15,
+       "title_en": "The Mediastinum: Compartments and Masses",
+       "title_ar": "The Mediastinum: Compartments and Masses",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1685,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9836,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "The Pleura: Effusion, Air and Tumor",
+       "title_ar": "The Pleura: Effusion, Air and Tumor",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1693,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9723,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Cardiac Imaging: The Plain Film",
+       "title_ar": "Cardiac Imaging: The Plain Film",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1719,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9841,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Pulmonary Vascularity and Pulmonary Edema",
+       "title_ar": "Pulmonary Vascularity and Pulmonary Edema",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1746,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10163,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "The Aorta and Great Vessels",
+       "title_ar": "The Aorta and Great Vessels",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1755,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9632,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 20,
+       "title_en": "Devices, Valves and the Postoperative Chest",
+       "title_ar": "Devices, Valves and the Postoperative Chest",
+       "en": "Lessons/L20_EN.pdf",
+       "ar": "",
+       "words_en": 1713,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9629,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgdiagnosticradiology21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10035,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 296504,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgdiagnosticradiology22",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 9306,
+       "words_ar": 0,
+       "pages": 33,
+       "bytes": 291191,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 33,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgdiagnosticradiology23",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 9310,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 288787,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "2": {
+     "part_en": "Abdominopelvic Imaging",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdiagnosticradiology32",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Diagnostic Radiology (Postgraduate) — Abdominopelvic and GI/GU",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1499,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9609,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 3,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Genitourinary and Pelvic Imaging",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "13_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdiagnosticradiology33",
+     "lessons": [
+      {
+       "n": 8,
+       "title_en": "Renal Masses and Renal Cell Carcinoma",
+       "title_ar": "Renal Masses and Renal Cell Carcinoma",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1525,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9782,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Hematuria and Urothelial Tumors",
+       "title_ar": "Hematuria and Urothelial Tumors",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1498,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9550,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Stones, Obstruction and Renal Infection",
+       "title_ar": "Stones, Obstruction and Renal Infection",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1499,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9609,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "The Adrenal Glands",
+       "title_ar": "The Adrenal Glands",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1477,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9785,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Prostate and the Male Pelvis",
+       "title_ar": "Prostate and the Male Pelvis",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1496,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9628,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "The Female Pelvis",
+       "title_ar": "The Female Pelvis",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1516,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9794,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "19_Explanation_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdiagnosticradiology31",
+     "lessons": [
+      {
+       "n": 14,
+       "title_en": "Small Bowel Obstruction",
+       "title_ar": "Small Bowel Obstruction",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1760,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10079,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Large Bowel Obstruction and Volvulus",
+       "title_ar": "Large Bowel Obstruction and Volvulus",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1786,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10190,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Perforation and Free Gas",
+       "title_ar": "Perforation and Free Gas",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1756,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10065,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Appendicitis and Diverticulitis",
+       "title_ar": "Appendicitis and Diverticulitis",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1727,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9904,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Bowel Ischemia and Inflammatory Bowel Disease",
+       "title_ar": "Bowel Ischemia and Inflammatory Bowel Disease",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1759,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10059,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "The Pediatric Acute Abdomen and Intussusception",
+       "title_ar": "The Pediatric Acute Abdomen and Intussusception",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1766,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10209,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgdiagnosticradiology31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 9322,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 288278,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Brain Imaging",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdiagnosticradiology41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Diagnostic Radiology (Postgraduate) — Neuroradiology: Brain",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1678,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10016,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 3,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Brain Masses and Inflammation",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "7_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdiagnosticradiology42",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Approach to the Brain Mass: Intra-axial or Extra-axial",
+       "title_ar": "Approach to the Brain Mass: Intra-axial or Extra-axial",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1642,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10189,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Gliomas and Other Primary Intra-axial Tumours",
+       "title_ar": "Gliomas and Other Primary Intra-axial Tumours",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1635,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10011,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Extra-axial and Sellar Tumours",
+       "title_ar": "Extra-axial and Sellar Tumours",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1682,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10122,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Metastases and the Ring-enhancing Lesion",
+       "title_ar": "Metastases and the Ring-enhancing Lesion",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1678,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10016,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "CNS Infection and Inflammation",
+       "title_ar": "CNS Infection and Inflammation",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1665,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10005,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "White Matter Disease: MS and Its Mimics",
+       "title_ar": "White Matter Disease: MS and Its Mimics",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1669,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10012,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Spine and Head-Neck Imaging",
+     "files": [
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdiagnosticradiology43",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Reading the Spine MRI: Anatomy and Approach",
+       "title_ar": "Reading the Spine MRI: Anatomy and Approach",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1735,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9713,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Stenosis, Radiculopathy and Cervical Myelopathy",
+       "title_ar": "Stenosis, Radiculopathy and Cervical Myelopathy",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1737,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9773,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Spinal Trauma Imaging",
+       "title_ar": "Spinal Trauma Imaging",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1671,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9604,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Spinal Tumours, Cord Compression and Infection",
+       "title_ar": "Spinal Tumours, Cord Compression and Infection",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1686,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9688,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Sinonasal, Skull Base and Temporal Bone Imaging",
+       "title_ar": "Sinonasal, Skull Base and Temporal Bone Imaging",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1702,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9797,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Neck Masses, Thyroid and Head and Neck Cancer Staging",
+       "title_ar": "Neck Masses, Thyroid and Head and Neck Cancer Staging",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1737,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9802,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Musculoskeletal Imaging",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdiagnosticradiology51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Diagnostic Radiology (Postgraduate) — Musculoskeletal Imaging:",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1683,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10082,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 3,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Imaging Arthritis and Osteoporosis",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "7_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdiagnosticradiology52",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Approach to Arthritis and Osteoarthritis Imaging",
+       "title_ar": "Approach to Arthritis and Osteoarthritis Imaging",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1620,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9818,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Rheumatoid Arthritis",
+       "title_ar": "Rheumatoid Arthritis",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1629,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10043,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Seronegative Spondyloarthropathies",
+       "title_ar": "Seronegative Spondyloarthropathies",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1611,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9957,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Crystal and Infectious Arthritis",
+       "title_ar": "Crystal and Infectious Arthritis",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1683,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10082,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Osteoporosis and Bone Densitometry",
+       "title_ar": "Osteoporosis and Bone Densitometry",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1732,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9994,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Metabolic and Endocrine Bone Disease",
+       "title_ar": "Metabolic and Endocrine Bone Disease",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1690,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10266,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Bone and Soft-Tissue Tumours",
+     "files": [
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdiagnosticradiology53",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Approach to Bone Tumours",
+       "title_ar": "Approach to Bone Tumours",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1722,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9609,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Benign Bone Tumours and Tumour Like Lesions",
+       "title_ar": "Benign Bone Tumours and Tumour Like Lesions",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1753,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10048,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Osteosarcoma and Chondrosarcoma",
+       "title_ar": "Osteosarcoma and Chondrosarcoma",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1722,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9908,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Ewing Sarcoma, Lymphoma and Other Malignant Bone Tumours",
+       "title_ar": "Ewing Sarcoma, Lymphoma and Other Malignant Bone Tumours",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1751,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10146,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Soft Tissue Tumours of the Musculoskeletal System",
+       "title_ar": "Soft Tissue Tumours of the Musculoskeletal System",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1732,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9929,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Skeletal Metastases and Myeloma",
+       "title_ar": "Skeletal Metastases and Myeloma",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1755,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9864,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Breast Imaging and Biopsy",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "2_Explanation_EN.pdf",
+      "3_Explanation_EN.pdf",
+      "4_Explanation_EN.pdf",
+      "5_Explanation_EN.pdf",
+      "6_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdiagnosticradiology61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Screening Mammography and Digital Breast Tomosynthesis",
+       "title_ar": "Screening Mammography and Digital Breast Tomosynthesis",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1567,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9664,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "The BI-RADS Lexicon and Final Assessment Categories",
+       "title_ar": "The BI-RADS Lexicon and Final Assessment Categories",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1632,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9888,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Breast Ultrasound: Technique, Cysts and Solid Masses",
+       "title_ar": "Breast Ultrasound: Technique, Cysts and Solid Masses",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1636,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9902,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Breast MRI: Indications, Technique and Interpretation",
+       "title_ar": "Breast MRI: Indications, Technique and Interpretation",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1669,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10053,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Image-Guided Breast Biopsy and Localisation",
+       "title_ar": "Image-Guided Breast Biopsy and Localisation",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1665,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9868,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Breast Density, Benign Disease and Risk Assessment",
+       "title_ar": "Breast Density, Benign Disease and Risk Assessment",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1649,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 9972,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Paediatric Imaging",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdiagnosticradiology62",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Diagnostic Radiology (Postgraduate) — Pediatric Imaging (Part 2/3)",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1730,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10349,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 3,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Vascular and Interventional Imaging",
+     "files": [
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgdiagnosticradiology63",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Vascular Imaging: Ultrasound, CTA, MRA and Catheter Angiography",
+       "title_ar": "Vascular Imaging: Ultrasound, CTA, MRA and Catheter Angiography",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1734,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10288,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Peripheral Arterial Disease and Endovascular Revascularisation",
+       "title_ar": "Peripheral Arterial Disease and Endovascular Revascularisation",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1717,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10363,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Embolisation: Agents, Techniques and Clinical Applications",
+       "title_ar": "Embolisation: Agents, Techniques and Clinical Applications",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1697,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10264,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Venous Disease: DVT, Pulmonary Embolism and IVC Filters",
+       "title_ar": "Venous Disease: DVT, Pulmonary Embolism and IVC Filters",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1725,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10008,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Percutaneous Biopsy, Drainage and Biliary Intervention",
+       "title_ar": "Percutaneous Biopsy, Drainage and Biliary Intervention",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1730,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10454,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Image-Guided Tumour Ablation and Liver Directed Therapy",
+       "title_ar": "Image-Guided Tumour Ablation and Liver Directed Therapy",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1766,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 10399,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

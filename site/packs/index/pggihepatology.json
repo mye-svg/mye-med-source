@@ -1,0 +1,1052 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "1": {
+     "part_en": "Oesophagus and Stomach",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pggihepatology11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Gastroenterology and Hepatology (Postgraduate) —",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 2827,
+       "words_ar": 0,
+       "pages": 6,
+       "bytes": 525995,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json",
+       "question_bank_EN.pdf",
+       "question_bank_AR.pdf"
+      ],
+      "bilingual": true
+     },
+     "title_provenance": "title-single-lesson-52",
+     "pages": 6,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2: The Stomach, Acid and Peptic Ulcer Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pggihepatology12",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Acid Secretion, Mucosal Defence and Peptic Ulceration",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 2754,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 42716,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Gastritis, Dyspepsia and the Consequences of Gastric Surgery",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 2750,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 42885,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Part 3: Cancer of the Oesophagus and Stomach, and Upper Gastrointestinal Bleeding",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pggihepatology13",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Oesophageal and Gastric Cancer",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 2765,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 42652,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Upper Gastrointestinal Bleeding",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 2749,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 42580,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "1": {
+     "part_en": "Intestines",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pggihepatology21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Gastroenterology and Hepatology (Postgraduate) —",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 5084,
+       "words_ar": 0,
+       "pages": 10,
+       "bytes": 953374,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json",
+       "question_bank_EN.pdf",
+       "question_bank_AR.pdf"
+      ],
+      "bilingual": true
+     },
+     "title_provenance": "title-single-lesson-52",
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2: Inflammatory Bowel Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pggihepatology22",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Inflammatory Bowel Disease: Epidemiology and Pathogenesis",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 1206,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 35087,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Patterns, Diagnosis and Assessment",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 1213,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 35273,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Acute Severe Colitis and Medical Treatment",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 1219,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 35025,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Surgery, Extraintestinal Disease and Surveillance",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 1409,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 35824,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Diarrhoea and Colorectal Cancer",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pggihepatology23",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Acute Diarrhoea: Assessment and Treatment",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 1330,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 35661,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Chronic Diarrhoea and the Investigation of Malabsorption",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 1178,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 34944,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Colorectal Cancer: Screening and Surveillance",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 1431,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 35639,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Colorectal Cancer: Staging, Treatment and Follow-Up",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 1243,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 35080,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "1": {
+     "part_en": "Liver Injury and Cirrhosis",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pggihepatology31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Gastroenterology and Hepatology — Chapter 3: Liver injury",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3603,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 667177,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json",
+       "question_bank_EN.pdf",
+       "question_bank_AR.pdf"
+      ],
+      "bilingual": true
+     },
+     "title_provenance": "title-single-lesson-52",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Liver Injury and Cirrhosis",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pggihepatology32",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Chapter 3: Liver injury and cirrhosis (part 1–2)",
+       "title_ar": "الفصل الثالث: إصابة الكبد والتشمع الكبدي (الجزء 1–2)",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3603,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 667177,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Liver Injury and Cirrhosis",
+     "files": [
+      "2_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pggihepatology33",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Chapter 3: Liver injury and cirrhosis (part 3)",
+       "title_ar": "الفصل الثالث: إصابة الكبد والتشمع الكبدي (الجزء 3)",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1443,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 287529,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Biliary and Pancreatic Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pggihepatology41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Gastroenterology and Hepatology — Chapter 4: Biliary and",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3199,
+       "words_ar": 0,
+       "pages": 8,
+       "bytes": 612039,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 8,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Biliary and Pancreatic Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pggihepatology42",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Chapter 4: Biliary and pancreatic disease (part 1–2)",
+       "title_ar": "الفصل الرابع: أمراض القنوات الصفراوية والبنكرياس (الجزء 1–2)",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3199,
+       "words_ar": 0,
+       "pages": 8,
+       "bytes": 612039,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 8,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Biliary and Pancreatic Disease",
+     "files": [
+      "2_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pggihepatology43",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Chapter 4: Biliary and pancreatic disease (part 3)",
+       "title_ar": "الفصل الرابع: أمراض القنوات الصفراوية والبنكرياس (الجزء 3)",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1498,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 302454,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Acute Abdomen and Surgical Gastroenterology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pggihepatology51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Gastroenterology and Hepatology — Chapter 5: Acute",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3716,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 698462,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Acute Abdomen and Surgical Gastroenterology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pggihepatology52",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Chapter 5: Acute abdomen and surgical gastroenterology (part 1–2)",
+       "title_ar": "الفصل الخامس: البطن الحاد والجهاز الهضمي الجراحي (الجزء 1–2)",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 3716,
+       "words_ar": 0,
+       "pages": 9,
+       "bytes": 698462,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 9,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Acute Abdomen and Surgical Gastroenterology",
+     "files": [
+      "2_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pggihepatology53",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Chapter 5: Acute abdomen and surgical gastroenterology (part 3)",
+       "title_ar": "الفصل الخامس: البطن الحاد والجهاز الهضمي الجراحي (الجزء 3)",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1666,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 323849,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-single-lesson-52",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Liver Failure and Masses",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pggihepatology61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Chapter 6: Liver failure, masses and transplantation (part 1)",
+       "title_ar": "الفصل السادس: فشل الكبد والكتل والزرع (الجزء 1)",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1671,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 330534,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2: Liver Masses and Vascular Disorders",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_pggihepatology62",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Focal Liver Lesions: Approach, Imaging and Benign Tumours",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 1559,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 36886,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Hepatocellular Carcinoma: Epidemiology, Surveillance, Diagnosis and Staging",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 1537,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 36802,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Hepatocellular Carcinoma: Curative, Locoregional and Systemic Treatment",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 1505,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 36884,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Cholangiocarcinoma, Gallbladder Cancer and Biliary Tumours",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 1515,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 37131,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Liver Metastases, Liver Abscess, Hydatid Disease and Polycystic Liver Disease",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 1487,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 37083,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Hepatic Vascular Disorders: Budd-Chiari, Portal Vein Thrombosis and Sinusoidal Obstruction",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 1501,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 37219,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Liver Transplantation",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pggihepatology63",
+     "lessons": [
+      {
+       "n": 8,
+       "title_en": "Indications and timing",
+       "title_ar": "الدواعي والتوقيت",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1580,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Contraindications and evaluation",
+       "title_ar": "موانع الزراعة والتقييم",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1443,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Donors, allocation and organ preservation",
+       "title_ar": "المتبرعون والتوزيع وحفظ الأعضاء",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1483,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Early complications after transplantation",
+       "title_ar": "المضاعفات المبكرة بعد الزراعة",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1430,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Immunosuppression and rejection",
+       "title_ar": "كبت المناعة والرفض",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1430,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Long-term outcomes and complications",
+       "title_ar": "النتائج طويلة الأمد والمضاعفات",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1420,
+       "words_ar": 0,
+       "pages": 3,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 18,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "7": {
+   "parts": {
+    "1": {
+     "part_en": "Therapeutic GI Endoscopy",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pggihepatology71",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "GI Endoscopy and Therapeutic Procedures",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 794,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 80754,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "8": {
+   "parts": {
+    "1": {
+     "part_en": "Gut Motility and Functional Disorders",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pggihepatology81",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Motility and Functional GI Disorders",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 802,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 81032,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "9": {
+   "parts": {
+    "1": {
+     "part_en": "Gastrointestinal and Liver Nutrition",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pggihepatology91",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Nutrition in Gastrointestinal and Liver Disease",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 776,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 79905,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

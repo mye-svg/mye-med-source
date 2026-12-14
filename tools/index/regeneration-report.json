@@ -1,0 +1,1060 @@
+{
+ "recorded_on": "2026-12-14",
+ "engine": "pymupdf 1.28.2",
+ "rule": "latin-tokens-v1 (Arabic excluded); a row where the two engines differ by more than 5 percent is unverifiable and keeps its old value, marked",
+ "totals": {
+  "rows": 17214,
+  "corrected": 13635,
+  "unverifiable": 878,
+  "subjects": 96
+ },
+ "subjects": {
+  "anat.json": {
+   "rows": 403,
+   "corrected": 92,
+   "unverifiable": 35,
+   "largest": [
+    793,
+    "ch4 p1 L1",
+    20311,
+    21104
+   ]
+  },
+  "anes.json": {
+   "rows": 176,
+   "corrected": 158,
+   "unverifiable": 18,
+   "largest": [
+    495,
+    "ch1 p3 L6",
+    0,
+    495
+   ]
+  },
+  "bio.json": {
+   "rows": 343,
+   "corrected": 342,
+   "unverifiable": 1,
+   "largest": [
+    552,
+    "ch9 p1 L2",
+    0,
+    552
+   ]
+  },
+  "chest.json": {
+   "rows": 36,
+   "corrected": 36,
+   "unverifiable": 0,
+   "largest": [
+    14362,
+    "ch3 p1 L3",
+    0,
+    14362
+   ]
+  },
+  "community.json": {
+   "rows": 250,
+   "corrected": 236,
+   "unverifiable": 5,
+   "largest": [
+    19691,
+    "ch3 p3 L8",
+    56,
+    19747
+   ]
+  },
+  "ctsurg.json": {
+   "rows": 126,
+   "corrected": 76,
+   "unverifiable": 0,
+   "largest": [
+    6848,
+    "ch6 p3 L1",
+    0,
+    6848
+   ]
+  },
+  "cvs.json": {
+   "rows": 452,
+   "corrected": 313,
+   "unverifiable": 139,
+   "largest": [
+    1038,
+    "ch1 p3 L1",
+    1538,
+    500
+   ]
+  },
+  "derm.json": {
+   "rows": 306,
+   "corrected": 306,
+   "unverifiable": 0,
+   "largest": [
+    55,
+    "ch1 p1 L15",
+    657,
+    712
+   ]
+  },
+  "endo.json": {
+   "rows": 270,
+   "corrected": 270,
+   "unverifiable": 0,
+   "largest": [
+    839,
+    "ch1 p2 L1",
+    0,
+    839
+   ]
+  },
+  "ent.json": {
+   "rows": 180,
+   "corrected": 112,
+   "unverifiable": 0,
+   "largest": [
+    524,
+    "ch4 p1 L1",
+    0,
+    524
+   ]
+  },
+  "er.json": {
+   "rows": 180,
+   "corrected": 161,
+   "unverifiable": 0,
+   "largest": [
+    13,
+    "ch6 p2 L7",
+    544,
+    531
+   ]
+  },
+  "fam.json": {
+   "rows": 180,
+   "corrected": 85,
+   "unverifiable": 95,
+   "largest": [
+    83,
+    "ch1 p2 L2",
+    591,
+    674
+   ]
+  },
+  "forensic.json": {
+   "rows": 208,
+   "corrected": 204,
+   "unverifiable": 0,
+   "largest": [
+    903,
+    "ch2 p2 L8",
+    0,
+    903
+   ]
+  },
+  "genmed.json": {
+   "rows": 200,
+   "corrected": 53,
+   "unverifiable": 3,
+   "largest": [
+    267,
+    "ch4 p1 L3",
+    498,
+    765
+   ]
+  },
+  "geri.json": {
+   "rows": 180,
+   "corrected": 32,
+   "unverifiable": 0,
+   "largest": [
+    2,
+    "ch1 p3 L2",
+    704,
+    706
+   ]
+  },
+  "git.json": {
+   "rows": 270,
+   "corrected": 270,
+   "unverifiable": 0,
+   "largest": [
+    789,
+    "ch5 p3 L6",
+    0,
+    789
+   ]
+  },
+  "heme.json": {
+   "rows": 270,
+   "corrected": 270,
+   "unverifiable": 0,
+   "largest": [
+    790,
+    "ch1 p1 L1",
+    0,
+    790
+   ]
+  },
+  "hist.json": {
+   "rows": 198,
+   "corrected": 195,
+   "unverifiable": 0,
+   "largest": [
+    677,
+    "ch3 p1 L14",
+    0,
+    677
+   ]
+  },
+  "imed.json": {
+   "rows": 446,
+   "corrected": 379,
+   "unverifiable": 0,
+   "largest": [
+    632,
+    "ch2 p3 L4",
+    0,
+    632
+   ]
+  },
+  "int-med.json": {
+   "rows": 30,
+   "corrected": 14,
+   "unverifiable": 16,
+   "largest": [
+    14856,
+    "ch1 p1 L1",
+    0,
+    14856
+   ]
+  },
+  "metab.json": {
+   "rows": 324,
+   "corrected": 46,
+   "unverifiable": 18,
+   "largest": [
+    7413,
+    "ch1 p2 L2",
+    532,
+    7945
+   ]
+  },
+  "micro.json": {
+   "rows": 352,
+   "corrected": 352,
+   "unverifiable": 0,
+   "largest": [
+    10506,
+    "ch1 p2 L1",
+    0,
+    10506
+   ]
+  },
+  "msk.json": {
+   "rows": 265,
+   "corrected": 0,
+   "unverifiable": 265,
+   "largest": null
+  },
+  "nerv.json": {
+   "rows": 270,
+   "corrected": 216,
+   "unverifiable": 0,
+   "largest": [
+    662,
+    "ch1 p1 L18",
+    0,
+    662
+   ]
+  },
+  "neuro.json": {
+   "rows": 180,
+   "corrected": 85,
+   "unverifiable": 0,
+   "largest": [
+    49,
+    "ch4 p3 L7",
+    516,
+    565
+   ]
+  },
+  "nsurg.json": {
+   "rows": 180,
+   "corrected": 86,
+   "unverifiable": 0,
+   "largest": [
+    12,
+    "ch3 p2 L10",
+    521,
+    533
+   ]
+  },
+  "nucmed.json": {
+   "rows": 174,
+   "corrected": 92,
+   "unverifiable": 0,
+   "largest": [
+    510,
+    "ch1 p1 L6",
+    0,
+    510
+   ]
+  },
+  "obgyn.json": {
+   "rows": 180,
+   "corrected": 171,
+   "unverifiable": 0,
+   "largest": [
+    521,
+    "ch2 p2 L10",
+    0,
+    521
+   ]
+  },
+  "onco.json": {
+   "rows": 180,
+   "corrected": 76,
+   "unverifiable": 84,
+   "largest": [
+    82,
+    "ch5 p1 L10",
+    659,
+    741
+   ]
+  },
+  "ophth.json": {
+   "rows": 180,
+   "corrected": 116,
+   "unverifiable": 44,
+   "largest": [
+    23,
+    "ch2 p1 L3",
+    463,
+    440
+   ]
+  },
+  "ortho.json": {
+   "rows": 180,
+   "corrected": 78,
+   "unverifiable": 0,
+   "largest": [
+    520,
+    "ch1 p1 L10",
+    0,
+    520
+   ]
+  },
+  "pall.json": {
+   "rows": 193,
+   "corrected": 112,
+   "unverifiable": 13,
+   "largest": [
+    458,
+    "ch3 p2 L6",
+    0,
+    458
+   ]
+  },
+  "parasit.json": {
+   "rows": 216,
+   "corrected": 188,
+   "unverifiable": 0,
+   "largest": [
+    815,
+    "ch3 p3 L13",
+    0,
+    815
+   ]
+  },
+  "pat.json": {
+   "rows": 370,
+   "corrected": 364,
+   "unverifiable": 2,
+   "largest": [
+    545,
+    "ch4 p2 L1",
+    0,
+    545
+   ]
+  },
+  "peds.json": {
+   "rows": 180,
+   "corrected": 163,
+   "unverifiable": 0,
+   "largest": [
+    12361,
+    "ch1 p1 L2",
+    0,
+    12361
+   ]
+  },
+  "pedsg.json": {
+   "rows": 180,
+   "corrected": 96,
+   "unverifiable": 0,
+   "largest": [
+    515,
+    "ch3 p1 L5",
+    0,
+    515
+   ]
+  },
+  "pganatpath.json": {
+   "rows": 46,
+   "corrected": 46,
+   "unverifiable": 0,
+   "largest": [
+    880,
+    "ch1 p1 L1",
+    1979,
+    1099
+   ]
+  },
+  "pgandrology.json": {
+   "rows": 9,
+   "corrected": 9,
+   "unverifiable": 0,
+   "largest": [
+    762,
+    "ch6 p1 L1",
+    1632,
+    870
+   ]
+  },
+  "pganes.json": {
+   "rows": 115,
+   "corrected": 87,
+   "unverifiable": 0,
+   "largest": [
+    256,
+    "ch1 p1 L1",
+    15262,
+    15006
+   ]
+  },
+  "pganesicu.json": {
+   "rows": 96,
+   "corrected": 73,
+   "unverifiable": 0,
+   "largest": [
+    2,
+    "ch1 p1 L4",
+    1178,
+    1180
+   ]
+  },
+  "pgappliedepi.json": {
+   "rows": 6,
+   "corrected": 6,
+   "unverifiable": 0,
+   "largest": [
+    507,
+    "ch1 p1 L1",
+    1189,
+    682
+   ]
+  },
+  "pgaudiovest.json": {
+   "rows": 149,
+   "corrected": 127,
+   "unverifiable": 22,
+   "largest": [
+    13916,
+    "ch3 p2 L1",
+    0,
+    13916
+   ]
+  },
+  "pgcard.json": {
+   "rows": 113,
+   "corrected": 96,
+   "unverifiable": 0,
+   "largest": [
+    2534,
+    "ch1 p1 L1",
+    7525,
+    4991
+   ]
+  },
+  "pgcardsurg.json": {
+   "rows": 205,
+   "corrected": 205,
+   "unverifiable": 0,
+   "largest": [
+    790,
+    "ch5 p1 L1",
+    1688,
+    898
+   ]
+  },
+  "pgchest.json": {
+   "rows": 67,
+   "corrected": 65,
+   "unverifiable": 0,
+   "largest": [
+    24814,
+    "ch5 p3 L16",
+    1430,
+    26244
+   ]
+  },
+  "pgchildpsych.json": {
+   "rows": 369,
+   "corrected": 369,
+   "unverifiable": 0,
+   "largest": [
+    683,
+    "ch4 p1 L1",
+    1476,
+    793
+   ]
+  },
+  "pgclinicalhematology.json": {
+   "rows": 97,
+   "corrected": 66,
+   "unverifiable": 0,
+   "largest": [
+    1358,
+    "ch2 p3 L2",
+    0,
+    1358
+   ]
+  },
+  "pgclinicalinfectiousdiseases.json": {
+   "rows": 99,
+   "corrected": 84,
+   "unverifiable": 0,
+   "largest": [
+    692,
+    "ch1 p1 L1",
+    13475,
+    12783
+   ]
+  },
+  "pgclinicalpathology.json": {
+   "rows": 384,
+   "corrected": 384,
+   "unverifiable": 0,
+   "largest": [
+    14077,
+    "ch1 p2 L1",
+    0,
+    14077
+   ]
+  },
+  "pgcriticalcare.json": {
+   "rows": 100,
+   "corrected": 76,
+   "unverifiable": 0,
+   "largest": [
+    990,
+    "ch1 p3 L1",
+    16243,
+    15253
+   ]
+  },
+  "pgdermatology.json": {
+   "rows": 106,
+   "corrected": 93,
+   "unverifiable": 0,
+   "largest": [
+    5294,
+    "ch1 p1 L1",
+    12204,
+    6910
+   ]
+  },
+  "pgdiagnosticradiology.json": {
+   "rows": 85,
+   "corrected": 7,
+   "unverifiable": 0,
+   "largest": [
+    207,
+    "ch1 p1 L1",
+    12241,
+    12034
+   ]
+  },
+  "pgemer.json": {
+   "rows": 88,
+   "corrected": 70,
+   "unverifiable": 0,
+   "largest": [
+    91,
+    "ch5 p2 L1",
+    1143,
+    1234
+   ]
+  },
+  "pgent.json": {
+   "rows": 113,
+   "corrected": 100,
+   "unverifiable": 0,
+   "largest": [
+    4776,
+    "ch1 p1 L1",
+    10906,
+    6130
+   ]
+  },
+  "pgep.json": {
+   "rows": 209,
+   "corrected": 209,
+   "unverifiable": 0,
+   "largest": [
+    759,
+    "ch1 p1 L1",
+    1710,
+    951
+   ]
+  },
+  "pger.json": {
+   "rows": 116,
+   "corrected": 85,
+   "unverifiable": 0,
+   "largest": [
+    266,
+    "ch1 p1 L1",
+    13149,
+    12883
+   ]
+  },
+  "pgfamilymedicine.json": {
+   "rows": 97,
+   "corrected": 51,
+   "unverifiable": 0,
+   "largest": [
+    5330,
+    "ch1 p1 L1",
+    12181,
+    6851
+   ]
+  },
+  "pgfamplan.json": {
+   "rows": 205,
+   "corrected": 205,
+   "unverifiable": 0,
+   "largest": [
+    783,
+    "ch5 p1 L1",
+    1678,
+    895
+   ]
+  },
+  "pgforensic.json": {
+   "rows": 205,
+   "corrected": 205,
+   "unverifiable": 0,
+   "largest": [
+    752,
+    "ch4 p1 L1",
+    1580,
+    828
+   ]
+  },
+  "pggihepatology.json": {
+   "rows": 39,
+   "corrected": 35,
+   "unverifiable": 0,
+   "largest": [
+    2765,
+    "ch1 p3 L1",
+    0,
+    2765
+   ]
+  },
+  "pgimed.json": {
+   "rows": 112,
+   "corrected": 103,
+   "unverifiable": 0,
+   "largest": [
+    2599,
+    "ch1 p2 L1",
+    7595,
+    4996
+   ]
+  },
+  "pginfcontrol.json": {
+   "rows": 9,
+   "corrected": 9,
+   "unverifiable": 0,
+   "largest": [
+    683,
+    "ch9 p1 L1",
+    1584,
+    901
+   ]
+  },
+  "pgmedicaloncology.json": {
+   "rows": 57,
+   "corrected": 52,
+   "unverifiable": 0,
+   "largest": [
+    2487,
+    "ch1 p2 L1",
+    0,
+    2487
+   ]
+  },
+  "pgneo.json": {
+   "rows": 82,
+   "corrected": 78,
+   "unverifiable": 0,
+   "largest": [
+    678,
+    "ch1 p1 L1",
+    0,
+    678
+   ]
+  },
+  "pgneph.json": {
+   "rows": 112,
+   "corrected": 91,
+   "unverifiable": 0,
+   "largest": [
+    2491,
+    "ch1 p1 L1",
+    7268,
+    4777
+   ]
+  },
+  "pgneurology.json": {
+   "rows": 63,
+   "corrected": 56,
+   "unverifiable": 0,
+   "largest": [
+    1278,
+    "ch2 p2 L1",
+    0,
+    1278
+   ]
+  },
+  "pgneurosurgery.json": {
+   "rows": 85,
+   "corrected": 13,
+   "unverifiable": 0,
+   "largest": [
+    240,
+    "ch3 p1 L1",
+    10513,
+    10273
+   ]
+  },
+  "pgnutrition.json": {
+   "rows": 6,
+   "corrected": 0,
+   "unverifiable": 6,
+   "largest": null
+  },
+  "pgobgyn.json": {
+   "rows": 103,
+   "corrected": 103,
+   "unverifiable": 0,
+   "largest": [
+    673,
+    "ch9 p1 L1",
+    1455,
+    782
+   ]
+  },
+  "pgophthalmology.json": {
+   "rows": 113,
+   "corrected": 103,
+   "unverifiable": 0,
+   "largest": [
+    4896,
+    "ch1 p1 L1",
+    11336,
+    6440
+   ]
+  },
+  "pgortho.json": {
+   "rows": 126,
+   "corrected": 119,
+   "unverifiable": 0,
+   "largest": [
+    1130,
+    "ch5 p3 L1",
+    14971,
+    13841
+   ]
+  },
+  "pgpediatricsurgery.json": {
+   "rows": 83,
+   "corrected": 11,
+   "unverifiable": 0,
+   "largest": [
+    143,
+    "ch2 p2 L1",
+    9562,
+    9419
+   ]
+  },
+  "pgpedonc.json": {
+   "rows": 450,
+   "corrected": 450,
+   "unverifiable": 0,
+   "largest": [
+    545,
+    "ch8 p1 L1",
+    0,
+    545
+   ]
+  },
+  "pgpeds.json": {
+   "rows": 74,
+   "corrected": 74,
+   "unverifiable": 0,
+   "largest": [
+    817,
+    "ch9 p1 L1",
+    1780,
+    963
+   ]
+  },
+  "pgplastic.json": {
+   "rows": 9,
+   "corrected": 9,
+   "unverifiable": 0,
+   "largest": [
+    714,
+    "ch5 p1 L1",
+    1539,
+    825
+   ]
+  },
+  "pgpsych.json": {
+   "rows": 122,
+   "corrected": 92,
+   "unverifiable": 0,
+   "largest": [
+    315,
+    "ch4 p3 L1",
+    15208,
+    14893
+   ]
+  },
+  "pgradonc.json": {
+   "rows": 205,
+   "corrected": 205,
+   "unverifiable": 0,
+   "largest": [
+    782,
+    "ch3 p1 L1",
+    1695,
+    913
+   ]
+  },
+  "pgrheumpmr.json": {
+   "rows": 99,
+   "corrected": 92,
+   "unverifiable": 0,
+   "largest": [
+    706,
+    "ch1 p2 L1",
+    11689,
+    10983
+   ]
+  },
+  "pgsurg.json": {
+   "rows": 126,
+   "corrected": 101,
+   "unverifiable": 0,
+   "largest": [
+    971,
+    "ch1 p3 L1",
+    14719,
+    13748
+   ]
+  },
+  "pgsurgonc.json": {
+   "rows": 91,
+   "corrected": 91,
+   "unverifiable": 0,
+   "largest": [
+    694,
+    "ch1 p1 L1",
+    1433,
+    739
+   ]
+  },
+  "pgthoracic.json": {
+   "rows": 205,
+   "corrected": 205,
+   "unverifiable": 0,
+   "largest": [
+    770,
+    "ch3 p1 L1",
+    1626,
+    856
+   ]
+  },
+  "pgtransfusion.json": {
+   "rows": 300,
+   "corrected": 300,
+   "unverifiable": 0,
+   "largest": [
+    602,
+    "ch6 p4 L2",
+    0,
+    602
+   ]
+  },
+  "pguro.json": {
+   "rows": 124,
+   "corrected": 98,
+   "unverifiable": 0,
+   "largest": [
+    1026,
+    "ch4 p1 L1",
+    17018,
+    15992
+   ]
+  },
+  "pgvascular.json": {
+   "rows": 9,
+   "corrected": 9,
+   "unverifiable": 0,
+   "largest": [
+    770,
+    "ch9 p1 L1",
+    1660,
+    890
+   ]
+  },
+  "pharm.json": {
+   "rows": 345,
+   "corrected": 345,
+   "unverifiable": 0,
+   "largest": [
+    525,
+    "ch4 p2 L14",
+    249,
+    774
+   ]
+  },
+  "phys.json": {
+   "rows": 532,
+   "corrected": 398,
+   "unverifiable": 72,
+   "largest": [
+    15300,
+    "ch3 p3 L1",
+    0,
+    15300
+   ]
+  },
+  "plastics.json": {
+   "rows": 172,
+   "corrected": 112,
+   "unverifiable": 0,
+   "largest": [
+    463,
+    "ch5 p1 L1",
+    0,
+    463
+   ]
+  },
+  "postgrad.json": {
+   "rows": 72,
+   "corrected": 72,
+   "unverifiable": 0,
+   "largest": [
+    730,
+    "ch1 p1 L1",
+    0,
+    730
+   ]
+  },
+  "psych.json": {
+   "rows": 180,
+   "corrected": 160,
+   "unverifiable": 20,
+   "largest": [
+    55,
+    "ch6 p1 L10",
+    363,
+    418
+   ]
+  },
+  "radio.json": {
+   "rows": 180,
+   "corrected": 174,
+   "unverifiable": 0,
+   "largest": [
+    72,
+    "ch1 p3 L10",
+    535,
+    607
+   ]
+  },
+  "renal.json": {
+   "rows": 270,
+   "corrected": 270,
+   "unverifiable": 0,
+   "largest": [
+    615,
+    "ch5 p2 L1",
+    0,
+    615
+   ]
+  },
+  "repro.json": {
+   "rows": 270,
+   "corrected": 270,
+   "unverifiable": 0,
+   "largest": [
+    627,
+    "ch5 p1 L1",
+    0,
+    627
+   ]
+  },
+  "resp.json": {
+   "rows": 432,
+   "corrected": 432,
+   "unverifiable": 0,
+   "largest": [
+    570,
+    "ch2 p3 L14",
+    0,
+    570
+   ]
+  },
+  "rheum.json": {
+   "rows": 180,
+   "corrected": 132,
+   "unverifiable": 0,
+   "largest": [
+    562,
+    "ch1 p3 L6",
+    0,
+    562
+   ]
+  },
+  "surg.json": {
+   "rows": 210,
+   "corrected": 72,
+   "unverifiable": 20,
+   "largest": [
+    22445,
+    "ch1 p1 L4",
+    703,
+    23148
+   ]
+  },
+  "trop.json": {
+   "rows": 180,
+   "corrected": 136,
+   "unverifiable": 0,
+   "largest": [
+    558,
+    "ch1 p3 L5",
+    0,
+    558
+   ]
+  }
+ },
+ "note": "Every replaced value is in tools/index/superseded-numbers.json. Unverifiable rows kept their old numbers and carry unverified with the reason; no zero was written anywhere."
+}

@@ -1,0 +1,1837 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "1": {
+     "part_en": "Part 1: Acute Medical Emergencies - Assessment and Resuscitation",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Bank/question_bank_EN.pdf",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_pgimed11",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "question_bank_AR.pdf",
+       "question_bank_EN.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "The Acutely Unwell Adult: ABCDE and the First Hour",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 1250,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 63141,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Shock: Types, Recognition and Resuscitation",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 1184,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 62883,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Acute Kidney Injury and the Electrolyte Emergencies",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 1276,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 64074,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Acute Breathlessness in the Medical Patient",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 1202,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 62963,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "The Acute Abdomen for the Physician",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 1199,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 62782,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Delirium, Agitation and the Confused Patient",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 1259,
+       "words_ar": 0,
+       "pages": 3,
+       "bytes": 63747,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 14,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgimed12",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Syncope",
+       "title_ar": "الإغماء",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1257,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Undifferentiated Chest Pain",
+       "title_ar": "ألم الصدر غير محدد السبب",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1185,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51378,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Anaphylaxis",
+       "title_ar": "التأق",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1158,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 52233,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Bacterial Meningitis and Encephalitis",
+       "title_ar": "التهاب السحايا الجرثومي والتهاب الدماغ",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1163,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51022,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Acute Poisoning and Overdose",
+       "title_ar": "التسمم الحاد والجرعة الزائدة",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1180,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51880,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Acid-Base and Blood Gas Interpretation",
+       "title_ar": "قراءة الحموضة والقلوية وغازات الدم",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 52499,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgimed13",
+     "lessons": [
+      {
+       "n": 8,
+       "title_en": "Healthcare-Associated Infection",
+       "title_ar": "العدوى المرتبطة بالرعاية الصحية",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Malaria and the Febrile Returning Traveller",
+       "title_ar": "الملاريا والمسافر العائد المصاب بالحمى",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1138,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Acute Stroke and TIA",
+       "title_ar": "السكتة الدماغية الحادة والنوبة الإقفارية العابرة",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Status Epilepticus",
+       "title_ar": "الاستمرار الصرعي",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1170,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Capacity, Consent and End-of-Life Decisions",
+       "title_ar": "الأهلية والموافقة وقرارات نهاية الحياة",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1158,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Medication Safety and Anticoagulant Reversal",
+       "title_ar": "سلامة الأدوية وإلغاء مفعول مضادات التخثر",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgimed12",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4996,
+       "words_ar": 0,
+       "pages": 36,
+       "bytes": 427206,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 36,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgimed13",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4709,
+       "words_ar": 0,
+       "pages": 36,
+       "bytes": 421814,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 36,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "3": {
+     "part_en": "Thyroid and Other Endocrine Disorders",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgimed23",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Graves Disease and Hyperthyroidism",
+       "title_ar": "داء جريفز وفرط نشاط الدرقية",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1228,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Hypothyroidism and Thyroid Function Test Interpretation",
+       "title_ar": "قصور الدرقية وقراءة اختبارات وظيفتها",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1296,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48464,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Thyroid Nodules and Thyroid Cancer",
+       "title_ar": "عقيدات الغدة الدرقية وسرطانها",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1169,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49863,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Type 1 Diabetes, Insulin Therapy and Inpatient Glucose Management",
+       "title_ar": "السكري من النوع الأول وعلاج الأنسولين وضبط السكر للمريض الداخلي",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1212,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48922,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Hypocalcaemia, Hypoparathyroidism and Vitamin D Disorders",
+       "title_ar": "نقص كالسيوم الدم وقصور جارات الدرقية واضطرابات فيتامين د",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1166,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49446,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Hypopituitarism, Prolactinoma, Acromegaly and Diabetes Insipidus",
+       "title_ar": "قصور النخامية وورم البرولاكتين والضخامة والسكري الكاذب",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1232,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48543,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgimed21",
+     "lessons": [
+      {
+       "n": 8,
+       "title_en": "Diabetic Ketoacidosis",
+       "title_ar": "الحماض الكيتوني السكري",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1219,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Hyperosmolar Hyperglycaemic State and Hypoglycaemia",
+       "title_ar": "الحالة مفرطة الأسمولية بارتفاع السكر وهبوط السكر",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1142,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Pharmacotherapy of Type 2 Diabetes",
+       "title_ar": "العلاج الدوائي للسكري من النوع الثاني",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1154,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Diabetic Complications",
+       "title_ar": "مضاعفات مرض السكري",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1150,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Thyroid Storm and Myxoedema Coma",
+       "title_ar": "العاصفة الدرقية وغيبوبة الوذمة المخاطية",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1130,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Adrenal Insufficiency and Crisis",
+       "title_ar": "قصور الغدة الكظرية وأزمتها",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1152,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgimed22",
+     "lessons": [
+      {
+       "n": 14,
+       "title_en": "Hypercalcaemia",
+       "title_ar": "ارتفاع كالسيوم الدم",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1155,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Hyponatraemia and SIADH",
+       "title_ar": "نقص صوديوم الدم ومتلازمة إفراز الهرمون المضاد للإدرار غير المناسب",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1196,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Cushing Syndrome and Pituitary Disease",
+       "title_ar": "متلازمة كوشينغ وأمراض الغدة النخامية",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1131,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Osteoporosis and Metabolic Bone Disease",
+       "title_ar": "هشاشة العظام وأمراض العظام الأيضية",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1189,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Phaeochromocytoma and Adrenal Incidentaloma",
+       "title_ar": "ورم القواتم والورم الكظري المكتشف مصادفة",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1058,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Hyperaldosteronism, Hypokalaemia and Endocrine Hypertension",
+       "title_ar": "فرط الألدوستيرونية ونقص بوتاسيوم الدم وارتفاع الضغط الهرموني",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1100,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgimed21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4666,
+       "words_ar": 0,
+       "pages": 36,
+       "bytes": 423591,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 36,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgimed22",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 4251,
+       "words_ar": 0,
+       "pages": 36,
+       "bytes": 412919,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 36,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "1": {
+     "part_en": "Common Acute Respiratory Disorders",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgimed31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Asthma: Diagnosis and Stepwise Management",
+       "title_ar": "الربو: التشخيص والعلاج التدريجي",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1176,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50189,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Chronic Obstructive Pulmonary Disease",
+       "title_ar": "مرض الانسداد الرئوي المزمن",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49579,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Pneumonia: Community-Acquired and Hospital- Acquired",
+       "title_ar": "الالتهاب الرئوي: المكتسب من المجتمع والمكتسب من المستشفى",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1188,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50709,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Pulmonary Embolism and Venous Thromboembolism",
+       "title_ar": "الانصمام الرئوي والجلطات الوريدية",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1230,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50085,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Pleural Disease: Effusion, Empyema and Pneumothorax",
+       "title_ar": "أمراض الجنبة: الانصباب والدبيلة والاسترواح الصدري",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49291,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Acute Respiratory Failure, Oxygen Therapy and Non- Invasive Ventilation",
+       "title_ar": "فشل الجهاز التنفسي الحاد والعلاج بالأكسجين والتهوية غير الباضعة",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1156,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50035,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Interstitial Disease and Pulmonary Assessment",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgimed32",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Interstitial Lung Disease and Idiopathic Pulmonary Fibrosis",
+       "title_ar": "أمراض الرئة الخلالية والتليف الرئوي مجهول السبب",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Sarcoidosis",
+       "title_ar": "الساركويد",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1181,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Lung Cancer and the Solitary Pulmonary Nodule",
+       "title_ar": "سرطان الرئة والعقدة الرئوية الانفرادية",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1177,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Bronchiectasis and Cystic Fibrosis",
+       "title_ar": "توسع القصبات والتليف الكيسي",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1155,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Obstructive Sleep Apnoea and Obesity Hypoventilation",
+       "title_ar": "انقطاع النفس الانسدادي النومي ونقص التهوية بالبدانة",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1155,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Pulmonary Function Testing and Interpretation",
+       "title_ar": "اختبارات وظائف الرئة وقراءتها",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Complex Respiratory Failure and Care",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgimed33",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Acute Respiratory Distress Syndrome and Invasive Ventilation",
+       "title_ar": "متلازمة الضائقة التنفسية الحادة والتهوية الباضعة",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1195,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Occupational Lung Disease and Hypersensitivity Pneumonitis",
+       "title_ar": "أمراض الرئة المهنية والتهاب الرئة بفرط الحساسية",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1158,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Haemoptysis, Alveolar Haemorrhage and Pulmonary Vasculitis",
+       "title_ar": "نفث الدم والنزيف السنخي والتهاب الأوعية الرئوية",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1134,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Pleural Malignancy, Mesothelioma and Mediastinal Masses",
+       "title_ar": "أورام الجنبة الخبيثة والورم المتوسطة وكتل المنصف",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1190,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Chronic Respiratory Failure, Home Oxygen and Home Ventilation",
+       "title_ar": "فشل الجهاز التنفسي المزمن والأكسجين المنزلي والتهوية المنزلية",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1203,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Lung Transplantation, Smoking Cessation and Respiratory Palliative Care",
+       "title_ar": "زراعة الرئة والإقلاع عن التدخين والرعاية التلطيفية التنفسية",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1181,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Upper GI Disease and Malabsorption",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgimed41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Gastro-oesophageal Reflux Disease and Barrett Oesophagus",
+       "title_ar": "الارتجاع المعدي المريئي ومريء باريت",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50713,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Peptic Ulcer Disease and Helicobacter pylori",
+       "title_ar": "القرحة الهضمية والجرثومة الحلزونية",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1187,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51144,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Upper Gastrointestinal Bleeding",
+       "title_ar": "نزيف الجهاز الهضمي العلوي",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1179,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50846,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Acute and Chronic Pancreatitis",
+       "title_ar": "التهاب البنكرياس الحاد والمزمن",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1226,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51654,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Malabsorption and Coeliac Disease",
+       "title_ar": "سوء الامتصاص وداء السيلياك",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51586,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Chronic Diarrhoea: Approach and Causes",
+       "title_ar": "الإسهال المزمن: المنهجية والأسباب",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1183,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 52081,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Hepatitis, Cirrhosis and Cholestasis",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgimed42",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Acute Viral Hepatitis and Acute Liver Injury",
+       "title_ar": "الالتهاب الكبدي الفيروسي الحاد وإصابة الكبد الحادة",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Chronic Hepatitis B and Hepatitis C",
+       "title_ar": "الالتهاب الكبدي المزمن ب والتهاب الكبدي سي",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1163,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Cirrhosis and Portal Hypertension",
+       "title_ar": "تليف الكبد وارتفاع ضغط الوريد البابي",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1192,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Hepatic Encephalopathy and Acute Liver Failure",
+       "title_ar": "الاعتلال الدماغي الكبدي وفشل الكبد الحاد",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Alcohol-related and Metabolic Dysfunction-Associated Liver Disease",
+       "title_ar": "أمراض الكبد المرتبطة بالكحول والمصاحبة للخلل الأيضي",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Cholestatic, Autoimmune and Metabolic Liver Disease",
+       "title_ar": "أمراض الكبد الركودية والمناعية الذاتية والأيضية",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1162,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Inflammatory Bowel Disease and Cancer",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgimed43",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Ulcerative Colitis",
+       "title_ar": "التهاب القولون التقرحي",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1175,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Crohn Disease",
+       "title_ar": "داء كرون",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Colorectal Polyps, Cancer and Screening",
+       "title_ar": "سلائل القولون والمستقيم وسرطانهما والفحص المبكر",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Oesophageal Motility Disorders and Dysphagia",
+       "title_ar": "اضطرابات حركة المريء وصعوبة البلع",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Gastroparesis, Constipation and Functional Gut Disorders",
+       "title_ar": "خزل المعدة والإمساك واضطرابات الأمعاء الوظيفية",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1166,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Gastric Cancer, Neuroendocrine Tumours and GIST",
+       "title_ar": "سرطان المعدة والأورام العصبية الصماوية وأورام اللحمة المعدية المعوية",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1160,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Sepsis and Systemic Infections",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgimed51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Sepsis and Septic Shock",
+       "title_ar": "الإنتان والصدمة الإنتانية",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1183,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51197,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Fever of Unknown Origin and the Returning Traveller",
+       "title_ar": "الحمى مجهولة السبب والمسافر العائد",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1183,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51473,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Tuberculosis: Extrapulmonary, Drug-Resistant and Latent Disease",
+       "title_ar": "الدرن: خارج الرئة والمقاوم للأدوية والكامن",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1177,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50740,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Malaria",
+       "title_ar": "الملاريا",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1176,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49415,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Enteric Fever, Brucellosis and Zoonoses",
+       "title_ar": "الحمى التيفودية وحمى مالطا والأمراض المشتركة بين الإنسان والحيوان",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51107,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Meningitis, Encephalitis and Central Nervous System Infections",
+       "title_ar": "التهاب السحايا والتهاب الدماغ وعدوى الجهاز العصبي المركزي",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1163,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 50949,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "HIV and Opportunistic Infections",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgimed52",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "HIV Infection: Diagnosis and Antiretroviral Therapy",
+       "title_ar": "عدوى فيروس نقص المناعة المكتسب: التشخيص والعلاج المضاد للفيروسات الرجعية",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1175,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Opportunistic Infections in HIV",
+       "title_ar": "العدوى الانتهازية في مرضى الإيدز",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1166,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Healthcare-Associated Infection and Antimicrobial Resistance",
+       "title_ar": "العدوى المرتبطة بالرعاية الصحية ومقاومة مضادات الميكروبات",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1166,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Sexually Transmitted Infections",
+       "title_ar": "العدوى المنقولة جنسيًا",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Skin, Soft Tissue, Bone and Joint Infections",
+       "title_ar": "عدوى الجلد والأنسجة الرخوة والعظام والمفاصل",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1163,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Invasive Fungal Infections and Antifungal Therapy",
+       "title_ar": "العدوى الفطرية الغازية والعلاج بمضادات الفطريات",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Tropical and Travel Infections",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgimed53",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Dengue, Chikungunya and Viral Haemorrhagic Fevers",
+       "title_ar": "حمى الضنك والشيكونغونيا والحميات النزفية الفيروسية",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1186,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Parasitic Infections: Helminths and Protozoa",
+       "title_ar": "العدوى الطفيلية: الديدان الخيطية والأوليات",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1178,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "COVID-19, Influenza and Respiratory Viral Infections",
+       "title_ar": "كوفيد-19 والإنفلونزا والعدوى الفيروسية التنفسية",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1179,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Urinary Tract Infections and Pyelonephritis",
+       "title_ar": "عدوى المسالك البولية والتهاب الحويضة والكلية",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1177,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Immunisation and Travel Medicine",
+       "title_ar": "التطعيم وطب السفر",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1177,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Infections in the Immunocompromised Host and Febrile Neutropenia",
+       "title_ar": "العدوى في المريض ناقص المناعة والحمى بنقص العدلات",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1169,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Haematological Disorders and Transfusion",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgimed61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Anaemias: Iron Deficiency, Megaloblastic and Haemolytic",
+       "title_ar": "الأنيميا: نقص الحديد وكبيرة الأرومات والانحلالية",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1178,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 54303,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Bleeding Disorders, Thrombocytopenia and Disseminated Intravascular Coagulation",
+       "title_ar": "اضطرابات النزيف ونقص الصفائح والتخثر المنتثر داخل الأوعية",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1172,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 52052,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Acute and Chronic Leukaemias and Lymphoma",
+       "title_ar": "ابيضاض الدم الحاد والمزمن والأورام اللمفاوية",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1182,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 52793,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Multiple Myeloma, Myeloproliferative Neoplasms and Paraproteinaemias",
+       "title_ar": "الورم النقوي المتعدد وأورام التكاثر النقوي وداء البروتينات المرضية",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1168,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 52670,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Venous Thromboembolism and Anticoagulation",
+       "title_ar": "الجلطات الوريدية والعلاج بمضادات التخثر",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1169,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 51366,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Transfusion Medicine and Haematological Emergencies",
+       "title_ar": "طب نقل الدم وطوارئ أمراض الدم",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1170,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 54183,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgimed62",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Oncological Emergencies and Paraneoplastic Syndromes",
+       "title_ar": "طوارئ الأورام والمتلازمات شبه الورمية",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1193,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Solid Tumours: Lung, Breast and Colorectal Cancer and Screening",
+       "title_ar": "الأورام الصلبة: سرطان الرئة والثدي والقولون والفحص المبكر",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Systemic Lupus Erythematosus and Antiphospholipid Syndrome",
+       "title_ar": "الذئبة الحمامية الجهازية ومتلازمة مضادات الفوسفوليبيد",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1160,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Rheumatoid Arthritis, Spondyloarthritis and Crystal Arthritis",
+       "title_ar": "التهاب المفاصل الروماتويدي والتهاب المفاصل الفقاري والتهاب المفاصل البلوري",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Vasculitis, Systemic Sclerosis and Inflammatory Myopathies",
+       "title_ar": "التهاب الأوعية الدموية والتصلب الجهازي والتهاب العضلات الالتهابي",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1163,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Palliative Care, Cancer Pain and Immunotherapy Toxicity",
+       "title_ar": "الرعاية التلطيفية وألم السرطان وسمية العلاج المناعي",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Acute and General Neurology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgimed63",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Acute Stroke and Transient Ischaemic Attack",
+       "title_ar": "السكتة الدماغية الحادة والنوبة الإقفارية العابرة",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Seizures, Epilepsy and Status Epilepticus",
+       "title_ar": "النوبات والصرع والاستمرار الصرعي",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1170,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Meningitis, Encephalitis and Central Nervous System Infections",
+       "title_ar": "التهاب السحايا والتهاب الدماغ وعدوى الجهاز العصبي المركزي",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1221,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Headache, Subarachnoid Haemorrhage and Raised Intracranial Pressure",
+       "title_ar": "الصداع والنزيف تحت العنكبوتية وارتفاع الضغط داخل القحف",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1163,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Guillain-Barre Syndrome, Myasthenia Gravis, Multiple Sclerosis and Myelopathy",
+       "title_ar": "متلازمة غيان باريه والوهن العضلي الوبيل والتصلب المتعدد واعتلال النخاع الشوكي",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Coma, Delirium, Dementia and Movement Disorders",
+       "title_ar": "الغيبوبة والهذيان والخرف واضطرابات الحركة",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

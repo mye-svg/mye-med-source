@@ -1,0 +1,2445 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "1": {
+     "part_en": "Audiological Anatomy and Assessment",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgaudiovest11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Anatomy, Physiology and Audiological Assessment",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 945,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 83888,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2 · Pure Tone Audiometry, Calibration and Masking",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgaudiovest12",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "What Pure Tone Audiometry Measures",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 420,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22756,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "The Equipment and Its Calibration",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 467,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22786,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Air Conduction and Bone Conduction",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 435,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23272,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Placing and Instructing the Person",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 423,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22815,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Thresholds and How They Are Found",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 439,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23032,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Plotting and Reading the Audiogram",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 441,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23122,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Why Masking Is Needed",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 429,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22899,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Masking in Practice",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 447,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23044,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Common Traps and Invalid Results",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 436,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22838,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Reading the Whole Picture",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 437,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23259,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Part 3 · Immittance, Middle Ear Measurement and the Acoustic Reflex",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgaudiovest13",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "What Immittance Measures",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 442,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23098,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "The Probe and the Pressure Sweep",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 441,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22312,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Reading the Tympanogram",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 427,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22703,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Patterns That Point to Fluid or Fixation",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 444,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22623,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "The Acoustic Reflex and Its Path",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 412,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22676,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Reflex Findings and What They Suggest",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 416,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23093,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Measurement in Children",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 437,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22819,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Artefacts and Errors",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 420,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22862,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Combining With the Audiogram",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 412,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22553,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Reading the Whole Picture",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 430,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23614,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "4": {
+     "part_en": "Part 4 · Speech Audiometry, Otoacoustic Emissions and Evoked Responses",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgaudiovest14",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Why Speech Is the Natural Test",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 458,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23270,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Measuring the Threshold for Speech",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 449,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22880,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "The Curve of Understanding",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 454,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22463,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Speech in Background Noise",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 450,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22972,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Sounds the Ear Makes Itself",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 431,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22768,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Responses From the Pathway Itself",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 431,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22774,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Choosing the Right Test",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 434,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22861,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "When the Person Cannot Cooperate",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 415,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23108,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Reporting and Its Consequences",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 430,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23206,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Reading the Whole Picture",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 441,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22988,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "5": {
+     "part_en": "Part 5 · Screening, Tuning Forks and Forming the Impression",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgaudiovest15",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "The Place of Screening",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 453,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23375,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Screening Methods and Their Trade-offs",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 437,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23477,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Reading a Screening Result",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 434,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23523,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Tuning Forks and What They Add",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 450,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22859,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Comparing the Fork With the Audiogram",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 433,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23131,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Building the Impression",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 421,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22956,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Describing the Loss in Words",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 412,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22812,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Referring and What to Send",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 430,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22935,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Recording and Reviewing",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 424,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22791,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Reading the Whole Picture",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 423,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23066,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "1": {
+     "part_en": "Conductive Hearing Loss",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgaudiovest21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Conductive Hearing Loss and Middle Ear Disease",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 848,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 81008,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2 · Fluid in the Middle Ear Without Infection",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgaudiovest22",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "What the Condition Is",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 414,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22522,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "How Fluid Forms and Persists",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 444,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22989,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "What the Person Notices",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 429,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22964,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "The Examination",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 419,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22529,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "The Measurements That Confirm It",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 423,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22545,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Effects on Hearing and Development",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 442,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22650,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Watching, Treating or Referring",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 434,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22536,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "The Drum After Ventilation",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 413,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22600,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Recurrence and Its Reasons",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 430,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23071,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Reading the Whole Picture",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 429,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22956,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Part 3 · Acute Middle Ear Infection and Its Spread",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgaudiovest23",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "What an Acute Infection Is",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 465,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22807,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "How It Develops",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 442,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22716,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "What the Person Feels",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 436,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23103,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "The Appearance of the Drum",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 422,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22726,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Pain and Pressure",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 434,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22541,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "The Course and the Expected Outcome",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 423,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22839,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "When Treatment Is Needed",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 434,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22776,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "When It Does Not Settle: Discharge and Perforation",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 430,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22637,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Spread Beyond the Middle Ear",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 435,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22616,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Reading the Whole Picture",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 427,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22963,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "4": {
+     "part_en": "Part 4 · An Opening in the Drum and the Unhealed Ear",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgaudiovest24",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "An Opening in the Drum",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 487,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23583,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "How Openings Happen",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 450,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22819,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "What the Person Notices",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 441,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22716,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "The Examination of an Open Ear",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 449,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22876,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "The Measurements and What Changes",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 419,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22510,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "The Course of Healing",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 442,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22380,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "When Healing Fails",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 439,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22859,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Keeping the Ear Safe",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 456,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23120,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "The Unhealed Drum and Discharge",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 433,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22749,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Reading the Whole Picture",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 416,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23128,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "5": {
+     "part_en": "Part 5 · Stiffness, Interruption and Injury of the Chain of Bones",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgaudiovest25",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "The Chain and What It Does",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 502,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23539,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Stiffness in the Chain",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 450,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22470,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Interruption of the Chain",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 461,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22963,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "The Measurements That Separate Them",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 489,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22917,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Injury to the Ear",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 491,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23147,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Sudden Pressure Change",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 444,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22847,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "The Effects of Head Injury",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 460,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23251,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Congenital Problems of the Chain",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 474,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23259,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Deciding on Repair",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 455,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 22572,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Reading the Whole Picture",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 444,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 23132,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "1": {
+     "part_en": "Sensorineural Hearing Loss",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgaudiovest31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Sensorineural Hearing Loss, Noise, Ototoxicity and",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 861,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 81912,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2 · Noise, the Ear and the Protection of Hearing",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgaudiovest32",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "What Noise Does to the Ear",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 13916,
+       "words_ar": 0,
+       "pages": 29,
+       "bytes": 2499777,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Temporary and Permanent Change",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 11856,
+       "words_ar": 0,
+       "pages": 26,
+       "bytes": 2115629,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "The Pattern of a Noise Loss",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 9741,
+       "words_ar": 0,
+       "pages": 23,
+       "bytes": 1748083,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "The Level and the Duration",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 9612,
+       "words_ar": 0,
+       "pages": 23,
+       "bytes": 1713737,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Measuring Exposure and Hearing",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 9171,
+       "words_ar": 0,
+       "pages": 23,
+       "bytes": 1701123,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Protecting the Ear",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 9441,
+       "words_ar": 0,
+       "pages": 23,
+       "bytes": 1709655,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Monitoring People Exposed to Noise",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 8888,
+       "words_ar": 0,
+       "pages": 23,
+       "bytes": 1614908,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Noise Outside Work",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 8789,
+       "words_ar": 0,
+       "pages": 25,
+       "bytes": 1577975,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "What the Person Notices",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 8403,
+       "words_ar": 0,
+       "pages": 24,
+       "bytes": 1558745,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Reading the Whole Picture",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 8106,
+       "words_ar": 0,
+       "pages": 23,
+       "bytes": 1511109,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 242,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Part 3 · Treatments and Substances That Harm the Ear",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgaudiovest33",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "What It Means for a Substance to Harm the Ear",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 8876,
+       "words_ar": 0,
+       "pages": 22,
+       "bytes": 1656140,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "How Such Damage Happens",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 8797,
+       "words_ar": 0,
+       "pages": 23,
+       "bytes": 1645098,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "The Pattern of the Loss",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 8159,
+       "words_ar": 0,
+       "pages": 21,
+       "bytes": 1483985,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Which Treatments Are Concerned",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 0,
+       "words_ar": 0,
+       "pages": 20,
+       "bytes": 1403838,
+       "unverified": "the two engines differ by 5% (7457 vs 7070 words); one of them cannot see the same page",
+       "measured_by": null
+      },
+      {
+       "n": 5,
+       "title_en": "Ringing and Balance",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 0,
+       "words_ar": 0,
+       "pages": 20,
+       "bytes": 1353717,
+       "unverified": "the two engines differ by 5% (7223 vs 6836 words); one of them cannot see the same page",
+       "measured_by": null
+      },
+      {
+       "n": 6,
+       "title_en": "Monitoring During Treatment",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 0,
+       "words_ar": 0,
+       "pages": 20,
+       "bytes": 1356816,
+       "unverified": "the two engines differ by 5% (7390 vs 7002 words); one of them cannot see the same page",
+       "measured_by": null
+      },
+      {
+       "n": 7,
+       "title_en": "Weighing Benefit Against Risk",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 7822,
+       "words_ar": 0,
+       "pages": 21,
+       "bytes": 1424896,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Prevention and the Limits of Prevention",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 0,
+       "words_ar": 0,
+       "pages": 20,
+       "bytes": 1398239,
+       "unverified": "the two engines differ by 5% (7720 vs 7330 words); one of them cannot see the same page",
+       "measured_by": null
+      },
+      {
+       "n": 9,
+       "title_en": "When Damage Is Suspected",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 0,
+       "words_ar": 0,
+       "pages": 20,
+       "bytes": 1319607,
+       "unverified": "the two engines differ by 5% (7155 vs 6767 words); one of them cannot see the same page",
+       "measured_by": null
+      },
+      {
+       "n": 10,
+       "title_en": "Reading the Whole Picture",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 0,
+       "words_ar": 0,
+       "pages": 20,
+       "bytes": 1298452,
+       "unverified": "the two engines differ by 6% (7043 vs 6655 words); one of them cannot see the same page",
+       "measured_by": null
+      }
+     ],
+     "pages": 207,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "4": {
+     "part_en": "Part 4 · Sudden Loss, Age and Other Causes of a Sensing Loss",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "repair_pgaudiovest34",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "A Loss That Appears Quickly",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 0,
+       "words_ar": 0,
+       "pages": 20,
+       "bytes": 1298541,
+       "unverified": "the two engines differ by 5% (7169 vs 6780 words); one of them cannot see the same page",
+       "measured_by": null
+      },
+      {
+       "n": 2,
+       "title_en": "Why Speed Matters",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 0,
+       "words_ar": 0,
+       "pages": 20,
+       "bytes": 1286239,
+       "unverified": "the two engines differ by 5% (7119 vs 6730 words); one of them cannot see the same page",
+       "measured_by": null
+      },
+      {
+       "n": 3,
+       "title_en": "What Is Assessed First",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 0,
+       "words_ar": 0,
+       "pages": 20,
+       "bytes": 1249514,
+       "unverified": "the two engines differ by 6% (6799 vs 6410 words); one of them cannot see the same page",
+       "measured_by": null
+      },
+      {
+       "n": 4,
+       "title_en": "Causes That Must Not Be Missed",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 0,
+       "words_ar": 0,
+       "pages": 21,
+       "bytes": 1302081,
+       "unverified": "the two engines differ by 5% (7149 vs 6760 words); one of them cannot see the same page",
+       "measured_by": null
+      },
+      {
+       "n": 5,
+       "title_en": "Loss That Comes With Age",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 0,
+       "words_ar": 0,
+       "pages": 20,
+       "bytes": 1266637,
+       "unverified": "the two engines differ by 6% (6895 vs 6505 words); one of them cannot see the same page",
+       "measured_by": null
+      },
+      {
+       "n": 6,
+       "title_en": "Loss From Illness Elsewhere in the Body",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 0,
+       "words_ar": 0,
+       "pages": 20,
+       "bytes": 1284103,
+       "unverified": "the two engines differ by 6% (6860 vs 6470 words); one of them cannot see the same page",
+       "measured_by": null
+      },
+      {
+       "n": 7,
+       "title_en": "A Loss in One Ear Only",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 0,
+       "words_ar": 0,
+       "pages": 21,
+       "bytes": 1337666,
+       "unverified": "the two engines differ by 6% (7540 vs 7125 words); one of them cannot see the same page",
+       "measured_by": null
+      },
+      {
+       "n": 8,
+       "title_en": "What Can Be Offered",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 0,
+       "words_ar": 0,
+       "pages": 21,
+       "bytes": 1326121,
+       "unverified": "the two engines differ by 6% (7280 vs 6866 words); one of them cannot see the same page",
+       "measured_by": null
+      },
+      {
+       "n": 9,
+       "title_en": "Living With a Sensing Loss",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 0,
+       "words_ar": 0,
+       "pages": 20,
+       "bytes": 1266388,
+       "unverified": "the two engines differ by 6% (6960 vs 6546 words); one of them cannot see the same page",
+       "measured_by": null
+      },
+      {
+       "n": 10,
+       "title_en": "Reading the Whole Picture",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 0,
+       "words_ar": 0,
+       "pages": 21,
+       "bytes": 1339554,
+       "unverified": "the two engines differ by 6% (7375 vs 6960 words); one of them cannot see the same page",
+       "measured_by": null
+      }
+     ],
+     "pages": 204,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "5": {
+     "part_en": "Part 5 · Rehabilitation of a Sensing Loss: Aids, Implants and Communication",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "Lessons/L07_EN.pdf",
+      "Lessons/L08_EN.pdf",
+      "Lessons/L09_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_pgaudiovest35",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "What Rehabilitation Is For",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 749,
+       "words_ar": 0,
+       "pages": 32,
+       "bytes": 1317698,
+       "unverified": "the two engines differ by 6% (7230 vs 6797 words); one of them cannot see the same page",
+       "measured_by": null
+      },
+      {
+       "n": 2,
+       "title_en": "The Hearing Aid: What It Does",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 775,
+       "words_ar": 0,
+       "pages": 32,
+       "bytes": 1304335,
+       "unverified": "the two engines differ by 6% (7255 vs 6823 words); one of them cannot see the same page",
+       "measured_by": null
+      },
+      {
+       "n": 3,
+       "title_en": "Fitting a Hearing Aid Well",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 781,
+       "words_ar": 0,
+       "pages": 32,
+       "bytes": 1320143,
+       "unverified": "the two engines differ by 6% (7235 vs 6803 words); one of them cannot see the same page",
+       "measured_by": null
+      },
+      {
+       "n": 4,
+       "title_en": "Living With a Hearing Aid: The First Weeks",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 775,
+       "words_ar": 0,
+       "pages": 32,
+       "bytes": 1241620,
+       "unverified": "the two engines differ by 6% (7013 vs 6581 words); one of them cannot see the same page",
+       "measured_by": null
+      },
+      {
+       "n": 5,
+       "title_en": "Assistive Listening and the Room",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 790,
+       "words_ar": 0,
+       "pages": 32,
+       "bytes": 1232324,
+       "unverified": "the two engines differ by 6% (6868 vs 6436 words); one of them cannot see the same page",
+       "measured_by": null
+      },
+      {
+       "n": 6,
+       "title_en": "Communication Strategies",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 747,
+       "words_ar": 0,
+       "pages": 32,
+       "bytes": 1228130,
+       "unverified": "the two engines differ by 7% (6641 vs 6209 words); one of them cannot see the same page",
+       "measured_by": null
+      },
+      {
+       "n": 7,
+       "title_en": "Cochlear Implants: Who They Are For",
+       "title_ar": "",
+       "en": "Lessons/L07_EN.pdf",
+       "ar": "",
+       "words_en": 857,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47453,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Bone Conduction and Other Implants",
+       "title_ar": "",
+       "en": "Lessons/L08_EN.pdf",
+       "ar": "",
+       "words_en": 853,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47424,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Rehabilitation When One Ear Is Lost",
+       "title_ar": "",
+       "en": "Lessons/L09_EN.pdf",
+       "ar": "",
+       "words_en": 866,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47535,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Reading the Whole Picture: The Rehabilitation Plan",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 848,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47303,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 200,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Tinnitus and Hyperacusis",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgaudiovest41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Tinnitus and Hyperacusis",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 763,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 77108,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2 · Assessing Tinnitus and the Intolerance of Sound",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "Lessons/L07_EN.pdf",
+      "Lessons/L08_EN.pdf",
+      "Lessons/L09_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_pgaudiovest42",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "What the Person Hears",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 442,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45324,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Subjective and Objective Tinnitus",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 8942,
+       "words_ar": 0,
+       "pages": 32,
+       "bytes": 1613313,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "The History That Separates the Causes",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 452,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45365,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Pulsatile Tinnitus",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 427,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45191,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "The Examination and the Tests",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 446,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45306,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Hearing Loss and Tinnitus Together",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 432,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45211,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "When Imaging Is Needed",
+       "title_ar": "",
+       "en": "Lessons/L07_EN.pdf",
+       "ar": "",
+       "words_en": 444,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45244,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Hyperacusis and Misophonia",
+       "title_ar": "",
+       "en": "Lessons/L08_EN.pdf",
+       "ar": "",
+       "words_en": 446,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 45900,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Measuring the Effect on the Person",
+       "title_ar": "",
+       "en": "Lessons/L09_EN.pdf",
+       "ar": "",
+       "words_en": 438,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 45764,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "The Frame for This Part: What the Assessment Must Decide",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 429,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45215,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 43,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Part 3 · Managing Tinnitus, Hyperacusis and Misophonia",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "Lessons/L07_EN.pdf",
+      "Lessons/L08_EN.pdf",
+      "Lessons/L09_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_pgaudiovest43",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "What Management Can and Cannot Do",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 447,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45335,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Explanation Done Properly",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 457,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45286,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Sound and the Quiet Room",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 430,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45181,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Hearing Aids in Tinnitus",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 441,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45254,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Cognitive and Behavioural Work",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 449,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45345,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Sleep and the Sound",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 431,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45269,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Managing Hyperacusis: Graded Sound",
+       "title_ar": "",
+       "en": "Lessons/L07_EN.pdf",
+       "ar": "",
+       "words_en": 440,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45266,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Misophonia in Practice",
+       "title_ar": "",
+       "en": "Lessons/L08_EN.pdf",
+       "ar": "",
+       "words_en": 433,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45221,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Medicines, Supplements and What to Avoid",
+       "title_ar": "",
+       "en": "Lessons/L09_EN.pdf",
+       "ar": "",
+       "words_en": 443,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45274,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "The Long Plan",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 447,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 45156,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Acute Vestibular Assessment",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgaudiovest51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Vestibular Assessment and Acute Vestibular Loss",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 783,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 78479,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Positional Vertigo and Differentiation",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgaudiovest61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Benign Paroxysmal Positional Vertigo and Central versus Peripheral Vertigo",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 803,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 80644,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "7": {
+   "parts": {
+    "1": {
+     "part_en": "Meniere Disease and Episodic Vertigo",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgaudiovest71",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Meniere Disease and Other Episodic Vestibular",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 839,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 81949,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "8": {
+   "parts": {
+    "1": {
+     "part_en": "Vestibular Rehabilitation and Balance",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgaudiovest81",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Vestibular Rehabilitation, Balance in Older People and",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 826,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 81394,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "9": {
+   "parts": {
+    "1": {
+     "part_en": "Paediatric Hearing Loss and Screening",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "build_pgaudiovest91",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Paediatric Hearing Loss, Screening, Cochlear",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 832,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 81234,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-5",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

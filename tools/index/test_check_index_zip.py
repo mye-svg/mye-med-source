@@ -19,7 +19,7 @@ import zipfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import check_index as ci  # noqa: E402
 
-REAL_STATS = ci.pdf_stats
+REAL_STATS = ci.measure
 FAILS = []
 
 
@@ -66,9 +66,9 @@ def main():
 
     def fake_stats(p):
         calls.append(p)
-        return {"pages": 1, "words": 3, "ar_tokens": 0}
+        return {"pages": 1, "words_en": 3, "words_ar": 0, "why": None}
 
-    ci.pdf_stats = fake_stats
+    ci.measure = fake_stats
     root = tempfile.mkdtemp()
     try:
         idx = build(root)
@@ -100,7 +100,7 @@ def main():
         os.unlink(os.path.join(root, "packs", "anat-ch1-p1.zip"))
         expect("no pack zip means the member cannot be found", ci.check(root, idx, False) == 1)
     finally:
-        ci.pdf_stats = REAL_STATS
+        ci.measure = REAL_STATS
         shutil.rmtree(root, ignore_errors=True)
 
     print("%d test(s) failed" % len(FAILS) if FAILS else "all tests passed")

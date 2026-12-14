@@ -1,0 +1,1896 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pganes11",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Applied Airway Anatomy and Assessment",
+       "title_ar": "تشريح مجرى الهواء التطبيقي وتقييمه",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1354,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Preoxygenation and Apneic Oxygenation",
+       "title_ar": "الأكسجة المسبقة والأكسجة بالانتشار أثناء انقطاع النفس",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1377,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35379,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Laryngoscopy and Endotracheal Intubation",
+       "title_ar": "تنظير الحنجرة والتنبيب الرغامي",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1425,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35474,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Rapid Sequence Induction",
+       "title_ar": "التنبيب السريع التتابع",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1316,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35649,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Supraglottic Airway Devices",
+       "title_ar": "أجهزة مجرى الهواء فوق المزمار",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1446,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35629,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Failed Intubation and the CICO Scenario",
+       "title_ar": "فشل التنبيب وسيناريو عدم القدرة على التنبيب أو التهوية",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1460,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35737,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pganes12",
+     "lessons": [
+      {
+       "n": 8,
+       "title_en": "Intravenous Induction Agents",
+       "title_ar": "عوامل التخدير الوريدية",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1355,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Inhalational Agents and MAC",
+       "title_ar": "عوامل الاستنشاق وMAC",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1382,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Neuromuscular Blockade and Reversal",
+       "title_ar": "الحصار العصبي العضلي وعكسه",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1341,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Monitoring and Depth of Anesthesia",
+       "title_ar": "المراقبة وعمق التخدير",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1361,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Maintenance: TIVA versus Volatile",
+       "title_ar": "الإبقاء على التخدير: الوريدي الكامل مقابل المتطاير",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1329,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Emergence, Extubation and Recovery",
+       "title_ar": "الإفاقة وإزالة الأنبوب والتعافي",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1359,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pganes13",
+     "lessons": [
+      {
+       "n": 14,
+       "title_en": "Aspiration: Prevention and Management",
+       "title_ar": "الاستنشاق الرئوي: الوقاية والعلاج",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1398,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Perioperative Anaphylaxis and Local Anaesthetic Toxicity",
+       "title_ar": "التأق حول الجراحة وسمية المخدر الموضعي",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1409,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Videolaryngoscopy and Airway Adjuncts",
+       "title_ar": "تنظير الحنجرة بالفيديو وملحقات مجرى الهواء",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1439,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Obesity and Obstructive Sleep Apnoea",
+       "title_ar": "السمنة وانقطاع النفس الانسدادي النومي",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1362,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Preoperative Assessment and Day-Case Anaesthesia",
+       "title_ar": "التقييم قبل الجراحة وتخدير اليوم الواحد",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1421,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Airway in Trauma and Special Environments",
+       "title_ar": "مجرى الهواء في الإصابات والبيئات الخاصة",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1444,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pganes11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 15006,
+       "words_ar": 0,
+       "pages": 35,
+       "bytes": 351081,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 35,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pganes12",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 12741,
+       "words_ar": 0,
+       "pages": 33,
+       "bytes": 336342,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 33,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pganes13",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 11730,
+       "words_ar": 0,
+       "pages": 32,
+       "bytes": 326140,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 32,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "3": {
+     "part_en": "Advanced Anaesthetic Pharmacology",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pganes23",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Vasoactive and Chronotropic Drugs in Anesthesia",
+       "title_ar": "الأدوية الوعائية والمؤثرة على نظم القلب في التخدير",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1330,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Anticholinergics and Anticholinesterases",
+       "title_ar": "مضادات الكولين ومضادات الكولينستريز",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1312,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35429,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Malignant Hyperthermia and Dantrolene",
+       "title_ar": "فرط الحرارة الخبيث والدانترولين",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1305,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35861,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Pharmacogenetics in Anesthesia",
+       "title_ar": "علم الوراثة الدوائية في التخدير",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1308,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35644,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Chronic Medications and the Perioperative Period",
+       "title_ar": "الأدوية المزمنة وفترة ما حول الجراحة",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1348,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35703,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "ICU Sedation and Propofol Infusion Syndrome",
+       "title_ar": "التهدئة في العناية المركزة ومتلازمة تسريب البروبوفول",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1342,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35735,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pganes21",
+     "lessons": [
+      {
+       "n": 8,
+       "title_en": "Propofol and Barbiturates: Pharmacokinetics and Pharmacodynamics",
+       "title_ar": "البروبوفول والباربيتورات: الحركية الدوائية والديناميكية الدوائية",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1374,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Ketamine and Etomidate",
+       "title_ar": "الكيتامين والإيتوميدات",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1371,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Volatile Anaesthetics: Uptake and Distribution",
+       "title_ar": "المخدرات المتطايرة: الامتصاص والتوزيع",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1419,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "MAC and the Mechanisms of Anaesthesia",
+       "title_ar": "MAC وآليات التخدير",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1323,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Neuromuscular Blockers: Suxamethonium and Non-Depolarizing Agents",
+       "title_ar": "حاصرات العضلات: السكسينيل كولين وغير المزيلة للاستقطاب",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1311,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Reversal of Neuromuscular Blockade",
+       "title_ar": "عكس الحصار العصبي العضلي",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1351,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pganes22",
+     "lessons": [
+      {
+       "n": 14,
+       "title_en": "Local Anesthetics: Pharmacokinetics and Pharmacodynamics",
+       "title_ar": "المخدرات الموضعية: الحركية الدوائية والديناميكية الدوائية",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1318,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Alpha-2 Agonists and Other Adjuncts",
+       "title_ar": "ناهضات ألفا-2 والمساعدات الأخرى",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1276,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Antiemetics in Anaesthesia",
+       "title_ar": "مضادات القيء في التخدير",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1318,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Total Intravenous Anaesthesia and Target-Controlled Infusion",
+       "title_ar": "التخدير الوريدي الكامل والتسريب الموجه بالهدف",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1328,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Drug Interactions and Special Populations",
+       "title_ar": "التداخلات الدوائية والفئات الخاصة",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1297,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Nitrous Oxide and Xenon",
+       "title_ar": "أكسيد النيتروز والزينون",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1301,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pganes21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 12013,
+       "words_ar": 0,
+       "pages": 33,
+       "bytes": 324450,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 33,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pganes22",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 12459,
+       "words_ar": 0,
+       "pages": 33,
+       "bytes": 353821,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 33,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "1": {
+     "part_en": "Neuraxial and Peripheral Blocks",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pganes31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Neuraxial Anatomy, Physiology and Techniques",
+       "title_ar": "تشريح التخدير النخاعي وفسيولوجيته وتقنياته",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1280,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35166,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Neuraxial Contraindications, Anticoagulation and Complications",
+       "title_ar": "موانع التخدير النخاعي ومضادات التخثر ومضاعفاته",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1300,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35555,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Upper Limb Peripheral Nerve Blocks",
+       "title_ar": "حصارات الأعصاب الطرفية للطرف العلوي",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1352,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35300,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Lower Limb Blocks and Local Anaesthetic Systemic Toxicity",
+       "title_ar": "حصارات الطرف السفلي وسمية المخدر الموضعي الجهازية",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1315,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35431,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Block Adjuvants, Catheters and Anticoagulation for Peripheral Blocks",
+       "title_ar": "مساعدات الحصار والقسطرات ومضادات التخثر في الحصارات الطرفية",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1352,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35501,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Perioperative Risk Assessment and PONV",
+       "title_ar": "تقييم المخاطر حول الجراحة والغثيان والقيء بعد الجراحة",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1348,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35580,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pganes32",
+     "lessons": [
+      {
+       "n": 8,
+       "title_en": "Preoperative Cardiac Evaluation and Management",
+       "title_ar": "التقييم القلبي قبل الجراحة وإدارته",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1331,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Perioperative Antiplatelet and Anticoagulant Management",
+       "title_ar": "إدارة مضادات الصفائح ومضادات التخثر حول الجراحة",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1298,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Pulmonary Evaluation, OSA and Postoperative Pulmonary Complications",
+       "title_ar": "التقييم الرئوي وانقطاع النفس النومي والمضاعفات الرئوية بعد الجراحة",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1321,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Fasting, Aspiration Risk and Rapid Sequence Induction",
+       "title_ar": "الصيام وخطر الاستنشاق والتنبيب السريع التتابع",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1293,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Truncal and Fascial Plane Blocks",
+       "title_ar": "الحصارات الجذعية وحصارات المستوى اللفافي",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1344,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Enhanced Recovery After Surgery and Perioperative Medication Management",
+       "title_ar": "التعافي المعجل بعد الجراحة وإدارة الأدوية حول الجراحة",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1291,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pganes33",
+     "lessons": [
+      {
+       "n": 14,
+       "title_en": "Obstetric Anesthesia and Analgesia",
+       "title_ar": "التخدير والتسكين التوليدي",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1283,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Paediatric and Ambulatory Regional Anaesthesia",
+       "title_ar": "التخدير الإقليمي للأطفال والعيادات الخارجية",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1270,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Acute Postoperative Pain: Multimodal Analgesia and PCA",
+       "title_ar": "الألم الحاد بعد الجراحة: التسكين متعدد الأنماط والتسكين الذاتي",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1274,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Chronic and Neuropathic Pain Management",
+       "title_ar": "إدارة الألم المزمن والعصبي",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1265,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Perioperative Crises: Anaphylaxis, Malignant Hyperthermia and Awareness",
+       "title_ar": "الأزمات حول الجراحة: التأق وفرط الحرارة الخبيث والوعي أثناء التخدير",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1271,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Perioperative Ethics, Consent and Patient Safety",
+       "title_ar": "أخلاقيات ما حول الجراحة والموافقة وسلامة المريض",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1279,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pganes32",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10346,
+       "words_ar": 0,
+       "pages": 31,
+       "bytes": 301021,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 31,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pganes33",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 10214,
+       "words_ar": 0,
+       "pages": 29,
+       "bytes": 254515,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 29,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Obstetric and Paediatric Anaesthesia",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pganes41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Obstetric Anesthesia: The Pregnant Patient and Her Airway",
+       "title_ar": "التخدير التوليدي: الحامل ومجرى هوائها",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47510,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Cesarean Anesthesia: The Operation and Its Choices",
+       "title_ar": "تخدير الولادة القيصرية: العملية وخياراتها",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47368,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Pediatric Anesthesia: The Physiology and the Induction",
+       "title_ar": "تخدير الأطفال: الفسيولوجيا والاستهلال",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1175,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48385,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "The Pediatric Airway, Breathing and the Small Circulation",
+       "title_ar": "مجرى هواء الأطفال والتنفس والدورة الدموية الصغيرة",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1172,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48240,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Geriatric Anesthesia: The Oldest Patients",
+       "title_ar": "تخدير المسنين: أكبر المرضى سنًا",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48493,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "The Obese Patient and the Sleep-Apneic",
+       "title_ar": "المريض البدين ومريض انقطاع النفس النومي",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1156,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48116,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Anaesthesia in Organ Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pganes42",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "The Renal Patient for Anesthesia",
+       "title_ar": "مريض الكلى والتخدير",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1156,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "The Hepatic Patient: Cirrhosis Meets the Anesthetic",
+       "title_ar": "مريض الكبد: التليف يلتقي بالتخدير",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Cardiac Disease for Noncardiac Surgery",
+       "title_ar": "مرض القلب في الجراحات غير القلبية",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "The Respiratory Patient: Asthma, COPD and the Smoker",
+       "title_ar": "مريض الجهاز التنفسي: الربو والانسداد الرئوي المزمن والمدخن",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Diabetes and the Endocrine Patient",
+       "title_ar": "السكري ومريض الغدد الصماء",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1157,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Neuromuscular Disease and the MH-Susceptible",
+       "title_ar": "أمراض العصب والعضل والمعرض لفرط الحرارة الخبيث",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Ambulatory and Non-Theatre Anaesthesia",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pganes43",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Day-Case and Ambulatory Anesthesia",
+       "title_ar": "التخدير ليوم واحد والعيادات الخارجية",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1191,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "The Frailty Pathway: Geriatric Surgical Services",
+       "title_ar": "مسار الهشاشة: الخدمات الجراحية للمسنين",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Anesthesia Outside the Theater: Radiology, ECT and Endoscopy",
+       "title_ar": "التخدير خارج غرفة العمليات: الأشعة والصدمات الكهربائية والمناظير",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "The Patient with Cancer and the Palliative Patient",
+       "title_ar": "مريض السرطان والمريض التلطيفي",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Hematology at the Table: Sickle Cell, Hemophilia and the Anticoagulated",
+       "title_ar": "أمراض الدم على طاولة العمليات: فقر الدم المنجلي والهيموفيليا ومرضى مضادات التخثر",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1171,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Substance Use: The Alcohol-Dependent and the Drug- Using Patient",
+       "title_ar": "تعاطي المواد: المعتمد على الكحول ومتعاطي المخدرات",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1172,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Cardiothoracic Anaesthesia",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pganes51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Anesthesia for Cardiac Surgery: The Bypass Machine and the Heart",
+       "title_ar": "التخدير لجراحة القلب: جهاز المجازة والقلب",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1166,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48179,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Off-Pump and Valvular Surgery: The Beating Heart",
+       "title_ar": "الجراحة بدون مضخة وجراحة الصمامات: القلب النابض",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1172,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 49018,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Thoracic Anesthesia: One-Lung Ventilation and the Chest",
+       "title_ar": "التخدير الصدري: التهوية برئة واحدة والصدر",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47162,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Neuroanesthesia: The Brain, the Pressure and the Protection",
+       "title_ar": "التخدير العصبي: الدماغ والضغط والحماية",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1191,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47719,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Anesthesia for Major Trauma: The First Hour",
+       "title_ar": "التخدير للإصابات الكبرى: الساعة الأولى",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1194,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47351,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Anesthesia for Burns and the Plastic Surgical Patient",
+       "title_ar": "التخدير للحروق ومريض الجراحة التجميلية",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1198,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48464,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Vascular and Major Abdominal Anaesthesia",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pganes52",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Anesthesia for Vascular Surgery: The Aorta and the Limbs",
+       "title_ar": "التخدير لجراحة الأوعية: الأورطي والأطراف",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1163,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Anesthesia for Transplant Surgery: Kidney, Liver and the Donor",
+       "title_ar": "التخدير لجراحة الزراعة: الكلى والكبد والمتبرع",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1213,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Anesthesia for Major Abdominal and Hepatobiliary Surgery",
+       "title_ar": "التخدير للجراحات البطنية الكبرى وجراحة الكبد والقنوات الصفراوية",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1172,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Anesthesia for Head and Neck Surgery: The Shared Airway",
+       "title_ar": "التخدير لجراحة الرأس والرقبة: مجرى الهواء المشترك",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1199,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Anesthesia for Orthopedic Surgery: Joints, Spines and Cement",
+       "title_ar": "التخدير لجراحة العظام: المفاصل والعمود الفقري والأسمنت",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Anesthesia for Robotic and Laparoscopic Surgery",
+       "title_ar": "التخدير للجراحة الروبوتية والمنظارية",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1171,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Anaesthesia for Specialty Surgery",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pganes53",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Anesthesia for Ophthalmic Surgery: The Eye and Its Blocks",
+       "title_ar": "التخدير لجراحة العيون: العين وحصاراتها",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1175,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Anesthesia for Urological Surgery: The TURP, the Stones and the Kidneys",
+       "title_ar": "التخدير لجراحة المسالك البولية: استئصال البروستاتا والحصوات والكلى",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1156,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Anesthesia for Gynecological and Breast Surgery",
+       "title_ar": "التخدير للجراحة النسائية وجراحة الثدي",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Anesthesia for Endocrine Surgery: The Pheochromocytoma and the Glands",
+       "title_ar": "التخدير لجراحة الغدد الصماء: ورم القواتم والغدد",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1170,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Anesthesia for the Cardiac Catheter Laboratory and Interventional Radiology",
+       "title_ar": "التخدير في مختبر قسطرة القلب والأشعة التداخلية",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1175,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Anesthesia for the Elderly Patient: The Aging Physiology",
+       "title_ar": "التخدير للمريض المسن: فسيولوجيا الشيخوخة",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1166,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Postanaesthesia Recovery and Pain",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pganes61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "The Postanesthesia Care Unit: Recovery and Its Complications",
+       "title_ar": "وحدة الرعاية بعد التخدير: التعافي ومضاعفاته",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1192,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47665,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Acute Postoperative Pain: The Multimodal Discipline",
+       "title_ar": "الألم الحاد بعد الجراحة: انضباط التسكين متعدد الأنماط",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1161,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 46907,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Postoperative Nausea and Vomiting",
+       "title_ar": "الغثيان والقيء بعد الجراحة",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47782,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Regional Anesthesia: The Nerve Blocks and the Ultrasound",
+       "title_ar": "التخدير الإقليمي: حصارات الأعصاب والموجات فوق الصوتية",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1209,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47581,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Local Anesthetic Toxicity: LAST and the Lipid Rescue",
+       "title_ar": "سمية المخدر الموضعي: LAST والإنقاذ بالدهون",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1197,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 47551,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Malignant Hyperthermia and the Anesthetic Emergencies",
+       "title_ar": "فرط الحرارة الخبيث وطوارئ التخدير",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1191,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 48105,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Persistent Pain and Respiratory Complications",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pganes62",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Chronic Postsurgical Pain: Prevention and the Transitional Clinic",
+       "title_ar": "الألم المزمن بعد الجراحة: الوقاية والعيادة الانتقالية",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1172,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Postoperative Respiratory Complications: Atelectasis, Pneumonia and the Non-Invasive Support",
+       "title_ar": "المضاعفات التنفسية بعد الجراحة: الانخماص والالتهاب الرئوي والدعم غير الباضع",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1174,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Awareness Under General Anesthesia and the Depth of Anesthesia Monitoring",
+       "title_ar": "الوعي أثناء التخدير العام ومراقبة عمق التخدير",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Human Factors and Patient Safety in the Operating Theater",
+       "title_ar": "العوامل البشرية وسلامة المريض في غرفة العمليات",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1196,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "The Postoperative Ward: Early Warning Scores, Outreach and the Deteriorating Patient",
+       "title_ar": "جناح ما بعد الجراحة: درجات الإنذار المبكر وفريق الاستجابة والمريض المتدهور",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1167,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Consent, Capacity and the Law in Anesthetic Practice",
+       "title_ar": "الموافقة والأهلية والقانون في ممارسة التخدير",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1228,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Perioperative Clinics and Quality Improvement",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pganes63",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "The Preoperative Assessment Clinic: The Anesthetist as Physician",
+       "title_ar": "عيادة التقييم قبل الجراحة: طبيب التخدير كطبيب باطنة",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1230,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Perioperative Medicine: The Whole Pathway's Doctor",
+       "title_ar": "طب ما حول الجراحة: طبيب المسار كاملًا",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1195,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Audit, Quality Improvement and the Department's Governance",
+       "title_ar": "المراجعة وتحسين الجودة وحوكمة القسم",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1215,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Airway Management: From the Mask to the Front of Neck",
+       "title_ar": "إدارة مجرى الهواء: من القناع إلى مقدمة الرقبة",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1228,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Research, Evidence and Statistics for the Anesthetist",
+       "title_ar": "البحث والأدلة والإحصاء لطبيب التخدير",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1227,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "The Anesthetist's Professional Life: Training, Wellbeing and the Career",
+       "title_ar": "حياة طبيب التخدير المهنية: التدريب والرفاهية والمسار الوظيفي",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1221,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-5",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

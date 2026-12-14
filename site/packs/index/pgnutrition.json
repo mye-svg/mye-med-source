@@ -1,0 +1,220 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "1": {
+     "part_en": "Nutrition Assessment and Screening",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgnutrition11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Nutritional Assessment and Screening",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1383,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 90204,
+       "unverified": "no file: Lessons/L1_EN.pdf is not in this tree and not in the part's pack zip",
+       "measured_by": null
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "1": {
+     "part_en": "Nutrients and Deficiency States",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgnutrition21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Macronutrients, Micronutrients and Deficiency States",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1266,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 85881,
+       "unverified": "no file: Lessons/L1_EN.pdf is not in this tree and not in the part's pack zip",
+       "measured_by": null
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "1": {
+     "part_en": "Oral and Enteral Nutrition",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgnutrition31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Oral Supplements and Enteral Nutrition",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1341,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 88213,
+       "unverified": "no file: Lessons/L1_EN.pdf is not in this tree and not in the part's pack zip",
+       "measured_by": null
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Parenteral Nutrition and Refeeding",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgnutrition41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Parenteral Nutrition and Refeeding Syndrome",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1359,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 88673,
+       "unverified": "no file: Lessons/L1_EN.pdf is not in this tree and not in the part's pack zip",
+       "measured_by": null
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Nutrition in Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgnutrition51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Nutrition in Disease States",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1334,
+       "words_ar": 0,
+       "pages": 5,
+       "bytes": 87238,
+       "unverified": "no file: Lessons/L1_EN.pdf is not in this tree and not in the part's pack zip",
+       "measured_by": null
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 5,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Child and Public Health Nutrition",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgnutrition61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Child Nutrition and Public Health Nutrition",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1189,
+       "words_ar": 0,
+       "pages": 4,
+       "bytes": 84070,
+       "unverified": "no file: Lessons/L1_EN.pdf is not in this tree and not in the part's pack zip",
+       "measured_by": null
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-3",
+     "pages": 4,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

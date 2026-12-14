@@ -1,0 +1,1673 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgfamilymedicine11",
+     "lessons": [
+      {
+       "n": 3,
+       "title_en": "Diagnosis and Measurement of Hypertension",
+       "title_ar": "تشخيص وقياس ارتفاع ضغط الدم",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1476,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Risk Stratification and Lifestyle Therapy",
+       "title_ar": "تصنيف المخاطر والعلاج بتعديل نمط الحياة",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1482,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Antihypertensive Pharmacotherapy",
+       "title_ar": "العلاج الدوائي لارتفاع الضغط",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1453,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21512,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Resistant and Secondary Hypertension",
+       "title_ar": "ارتفاع الضغط المقاوم والثانوي",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1464,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21626,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Hypertensive Urgency and Emergency",
+       "title_ar": "الاستعجال والطوارئ الضغطية",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1446,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21572,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Hypertension in Special Populations and Complications",
+       "title_ar": "ارتفاع الضغط في الفئات الخاصة والمضاعفات",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1419,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21711,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgfamilymedicine12",
+     "lessons": [
+      {
+       "n": 9,
+       "title_en": "Diagnosis and Screening of Diabetes",
+       "title_ar": "تشخيص وفحص السكري",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1461,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Glycemic Targets, Lifestyle and Metformin",
+       "title_ar": "أهداف السكر ونمط الحياة والميتفورمين",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1499,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Add-on Therapy for Type 2 Diabetes",
+       "title_ar": "العلاج الإضافي للسكري من النوع الثاني",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1437,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Insulin Therapy and Hypoglycemia",
+       "title_ar": "علاج الأنسولين وهبوط السكر",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1481,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Acute Complications: DKA and HHS",
+       "title_ar": "المضاعفات الحادة: الحماض الكيتوني والحالة مفرطة الأسمولية",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1472,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Chronic Complications and Long-term Monitoring",
+       "title_ar": "المضاعفات المزمنة والمتابعة طويلة الأمد",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1456,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "Lessons/L20_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgfamilymedicine13",
+     "lessons": [
+      {
+       "n": 15,
+       "title_en": "Lipid Disorders: Evaluation and Cardiovascular Risk",
+       "title_ar": "اضطرابات الدهون: التقييم والمخاطر القلبية الوعائية",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1519,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Lipid-Lowering Therapy",
+       "title_ar": "أدوية خفض الدهون",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1503,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Obesity: Assessment and Lifestyle Management",
+       "title_ar": "السمنة: التقييم والعلاج بنمط الحياة",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1511,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Obesity: Pharmacotherapy and Bariatric Surgery",
+       "title_ar": "السمنة: العلاج الدوائي وجراحات السمنة",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1502,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Metabolic Syndrome and Fatty Liver Disease",
+       "title_ar": "المتلازمة الأيضية ومرض الكبد الدهني",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1522,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 20,
+       "title_en": "Thyroid Disease in Primary Care",
+       "title_ar": "أمراض الغدة الدرقية في الرعاية الأولية",
+       "en": "Lessons/L20_EN.pdf",
+       "ar": "",
+       "words_en": 1490,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgfamilymedicine11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 6851,
+       "words_ar": 0,
+       "pages": 38,
+       "bytes": 230898,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 38,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgfamilymedicine12",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 6325,
+       "words_ar": 0,
+       "pages": 38,
+       "bytes": 224374,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 38,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgfamilymedicine13",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 5555,
+       "words_ar": 0,
+       "pages": 37,
+       "bytes": 216440,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 37,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "2": {
+     "part_en": "Immunisation in Primary Care",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgfamilymedicine22",
+     "lessons": [
+      {
+       "n": 2,
+       "title_en": "Principles of Immunization",
+       "title_ar": "مبادئ التطعيم",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1397,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Childhood Immunization Schedule",
+       "title_ar": "جدول تطعيمات الأطفال",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1411,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20671,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Adolescent and Adult Vaccines",
+       "title_ar": "تطعيمات المراهقين والبالغين",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1390,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20981,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Vaccines in Special Populations",
+       "title_ar": "التطعيم في الفئات الخاصة",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1366,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21578,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Vaccine Safety and Adverse Events",
+       "title_ar": "أمان التطعيمات والآثار الجانبية",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1376,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20604,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Catch-up, Storage and Counseling",
+       "title_ar": "اللحاق بالتطعيمات والتخزين والإرشاد",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1365,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21356,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Cardiometabolic and Preventive Care",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgfamilymedicine23",
+     "lessons": [
+      {
+       "n": 8,
+       "title_en": "Cardiovascular Risk Assessment and Primary Prevention",
+       "title_ar": "تقييم المخاطر القلبية الوعائية والوقاية الأولية",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1467,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Aspirin, Statins and Blood Pressure Control in Prevention",
+       "title_ar": "الأسبرين والستاتينات وضبط الضغط في الوقاية",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1417,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Diabetes and Prediabetes Prevention",
+       "title_ar": "الوقاية من السكري وما قبل السكري",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1419,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Obesity, Nutrition and Physical Activity Counseling",
+       "title_ar": "إرشاد السمنة والتغذية والنشاط البدني",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1392,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Tobacco, Alcohol and Substance Use Prevention",
+       "title_ar": "الوقاية من التبغ والكحول وتعاطي المواد",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1427,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 13,
+       "title_en": "Osteoporosis, Falls and Healthy Aging Prevention",
+       "title_ar": "الوقاية من هشاشة العظام والسقوط والشيخوخة الصحية",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1415,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "11": {
+     "part_en": "Part 1 (Lessons)",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "Lessons/L19_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgfamilymedicine21",
+     "lessons": [
+      {
+       "n": 14,
+       "title_en": "Principles of Screening and Evidence Grading",
+       "title_ar": "مبادئ الفحص المبكر وتقييم الأدلة",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1508,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Breast and Cervical Cancer Screening",
+       "title_ar": "الفحص المبكر لسرطان الثدي وعنق الرحم",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1507,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Colorectal, Lung and Prostate Cancer Screening",
+       "title_ar": "الفحص المبكر لسرطان القولون والرئة والبروستاتا",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1522,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Other Cancer and Organ Screening",
+       "title_ar": "الفحص المبكر لأورام وأعضاء أخرى",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1513,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Screening for Cardiovascular and Metabolic Risk Factors",
+       "title_ar": "الفحص المبكر لعوامل الخطر القلبية الوعائية والأيضية",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1503,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 19,
+       "title_en": "Screening in Special Populations and Prevention Counseling",
+       "title_ar": "الفحص المبكر في الفئات الخاصة وإرشاد الوقاية",
+       "en": "Lessons/L19_EN.pdf",
+       "ar": "",
+       "words_en": 1499,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_pgfamilymedicine21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 6105,
+       "words_ar": 0,
+       "pages": 37,
+       "bytes": 216517,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 37,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "1": {
+     "part_en": "Respiratory Infections in Practice",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgfamilymedicine31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Upper Respiratory Tract Infections and Pharyngitis",
+       "title_ar": "عدوى الجهاز التنفسي العلوي والتهاب البلعوم",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1342,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21238,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Acute Sinusitis, Otitis Media and Bronchitis",
+       "title_ar": "التهاب الجيوب الحاد والتهاب الأذن الوسطى والتهاب الشعب الهوائية",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 1318,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20463,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Community-Acquired Pneumonia",
+       "title_ar": "الالتهاب الرئوي المكتسب من المجتمع",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 1332,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21753,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Influenza and COVID-19",
+       "title_ar": "الإنفلونزا وكوفيد-19",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 1324,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21470,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Tuberculosis in Primary Care",
+       "title_ar": "الدرن في الرعاية الأولية",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 1339,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 20862,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Pertussis, Antibiotic Stewardship and Respiratory Vaccination",
+       "title_ar": "السعال الديكي والإدارة الرشيدة للمضادات الحيوية والتطعيم التنفسي",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 1338,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 21369,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Chronic Respiratory Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgfamilymedicine32",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Asthma: Diagnosis and Assessment in Primary Care",
+       "title_ar": "الربو: التشخيص والتقييم في الرعاية الأولية",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1317,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Asthma: Treatment, Action Plans and Exacerbations",
+       "title_ar": "الربو: العلاج وخطط العمل والنوبات",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1316,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Chronic Obstructive Pulmonary Disease: Diagnosis and Assessment",
+       "title_ar": "مرض الانسداد الرئوي المزمن: التشخيص والتقييم",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1306,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "COPD: Management, Exacerbations and Chronic Respiratory Failure",
+       "title_ar": "الانسداد الرئوي المزمن: العلاج والنوبات وفشل الجهاز التنفسي المزمن",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1301,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Bronchiectasis, Interstitial Lung Disease and Chronic Cough",
+       "title_ar": "توسع القصبات وأمراض الرئة الخلالية والسعال المزمن",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1329,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Sleep Apnoea, Oxygen Therapy and Lung Cancer Screening",
+       "title_ar": "انقطاع النفس النومي والعلاج بالأكسجين والفحص المبكر لسرطان الرئة",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1333,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Infections in Primary Care",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgfamilymedicine33",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Urinary Tract Infections in Primary Care",
+       "title_ar": "عدوى المسالك البولية في الرعاية الأولية",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1398,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Sexually Transmitted Infections and Pelvic Inflammatory Disease",
+       "title_ar": "العدوى المنقولة جنسيًا والتهاب الحوض",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1389,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "HIV in Primary Care: Testing, Prevention and Long- Term Care",
+       "title_ar": "الإيدز في الرعاية الأولية: الفحص والوقاية والرعاية طويلة الأمد",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1422,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Viral Hepatitis: Diagnosis, Management and Vaccination",
+       "title_ar": "التهاب الكبد الفيروسي: التشخيص والعلاج والتطعيم",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1342,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "Gastrointestinal Infections, Travel Diarrhoea and Helicobacter pylori",
+       "title_ar": "عدوى الجهاز الهضمي وإسهال المسافرين والجرثومة الحلزونية",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1383,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Skin and Soft Tissue Infection, Sepsis and Fever in Primary Care",
+       "title_ar": "عدوى الجلد والأنسجة الرخوة والإنتان والحمى في الرعاية الأولية",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1387,
+       "words_ar": 0,
+       "pages": 2,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "partial": true,
+     "lessons_listed_original": 10,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "1": {
+     "part_en": "Common Chronic Diseases",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgfamilymedicine41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Family Medicine (Postgraduate) — Common Chronic Diseases",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34906,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Diabetes, Obesity and Kidney Disease",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "7_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgfamilymedicine42",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "Type 2 Diabetes: The First Year of Management",
+       "title_ar": "Type 2 Diabetes: The First Year of Management",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34740,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "The Modern Diabetes Drugs",
+       "title_ar": "The Modern Diabetes Drugs",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34896,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Obesity and the Metabolic Syndrome",
+       "title_ar": "Obesity and the Metabolic Syndrome",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34950,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Thyroid in the Practice",
+       "title_ar": "Thyroid in the Practice",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1159,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34906,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Chronic Kidney Disease: The Silent Register",
+       "title_ar": "Chronic Kidney Disease: The Silent Register",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1202,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34947,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Gout and the Uric Acid",
+       "title_ar": "Gout and the Uric Acid",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1197,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34697,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Chronic Respiratory Care",
+     "files": [
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgfamilymedicine43",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "Asthma in the Practice",
+       "title_ar": "Asthma in the Practice",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1182,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34853,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "COPD: The Smoker's Lung, Managed",
+       "title_ar": "COPD: The Smoker's Lung, Managed",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1184,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35076,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "Spirometry and the Practice's Lungs",
+       "title_ar": "Spirometry and the Practice's Lungs",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1178,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35042,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Respiratory Infections: The Antibiotic Discipline",
+       "title_ar": "Respiratory Infections: The Antibiotic Discipline",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1164,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34987,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "The Cough Consult",
+       "title_ar": "The Cough Consult",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1194,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34808,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "Breathlessness: The Practice's Sieve",
+       "title_ar": "Breathlessness: The Practice's Sieve",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1165,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34761,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Care Across Life Stages",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgfamilymedicine51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Family Medicine (Postgraduate) — Care Across the Life Stages",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1218,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35087,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Adult Preventive and Reproductive Care",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "7_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgfamilymedicine52",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "The Well-Woman Visit and Contraception",
+       "title_ar": "The Well-Woman Visit and Contraception",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1221,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35070,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Pregnancy in the Practice",
+       "title_ar": "Pregnancy in the Practice",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1219,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35062,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "The Menopause and the Midlife Woman",
+       "title_ar": "The Menopause and the Midlife Woman",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1231,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35024,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Screening: Breast, Cervix and Bowel",
+       "title_ar": "Screening: Breast, Cervix and Bowel",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1218,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35087,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Men's Health: The Reluctant Attender",
+       "title_ar": "Men's Health: The Reluctant Attender",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1221,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34994,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Prostate, Continence and the Older Man",
+       "title_ar": "Prostate, Continence and the Older Man",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1190,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34919,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Geriatric Assessment and Care",
+     "files": [
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgfamilymedicine53",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "The Comprehensive Assessment of the Older Adult",
+       "title_ar": "The Comprehensive Assessment of the Older Adult",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1220,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34882,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "Frailty, Falls and Function",
+       "title_ar": "Frailty, Falls and Function",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1198,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34945,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "The Mind of the Older Adult: Delirium, Dementia, Depression",
+       "title_ar": "The Mind of the Older Adult: Delirium, Dementia, Depression",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1221,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35084,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "Polypharmacy and the Medication Review",
+       "title_ar": "Polypharmacy and the Medication Review",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1201,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35048,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "The Care Home and the Caregiver",
+       "title_ar": "The Care Home and the Caregiver",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1228,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35043,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "The Good Death: End of Life in the Community",
+       "title_ar": "The Good Death: End of Life in the Community",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1236,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34804,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Mental Health in Primary Care",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgfamilymedicine61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Family Medicine (Postgraduate) — Mental Health and",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 1211,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34930,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 2,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Persistent Symptoms and Substance Use",
+     "files": [
+      "10_Explanation_EN.pdf",
+      "11_Explanation_EN.pdf",
+      "12_Explanation_EN.pdf",
+      "7_Explanation_EN.pdf",
+      "8_Explanation_EN.pdf",
+      "9_Explanation_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L11_EN.pdf",
+      "Lessons/L12_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgfamilymedicine62",
+     "lessons": [
+      {
+       "n": 7,
+       "title_en": "The Persistent Physical Symptom",
+       "title_ar": "The Persistent Physical Symptom",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 1236,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 35004,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "The Functional Diagnoses",
+       "title_ar": "The Functional Diagnoses",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 1209,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34989,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Chronic Pain and the Opioid Trap",
+       "title_ar": "Chronic Pain and the Opioid Trap",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 1213,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34801,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Alcohol: The Practice's Everyday Drug",
+       "title_ar": "Alcohol: The Practice's Everyday Drug",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 1211,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34930,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 11,
+       "title_en": "Drugs and the Prescription's Shadow",
+       "title_ar": "Drugs and the Prescription's Shadow",
+       "en": "Lessons/L11_EN.pdf",
+       "ar": "",
+       "words_en": 1199,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34857,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 12,
+       "title_en": "Smoking and the Behavioral Addictions",
+       "title_ar": "Smoking and the Behavioral Addictions",
+       "en": "Lessons/L12_EN.pdf",
+       "ar": "",
+       "words_en": 1197,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34913,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Multimorbidity and Complex Care",
+     "files": [
+      "13_Explanation_EN.pdf",
+      "14_Explanation_EN.pdf",
+      "15_Explanation_EN.pdf",
+      "16_Explanation_EN.pdf",
+      "17_Explanation_EN.pdf",
+      "18_Explanation_EN.pdf",
+      "Lessons/L13_EN.pdf",
+      "Lessons/L14_EN.pdf",
+      "Lessons/L15_EN.pdf",
+      "Lessons/L16_EN.pdf",
+      "Lessons/L17_EN.pdf",
+      "Lessons/L18_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "x_pgfamilymedicine63",
+     "lessons": [
+      {
+       "n": 13,
+       "title_en": "The Patient with Everything: Multimorbidity's Logic",
+       "title_ar": "The Patient with Everything: Multimorbidity's Logic",
+       "en": "Lessons/L13_EN.pdf",
+       "ar": "",
+       "words_en": 1196,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34795,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 14,
+       "title_en": "The Consultation of Many Problems",
+       "title_ar": "The Consultation of Many Problems",
+       "en": "Lessons/L14_EN.pdf",
+       "ar": "",
+       "words_en": 1217,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34649,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 15,
+       "title_en": "The Family as the Unit",
+       "title_ar": "The Family as the Unit",
+       "en": "Lessons/L15_EN.pdf",
+       "ar": "",
+       "words_en": 1207,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34678,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 16,
+       "title_en": "The Family's Crises",
+       "title_ar": "The Family's Crises",
+       "en": "Lessons/L16_EN.pdf",
+       "ar": "",
+       "words_en": 1221,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34803,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 17,
+       "title_en": "The Margins: The Vulnerable Adult in the Practice",
+       "title_ar": "The Margins: The Vulnerable Adult in the Practice",
+       "en": "Lessons/L17_EN.pdf",
+       "ar": "",
+       "words_en": 1207,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34861,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 18,
+       "title_en": "The Practice as a System: Continuity and the Long Game",
+       "title_ar": "The Practice as a System: Continuity and the Long Game",
+       "en": "Lessons/L18_EN.pdf",
+       "ar": "",
+       "words_en": 1211,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 34756,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "chapter_pdf": true,
+     "title_provenance": "title-tranche-4",
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}

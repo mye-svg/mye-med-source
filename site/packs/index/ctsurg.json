@@ -1,0 +1,2321 @@
+{
+ "chapters": {
+  "1": {
+   "parts": {
+    "11": {
+     "part_en": "Part 1: Assessment, Revascularisation and Operative Care",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_ctsurg111",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Coronary Anatomy and Assessing Ischaemia",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 688,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 19006,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Choosing Revascularisation: Surgery or Stenting",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 565,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 18483,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Conduits and Operative Technique",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 610,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 18704,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Cardiopulmonary Bypass and Myocardial Protection",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 593,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 18639,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Postoperative Complications After Cardiac Surgery",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 553,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 18597,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Secondary Prevention and Long-Term Follow-Up",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 592,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 18690,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Part 2: Acute Coronary Syndromes, Mechanical Complications and Support",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_ctsurg112",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Acute Coronary Syndromes and Emergency Surgery",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 583,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 18549,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Post-Infarction Mechanical Complications",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 575,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 18528,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Ischaemic Mitral Regurgitation and Ventricular Aneurysm",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 556,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 18528,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Blood Thinners Around Cardiac Surgery",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 570,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 18485,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Anaesthesia and Monitoring for Cardiac Surgery",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 576,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 18468,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Cardiogenic Shock and Mechanical Support",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 584,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 18573,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Part 3: Presentation, Preparation, Arrest and Recovery",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_ctsurg113",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Stable Angina: Clinic Work-Up and Referral",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 584,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 18680,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Preparing for Planned Coronary Surgery",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 599,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 18521,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Heart Attack: Pre-Hospital and Emergency Care",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 569,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 18422,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Cardiac Arrest and Resuscitation in Cardiac Surgery",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 579,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 18345,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Quality, Audit and Outcomes in Cardiac Surgery",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 532,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 18311,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Rehabilitation and Return to Activity",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 575,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 18461,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 12,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_ctsurg11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 7212,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 488594,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_ctsurg12",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 7374,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 494088,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_ctsurg13",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 7106,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 482264,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "2": {
+   "parts": {
+    "11": {
+     "part_en": "Aortic Valve Disease and Its Surgery",
+     "files": [
+      "Bank/ctsurg2p11_bank.json",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json"
+     ],
+     "questions": false,
+     "source_zip": "live_ctsurgch2p11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Aortic stenosis: pathology and natural history",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 460,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 27041,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Aortic regurgitation: mechanisms and presentation",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 426,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 25817,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Physical signs and echocardiographic grading",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 520,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26283,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Timing of intervention",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 456,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26396,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Surgical replacement: prostheses and technique",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 437,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26513,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Mechanical versus bioprosthetic valves",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 441,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 25791,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "TAVI: indications, approach and outcomes",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 508,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26387,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "The bicuspid valve and aortopathy",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 446,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 25924,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Anticoagulation and prosthetic valve follow-up",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 465,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26142,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Complications: leak, thrombosis, endocarditis",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 391,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 25933,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "bank": {
+      "items": 31,
+      "exams": 0,
+      "files": [
+       "ctsurg2p11_bank.json"
+      ],
+      "bilingual": false
+     },
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 10,
+     "pages": 20
+    },
+    "12": {
+     "part_en": "Mitral Valve Disease and Its Surgery",
+     "files": [
+      "Bank/ctsurg2p12_bank.json",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json"
+     ],
+     "questions": false,
+     "source_zip": "live_ctsurgch2p12",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Mitral stenosis: rheumatic disease and its consequences",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 484,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26842,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Mitral regurgitation: primary and secondary mechanisms",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 443,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26613,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Echocardiographic assessment and the surgeon decision",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 442,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26711,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Mitral repair: the techniques that work",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 436,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26151,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Mitral replacement: when repair is not possible",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 396,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26706,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Tricuspid disease and the forgotten valve",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 383,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26330,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Atrial fibrillation surgery and the Maze procedure",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 376,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26232,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Percutaneous mitral intervention",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 410,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26657,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Endocarditis: indication and timing of surgery",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 415,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26999,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Outcomes, anticoagulation and follow-up",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 398,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26474,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "bank": {
+      "items": 31,
+      "exams": 0,
+      "files": [
+       "ctsurg2p12_bank.json"
+      ],
+      "bilingual": false
+     },
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 10,
+     "pages": 20
+    },
+    "13": {
+     "part_en": "Heart Failure Surgery and Transplantation",
+     "files": [
+      "Bank/ctsurg2p13_bank.json",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json"
+     ],
+     "questions": false,
+     "source_zip": "live_ctsurgch2p13",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "The spectrum of surgical heart failure",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 423,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26728,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Left ventricular aneurysm and the Dor procedure",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 430,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26081,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Ischaemic mitral regurgitation and remodelling",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 402,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26421,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Left ventricular assist devices: types and indications",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 420,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26469,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Managing the patient on a ventricular assist device",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 415,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26771,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Heart transplantation: selection and the waiting list",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 395,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26193,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "The transplant operation and immunosuppression",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 334,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26398,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Rejection, infection and graft vasculopathy",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 407,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26227,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Cardiomyoplasty, stem cells and the state of the evidence",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 408,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26822,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Palliative care and shared decision making",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 370,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26406,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "bank": {
+      "items": 31,
+      "exams": 0,
+      "files": [
+       "ctsurg2p13_bank.json"
+      ],
+      "bilingual": false
+     },
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 10,
+     "pages": 20
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_ctsurg21",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 7067,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 479046,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_ctsurg22",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 6889,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 470184,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_ctsurg23",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 6760,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 468619,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "3": {
+   "parts": {
+    "11": {
+     "part_en": "Lung Cancer and Lung Resection",
+     "files": [
+      "Bank/ctsurg3p11_bank.json",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json"
+     ],
+     "questions": false,
+     "source_zip": "live_ctsurgch3p11",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Lung cancer epidemiology and histology",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 460,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26366,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Presentation, paraneoplastic syndromes and screening",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 441,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 27101,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Imaging and tissue diagnosis",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 469,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 27184,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Staging: TNM and the mediastinum",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 432,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26549,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Pre-operative pulmonary and cardiac assessment",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 438,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26131,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Lobectomy, segmentectomy and pneumonectomy",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 416,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26547,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Sleeve resection and extended resections",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 422,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26557,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "VATS and robotic resection",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 431,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26649,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Neoadjuvant and adjuvant therapy around surgery",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 471,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26958,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Prognosis, follow-up and palliation",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 444,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26544,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "bank": {
+      "items": 31,
+      "exams": 0,
+      "files": [
+       "ctsurg3p11_bank.json"
+      ],
+      "bilingual": false
+     },
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 10,
+     "pages": 20
+    },
+    "12": {
+     "part_en": "Pleura: Pneumothorax, Effusion and Empyema",
+     "files": [
+      "Bank/ctsurg3p12_bank.json",
+      "Lessons/L10_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "Lessons/L2_EN.pdf",
+      "Lessons/L3_EN.pdf",
+      "Lessons/L4_EN.pdf",
+      "Lessons/L5_EN.pdf",
+      "Lessons/L6_EN.pdf",
+      "Lessons/L7_EN.pdf",
+      "Lessons/L8_EN.pdf",
+      "Lessons/L9_EN.pdf",
+      "lessons.json",
+      "manifest.json"
+     ],
+     "questions": false,
+     "source_zip": "live_ctsurgch3p12",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Pleural anatomy, physiology and fluid dynamics",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 452,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26128,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Spontaneous pneumothorax: primary and secondary",
+       "title_ar": "",
+       "en": "Lessons/L2_EN.pdf",
+       "ar": "",
+       "words_en": 432,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26562,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Tension pneumothorax and the emergency",
+       "title_ar": "",
+       "en": "Lessons/L3_EN.pdf",
+       "ar": "",
+       "words_en": 382,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26718,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Chest drain insertion: technique and complications",
+       "title_ar": "",
+       "en": "Lessons/L4_EN.pdf",
+       "ar": "",
+       "words_en": 466,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26901,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Pleural effusion: transudate, exudate and the undiagnosed effusion",
+       "title_ar": "",
+       "en": "Lessons/L5_EN.pdf",
+       "ar": "",
+       "words_en": 472,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26892,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Malignant pleural effusion and pleurodesis",
+       "title_ar": "",
+       "en": "Lessons/L6_EN.pdf",
+       "ar": "",
+       "words_en": 429,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26549,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Empyema: stages and management",
+       "title_ar": "",
+       "en": "Lessons/L7_EN.pdf",
+       "ar": "",
+       "words_en": 372,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26205,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Decortication and the trapped lung",
+       "title_ar": "",
+       "en": "Lessons/L8_EN.pdf",
+       "ar": "",
+       "words_en": 401,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26299,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Chylothorax and haemothorax",
+       "title_ar": "",
+       "en": "Lessons/L9_EN.pdf",
+       "ar": "",
+       "words_en": 478,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26983,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "VATS in pleural disease",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 394,
+       "words_ar": 0,
+       "pages": 2,
+       "bytes": 26701,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "bank": {
+      "items": 31,
+      "exams": 0,
+      "files": [
+       "ctsurg3p12_bank.json"
+      ],
+      "bilingual": false
+     },
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 10,
+     "pages": 20
+    },
+    "13": {
+     "part_en": "Chest Wall, Mediastinum and Diaphragm",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "Lessons/L07_EN.pdf",
+      "Lessons/L08_EN.pdf",
+      "Lessons/L09_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_ctsurg313",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "The Chest Wall: Tumours and Resection",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 455,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17270,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "The Ribs, the Sternum and Rib Resection",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 442,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17210,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "The Mediastinum: Compartments and Masses",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 442,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17189,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Investigating and Removing a Mediastinal Mass",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 434,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17197,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "The Thymus and Myasthenia",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 443,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17177,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "The Diaphragm: Hernia, Eventration and Pacing",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 454,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17220,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "The Trachea and the Airway",
+       "title_ar": "",
+       "en": "Lessons/L07_EN.pdf",
+       "ar": "",
+       "words_en": 445,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17172,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "The Oesophagus in Thoracic Practice",
+       "title_ar": "",
+       "en": "Lessons/L08_EN.pdf",
+       "ar": "",
+       "words_en": 438,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17306,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Chest Trauma and the Thoracic Team",
+       "title_ar": "",
+       "en": "Lessons/L09_EN.pdf",
+       "ar": "",
+       "words_en": 447,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17309,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Reading the Whole Picture: The Thoracic Service",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 441,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17299,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_ctsurg31",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 6636,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 462567,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_ctsurg32",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 6488,
+       "words_ar": 0,
+       "pages": 34,
+       "bytes": 457781,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 34,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_ctsurg33",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 9262,
+       "words_ar": 0,
+       "pages": 39,
+       "bytes": 533537,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 39,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "4": {
+   "parts": {
+    "11": {
+     "part_en": "Repair of Left-to-Right Shunts",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "Lessons/L07_EN.pdf",
+      "Lessons/L08_EN.pdf",
+      "Lessons/L09_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_ctsurg411",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "The Decision to Operate on a Shunt",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 458,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17234,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "The Pulmonary Vascular Limit",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 435,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17220,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "Closing a Ventricular Septal Defect",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 443,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17242,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Closing an Atrial Septal Defect",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 439,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17157,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Closing the Arterial Duct",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 446,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17169,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Repair of the Atrioventricular Septal Defect",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 442,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17139,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Pulmonary Artery Banding",
+       "title_ar": "",
+       "en": "Lessons/L07_EN.pdf",
+       "ar": "",
+       "words_en": 433,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17071,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Anaesthesia and Bypass in the Small Heart",
+       "title_ar": "",
+       "en": "Lessons/L08_EN.pdf",
+       "ar": "",
+       "words_en": 435,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17147,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "The Early Post-operative Course",
+       "title_ar": "",
+       "en": "Lessons/L09_EN.pdf",
+       "ar": "",
+       "words_en": 447,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17271,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Late Outcomes After Shunt Repair",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 433,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17226,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "12": {
+     "part_en": "Cyanotic Congenital Heart Disease",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "Lessons/L07_EN.pdf",
+      "Lessons/L08_EN.pdf",
+      "Lessons/L09_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_ctsurg412",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "What Cyanosis Means in Congenital Disease",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 448,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17286,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "Tetralogy of Fallot: Anatomy and Physiology",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 427,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17169,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "The Spell and Its Treatment",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 439,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17225,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "Repair of Tetralogy of Fallot",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 441,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17227,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Pulmonary Atresia and the Duct-Dependent Circulation",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 431,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17139,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Tricuspid Atresia and the Single Ventricle",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 448,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17146,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Transposition of the Great Arteries",
+       "title_ar": "",
+       "en": "Lessons/L07_EN.pdf",
+       "ar": "",
+       "words_en": 435,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17192,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Total Anomalous Pulmonary Venous Connection",
+       "title_ar": "",
+       "en": "Lessons/L08_EN.pdf",
+       "ar": "",
+       "words_en": 445,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17217,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Palliative Shunts and Their Care",
+       "title_ar": "",
+       "en": "Lessons/L09_EN.pdf",
+       "ar": "",
+       "words_en": 456,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17186,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "Late Outcomes After Cyanotic Lesion Repair",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 439,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17191,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "13": {
+     "part_en": "Complex Lesions and the Single Ventricle Pathway",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "3_Quiz.pdf",
+      "4_Exam.pdf",
+      "4b_Exam2.pdf",
+      "Bank/Exam1.pdf",
+      "Bank/Exam2.pdf",
+      "Bank/exam_map.json",
+      "Bank/exams.json",
+      "Bank/question_bank.json",
+      "Lessons/L01_EN.pdf",
+      "Lessons/L02_EN.pdf",
+      "Lessons/L03_EN.pdf",
+      "Lessons/L04_EN.pdf",
+      "Lessons/L05_EN.pdf",
+      "Lessons/L06_EN.pdf",
+      "Lessons/L07_EN.pdf",
+      "Lessons/L08_EN.pdf",
+      "Lessons/L09_EN.pdf",
+      "Lessons/L10_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "built_ctsurg413",
+     "bank": {
+      "items": 72,
+      "exams": 2,
+      "files": [
+       "Exam1.pdf",
+       "Exam2.pdf",
+       "exam_map.json",
+       "exams.json",
+       "question_bank.json"
+      ],
+      "bilingual": false
+     },
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "The Single Ventricle: Principles of the Pathway",
+       "title_ar": "",
+       "en": "Lessons/L01_EN.pdf",
+       "ar": "",
+       "words_en": 448,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17206,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 2,
+       "title_en": "The First Stage: Norwood and Its Variants",
+       "title_ar": "",
+       "en": "Lessons/L02_EN.pdf",
+       "ar": "",
+       "words_en": 434,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17184,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 3,
+       "title_en": "The Glenn Operation",
+       "title_ar": "",
+       "en": "Lessons/L03_EN.pdf",
+       "ar": "",
+       "words_en": 432,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17150,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 4,
+       "title_en": "The Fontan Circulation",
+       "title_ar": "",
+       "en": "Lessons/L04_EN.pdf",
+       "ar": "",
+       "words_en": 434,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17140,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 5,
+       "title_en": "Complications of the Fontan Circulation",
+       "title_ar": "",
+       "en": "Lessons/L05_EN.pdf",
+       "ar": "",
+       "words_en": 431,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17216,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 6,
+       "title_en": "Coarctation and Arch Lesions",
+       "title_ar": "",
+       "en": "Lessons/L06_EN.pdf",
+       "ar": "",
+       "words_en": 431,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17099,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 7,
+       "title_en": "Interrupted Arch and Complex Arch Repair",
+       "title_ar": "",
+       "en": "Lessons/L07_EN.pdf",
+       "ar": "",
+       "words_en": 441,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17202,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 8,
+       "title_en": "Congenital Valve Disease and Its Surgery",
+       "title_ar": "",
+       "en": "Lessons/L08_EN.pdf",
+       "ar": "",
+       "words_en": 446,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17189,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 9,
+       "title_en": "Adults With Congenital Heart Disease",
+       "title_ar": "",
+       "en": "Lessons/L09_EN.pdf",
+       "ar": "",
+       "words_en": 435,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17251,
+       "measured_by": "pymupdf 1.28.2"
+      },
+      {
+       "n": 10,
+       "title_en": "The Congenital Heart Service: Teams, Outcomes and the Whole Picture",
+       "title_ar": "",
+       "en": "Lessons/L10_EN.pdf",
+       "ar": "",
+       "words_en": 450,
+       "words_ar": 0,
+       "pages": 1,
+       "bytes": 17290,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 10,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "1": {
+     "part_en": "Book · Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_ctsurg41",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 8843,
+       "words_ar": 0,
+       "pages": 38,
+       "bytes": 526222,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 38,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Book · Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_ctsurg42",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 8470,
+       "words_ar": 0,
+       "pages": 38,
+       "bytes": 513575,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 38,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Book · Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_ctsurg43",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Book · Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 8532,
+       "words_ar": 0,
+       "pages": 38,
+       "bytes": 533168,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 38,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "5": {
+   "parts": {
+    "1": {
+     "part_en": "Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_ctsurg51",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 6000,
+       "words_ar": 0,
+       "pages": 31,
+       "bytes": 418526,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 31,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_ctsurg52",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 5682,
+       "words_ar": 0,
+       "pages": 31,
+       "bytes": 417249,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 31,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_ctsurg53",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 5805,
+       "words_ar": 0,
+       "pages": 31,
+       "bytes": 421090,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 31,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  },
+  "6": {
+   "parts": {
+    "1": {
+     "part_en": "Part 1",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_ctsurg61",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Part 1",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 6108,
+       "words_ar": 0,
+       "pages": 32,
+       "bytes": 439359,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 32,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "2": {
+     "part_en": "Part 2",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_ctsurg62",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Part 2",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 6804,
+       "words_ar": 0,
+       "pages": 31,
+       "bytes": 451426,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 31,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    },
+    "3": {
+     "part_en": "Part 3",
+     "files": [
+      "1_Explanation_EN.pdf",
+      "Lessons/L1_EN.pdf",
+      "lessons.json",
+      "manifest.json",
+      "merged_EN.pdf"
+     ],
+     "questions": false,
+     "source_zip": "lib_ctsurg63",
+     "lessons": [
+      {
+       "n": 1,
+       "title_en": "Part 3",
+       "title_ar": "",
+       "en": "Lessons/L1_EN.pdf",
+       "ar": "",
+       "words_en": 6848,
+       "words_ar": 0,
+       "pages": 31,
+       "bytes": 451281,
+       "measured_by": "pymupdf 1.28.2"
+      }
+     ],
+     "pages": 31,
+     "ar_merge_is_explanation": false,
+     "ar_lesson_count": 0
+    }
+   }
+  }
+ }
+}
