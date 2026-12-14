@@ -87,6 +87,16 @@ if ! python3 "$(dirname "$0")/tree_manifest.py" check --tree "$MIRROR" --manifes
   echo "PUBLISH REFUSED: this tree would delete files that are live now (list owner-approved ones in MYE_ALLOW_DELETE)"; exit 18
 fi
 
+# The deploy itself demands proof that these gates ran on this tree, because for two days deploys
+# went around publish.sh and nothing failed when they did. Reaching this line means every gate above
+# returned 0, so the stamp records each one by name with its exit code.
+python3 "$(dirname "$0")/gate_stamp.py" write --tree "$MIRROR" \
+  --commit "$(git -C "$(dirname "$0")/../.." rev-parse HEAD 2>/dev/null || echo unknown)" \
+  --gate overlay=0 --gate verdict=0 --gate credit_audit=0 --gate manifest=0 \
+  --gate content_index=0 --gate index=0 --gate lessons=0 --gate parts=0 --gate deletion=0 || {
+  echo "PUBLISH REFUSED: the gate stamp could not be written, so a deploy could not prove these gates ran"; exit 26
+}
+
 [ "$MODE" = "check" ] && exit 0
 export CLOUDFLARE_API_TOKEN=$(cat /home/sandbox/.vault/cloudflare-api-token-677521/password)
 export CLOUDFLARE_ACCOUNT_ID=bb4e7184eb527fd010fdcb596f4d23ff

@@ -1,5 +1,12 @@
 # MYE_N architecture
 
+**The gates were never on the path.** From 2026-12-12 23:55Z until 2026-12-14 11:50 the publish script
+could not complete, so every deploy in that window went around it through a direct `wrangler` call and
+no gate ran at all; nothing failed when they were bypassed, and fifteen checks that measured something
+other than the thing they claimed were found that day by people reading pages, not by any gate. A
+deploy now refuses a tree that carries no fresh gate stamp, and this document is enforced by a workflow
+rather than recommended by a prompt. Read section 13b before trusting any count in this repository.
+
 What exists, what each piece owns, what it may not touch, and how a change to it is proven.
 
 Read this before writing code in this repository. It is not a plan and not a template. Every line

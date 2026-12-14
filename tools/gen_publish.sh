@@ -23,5 +23,9 @@ PY
 fi
 cp $W/$N $W/recon/prod4/packs/; cp $W/cvsw12/dist/content-index.json $W/recon/prod4/packs/content-index.json
 cd "$W"/w; export CLOUDFLARE_API_TOKEN=$CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID=bb4e7184eb527fd010fdcb596f4d23ff
-cd "$W"/recon/prod4; timeout 50 $W/w/node_modules/.bin/wrangler pages deploy . --project-name=mye-med --branch=main --commit-dirty=true 2>&1 | tail -1
+cd "$W"/recon/prod4
+# This used to call wrangler directly, which is how two days of deploys went around every gate. It now
+# goes through publish.sh, so the gates run and the deploy gets its stamp; publish.sh refuses without
+# a verdict for this content, which is the point.
+MYE_MIRROR="$W/recon/prod4" timeout 900 bash "$(dirname "$0")/deploy/publish.sh" deploy 2>&1 | tail -3
 md5sum $W/$N $W/cvsw12/dist/content-index.json

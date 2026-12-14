@@ -21,6 +21,18 @@ if [ "${MYE_PUBLISH_RUN:-}" != "1" ] && [ "$MANUAL" != "--manual" ]; then
   exit 23
 fi
 [ "$MANUAL" = "--manual" ] && echo "MANUAL DEPLOY: publish.sh gates skipped by request; the route smoke check below still runs."
+
+# A tree with no fresh gate stamp has not been through publish.sh, so no gate has run on it. That is
+# how two days of deploys went around the gates without anything failing: the bypass was a direct
+# wrangler call and the deploy had no opinion about it. Now it does.
+if [ -n "${MYE_MANUAL_DEPLOY:-}" ]; then
+  echo "MANUAL DEPLOY: gate stamp check bypassed on purpose for ${MYE_MANUAL_DEPLOY}; this is a recovery deploy, not a publish."
+elif ! python3 "$(dirname "$0")/gate_stamp.py" verify --tree "$TREE"; then
+  echo "DEPLOY REFUSED: this tree carries no fresh gate stamp from publish.sh."
+  echo "  Run: MYE_MIRROR=$TREE bash tools/deploy/publish.sh check"
+  echo "  Recovery deploy on purpose: MYE_MANUAL_DEPLOY=<commit> bash tools/deploy/pages_deploy.sh $TREE $PROJ --manual"
+  exit 27
+fi
 WR=/tmp/wr/node_modules/.bin/wrangler
 [ -d "$TREE" ] || { echo "DEPLOY REFUSED: $TREE is not a directory"; exit 13; }
 [ -d "$TREE/functions" ] || { echo "DEPLOY REFUSED: $TREE has no functions/ - every proxied route would 404"; exit 20; }
