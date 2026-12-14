@@ -44,6 +44,11 @@ def is_source(path):
     return any(path == s or path.startswith(s) for s in SOURCE)
 
 
+def examined(rows):
+    """A pass says what it looked at. Zero examined is not a pass."""
+    return "%d file(s) examined" % len(rows)
+
+
 def is_doc(path):
     return path in DOCS
 
@@ -71,7 +76,7 @@ def check_staged():
         print("  read and update docs/ARCHITECTURE.md or docs/DESIGN-SYSTEM.md, or add a trailer:")
         print("  Docs-Reviewed: ARCHITECTURE DESIGN-SYSTEM   (a statement, not a skip)")
         return 1
-    print("docs gate: ok (%d source file(s), %d doc(s))" % (len(src), len(docs)))
+    print("docs gate: ok, %s, %d doc(s) staged" % (examined(src), len(docs)))
     return 0
 
 
@@ -84,7 +89,9 @@ def check_range():
     src_ts, src_sha = (last_commit_for(SOURCE).split() + ["none"])[:2]
     doc_ts, doc_sha = (last_commit_for(DOCS).split() + ["none"])[:2]
     head_msg = git("log", "-1", "--format=%B")
-    if int(src_ts) > int(doc_ts):
+    # Compare the commits, not only the seconds: two commits made in the same second would otherwise
+    # compare equal and a source change with no document would pass.
+    if src_sha != doc_sha and int(src_ts) >= int(doc_ts):
         if trailer_present(head_msg):
             print("docs gate: ok, by trailer on the head commit (source %s, docs %s)" % (src_sha, doc_sha))
             return 0
@@ -93,7 +100,8 @@ def check_range():
         print("  Update docs/ARCHITECTURE.md or docs/DESIGN-SYSTEM.md, or add the trailer:")
         print("  Docs-Reviewed: ARCHITECTURE DESIGN-SYSTEM")
         return 1
-    print("docs gate: ok (source %s, docs %s)" % (src_sha, doc_sha))
+    print("docs gate: ok (source %s, docs %s), %d pattern(s) in the source set"
+          % (src_sha, doc_sha, len(SOURCE)))
     return 0
 
 

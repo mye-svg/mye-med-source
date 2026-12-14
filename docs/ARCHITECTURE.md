@@ -5,7 +5,20 @@ could not complete, so every deploy in that window went around it through a dire
 no gate ran at all; nothing failed when they were bypassed, and fifteen checks that measured something
 other than the thing they claimed were found that day by people reading pages, not by any gate. A
 deploy now refuses a tree that carries no fresh gate stamp, and this document is enforced by a workflow
-rather than recommended by a prompt. Read section 13b before trusting any count in this repository.
+rather than recommended by a prompt.
+
+**And when a gate finally got onto the path, it was written against the wrong root.** The first version
+of the docs gate listed `js/`, `css/`, `index.html`, `functions/` as the app, but in this repository the
+app lives under `site/`, so not one pattern ever matched. It printed `docs gate: ok` on a commit that
+changed `site/js/app.js` and examined nothing. That is the same fault as the fifteen, committed inside
+the check built to stop them, and it is the reason for the rule below.
+
+**A check that names paths is proved against the real tree by constructing the case that should fail and
+watching it fail**, never by reasoning from the file that defines the patterns. A pass that does not say
+what it examined is not a pass. `tools/deploy/test_docs_gate.py` is that proof for this gate: eight
+cases in a scratch repository, including the one that shipped broken.
+
+Read section 13b before trusting any count in this repository.
 
 What exists, what each piece owns, what it may not touch, and how a change to it is proven.
 
