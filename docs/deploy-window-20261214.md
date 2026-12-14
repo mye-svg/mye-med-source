@@ -174,3 +174,25 @@ Everything here is staged in the deploy tree and ships in the same deploy as the
 
 Both exit 0 on the staged tree today. A miss after the deploy means the deploy carried a different
 tree from the one that was checked, which is worth knowing before anything else is called done.
+
+## Android 9.0.89, after the app is downloadable again (owner-authorised)
+
+Order matters. Nothing here starts until /apk/mye-med-android-9.0.86.apk answers again.
+
+1. The packages are signed with the SAME certificate, measured by extracting the v2 signer from
+   both: sha256 B3:5EB2:52:F8:8C:24:8E:18:1A:E1:3F:0D:BD:AF:56:80:8B:4B:CE:D9:E2:3E:F2:6E:63:80:86:73:2B:0D:01,
+   CN "MOHAMMED YOUSSEF", issued 27 Nov 2026. So the update installs over the installed app and
+   needs no rebuild. 845c0267 is not a signing key - it is the stale Ed25519 public key the site
+   serves as version.json.pub, which cannot verify anything and is replaced below.
+2. Publish the fields and sign, in one command, never by hand:
+     python3 tools/deploy/release_android.py --tree /tmp/msk22 --version 9.0.89 --version-code 106 --apply
+   It computes sha256/md5/size from the release asset, refuses a versionCode that is not above the
+   current one, writes the fields, signs version.json with both keys over the exact bytes it wrote,
+   exports both public keys (209159e3 for Ed25519, 27df86af for RSA-3072) and verifies both
+   signatures again before exiting. Proved with --apply against a scratch copy of the tree.
+3. python3 tools/deploy/verify_manifest_hashes.py - it downloads what version.json points at and
+   refuses a release whose hashes do not match.
+4. Deploy, then report the four fields and the verification output in the same message as the
+   publish, not before it.
+5. changelog_android_en/ar still describe 9.0.86 and are NOT rewritten here: the Arabic is the
+   owner's and the English should say what changed in 9.0.89.
