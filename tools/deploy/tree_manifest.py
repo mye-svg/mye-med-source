@@ -104,6 +104,16 @@ def main():
     if refused:
         print("PUBLISH REFUSED: this tree would delete %d file(s) that are live now" % len(refused))
         return 1
+    # Say what the number means. This gate compares the tree with the live file list and subtracts
+    # what the rebuild could not fetch. So "0 would be deleted" is a statement about what this check
+    # could see, not a promise about the deploy: a Pages deploy replaces the whole file set, and a
+    # path that is live, unfetchable and absent from this tree will be gone when it lands.
+    if could_not_fetch:
+        print("NOTE: %d live path(s) are not in this tree because the rebuild could not fetch them. "
+              "This gate does not call them deletions, but a Pages deploy replaces the whole file set, "
+              "so they would be removed. Do not deploy this tree until they are in it: %d live files, "
+              "%d in this tree."
+              % (len(could_not_fetch), len(before), len(now)))
     return 0
 
 

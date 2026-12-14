@@ -1,0 +1,332 @@
+{
+ "recorded_on": "2026-12-14",
+ "method": "GET /pf/<subject>/ch<N>/p<N>/merged_EN.pdf for every part in the subjects tree and every part named in partpdfs; pdfinfo on each 200 to measure pages",
+ "probed": 2010,
+ "served": 1989,
+ "served_but_unlisted": {
+  "community/1/1": {
+   "pages": 41,
+   "bytes": 681156
+  },
+  "community/2/1": {
+   "pages": 37,
+   "bytes": 711880
+  },
+  "community/3/1": {
+   "pages": 39,
+   "bytes": 700351
+  },
+  "community/4/1": {
+   "pages": 39,
+   "bytes": 647477
+  },
+  "community/5/1": {
+   "pages": 10,
+   "bytes": 198746
+  },
+  "hist/1/1": {
+   "pages": 45,
+   "bytes": 640283
+  },
+  "hist/2/1": {
+   "pages": 38,
+   "bytes": 599562
+  },
+  "hist/2/2": {
+   "pages": 39,
+   "bytes": 584225
+  },
+  "hist/3/1": {
+   "pages": 37,
+   "bytes": 533571
+  },
+  "hist/4/1": {
+   "pages": 37,
+   "bytes": 585692
+  },
+  "imed/2/4": {
+   "pages": 10,
+   "bytes": 219969
+  },
+  "imed/2/5": {
+   "pages": 10,
+   "bytes": 220163
+  },
+  "imed/5/4": {
+   "pages": 10,
+   "bytes": 210155
+  },
+  "imed/5/5": {
+   "pages": 10,
+   "bytes": 210134
+  },
+  "imed/6/4": {
+   "pages": 10,
+   "bytes": 209375
+  },
+  "imed/6/5": {
+   "pages": 10,
+   "bytes": 209814
+  },
+  "imed/7/4": {
+   "pages": 10,
+   "bytes": 208336
+  },
+  "imed/7/5": {
+   "pages": 10,
+   "bytes": 209324
+  },
+  "imed/8/4": {
+   "pages": 10,
+   "bytes": 207581
+  },
+  "imed/8/5": {
+   "pages": 10,
+   "bytes": 206951
+  },
+  "pgaudiovest/3/1": {
+   "pages": 4,
+   "bytes": 81912
+  },
+  "pgaudiovest/3/2": {
+   "pages": 242,
+   "bytes": 1545717
+  },
+  "pgaudiovest/3/3": {
+   "pages": 207,
+   "bytes": 1328444
+  },
+  "pgaudiovest/3/4": {
+   "pages": 204,
+   "bytes": 1258284
+  },
+  "pgaudiovest/3/5": {
+   "pages": 200,
+   "bytes": 1068551
+  },
+  "pgaudiovest/4/1": {
+   "pages": 4,
+   "bytes": 77108
+  },
+  "pgaudiovest/4/2": {
+   "pages": 43,
+   "bytes": 564264
+  },
+  "pgaudiovest/4/3": {
+   "pages": 10,
+   "bytes": 66722
+  },
+  "pgaudiovest/5/1": {
+   "pages": 4,
+   "bytes": 78479
+  },
+  "pgaudiovest/6/1": {
+   "pages": 4,
+   "bytes": 80644
+  },
+  "pgaudiovest/7/1": {
+   "pages": 5,
+   "bytes": 81949
+  },
+  "pgaudiovest/8/1": {
+   "pages": 4,
+   "bytes": 81394
+  },
+  "pgaudiovest/9/1": {
+   "pages": 4,
+   "bytes": 81234
+  },
+  "pgcardsurg/1/1": {
+   "pages": 5,
+   "bytes": 88240
+  },
+  "pgcardsurg/1/2": {
+   "pages": 10,
+   "bytes": 213217
+  },
+  "pgcardsurg/1/3": {
+   "pages": 10,
+   "bytes": 211596
+  },
+  "pgcardsurg/1/4": {
+   "pages": 10,
+   "bytes": 209466
+  },
+  "pgcardsurg/1/5": {
+   "pages": 10,
+   "bytes": 209860
+  },
+  "pgcardsurg/2/1": {
+   "pages": 5,
+   "bytes": 91749
+  },
+  "pgcardsurg/2/2": {
+   "pages": 10,
+   "bytes": 209375
+  },
+  "pgcardsurg/2/3": {
+   "pages": 10,
+   "bytes": 209805
+  },
+  "pgcardsurg/2/4": {
+   "pages": 10,
+   "bytes": 207995
+  },
+  "pgcardsurg/2/5": {
+   "pages": 10,
+   "bytes": 210528
+  },
+  "pgcardsurg/3/1": {
+   "pages": 5,
+   "bytes": 87123
+  },
+  "pgcardsurg/3/2": {
+   "pages": 10,
+   "bytes": 205212
+  },
+  "pgcardsurg/3/3": {
+   "pages": 10,
+   "bytes": 204601
+  },
+  "pgcardsurg/3/4": {
+   "pages": 10,
+   "bytes": 202626
+  },
+  "pgcardsurg/3/5": {
+   "pages": 10,
+   "bytes": 204619
+  },
+  "pgcardsurg/4/1": {
+   "pages": 5,
+   "bytes": 88439
+  },
+  "pgcardsurg/4/2": {
+   "pages": 10,
+   "bytes": 202218
+  },
+  "pgcardsurg/4/3": {
+   "pages": 10,
+   "bytes": 200857
+  },
+  "pgcardsurg/4/4": {
+   "pages": 10,
+   "bytes": 199288
+  },
+  "pgcardsurg/4/5": {
+   "pages": 10,
+   "bytes": 200494
+  },
+  "pgcardsurg/5/1": {
+   "pages": 6,
+   "bytes": 96217
+  },
+  "pgcardsurg/5/2": {
+   "pages": 10,
+   "bytes": 202251
+  },
+  "pgcardsurg/5/3": {
+   "pages": 10,
+   "bytes": 203363
+  },
+  "pgcardsurg/5/4": {
+   "pages": 10,
+   "bytes": 203738
+  },
+  "pgcardsurg/5/5": {
+   "pages": 10,
+   "bytes": 203520
+  },
+  "pgchildpsych/1/1": {
+   "pages": 5,
+   "bytes": 90960
+  },
+  "pgfamplan/1/2": {
+   "pages": 10,
+   "bytes": 223646
+  },
+  "pgradonc/4/4": {
+   "pages": 10,
+   "bytes": 209795
+  },
+  "pgradonc/4/5": {
+   "pages": 10,
+   "bytes": 208931
+  },
+  "pgradonc/5/1": {
+   "pages": 5,
+   "bytes": 93690
+  },
+  "pgradonc/5/2": {
+   "pages": 10,
+   "bytes": 211580
+  },
+  "pgradonc/5/3": {
+   "pages": 10,
+   "bytes": 210076
+  },
+  "pgradonc/5/4": {
+   "pages": 10,
+   "bytes": 208661
+  },
+  "pgradonc/5/5": {
+   "pages": 10,
+   "bytes": 209529
+  },
+  "pgsurgonc/1/1": {
+   "pages": 5,
+   "bytes": 86484
+  },
+  "pgsurgonc/1/2": {
+   "pages": 10,
+   "bytes": 215189
+  },
+  "pgsurgonc/1/3": {
+   "pages": 10,
+   "bytes": 215514
+  },
+  "pgsurgonc/1/4": {
+   "pages": 10,
+   "bytes": 216630
+  },
+  "pgsurgonc/1/5": {
+   "pages": 10,
+   "bytes": 217776
+  },
+  "pgsurgonc/2/1": {
+   "pages": 10,
+   "bytes": 213178
+  },
+  "pgsurgonc/2/2": {
+   "pages": 10,
+   "bytes": 220094
+  },
+  "pgthoracic/5/5": {
+   "pages": 10,
+   "bytes": 221072
+  }
+ },
+ "named_but_unserved": {
+  "msk/1/1": 401,
+  "msk/1/2": 401,
+  "msk/1/3": 401,
+  "msk/2/1": 401,
+  "msk/2/2": 401,
+  "msk/2/3": 401,
+  "msk/3/1": 401,
+  "msk/3/2": 401,
+  "msk/3/3": 401,
+  "msk/4/1": 401,
+  "msk/4/2": 401,
+  "msk/4/3": 401,
+  "msk/5/1": 401,
+  "msk/5/2": 401,
+  "msk/5/3": 401,
+  "pgnutrition/1/1": 401,
+  "pgnutrition/2/1": 401,
+  "pgnutrition/3/1": 401,
+  "pgnutrition/4/1": 401,
+  "pgnutrition/5/1": 401,
+  "pgnutrition/6/1": 401
+ },
+ "note": "served_but_unlisted were added to partpdfs with pages measured from the file. named_but_unserved were not removed: a 401/403 is a paid path the walk cannot reach, a 404 is content that is not there. Only the second is missing content."
+}
