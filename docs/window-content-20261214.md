@@ -15,7 +15,7 @@ reported instead of being placed.
 The 101-page ch1 v2 and the 10:49 ch2 are superseded and must not be picked. The live 100-page ch3
 must never go out again.
 
-## Pathology and clinical pathology - six new lessons, kit 6.104
+## Pathology and clinical pathology - eight new lessons; part pgclinicalpathology 2/1 is now complete at six
 
 | file | pages | sha256 |
 | --- | --- | --- |
@@ -25,6 +25,8 @@ must never go out again.
 | clin-ch2-p1-L3-dd9ee0d0.pdf | 25 | b81cbda2...44c8 |
 | clin-ch2-p1-L4-253ee695.pdf | 23 | 1663dbd0...4adf |
 | clin-ch2-p1-L5-94189528.pdf | 24 | 51195420...28f5 |
+| clin-ch2-p1-L6-c608a920.pdf | 21 | f9128f5c...ea58 | 27 pass / 0 fail |
+| clin-ch2-p1-L1-f2a61872.pdf | 22 | 6106a857...97d0 | 28 pass / 0 fail, declared page move 21 to 22, ADA 2026 thresholds cited with nothing reproduced |
 
 ## msk ch1 p3
 
