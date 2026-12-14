@@ -123,6 +123,27 @@ def main():
     merged = dict(current)
     merged.update(derived)
 
+    # PRUNE (2026-12-14). This generator only ever added: an entry whose lesson rows were
+    # later removed stayed in the map for ever, and /dl answers 401 for any name the map
+    # carries, so a paying student tapping a dead name passed the entitlement check and then
+    # got a 404 from the missing file. 23 such names had accumulated.
+    #
+    # Two conditions are required to drop one, and the second is what makes it safe: no row
+    # may name it, AND no file may back it. An entry a row still names is never pruned even
+    # when its file is missing - that is a broken lesson to report below, not residue to
+    # clean, and pruning it would hide the fault instead of showing it.
+    _dl = os.path.join(tree, 'dl')
+    _backed = set(os.listdir(_dl)) if os.path.isdir(_dl) else set()
+    _named = set(derived)
+    residue = sorted(n for n in merged if n not in _named and n not in _backed)
+    for _n in residue:
+        merged.pop(_n, None)
+    if residue:
+        print('pruned %d map entr%s no row names and no file backs: %s%s'
+              % (len(residue), 'y' if len(residue) == 1 else 'ies',
+                 ', '.join(residue[:8]), ' ...' if len(residue) > 8 else ''))
+        print('   dropped: ' + ', '.join(residue))
+
     # Files on disk with no entry: a published file nobody can reach.
     dl_dir = os.path.join(tree, 'dl')
     on_disk = [f for f in sorted(os.listdir(dl_dir)) if f.lower().endswith('.pdf')] if os.path.isdir(dl_dir) else []
