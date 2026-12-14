@@ -221,3 +221,8 @@ the dup-image lane's machine-readable row edits where they exist.
 crossing the cap on the 13th: structural, not a bad day. The update check reads a static
 `version.json`, so the traffic is the media proxy - `/gha`, `/lv`, `/media` - where
 `LocalServer.java` serving 206 partial responses makes one play many invocations.
+
+## 16:55 EET - standing instruction: no device work
+
+Nothing touches Mohammed's Infinix phone: no install, no test, no adb, no settings change. If a build
+needs to be tried on a device, that stops and goes to main. Applies to this window and after it.
