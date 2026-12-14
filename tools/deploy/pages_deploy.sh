@@ -18,6 +18,8 @@
 #   usage: tools/deploy/pages_deploy.sh <tree> [project-name]
 set -u
 TREE="${1:?usage: pages_deploy.sh <tree> [project] [--manual]}"
+# The script cd's into the tree below, so every helper path is resolved before that.
+HERE="$(cd "$(dirname "$0")" && pwd)"
 PROJ="${2:-mye-med}"
 MANUAL="${3:-}"
 # The supported way in is publish.sh, which runs the gates before this. A manual run
@@ -165,7 +167,7 @@ fi
 # copies - the local build did not exclude /packs/*, the CI tree did - so whoever deployed
 # decided whether every pack zip cost a Function invocation. Nobody noticed until the
 # account's daily request limit was spent. This refuses rather than warns.
-if ! python3 "$(dirname "$0")/check_routes.py" --tree .; then
+if ! python3 "$HERE/check_routes.py" --tree "$TREE"; then
   echo "DEPLOY FAILED: the tree's _routes.json is not the canonical list (tools/deploy/_routes.canonical.json)"
   exit 23
 fi
@@ -311,8 +313,16 @@ paid_refuse "/paid-packs/$PAID_SAMPLE.zip" "paid pack zip"
 paid_refuse "/dl/$PAID_SAMPLE-L1.pdf" "paid lesson pdf"
 paid_refuse "/packs/$PAID_SAMPLE.zip" "paid pack zip on the free root"
 paid_refuse "/packs/video-links/msk.json" "paid subject video links"
+paid_refuse "/packs/video-links/pgnutrition.json" "paid subject video links (pg)"
+paid_refuse "/packs/qbank/msk.json" "paid question bank"
+paid_refuse "/packs/index/msk.json" "paid subject index"
+paid_refuse "/packs/index/pgnutrition.json" "paid subject index (pg)"
+paid_refuse "/packs/les/msk.json" "paid loose lesson map"
+paid_refuse "/packs/library/Modules%20and%20Rounds/MSK/Chapter%2001/Part%2001%20-%20Part%201.pdf" "paid library pdf"
 probe "/packs/anat-ch1-p1.zip" '^(200|206)$' 1000000 "free pack zip"
 probe "/packs/index/phys.json" '^200$' 1000 "free subject index"
+probe "/packs/qbank/anat.json" '^200$' 1000 "free question bank"
+probe "/packs/library/Basic%20Sciences/Anatomy/Chapter%2001/Part%2001%20-%20Part%201-%20Shoulder,%20Axilla%20and%20Brachial%20Plexus.pdf" '^200$' 100000 "free library pdf"
 probe "/dl/surg-ch1-p1-L1.pdf" '^(200|206)$' 100000 "free lesson pdf"
 probe "/" '^200$' 1000 "site root"
 [ "$fail" = "0" ] || { echo "DEPLOY SMOKE FAILED: the site is deployed but a route the app needs is not answering"; exit 22; }
