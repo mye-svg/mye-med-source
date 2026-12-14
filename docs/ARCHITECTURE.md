@@ -454,6 +454,18 @@ Two content defects the run found, both live, neither fixed here because both ar
 95 other indexes still carry numbers nobody can verify. `publish.sh` prints them as `INDEX DEBT` and
 does not enforce them.
 
+### What a request costs
+
+`_routes.json` routes everything under `include: ["/*"]` to the Functions runtime except the prefixes it
+excludes: packs, practical, dis, ospe, rad, qp, atlas, atlas3d, data, vendor, fonts, js, drama, usb,
+icons, bgr. Of the 16,252 live paths, 14,991 fall under an excluded prefix and are served as static
+assets; 1,261 do not, and go through the Functions runtime: `vh` 378, `dl` 299, `pdf5` 187, `notes` 144,
+`paid-packs` 92, root 55, `css` 24 and smaller sets.
+
+Two consequences. Every paid lesson download is under `/dl/`, which is **not** excluded, so each one is
+a Function invocation. And a full rebuild of the site, which fetches all 16,252 paths, spends about
+1,261 Function requests even though 92 percent of it is static.
+
 **The Android APK.** Build through the workflow, then `tools/deploy/publish_apk.sh <version> <apk>
 <sha256> --yes`: a **non-draft** release `v<version>` holding an asset named
 `mye-med-android-<version>.apk`. Then sign the manifest with `tools/deploy/sign_manifest.sh` where
@@ -612,6 +624,11 @@ in the repository or in the live system.
    purpose unknown.
 4. **Which panel copy deploys.** `panel/` here and `panel-src/` in `mye-svg/mye-med-media` both hold
    it, and neither says which one is uploaded to `mye-ctl-02372ecdc6cf`.
-5. **The `mye-med-media` repository's role.** It holds `android-native/`, `winapp/`, `panel-src/`,
+5. **Whatever serves `/pf/`.** Every part PDF is fetched through `/pf/<subject>/ch<N>/p<N>/merged_EN.pdf`.
+   On 2026-12-14 that route answered 200 for 1,989 parts, but there is no `pf` route in `functions/`
+   and no `_redirects` file in the tree, so its source is not in any repository here. It is also not in
+   `_routes.json`'s exclude list, which means every one of those requests runs through the Functions
+   runtime.
+6. **The `mye-med-media` repository's role.** It holds `android-native/`, `winapp/`, `panel-src/`,
    `media/`, `config/audit` and `scripts/`. It is private and its contents are not described
    anywhere; treat it as source of truth only for the trees named in sections 7 to 9.
