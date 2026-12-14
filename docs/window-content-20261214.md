@@ -10,7 +10,7 @@ reported instead of being placed.
 | --- | --- | --- | --- |
 | /downloads/MYE-pharm-ch1-v2-1fe11669.pdf | 102 | 9121fe2f...83fc | verified, card row 102 |
 | /downloads/MYE-pharm-ch2-fa710fcf.pdf | 111 | e7fb5e05...1bd2 | verified, card row 111 |
-| /downloads/MYE-pharm-ch3-d94828f5.pdf | 171 | bd650f25...ef91 | verified, card row 171, replaces the live 100-page 6.9 pt file |
+| /downloads/MYE-pharm-ch3-d94828f5.pdf | 171 | bd650f25...ef91 | verified, card row 171, replaces the live 100-page 6.9 pt file | WITHDRAWN - credits 14 CC BY-SA images (8 at 3.0, 6 at 4.0); share-alike in a paid product is out until the lane removes them. The live 100-page 6.9 pt ch3 therefore stays live another day |
 
 The 101-page ch1 v2 and the 10:49 ch2 are superseded and must not be picked. The live 100-page ch3
 must never go out again.
