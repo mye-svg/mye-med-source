@@ -29,6 +29,7 @@ must never go out again.
 | clin-ch2-p1-L1-f2a61872.pdf | 22 | 6106a857...97d0 | 28 pass / 0 fail, declared page move 21 to 22, ADA 2026 thresholds cited with nothing reproduced |
 | clin-ch3-p1-L1-0c5cc91d.pdf | 22 | cb6fcd99...4794 | 6.110, 28 pass / 0 fail, declared page move 20 to 22 (two sections and a drawn plate); three CC BY reviews |
 | clin-ch3-p1-L2-b30d5c4f.pdf | 22 | 294e28a6...0aed | 6.110, 28 pass / 0 fail, declared page move 21 to 22 (two sections to clear the word floor); three CC BY reviews |
+| clin-ch3-p1-L3-f61c3df2.pdf | 22 | de6cf9de...12a5 | 6.114, 28 pass / 0 fail, declared page move 20 to 22 (three sections to clear the word floor); three CC BY reviews, plate drawn |
 
 ## msk ch1 p3
 
