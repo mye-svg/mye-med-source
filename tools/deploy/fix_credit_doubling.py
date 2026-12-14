@@ -22,12 +22,11 @@ import argparse, glob, json, os, re, shutil, sys, time
 def normalise(v):
     if not isinstance(v, str):
         return v
-    out = v
-    out = re.sub(r'Anonymous\s*Unknown author', 'Anonymous', out)
+    out = re.sub(r'Anonymous\s*Unknown author', 'Anonymous', v)
     prev = None
-    while prev != out:                      # collapse three or more copies too
+    while prev != out:                      # any "Unknown <word>" repeated, with or without a separator
         prev = out
-        out = re.sub(r'Unknown author[\s,]*Unknown author', 'Unknown author', out)
+        out = re.sub(r'(Unknown \w+)[\s,]*\1', r'\1', out)
     return out
 
 def fix_json(path, apply_it, report):

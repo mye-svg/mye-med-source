@@ -179,6 +179,9 @@ if ! python3 "$HERE/check_credit_doubling.py" --tree "$TREE"; then
   echo "DEPLOY FAILED: a card's author or credit repeats itself (tools/deploy/check_credit_doubling.py)"
   exit 24
 fi
+# The same artifact on the surfaces outside the card stores. Report only, so it cannot block a
+# deploy on a surface that has not been fixed yet, but nobody can ship one without seeing it.
+python3 "$HERE/check_credit_doubling.py" --tree "$TREE" --all | sed -n '/--all, other surfaces/,$p' || true
 OUT=$("$WR" pages deploy . --project-name="$PROJ" --branch main --commit-dirty=true 2>&1)
 RC=$?
 echo "$OUT" | tail -12

@@ -103,6 +103,8 @@ CASES = [
     ('AnonymousUnknown author', True),
     ('Anonymous Unknown author', True),
     ('BruceBlausBruceBlaus', True),
+    ('Unknown artistUnknown artist', True),
+    ('Unknown photographerUnknown photographer', True),
     # a real card whose by and credit differ (ent-c3-p3-m002): both fields must pass, so the
     # check cannot reject a correct card just because its two fields are not identical
     ('Unknown', False),
