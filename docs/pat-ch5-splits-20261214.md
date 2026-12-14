@@ -37,14 +37,27 @@ avoid.
 
 ## What the checks found
 
-- **25 of 27 open on their own SECTION heading**, and the heading matches the section the slot was
-  assigned. Verified per file, not assumed.
+- **24 of 27 open on their own SECTION heading**, and the heading matches the section the slot was
+  assigned. Verified per file, not assumed. The three that do not are L03, L14 and L18, below.
 - **No continued-caption faults in any of the 27.** The kit's `continued_captions()` detector - the one
   that found three pages in pharmacology ch1 and nine in ch2 - reports nothing here.
 - **L03 `Allergy and Anaphylaxis` opens on Table 4 with no heading.** It is the second page of section
   1.4, so the lesson starts with the mediators table and the running header, and its title appears
   nowhere in the file. That is what a page-level cut of 1.4 produces; the alternative was leaving the
   slot a stub.
+- **L18 `Tumour Immunity` opens mid-sentence**, because 3.12.3 starts in the middle of p53. The sentence
+  it opens on belongs to the reactive-node material above it.
+- **L14 `Immune Testing` opens mid-sentence, and the chapter's heading for it exists one page earlier.**
+  `SECTION 3.11` prints at the foot of **p50** - as `S E C T I O N 3 . 11`, letter-spaced - with its lead
+  line and its five objectives, and its first paragraph begins there and splits across the page break.
+  The cut starts at p51 because p50 also carries the tail of 3.10, its Table 19 and its key points, so
+  cutting from p50 would open the lesson on another section's material. **This is a layout defect in the
+  chapter, not a missing heading**: the section opens at the foot of a page. The chapter lane is putting a
+  keep-with-next rule in the renderer for it.
+
+  *An earlier version of this file said the chapter had no `SECTION 3.11` heading at all. That was wrong,
+  and it was wrong because the scan looked for the plain string `SECTION` and the chapter letter-spaces
+  it. The check measured its own regex, not the book - the same fault this file exists to catch.*
 - **L18 `Tumour Immunity` opens mid-sentence**, because 3.12.3 starts in the middle of p53. The sentence
   it opens on belongs to the reactive-node material above it.
 - **The chapter has no `SECTION 3.11` heading at all.** Its content starts mid-sentence on p51 - "can be
