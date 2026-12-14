@@ -43,11 +43,23 @@ Everything below happens in one window, once /apk stops answering the static 404
 The counter is its own commit and its own concern. Reverting it does not touch the pharm
 files, and reverting pharm does not touch the counter.
 
-## Step 4b: take the four emergency redirects out, once the gates are proven alive
+## NOT TONIGHT: the four emergency redirects come out after the paid direction is proven
 
 The 11:12 rules that stopped the leak also stop a paying student: a `_redirects` rule runs before
-any Function, so no session check happens at all. Once the Functions are back these four are
-duplicates of a working gate and must come out, or the lockout becomes permanent and invisible:
+any Function, so no session check happens at all. They must come out eventually, but NOT in the
+02:00 window. The only proof that a paid session opens a paid part is a paid session, and there is
+none available at two in the morning: the owner is asleep, and minting a token is a production
+write that needs his word. Removing them on an unproven assumption is how the lockout becomes
+permanent. So:
+
+1. 02:00 window: everything below runs, and these four rules stay. Anonymous stays refused, which
+   is the safe direction, and the paid direction is no worse than the outage already made it.
+2. Morning, at a humane hour: one tap from him - open one paid part in the app and say whether it
+   arrives.
+3. The moment that comes back working, remove the four rules and prove the anonymous direction
+   again on the same tree.
+
+The four that come out later:
 
     /dl/msk-*            -> remove (the /dl function gates it)
     /paid-packs/*        -> remove (functions/paid-packs gates it)
