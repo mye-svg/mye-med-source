@@ -1,10 +1,9 @@
-# NOT ACTIVE YET. This file must be copied to .github/workflows/docs-gate.yml by someone whose token
-# has the `workflow` scope; the token this repository's automation uses is refused by GitHub for any
-# change under .github/workflows/. Until it is copied, the docs gate runs only as the pre-commit hook
-# installed by tools/deploy/install_hooks.sh, which a lane can skip.
-#
-#   cp tools/deploy/docs-gate.workflow.yml .github/workflows/docs-gate.yml && git commit -m "ci: docs gate"
-#
+# Active as of commit 6d7c1bd (14 Dec 2026). Its first CI run has not been observed: the token
+# that can write workflows cannot read Actions, so nothing here claims the run is green.
+# The gate itself is proven locally - it fails a tools/deploy change with no document
+# change, passes the same change with the Docs-Reviewed trailer, and currently does NOT
+# see site/js, site/css, site/index.html or site/functions, because its source patterns
+# are written relative to the site root rather than the repo root.
 name: docs-gate
 
 # The two documents a lane is supposed to read before writing code: docs/ARCHITECTURE.md and
