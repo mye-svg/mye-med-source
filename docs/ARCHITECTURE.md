@@ -1,0 +1,356 @@
+# MYE_N architecture
+
+What exists, what each piece owns, what it may not touch, and how a change to it is proven.
+
+Read this before writing code in this repository. It is not a plan and not a template. Every line
+below was taken from the repository or from the live system on 2026-12-14, and where a piece could
+not be found in either place it is listed in section 13 instead of being filled in.
+
+Rules for the reader:
+
+- If your change moves a boundary described here, update this file in the same commit.
+- If this file and the live system disagree, the live system is what users have. Say so in your
+  report rather than editing the file to match your assumption.
+- Section 13 lists things nobody has written down. Do not invent an answer for them; ask.
+
+## 1. The map
+
+| Piece | Runs on | Owns | Source |
+| --- | --- | --- | --- |
+| Web app and site | Cloudflare Pages `mye-med` | nothing (static bytes) | live deployment; see 13.1 |
+| Site server side | Pages Functions in `site/functions/` | nothing (proxies and gates) | this repo |
+| Database | Cloudflare D1, binding `DB` | accounts, sync, codes, payments | not in any repo; see 13.2 |
+| Auth worker | Worker `mye-med-auth` | the D1 database | not in any repo; see 13.2 |
+| Bot worker | Worker `medmaster-bot` | Telegram side, push, access checks | `bot/worker.js` |
+| Admin panel | Pages `mye-ctl-02372ecdc6cf` | owner switches, codes, reports | `panel/` (and `panel-src/` in the media repo) |
+| Android app | GitHub Actions build, GitHub Releases | local progress and bundled content | `android-app/` |
+| Windows app | GitHub Actions build, GitHub Releases, Microsoft Store | nothing (a window onto the site) | `desktop/`, `windows/`, `mye-svg/mye-med-installers` |
+| Content and packs | GitHub Releases + `/packs/` on the site | the lesson files | `tools/`, `site/packs/` |
+
+Cloudflare account `bb4e7184eb527fd010fdcb596f4d23ff`. GitHub repositories:
+`mye-svg/mye-med-source` (private, this one), `mye-svg/mye-med` (private, release assets),
+`mye-svg/mye-med-media` (private, native Android and the Windows app), `mye-svg/mye-med-installers`
+(public, installers).
+
+## 2. The site (Cloudflare Pages `mye-med`)
+
+**What it is.** The whole product for most users: https://mye-med.pages.dev. Pages project
+`mye-med`, production branch `main`, no custom domain.
+
+**Boundary.** It serves static bytes plus the Functions in section 3. It holds no user data. It has
+no database binding of any kind.
+
+**What owns the data.** Nothing on the site. Progress, accounts and codes live in D1 behind the auth
+worker. Content lives in packs (section 11) and in the release assets.
+
+**What it may not touch.** D1. The auth worker's tables. Any secret written into a client file: the
+Functions read secrets from the Pages environment, and `_headers` keeps a strict Content Security
+Policy in front of the whole origin.
+
+**How a change is verified.** Three gates, in this order, all of them in the repo:
+
+1. `tools/gate/gate.sh <url>` runs `tools/gate/gate.py` (HTTP and content checks) and
+   `tools/gate/gate_browser.mjs` (a real browser pass, console errors included). It prints
+   `GATE: OK` or `GATE: BLOCKED` and exits non-zero on a block.
+2. `tools/deploy/publish.sh` refuses to publish without a PASS verdict whose content fingerprint
+   still matches the tree (`md5sum` over `version.json`, `sw.js`, `index.html`,
+   `practical/data.json`, `practical/d/*.json`). It then runs the credit audit, the manifest hash
+   check and the pack index guard (section 11).
+3. After a deploy, the spot checks in `DEPLOY.md`: `/gha` returns 200, answers a Range request with
+   206 and returns 401 for a tag outside its set; `/pv?f=x.mp4` returns 404 "Not found";
+   `/media/manifest` returns `{"items":[]}`; `/version.json` is served `no-store`.
+
+**Facts a build lane needs.**
+
+- The deployment is a **full snapshot**. A file that is not in the directory you deploy is deleted
+  from the site. `tools/rebuild_deploy_dir.py` rebuilds a complete mirror from the Pages API for
+  exactly this reason; never deploy a hand-made partial directory.
+- `site/_routes.json` keeps the hot paths out of Functions: `/packs/*`, `/practical/*`, `/dis/*`,
+  `/ospe/*`, `/rad/*`, `/qp/*`, `/atlas/*`, `/atlas3d/*`, `/data/*`, `/vendor/*`, `/fonts/*`,
+  `/js/*`, `/drama/*`, `/usb/*`, `/icons/*`, `/bgr/*` are served static, with no worker in front.
+- `site/_headers` sets a minimal enforcing CSP, a fuller report-only CSP, `no-store` on
+  `/version.json`, `private` caching plus `noindex` on `/packs/`, `/data/`, `/ospe/`, `/qp/`,
+  `/ij/` and immutable year-long caching on `/js/app-*.js`.
+- `/version.json` is the single manifest for every surface: `version`, `versionCode`, `versionName`,
+  `apk`, `exe`, `winver`, `size`, `md5`, `winsize`, `winmd5`, `content`, and the two changelogs. It
+  is signed (`version.json.rsa.sig`) and the app verifies it against a key compiled into the
+  installer.
+
+## 3. Pages Functions (`site/functions/`)
+
+All of these are read-only proxies or gates. None writes user data.
+
+| Route | File | What it does | What it needs |
+| --- | --- | --- | --- |
+| `/gha?t=<tag>&f=<name>` | `gha.js` | Streams an audio asset from a release in private `mye-svg/mye-med`. Tag must be in `stories-v1`, `sakina-v1`, `lesson-videos-drama-v1`, else 401 `{"error":"signin"}`. File name must match `^[A-Za-z0-9._-]+$`. Passes `Range` through. | `GH_MEDIA_TOKEN`, then `GH_MED_TOKEN` |
+| `/lv?t=<tag>&f=<name>` | `lv.js` | Same shape for the lesson-video tags (`lesson-videos-split720-v1`, `-paramicro-v1`, `-pharm-v1`, `-patcomm-v1`, `-forgen-v1`). | same tokens |
+| `/pv?f=<name>` | `pv.js` | Video proxy for `prophets-v1`. | same tokens |
+| `/media/manifest` | `media/manifest.js` | Manifest for the media section. | same tokens |
+| `/apk/<name>.apk` | `apk/[[path]].js` | Reads the version out of the file name, looks up tag `v<version>` and streams the asset. A **draft** release is invisible here, so a draft looks published in the repo and 404s on every phone. | same tokens |
+| `/exe/<asset>` | `exe/[[path]].js` | Same for the Windows installer: tag `v<version>` from the name, then the newest 20 releases by name. Results are cached 5 minutes per worker instance, so a fresh upload can 404 briefly. | same tokens |
+| `/paid-packs/*` | `paid-packs/[[path]].js` | Serves a pack only to a caller the bot worker confirms as active. Bearer token only, no query token. | calls `medmaster-bot/pay/me` |
+
+**Why the paid packs are not under `/packs/paid/`.** `_routes.json` excludes `/packs/*` from
+Functions to keep free pack traffic purely static, and Pages routes cannot carve an exception inside
+an excluded splat. So the gated root sits at `/paid-packs/` and the path itself is the rule: a pack
+published there is gated, and nobody has to remember a list.
+
+**What it may not touch.** D1. It may call GitHub and the bot worker; it may not mint a session or
+write an account.
+
+**Verified by.** The gate (section 2), plus the four post-deploy probes in `DEPLOY.md`.
+
+## 4. The database (D1)
+
+One database, bound to the auth worker as `DB`, id `35889e52-6138-4ddf-8558-d44f825c2e25`
+(read from the worker's live bindings on 2026-12-14).
+
+**What it owns.** Accounts (email code and Google), the per-user sync payload, activation codes, and
+the payment request records.
+
+**Boundary.** Only the auth worker reads or writes it. The bot worker reaches it through a service
+binding (`AUTH`) and the panel reaches it over HTTPS, both through the auth worker. No Pages
+Function, no Android build, no Windows build has a D1 binding, and none should get one.
+
+**What it may not touch.** Nothing outside its own tables. Content, packs and media are not in D1.
+
+**How a change is verified.** There is no schema in any repository I can see (section 13.2). Until
+that changes, a change to D1 is verified the only way it is possible today: through the auth worker's
+own endpoints, by the panel's security audit page (`/secaudit`), whose login probe sends a quote
+character as an email and fails on a `SQLITE` or `syntax error` reply, and by the account flow
+exercised from the app.
+
+## 5. The auth worker (`mye-med-auth`)
+
+**What it is.** `https://mye-med-auth.mye-med.workers.dev`. It is the only issuer of accounts and
+the only writer of D1.
+
+**Bindings, read live on 2026-12-14.** `DB` (D1), `RL` (Durable Object namespace), and the secrets
+`ADMIN_KEY`, `CODEMAIL_KEY`, `CT_SECRET`, `EMAIL_API_KEY`, `EMAIL_FROM`, `GOOGLE_CLIENT_ID`,
+`PAYK`, `REGISTRATION_REQUIRED`.
+
+**Who calls it, and how.**
+
+- The web app: `AUTH_BASE = https://mye-med-auth.mye-med.workers.dev`, Google client id
+  `763208367258-...apps.googleusercontent.com`, endpoints `/api/auth/email/start`, `/api/auth/mmt`,
+  `/api/auth/delete`, `/api/pay/public`.
+- The bot worker: through the `AUTH` service binding, `/internal/pk`.
+- The panel: `AUTH` constant plus `/api/admin/codeemail`, which sends an activation code by email.
+
+**What it owns.** The D1 database, the account identity, the codes, the payment records, and the
+email sender.
+
+**What it may not touch.** Page rendering, packs, the Telegram side. It has no binding to the bot's
+KV or to any Pages project.
+
+**How a change is verified.** By its callers: the app's sign-in and sync flow, the panel's
+`/secaudit` login probe, and the panel's activation-code path (approve a payment request and the
+code email must arrive). Source is not in the repo (section 13.2), so there is no local test.
+
+## 6. The bot worker (`medmaster-bot`)
+
+**What it is.** `https://medmaster-bot.mye-med.workers.dev`, the Cloudflare Worker behind Telegram
+bot `@MohammedYoussefHelper_bot`. Source: `bot/worker.js`, an 11.2 MB bundled worker that carries its
+data inline.
+
+**Bindings, read live on 2026-12-14.** `KV` (`86cadc82bde646d089bcf54799da57d3`, the same namespace
+the panel calls `PAIDKV`), `AI`, `AUTH` (service binding to the auth worker), `RL` (Durable Object),
+and the secrets `BOT_TOKEN`, `PANEL_SECRET`, `PANEL_INTERNAL`, `ADMIN_CODE`, `WEBHOOK_SECRET`,
+`VAPID_PUB`, `VAPID_PRIV`, `FCM_SA`, `PAYK`.
+
+**What it owns.** Telegram updates, keyword answers built from app content, quizzes, the daily
+question, the `/contact` relay to the owner's Telegram account, web push (VAPID) and FCM, and the
+`/pay/me` access check that the site's paid-packs function calls.
+
+**What it may not touch.** D1 directly: account and access questions go through `AUTH`. The site's
+static tree: it reads content, it does not write it.
+
+**How a change is verified.** The panel's health check against the worker, a Telegram round trip
+through the commands the change touches, and the paid-access path from `/paid-packs/` (a pack must
+404 for a caller the bot does not confirm).
+
+**Size limit.** The free Workers plan caps the script around 3 MB, which is why the bot's search
+index was trimmed and the bot answers from part of the content while app and site stay complete. A
+change that grows the bundle needs that budget checked first.
+
+## 7. The admin panel (`mye-ctl-02372ecdc6cf`)
+
+**What it is.** A separate Pages project, https://mye-ctl-02372ecdc6cf.pages.dev, password
+protected, with no link from the app, the site, the bot or the Windows app. Worker entry
+`panel/_worker.js`, gate in `panel/functions/_middleware.js`, helpers in `panel/lib/` (`ops.js`,
+`ghadmin.js`, `deploys.js`, `media.js`, `pdfman.js`, `secaudit_html.js`, `logs.js`, `ctlsig.js`,
+`fflate.js`, `guide.js`).
+
+**What it owns.** The owner's switches and the records behind them: section on/off, announcements,
+forced updates, bot messages, activation codes, payment settings and requests, user reports
+(`بلاغات`), the security audit page `/secaudit`, the build buttons, and the subscribers view.
+
+**Storage.** Three KV namespaces, from `panel/wrangler.toml`: `ERRKV`
+(`948f6010758d495896d37b5e63ba9c38`), `QREPKV` (`d7ea16cccc264361978c1d645ee25200`), `PAIDKV`
+(`86cadc82bde646d089bcf54799da57d3`, shared with the bot). No D1.
+
+**Boundary.** It may call the auth worker, the bot worker and GitHub, and it may write a build
+request into the repo. It may not serve app content to the public, and it must stay unlinked and
+unindexed.
+
+**How a change is verified.** The panel's own health checks (site, bot, Android, Windows), the
+`/secaudit` page with one Fix button per finding, and a round trip through whichever switch the
+change touches. `panel/lib/deploys.js` reads deployment state, so a deploy change is verified by the
+panel showing the new deployment.
+
+**Which copy is live is not documented** (section 13.5): `panel/` here and `panel-src/` in
+`mye-svg/mye-med-media` both hold the panel.
+
+## 8. The Android app
+
+**What ships.** A Gradle project in `android-app/`, application id `com.medmaster.app`, minSdk 24,
+targetSdk 34, built and signed by GitHub Actions and served at
+`https://mye-med.pages.dev/apk/mye-med-android-<version>.apk`.
+
+It is a WebView app with a local server: `MainActivity` serves the bundled tree from
+`http://127.0.0.1:<port>` so the page can use `fetch`, absolute paths and storage as it does online.
+`ContentUpdater` reads `version.json` and, when `contentZip` names a newer archive, downloads and
+unpacks it into `filesDir/content`. `ApkUpdater` compares `versionCode`, downloads the newer APK and
+hands it to the system installer through `FileProvider` (`REQUEST_INSTALL_PACKAGES`). Back goes
+through WebView history first.
+
+**Where its assets come from.** `android-app/tools/make_assets.py` builds
+`app/src/main/assets/www` **from the live site**, not from the `site/` tree in this repo. It inlines
+the page and CSS, writes the JSON payloads next to the page instead of inlining them (an 19 MB
+object literal in one script block ran V8 out of memory before first paint), and refuses to build on
+a base APK whose sha256 does not match `apkSha256` in `version.json`.
+
+**Boundary.** No database binding. Account calls go to the auth worker over HTTPS. Content comes
+from `/packs/` and `/data/` or from the bundled copy.
+
+**Build and version.** `.github/workflows/android.yml` runs on a push that touches `android-app/**`
+or on `workflow_dispatch` with `version_code` / `version_name`, reads the live `version.json` when
+they are empty, signs with `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD`, and
+uploads the APK as an artifact plus a draft release. A committed `.github/android-version.json` lets
+a push carry a store version.
+
+**How a change is verified.** `docs/ANDROID-RELEASE-CHECKLIST.md` before any build (the bundled page
+and `SPARTM` must be regenerated, not inherited), `android-app/ci/dex-gate.sh`, the result recorded
+in `android-app/ci/last-run.json`, and the manifest check: `tools/deploy/sign_manifest.sh` refuses to
+sign with a key whose SPKI is not the pinned `27df86af...6159`, and `scripts/verify-release.mjs`
+checks the live site the way the app does, against the key compiled into the client.
+
+**Two other Android trees exist.** `android/build.py` plus a prebuilt wrapper APK is the older lane
+(no Gradle, content replaced inside a prebuilt shell). `mye-svg/mye-med-media` holds
+`android-native/`, a Java-activity build with Style C colours, defaulting to `9.0.84` / `103` in its
+`build.gradle`; it is not the shipped lane.
+
+## 9. The Windows app
+
+**What it is.** A thin Electron shell that loads `https://mye-med.pages.dev`. It holds no content
+and no data: what a user sees is the site, one reload behind.
+
+**Update path.** It reads `version.json`, compares `winver` with its own version, downloads
+`version.json.exe` through the `/exe/` proxy inside the main process, verifies size and md5 against
+`winsize` and `winmd5`, writes a `.cmd` that waits for exit, swaps the exe and restarts it. The
+electron-updater feed is a generic feed at `/exe` because the GitHub repo is private and the app can
+never read a private release URL directly.
+
+**Builds.** `.github/workflows/win-build.yml` runs on a push to branch `build` or on
+`workflow_dispatch`. The panel's build button writes `desktop/ci/build-request.json` on that branch,
+which is why the panel needs no Actions permission: a contents-write token can make the commit, and
+the push starts the run. The workflow builds the MSIX and the NSIS exe from the real shipped shell in `desktop/` (it pins
+Electron 45.5.0) and commits its result, sizes, sha256 and check logs, to `desktop/ci/last-run.json`
+so the panel can show it without Actions read permission.
+
+**Distribution.** Releases and the installer in public `mye-svg/mye-med-installers`; Microsoft Store
+listing MYE_N, product id `9NZ0WL44LXWS`. The exe is unsigned, so SmartScreen warns.
+
+**How a change is verified.** `desktop/ci/last-run.json` after a build, `scripts/verify-release.mjs`
+for the manifest, and the panel's Windows health check.
+
+## 10. Versions, and why one number covers three surfaces
+
+`version.json` on the site is the only place a version is written. `versionCode` and `versionName`
+feed the Android build, `winver` and the exe fields feed Windows, and `content` is a separate stamp
+that moves on content deploys without changing the app version. Site, Android and Windows share one
+number; the Windows update notice shows on Windows only.
+
+A release is not published until `version.json` names it. `publish_apk.sh` deliberately does not
+touch `version.json`: the manifest is signed where the key lives, and no phone moves until the
+manifest names the build.
+
+## 11. Content and packs
+
+**Shape.** One zip per part, served at `/packs/<subj>-ch<c>-p<p>.zip`, plus a content index. Large
+media (audio, video, models) sits in GitHub Releases of private `mye-svg/mye-med` and is streamed
+through the Functions in section 3, under tags `content-v1`, `stories-v1`, `sakina-v1`,
+`prophets-v1`, `lesson-videos-*`, `atlas-data-v1`. `content-v1` and `prophets-v1` hold content the
+app downloads and must not be deleted.
+
+**Catalogs.** `site/packs/index/*.json` are catalogs of what is published. Every number in them must
+be measured from the file it names, and `.github/workflows/index-check.yml` enforces that on any
+branch that touches them: it downloads the files the index names (`tools/index/fetch_refs.py`) and
+checks each number (`tools/index/check_index.py`). `publish.sh` runs the same check and refuses the
+deploy.
+
+**Standard.** `data/content-standard.json` is generated by `tools/perf/build_standard.py` from
+measurements of every pack, with the owner's thresholds in `data/content-standard.config.json`.
+`docs/CONTENT-STANDARD.md` defines the three buckets (READY, TOP UP, REBUILD), says a part with no
+usable measurement is NOT MEASURED and is never counted as READY, and requires measuring from the
+live site before planning work on a part.
+
+**Merging.** Add-only. An existing key is never touched, and a reused id gets renumbered. Drama
+manifests: a new series enters at `series[0]`, `version` goes up by one, and `bytes`, `md5` and
+`duration` are read from the file itself.
+
+**Boundary.** Packs are static files. No Function rewrites them. Paid packs live only under
+`/paid-packs/` (section 3).
+
+## 12. Where a deploy comes from
+
+**The site.** Five steps, in this order, and step 5 refuses to run without step 4's verdict:
+
+1. `tools/rebuild_deploy_dir.py /tmp/prodD` rebuilds a full mirror of the current production
+   deployment from the Pages API (`GET /accounts/<account>/pages/projects/mye-med/deployments/<id>/files`).
+   Without this, a deploy deletes whatever the local tree is missing.
+2. `tools/deploy/stage_tree.sh` copies the mirror and breaks hardlinks, so an edit lands in one tree.
+   (A shared hardlink once shipped rows that were never meant to go out.)
+3. `tools/deploy/preview.sh` deploys the tree to branch `gate` and prints the preview URL. Production
+   is untouched.
+4. `tools/deploy/gate_run.sh <preview-url>` runs the gate and writes a verdict file bound to the
+   content fingerprint. One automatic retry is allowed, and only for a cold-load console flake.
+5. `tools/deploy/publish.sh deploy` checks the verdict and the fingerprint, runs the credit audit,
+   the manifest hash check and the index guard, then
+   `wrangler pages deploy . --project-name mye-med --branch main --commit-dirty=true` from inside the
+   deploy directory.
+
+The last production deployment at the time of writing was `2026-12-14T05:54Z`. The Pages projects
+have no Git integration (`source` is empty on every one of them), so a push to this repository does
+not deploy anything.
+
+**The Android APK.** Build through the workflow, then `tools/deploy/publish_apk.sh <version> <apk>
+<sha256> --yes`: a **non-draft** release `v<version>` holding an asset named
+`mye-med-android-<version>.apk`. Then sign the manifest with `tools/deploy/sign_manifest.sh` where
+the key lives.
+
+**The Windows app.** Build through the panel's button or `workflow_dispatch`, upload the exe and MSIX
+to `mye-svg/mye-med-installers`, point `version.json` at them (`exe`, `winsize`, `winmd5`, bump
+`content`), then deploy the site.
+
+## 13. Not documented, do not invent
+
+These are real gaps. Each one was checked before it was written here, and none of them has an answer
+in the repository or in the live system.
+
+1. **The source of the live web app.** Production's `/` is a 636 KB shell that loads
+   `/css/app-66770de752.css`, `/css/stylec2.css?v=74` and `/js/app.js?v=7f4b53d5`. None of those
+   files exist in any repository I can see. `site/index.html` in this repo is a 10.6 MB single-file
+   build, and production does not serve it. `android-app/tools/make_assets.py` fetches the live files
+   from the site, which is currently the only reliable way to obtain them.
+2. **The auth worker's source and the D1 schema.** Neither is in a repository. The bindings and the
+   endpoints in section 5 were read from the live worker and from its callers.
+3. **The `mye-deploy-probe` and `mye-drug-reports` workers.** They exist in the account. No source,
+   no documentation, purpose unknown.
+4. **The Pages projects `mye-med-plates` and `mye-med-assets`.** They exist. No source in any repo,
+   purpose unknown.
+5. **Which panel copy deploys.** `panel/` here and `panel-src/` in `mye-svg/mye-med-media` both hold
+   it, and neither says which one is uploaded to `mye-ctl-02372ecdc6cf`.
+6. **The `mye-med-media` repository's role.** It holds `android-native/`, `winapp/`, `panel-src/`,
+   `media/`, `config/audit` and `scripts/`. It is private and its contents are not described
+   anywhere; treat it as source of truth only for the trees named in sections 7 to 9.
