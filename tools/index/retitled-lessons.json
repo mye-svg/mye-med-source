@@ -1,0 +1,1457 @@
+{
+ "recorded_on": "2026-12-14",
+ "rule": "the title comes from the lesson file's own heading, never from a manifest key",
+ "rows": [
+  {
+   "part": "anes ch1 p1",
+   "n": 1,
+   "file": "Lessons/L01_Upper_Airway_Anatomy_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Anatomy of the upper and lower airway"
+  },
+  {
+   "part": "anes ch1 p2",
+   "n": 1,
+   "file": "Lessons/L01_Positioning_and_Manual_Maneuvers_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "The difficult airway: definitions and the DAS framework"
+  },
+  {
+   "part": "anes ch1 p3",
+   "n": 1,
+   "file": "Lessons/L01_Laryngoscopy_and_Equipment_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Tracheostomy: indications, types and techniques"
+  },
+  {
+   "part": "anes ch2 p1",
+   "n": 1,
+   "file": "Lessons/L01_Preoperative_Assessment_and_Fasting_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Overview of anaesthesia and preoperative assessment"
+  },
+  {
+   "part": "anes ch2 p2",
+   "n": 1,
+   "file": "Lessons/L01_Local_Anesthetic_Pharmacology_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Local anaesthetic pharmacology"
+  },
+  {
+   "part": "anes ch3 p3",
+   "n": 1,
+   "file": "Lessons/L01_Analgesia_Sedation_and_Delirium_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Healthcare-associated infections in the ICU"
+  },
+  {
+   "part": "cvs ch1 p1",
+   "n": 1,
+   "file": "Lessons/L01_Overview_of_the_Cardiovascular_System_the_Mediastinum_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Anatomy of the Cardiovascular System"
+  },
+  {
+   "part": "cvs ch1 p2",
+   "n": 1,
+   "file": "Lessons/L01_The_Aorta_Ascending_Aorta_Arch_and_Descending_Aorta_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Anatomy of the Cardiovascular System"
+  },
+  {
+   "part": "cvs ch1 p3",
+   "n": 1,
+   "file": "Lessons/L01_Pericardium_II_Sinuses_Innervation_and_Tamponade_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Anatomy of the Cardiovascular System"
+  },
+  {
+   "part": "cvs ch2 p1",
+   "n": 1,
+   "file": "Lessons/L01_Cardiac_Muscle_Cells_Contractile_vs_Conducting_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Physiology of the Cardiovascular System"
+  },
+  {
+   "part": "cvs ch2 p2",
+   "n": 1,
+   "file": "Lessons/L01_Vessel_Architecture_Arteries_Veins_Capillaries_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Physiology of the Cardiovascular System"
+  },
+  {
+   "part": "cvs ch2 p3",
+   "n": 1,
+   "file": "Lessons/L01_The_Baroreceptor_Reflex_The_Pressure_Servo_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "The Baroreceptor Reflex: The Pressure Servo"
+  },
+  {
+   "part": "cvs ch3 p1",
+   "n": 1,
+   "file": "Lessons/L01_The_Blood_Vessel_Wall_Three_Tunics_One_Logic_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "The Blood Vessel Wall: Three Tunics, One Logic"
+  },
+  {
+   "part": "cvs ch3 p2",
+   "n": 1,
+   "file": "Lessons/L01_The_Coronary_Microcirculation_Histology_of_the_H_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "The Coronary Microcirculation: Histology of the Heart's Own Blood"
+  },
+  {
+   "part": "cvs ch3 p3",
+   "n": 1,
+   "file": "Lessons/L01_The_Histologic_Clock_of_Myocardial_Infarction_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Histology of the Cardiovascular System"
+  },
+  {
+   "part": "cvs ch4 p1",
+   "n": 1,
+   "file": "Lessons/L01_Atherosclerosis_Risk_Factors_and_Pathogenesis_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Pathology of the Cardiovascular System"
+  },
+  {
+   "part": "cvs ch4 p2",
+   "n": 1,
+   "file": "Lessons/L01_Classifying_Congenital_Heart_Disease_Shunts_Obst_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Classifying Congenital Heart Disease: Shunts, Obstructions, and"
+  },
+  {
+   "part": "cvs ch4 p3",
+   "n": 1,
+   "file": "Lessons/L01_Rheumatologic_Disease_and_the_Heart_Lupus_Rheumatoid_Sclerod_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Pathology of the Cardiovascular System"
+  },
+  {
+   "part": "cvs ch5 p1",
+   "n": 1,
+   "file": "Lessons/L01_RAAS_Blockers_ACE_Inhibitors_ARBs_and_Aliskiren_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "RAAS Blockers: ACE Inhibitors, ARBs and Aliskiren"
+  },
+  {
+   "part": "cvs ch5 p2",
+   "n": 1,
+   "file": "Lessons/L01_Heart_Failure_Pharmacotherapy_The_Four_Pillars_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Heart Failure Pharmacotherapy: The Four Pillars"
+  },
+  {
+   "part": "cvs ch5 p3",
+   "n": 1,
+   "file": "Lessons/L01_Atrial_Fibrillation_I_Rate_versus_Rhythm_Strateg_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Atrial Fibrillation I: Rate versus Rhythm Strategy"
+  },
+  {
+   "part": "cvs ch6 p1",
+   "n": 1,
+   "file": "Lessons/L01_Approach_to_Chest_Pain_I_The_History_That_Strati_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Approach to Chest Pain I: The History That Stratifies"
+  },
+  {
+   "part": "cvs ch6 p2",
+   "n": 1,
+   "file": "Lessons/L01_Heart_Failure_Workup_From_Syndrome_to_Stage_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Heart Failure Workup: From Syndrome to Stage"
+  },
+  {
+   "part": "cvs ch6 p3",
+   "n": 1,
+   "file": "Lessons/L01_Bradycardia_and_Heart_Block_The_Conduction_Worku_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Bradycardia and Heart Block: The Conduction Workup"
+  },
+  {
+   "part": "cvs ch7 p1",
+   "n": 1,
+   "file": "Lessons/L01_Streptococcal_Endocarditis_Viridans_Group_and_th_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Streptococcal Endocarditis: Viridans Group and the S. gallolyticus"
+  },
+  {
+   "part": "cvs ch7 p2",
+   "n": 1,
+   "file": "Lessons/L01_Viral_Myocarditis_The_Three_Phases_of_a_Broken_H_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Viral Myocarditis: The Three Phases of a Broken Heart"
+  },
+  {
+   "part": "cvs ch7 p3",
+   "n": 1,
+   "file": "Lessons/L01_Purulent_Pericarditis_The_Surgical_Infection_of_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Purulent Pericarditis: The Surgical Infection of the Sac"
+  },
+  {
+   "part": "cvs ch8 p1",
+   "n": 1,
+   "file": "Lessons/L01_Chagas_Disease_The_Parasite_and_Its_Transmission_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Chagas Disease: The Parasite and Its Transmission"
+  },
+  {
+   "part": "cvs ch8 p2",
+   "n": 1,
+   "file": "Lessons/L01_Echinococcus_granulosus_The_Dog_Tapeworm_and_Its_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Echinococcus granulosus: The Dog Tapeworm and Its Cyst"
+  },
+  {
+   "part": "cvs ch8 p3",
+   "n": 1,
+   "file": "Lessons/L01_Loffler_Endocarditis_and_the_Hypereosinophilic_S_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Loffler Endocarditis and the Hypereosinophilic Syndromes: When the"
+  },
+  {
+   "part": "endo ch2 p2",
+   "n": 1,
+   "file": "Lessons/L01_Thyroid_Follicle_Function_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Thyroid Follicle Function"
+  },
+  {
+   "part": "endo ch2 p3",
+   "n": 1,
+   "file": "Lessons/L01_Islet_Cell_Types_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Islet Cell Types"
+  },
+  {
+   "part": "endo ch3 p2",
+   "n": 1,
+   "file": "Lessons/L01_Primary_Hyperparathyroidism_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Primary Hyperparathyroidism"
+  },
+  {
+   "part": "endo ch3 p3",
+   "n": 1,
+   "file": "Lessons/L01_Type_1_Diabetes_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Type 1 Diabetes"
+  },
+  {
+   "part": "endo ch4 p1",
+   "n": 1,
+   "file": "Lessons/L01_Replacement_Principles_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Replacement Principles"
+  },
+  {
+   "part": "endo ch4 p2",
+   "n": 1,
+   "file": "Lessons/L01_Insulin_Basics_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Insulin Basics"
+  },
+  {
+   "part": "endo ch4 p3",
+   "n": 1,
+   "file": "Lessons/L01_Glucocorticoid_Actions_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Glucocorticoid Actions"
+  },
+  {
+   "part": "endo ch5 p1",
+   "n": 1,
+   "file": "Lessons/L01_Presenting_Symptoms_of_Hormone_Disease_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Presenting Symptoms of Hormone Disease"
+  },
+  {
+   "part": "endo ch5 p2",
+   "n": 1,
+   "file": "Lessons/L01_New_Type_1_Diabetes_Case_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "New Type 1 Diabetes Case"
+  },
+  {
+   "part": "endo ch5 p3",
+   "n": 1,
+   "file": "Lessons/L01_Recognising_an_Endocrine_Emergency_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Recognising an Endocrine Emergency"
+  },
+  {
+   "part": "git ch1 p1",
+   "n": 1,
+   "file": "Lessons/L01_Layers_of_the_GI_Wall_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Layers of the GI Wall"
+  },
+  {
+   "part": "git ch1 p2",
+   "n": 1,
+   "file": "Lessons/L01_Liver_Position_and_Lobes_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Liver Position and Lobes"
+  },
+  {
+   "part": "git ch1 p3",
+   "n": 1,
+   "file": "Lessons/L01_Lymph_Drainage_of_the_Gut_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lymph Drainage of the Gut"
+  },
+  {
+   "part": "int-med ch1 p1",
+   "n": 1,
+   "file": "Lessons/L01_What_the_Internship_Year_Is_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "What the Internship Year Is"
+  },
+  {
+   "part": "int-med ch1 p2",
+   "n": 1,
+   "file": "Lessons/L01_Why_the_Rules_Differ_From_One_Place_to_Another_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Why the Rules Differ From One Place to Another"
+  },
+  {
+   "part": "int-med ch1 p3",
+   "n": 1,
+   "file": "Lessons/L01_The_Aims_of_the_Year_Written_Down_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "The Aims of the Year, Written Down"
+  },
+  {
+   "part": "nucmed ch1 p1",
+   "n": 1,
+   "file": "Lessons/L01_Atoms_isotopes_and_nuclear_stability_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1. Atoms, isotopes and nuclear stability"
+  },
+  {
+   "part": "nucmed ch1 p2",
+   "n": 1,
+   "file": "Lessons/L01_The_Mo_99_Tc_99m_generator_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1. The Mo-99/Tc-99m generator"
+  },
+  {
+   "part": "obgyn ch1 p2",
+   "n": 1,
+   "file": "Lessons/L01_Rh_Disease_and_Anti_D_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1. Rh Disease and Anti-D"
+  },
+  {
+   "part": "obgyn ch1 p3",
+   "n": 1,
+   "file": "Lessons/L01_Anaemia_in_Pregnancy_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1. Anaemia in Pregnancy"
+  },
+  {
+   "part": "obgyn ch2 p1",
+   "n": 1,
+   "file": "Lessons/L01_Stages_of_Labour_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1. Stages of Labour"
+  },
+  {
+   "part": "obgyn ch2 p2",
+   "n": 1,
+   "file": "Lessons/L01_Third_Stage_and_Postpartum_Haemorrhage_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1. Third Stage and Postpartum Haemorrhage"
+  },
+  {
+   "part": "obgyn ch2 p3",
+   "n": 1,
+   "file": "Lessons/L01_Caesarean_Birth_and_VBAC_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1. Caesarean Birth and VBAC"
+  },
+  {
+   "part": "obgyn ch3 p1",
+   "n": 1,
+   "file": "Lessons/L01_The_Menstrual_Cycle_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1. The Menstrual Cycle"
+  },
+  {
+   "part": "obgyn ch3 p2",
+   "n": 1,
+   "file": "Lessons/L01_Fibroids_and_Benign_Ovarian_Masses_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1. Fibroids and Benign Ovarian Masses"
+  },
+  {
+   "part": "obgyn ch3 p3",
+   "n": 1,
+   "file": "Lessons/L01_Cervical_Screening_HPV_and_CIN_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1. Cervical Screening, HPV and CIN"
+  },
+  {
+   "part": "obgyn ch4 p1",
+   "n": 1,
+   "file": "Lessons/L01_Contraceptive_Counselling_and_Effectiveness_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1. Contraceptive Counselling and Effectiveness"
+  },
+  {
+   "part": "obgyn ch4 p2",
+   "n": 1,
+   "file": "Lessons/L01_Subdermal_Implant_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1. Subdermal Implant"
+  },
+  {
+   "part": "obgyn ch4 p3",
+   "n": 1,
+   "file": "Lessons/L01_Contraception_After_Birth_and_in_Adolescents_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1. Contraception After Birth and in Adolescents"
+  },
+  {
+   "part": "ortho ch1 p1",
+   "n": 1,
+   "file": "Lessons/L01_Bone_Structure_and_Fracture_Types_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1. Bone Structure and Fracture Types"
+  },
+  {
+   "part": "ortho ch1 p2",
+   "n": 1,
+   "file": "Lessons/L01_Principles_of_Fracture_Treatment_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1. Principles of Fracture Treatment"
+  },
+  {
+   "part": "ortho ch1 p3",
+   "n": 1,
+   "file": "Lessons/L01_Hip_and_Femoral_Neck_Fractures_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1. Hip and Femoral Neck Fractures"
+  },
+  {
+   "part": "ortho ch2 p1",
+   "n": 1,
+   "file": "Lessons/L01_Osteoarthritis_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Osteoarthritis"
+  },
+  {
+   "part": "ortho ch2 p2",
+   "n": 1,
+   "file": "Lessons/L01_Dislocations_General_Principles_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Dislocations: General Principles"
+  },
+  {
+   "part": "ortho ch2 p3",
+   "n": 1,
+   "file": "Lessons/L01_Ankle_Sprains_and_Instability_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Ankle Sprains and Instability"
+  },
+  {
+   "part": "ortho ch3 p1",
+   "n": 1,
+   "file": "Lessons/L01_Spinal_Anatomy_and_Biomechanics_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Spinal Anatomy and Biomechanics"
+  },
+  {
+   "part": "pall ch1 p1",
+   "n": 1,
+   "file": "Lessons/L01_Types_and_Mechanisms_of_Pain_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Types and Mechanisms of Pain"
+  },
+  {
+   "part": "pall ch1 p3",
+   "n": 1,
+   "file": "Lessons/L01_Chronic_Non_Cancer_Pain_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Chronic Non-Cancer Pain"
+  },
+  {
+   "part": "pall ch2 p1",
+   "n": 1,
+   "file": "Lessons/L01_Breathlessness_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Breathlessness"
+  },
+  {
+   "part": "pall ch2 p2",
+   "n": 1,
+   "file": "Lessons/L01_Cough_and_Hiccups_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Cough and Hiccups"
+  },
+  {
+   "part": "pall ch2 p3",
+   "n": 1,
+   "file": "Lessons/L01_Constipation_Diarrhoea_and_Bowel_Obstruction_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Constipation, Diarrhoea and Bowel Obstruction"
+  },
+  {
+   "part": "pall ch3 p1",
+   "n": 1,
+   "file": "Lessons/L01_Recognising_the_Dying_Phase_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Recognising the Dying Phase"
+  },
+  {
+   "part": "pall ch3 p2",
+   "n": 1,
+   "file": "Lessons/L01_Place_of_Care_and_Hospice_Services_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Place of Care and Hospice Services"
+  },
+  {
+   "part": "pall ch3 p3",
+   "n": 1,
+   "file": "Lessons/L01_Bereavement_and_Complicated_Grief_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Bereavement and Complicated Grief"
+  },
+  {
+   "part": "pall ch4 p1",
+   "n": 1,
+   "file": "Lessons/L01_Breaking_Bad_News_the_SPIKES_Approach_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Breaking Bad News: the SPIKES Approach"
+  },
+  {
+   "part": "pall ch4 p2",
+   "n": 1,
+   "file": "Lessons/L01_Difficult_Conversations_Anger_Collusion_and_Hint_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Difficult Conversations: Anger, Collusion and Hints"
+  },
+  {
+   "part": "pall ch4 p3",
+   "n": 1,
+   "file": "Lessons/L01_Shared_Decision_Making_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Shared Decision Making"
+  },
+  {
+   "part": "pall ch5 p1",
+   "n": 1,
+   "file": "Lessons/L01_Principles_of_Paediatric_Palliative_Care_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Principles of Paediatric Palliative Care"
+  },
+  {
+   "part": "pall ch5 p2",
+   "n": 1,
+   "file": "Lessons/L01_Palliative_Care_in_Older_Adults_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Palliative Care in Older Adults"
+  },
+  {
+   "part": "pall ch5 p3",
+   "n": 1,
+   "file": "Lessons/L01_Pain_Management_in_Palliative_Care_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Pain Management in Palliative Care"
+  },
+  {
+   "part": "pall ch6 p1",
+   "n": 1,
+   "file": "Lessons/L01_Spirituality_and_Meaning_in_Cancer_Care_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Spirituality and Meaning in Cancer Care"
+  },
+  {
+   "part": "pall ch6 p2",
+   "n": 1,
+   "file": "Lessons/L01_How_Children_Show_Grief_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: How Children Show Grief"
+  },
+  {
+   "part": "pall ch6 p3",
+   "n": 1,
+   "file": "Lessons/L01_Deciding_About_Further_Treatment_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Deciding About Further Treatment"
+  },
+  {
+   "part": "pat ch1 p2",
+   "n": 1,
+   "file": "Lessons/L01_Hypoxia_and_Ischemia_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Hypoxia and Ischemia"
+  },
+  {
+   "part": "pat ch1 p3",
+   "n": 1,
+   "file": "Lessons/L01_Cellular_Adaptations_Overview_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Cellular Adaptations: Overview"
+  },
+  {
+   "part": "pat ch2 p2",
+   "n": 1,
+   "file": "Lessons/L01_Recognition_of_Injury_and_Microbes_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Recognition of Injury and Microbes"
+  },
+  {
+   "part": "pat ch2 p3",
+   "n": 1,
+   "file": "Lessons/L01_Repair_Regeneration_or_Scar_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Repair: Regeneration or Scar"
+  },
+  {
+   "part": "pat ch3 p2",
+   "n": 1,
+   "file": "Lessons/L01_Hallmarks_of_Cancer_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Hallmarks of Cancer"
+  },
+  {
+   "part": "pat ch3 p3",
+   "n": 1,
+   "file": "Lessons/L01_What_Is_a_Neoplasm_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: What Is a Neoplasm"
+  },
+  {
+   "part": "pat ch4 p2",
+   "n": 1,
+   "file": "Lessons/L01_Virchow_Triad_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Virchow Triad"
+  },
+  {
+   "part": "pat ch4 p3",
+   "n": 1,
+   "file": "Lessons/L01_Edema_Why_Fluid_Collects_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Edema: Why Fluid Collects"
+  },
+  {
+   "part": "pat ch5 p2",
+   "n": 1,
+   "file": "Lessons/L01_Hypersensitivity_Overview_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Hypersensitivity: Overview"
+  },
+  {
+   "part": "pat ch5 p3",
+   "n": 1,
+   "file": "Lessons/L01_Cytokines_in_Disease_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Cytokines in Disease"
+  },
+  {
+   "part": "pat ch6 p2",
+   "n": 1,
+   "file": "Lessons/L01_Single_Gene_Disorders_From_Mutation_to_Phenotype_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Single-Gene Disorders: From Mutation to Phenotype"
+  },
+  {
+   "part": "pat ch6 p3",
+   "n": 1,
+   "file": "Lessons/L01_Reading_DNA_PCR_Sequencing_and_Blotting_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Reading DNA: PCR, Sequencing, and Blotting"
+  },
+  {
+   "part": "pat ch7 p1",
+   "n": 1,
+   "file": "Lessons/L01_Congenital_Lung_Anomalies_and_Atelectasis_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Congenital Lung Anomalies and Atelectasis"
+  },
+  {
+   "part": "pat ch7 p2",
+   "n": 1,
+   "file": "Lessons/L01_Oesophagus_Oesophagitis_Motility_Disorders_and_B_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Oesophagus: Oesophagitis, Motility Disorders and"
+  },
+  {
+   "part": "pat ch7 p3",
+   "n": 1,
+   "file": "Lessons/L01_Glomerular_Disease_Principles_and_Nephritic_Synd_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Glomerular Disease: Principles and Nephritic"
+  },
+  {
+   "part": "peds ch1 p2",
+   "n": 1,
+   "file": "Lessons/L01_Neonatal_Jaundice_Basics_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Neonatal Jaundice Basics"
+  },
+  {
+   "part": "peds ch1 p3",
+   "n": 1,
+   "file": "Lessons/L01_Complications_of_Prematurity_in_the_Gut_and_Brain_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Complications of Prematurity in the Gut and Brain"
+  },
+  {
+   "part": "peds ch2 p1",
+   "n": 1,
+   "file": "Lessons/L01_Measuring_Growth_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Measuring Growth"
+  },
+  {
+   "part": "peds ch2 p2",
+   "n": 1,
+   "file": "Lessons/L01_Milestones_at_Two_and_Four_Months_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Milestones at Two and Four Months"
+  },
+  {
+   "part": "peds ch2 p3",
+   "n": 1,
+   "file": "Lessons/L01_Puberty_Basics_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Puberty Basics"
+  },
+  {
+   "part": "peds ch3 p1",
+   "n": 1,
+   "file": "Lessons/L01_Breastfeeding_Benefits_and_Basics_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Breastfeeding Benefits and Basics"
+  },
+  {
+   "part": "pedsg ch1 p1",
+   "n": 1,
+   "file": "Lessons/L01_The_Fetal_Gut_and_Antenatal_Diagnosis_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: The Fetal Gut and Antenatal Diagnosis"
+  },
+  {
+   "part": "pedsg ch1 p2",
+   "n": 1,
+   "file": "Lessons/L01_Malrotation_and_Midgut_Volvulus_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Malrotation and Midgut Volvulus"
+  },
+  {
+   "part": "pedsg ch1 p3",
+   "n": 1,
+   "file": "Lessons/L01_Transport_and_Preoperative_Stabilisation_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Transport and Preoperative Stabilisation"
+  },
+  {
+   "part": "pedsg ch2 p1",
+   "n": 1,
+   "file": "Lessons/L01_The_Child_with_Acute_Abdominal_Pain_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: The Child with Acute Abdominal Pain"
+  },
+  {
+   "part": "pedsg ch2 p2",
+   "n": 1,
+   "file": "Lessons/L01_Abdominal_Trauma_in_Children_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Abdominal Trauma in Children"
+  },
+  {
+   "part": "pedsg ch2 p3",
+   "n": 1,
+   "file": "Lessons/L01_Adhesive_Small_Bowel_Obstruction_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Adhesive Small Bowel Obstruction"
+  },
+  {
+   "part": "pedsg ch3 p1",
+   "n": 1,
+   "file": "Lessons/L01_Antenatal_Hydronephrosis_and_the_Urinary_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Antenatal Hydronephrosis and the Urinary Tract"
+  },
+  {
+   "part": "pedsg ch3 p2",
+   "n": 1,
+   "file": "Lessons/L01_Undescended_Testis_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Undescended Testis"
+  },
+  {
+   "part": "pedsg ch3 p3",
+   "n": 1,
+   "file": "Lessons/L01_Urinary_Stones_in_Children_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Urinary Stones in Children"
+  },
+  {
+   "part": "pedsg ch4 p1",
+   "n": 1,
+   "file": "Lessons/L01_The_Child_with_a_Suspected_Tumour_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: The Child with a Suspected Tumour"
+  },
+  {
+   "part": "pedsg ch4 p2",
+   "n": 1,
+   "file": "Lessons/L01_Lymphoma_and_the_Surgical_Biopsy_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Lymphoma and the Surgical Biopsy"
+  },
+  {
+   "part": "pedsg ch4 p3",
+   "n": 1,
+   "file": "Lessons/L01_Tumour_Lysis_and_Febrile_Neutropenia_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Tumour Lysis and Febrile Neutropenia"
+  },
+  {
+   "part": "pgneo ch1 p1",
+   "n": 1,
+   "file": "Lessons/L01_Fetal_to_Neonatal_Cardiorespiratory_Transition_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Fetal-to-Neonatal Cardiorespiratory Transition"
+  },
+  {
+   "part": "phys ch2 p2",
+   "n": 1,
+   "file": "Lessons/L01_Partial_pressures_and_diffusion_of_gases_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Part 2: Gas Exchange, Transport and Control of"
+  },
+  {
+   "part": "phys ch3 p1",
+   "n": 1,
+   "file": "Lessons/L01_Overview_what_the_kidney_does_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Part 1: Functional Anatomy, GFR and Renal Blood"
+  },
+  {
+   "part": "phys ch3 p2",
+   "n": 1,
+   "file": "Lessons/L01_Overview_tubular_handling_of_the_filtrate_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Part 2: Tubular Function, Concentration and Acid-"
+  },
+  {
+   "part": "phys ch5 p1",
+   "n": 1,
+   "file": "Lessons/L01_Composition_and_functions_of_blood_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Part 1: Plasma, Red Cells, Haemoglobin and"
+  },
+  {
+   "part": "phys ch5 p2",
+   "n": 1,
+   "file": "Lessons/L01_White_blood_cells_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Part 2: White Cells, Immunity, Haemostasis and"
+  },
+  {
+   "part": "plastics ch1 p1",
+   "n": 1,
+   "file": "Lessons/L01_How_Wounds_Heal_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: How Wounds Heal"
+  },
+  {
+   "part": "plastics ch1 p2",
+   "n": 1,
+   "file": "Lessons/L01_Flap_Vocabulary_and_the_Reconstructive_Ladder_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Flap Vocabulary and the Reconstructive Ladder"
+  },
+  {
+   "part": "plastics ch1 p3",
+   "n": 1,
+   "file": "Lessons/L01_The_Diabetic_Foot_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: The Diabetic Foot"
+  },
+  {
+   "part": "plastics ch2 p2",
+   "n": 1,
+   "file": "Lessons/L01_Burn_Surgery_Excision_and_Grafting_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Burn Surgery: Excision and Grafting"
+  },
+  {
+   "part": "plastics ch2 p3",
+   "n": 1,
+   "file": "Lessons/L01_Burn_Dressings_and_Topical_Agents_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Burn Dressings and Topical Agents"
+  },
+  {
+   "part": "plastics ch3 p1",
+   "n": 1,
+   "file": "Lessons/L01_Hand_Anatomy_and_Examination_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Hand Anatomy and Examination"
+  },
+  {
+   "part": "plastics ch3 p2",
+   "n": 1,
+   "file": "Lessons/L01_Hand_and_Wrist_Fractures_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Hand and Wrist Fractures"
+  },
+  {
+   "part": "plastics ch3 p3",
+   "n": 1,
+   "file": "Lessons/L01_Vascular_Injury_and_Replantation_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Vascular Injury and Replantation"
+  },
+  {
+   "part": "plastics ch4 p1",
+   "n": 1,
+   "file": "Lessons/L01_The_Reconstructive_Ladder_and_Planning_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: The Reconstructive Ladder and Planning"
+  },
+  {
+   "part": "plastics ch4 p2",
+   "n": 1,
+   "file": "Lessons/L01_Flap_Classification_and_Blood_Supply_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Flap Classification and Blood Supply"
+  },
+  {
+   "part": "plastics ch4 p3",
+   "n": 1,
+   "file": "Lessons/L01_Skin_Cancer_and_Facial_Lesions_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Skin Cancer and Facial Lesions"
+  },
+  {
+   "part": "plastics ch5 p1",
+   "n": 1,
+   "file": "Lessons/L01_Planning_Breast_Reconstruction_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Planning Breast Reconstruction"
+  },
+  {
+   "part": "plastics ch5 p2",
+   "n": 1,
+   "file": "Lessons/L01_Living_With_Breast_Implants_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Living With Breast Implants"
+  },
+  {
+   "part": "plastics ch5 p3",
+   "n": 1,
+   "file": "Lessons/L01_Facelift_and_Facial_Rejuvenation_Surgery_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Facelift and Facial Rejuvenation Surgery"
+  },
+  {
+   "part": "plastics ch6 p1",
+   "n": 1,
+   "file": "Lessons/L01_What_Is_a_Cleft_Lip_or_Palate_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: What Is a Cleft Lip or Palate"
+  },
+  {
+   "part": "plastics ch6 p2",
+   "n": 1,
+   "file": "Lessons/L01_Timing_of_Cleft_Surgery_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Timing of Cleft Surgery"
+  },
+  {
+   "part": "plastics ch6 p3",
+   "n": 1,
+   "file": "Lessons/L01_Skull_Growth_and_Craniosynostosis_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Skull Growth and Craniosynostosis"
+  },
+  {
+   "part": "renal ch1 p1",
+   "n": 1,
+   "file": "Lessons/L01_Functions_of_the_Urinary_System_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Functions of the Urinary System"
+  },
+  {
+   "part": "renal ch1 p2",
+   "n": 1,
+   "file": "Lessons/L01_The_Nephron_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: The Nephron"
+  },
+  {
+   "part": "renal ch1 p3",
+   "n": 1,
+   "file": "Lessons/L01_The_Ureters_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: The Ureters"
+  },
+  {
+   "part": "renal ch2 p1",
+   "n": 1,
+   "file": "Lessons/L01_Functions_of_the_Kidney_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Functions of the Kidney"
+  },
+  {
+   "part": "renal ch2 p2",
+   "n": 1,
+   "file": "Lessons/L01_Overview_of_Tubular_Handling_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Overview of Tubular Handling"
+  },
+  {
+   "part": "renal ch2 p3",
+   "n": 1,
+   "file": "Lessons/L01_The_Medullary_Gradient_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: The Medullary Gradient"
+  },
+  {
+   "part": "renal ch3 p1",
+   "n": 1,
+   "file": "Lessons/L01_Nephritic_and_Nephrotic_Syndromes_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Nephritic and Nephrotic Syndromes"
+  },
+  {
+   "part": "renal ch3 p2",
+   "n": 1,
+   "file": "Lessons/L01_Acute_Tubulointerstitial_Nephritis_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Acute Tubulointerstitial Nephritis"
+  },
+  {
+   "part": "renal ch3 p3",
+   "n": 1,
+   "file": "Lessons/L01_CKD_Definition_and_Staging_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: CKD Definition and Staging"
+  },
+  {
+   "part": "repro ch1 p1",
+   "n": 1,
+   "file": "Lessons/L01_Male_Reproductive_Organs_Orientation_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Male Reproductive Organs: Orientation"
+  },
+  {
+   "part": "repro ch1 p2",
+   "n": 1,
+   "file": "Lessons/L01_Female_Reproductive_Organs_Orientation_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Female Reproductive Organs: Orientation"
+  },
+  {
+   "part": "repro ch1 p3",
+   "n": 1,
+   "file": "Lessons/L01_Bony_Pelvis_Bones_and_Joints_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Bony Pelvis: Bones and Joints"
+  },
+  {
+   "part": "repro ch2 p1",
+   "n": 1,
+   "file": "Lessons/L01_The_Hypothalamic_Pituitary_Testicular_Axis_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: The Hypothalamic Pituitary Testicular Axis"
+  },
+  {
+   "part": "repro ch2 p2",
+   "n": 1,
+   "file": "Lessons/L01_Oogenesis_and_Follicle_Development_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Oogenesis and Follicle Development"
+  },
+  {
+   "part": "repro ch2 p3",
+   "n": 1,
+   "file": "Lessons/L01_Puberty_Awakening_of_the_Reproductive_Axis_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Lesson 1: Puberty: Awakening of the Reproductive Axis"
+  },
+  {
+   "part": "repro ch3 p1",
+   "n": 1,
+   "file": "Lessons/L01_Epididymitis_and_Orchitis_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Epididymitis and Orchitis"
+  },
+  {
+   "part": "repro ch3 p2",
+   "n": 1,
+   "file": "Lessons/L01_Wart_Virus_and_Cervical_Change_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Wart Virus and Cervical Change"
+  },
+  {
+   "part": "repro ch3 p3",
+   "n": 1,
+   "file": "Lessons/L01_Bleeding_in_Early_Gestation_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Bleeding in Early Gestation"
+  },
+  {
+   "part": "repro ch4 p1",
+   "n": 1,
+   "file": "Lessons/L01_Sex_Hormone_Receptors_and_Signalling_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Sex Hormone Receptors and Signalling"
+  },
+  {
+   "part": "repro ch4 p2",
+   "n": 1,
+   "file": "Lessons/L01_Combined_Hormonal_Contraceptive_Action_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Combined Hormonal Contraceptive Action"
+  },
+  {
+   "part": "repro ch4 p3",
+   "n": 1,
+   "file": "Lessons/L01_Placental_Transfer_of_Agents_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Placental Transfer of Agents"
+  },
+  {
+   "part": "resp ch1 p1",
+   "n": 1,
+   "file": "Lessons/L01_The_Nose_and_Nasal_Cavity_The_Air_Conditioner_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "The Nose and Nasal Cavity: The Air Conditioner"
+  },
+  {
+   "part": "resp ch1 p2",
+   "n": 1,
+   "file": "Lessons/L01_Pulmonary_Circulation_The_Low_Pressure_Loop_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Pulmonary Circulation: The Low-Pressure Loop"
+  },
+  {
+   "part": "resp ch1 p3",
+   "n": 1,
+   "file": "Lessons/L01_Muscles_of_the_Chest_Wall_in_Detail_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Muscles of the Chest Wall in Detail"
+  },
+  {
+   "part": "resp ch2 p1",
+   "n": 1,
+   "file": "Lessons/L01_The_Mechanics_of_Breathing_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "The Mechanics of Breathing"
+  },
+  {
+   "part": "resp ch2 p2",
+   "n": 1,
+   "file": "Lessons/L01_Pulmonary_Circulation_Pressures_and_Zones_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Pulmonary Circulation: Pressures and Zones"
+  },
+  {
+   "part": "resp ch2 p3",
+   "n": 1,
+   "file": "Lessons/L01_Interpreting_Spirometry_Obstructive_versus_Restr_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Interpreting Spirometry: Obstructive versus Restrictive"
+  },
+  {
+   "part": "resp ch3 p1",
+   "n": 1,
+   "file": "Lessons/L01_The_Respiratory_Epithelium_Pseudostratified_and_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "The Respiratory Epithelium: Pseudostratified and Ciliated"
+  },
+  {
+   "part": "resp ch3 p2",
+   "n": 1,
+   "file": "Lessons/L01_The_Olfactory_Epithelium_The_Chemical_Sensor_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "The Olfactory Epithelium: The Chemical Sensor"
+  },
+  {
+   "part": "resp ch3 p3",
+   "n": 1,
+   "file": "Lessons/L01_Cilia_Under_the_Microscope_Ultrastructure_and_Pr_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Cilia Under the Microscope: Ultrastructure and Primary"
+  },
+  {
+   "part": "resp ch4 p1",
+   "n": 1,
+   "file": "Lessons/L01_Asthma_The_Pathogenesis_of_a_Twitchy_Airway_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Asthma: The Pathogenesis of a Twitchy Airway"
+  },
+  {
+   "part": "resp ch4 p2",
+   "n": 1,
+   "file": "Lessons/L01_Usual_Interstitial_Pneumonia_The_Scar_with_a_Sig_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Usual Interstitial Pneumonia: The Scar with a Signature"
+  },
+  {
+   "part": "resp ch4 p3",
+   "n": 1,
+   "file": "Lessons/L01_Pneumonia_The_Map_Before_the_Microbe_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Pneumonia: The Map Before the Microbe"
+  },
+  {
+   "part": "resp ch5 p1",
+   "n": 1,
+   "file": "Lessons/L01_The_Inhaled_Route_Why_Aerosols_Rule_the_Airway_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "The Inhaled Route: Why Aerosols Rule the Airway"
+  },
+  {
+   "part": "resp ch5 p2",
+   "n": 1,
+   "file": "Lessons/L01_Oxygen_as_a_Drug_The_Most_Prescribed_Molecule_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Oxygen as a Drug: The Most Prescribed Molecule"
+  },
+  {
+   "part": "resp ch5 p3",
+   "n": 1,
+   "file": "Lessons/L01_Principles_of_Respiratory_Antimicrobials_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Principles of Respiratory Antimicrobials"
+  },
+  {
+   "part": "resp ch6 p1",
+   "n": 1,
+   "file": "Lessons/L01_The_Approach_to_the_Respiratory_Patient_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "The Approach to the Respiratory Patient"
+  },
+  {
+   "part": "resp ch6 p3",
+   "n": 1,
+   "file": "Lessons/L01_The_Investigation_Frame_Questions_Not_Orders_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "The Investigation Frame: Questions, Not Orders"
+  },
+  {
+   "part": "resp ch7 p1",
+   "n": 1,
+   "file": "Lessons/L01_The_Lung_s_Microbial_World_Defenses_and_Invaders_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "The Lung's Microbial World: Defenses and Invaders"
+  },
+  {
+   "part": "resp ch7 p2",
+   "n": 1,
+   "file": "Lessons/L01_The_Mycobacterium_The_Slow_Siege_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "The Mycobacterium: The Slow Siege"
+  },
+  {
+   "part": "resp ch7 p3",
+   "n": 1,
+   "file": "Lessons/L01_Influenza_The_Returning_Wave_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Influenza: The Returning Wave"
+  },
+  {
+   "part": "resp ch8 p1",
+   "n": 1,
+   "file": "Lessons/L01_The_Lung_Passage_Principle_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "The Lung-Passage Principle"
+  },
+  {
+   "part": "resp ch8 p2",
+   "n": 1,
+   "file": "Lessons/L01_The_Residents_Worms_That_Live_in_the_Chest_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "The Residents: Worms That Live in the Chest"
+  },
+  {
+   "part": "resp ch8 p3",
+   "n": 1,
+   "file": "Lessons/L01_Eosinophil_Biology_and_the_Type_2_Axis_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Eosinophil Biology and the Type 2 Axis"
+  },
+  {
+   "part": "rheum ch1 p1",
+   "n": 1,
+   "file": "Lessons/L01_Approach_to_the_painful_joint_inflammatory_or_mechan_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Approach to the painful joint: inflammatory or"
+  },
+  {
+   "part": "rheum ch1 p2",
+   "n": 1,
+   "file": "Lessons/L01_Treating_rheumatoid_arthritis_principles_and_convent_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Treating rheumatoid arthritis: principles and conventional"
+  },
+  {
+   "part": "rheum ch1 p3",
+   "n": 1,
+   "file": "Lessons/L01_Juvenile_idiopathic_arthritis_the_seven_categories_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Juvenile idiopathic arthritis: the seven categories"
+  },
+  {
+   "part": "rheum ch2 p1",
+   "n": 1,
+   "file": "Lessons/L01_Systemic_lupus_erythematosus_what_it_is_and_who_gets_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Systemic lupus erythematosus: what it is and who gets it"
+  },
+  {
+   "part": "rheum ch2 p2",
+   "n": 1,
+   "file": "Lessons/L01_Sjogren_s_disease_dryness_that_is_more_than_dryness_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Sjogren's disease: dryness that is more than dryness"
+  },
+  {
+   "part": "rheum ch2 p3",
+   "n": 1,
+   "file": "Lessons/L01_Vasculitis_a_size_based_approach_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Vasculitis: a size-based approach"
+  },
+  {
+   "part": "rheum ch3 p1",
+   "n": 1,
+   "file": "Lessons/L01_Gout_urate_crystals_not_just_a_high_uric_acid_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Gout: urate crystals, not just a high uric acid"
+  },
+  {
+   "part": "rheum ch3 p2",
+   "n": 1,
+   "file": "Lessons/L01_Calcium_pyrophosphate_deposition_disease_the_other_c_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Calcium pyrophosphate deposition disease: the other"
+  },
+  {
+   "part": "rheum ch3 p3",
+   "n": 1,
+   "file": "Lessons/L01_Aspirating_and_injecting_a_joint_safely_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Aspirating and injecting a joint safely"
+  },
+  {
+   "part": "rheum ch4 p1",
+   "n": 1,
+   "file": "Lessons/L01_What_rehabilitation_medicine_does_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "What rehabilitation medicine does"
+  },
+  {
+   "part": "rheum ch4 p2",
+   "n": 1,
+   "file": "Lessons/L01_Stroke_rehabilitation_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Stroke rehabilitation"
+  },
+  {
+   "part": "rheum ch4 p3",
+   "n": 1,
+   "file": "Lessons/L01_Balance_Falls_and_Vestibular_Rehabilitation_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Balance, Falls and Vestibular Rehabilitation"
+  },
+  {
+   "part": "trop ch1 p1",
+   "n": 1,
+   "file": "Lessons/L01_Approach_to_Fever_in_the_Tropics_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Approach to Fever in the Tropics"
+  },
+  {
+   "part": "trop ch1 p2",
+   "n": 1,
+   "file": "Lessons/L01_Brucellosis_Cause_and_Transmission_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Brucellosis: Cause and Transmission"
+  },
+  {
+   "part": "trop ch1 p3",
+   "n": 1,
+   "file": "Lessons/L01_Dengue_Virus_Vector_and_Epidemiology_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Dengue: Virus, Vector and Epidemiology"
+  },
+  {
+   "part": "trop ch2 p1",
+   "n": 1,
+   "file": "Lessons/L01_Malaria_Parasite_Vector_and_Life_Cycle_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Malaria: Parasite, Vector and Life Cycle"
+  },
+  {
+   "part": "trop ch2 p2",
+   "n": 1,
+   "file": "Lessons/L01_Treatment_of_Uncomplicated_Falciparum_Malaria_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Treatment of Uncomplicated Falciparum Malaria"
+  },
+  {
+   "part": "trop ch2 p3",
+   "n": 1,
+   "file": "Lessons/L01_Visceral_Leishmaniasis_Kala_azar_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Visceral Leishmaniasis (Kala-azar)"
+  },
+  {
+   "part": "trop ch3 p1",
+   "n": 1,
+   "file": "Lessons/L01_Acute_Diarrhea_Definitions_and_Mechanisms_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Acute Diarrhea: Definitions and Mechanisms"
+  },
+  {
+   "part": "trop ch3 p2",
+   "n": 1,
+   "file": "Lessons/L01_Shigellosis_and_Bacillary_Dysentery_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Shigellosis and Bacillary Dysentery"
+  },
+  {
+   "part": "trop ch3 p3",
+   "n": 1,
+   "file": "Lessons/L01_Giardiasis_and_Cryptosporidiosis_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Giardiasis and Cryptosporidiosis"
+  },
+  {
+   "part": "trop ch4 p1",
+   "n": 1,
+   "file": "Lessons/L01_Tuberculosis_Pathogenesis_and_Transmission_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "Tuberculosis: Pathogenesis and Transmission"
+  },
+  {
+   "part": "trop ch4 p2",
+   "n": 1,
+   "file": "Lessons/L01_First_line_Treatment_of_Drug_susceptible_TB_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "First-line Treatment of Drug-susceptible TB"
+  },
+  {
+   "part": "trop ch4 p3",
+   "n": 1,
+   "file": "Lessons/L01_HIV_Virology_Transmission_and_Diagnosis_EN.pdf",
+   "old_title": "lessons",
+   "new_title": "HIV: Virology, Transmission and Diagnosis"
+  }
+ ],
+ "count": 207,
+ "content_index_rows_retitled": 204
+}
