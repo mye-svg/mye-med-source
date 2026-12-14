@@ -381,6 +381,35 @@ contents of the deploy. It does not download the exe or the apk and compare them
 the tree records a hash per file. "The manifest's hashes match the files" is a rule that does not
 exist yet; it has to be written before it can be checked, and nothing here covers it.
 
+### Dry run against production, 2026-12-14
+
+Run in check mode against a mirror rebuilt from production deployment `345d3c77` (2026-12-14T05:54Z,
+16,252 files). Nothing was deployed. Every gate was run in `publish.sh` order, so this is what a real
+publish would meet today.
+
+| Gate | Verdict | What it measured |
+| --- | --- | --- |
+| shell overlay | pass, 27 files unchanged | the repo's shell against live: identical |
+| fingerprint + verdict | pass | the tree against the gate verdict's fingerprint |
+| `credit_audit.py` | pass: 17,017 images examined, 5,459 under CC BY or CC BY-SA, all credited, 53 with no licence value | the product: `practical/data.json` against the credit rule |
+| `verify_manifest_hashes.py` | pass: 11 fields, 2 keys, 2 signatures | the release signing material |
+| index guard | **blocks, exit 15**: `packs/index/anat.json`, 449 problems in 403 rows | the product. One row checked by hand: `/dl/anat-ch1-p2-L1.pdf` is byte-identical to live and measures 44 pages / 13,462 words, while the index claims 23 / 10,122. The index's own `generated_by` says it was restored from `anat.json.bak (12 Dec 21:50)` on 2026-12-13, so it predates the files it describes. Every other index in the tree is `status: debt`, which `publish.sh` lists and does not enforce |
+| lessons guard | **blocks**: 32 problems in 180 rows | mixed. 31 rows name `/dl/msk-*.pdf`, and that path answers **401** to anything outside the paid gate while `/dl/anat-*` and `/dl/phys-*` answer 200, so those 31 are a download the pipeline cannot make, not a lesson students cannot open. The 32nd is real: `count says 177, the file has 180 rows` |
+| part gate | pass, 23 parts, 18 whole, 5 warned, 0 blocked | the product |
+| deletion gate, no manifest | pass, `deletion check skipped` | nothing. With no recorded manifest it exits 0 silently, which is the same fault as a credit audit passing over zero images |
+| deletion gate, manifest from the live deployment | **blocks**, naming 257 files | adjacent. All 257 are the paths the rebuild could not download: 92 `/paid-packs`, 53 `/dl`, 45 `/usb`, 22 `/packs`, 8 `/preview`, 5 atlas, 3 `/practical` (116 pdf, 113 html, 22 zip, 5 jpg). It cannot tell "could not download" from "would delete", and it has no way to ask |
+
+Two things this dry run established about the pipeline itself:
+
+- **`tools/rebuild_deploy_dir.py` takes the newest deployment of any environment.** At the time of the
+  run the newest was a preview (`errors-preview`, 2026-12-14T07:04Z), so the documented rebuild step
+  would have built the mirror from a preview branch. The dry run pinned `environment: production`
+  instead. The script needs that filter before anyone trusts a mirror built by it.
+- **Three of the gates cannot separate "the pipeline could not fetch it" from "it is not there".**
+  The lessons guard and the deletion gate both report a 401 as absence, and the deletion gate also
+  passes silently when it has no manifest to compare. Those are defects in the checks, not in the
+  content, and they are why a publish stops today for reasons that are not the deploy's fault.
+
 **The Android APK.** Build through the workflow, then `tools/deploy/publish_apk.sh <version> <apk>
 <sha256> --yes`: a **non-draft** release `v<version>` holding an asset named
 `mye-med-android-<version>.apk`. Then sign the manifest with `tools/deploy/sign_manifest.sh` where
