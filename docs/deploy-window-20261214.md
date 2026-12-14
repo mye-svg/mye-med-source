@@ -71,3 +71,22 @@ Remove the DL_D1 binding from the project's production config. The code falls ba
 on its own - no redeploy, no data loss, and counting continues in KV exactly as before.
 Do not remove the KV keys or the AUDIT_KV binding until D1 has counted real downloads on
 the live site for a full day.
+
+## Option A, last and separate
+
+Prepared in `tools/deploy/_routes.optionA.json` (generated from `site/functions`, 14 routes) and
+`tools/deploy/verify_routes.py` (one request per route, no redirect following).
+
+Two things learned while preparing it:
+- **`/` stays in the include list.** The root page is a Function today and takes its security
+  headers from `_middleware.js`, whose CSP allows `https:` broadly. A static root would take
+  `_headers` instead, whose CSP allows only `accounts.google.com` and `gstatic`, so anything the
+  homepage loads from another https host would start being blocked. Changing that CSP is its own
+  decision, not a side effect of a routing change.
+- **The verifier must not follow redirects.** Its first version followed the 302 to
+  `/dl/_blocked` and reported 404 for every paid path - which reads as "the block is gone" when
+  the block is working. A 302 on a paid path is a correct answer.
+
+Order: run the verifier once with Functions up and option A not yet shipped, save that output,
+then ship option A, run it again, and diff. Anything that differs is option A's doing. If a
+route fails, revert that commit alone.
