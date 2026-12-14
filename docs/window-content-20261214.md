@@ -37,6 +37,7 @@ must never go out again.
 | --- | --- | --- | --- |
 | msk-ch1-p3-L13-c50915cb.pdf | 29 | 4f63c8f3...715a | 6.106 rebuild, supersedes the 6.104 build 65cd2a5a |
 | msk-ch1-p3-L14-85251019.pdf | 27 | 58a93a52...f074 | 6.107 first build, 27 pass / 1 expected skip |
+| msk-ch1-p3-L17-287c69eb.pdf | 31 | b73ef2e7...e5b4 | 6.114, 27 pass / 1 expected skip. Seven StatPearls citations gone (text scan finds none); cites four CC BY-NC reviews for facts with nothing reproduced, two CC BY, one all-rights-reserved cited only. No declared absence left |
 | msk-ch1-p3-L16-acc1976b.pdf | 26 | e3dc4ba8...a486 | Supersedes the 1f54ca2b build (28 pages). Re-sourced: nine sentences once declared absence now come from the 1918 Internet Archive scan, so the reference list shrank to 26 pages. Its one red is the known typesize fault - the gate measures a plate caption (9.41 pt) and take-away (9.96 pt) as body prose |
 | msk-ch1-p3-L15-4ffd30d9.pdf | 38 | 3e8b06c1...ac3f | 6.110, supersedes the 6.109 build a687df43; cord anatomy now sourced from Gray's 1918, two sentences left as declared absence |
 
