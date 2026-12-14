@@ -84,3 +84,10 @@ share-alike images remain.
 
 Every page move is declared with its reason: a share-alike photograph was removed or replaced and the
 prose that pointed at it rewritten. All eight chapters are now in: ch6 and ch7 came in a second hand-over and were scanned the same way - no BY-SA and no ShareAlike in either.
+
+## msk ch2 p3
+
+| file | pages | sha256 | note |
+| --- | --- | --- | --- |
+| msk-ch2-p3-L1-26f923c0.pdf | 28 | 8765982f...1dbb | 6.115, 28 gates pass / 0 skip / 0 fail - the first lesson in that lane with nothing skipped |
+| msk-ch2-p3-L2-38bc61d3.pdf | 28 | 6626118a...d893 | 6.116, 27 pass / 1 declared skip / 0 fail. First real build to exercise the 6.116 boldlead fix: PASS naming 168 bold runs |
