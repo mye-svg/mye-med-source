@@ -90,7 +90,8 @@ prose that pointed at it rewritten. All eight chapters are now in: ch6 and ch7 c
 | file | pages | sha256 | note |
 | --- | --- | --- | --- |
 | msk-ch2-p3-L1-26f923c0.pdf | 28 | 8765982f...1dbb | 6.115, 28 gates pass / 0 skip / 0 fail - the first lesson in that lane with nothing skipped |
-| msk-ch2-p3-L2-38bc61d3.pdf | 28 | 6626118a...d893 | 6.116, 27 pass / 1 declared skip / 0 fail. First real build to exercise the 6.116 boldlead fix: PASS naming 168 bold runs |
+| msk-ch2-p3-L2-38bc61d3.pdf | 28 | 6626118a...d893 |
+| msk-ch2-p3-L3-225328c1.pdf | 29 | 31215025...7aa5 | 6.116, 27 pass / 1 declared skip / 0 fail. Four sources, no StatPearls, 86 cited claims | 6.116, 27 pass / 1 declared skip / 0 fail. First real build to exercise the 6.116 boldlead fix: PASS naming 168 bold runs |
 
 ## pgfamilymedicine 4/1 L1 - new library part
 

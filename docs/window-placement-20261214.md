@@ -22,8 +22,8 @@ list, 0 red. This is the placement map, checked against the packs and the notes 
 | clin-ch3-p1-L5-bbae31c9.pdf | same pack | new member, L5 | add |
 | msk-ch1-p3-L13..L18 | packs/msk-ch1-p3.zip | new members, L13 to L18 | add |
 | msk-ch2-p3-L1-26f923c0.pdf, L2-38bc61d3.pdf | packs/msk-ch2-p3.zip | new members, L1 and L2 | add |
-| pguro-ch1-p11-L1-64bfe78c.pdf | packs/pguro-ch1-p11.zip | member L1 | replace |
-| pguro-ch1-p11-L2-70c64bb6.pdf | same pack | member L2 | replace (lane says unchanged; same bytes to be checked before writing) |
+| pguro-ch1-p11-L1-64bfe78c.pdf | packs/pguro-ch1-p11.zip | **member L3** | replace: that part holds L3 to L8 for its six rows, and its own lessons.json maps row 1 to Lessons/L3_EN.pdf, so a file called L1 is position 1 |
+| pguro-ch1-p11-L2-70c64bb6.pdf | same pack | **member L4** | replace, position 2 |
 | pgsurg-ch1-L3-preoperative-assessment-a2549956.pdf | packs/pgsurg-ch1-p11.zip | member numbered 3 | replace |
 | pgsurg-ch1-L4-cardiac-pulmonary-risk-e088229f.pdf | same pack | member numbered 4 | replace |
 | anat-ch5-p2-L14-5175f106.pdf | packs/anat-ch5-p2.zip | Lessons/Anatomy_Ch5_Part2_L14_EN.pdf | replace |
