@@ -91,3 +91,15 @@ prose that pointed at it rewritten. All eight chapters are now in: ch6 and ch7 c
 | --- | --- | --- | --- |
 | msk-ch2-p3-L1-26f923c0.pdf | 28 | 8765982f...1dbb | 6.115, 28 gates pass / 0 skip / 0 fail - the first lesson in that lane with nothing skipped |
 | msk-ch2-p3-L2-38bc61d3.pdf | 28 | 6626118a...d893 | 6.116, 27 pass / 1 declared skip / 0 fail. First real build to exercise the 6.116 boldlead fix: PASS naming 168 bold runs |
+
+## pgfamilymedicine 4/1 L1 - new library part
+
+| file | pages | sha256 | note |
+| --- | --- | --- | --- |
+| pgfamilymedicine-ch4-p1-L1-418abcc0.zip (part/fami-ch4-p1-L1.pdf) | 44 | 70e515e6...a282 | 6.116, 24 pass / 4 declared skips / 0 fail. Arrived as a full package with its gate outputs. NICE NG136 checked for verbatim reproduction: no 8-word phrase in common, longest shared run is the guideline's own title (6 words) |
+
+## chest ch5 p3
+
+| file | pages | sha256 | note |
+| --- | --- | --- | --- |
+| chest-ch5-p3-05-74cf6821.pdf | 47 | 03272506...b557 | 6.116, 28 pass / 0 skip. Supersedes the 40-page version. The 6.115 plate change reflowed the early pages and left page 6 mostly white, so a real section 2.4 was written into it; 45 to 47 is declared in BUILD-NOTES.md |
