@@ -112,6 +112,17 @@ def derive(tree, index_path, write=False):
                                              'reason': 'zip carries lesson numbers the index has no row for: %s'
                                                        % extra[:10]})
                     continue
+                # The other direction matters just as much: a row whose number the zip does not
+                # carry promises a lesson that is not in the pack. Leaving those rows alone and
+                # still calling the part rewritten left 772 recorded paths pointing at members
+                # that do not exist, which is the same lie in a new place.
+                orphan = sorted(set(rows) - set(lessons))
+                if orphan:
+                    rep['parts_unmatched'] += 1
+                    rep['unmatched'].append({'part': key,
+                                             'reason': 'index rows whose lesson number the zip does not carry: %s'
+                                                       % orphan[:10]})
+                    continue
 
                 part_changes = 0
                 for n, row in rows.items():
