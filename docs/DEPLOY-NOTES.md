@@ -494,3 +494,16 @@ does not take the missing line for an unmeasured lesson.
 (anat ch1 p1 L5, L13, L14; phys ch1 p1 L1, L2, L6, L13, L17; phys ch2 p3 L1, L3, L5,
 L7, L10, L12, L14, L17); 7 pharm ch8 p1 files print no standard header at all; phys
 ch3 p3 L15, L16, L17 print "- 3 -" where the other fourteen print "- RENAL -".
+
+L13 joined the part on the same night (deploy ae6dd0e3): "Sex determination and
+differentiation", 1,764,203 bytes, 30 pages, sha 3ff82932, read back from the site the
+same way. Eight rows in phys ch4 p3, 180 in the store.
+
+**The part page claims eighteen, and the number is the spine, not what is served.**
+`packs/index/phys.json` is served to the app and carries 18 rows for that part, and the
+part page renders its list from those rows. Eight are the full builds above. The other
+ten are not dead: they point into the pack and answer 200 - L01 at 2,120,108 bytes and
+27 pages is a real build, while L02 to L05 and L14 to L18 are the 10 December stubs at
+27 to 28 KB and two pages each. So a student can open eighteen lessons and nothing on
+the page says which of them is two pages long. No row was invented for a stub, and no
+index row was removed: which of the two honest repairs to make is the owner's call.
