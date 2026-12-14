@@ -1,0 +1,192 @@
+#!/usr/bin/env python3
+"""Rewrite the member paths in content-index.json from the pack zips themselves.
+
+The zip is the artefact; the index is a claim about it. On 14 Dec 2026 the claim was wrong in
+11,143 of the 35,421 aux member names it recorded and in 1,792 of the 45,024 lesson member
+paths, because parts were rebuilt and renamed while the index kept the old names. Nothing
+noticed: the packs were healthy, the file counts were right, and every reader of a recorded
+path got a 404 from a zip that was there.
+
+So derive the claim from the artefact:
+
+  * a part's lessons are the numbered, non-auxiliary PDFs in its zip, grouped by their own
+    number; en/ar are read from the member's own suffix;
+  * the other members become files[] (what the part carries besides its lessons);
+  * entries that are not member paths at all (an external URL, a site path starting with /)
+    are left untouched and reported separately - they are not claims about the zip;
+  * a part whose zip does not yield a clean lesson list is left EXACTLY as it is and listed
+    as unmatched, with the reason. Nothing is invented: no row, no title, no Arabic.
+
+    tools/index/derive_index_members.py --tree <tree> [--write] [--report <json>]
+                                       [--index content-index.json]
+
+Without --write it prints the report and changes nothing. The same tree gives the same answer
+every run: no timestamps in the data, every list sorted.
+"""
+import argparse, collections, json, os, re, sys, zipfile
+
+AUX = re.compile(r'merged|explanation|quiz|exam|spot|bank|atlas|index|contents|cover|part[_\-]?doc', re.I)
+
+
+def lesson_no(name):
+    base = name.split('/')[-1]
+    for pat in (r'_L(\d{1,3})(?:_|\.|$)', r'-L(\d{1,3})\.pdf$', r'^L(\d{1,3})[_.]'):
+        m = re.search(pat, base, re.I)
+        if m:
+            return int(m.group(1))
+    return None
+
+
+def lang_of(name):
+    b = name.split('/')[-1].lower()
+    if b.endswith('_ar_en.pdf') or b.endswith('_ar-en.pdf'):
+        return 'bi'
+    if re.search(r'_ar(_\d+)?\.pdf$', b) or b.endswith('-ar.pdf'):
+        return 'ar'
+    if re.search(r'_en(_\d+)?\.pdf$', b) or b.endswith('-en.pdf'):
+        return 'en'
+    return None
+
+
+def find_zip(tree, subj, c, p):
+    name = '%s-ch%s-p%s.zip' % (subj, c, p)
+    for d in ('packs', 'paid-packs'):
+        cand = os.path.join(tree, d, name)
+        if os.path.exists(cand):
+            return cand
+    return None
+
+
+def derive(tree, index_path, write=False):
+    with open(index_path, encoding='utf-8') as f:
+        idx = json.load(f)
+    rep = {
+        'parts': 0, 'parts_rewritten': 0, 'parts_unmatched': 0,
+        'lesson_paths_fixed': 0, 'lesson_paths_unchanged': 0,
+        'aux_removed': 0, 'aux_added': 0, 'aux_unchanged': 0,
+        'non_member_entries_left': 0,
+        'unmatched': [], 'changed': [], 'non_member_examples': [],
+    }
+    for subj, s in idx.get('subjects', {}).items():
+        for c, ch in s.get('chapters', {}).items():
+            for p, part in ch.get('parts', {}).items():
+                rep['parts'] += 1
+                key = '%s/%s/%s' % (subj, c, p)
+                z = find_zip(tree, subj, c, p)
+                if not z:
+                    rep['parts_unmatched'] += 1
+                    rep['unmatched'].append({'part': key, 'reason': 'no zip in packs/ or paid-packs/'})
+                    continue
+                members = [n for n in zipfile.ZipFile(z).namelist() if not n.endswith('/')]
+                lessons = collections.defaultdict(dict)
+                for n in members:
+                    base = n.split('/')[-1]
+                    if not base.lower().endswith('.pdf') or AUX.search(base):
+                        continue
+                    num = lesson_no(base)
+                    if num is None:
+                        continue
+                    l = lang_of(base)
+                    if l in ('en', 'bi', 'ar'):
+                        lessons[num][l if l != 'bi' else 'en'] = n.lstrip('/')
+                reason = None
+                if not lessons:
+                    reason = 'no numbered lesson pdf in the zip'
+                else:
+                    nums = sorted(lessons)
+                    if nums != list(range(1, len(nums) + 1)):
+                        reason = 'lesson numbering has a gap: %s' % nums[:12]
+                    elif any('en' not in v for v in lessons.values()):
+                        missing = [n for n in nums if 'en' not in lessons[n]]
+                        reason = 'lesson numbers with no English member: %s' % missing[:8]
+                if reason:
+                    rep['parts_unmatched'] += 1
+                    rep['unmatched'].append({'part': key, 'reason': reason})
+                    continue
+
+                rows = {r['n']: r for r in part.get('lessons', []) if isinstance(r.get('n'), int)}
+                extra = sorted(set(lessons) - set(rows))
+                if extra:
+                    rep['parts_unmatched'] += 1
+                    rep['unmatched'].append({'part': key,
+                                             'reason': 'zip carries lesson numbers the index has no row for: %s'
+                                                       % extra[:10]})
+                    continue
+
+                part_changes = 0
+                for n, row in rows.items():
+                    have = lessons.get(n, {})
+                    for field in ('en', 'ar'):
+                        want = have.get(field)
+                        cur = row.get(field)
+                        if want is None:
+                            continue
+                        if cur != want:
+                            row[field] = want
+                            rep['lesson_paths_fixed'] += 1
+                            part_changes += 1
+                        else:
+                            rep['lesson_paths_unchanged'] += 1
+
+                used = set(v for d in lessons.values() for v in d.values())
+                want_files = sorted(n.lstrip('/') for n in members
+                                    if n.lstrip('/') not in used and not n.endswith('/'))
+                cur_files = [f for f in part.get('files', []) if isinstance(f, str)]
+                keep_nonmember = []
+                cur_members = []
+                for f in cur_files:
+                    if f.startswith('http') or f.startswith('/'):
+                        keep_nonmember.append(f)
+                        rep['non_member_entries_left'] += 1
+                        if len(rep['non_member_examples']) < 10:
+                            rep['non_member_examples'].append({'part': key, 'entry': f})
+                    else:
+                        cur_members.append(f)
+                removed = [f for f in cur_members if f.lstrip('/') not in want_files]
+                added = [f for f in want_files if f not in [x.lstrip('/') for x in cur_members]]
+                rep['aux_removed'] += len(removed)
+                rep['aux_added'] += len(added)
+                rep['aux_unchanged'] += len(cur_members) - len(removed)
+                if removed or added or part_changes:
+                    part.setdefault('files', [])
+                    part['files'] = keep_nonmember + want_files
+                    rep['parts_rewritten'] += 1
+                    rep['changed'].append({'part': key, 'lesson_paths': part_changes,
+                                           'aux_removed': len(removed), 'aux_added': len(added)})
+                else:
+                    part['files'] = keep_nonmember + want_files
+    if write:
+        tmp = index_path + '.derived'
+        with open(tmp, 'w', encoding='utf-8') as f:
+            json.dump(idx, f, ensure_ascii=False, separators=(',', ':'))
+        os.replace(tmp, index_path)
+    rep['changed'].sort(key=lambda x: -(x['lesson_paths'] + x['aux_removed'] + x['aux_added']))
+    return rep
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--tree', required=True)
+    ap.add_argument('--index', default='content-index.json')
+    ap.add_argument('--write', action='store_true')
+    ap.add_argument('--report', default=None)
+    a = ap.parse_args()
+    ipath = os.path.join(a.tree, a.index)
+    rep = derive(a.tree, ipath, write=a.write)
+    print('parts: %d' % rep['parts'])
+    print('rewritten: %d   left unmatched: %d' % (rep['parts_rewritten'], rep['parts_unmatched']))
+    print('lesson paths fixed: %d (unchanged %d)' % (rep['lesson_paths_fixed'], rep['lesson_paths_unchanged']))
+    print('aux paths removed: %d   added: %d   unchanged: %d' % (rep['aux_removed'], rep['aux_added'], rep['aux_unchanged']))
+    print('non-member entries left untouched: %d' % rep['non_member_entries_left'])
+    print('ten largest parts changed:')
+    for c in rep['changed'][:10]:
+        print('  %-14s lesson_paths %3d  aux -%3d +%3d' % (c['part'], c['lesson_paths'], c['aux_removed'], c['aux_added']))
+    if a.report:
+        with open(a.report, 'w', encoding='utf-8') as f:
+            json.dump(rep, f, ensure_ascii=False, indent=1)
+        print('report written: %s' % a.report)
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
