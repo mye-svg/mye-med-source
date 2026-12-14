@@ -90,3 +90,35 @@ Also worth turning off regardless: preview deployments. They consumed 62,648 inv
 Any change here can move a paid file from behind a gate to in front of it. The check that
 catches it is the one added today: `paid_refuse` in `tools/deploy/pages_deploy.sh` fails the
 deploy if a paid path answers 200. It must run against every routing change before it ships.
+
+## If the bulk content ever moves off Cloudflare (studied 14 Dec 2026, not started)
+
+The idea: free packs, free lesson PDFs and the videos live in a public GitHub releases repository
+and the app fetches them straight from GitHub's CDN, so a student's download never spends a
+Cloudflare Function invocation. GitHub's own docs say a public release asset downloads with no
+authentication, files under 2 GiB, 1000 assets per release, "no limit on the total size of a
+release, nor bandwidth usage" (repositories/releasing-projects-on-github/about-releases), and the
+REST docs add "This endpoint can be used without authentication ... if only public resources are
+requested". The unauthenticated API limit (60/hour) applies to API calls, not to downloads.
+
+Three things to carry forward:
+
+1. **A NEW public repository, never `mye-svg/mye-med`.** That repository is private and holds every
+   release asset for stories-v1, sakina-v1, the lesson-video tags, tajweed and prophets - including
+   assets that are never linked from anywhere. Making it public publishes all of it. Free content
+   gets its own public repository; paid material must never touch it.
+2. **`PACKBASE` is the one binding in code.** `PACKBASE="packs/"` in `js/app.js` resolves pack
+   index JSON and pack zips relative to the site. Everything else - the lesson links in
+   `packs/index/<subject>.json`, the reader keys, the video `src`/`poster`, `version.json`'s apk
+   and exe - is absolute-or-relative data that the reader already accepts
+   (`/^(?:https?:\/\/|\/)/i.test(k) ? k : ("/pf/" + k)`). Making PACKBASE data-driven in the next
+   app release turns any future host change into a data edit; it is worth doing on its own merit.
+3. **GitHub is not a CDN and promises no performance.** If the bulk content moves there and
+   students report slow downloads, that is the reason, and it is a known trade rather than a
+   surprise.
+
+Why the move is worth studying at all: the account's daily request limit is what failed on
+14 Dec, and downloads are the largest thing a student does. The measurement that decides it is the
+Pages invocation count on a normal day with option A shipped - not an estimate, because Cloudflare's
+Pages dataset has no path dimension and the split between free content, paid content and the shell
+cannot be read from it.
