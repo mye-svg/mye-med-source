@@ -1,0 +1,10 @@
+name = "mye-errors"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# Runtime error store for MYE_N. Free tier: D1 only — the account's KV write
+# budget is shared with the panel's own reports and is too small for error volume.
+[[d1_databases]]
+binding = "DB"
+database_name = "mye-med-auth"
+database_id = "35889e52-6138-4ddf-8558-d44f825c2e25"

@@ -37,16 +37,266 @@ async function paidToggle(key,paid){
   paidLoad();
  }catch(e){m.textContent='الطلب فشل.'}
 }
-</script><meta name="robots" content="noindex,nofollow"><link rel="icon" href="icons/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b1d23"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="MYE Panel"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+
+async function secToggle(paid){
+ var m=document.getElementById('paidm');
+ var pass=(document.getElementById('paidPass')||{}).value||'';
+ var raw=((document.getElementById('secKey')||{}).value||'').trim();
+ if(!raw){m.textContent='اكتب كود القسم الأول.';return}
+ if(!pass){m.textContent='اكتب كلمة سر الأدمن مع القلب.';return}
+ var keys=[raw],label=raw;
+ if(raw.indexOf('sec:')!==0){
+  try{
+   var r0=await fetch('api/tree');var j0=await r0.json();
+   var sub=((j0&&j0.tree&&j0.tree.subjects)||[]).filter(function(x){return x.id===raw})[0];
+   if(sub){var parts=[];(sub.chapters||[]).forEach(function(c){(c.parts||[]).forEach(function(p){parts.push(p.key)})});
+    keys=[raw].concat(parts);label=sub.label+' ('+parts.length+' جزء)';}
+  }catch(e){}
+ }
+ var msg=(paid?'هتقفل ':'هتفتح ')+label+(keys.length>1?('\nهيتنقل '+(keys.length-1)+' جزء، ونشر واحد، حوالي دقيقتين.'):'\nمن غير نشر.')+'\n\nمتأكد؟';
+ if(!confirm(msg))return;
+ m.textContent='بيبعث…';
+ try{
+  var r=await fetch('api/partpaid',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({keys:keys,paid:paid,pass:pass})});
+  var j=await r.json();
+  if(!r.ok){m.textContent='مرفوض: '+(j.msg||j.error);return}
+  m.textContent=j.unchanged?'زي ما هو':('اتسجل: '+(j.queued||keys.length)+' مفتاح · وظيفة '+(j.job||'-'));
+  document.getElementById('paidPass').value='';
+  paidLoad();
+ }catch(e){m.textContent='الطلب فشل.'}
+}
+
+/* ===== شجرة الأجزاء والأقسام =====
+   /api/tree (structure, published to KV), /api/partpaid (part state + queue),
+   /api/pay/state (section state). Every button states what it will do before it does it. */
+var TR={tree:null,parts:{},sections:[],jobs:[],open:{},q:''};
+function trMsg(t){var e=document.getElementById('trm');if(e)e.textContent=t||''}
+function trPass(){var e=document.getElementById('trPass');return e?(e.value||''):''}
+function trEsc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+async function trLoad(){
+ trMsg('بيحمّل…');
+ try{
+  var a=await fetch('api/tree');var tj=await a.json();
+  if(!a.ok||!tj.ok){trMsg('مش عارف أقرأ الشجرة: '+(tj.error||a.status));return}
+  TR.tree=tj.tree||null;
+  var b=await fetch('api/partpaid');var pj=await b.json();
+  TR.parts={};TR.jobs=(pj.jobs||[]);
+  (pj.paid||[]).forEach(function(x){TR.parts[x.key]=x.state});
+  var c=await fetch('api/pay/state');var sj=await c.json();
+  TR.sections=(sj&&sj.cfg&&sj.cfg.paid)?sj.cfg.paid.slice():[];
+  trMsg('');trRender();
+ }catch(e){trMsg('الطلب فشل.')}
+}
+function trPartPaid(k){return TR.parts[k]==='paid'}
+function trPartQueued(k){var s=TR.parts[k];return s==='queued-paid'||s==='queued-free'}
+function trState(paid,total){
+ if(!total)return {t:'مفيش أجزاء',c:'var(--mut)'};
+ if(paid===0)return {t:'مجاني',c:'#7ee2a0'};
+ if(paid>=total)return {t:'مدفوع',c:'#ffb454'};
+ return {t:'مختلط ('+paid+' من '+total+')',c:'#ffb454'};
+}
+function trCounts(subj){var tot=0,pd=0;(subj.chapters||[]).forEach(function(c){(c.parts||[]).forEach(function(p){tot++;if(trPartPaid(p.key))pd++})});return {tot:tot,pd:pd}}
+function trRender(){
+ var box=document.getElementById('trBody');if(!box)return;
+ if(!TR.tree){box.innerHTML='<span class="mut">مفيش بيانات — اضغط تحديث.</span>';return}
+ var q=((document.getElementById('trQ')||{}).value||'').trim().toLowerCase();
+ var t=TR.tree,cnt=t.counts||{};
+ var quranPaid=(t.sections||[]).filter(function(s){return s.quran&&TR.sections.indexOf(s.id)>=0}).length;
+ var secPaid=(t.sections||[]).filter(function(s){return TR.sections.indexOf(s.id)>=0}).length;
+ var paidParts=Object.keys(TR.parts).filter(function(k){return TR.parts[k]==='paid'}).length;
+ document.getElementById('trSum').innerHTML='<b>'+cnt.subjects+'</b> مادة · <b>'+cnt.chapters+'</b> شابتر · <b>'+cnt.parts+'</b> جزء (منهم <b>'+cnt.zips+'</b> بحزمة تحميل) · <b>'+(t.sections||[]).length+'</b> قسم. '
+  +'<span style="color:#ffb454">مدفوع دلوقتي: '+paidParts+' جزء، '+secPaid+' قسم (منهم '+quranPaid+' من القرآن والسنة).</span>';
+ var h='';
+ h+='<h3 style="margin:14px 0 6px;font-size:15px">الأقسام</h3>';
+ var byGroup={},order=[];
+ (t.groups||[]).forEach(function(g){byGroup[g.label]=[];order.push(g.label)});
+ (t.sections||[]).forEach(function(sec){if(!byGroup[sec.group]){byGroup[sec.group]=[];order.push(sec.group)}byGroup[sec.group].push(sec)});
+ order.forEach(function(gl){
+  var rows='';
+  (byGroup[gl]||[]).forEach(function(sec){
+   if(q&&sec.id.toLowerCase().indexOf(q)<0&&String(sec.label).toLowerCase().indexOf(q)<0)return;
+   var on=TR.sections.indexOf(sec.id)>=0;
+   var warn=sec.quran?'<span title="محتوى ديني: قلبها بيأثر على محتوى قرآن/سنة" style="color:#fbbf24;margin-inline-start:6px">⚠️ ديني</span>':'';
+   rows+='<div class="row" style="justify-content:space-between;border-bottom:1px solid var(--line);padding:7px 0">'
+    +'<span>'+trEsc(sec.label)+' <span class="mut" style="font-size:11px">('+trEsc(sec.id)+')</span>'+warn+'</span>'
+    +'<span style="display:flex;gap:8px;align-items:center;white-space:nowrap"><b style="color:'+(on?'#ffb454':'#7ee2a0')+'">'+(on?'مدفوع':'مجاني')+'</b>'
+    +'<button type="button" style="flex:0 0 auto;padding:5px 10px" onclick="trSec(\''+trEsc(sec.id)+'\','+(on?'false':'true')+')">'+(on?'رجّعه مجاني':'اقفله')+'</button></span></div>';
+  });
+  if(rows)h+='<div style="margin:10px 0 4px;font-weight:700;opacity:.9">'+trEsc(gl)+'</div>'+rows;
+ });
+ h+='<h3 style="margin:18px 0 6px;font-size:15px">المواد الطبية</h3>';
+ (t.subjects||[]).forEach(function(sub){
+  var cn=trCounts(sub);
+  var hitSub=(q&&(sub.id.toLowerCase().indexOf(q)>=0||String(sub.label).toLowerCase().indexOf(q)>=0||String(sub.moduleLabel||'').toLowerCase().indexOf(q)>=0));
+  var hitPart=(q&&(sub.chapters||[]).some(function(c){return (c.parts||[]).some(function(p){return p.key.toLowerCase().indexOf(q)>=0})}));
+  if(q&&!hitSub&&!hitPart)return;
+  var open=!!TR.open[sub.id]||!!q;
+  var st=trState(cn.pd,cn.tot);
+  h+='<div class="row" style="justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0;align-items:center">'
+   +'<span style="cursor:pointer;flex:1 1 auto" onclick="trToggle(\''+trEsc(sub.id)+'\')">'+(open?'▾':'▸')+' <b>'+trEsc(sub.label)+'</b> '
+   +'<span class="mut" style="font-size:11px">'+trEsc(sub.id)+' · '+trEsc(sub.moduleLabel||'')+' · '+cn.tot+' جزء</span>'
+   +(sub.orphan?' <span style="color:#fbbf24;font-size:11px">⚠️ مش ظاهرة في قايمة التطبيق</span>':'')+'</span>'
+   +'<span style="display:flex;gap:8px;align-items:center;white-space:nowrap"><b style="color:'+st.c+'">'+st.t+'</b>'
+   +'<button type="button" style="flex:0 0 auto;padding:5px 10px" onclick="trBulk(\''+trEsc(sub.id)+'\','+(cn.pd>=cn.tot?'false':'true')+')">'+(cn.pd>=cn.tot?'رجّع الكل':'اقلب الكل')+'</button></span></div>';
+  if(open){
+   (sub.chapters||[]).forEach(function(c){
+    var ct=0,cp=0;(c.parts||[]).forEach(function(p){ct++;if(trPartPaid(p.key))cp++});
+    var cst=trState(cp,ct);
+    h+='<div class="row" style="justify-content:space-between;padding:6px 0 6px 18px;border-bottom:1px dashed var(--line)">'
+     +'<span><b>'+trEsc(c.label||('شابتر '+c.n))+'</b> <span class="mut" style="font-size:11px">شابتر '+c.n+'</span></span>'
+     +'<span style="display:flex;gap:8px;align-items:center;white-space:nowrap"><b style="color:'+cst.c+';font-size:12px">'+cst.t+'</b>'
+     +'<button type="button" style="flex:0 0 auto;padding:4px 9px;font-size:12px" onclick="trBulk(\''+trEsc(sub.id)+'\',\''+c.n+'\','+(cp>=ct?'false':'true')+')">'+(cp>=ct?'رجّع الشابتر':'اقلب الشابتر')+'</button></span></div>';
+    (c.parts||[]).forEach(function(p){
+     var paid=trPartPaid(p.key),qd=trPartQueued(p.key);
+     var badge=(p.core?'':'<span title="موجود في الفهرس الاحتياطي بس" style="color:#fbbf24;font-size:10px"> فهرس٢</span>')
+      +(p.zip?'':'<span title="مفيش حزمة تحميل: القلب بيأثر في الحاجز جوه التطبيق بس" style="color:#fbbf24;font-size:10px"> بدون حزمة</span>');
+     h+='<div class="row" style="justify-content:space-between;padding:5px 0 5px 34px">'
+      +'<span>'+trEsc(p.label)+' <span class="mut" style="font-size:11px">'+trEsc(p.key)+'</span>'+badge+'</span>'
+      +'<span style="display:flex;gap:8px;align-items:center;white-space:nowrap"><b style="color:'+(paid?'#ffb454':'#7ee2a0')+';font-size:12px">'+(qd?(TR.parts[p.key]==='queued-paid'?'في الطابور (مدفوع)':'في الطابور (مجاني)'):(paid?'مدفوع':'مجاني'))+'</b>'
+      +'<button type="button" style="flex:0 0 auto;padding:3px 8px;font-size:12px" onclick="trFlip([\''+trEsc(p.key)+'\'],'+(paid?'false':'true')+',\''+trEsc(sub.label+' · '+(c.label||('شابتر '+c.n))+' · '+p.label)+'\')">'+(paid?'رجّعه':'اقفله')+'</button></span></div>';
+    });
+   });
+  }
+ });
+ box.innerHTML=h;
+}
+function trToggle(id){TR.open[id]=!TR.open[id];trRender()}
+async function trFlip(keys,paid,label){
+ if(!keys||!keys.length)return;
+ var pass=trPass();
+ if(!pass){trMsg('اكتب كلمة سر الأدمن الأول.');return}
+ var what=keys.length===1?('الجزء '+keys[0]+' ('+label+')'):(keys.length+' جزء في '+label);
+ var msg=(paid?'هتقفل ':'هترجّع ')+what+(paid?' لكل الطلاب.':' مجاني لكل الطلاب.')
+  +(paid?'\nهيتسجل في الطابور، والنشر بياخد دقيقة–دقيقتين.':'')
+  +(keys.length>1?('\n\n'+keys.slice(0,8).join(', ')+(keys.length>8?' … و'+(keys.length-8)+' غيرهم':'')):'')
+  +'\n\nمتأكد؟';
+ if(!confirm(msg))return;
+ trMsg('بيبعث…');
+ try{
+  var r=await fetch('api/partpaid',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({keys:keys,paid:paid,pass:pass})});
+  var j=await r.json();
+  if(!r.ok){trMsg(j.error==='reauth'?'كلمة السر غلط.':('مرفوض: '+(j.msg||j.error)));return}
+  trMsg((j.unchanged?'زي ما هو':('اتسجّل: '+(j.queued||keys.length)+' جزء'))+(j.job?(' · وظيفة '+j.job):''));
+  document.getElementById('trPass').value='';
+  trLoad();
+ }catch(e){trMsg('الطلب فشل.')}
+}
+async function trBulk(subj,ch,paid){
+ if(typeof ch==='boolean'){paid=ch;ch=null}
+ var sub=null;(TR.tree.subjects||[]).forEach(function(x){if(x.id===subj)sub=x});
+ if(!sub)return;
+ var keys=[];
+ (sub.chapters||[]).forEach(function(c){if(ch!=null&&String(c.n)!==String(ch))return;(c.parts||[]).forEach(function(p){keys.push(p.key)})});
+ if(!keys.length){trMsg('مفيش أجزاء.');return}
+ await trFlip(keys,paid,sub.label+(ch!=null?(' · شابتر '+ch):''));
+}
+async function trSec(id,paid){
+ var pass=trPass();
+ if(!pass){trMsg('اكتب كلمة سر الأدمن الأول.');return}
+ var sec=null;(TR.tree.sections||[]).forEach(function(x){if(x.id===id)sec=x});
+ var nm=sec?sec.label:id;
+ var msg=(paid?'هتقفل قسم ':'هترجّع قسم ')+nm+' ('+id+')'+(paid?' لكل الطلاب.':' مجاني لكل الطلاب.')
+  +(sec&&sec.quran?'\n\n⚠️ ده محتوى ديني (قرآن/سنة). القلب بيأثر عليه زي أي قسم.':'')
+  +'\n\nبيسري فورًا من غير نشر. متأكد؟';
+ if(!confirm(msg))return;
+ var cur=TR.sections.slice(),i=cur.indexOf(id);
+ if(paid&&i<0)cur.push(id);
+ if(!paid&&i>=0)cur.splice(i,1);
+ trMsg('بيبعث…');
+ try{
+  var r=await fetch('api/pay/cfg',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({paid:cur,pass:pass})});
+  var j=await r.json();
+  if(!r.ok){trMsg('مرفوض: '+(j.msg||j.error));return}
+  var _rj=j.rejected||[];
+  var _n=(j.cfg&&j.cfg.paid)?j.cfg.paid.length:cur.length;
+  if(_rj.length){
+    trMsg('اتحفظ '+_n+' قسم. اترفض: '+_rj.map(function(x){return x.key+(x.why==='free_section'?' (قسم أساسي ما ينفعش يتقفل)':' (مش مفتاح معروف)')}).join(' · '));
+  } else {
+    trMsg('اتحفظ: '+_n+' قسم مدفوع.');
+  }
+  document.getElementById('trPass').value='';
+  trLoad();
+ }catch(e){trMsg('الطلب فشل.')}
+}
+
+var REL={live:null,rels:[],stores:[]};
+
+function errAr(e){
+ var m=String((e&&e.message)||'');
+ if(/Failed to fetch|NetworkError|load failed|fetch/i.test(m)) return 'مفيش اتصال بالسيرفر — جرّب تاني.';
+ if(/\b401\b/.test(m)) return 'محتاج تسجيل دخول.';
+ if(/\b403\b/.test(m)) return 'مش مسموح.';
+ if(/\b500\b/.test(m)) return 'السيرفر رد بخطأ — جرّب تاني.';
+ return m?('حصل خطأ: '+m):'حصل خطأ.';
+}
+function relAgo(at){
+ if(!at) return '';
+ var d=Math.round((Date.now()-at)/86400000);
+ if(d<=0) return 'النهارده';
+ if(d===1) return 'امبارح';
+ if(d===2) return 'من يومين';
+ if(d<=10) return 'من '+d+' أيام';
+ return 'من '+d+' يومًا';
+}
+async function relLoad(){
+ var m=document.getElementById('relm'),lv=document.getElementById('relLive'),ls=document.getElementById('relList'),st=document.getElementById('relStores');
+ if(!ls) return;
+ m.textContent='بيقرأ…';
+ try{
+  var v=await (await fetch('api/ver/get')).json();
+  REL.live=(v&&v.ok)?(v.version||v.v||null):null;
+  lv.innerHTML=REL.live?('<b>النسخة الحية:</b> '+REL.live+' — '+((v.versionCode!=null)?('كود '+v.versionCode+' · '):'')+((v.apkSha256)?('APK '+String(v.apkSha256).slice(0,12)+'…'):'مفيش بصمة')):'<span class="mut">مش قادر أقرا version.json.</span>';
+ }catch(e){ lv.innerHTML='<span class="mut">مش قادر أقرا version.json.</span>'; }
+ try{
+  var g=await (await fetch('api/gh/list')).json();
+  REL.rels=(g&&g.ok&&g.releases)?g.releases:[];
+  if(!REL.rels.length){ ls.innerHTML='<span class="mut">مفيش نسخ مبنية أو مش قادر أقراها.</span>'; }
+  else{
+   ls.innerHTML='<div class="row" style="font-weight:700;border-bottom:1px solid var(--line);padding:6px 0"><span style="flex:2">النسخة</span><span style="flex:2">الأصول</span><span style="flex:1">الحالة</span></div>'+
+   REL.rels.slice(0,12).map(function(r){
+    var a=(r.assets||[]).filter(function(x){return /\.(apk|exe|msix)$/i.test(x.name)}).map(function(x){return x.name+' ('+Math.round(x.size/1048576)+' م.ب)'}).join(' · ')||'—';
+    var badge;
+    if(r.draft) badge='<span style="color:var(--mut)">مسودة</span>';
+    else if(r.pre) badge='<span style="color:var(--mut)">تجريبية</span>';
+    else if(REL.live&&r.tag===REL.live) badge='<b style="color:var(--okc)">الحالية</b>';
+    else badge='<span style="color:var(--warn)">قديمة</span>';
+    return '<div class="row" style="justify-content:space-between;border-bottom:1px solid var(--line);padding:6px 0"><span style="flex:2"><b>'+r.tag+'</b></span><span style="flex:2" class="mut">'+a+'</span><span style="flex:1">'+badge+'</span></div>';
+   }).join('');
+  }
+ }catch(e){ ls.innerHTML='<span class="mut">مش قادر أقرا النسخ.</span>'; }
+ try{
+  var s2=await (await fetch('api/stores')).json();
+  REL.stores=(s2&&s2.ok&&s2.stores)?s2.stores:[];
+  if(!REL.stores.length){ st.innerHTML='<span class="mut">مفيش معلومة مسجّلة عن أي متجر — محمد هو اللي بيسجّلها.</span>'; }
+  else{
+   st.innerHTML=REL.stores.map(function(x){
+    var old=(Date.now()-(x.at||0))>7*86400000;
+    return '<div class="row" style="justify-content:space-between;border-bottom:1px solid var(--line);padding:6px 0"><b style="flex:1">'+x.store+'</b><span style="flex:2;'+(old?'color:var(--warn)':'')+'">'+x.state+(x.note?(' — '+x.note):'')+'</span><span class="mut" style="flex:1">آخر معلومة: '+relAgo(x.at)+(old?' (قد تكون قديمة)':'')+'</span></div>';
+   }).join('');
+  }
+ }catch(e){ st.innerHTML='<span class="mut">مش قادر أقرا حالات المتاجر.</span>'; }
+ m.textContent='';
+}
+async function stSave(){
+ var m=document.getElementById('relm');
+ var name=document.getElementById('stName').value.trim(),state=document.getElementById('stState').value.trim(),pass=document.getElementById('stPass').value;
+ if(!name||!state){m.textContent='اكتب المتجر والحالة.';return}
+ if(!pass){m.textContent='كلمة سر الأدمن مطلوبة.';return}
+ var r=await fetch('api/stores',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({store:name,state:state,note:'',pass:pass})});
+ var j=await r.json();
+ if(!r.ok){m.textContent=(j.error==='reauth'?'كلمة السر غلط.':'مرفوض: '+j.error);return}
+ document.getElementById('stPass').value='';m.textContent='اتسجّلت.';relLoad();
+}
+</script><meta name="robots" content="noindex,nofollow"><link rel="icon" href="icons/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b1d23"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="MYE Panel"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>MYE MED — لوحة التحكم</title>
 <style>
 :root{--bg:#0b1d23;--card:#132831;--card2:#16323a;--line:#1e4048;--fg:#e2e8f0;--mut:#94a3b8;--h2:#7dd3fc;--acc:#2dd4bf;--btn:#0d9488;--btn2:#0f766e;--okc:#4ade80;--errc:#f87171;--warn:#fbbf24;--dang:#7f1d1d;--shadow:0 1px 2px rgba(0,0,0,.25)}
 :root[data-theme=light]{--bg:#f1f5f9;--card:#ffffff;--card2:#f8fafc;--line:#d6dee8;--fg:#0f172a;--mut:#64748b;--h2:#0369a1;--acc:#0f766e;--btn:#0d9488;--btn2:#0f766e;--okc:#15803d;--errc:#b91c1c;--warn:#b45309;--dang:#fecaca;--shadow:0 1px 3px rgba(15,23,42,.08)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:120px}
-body{font-family:"Segoe UI",Tahoma,system-ui,-apple-system,"Noto Naskh Arabic",sans-serif;background:var(--bg);color:var(--fg);margin:0;padding:0 14px 40px;line-height:1.55;-webkit-text-size-adjust:100%}
+body{font-family:"Segoe UI",Tahoma,system-ui,-apple-system,"Noto Naskh Arabic",sans-serif;background:var(--bg);color:var(--fg);margin:0;padding:0 14px calc(40px + env(safe-area-inset-bottom,0px));line-height:1.55;-webkit-text-size-adjust:100%}
 .wrap{max-width:1040px;margin:auto}
-.top{position:sticky;top:0;z-index:50;background:var(--bg);margin:0 -14px;padding:10px 14px 8px;border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:50;background:var(--bg);margin:0 -14px;padding:calc(10px + env(safe-area-inset-top,0px)) calc(14px + env(safe-area-inset-right,0px)) 8px calc(14px + env(safe-area-inset-left,0px));border-bottom:1px solid var(--line)}
 .top .bar{max-width:1040px;margin:auto;display:flex;align-items:center;gap:10px}
 h1{font-size:19px;color:var(--acc);margin:0;flex:1;font-weight:700;letter-spacing:.2px}
 .tbtn{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:7px 12px;font-size:14px;width:auto;margin:0;cursor:pointer}
@@ -81,12 +331,40 @@ table{width:100%;border-collapse:collapse}td,th{padding:6px;border-bottom:1px so
 <button onclick="login()">دخول</button>
 <div class="msg" id="lm"></div>
 </div>
-<div id="panel" style="display:none"><div class="card wide" id="paidCard"><h2>أجزاء مدفوعة</h2>
+<div id="panel" style="display:none"><div class="card wide" id="treeCard"><h2>🌳 شجرة الأجزاء والأقسام</h2>
+<small>كل قسم في التطبيق وكل مادة وشابتر وجزء، وحالتهم. الحالة محسوبة من الأبناء: مادة فيها جزء مدفوع وجزء مجاني بتظهر «مختلط»، مش مدفوعة. القلب بيحصل على الجزء أو القسم بس — مفيش توريث مخزّن. الأجزاء بتتقلب عبر الطابور (نشر)، والأقسام بتتقلب فورًا من غير نشر.</small>
+<div class="row" style="margin-top:10px">
+<input id="trQ" placeholder="ابحث: مادة، شابتر، مفتاح جزء (msk/2/1)…" style="flex:1 1 220px" oninput="trRender()">
+<input id="trPass" type="password" placeholder="كلمة سر الأدمن (مع كل قلب)" style="flex:0 1 200px">
+<button type="button" onclick="trLoad()">تحديث</button>
+<span id="trm" class="mut" style="font-size:12px"></span>
+</div>
+<div id="trSum" style="font-size:13px;margin-top:8px"></div>
+<div id="trBody" style="font-size:13px;margin-top:10px"></div>
+</div>
+<div class="card wide" id="relCard"><h2>النسخ والمتاجر</h2>
+<small>النسخ المبنية من GitHub، والنسخة الحية من version.json، وآخر معلومة عندنا عن كل متجر — اللي بيكتبها محمد لأننا مش بنقرا أي كونسول متاجر. مفيش أي سر أو توكن هنا.</small>
+<div class="row" style="margin-top:10px"><button type="button" onclick="relLoad()">تحديث</button><span id="relm" class="mut" style="font-size:12px"></span></div>
+<div id="relLive" style="font-size:13px;margin-top:8px"></div>
+<div id="relList" style="font-size:13px;margin-top:10px"></div>
+<h3 style="margin:14px 0 6px;font-size:15px">المتاجر — آخر معلومة</h3>
+<div id="relStores" style="font-size:13px"></div>
+<div class="row" style="margin-top:10px">
+<input id="stName" placeholder="المتجر (مثال: microsoft)" style="flex:0 1 170px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--fg);font:inherit">
+<input id="stState" placeholder="الحالة (مثال: منشور / مراجعة)" style="flex:0 1 200px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--fg);font:inherit">
+<input id="stPass" type="password" placeholder="كلمة سر الأدمن" style="flex:0 1 170px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--fg);font:inherit">
+<button type="button" onclick="stSave()">سجّل الحالة</button></div>
+<div class="mut" style="font-size:12px;margin-top:6px">الرفع نفسه بيحتاج تسجيل دخول محمد و2FA — اللوحة ما بترفعش على المتاجر.</div></div>
+<div class="card wide" id="paidCard"><h2>أجزاء مدفوعة</h2>
 <small>قلب جزء واحد بين مجاني ومدفوع. القلب بيسجّل النية بس — الجزء ما بيتغيّرش عند الطلبة غير بعد النشر والفحص، ولو أي حاجة فشلت الجزء يفضل زي ما هو. لازم تكتب كلمة سر الأدمن مع كل قلب.</small>
 <div class="row" style="margin-top:12px"><input id="paidKey" placeholder="msk/2/1" style="flex:0 1 200px;padding:9px 11px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--fg);font:inherit">
 <input id="paidPass" type="password" placeholder="كلمة سر الأدمن" style="flex:0 1 180px;padding:9px 11px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--fg);font:inherit">
 <button type="button" onclick="paidToggle(document.getElementById('paidKey').value,true)">اقلب لمدفوع</button>
 <button type="button" onclick="paidLoad()">تحديث</button></div>
+<div class="row" style="margin-top:8px"><input id="secKey" placeholder="كود القسم: pgnutrition أو sec:qbank" style="flex:0 1 260px;padding:9px 11px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--fg);font:inherit">
+<button type="button" onclick="secToggle(true)">اقفل القسم</button>
+<button type="button" onclick="secToggle(false)">افتح القسم</button></div>
+<div class="mut" style="font-size:12px;margin-top:6px">قفل قسم طبي = كل أجزائه تتنقل وتتقفل في نشر واحد (دقيقة–دقيقتين)، والرجوع زيه. قفل صفحة غير طبية = <code>sec:qbank</code> وبياخد ثانية من غير نشر. الأقسام الأساسية (الحساب، الدفع، النسخ الاحتياطي) مالهاش قفل.</div>
 <div id="paidm" class="msg"></div>
 <div id="paidl" style="font-size:13px;margin-top:10px">بتقرأ…</div></div>
 
@@ -95,6 +373,14 @@ table{width:100%;border-collapse:collapse}td,th{padding:6px;border-bottom:1px so
 <div class="row"><button type="button" onclick="errLoad()">🔄 تحديث</button><select id="errF" onchange="errLoad()"><option value="">الكل</option><option value="content">بلاغات المحتوى</option><option value="repair">طلبات الإصلاح الأمني</option><option value="new">الجديد بس</option></select></div>
 <div id="errm" class="msg"></div>
 <div id="errl" style="font-size:13px"></div>
+</div>
+<div class="card wide" id="rtcard"><h2>🛠 الأخطاء اللي بتحصل فعلًا</h2>
+<small>أخطاء توصل لوحدها من الموقع والتطبيقات لما حاجة تبوظ عند الطالب، من غير ما حد يبلّغ. مجمّعة بنفس الخطأ: كام مرة، آخر مرة إمتى، على أنهي سطح وأنهي نسخة. مفيش فيها بيانات طالب — مفيش اسم ولا إيميل ولا محتوى درس؛ التنقية بتحصل على جهاز الطالب قبل ما الرسالة تتبعت أصلًا.</small>
+<div class="row"><button type="button" onclick="rtLoad()">🔄 تحديث</button>
+<select id="rtF" onchange="rtLoad()"><option value="">الكل</option><option value="new">جديد</option><option value="fixing">بيتصلح</option><option value="fixed">اتصلح</option><option value="ignored">متجاهل</option></select>
+<select id="rtS" onchange="rtLoad()"><option value="">كل الأسطح</option><option value="web">الموقع</option><option value="win">ويندوز</option><option value="android">أندرويد</option><option value="bot">البوت</option></select></div>
+<div id="rtm" class="msg"></div>
+<div id="rtl" style="font-size:13px"></div>
 </div>
 <div class="card wide" id="qrepcard"><h2>⚑ بلاغات الأسئلة</h2>
 <small>بلاغات «بلّغ عن خطأ» اللي بتوصل من بنك الأسئلة في التطبيق: نص السؤال، الاختيار اللي الطالب شافه، سبب البلاغ، والملاحظة. الأحدث الأول.</small>
@@ -127,6 +413,7 @@ table{width:100%;border-collapse:collapse}td,th{padding:6px;border-bottom:1px so
 <h3>اشتراك يدوي / بحث / إلغاء</h3>
 <div class="row"><input id="pem" type="text" placeholder="إيميل المستخدم" style="width:220px;direction:ltr"><select id="pmp"><option value="month">شهر</option><option value="term">ترم</option><option value="year">سنة</option></select><button type="button" onclick="payGrant()">منح اشتراك</button><button type="button" onclick="payLook()">بحث</button><button type="button" onclick="payCancel()">إلغاء الاشتراك</button></div>
 <div id="plook" class="msg"></div></div>
+<div class="card wide" id="dlxcard"><h2>📥 عدّاد التحميلات</h2><small>بيتحسب من التطبيق بس: كل مرة حد يبدأ تنزيل باكـت من جوه التطبيق، وكل مرة PDF بيتفتح من مسار <code>/pf/</code>. تنزيل الملف مباشرة من المتصفح (لينك في شريط العنوان أو برنامج تحميل) مش بيتحسب، فالأرقام دي أقل من الحقيقة.</small><div class="row"><button type="button" onclick="dlxLoad()">🔄 تحديث</button></div><div id="dlxm" class="msg"></div><div id="dlxn"></div><h3>أكتر الأجزاء</h3><div id="dlxt"></div></div>
 <div class="card wide" id="scard"><h2>📡 حالة كل حاجة (أزرار تنفيذ فعلية)</h2>
 <div class="row"><button type="button" onclick="protectRun()" style="background:#7c3aed;color:#fff;font-weight:700">🛡 فحص الحماية (الموقع + البوت + أندرويد + ويندوز)</button><button type="button" onclick="loadStatus()">🔎 افحص دلوقتي (الموقع + اللينكات + الإصدارات)</button>
 <button type="button" onclick="dlBackup()">💾 نزّل نسخة احتياطية من الإعدادات</button>
@@ -346,7 +633,16 @@ async function login(){
  let j={};try{j=await r.json()}catch(e){}
  if(r.ok&&j.need2fa){return twofaAsk(j.ticket)}
  if(r.ok){document.getElementById('loginCard').style.display='none';document.getElementById('panel').style.display='block';buildNav();load()}
- else document.getElementById('lm').textContent='كلمة سر غلط أو محاولات كتير. جرّب بعد ١٠ دقايق.';
+ else {
+  var lm=document.getElementById('lm'), e=(j&&j.error)||'';
+  if(r.status===429) lm.textContent='محاولات كتير. جرّب بعد ١٠ دقايق.';
+  else if(r.status===403&&e==='csrf') lm.textContent='الصفحة قديمة. اعمل تحديث للصفحة وجرّب تاني.';
+  else if(r.status===403&&e==='origin') lm.textContent='المتصفح مش بيسمح للصفحة تكلم السيرفر. اعمل تحديث، ولو فضلت افتح اللوحة في كروم أو سفاري.';
+  else if(r.status===403) lm.textContent='كلمة السر غلط.';
+  else if(r.status===502&&e==='2fa_send') lm.textContent='كلمة السر صح، بس كود التيليجرام ما وصلش. جرّب تاني.';
+  else if(r.status===502||r.status===503) lm.textContent='السيرفر مش راد دلوقتي. جرّب تاني.';
+  else lm.textContent='حصلت مشكلة ('+r.status+'). جرّب تاني.';
+ }
 }
 function twofaAsk(ticket){
  const c=document.getElementById('loginCard');
@@ -365,7 +661,9 @@ async function twofaGo(){
  let r,j={};
  try{ r=await fetch('api/2fa',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({ticket:window.__t2,code:code})}); j=await r.json(); }catch(e){ m.textContent='مشكلة اتصال.'; return }
  if(r.ok&&j.ok){document.getElementById('loginCard').style.display='none';document.getElementById('panel').style.display='block';buildNav();load();return}
- m.textContent = j.error==='expired' ? 'الكود انتهت صلاحيته. سجّل الدخول من جديد.' : (j.error==='too_many' ? 'محاولات كتير. سجّل الدخول من جديد.' : 'كود غلط. جرّب تاني.');
+ if(r.status===429) m.textContent='محاولات كتير. جرّب بعد شوية.';
+ else if(r.status===403&&(j.error==='csrf'||j.error==='origin')) m.textContent='الصفحة قديمة. اعمل تحديث للصفحة وجرّب تاني.';
+ else m.textContent = j.error==='expired' ? 'الكود انتهت صلاحيته. سجّل الدخول من جديد.' : (j.error==='too_many' ? 'محاولات كتير. سجّل الدخول من جديد.' : 'كود غلط. جرّب تاني.');
 }
 
 
@@ -837,14 +1135,17 @@ async function pFetch(path,body){var o=body===undefined?{}:{method:'POST',header
 function fmtD(t){if(!t)return '-';var d=new Date(t);return d.toLocaleDateString('ar-EG')+' '+d.toLocaleTimeString('ar-EG',{hour:'2-digit',minute:'2-digit'})}
 async function payLoad(){try{var j=await pFetch('state');PAYST=j;var c=j.cfg;['month','term','year'].forEach(function(k){document.getElementById('pp_'+k).value=c.plans[k].price;document.getElementById('pd_'+k).value=c.plans[k].days});document.getElementById('pwallet').value=c.wallet;document.getElementById('pinsta').value=c.instapay||'';document.getElementById('pnote').value=c.note||'';
 var h='<table class="swt"><thead><tr><th>القسم</th><th>الحالة</th><th>السويتش</th><th>السعر</th></tr></thead><tbody>';var pr=c.plans.month.price+' ج/شهر · '+c.plans.term.price+' ج/ترم · '+c.plans.year.price+' ج/سنة';var np=0;j.sections.forEach(function(k){var on=c.paid.indexOf(k)>=0;if(on)np++;var pts=(j.parts||{})[k];var po=pts?pts.filter(function(x){return c.paid.indexOf(k+':'+x[0])>=0}).length:0;h+='<tr><td>'+escH(PLBL[k]||k)+(pts?' <small>(أجزاء: '+pts.length+')</small>':'')+'</td><td><b style="color:'+(on?'#ffb454':po?'#ffb454':'#7ee2a0')+'">'+(on?'مدفوع':po?'جزئي ('+po+' مدفوع)':'مجاني')+'</b></td><td><label class="sw"><input type="checkbox" class="psec" value="'+k+'"'+(on?' checked':'')+' onchange="payTog()"><span class="sl"></span></label></td><td>'+(on?pr:(po?'للأجزاء المدفوعة: '+pr:'-'))+'</td></tr>';if(pts){h+='<tr><td colspan="4"><details><summary style="cursor:pointer"><small>أجزاء '+escH(PLBL[k]||k)+'</small></summary><div class="row" style="flex-wrap:wrap;gap:6px 14px;padding:6px 18px">'+pts.map(function(x){return '<label class="row" style="gap:6px"><input type="checkbox" class="psec" value="'+k+':'+x[0]+'"'+(c.paid.indexOf(k+':'+x[0])>=0?' checked':'')+' onchange="payTog()"> '+escH(x[1])+'</label>'}).join('')+'</div></details></td></tr>'}});h+='</tbody></table><small>'+j.sections.length+' قسم من التطبيق · مدفوع: '+np+' · التبديل بيتحفظ فورًا وبيشتغل على الموقع والحاسوب في أقل من دقيقة من غير نشر نسخة جديدة.</small>';document.getElementById('psecs').innerHTML=h;
-var q='';(j.reqs||[]).forEach(function(r){q+='<div class="row" style="gap:8px"><span>'+escH(r.email)+' · '+escH(r.plan)+' · '+r.price+' ج · '+(r.method==='instapay'?'إنستا باي':'فودافون')+' · من '+escH(r.from)+' · '+fmtD(r.ts)+' · <b>'+escH(r.status)+'</b></span>'+(r.status==='done'?'<button type="button" onclick="payRcpt(\''+r.id+'\')">🖨 وصل</button>':'')+(r.status==='new'?'<button type="button" onclick="payApprove(\''+r.id+'\')">\u2705 \u0645\u0648\u0627\u0641\u0642\u0629: \u0643\u0648\u062f + \u0625\u064a\u0645\u064a\u0644</button><button type="button" onclick="payReq(\''+r.id+'\',\'done\')">تم</button><button type="button" onclick="payReq(\''+r.id+'\',\'rejected\')">رفض</button>':'')+'</div>'});document.getElementById('preqs').innerHTML=q||'<small>مفيش طلبات</small>';
-var cd='';(j.codes||[]).forEach(function(r){cd+='<div class="row" style="gap:8px"><span>…'+escH(r.hint)+' · '+escH(r.plan)+' · '+r.days+' يوم · '+(r.revoked?'<b style="color:#ff8080">ملغي</b>':r.used?'استُخدم بواسطة '+escH(r.used.email):'جديد (صالح لحد '+fmtD(r.expires)+')')+'</span>'+(r.revoked?'':'<button type="button" onclick="payRev(\''+r.id+'\')">إلغاء الكود</button>')+'</div>'});document.getElementById('pcodes').innerHTML=cd||'<small>مفيش أكواد</small>';pMsg('تم التحديث · مشتركين: '+j.subs)}catch(e){pMsg('خطأ: '+e.message,1)}}
+var q='';(j.reqs||[]).forEach(function(r){var stAr=r.status==='new'?'مستني':(r.status==='done'?'تم':(r.status==='rejected'?'مرفوض':String(r.status||'')));var stCol=r.status==='new'?'var(--warn)':(r.status==='done'?'var(--okc)':'var(--mut)');q+='<div style="border-bottom:1px solid var(--line);padding:8px 0">';if(r.hasImg)q+='<div style="margin-bottom:6px"><img src="api/pay/img?id='+encodeURIComponent(r.id)+'" alt="" style="max-width:220px;border-radius:10px;border:1px solid var(--line);display:block"><small class="mut">صورة تحويل الطالب — للعرض هنا بس، متتنشرش ولا تتبعت لحد.</small> <button type="button" onclick="payDelImg(\''+r.id+'\')">🗑 حذف الإيصال</button></div>';q+='<div class="row" style="gap:8px"><span>'+escH(r.email)+' · '+escH(r.plan)+' · '+r.price+' ج · '+(r.method==='instapay'?'إنستا باي':'فودافون')+' · من '+escH(r.from)+' · '+fmtD(r.ts)+' · <b style="color:'+stCol+'">'+stAr+'</b></span>'+(r.imgDeleted?'<small class="mut"> · 🗑 الإيصال اتحذف '+fmtD(r.imgDeleted)+'</small>':'')+(r.status==='done'?'<button type="button" onclick="payRcpt(\''+r.id+'\')">وصل</button>':'')+(r.status==='new'?'<button type="button" onclick="payApprove(\''+r.id+'\')">موافقة: أصدر كود</button><button type="button" onclick="payReq(\''+r.id+'\',\'done\')">تم</button><button type="button" onclick="payReq(\''+r.id+'\',\'rejected\')">رفض</button>':'')+'</div></div>'});document.getElementById('preqs').innerHTML=q||'<small>مفيش طلبات</small>';
+var cd='';(j.codes||[]).forEach(function(r){cd+='<div class="row" style="gap:8px"><span>…'+escH(r.hint)+' · '+escH(r.plan)+' · '+r.days+' يوم · '+(r.revoked?'<b style="color:#ff8080">ملغي</b>':r.used?'استُخدم بواسطة '+escH(r.used.email):'جديد (صالح لحد '+fmtD(r.expires)+')')+'</span>'+(r.revoked?'':'<button type="button" onclick="payRev(\''+r.id+'\')">إلغاء الكود</button>')+'</div>'});document.getElementById('pcodes').innerHTML=cd||'<small>مفيش أكواد</small>';pMsg('تم التحديث · مشتركين: '+j.subs)}catch(e){pMsg('خطأ: '+errAr(e),1)}}
 function payRcpt(id){var r=((PAYST||{}).reqs||[]).filter(function(x){return x.id===id})[0];if(!r)return;var w=window.open('','_blank');if(!w){pMsg('اسمح بالنوافذ المنبثقة للطباعة',1);return}var q=function(k,v){return '<tr><td style="padding:8px;border-bottom:1px solid #ddd;color:#555">'+k+'</td><td style="padding:8px;border-bottom:1px solid #ddd"><b>'+escH(v)+'</b></td></tr>'};w.document.write('<html dir="rtl"><head><meta charset="utf-8"><title>وصل '+escH(r.id)+'</title></head><body style="font-family:sans-serif;max-width:520px;margin:20px auto"><h2>MYE MED</h2><div style="color:#555;margin-bottom:12px">وصل اشتراك</div><table style="width:100%;border-collapse:collapse">'+q('الحساب',r.email)+q('الباقة',r.plan)+q('المبلغ',r.price+' جنيه')+q('طريقة الدفع',r.method==='instapay'?'إنستا باي':'فودافون كاش')+q('محوّل من',r.from)+q('تاريخ الطلب',fmtD(r.ts))+q('رقم الطلب',r.id)+'</table><p style="color:#777;font-size:12px">لا يوجد استرداد بعد التفعيل.</p><script>setTimeout(function(){print()},300)<\/script></body></html>');w.document.close()}
-var __pt=null;function payTog(){clearTimeout(__pt);__pt=setTimeout(async function(){var paid=[].slice.call(document.querySelectorAll('.psec:checked')).map(function(x){return x.value});try{await pFetch('cfg',{paid:paid});pMsg('اتحفظ فورًا. المدفوع: '+(paid.length||'لا شيء (كله مجاني)'));payLoad()}catch(e){pMsg('خطأ: '+e.message,1);payLoad()}},350)}
-async function paySave(){var paid=[].slice.call(document.querySelectorAll('.psec:checked')).map(function(x){return x.value});var plans={};['month','term','year'].forEach(function(k){plans[k]={price:+document.getElementById('pp_'+k).value,days:+document.getElementById('pd_'+k).value}});try{await pFetch('cfg',{plans:plans,wallet:document.getElementById('pwallet').value,instapay:document.getElementById('pinsta').value,note:document.getElementById('pnote').value,paid:paid});pMsg('تم الحفظ. الأقسام المدفوعة: '+(paid.length||'لا شيء (كل الأقسام مفتوحة)'));payLoad()}catch(e){pMsg('خطأ: '+e.message,1)}}
-async function payGen(){try{var j=await pFetch('gen',{plan:document.getElementById('gplan').value,count:+document.getElementById('gcnt').value,redeemDays:+document.getElementById('grd').value});document.getElementById('gout').innerHTML='<div class="msg" style="direction:ltr;user-select:all">'+j.codes.map(function(c){return escH(c.code)}).join('<br>')+'</div><small>انسخها دلوقتي، مش هتظهر تاني.</small>';payLoad()}catch(e){pMsg('خطأ: '+e.message,1)}}
-async function payRev(id){if(!confirm('إلغاء الكود ده؟ (لو اتفعّل قبل كده الاشتراك الشغال مش هيتلغي، استخدم إلغاء الاشتراك)'))return;try{await pFetch('revoke',{id:id});payLoad()}catch(e){pMsg('خطأ: '+e.message,1)}}
-async function payReq(id,st){try{await pFetch('req-done',{id:id,status:st});payLoad()}catch(e){pMsg('خطأ: '+e.message,1)}}
+async function dlxLoad(){try{var r=await fetch("api/dl");var j=await r.json();if(!j.ok)throw new Error(j.error||"err");var t=j.tot||{},d=j.day||{},p=j.parts||[];document.getElementById("dlxn").innerHTML='<div class="row" style="gap:18px;flex-wrap:wrap">'+'<div><b style="font-size:22px">'+(t.pack||0)+'</b><br><small>تنزيل باكـت</small></div>'+'<div><b style="font-size:22px">'+(t.pdf||0)+'</b><br><small>فتح PDF</small></div>'+'<div><b style="font-size:22px">'+(d.pack||0)+'</b><br><small>باكـت النهارده</small></div>'+'<div><b style="font-size:22px">'+(d.pdf||0)+'</b><br><small>PDF النهارده</small></div>'+'<div><b style="font-size:22px">'+(j.n||0)+'</b><br><small>أجزاء فيها نشاط</small></div></div>';var q="";p.forEach(function(x){q+='<div class="row" style="justify-content:space-between;border-bottom:1px solid var(--line);padding:6px 0"><span style="direction:ltr">'+escH(x.k)+'</span><span>باكـت '+x.pack+' · PDF '+x.pdf+'</span></div>'});document.getElementById("dlxt").innerHTML=q||"<small>مفيش تحميلات مسجّلة لسه.</small>";document.getElementById("dlxm").textContent="";}catch(e){var m=document.getElementById("dlxm");m.textContent="تعذر التحميل: "+((e&&e.message)||e);m.className="msg err"}}
+var _dlx=0,_dlxi=setInterval(function(){var p=document.getElementById("panel");if(_dlx++>200){clearInterval(_dlxi);return}if(p&&p.offsetParent!==null){clearInterval(_dlxi);dlxLoad()}},3000);
+var __pt=null;function payTog(){clearTimeout(__pt);__pt=setTimeout(async function(){var paid=[].slice.call(document.querySelectorAll('.psec:checked')).map(function(x){return x.value});try{await pFetch('cfg',{paid:paid});pMsg('اتحفظ فورًا. المدفوع: '+(paid.length||'لا شيء (كله مجاني)'));payLoad()}catch(e){pMsg('خطأ: '+errAr(e),1);payLoad()}},350)}
+async function paySave(){var paid=[].slice.call(document.querySelectorAll('.psec:checked')).map(function(x){return x.value});var plans={};['month','term','year'].forEach(function(k){plans[k]={price:+document.getElementById('pp_'+k).value,days:+document.getElementById('pd_'+k).value}});try{await pFetch('cfg',{plans:plans,wallet:document.getElementById('pwallet').value,instapay:document.getElementById('pinsta').value,note:document.getElementById('pnote').value,paid:paid});pMsg('تم الحفظ. الأقسام المدفوعة: '+(paid.length||'لا شيء (كل الأقسام مفتوحة)'));payLoad()}catch(e){pMsg('خطأ: '+errAr(e),1)}}
+async function payGen(){try{var j=await pFetch('gen',{plan:document.getElementById('gplan').value,count:+document.getElementById('gcnt').value,redeemDays:+document.getElementById('grd').value});document.getElementById('gout').innerHTML='<div class="msg" style="direction:ltr;user-select:all">'+j.codes.map(function(c){return escH(c.code)}).join('<br>')+'</div><small>انسخها دلوقتي، مش هتظهر تاني.</small>';payLoad()}catch(e){pMsg('خطأ: '+errAr(e),1)}}
+async function payRev(id){if(!confirm('إلغاء الكود ده؟ (لو اتفعّل قبل كده الاشتراك الشغال مش هيتلغي، استخدم إلغاء الاشتراك)'))return;try{await pFetch('revoke',{id:id});payLoad()}catch(e){pMsg('خطأ: '+errAr(e),1)}}
+async function payDelImg(id){if(!confirm('حذف صورة الإيصال نهائيًا؟ الخطوة دي مش بترجع.'))return;try{await pFetch('req-del',{id:id});pMsg('اتحذفت صورة الإيصال من التخزين.');payLoad()}catch(e){pMsg('خطأ: '+errAr(e),1)}}
+async function payReq(id,st){try{await pFetch('req-done',{id:id,status:st});payLoad()}catch(e){pMsg('خطأ: '+errAr(e),1)}}
 async function payApprove(id){var r=((PAYST||{}).reqs||[]).filter(function(x){return x.id===id})[0];if(!r){pMsg('الطلب مش موجود، اعمل تحديث',1);return}if(!confirm('موافقة على دفع '+r.email+'؟\nالكود هيتولّد ويتسلّم لوحده: إيميل + بيتفعّل في حسابه أول ما يفتح التطبيق.'))return;
 pMsg('بيعتمد الطلب ويولّد الكود...');
 try{var g=await pFetch('approve',{id:id});var code=g.code||'';if(!code)throw new Error('مفيش كود');
@@ -852,12 +1153,12 @@ pMsg('الكود اتحفظ على حساب العميل. بيبعت الإيم�
 var er=await fetch('api/paymail',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:g.email||r.email,code:code,plan:g.plan||r.plan,days:g.days||90})});var ej={};try{ej=await er.json()}catch(e){}
 var sent=er.ok&&ej.sent;
 document.getElementById('gout').innerHTML='<small>'+(sent?'الكود اتبعت على إيميل '+escH(r.email)+' وهيتفعّل تلقائي في التطبيق.':'الإيميل ما اتبعتش ('+escH(ej.error||er.status)+'). الكود هيتفعّل تلقائي في التطبيق أول ما العميل يفتحه، ومحدش محتاج يبعت حاجة.')+'</small>';
-pMsg('تم: الكود اتسلّم لـ '+r.email+(sent?' (إيميل + التطبيق)':' (التطبيق فقط)'),!sent);payLoad()}catch(e){pMsg('خطأ: '+e.message,1)}}
-async function payGrant(){try{var j=await pFetch('grant',{email:document.getElementById('pem').value,plan:document.getElementById('pmp').value});document.getElementById('plook').textContent='اشتراكه شغال لحد '+fmtD(j.until)}catch(e){document.getElementById('plook').textContent='خطأ: '+e.message}}
-async function payDevices(){try{var j=await pFetch('devices');var box=document.getElementById('pdevs');if(!j.subs||!j.subs.length){box.innerHTML='<div class="msg">مفيش اشتراكات مفعّلة.</div>';return}var h='<table style="width:100%;font-size:13px;border-collapse:collapse"><tr><th style="text-align:right">الإيميل</th><th>مفعّل لحد</th><th>الأجهزة</th><th></th></tr>';j.subs.forEach(function(s){h+='<tr><td style="direction:ltr;text-align:left">'+escH(s.email)+'</td><td>'+fmtD(s.until)+'</td><td>'+(s.devices?s.devices.length:0)+'/'+(j.max||2)+'</td><td><button type="button" data-em="'+escH(s.email)+'" onclick="payDevReset(this.getAttribute(\'data-em\'))">تصفير الأجهزة</button></td></tr>'});box.innerHTML=h+'</table>'}catch(e){document.getElementById('pdevs').textContent='خطأ: '+e.message}}
-async function payDevReset(em){if(!em)return;if(!confirm('تصفير أجهزة '+em+'؟ هيبقى يقدر يدخل من جهازين جداد.'))return;try{await pFetch('devices/reset',{email:em});pMsg('تم تصفير أجهزة '+em);payDevices()}catch(e){pMsg('خطأ: '+e.message,1)}}
-async function payLook(){try{var j=await pFetch('lookup?email='+encodeURIComponent(document.getElementById('pem').value));document.getElementById('plook').textContent=j.active?('شغال لحد '+fmtD(j.until)+' ('+j.plan+')'):(j.until?('منتهي في '+fmtD(j.until)):'مفيش اشتراك')}catch(e){document.getElementById('plook').textContent='خطأ: '+e.message}}
-async function payCancel(){var em=document.getElementById('pem').value;if(!em||!confirm('إلغاء اشتراك '+em+'؟'))return;try{await pFetch('cancel-sub',{email:em});document.getElementById('plook').textContent='تم إلغاء الاشتراك'}catch(e){document.getElementById('plook').textContent='خطأ: '+e.message}}
+pMsg('تم: الكود اتسلّم لـ '+r.email+(sent?' (إيميل + التطبيق)':' (التطبيق فقط)'),!sent);payLoad()}catch(e){pMsg('خطأ: '+errAr(e),1)}}
+async function payGrant(){try{var j=await pFetch('grant',{email:document.getElementById('pem').value,plan:document.getElementById('pmp').value});document.getElementById('plook').textContent='اشتراكه شغال لحد '+fmtD(j.until)}catch(e){document.getElementById('plook').textContent='خطأ: '+errAr(e)}}
+async function payDevices(){try{var j=await pFetch('devices');var box=document.getElementById('pdevs');if(!j.subs||!j.subs.length){box.innerHTML='<div class="msg">مفيش اشتراكات مفعّلة.</div>';return}var h='<table style="width:100%;font-size:13px;border-collapse:collapse"><tr><th style="text-align:right">الإيميل</th><th>مفعّل لحد</th><th>الأجهزة</th><th></th></tr>';j.subs.forEach(function(s){h+='<tr><td style="direction:ltr;text-align:left">'+escH(s.email)+'</td><td>'+fmtD(s.until)+'</td><td>'+(s.devices?s.devices.length:0)+'/'+(j.max||2)+'</td><td><button type="button" data-em="'+escH(s.email)+'" onclick="payDevReset(this.getAttribute(\'data-em\'))">تصفير الأجهزة</button></td></tr>'});box.innerHTML=h+'</table>'}catch(e){document.getElementById('pdevs').textContent='خطأ: '+errAr(e)}}
+async function payDevReset(em){if(!em)return;if(!confirm('تصفير أجهزة '+em+'؟ هيبقى يقدر يدخل من جهازين جداد.'))return;try{await pFetch('devices/reset',{email:em});pMsg('تم تصفير أجهزة '+em);payDevices()}catch(e){pMsg('خطأ: '+errAr(e),1)}}
+async function payLook(){try{var j=await pFetch('lookup?email='+encodeURIComponent(document.getElementById('pem').value));document.getElementById('plook').textContent=j.active?('شغال لحد '+fmtD(j.until)+' ('+j.plan+')'):(j.until?('منتهي في '+fmtD(j.until)):'مفيش اشتراك')}catch(e){document.getElementById('plook').textContent='خطأ: '+errAr(e)}}
+async function payCancel(){var em=document.getElementById('pem').value;if(!em||!confirm('إلغاء اشتراك '+em+'؟'))return;try{await pFetch('cancel-sub',{email:em});document.getElementById('plook').textContent='تم إلغاء الاشتراك'}catch(e){document.getElementById('plook').textContent='خطأ: '+errAr(e)}}
 var _pt=0,_piv=setInterval(function(){var p=document.getElementById('panel');if(PAYST||++_pt>200){clearInterval(_piv);return}if(p&&p.offsetParent!==null&&!(document.getElementById('paym').dataset.t)){document.getElementById('paym').dataset.t=1;payLoad().then(function(){if(!PAYST)document.getElementById('paym').dataset.t=''})}},3000);
 
 function opsMsg(t,e){var m=document.getElementById('opsm');m.textContent=t;m.className='msg '+(e?'err':'ok')}
@@ -912,6 +1213,73 @@ async function errMark(btn,key,status){
 }
 </script>
 
+<script>
+var RTS={new:'جديد',fixing:'بيتصلح',fixed:'اتصلح',ignored:'متجاهل'};
+var RTSURF={web:'الموقع',win:'ويندوز',android:'أندرويد',bot:'البوت'};
+var RTC={};
+function rtAgo(t){if(!t)return '';var s=Math.round((Date.now()-t)/1000);if(s<60)return 'دلوقتي';if(s<3600)return Math.round(s/60)+' د';if(s<86400)return Math.round(s/3600)+' س';return Math.round(s/86400)+' ي'}
+function rtDate(t){try{return new Date(t).toLocaleString('ar-EG')}catch(e){return ''}}
+async function rtLoad(){
+  var m=document.getElementById('rtm'),l=document.getElementById('rtl');
+  if(!l)return;
+  l.innerHTML='<small>...</small>';m.className='msg';m.textContent='';
+  try{
+    var r=await fetch('/api/rterrs',{cache:'no-store'});
+    var j=await r.json();
+    if(!r.ok||!j.ok){l.innerHTML='<small>'+escH(j.error||'سجّل دخول الأول')+'</small>';return}
+    RTC={};
+    var items=(j.items||[]).filter(function(x){RTC[x.fp]=x;return true});
+    var f=document.getElementById('rtF').value,sf=document.getElementById('rtS').value;
+    if(f)items=items.filter(function(x){return (x.status||'new')===f});
+    if(sf)items=items.filter(function(x){return x.surf===sf});
+    var nw=items.filter(function(x){return (x.status||'new')==='new'}).length;
+    m.textContent='الكل: '+(j.count||0)+' · معروض: '+items.length+' · جديد: '+nw;
+    if(!items.length){l.innerHTML='<small>مفيش أخطاء مسجّلة.</small>';return}
+    var h='';
+    items.forEach(function(x){
+      var st=x.status||'new';
+      var col=st==='new'?'#ff8a80':st==='fixing'?'#ffb454':st==='fixed'?'#7ee2a0':'#9aa';
+      h+='<div style="border-top:1px solid var(--line);padding:9px 0">';
+      h+='<div><b style="color:'+col+'">'+escH(x.msg||'(بدون رسالة)')+'</b></div>';
+      h+='<div style="font-size:12px;opacity:.85;margin-top:3px">'+escH(x.path||'')+' · '+escH(RTSURF[x.surf]||x.surf||'')+(x.ver?' · نسخة '+escH(x.ver):'')+' · <b>'+escH(String(x.count||0))+'×</b> · آخر مرة '+escH(rtAgo(x.last))+' ('+escH(rtDate(x.last))+')</div>';
+      h+='<details style="margin-top:5px" ontoggle="rtDetail(this,\''+x.fp+'\')"><summary style="cursor:pointer"><small>التفاصيل والستاك</small></summary><div id="rtd_'+x.fp+'" style="font-size:12px;margin-top:5px"></div></details>';
+      h+='<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px;align-items:center"><span style="font-size:12px;color:'+col+'">'+escH(RTS[st]||st)+'</span>';
+      if(st!=='fixing')h+='<button type="button" onclick="rtMark(this,\''+x.fp+'\',\'fixing\')">\🔧 بيتصلح</button>';
+      if(st!=='fixed')h+='<button type="button" onclick="rtMark(this,\''+x.fp+'\',\'fixed\')">\u2713 اتصلح</button>';
+      if(st!=='ignored')h+='<button type="button" onclick="rtMark(this,\''+x.fp+'\',\'ignored\')">تجاهل</button>';
+      h+='</div></div>';
+    });
+    l.innerHTML=h;
+  }catch(e){l.innerHTML='<small>خطأ: '+escH(e&&e.message||String(e))+'</small>'}
+}
+async function rtDetail(el,fp){
+  if(!el||!el.open)return;
+  var d=document.getElementById('rtd_'+fp);
+  if(!d||d.dataset.t)return;
+  d.dataset.t='1';d.innerHTML='<small>...</small>';
+  try{
+    var r=await fetch('/api/rterr?fp='+encodeURIComponent(fp),{cache:'no-store'});
+    var j=await r.json();
+    if(!r.ok||!j.ok){d.innerHTML='<small>'+escH(j.error||'تعذّر')+'</small>';return}
+    var x=j.item||{};
+    var vs=Object.keys(x.versions||{}).map(function(k){return escH(k)+': '+escH(String(x.versions[k]))}).join(' · ');
+    var sf=Object.keys(x.surfaces||{}).map(function(k){return escH(RTSURF[k]||k)+': '+escH(String(x.surfaces[k]))}).join(' · ');
+    var h='<div>أول مرة: '+escH(rtDate(x.first))+'</div>';
+    if(sf)h+='<div>الأسطح: '+sf+'</div>';
+    if(vs)h+='<div>النسخ: '+vs+'</div>';
+    h+='<div dir="ltr" style="font-family:monospace;font-size:11px;white-space:pre-wrap;margin-top:5px;opacity:.9">'+escH((x.file||'')+(x.line?':'+x.line:'')+(x.col?':'+x.col:''))+'\n'+escH(x.stack||'(مفيش ستاك)')+'</div>';
+    d.innerHTML=h;
+  }catch(e){d.innerHTML='<small>خطأ: '+escH(e&&e.message||String(e))+'</small>'}
+}
+async function rtMark(btn,fp,status){
+  btn.disabled=true;
+  try{
+    var r=await fetch('/api/rterr-status',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({fp:fp,status:status})});
+    var j=await r.json();
+    if(r.ok&&j.ok){rtLoad()}else{btn.disabled=false;document.getElementById('rtm').textContent='فشل: '+(j.error||r.status)}
+  }catch(e){btn.disabled=false}
+}
+</script>
 <script>
 var QRL={wrong_answer:'الإجابة الصح غلط',wrong_option:'اختيار غلط أو مكرر',typo:'غلطة كتابة',unclear:'السؤال مش واضح',missing_image:'الصورة ناقصة',duplicate:'السؤال مكرر',other:'حاجة تانية'};
 var QRS={new:'جديد',done:'تم',ignored:'متجاهل'};

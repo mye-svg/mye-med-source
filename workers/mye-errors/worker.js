@@ -1,0 +1,213 @@
+// mye-errors — runtime error store for MYE_N (site, Windows, Android, bot).
+// Free tier: D1 only. No KV writes (the account's daily KV write budget is
+// shared with the user's own reports and is not a safe place for error volume).
+// The panel owns admin auth. Its own admin endpoint answers 200 only for a live
+// panel session, so it is the oracle here instead of a second copy of the secret.
+const PANEL_ADMIN = 'https://mye-ctl-02372ecdc6cf.pages.dev/api/errreps';
+const STATUSES = { new: 1, fixing: 1, fixed: 1, ignored: 1 };
+const SURFS = { web: 1, win: 1, android: 1, bot: 1 };
+
+const OK_ORIGIN = /^https:\/\/([a-z0-9-]+\.)?mye-med\.pages\.dev$|^https?:\/\/localhost(:\d+)?$|^https?:\/\/127\.0\.0\.1(:\d+)?$/;
+
+function cors(origin) {
+  const h = {};
+  if (origin && OK_ORIGIN.test(origin)) {
+    h['access-control-allow-origin'] = origin;
+    h['access-control-allow-methods'] = 'POST, OPTIONS';
+    h['access-control-allow-headers'] = 'content-type';
+    h['access-control-max-age'] = '86400';
+    h['vary'] = 'origin';
+  }
+  return h;
+}
+
+function json(o, s, origin) {
+  return new Response(JSON.stringify(o), {
+    status: s || 200,
+    headers: Object.assign({ 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' }, cors(origin))
+  });
+}
+
+function scrub(v, len) {
+  let s = String(v == null ? '' : v);
+  s = s.replace(/[?#][^\s"'<>)\]]*/g, '');
+  s = s.replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g, '[email]');
+  s = s.replace(/\+?\d[\d\s().-]{6,}\d/g, '[number]');
+  s = s.replace(/\b[a-f0-9]{20,}\b/gi, '[hash]');
+  s = s.replace(/\b[A-Za-z0-9_\-]{28,}\b/g, '[token]');
+  s = s.replace(/\s+/g, ' ').trim();
+  return s.slice(0, len || 200);
+}
+
+const DDL = [
+  `CREATE TABLE IF NOT EXISTS rt_errors (fp TEXT PRIMARY KEY, kind TEXT, msg TEXT, stack TEXT, file TEXT, line INTEGER, col INTEGER, path TEXT, ver TEXT, surf TEXT, lang TEXT, count INTEGER NOT NULL DEFAULT 0, first INTEGER, last INTEGER, status TEXT NOT NULL DEFAULT 'new', status_at INTEGER, versions TEXT DEFAULT '{}', surfaces TEXT DEFAULT '{}')`,
+  `CREATE INDEX IF NOT EXISTS rt_errors_last ON rt_errors(last DESC)`
+];
+
+async function ensure(env) {
+  for (const q of DDL) await env.DB.prepare(q).run();
+}
+
+async function withTable(env, fn) {
+  try {
+    return await fn();
+  } catch (e) {
+    const m = String(e && e.message || e);
+    if (!/no such table/i.test(m)) throw e;
+    await ensure(env);
+    return await fn();
+  }
+}
+
+function bump(mapJson, key) {
+  let m = {};
+  try { m = JSON.parse(mapJson || '{}') || {}; } catch (e) { m = {}; }
+  if (!m || typeof m !== 'object') m = {};
+  const keys = Object.keys(m);
+  if (keys.length > 12 && !m[key]) return JSON.stringify(m);
+  m[key] = (parseInt(m[key], 10) || 0) + 1;
+  return JSON.stringify(m);
+}
+
+// best-effort, per-isolate: the real cap is the client's own budget
+const hits = new Map();
+function limited(ip) {
+  const now = Date.now();
+  const k = ip + ':' + Math.floor(now / 3600000);
+  if (hits.size > 500) hits.clear();
+  const n = (hits.get(k) || 0) + 1;
+  hits.set(k, n);
+  return n > 30;
+}
+
+async function isAdmin(request) {
+  try {
+    const r = await fetch(PANEL_ADMIN, { headers: { cookie: request.headers.get('cookie') || '' } });
+    return r.ok;
+  } catch (e) { return false; }
+}
+
+async function report(env, request, origin) {
+  let raw = '';
+  try { raw = await request.text(); } catch (e) { raw = ''; }
+  if (!raw) return json({ ok: false, error: 'empty' }, 400);
+  if (raw.length > 6000) return json({ ok: false, error: 'too_large' }, 413);
+  let d;
+  try { d = JSON.parse(raw); } catch (e) { return json({ ok: false, error: 'json' }, 400); }
+  if (!d || typeof d !== 'object') return json({ ok: false, error: 'json' }, 400);
+  const fp = String(d.fp || '').toLowerCase();
+  if (!/^[a-f0-9]{4,16}$/.test(fp)) return json({ ok: false, error: 'fp' }, 400);
+  const ip = request.headers.get('cf-connecting-ip') || 'x';
+  if (limited(ip)) return json({ ok: false, error: 'rate' }, 429);
+
+  const now = Date.now();
+  const ver = scrub(d.ver, 20);
+  const surf = SURFS[String(d.surf)] ? String(d.surf) : 'web';
+  const rec = {
+    kind: scrub(d.k, 12) || 'js',
+    msg: scrub(d.msg, 200),
+    stack: scrub(d.stack, 900),
+    file: scrub(d.file, 160),
+    line: parseInt(d.line, 10) || 0,
+    col: parseInt(d.col, 10) || 0,
+    path: scrub(d.path, 120),
+    ver,
+    surf,
+    lang: scrub(d.lang, 8)
+  };
+  if (!rec.msg) return json({ ok: false, error: 'msg' }, 400);
+
+  const out = await withTable(env, async () => {
+    const prev = await env.DB.prepare('SELECT count, first, versions, surfaces FROM rt_errors WHERE fp = ?').bind(fp).first();
+    if (prev) {
+      const versions = bump(prev.versions, ver || 'unknown');
+      const surfaces = bump(prev.surfaces, surf);
+      await env.DB.prepare(
+        'UPDATE rt_errors SET count = count + 1, last = ?, ver = ?, surf = ?, path = ?, kind = ?, ' +
+        'msg = CASE WHEN ? <> \'\' THEN ? ELSE msg END, stack = CASE WHEN ? <> \'\' THEN ? ELSE stack END, ' +
+        'file = CASE WHEN ? <> \'\' THEN ? ELSE file END, line = CASE WHEN ? > 0 THEN ? ELSE line END, ' +
+        'versions = ?, surfaces = ? WHERE fp = ?'
+      ).bind(now, rec.ver, rec.surf, rec.path, rec.kind,
+        rec.msg, rec.msg, rec.stack, rec.stack,
+        rec.file, rec.file, rec.line, rec.line,
+        versions, surfaces, fp).run();
+      return { count: (prev.count || 0) + 1 };
+    }
+    await env.DB.prepare(
+      'INSERT INTO rt_errors (fp, kind, msg, stack, file, line, col, path, ver, surf, lang, count, first, last, status, versions, surfaces) ' +
+      'VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1, ?, ?, \'new\', ?, ?)'
+    ).bind(fp, rec.kind, rec.msg, rec.stack, rec.file, rec.line, rec.col, rec.path, rec.ver, rec.surf, rec.lang, now, now,
+      bump('{}', ver || 'unknown'), bump('{}', surf)).run();
+    return { count: 1 };
+  });
+  return json({ ok: true, fp, count: out.count }, 200, origin);
+}
+
+async function list(env, url) {
+  const rows = await withTable(env, async () => {
+    const r = await env.DB.prepare(
+      'SELECT fp, msg, count, last, first, status, surf, path, ver, kind FROM rt_errors ORDER BY last DESC LIMIT 300'
+    ).all();
+    return (r && r.results) || [];
+  });
+  const status = url.searchParams.get('status') || '';
+  const surf = url.searchParams.get('surf') || '';
+  const items = rows.filter((x) => (!status || x.status === status) && (!surf || x.surf === surf));
+  return json({ ok: true, count: items.length, items });
+}
+
+async function item(env, url) {
+  const fp = String(url.searchParams.get('fp') || '').toLowerCase();
+  if (!/^[a-f0-9]{4,16}$/.test(fp)) return json({ ok: false, error: 'fp' }, 400);
+  const row = await withTable(env, async () => env.DB.prepare('SELECT * FROM rt_errors WHERE fp = ?').bind(fp).first());
+  if (!row) return json({ ok: false, error: 'notfound' }, 404);
+  return json({ ok: true, item: row });
+}
+
+async function setStatus(env, request) {
+  let d;
+  try { d = await request.json(); } catch (e) { return json({ ok: false, error: 'json' }, 400); }
+  const fp = String(d && d.fp || '').toLowerCase();
+  const status = String(d && d.status || '');
+  if (!/^[a-f0-9]{4,16}$/.test(fp)) return json({ ok: false, error: 'fp' }, 400);
+  if (!STATUSES[status]) return json({ ok: false, error: 'status' }, 400);
+  const res = await withTable(env, async () => env.DB.prepare('UPDATE rt_errors SET status = ?, status_at = ? WHERE fp = ?')
+    .bind(status, Date.now(), fp).run());
+  const changed = (res && (res.meta && res.meta.changes)) || 0;
+  if (!changed) return json({ ok: false, error: 'notfound' }, 404);
+  return json({ ok: true, fp, status });
+}
+
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    const p = url.pathname.replace(/\/+$/, '') || '/';
+    const origin = request.headers.get('origin') || '';
+    try {
+      if (request.method === 'OPTIONS') {
+        if (origin && !OK_ORIGIN.test(origin)) return new Response(null, { status: 403 });
+        return new Response(null, { status: 204, headers: cors(origin) });
+      }
+      if (p === '/report' && request.method === 'POST') {
+        if (origin && !OK_ORIGIN.test(origin)) return json({ ok: false, error: 'origin' }, 403, origin);
+        return await report(env, request, origin);
+      }
+      if (p === '/health') return json({ ok: true, store: env.DB ? 'd1' : 'none' });
+      if (p === '/list' && request.method === 'GET') {
+        if (!(await isAdmin(request))) return json({ ok: false, error: 'auth' }, 401);
+        return await list(env, url);
+      }
+      if (p === '/item' && request.method === 'GET') {
+        if (!(await isAdmin(request))) return json({ ok: false, error: 'auth' }, 401);
+        return await item(env, url);
+      }
+      if (p === '/status' && request.method === 'POST') {
+        if (!(await isAdmin(request))) return json({ ok: false, error: 'auth' }, 401);
+        return await setStatus(env, request);
+      }
+      return json({ ok: false, error: 'notfound' }, 404);
+    } catch (e) {
+      return json({ ok: false, error: String(e && e.message || e).slice(0, 300) }, 500);
+    }
+  }
+};

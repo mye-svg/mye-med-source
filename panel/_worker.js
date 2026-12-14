@@ -1709,6 +1709,47 @@ async function onRequest3(c) {
 __name(onRequest3, "onRequest");
 
 
+// api/rterrs.js  (runtime errors: admin listing, proxied to the mye-errors worker)
+var ERRW = "https://mye-errors.mye-med.workers.dev";
+function rtOut(body, status) {
+  return new Response(JSON.stringify(body), { status: status || 200, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
+}
+__name(rtOut, "rtOut");
+async function rtProxy(c, path, opts) {
+  const u = new URL(c.request.url);
+  const qs = u.searchParams.toString();
+  const init = Object.assign({ method: "GET" }, opts || {});
+  init.headers = { cookie: c.request.headers.get("cookie") || "", "content-type": "application/json" };
+  let r, j;
+  try {
+    r = await fetch(ERRW + path + (qs ? "?" + qs : ""), init);
+    j = await r.json();
+  } catch (e) {
+    return rtOut({ ok: false, error: "unreachable" }, 502);
+  }
+  return rtOut(j, r.status);
+}
+__name(rtProxy, "rtProxy");
+async function rterrsGet(c) {
+  if (!await authed(c))
+    return rtOut({ ok: false, error: "auth" }, 401);
+  return rtProxy(c, "/list");
+}
+__name(rterrsGet, "rterrsGet");
+async function rterrDetail(c) {
+  if (!await authed(c))
+    return rtOut({ ok: false, error: "auth" }, 401);
+  return rtProxy(c, "/item");
+}
+__name(rterrDetail, "rterrDetail");
+async function rterrStatus(c) {
+  if (!await authed(c))
+    return rtOut({ ok: false, error: "auth" }, 401);
+  const body = await c.request.text();
+  return rtProxy(c, "/status", { method: "POST", body });
+}
+__name(rterrStatus, "rterrStatus");
+
 // api/qreps.js
 var QSTATUSES = { new: 1, done: 1, ignored: 1 };
 function qout(body, status) {
@@ -1900,6 +1941,27 @@ var routes = [
     method: "POST",
     middlewares: [],
     modules: [partpaidPost]
+  },
+  {
+    routePath: "/api/rterr",
+    mountPath: "/api",
+    method: "GET",
+    middlewares: [],
+    modules: [rterrDetail]
+  },
+  {
+    routePath: "/api/rterrs",
+    mountPath: "/api",
+    method: "GET",
+    middlewares: [],
+    modules: [rterrsGet]
+  },
+  {
+    routePath: "/api/rterr-status",
+    mountPath: "/api",
+    method: "POST",
+    middlewares: [],
+    modules: [rterrStatus]
   },
   {
     routePath: "/api/:path*",
