@@ -26,10 +26,10 @@ def stats(text):
     return {'rows': len(rows), 'data': len(data), 'no_hash': no_hash, 'bytes': len(text)}
 
 
-def validate(old, new):
+def validate(old, new, allow_drop=False):
     a, b = stats(old), stats(new)
     problems = []
-    if b['rows'] < a['rows']:
+    if b['rows'] < a['rows'] and not allow_drop:
         problems.append('rows dropped from %d to %d' % (a['rows'], b['rows']))
     if b['no_hash'] and len(b['no_hash']) > len(a['no_hash']):
         problems.append('%d row(s) name a file with no hash' % (len(b['no_hash']) - len(a['no_hash'])))
@@ -61,7 +61,7 @@ def main():
             print('REFUSING: no row names %s. Nothing written.' % a.file)
             return 2
         new = '\n'.join(kept)
-    problems = validate(old, new)
+    problems = validate(old, new, allow_drop=(a.cmd == 'delete-row'))
     if problems:
         print('REFUSING:')
         for p in problems:
