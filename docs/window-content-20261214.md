@@ -57,7 +57,7 @@ The earlier msk L13 built on 6.104 (65cd2a5a) and the Wikipedia-sourced version 
 
 | file | pages | sha256 |
 | --- | --- | --- |
-| pguro-ch1-p11-L1-64bfe78c.pdf | 37 | 35f86440...4326 | 6.115 rebuild, supersedes the ec876b2f build: page 18 had about 68 mm of white above the plate and the plate now starts at the top margin with the text under it. The lane checked the rendered page, not just the gate | WITHDRAWN - built on EAU chapters, and EAU terms forbid commercial and AI use. Lane re-sourcing on NCI PDQ; must not deploy |
+| pguro-ch1-p11-L1-resourced-6aa2abab.pdf | 33 | 12e93a09...29f2 | 6.123 re-sourced, 27 pass / 1 expected skip. Replaces the withdrawn EAU build: no EAU, no USPSTF, no uroweb in the text (scan confirms), two NCI PDQ summaries plus one CC BY-NC-ND review cited for facts. Screening effect corrected on the evidence to 13% with 456 invited per death prevented |
 | pguro-ch1-p11-L2-70c64bb6.pdf | 31 | db84a6aa...a6ee | WITHDRAWN - same EAU basis; must not deploy |
 
 ## pgsurg ch1
