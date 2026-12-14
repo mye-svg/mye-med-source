@@ -74,6 +74,8 @@ share-alike images remain.
 | MYE-pat-ch9-Renal-and-Genitourinary-Pathology-5a762e1a.pdf | 101 | 102 | f2a9eabd1dd6fbd2 |
 | MYE-pat-ch11-Breast-Pathology-a0d844f5.pdf | 100 | 100 | 5ed37f715c135cc8 |
 | MYE-pat-ch12-Endocrine-Pathology-bd54479a.pdf | 100 | 102 | 543d22825f42a7cb |
+| MYE-pat-ch7-Pulmonary-Pathology-43ee4c07.pdf | 114 | 114 | db9c3f121be4423a |
+| MYE-pat-ch6-Medical-Genetics-61316e4c.pdf | 118 | 118 | 5637b6624bbef98f |
 
 Every page move is declared with its reason: a share-alike photograph was removed or replaced and the
-prose that pointed at it rewritten. ch6 and ch7 follow in a second hand-over.
+prose that pointed at it rewritten. All eight chapters are now in: ch6 and ch7 came in a second hand-over and were scanned the same way - no BY-SA and no ShareAlike in either.
