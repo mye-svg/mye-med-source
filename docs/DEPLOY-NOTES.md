@@ -515,3 +515,25 @@ pages: 0 under 6, 21 at 6 to 19, 159 at 20 or more. The packs behind the part vi
 So the stub problem is not in the catalogue; it is in what a part page shows. A student
 cannot tell a 36-page lesson from a two-page stub on that page, and nothing in the data
 or the UI marks the difference.
+
+## The panel's Windows build button (recorded 14 Dec 2026, not changed yet)
+
+The button should go, but not for the reason first given, and the next person should have the accurate
+version before touching it.
+
+- **The build button's own write path is sound.** `panel/_worker.js`, the `build/run` endpoint, writes
+  `desktop/ci/build-request.json` to `BUILD_REPO = "mye-svg/mye-med-source"` on `BUILD_BRANCH = "build"`
+  (lines 596-597, write at 627). That repository exists, and a push to `build` is exactly what
+  `.github/workflows/win-build.yml` triggers on. So the button is not pointed at a missing repository.
+- **`mye-svg/mye-med-media` does not exist, and six places in the panel name it:** `_worker.js` lines
+  229, 414 and 822, and `panel/lib/ghadmin.js`, `panel/lib/media.js`, `panel/lib/ops.js`. Those are the
+  panel's media and ops surfaces, not the build button. They are the controls that cannot work.
+- **The button is still redundant.** The Windows build runs on push to `build`, and the owner said
+  "اعمل انت" - the agent runs it. A control that duplicates an automatic path and asks the owner to
+  press it is the thing to remove, not to re-point. If a trigger is wanted at all, a link to the
+  workflow's runs page is honest and cannot silently do nothing.
+- **The deployed panel may not be the panel in the repo.** The repo copy is on `main`; the live panel is
+  `mye-ctl-02372ecdc6cf.pages.dev`. Read the live copy before editing either.
+
+Do not go looking for `mye-svg/mye-med-media`: it is not a repository, it is a name the panel was
+written against.
