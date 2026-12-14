@@ -54,7 +54,8 @@ The earlier msk L13 built on 6.104 (65cd2a5a) and the Wikipedia-sourced version 
 
 | file | pages | sha256 | note |
 | --- | --- | --- | --- |
-| pgsurg-ch1-L3-preoperative-assessment-a2549956.pdf | 53 | f94c043d...4579 | 6.110, 28 gates pass / 0 skip / 0 fail. Re-sourced version: replaces any earlier L3 of this lesson. Three CC BY papers; two claims lost their support in the swap and were removed rather than softened |
+| pgsurg-ch1-L3-preoperative-assessment-a2549956.pdf | 53 | f94c043d...4579 |
+| pgsurg-ch1-L4-cardiac-pulmonary-risk-e088229f.pdf | 49 | b6d261c1...cb35 | 6.112, 28 gates all pass / 0 skip. Eight sources with licence sentences recorded; text scan finds no Wikipedia and no StatPearls | 6.110, 28 gates pass / 0 skip / 0 fail. Re-sourced version: replaces any earlier L3 of this lesson. Three CC BY papers; two claims lost their support in the swap and were removed rather than softened |
 
 ## anat ch5 p2
 
