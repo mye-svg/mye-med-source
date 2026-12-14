@@ -76,6 +76,7 @@ The earlier msk L13 built on 6.104 (65cd2a5a) and the Wikipedia-sourced version 
 | anat-ch5-p2-L14-5175f106.pdf | 22 | a044f7e4...26a0 | 6.110, 24 pass / 4 skip / 0 fail. The four skips are the network gates run offline after the live refs sweep timed out on five hosts, so the reference urls are UNCHECKED, not passed - declared in the lane's folder |
 | anat-ch5-p2-L13-94359b70.pdf | 24 | c0f2a348...3fe2 | 6.121, 26 pass / 2 declared skips. Supersedes the e20d8f93 build: all thirteen Wikipedia sources gone, and one prose line about riboflavin that was left behind when a table row came out is gone too |
 | anat-ch5-p2-L4-d9500af6.pdf | 34 | 3e1a363f...3452 | 6.121, 26 pass / 2 declared skips. 20 to 34 pages is not new content: the delivered L04 was set at 8.65 pt on the old dense layout, below the 10 pt floor, and the same words at the current size come to 34 |
+| anat-ch5-p2-L6-7597afa4.pdf | 28 | 6bf069f6...82a0 | 6.123, 26 pass / 2 declared skips. Seven sources, none ruled out; the gland dimensions and weight are corrected from a review rather than the old article |
 
 ## Pathology book - six chapters rebuilt with every CC BY-SA photograph removed
 
