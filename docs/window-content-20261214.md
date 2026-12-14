@@ -37,6 +37,7 @@ must never go out again.
 | pgclin-ch4-p1-L2-44d21afb.pdf | 24 | 470e59e6...b6c2 | 6.119, 27 pass / 1 expected skip. First build, no page move |
 | pgclin-ch4-p1-L3-f16a0909.pdf | 23 | c46464f0...2d22 | 6.119, 27 pass / 1 expected skip. Page move 22 to 23 declared: a new section 2.3 fills a half-blank plate page |
 | pgclin-ch4-p1-L4-105b2728.pdf | 24 | e489c466...f0e3 | 6.119, 27 pass / 1 expected skip. First build, no page move |
+| pgclin-ch4-p1-L5-dec535c7.pdf | 23 | 53102ec5...b848 | 6.121, 27 pass / 1 expected skip. Page move 21 to 23 declared with its reason |
 
 ## msk ch1 p3 - complete at eighteen lessons, no StatPearls and no Wikimedia page in it
 
