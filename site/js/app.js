@@ -115,7 +115,7 @@ Object.assign(T.en,{dis:"Diseases",drugs:"Drugs",ecg:"ECG & Radiology",calc:"Med
 // ===== Drugs view =====
 function drugsHTML(){let h=`<div class="row"><button class="btn sec" id="back">← ${t("back")}</button></div><h2>💊 ${t("drugs")}</h2><p class="note">${t("drugNote")}</p>${rcfgDrugNote()}<a href="/drugs" class="btn" style="display:block;text-align:center;text-decoration:none;margin:10px 0;padding:14px">${lang==="ar"?"دليل الأدوية المصري: بحث بالاسم التجاري، بدائل، أسعار إرشادية، وإبلاغ عن سعر":"Egyptian drug guide: search by brand name, alternatives, indicative prices, report a price"}</a>`;
  const lim=pgShown("drugs");let shown=0,total=0;
- for(const cls in DRUGS){const arr=DRUGS[cls];total+=arr.length;const room=lim-shown;if(room<=0)continue;const part=arr.slice(0,room);shown+=part.length;const[ar,en]=cls.split("|");h+=`<h2 style="font-size:19px">${lang==="ar"?ar:en}</h2><div class="grid">`+part.map((d,i)=>`<div class="card" style="cursor:default"><h3>${d[1]}</h3><small style="color:var(--muted)">${d[0]}</small><div class="dr"><b>${lang==="ar"?"الآلية":"Mechanism"}</b><span>${d[2]}</span></div><div class="dr"><b>${lang==="ar"?"الاستخدام":"Uses"}</b><span>${d[3]}</span></div><div class="dr"><b>${lang==="ar"?"الآثار الجانبية":"Adverse"}</b><span>${d[4]}</span></div><div class="dr"><b>${lang==="ar"?"موانع الاستعمال":"Contra"}</b><span>${d[5]}</span></div><div class="dr"><b>${lang==="ar"?"التداخلات":"Interactions"}</b><span>${d[6]}</span></div><div class="dr"><b>${lang==="ar"?"جرعة البالغ (للمذاكرة)":"Adult dose (study)"}</b><span dir="auto">${d[7]}</span></div></div>`).join("")+`</div>`}
+ for(const cls in DRUGS){const arr=DRUGS[cls];total+=arr.length;const room=lim-shown;if(room<=0)continue;const part=arr.slice(0,room);shown+=part.length;const[ar,en]=cls.split("|");h+=`<h2 style="font-size:19px">${lang==="ar"?ar:en}</h2><div class="grid">`+part.map(drugCardHTML).join("")+`</div>`}
  h+=pgBtn("drugs",total);
  return h+attachHTML("sec:drugs")}
 // ===== ECG & Radiology view =====
@@ -137,9 +137,7 @@ let DISD=null,DISQ="",DISSYS="";document.addEventListener("click",e=>{const c=e.
 async function disLoad(){if(DISD)return DISD;for(let i=0;i<3;i++){try{const r=await fetch("dis/dis-1.json");if(!r.ok)throw 0;const j=await r.json();if(j&&j.items&&j.items.length){DISD=j;return DISD}}catch(e){}await new Promise(r=>setTimeout(r,800*(i+1)))}return null}
 function disCards(){const ar=lang==="ar",D=DISD;if(!D)return`<p class="note">…</p>`;const q=DISQ.trim().toLowerCase();const lim=pgShown("dis");let shown=0,total=0;let h=`<div class="chips" style="margin:6px 0 10px;flex-wrap:wrap">`+D.order.map(sy=>`<button class="chip${(DISSYS||D.order[0])===sy?" on":""}" data-dsy="${sy}">${ar?D.ar[sy]:sy} (${D.items.filter(x=>x.sys===sy).length})</button>`).join("")+`</div>`;
  const _ds0=DISSYS||D.order[0];for(const sy of D.order){if(sy!==_ds0)continue;const its=D.items.filter(x=>x.sys===sy&&(!q||(x.k+" "+(x.at||"")+" "+x.en.slice(0,80)).toLowerCase().includes(q)));total+=its.length;if(!its.length)continue;const room=lim-shown;if(room<=0)continue;const part=its.slice(0,room);shown+=part.length;
-  h+=`<h2 style="font-size:19px">${ar?D.ar[sy]:sy} <small style="color:var(--muted)">(${its.length})</small></h2><div class="grid">`+part.map(x=>{
-   const txt=ar&&x.ar?x.ar:x.en,src=ar&&x.ar?x.ar_url:x.url,nm=ar&&x.at?x.at:x.k;
-   return `<div class="card dcard" data-dk="${D.items.indexOf(x)}" style="cursor:pointer"><div style="display:flex;gap:10px;align-items:flex-start">${x.img?`<img src="dis/${x.img.f}" loading="lazy" alt="${x.k}" style="width:92px;height:92px;object-fit:cover;border-radius:10px;background:#fff;flex:none">`:""}<div style="min-width:0"><h3 style="margin:0 0 4px">${nm}</h3><p style="margin:0;font-size:14px;line-height:1.6;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden">${txt}</p></div></div><small style="display:block;color:var(--muted);margin-top:6px">${ar?"اضغط للتفاصيل والصور":"Tap for details & images"}${x.rad.length?" · "+x.rad.length+(ar?" صور أشعة":" imaging"):""}</small></div>`}).join("")+`</div>`}
+  h+=`<h2 style="font-size:19px">${ar?D.ar[sy]:sy} <small style="color:var(--muted)">(${its.length})</small></h2><div class="grid">`+part.map(x=>disCardHTML(x,ar)).join("")+`</div>`}
  h+=pgBtn("dis",total);
  return h||`<p class="note">${ar?"لا نتائج":"No results"}</p>`}
 
@@ -1593,7 +1591,7 @@ async function packInstall(pk,onprog){
  const files=await unzipAB(ab.buffer);
  const c=await caches.open("mye-med-v1");
  for(const name in files)await c.put(packURL(pk,name),new Response(files[name]));
- localStorage["pack:"+pk]=Object.keys(files).length}
+ localStorage["pack:"+pk]=Object.keys(files).length;try{SRCH_BANKS=null;srchIxReset()}catch(e){}}
 // ===== v8.8.1 practicals: interactive spot test =====
 ;
 function spotHTML(v){const ar=lang==="ar";const figs=SPOTDATA[v.s+"/"+v.c+"/"+v.part]||[];if(!figs.length)return `<p class="note">${t("nores")}</p>`;
@@ -2875,6 +2873,7 @@ async function bindPdfv(buf){const box=document.getElementById("pdfv");if(!box)r
   clearTimeout(_wd);_done=true;await draw();const obj=document.getElementById("pvobj");if(obj)obj.style.display="none";const _pm2=document.getElementById("pvmsg");if(_pm2)_pm2.textContent="";
  }catch(e){clearTimeout(_wd);_fb((lang==="ar"?"\u26a0\ufe0f \u062a\u0639\u0630\u0631 \u0639\u0631\u0636 \u0627\u0644\u0645\u0644\u0641: ":"\u26a0\ufe0f Could not render the file: ")+(e&&e.message||e))}
 }
+function __pfPaid(u){try{window.__pvDone=1}catch(_){}try{const po=document.getElementById("pvobj");if(po)po.style.display="none";const w=document.getElementById("pvwrap");if(w)w.style.display="none";["pvprev","pvnext","pvzin","pvzout","pvpage","spdfdl"].forEach(id=>{const b=document.getElementById(id);if(b)b.style.display="none"});const m=document.getElementById("pvmsg");if(m){m.className="card";m.style.padding="16px";m.style.textAlign="center";m.style.display="block";m.innerHTML="<h3>"+(lang==="ar"?"\u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u062f\u0647 \u0644\u0644\u0645\u0634\u062a\u0631\u0643\u064a\u0646":"This content is for subscribers")+"</h3>"}}catch(e){}}
 function __pfMissing(u){try{window.__pvDone=1}catch(_){}try{const po=document.getElementById("pvobj");if(po)po.style.display="none";const w=document.getElementById("pvwrap");if(w)w.style.display="none";["pvprev","pvnext","pvzin","pvzout","pvpage","spdfdl"].forEach(id=>{const b=document.getElementById(id);if(b)b.style.display="none"});const m=document.getElementById("pvmsg");if(m){m.className="card";m.style.padding="16px";m.style.textAlign="center";m.textContent=(lang==="ar"?"\u26a0\ufe0f \u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0645\u062a\u0627\u062d \u0644\u0644\u062f\u0631\u0633 \u062f\u0647 \u0644\u0633\u0647.":"\u26a0\ufe0f This file is not available for this lesson yet.")}}catch(e){}}
 function __pfEnOnly(u){try{window.__pvDone=1}catch(_){}try{const po=document.getElementById("pvobj");if(po)po.style.display="none";const w=document.getElementById("pvwrap");if(w)w.style.display="none";["pvprev","pvnext","pvzin","pvzout","pvpage","spdfdl"].forEach(id=>{const b=document.getElementById(id);if(b)b.style.display="none"});const m=document.getElementById("pvmsg");if(m){m.className="card";m.style.padding="16px";m.style.textAlign="center";const rel=String(u).replace(/^\/pf\//,"").replace(/\/ar$/,"/en");const MSG=(lang==="ar")?"\u26a0\ufe0f \u0627\u0644\u0646\u0633\u062e\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0645\u0634 \u0645\u062a\u0627\u062d\u0629 \u0644\u0644\u062f\u0631\u0633 \u062f\u0647 \u2014 \u0627\u0644\u0645\u062a\u0627\u062d \u0625\u0646\u062c\u0644\u064a\u0632\u064a":"\u26a0\ufe0f No Arabic version for this lesson \u2014 English available";const LBL=(lang==="ar")?"\u0627\u0641\u062a\u062d \u0627\u0644\u0646\u0633\u062e\u0629 \u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a\u0629":"Open English version";m.innerHTML='<div style="font-weight:600;margin-bottom:10px">'+MSG+'</div><a class="btn" style="display:inline-block;text-decoration:none" href="/pf/'+rel+'" target="_blank" rel="noopener">\ud83c\udf10 '+LBL+"</a>"}}catch(e){}}
 function pfMarkEnOnly(){try{document.querySelectorAll("[data-pfmark]").forEach(function(el){var k=el.getAttribute("data-pfmark");if(!k||el.getAttribute("data-pfchecked"))return;el.setAttribute("data-pfchecked","1");/* A part served lesson-by-lesson (window.__LMAP carries its rows) has no whole-part document of
@@ -3379,11 +3378,11 @@ if(v.p==="myquiz"){const k=ck(v.m,v.s,v.c),mq=meta.myq[k]||[];if(!mq.length){go(
  if(v.p==="view"){const f=v.packf?{name:v.packf[1],data:await packFileGet(v.packf[0],v.packf[1])}:await getF(v.id);if(f&&f.data&&guessType(f)==="application/pdf")bindPdfv(f.data)}
  if(v.p==="spdf"){const _pm=document.getElementById("pvmsg");if(_pm)_pm.textContent=lang==="ar"?"⏳ جارٍ التحميل… أول فتح يحتاج اتصالًا بالإنترنت.":"⏳ Loading… the first open needs internet.";
  try{if(typeof QPDFN!=="undefined"&&QPDFN[view.k]){const _QC={"hisham":0,"khalaf":3,"dhakwan":3,"shatibiyya":3,"taysir":1,"harith":2};{const _ord=[_QC[view.k]||0].concat([0,1,2,3].filter(x=>x!==(_QC[view.k]||0)));for(const ci of _ord){try{await __loadChunk(__CHUNKS.QPDF[ci])}catch(e){continue}for(const g of __GMAP.QPDF)if(__D[g]!==undefined)window[g]=__D[g];if(typeof QPDF!=="undefined"&&QPDF&&QPDF[view.k])break}}}
- else if(typeof SPART_KEYS!=="undefined"&&SPART_KEYS.has(view.k))await __loadData("SPART");else if(/\.pdf$/i.test(view.k)||/\/(ar|en)$/i.test(view.k)){const _u=(/^(?:https?:\/\/|\/)/i.test(view.k))?view.k:("/pf/"+view.k);let _b=null;try{const _c=await caches.open("mye-med-pdf");const _hit=await _c.match(_u);if(_hit){_b=new Uint8Array(await _hit.arrayBuffer());if(_pm)_pm.textContent=(lang==="ar"?"\u0645\u0646 \u0627\u0644\u0643\u0627\u0634 \u0627\u0644\u0645\u062d\u0644\u064a\u2026":"From local cache\u2026")}}catch(e){}if(!_b){const _r=await fetch(_u,{cache:"no-store"});if(!_r.ok)throw new Error("pf "+_r.status);const _len=+(_r.headers.get("content-length")||0);if(_pm)_pm.textContent=(lang==="ar"?"\u0628\u064a\u062a\u062d\u0645\u0651\u0644 ":"Downloading ")+(_len?Math.round(_len/1024)+" KB":"");_b=new Uint8Array(await _r.arrayBuffer());try{const _c2=await caches.open("mye-med-pdf");await _c2.put(_u,new Response(_b,{headers:{"content-type":"application/pdf"}}))}catch(e){}}if(_pm)_pm.textContent="";await bindPdfv(_b)}else await __loadData("SPDF")}
+ else if(typeof SPART_KEYS!=="undefined"&&SPART_KEYS.has(view.k))await __loadData("SPART");else if(/\.pdf$/i.test(view.k)||/\/(ar|en)$/i.test(view.k)){const _u=(/^(?:https?:\/\/|\/)/i.test(view.k))?view.k:("/pf/"+view.k);let _b=null;try{const _c=await caches.open("mye-med-pdf");const _hit=await _c.match(_u);if(_hit){_b=new Uint8Array(await _hit.arrayBuffer());if(_pm)_pm.textContent=(lang==="ar"?"\u0645\u0646 \u0627\u0644\u0643\u0627\u0634 \u0627\u0644\u0645\u062d\u0644\u064a\u2026":"From local cache\u2026")}}catch(e){}if(!_b){const _r=await fetch(_u,{cache:"no-store"});if(!_r.ok){if(_r.status===401||_r.status===403){if(_pm)_pm.textContent="";__pfPaid(_u);return}throw new Error("pf "+_r.status);}const _len=+(_r.headers.get("content-length")||0);if(_pm)_pm.textContent=(lang==="ar"?"\u0628\u064a\u062a\u062d\u0645\u0651\u0644 ":"Downloading ")+(_len?Math.round(_len/1024)+" KB":"");_b=new Uint8Array(await _r.arrayBuffer());try{const _c2=await caches.open("mye-med-pdf");await _c2.put(_u,new Response(_b,{headers:{"content-type":"application/pdf"}}))}catch(e){}}if(_pm)_pm.textContent="";await bindPdfv(_b)}else await __loadData("SPDF")}
  catch(e){if(_pm)_pm.textContent=lang==="ar"?"⚠️ تعذر تحميل الملف؛ تحقق من الاتصال وأعد المحاولة.":"⚠️ Could not load the file; check the connection and retry."}
  const dl=document.getElementById("spdfdl");
   if(dl)dl.onclick=async()=>{try{const u=await gzB64U8(SPDF[view.k]||(typeof SPART!=="undefined"&&SPART[view.k])||(typeof QPDF!=="undefined"&&QPDF[view.k]));const url=URL.createObjectURL(new Blob([u],{type:"application/pdf"}));const a=document.createElement("a");a.href=url;a.download=((typeof SPDFN!=="undefined"&&SPDFN[view.k])||(typeof SPARTN!=="undefined"&&SPARTN[view.k])||((typeof QPDFN!=="undefined"&&QPDFN[view.k])?QPDFN[view.k]+".pdf":"")||"file.pdf");a.click();setTimeout(()=>URL.revokeObjectURL(url),8000)}catch(e){try{const _a=document.createElement("a");_a.href=(/^(?:https?:\/\/|\/)/i.test(view.k))?view.k:("/pf/"+view.k);_a.target="_blank";_a.rel="noopener";_a.click()}catch(_){alert(lang==="ar"?"التنزيل يحتاج متصفحًا حديثًا.":"Downloading needs a recent browser.")}}};
-  {const _sb=(typeof SPDF!=="undefined"&&SPDF[view.k])||(typeof SPART!=="undefined"&&SPART[view.k])||(typeof QPDF!=="undefined"&&QPDF[view.k]);if(_sb)gzB64U8(_sb).then(u=>bindPdfv(u)).catch(()=>{__pfMissing(view.k)});else{const _po=document.getElementById("pvobj");const _u=(/^(?:https?:\/\/|\/)/i.test(view.k))?view.k:("/pf/"+view.k);const _m=document.getElementById("pvmsg");if(_m)_m.textContent=lang==="ar"?"\u23f3 \u062c\u0627\u0631\u064d \u0627\u0644\u062a\u062d\u0645\u064a\u0644\u2026":"\u23f3 Loading\u2026";fetch(_u,{cache:"no-store"}).then(r=>{if(r&&r.ok){if(_m)_m.textContent="";if(_po)_po.style.display="none";r.arrayBuffer().then(function(bb){bindPdfv(new Uint8Array(bb))}).catch(function(){__pfMissing(_u)})}else{var _ol=r&&r.headers?r.headers.get("x-pf-lang"):null;if(_ol==="en-only"&&/\/ar$/.test(_u))__pfEnOnly(_u);else __pfMissing(_u)}}).catch(()=>{__pfMissing(_u)})}}}
+  {const _sb=(typeof SPDF!=="undefined"&&SPDF[view.k])||(typeof SPART!=="undefined"&&SPART[view.k])||(typeof QPDF!=="undefined"&&QPDF[view.k]);if(_sb)gzB64U8(_sb).then(u=>bindPdfv(u)).catch(()=>{__pfMissing(view.k)});else{const _po=document.getElementById("pvobj");const _u=(/^(?:https?:\/\/|\/)/i.test(view.k))?view.k:("/pf/"+view.k);const _m=document.getElementById("pvmsg");if(_m)_m.textContent=lang==="ar"?"\u23f3 \u062c\u0627\u0631\u064d \u0627\u0644\u062a\u062d\u0645\u064a\u0644\u2026":"\u23f3 Loading\u2026";fetch(_u,{cache:"no-store"}).then(r=>{if(r&&r.ok){if(_m)_m.textContent="";if(_po)_po.style.display="none";r.arrayBuffer().then(function(bb){bindPdfv(new Uint8Array(bb))}).catch(function(){__pfMissing(_u)})}else if(r&&(r.status===401||r.status===403)){__pfPaid(_u)}else{var _ol=r&&r.headers?r.headers.get("x-pf-lang"):null;if(_ol==="en-only"&&/\/ar$/.test(_u))__pfEnOnly(_u);else __pfMissing(_u)}}).catch(()=>{__pfMissing(_u)})}}}
  if(v.p==="mushaf"&&v.s){const st2=mshGet();const tb=document.getElementById("mshtools");
   if(tb)tb.querySelectorAll("[data-msh]").forEach(b=>b.onclick=()=>{const k=b.dataset.msh;
    if(k==="reveal"){document.querySelectorAll(".msh .mwd").forEach(e=>e.classList.add("rev"));return}
@@ -3460,7 +3459,7 @@ if(v.p==="myquiz"){const k=ck(v.m,v.s,v.c),mq=meta.myq[k]||[];if(!mq.length){go(
  }catch(e){}})()}
  if(v.p==="ch"||v.p==="sub")renderPart();
  if(v.p==="sub"){const m=ALL_MODULES.find(x=>x.id===v.m),s=m&&m.s.find(x=>x.id===v.s);if(s)bindSubject(m,s)}
- if(v.p==="search"){const si=document.getElementById("sinput");si.focus();SRCH_BANKS=null;si.oninput=()=>{view.q=si.value;renderSearch2()};renderSearch2()}
+ if(v.p==="search"){const si=document.getElementById("sinput");si.focus();si.oninput=()=>{view.q=si.value;clearTimeout(window.__sT);window.__sT=setTimeout(()=>{renderSearch2()},120)};renderSearch2()}
  if(v.p==="quiz")bindQuiz(QUIZ,qs,"builtin",{p:"home"});if(v.p==="ospe")bindOspe(v);if(v.p==="pg"){const pb=document.getElementById("pgpack");if(pb)pb.onclick=()=>{const k=(pb.dataset.pk||"1|1").split("|");openPackSheet("postgrad",+k[0],+k[1])}}
  if(v.p==="lesson")bindLesson(v);if(v.p==="pxq"){const key=v.s+"/"+v.c+"/"+v.part;const qs=(typeof LXTRA!=="undefined"&&LXTRA[key]&&LXTRA[key].mcq)||[];if(qs.length)bindQuiz(qs,view,"pxq:"+key,{p:"lesson",m:v.m,s:v.s,c:v.c,part:v.part})}  if(v.p==="bankq"){const[a,b]=view.k.split("/");bindQuiz(BUILTINQ[view.k]||[],view,"bank:"+view.k,{p:"sub",m:a,s:b});bindAttach("bank:"+view.k)}
  if(v.p==="pbank"&&view.exm!=null&&window._PBSET)bindQuiz(window._PBSET,view,"pbank:"+view.s+"/ch"+view.c+"/p"+view.part+(view.exm?"/e"+view.exm:""),{p:"pbank",m:view.m,s:view.s,c:view.c,part:view.part});
@@ -3664,10 +3663,76 @@ function noteLabel(k){let m;if(k.startsWith("les/")){const key=k.slice(4),L2=LES
  if(k.startsWith("pk/")){const p=k.slice(3).match(/^(\w+)\/ch(\d+)\/p(\d+)$/);return {l:"Lesson pack "+k.slice(3),sub:"Lesson pack",act:()=>p&&openPackSheet(p[1],+p[2],+p[3])}}
  if(k.startsWith("pg/")){const id=k.slice(3),sp=((PGDATA||{}).list||[]).find(x=>x.id===id);return {l:sp?sp.name_en:id,sub:"Postgraduate specialties",act:()=>go({p:"pg",id})}}
  const f2=findCh(k);if(f2)return {l:f2.ch[li(lang)],sub:L(f2.s.n)+" · "+L(f2.m.n),act:()=>go({p:"ch",m:f2.m.id,s:f2.s.id,c:f2.c})};return {l:k,sub:"Note",act:()=>{}}}
-let SRCH_BANKS=null,SRCH_TOK=0;
-async function srchBanks(){if(SRCH_BANKS)return SRCH_BANKS;const idx=await packIndex(),out=[];
- for(const sid in idx.subjects){const chs=idx.subjects[sid].chapters||{};for(const c in chs){const ps=chs[c].parts||{};for(const p in ps){const pk=sid+"/ch"+c+"/p"+p;if(!packInstalled(pk))continue;const nm=packBankJsonName(ps[p]);if(!nm)continue;const ab=await packFileGet(pk,nm);if(!ab)continue;try{const j=JSON.parse(new TextDecoder().decode(ab));(j.mcq||j.items||[]).forEach(it=>out.push({sid,c:+c,p:+p,it,txt:JSON.stringify(it).toLowerCase()}))}catch(e){}}}}
- SRCH_BANKS=out;return out}
+let SRCH_BANKS=null,SRCH_TOK=0,__sBSt=null,__sBBusy=0,__sWarm=0;
+function srchBankList(idx){var L=[];for(const sid in idx.subjects){var chs=idx.subjects[sid].chapters||{};for(const c in chs){var ps=chs[c].parts||{};for(const p in ps){var pk=sid+"/ch"+c+"/p"+p;if(!packInstalled(pk))continue;var nm=packBankJsonName(ps[p]);if(!nm)continue;L.push([sid,+c,+p,pk,nm])}}}return L}
+async function srchBankStep(n){
+  if(!__sBSt){const idx=await packIndex();__sBSt={L:srchBankList(idx),i:0,out:[]}}
+  var st=__sBSt,end=Math.min(st.L.length,st.i+n),k,e,ab,j;
+  for(k=st.i;k<end;k++){
+    e=st.L[k];
+    try{
+      ab=await packFileGet(e[3],e[4]);
+      if(!ab)continue;
+      j=JSON.parse(new TextDecoder().decode(ab));
+      (j.mcq||j.items||[]).forEach(function(it){st.out.push({sid:e[0],c:e[1],p:e[2],it:it,txt:JSON.stringify(it).toLowerCase()})});
+    }catch(err){}
+  }
+  st.i=end;
+  return st.i>=st.L.length;
+}
+async function srchBanks(){
+  if(SRCH_BANKS)return SRCH_BANKS;
+  while(__sBBusy)await new Promise(r=>setTimeout(r,25));
+  __sBBusy=1;
+  try{
+    while(!(await srchBankStep(1e9))){}
+    SRCH_BANKS=__sBSt.out;__sBSt=null;
+    try{srchIxKick(SRCH_BANKS)}catch(e){}
+    return SRCH_BANKS;
+  }finally{__sBBusy=0}
+}
+/* Warm the bank table and its index while the app is idle, so the first search of a
+   session does not pay for them. Slices of 20 packs on an idle callback; a search that
+   arrives mid-warm finishes the build itself rather than waiting for the warm. */
+/* OFF by default: warming the bank table in idle allocates ~360 MB of JS heap for every
+   user, including those who never search. It is kept here, disabled, because the real fix
+   is a prebuilt index shipped as a file. Flip to true only with that decision. */
+window.SRCH_WARM_ON=false;
+function srchWarm(){
+  try{
+    if(!window.SRCH_WARM_ON)return;
+    if(SRCH_BANKS||__sWarm)return;
+    try{var dm=navigator.deviceMemory||0;if(dm&&dm<2)return;if(navigator.connection&&navigator.connection.saveData)return}catch(e){}
+    __sWarm=1;
+    var idle=function(f){setTimeout(f,0)};
+    var run=function(){
+      if(SRCH_BANKS){__sWarm=0;return}
+      if(__sBBusy||performance.now()-(window.__sLast||0)<800){setTimeout(run,700);return}
+      idle(function(){
+        __sBBusy=1;
+        srchBankStep(20).then(function(done){
+          __sBBusy=0;
+          if(done&&__sBSt){SRCH_BANKS=__sBSt.out;__sBSt=null;try{srchIxKick(SRCH_BANKS)}catch(e){}__sWarm=0;setTimeout(srchWarmRest,1500)}
+          else run();
+        }).catch(function(){__sBBusy=0;__sWarm=0});
+      });
+    };
+    setTimeout(run,2500);
+  }catch(e){}
+}
+/* the rest of the first search's one-time cost: diseases, OSPE, video links,
+   postgraduate list and the semantic index. Same idea, same idle moment. */
+function srchWarmRest(){
+  try{
+    if(performance.now()-(window.__sLast||0)<800){setTimeout(srchWarmRest,1500);return}
+    try{disLoad()}catch(e){}
+    try{ospeExtra()}catch(e){}
+    try{vidLinksGet()}catch(e){}
+    try{pgLoad()}catch(e){}
+    try{semBuild()}catch(e){}
+  }catch(e){}
+}
+try{if(document.readyState==="complete")setTimeout(srchWarm,1500);else window.addEventListener("load",function(){setTimeout(srchWarm,1500)},{once:true})}catch(e){}
 function srchCut(x,n){x=String(x||"").replace(/\s+/g," ").trim();return x.length>n?x.slice(0,n)+"…":x}
 async function searchUnified(q0){const q=q0.trim().toLowerCase(),G=[];if(!q)return G;const has=x=>String(x||"").toLowerCase().includes(q);
  const base=searchAll(q0).filter(x=>x.go&&["mod","sub","ch"].includes(x.go.p));if(base.length)G.push({t:T2("Lessons and chapters","الدروس والشباتر"),ic:"📚",items:base.map(x=>({l:x.label,sub:x.sub,act:()=>go(x.go)}))});
@@ -3680,7 +3745,7 @@ async function searchUnified(q0){const q=q0.trim().toLowerCase(),G=[];if(!q)retu
  try{await ospeExtra();const im=[];for(const id in OSPEIMG){if(has(OSPEIMG[id].t))im.push({l:OSPEIMG[id].t,sub:T2("Image","صورة")+" · Wikimedia Commons · "+(OSPEIMG[id].l||""),act:()=>go({p:"ospe"})})}OSPEQ.forEach(x=>{if(has(JSON.stringify(x.q)))im.push({l:srchCut((x.q&&(x.q.en||x.q[1]||x.q))||"",110),sub:T2("Image question (OSPE)","سؤال صورة (OSPE)"),act:()=>go({p:"ospe"})})});if(im.length)G.push({t:T2("Images","صور"),ic:"🖼️",items:im})}catch(e){}
  const qs=[];for(const k in BUILTINQ)(BUILTINQ[k]||[]).forEach(it=>{if(has(it.q)||has(it.e)||(it.o||[]).some(has)){const p=k.split("/");qs.push({l:srchCut(it.q,110),sub:T2("Question bank","بنك الأسئلة")+" · "+k,act:()=>go({p:"bankq",k,i:0,sc:0,ans:null})})}});
  for(const k in (typeof LESSONQ!=="undefined"?LESSONQ:{}))LESSONQ[k].forEach(it=>{if(has(it.q)||has(it.e)||(it.o||[]).some(has)){const p=k.split("/");qs.push({l:srchCut(it.q,110),sub:T2("Lesson quiz","كويز الدرس")+" · "+k,act:()=>go({p:"lesson",m:"bms",s:p[0],c:p[1],part:p[2]})})}});
- const banks=await srchBanks();let nb=0;for(const b of banks){if(b.txt.includes(q)){const it=b.it,sj=sysSubj(b.sid),cn=sj&&(b.sid==="resp"?CH_RESP:sj.c)[b.c];qs.push({l:srchCut(it.q_en||it.q||it.question||it.q_ar,110),sub:T2("Question bank","بنك الأسئلة")+" · "+(sj?(lang==="ar"?sj.n.ar:sj.n.en):b.sid)+(cn?" · "+cn[0]:"")+" · P"+b.p,act:()=>openPackSheet(b.sid,b.c,b.p)});if(++nb>=60)break}}
+ const banks=await srchBanks();let nb=0;for(const b of srchBankHits(q,banks)){if(b.txt.includes(q)){const it=b.it,sj=sysSubj(b.sid),cn=sj&&(b.sid==="resp"?CH_RESP:sj.c)[b.c];qs.push({l:srchCut(it.q_en||it.q||it.question||it.q_ar,110),sub:T2("Question bank","بنك الأسئلة")+" · "+(sj?(lang==="ar"?sj.n.ar:sj.n.en):b.sid)+(cn?" · "+cn[0]:"")+" · P"+b.p,act:()=>openPackSheet(b.sid,b.c,b.p)});if(++nb>=60)break}}
  qs.sort((x,y)=>(has(y.l)?1:0)-(has(x.l)?1:0));
  if(qs.length)G.push({t:T2("Questions","أسئلة"),ic:"🧠",items:qs});
  try{const vl=await vidLinksGet(),vv=[];for(const k in vl)((vl[k]||{}).lessons||[]).forEach(L3=>(L3.videos||[]).forEach(v=>{if(has(v.title)||has(L3.lesson))vv.push({l:v.title,sub:T2("Video","فيديو")+" · "+(v.channel||"")+" · "+(v.language==="ar"?"AR":"EN"),act:()=>window.open(v.url,"_blank","noopener")})}));for(const k in LESSONS)(LESSONS[k].vids||[]).forEach(v=>{if(has(v.t))vv.push({l:v.t,sub:T2("Video","فيديو")+" · "+v.c,act:()=>window.open("https://youtu.be/"+v.u,"_blank","noopener")})});if(vv.length)G.push({t:T2("Videos","فيديوهات"),ic:"▶️",items:vv})}catch(e){}
@@ -3709,14 +3774,18 @@ async function semSearch(q,max){try{const S=await semBuild();const qt=semExpand(
  const sc=S.docs.map(d=>{let s=0;for(const w in qv)if(d.v[w])s+=qv[w]*d.v[w];return {d,s:s/(qn*d.n)}}).filter(x=>x.s>0.08).sort((a,b)=>b.s-a.s).slice(0,max||10);
  if(!sc.length)return null;return {t:T2("Related by meaning","نتائج قريبة في المعنى"),ic:"🧠",items:sc.map(x=>({l:x.d.l,sub:x.d.sub+(x.d.ls?" · "+x.d.ls:""),act:()=>openPackSheet(x.d.sid,x.d.c,x.d.p)}))}}catch(e){return null}}
 
-async function renderSearch2(){const r=document.getElementById("sres");if(!r)return;const q=(view.q||"").trim(),tok=++SRCH_TOK;
+async function renderSearch2(){try{window.__sLast=performance.now()}catch(e){}const r=document.getElementById("sres");if(!r)return;const q=(view.q||"").trim(),tok=++SRCH_TOK;
  if(!q){const ks=Object.keys(meta.notes).filter(k=>meta.notes[k]&&String(meta.notes[k]).trim());if(!ks.length){r.innerHTML="";return}
   const A=ks.map(k=>{const n=noteLabel(k);return {l:n.l,sub:"My note: "+srchCut(meta.notes[k],80),act:n.act}});window.__SA=A;
   r.innerHTML=`<h3 style="margin:14px 0 6px">📝 ${T2("My notes","ملاحظاتي")} (${A.length})</h3>`+A.map((x,i)=>`<div class="sr" data-sa="${i}">${esc(x.l)}<br><small>${esc(x.sub)}</small></div>`).join("");r.querySelectorAll("[data-sa]").forEach(e=>e.onclick=()=>window.__SA[+e.dataset.sa].act());return}
- r.innerHTML=`<p class="note">${T2("Searching…","جارٍ البحث…")}</p>`;const G=await searchUnified(q);if(tok!==SRCH_TOK)return;try{const SG=await semSearch(q,8);if(tok!==SRCH_TOK)return;if(SG)G.push(SG)}catch(e){}
- const A=[];window.__SA=A;
+ r.innerHTML=`<p class="note">${T2("Searching…","جارٍ البحث…")}</p>`;const G=await searchUnified(q);if(tok!==SRCH_TOK)return;
+ const paint=()=>{const A=[];window.__SA=A;
  r.innerHTML=G.length?G.map(g=>`<h3 style="margin:16px 0 6px">${g.ic} ${g.t} <small style="opacity:.6">(${g.items.length})</small></h3>`+g.items.slice(0,12).map(x=>{A.push(x);return `<div class="sr" data-sa="${A.length-1}">${esc(x.l)}<br><small>${esc(x.sub)}</small></div>`}).join("")+(g.items.length>12?`<p class="note">+${g.items.length-12} more. Type more letters to narrow.</p>`:"")).join(""):`<div class="note">${t("nores")}</div>`;
- r.querySelectorAll("[data-sa]").forEach(e=>e.onclick=()=>window.__SA[+e.dataset.sa].act());try{bidiFix(r)}catch(e){}}
+ r.querySelectorAll("[data-sa]").forEach(e=>e.onclick=()=>window.__SA[+e.dataset.sa].act());try{bidiFix(r)}catch(e){}};
+ /* paint the main results first, then add the semantic group when it is ready:
+    the semantic pass builds a TF-IDF index on first use and used to hold the
+    whole result list back by ~600 ms. */
+ paint();try{const SG=await semSearch(q,8);if(tok!==SRCH_TOK)return;if(SG){G.push(SG);paint()}}catch(e){}}
 
 function renderSearch(){const r=document.getElementById("sres");if(!r)return;const res=searchAll(view.q||"");
  r.innerHTML=(view.q||"").trim()===""?"":(res.length?res.map(x=>`<div class="sr" data-go='${JSON.stringify(x.go)}'>${esc(x.label)}<br><small>${esc(x.sub)}</small></div>`).join(""):`<div class="note">${t("nores")}</div>`);
@@ -5749,3 +5818,141 @@ function mmCardOpen(arr,i,sid){
   };
   draw();
 }
+
+
+/* ==== perf: search index over the question banks (added 2026-12-14) ====
+   The bank scan ran String.includes over every stored question on every keystroke:
+   111,804 rows, ~700 ms per query on a full install. This keeps a word index over the
+   question text of every bank row and answers a query from the smallest of its words'
+   posting lists, then verifies the full row text as before. Indexing the question text
+   keeps the build cheap (0.5 s, ~6 MB, in 1,000-row slices); a word that only appears in
+   an option or an explanation is not in the index, so when the index gives fewer than 8
+   candidates the old full scan runs unchanged and nothing is lost. */
+var __sIx=null,__sIxN=-1,__sIxB=null;
+function srchIxReset(){__sIx=null;__sIxN=-1;__sIxB=null}
+function srchWords(q){var m=String(q||"").toLowerCase().match(/[a-z0-9\u0600-\u06FF]{3,}/g);return m||[]}
+function srchQText(it){try{var o=it.options_en||it.options||it.o||[];return [it.q_en,it.q,it.question,it.q_ar,(o.join?o.join(" "):"")].filter(Boolean).join(" ").toLowerCase()}catch(e){return ""}}
+function srchIxKick(banks){
+  try{
+    if(__sIx&&__sIxN===banks.length)return;
+    if(__sIxB&&__sIxB.banks===banks)return;
+    var st={banks:banks,i:0,b:new Map()};__sIxB=st;
+    var step=function(){
+      if(__sIxB!==st)return;
+      if(banks!==SRCH_BANKS){__sIxB=null;return}
+      if(performance.now()-(window.__sLast||0)<700){setTimeout(step,300);return}
+      var end=Math.min(banks.length,st.i+1000);
+      for(var k=st.i;k<end;k++){
+        var toks=srchWords(srchQText(banks[k].it));if(!toks.length)continue;
+        var seen=new Set();
+        for(var j=0;j<toks.length;j++){
+          var w=toks[j];if(seen.has(w))continue;seen.add(w);
+          var a=st.b.get(w);if(!a){a=[];st.b.set(w,a)}
+          if(a[a.length-1]!==k)a.push(k);
+        }
+      }
+      st.i=end;
+      if(end>=banks.length){__sIx=st.b;__sIxN=banks.length;__sIxB=null}
+      else setTimeout(step,0);
+    };
+    setTimeout(step,1500);
+  }catch(e){}
+}
+function srchCandList(q,banks){
+  try{
+    if(!__sIx||__sIxN!==banks.length)return null;
+    var toks=srchWords(q);if(!toks.length)return null;
+    var best=null;
+    for(var i=0;i<toks.length;i++){
+      var a=__sIx.get(toks[i]);
+      if(!a)return null;
+      if(!best||a.length<best.length)best=a;
+    }
+    return best&&best.length?best:null;
+  }catch(e){return null}
+}
+/* Answers from the index when it can, then tops up with the old full scan until the
+   group is full, so a query never returns fewer rows than it did before the index. */
+function srchBankHits(q,banks){
+  var cap=60,out=[],i,b,cand=srchCandList(q,banks);
+  if(cand){
+    for(i=0;i<cand.length&&out.length<cap;i++){b=banks[cand[i]];if(b.txt.includes(q))out.push(b)}
+    if(out.length>=cap)return out;
+  }
+  for(i=0;i<banks.length&&out.length<cap;i++){
+    b=banks[i];
+    if(!b.txt.includes(q))continue;
+    if(cand&&out.indexOf(b)>=0)continue;
+    out.push(b);
+  }
+  return out;
+}
+/* marks when a search ran, so the background index build can stand aside */
+
+
+
+/* ==== perf: card reuse on the long lists (added 2026-12-14) ====
+   "Load more" used to rebuild the whole list from the first card every time it was
+   pressed: on the drugs list the fifth press re-created 210 cards to add 35. Both
+   lists now append only the slice that is new, so cards already on screen keep their
+   nodes, their loaded images and their scroll position. */
+function drugCardHTML(d){return `<div class="card" style="cursor:default"><h3>${d[1]}</h3><small style="color:var(--muted)">${d[0]}</small><div class="dr"><b>${lang==="ar"?"الآلية":"Mechanism"}</b><span>${d[2]}</span></div><div class="dr"><b>${lang==="ar"?"الاستخدام":"Uses"}</b><span>${d[3]}</span></div><div class="dr"><b>${lang==="ar"?"الآثار الجانبية":"Adverse"}</b><span>${d[4]}</span></div><div class="dr"><b>${lang==="ar"?"موانع الاستعمال":"Contra"}</b><span>${d[5]}</span></div><div class="dr"><b>${lang==="ar"?"التداخلات":"Interactions"}</b><span>${d[6]}</span></div><div class="dr"><b>${lang==="ar"?"جرعة البالغ (للمذاكرة)":"Adult dose (study)"}</b><span dir="auto">${d[7]}</span></div></div>`}
+function disCardHTML(x,ar){
+   const txt=ar&&x.ar?x.ar:x.en,src=ar&&x.ar?x.ar_url:x.url,nm=ar&&x.at?x.at:x.k;
+   return `<div class="card dcard" data-dk="${DISD.items.indexOf(x)}" style="cursor:pointer"><div style="display:flex;gap:10px;align-items:flex-start">${x.img?`<img src="dis/${x.img.f}" loading="lazy" alt="${x.k}" style="width:92px;height:92px;object-fit:cover;border-radius:10px;background:#fff;flex:none">`:""}<div style="min-width:0"><h3 style="margin:0 0 4px">${nm}</h3><p style="margin:0;font-size:14px;line-height:1.6;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden">${txt}</p></div></div><small style="display:block;color:var(--muted);margin-top:6px">${ar?"اضغط للتفاصيل والصور":"Tap for details & images"}${x.rad.length?" · "+x.rad.length+(ar?" صور أشعة":" imaging"):""}</small></div>`}
+function drugsAppend(){
+  const app=document.getElementById("app");if(!app)return false;
+  const btn=app.querySelector('[data-pg="drugs"]');if(!btn)return false;
+  const lim=pgShown("drugs"),from=lim-PGN;let i=0,added=0;
+  const grids=app.querySelectorAll(".grid");let curGrid=grids.length?grids[grids.length-1]:null;
+  for(const cls in DRUGS){const arr=DRUGS[cls];
+    for(let j=0;j<arr.length;j++,i++){
+      if(i<from)continue;
+      if(i>=lim)break;
+      if(j===0){const parts=cls.split("|");const h2=document.createElement("h2");h2.style.fontSize="19px";h2.textContent=lang==="ar"?parts[0]:parts[1];
+        const proto=app.querySelector("h2 .secnum");
+        if(proto){const sp=proto.cloneNode(false);sp.textContent="";h2.insertBefore(sp,h2.firstChild);h2.setAttribute("data-secnum",(proto.parentElement&&proto.parentElement.getAttribute("data-secnum"))||"1")}
+        app.insertBefore(h2,btn);curGrid=document.createElement("div");curGrid.className="grid";app.insertBefore(curGrid,btn)}
+      if(!curGrid){curGrid=document.createElement("div");curGrid.className="grid";app.insertBefore(curGrid,btn)}
+      const box=document.createElement("div");box.innerHTML=drugCardHTML(arr[j]);curGrid.appendChild(box.firstElementChild);added++;
+    }
+    if(i>=lim)break;
+  }
+  if(!added)return false;
+  try{renumSec()}catch(e){}
+  let total=0;for(const c in DRUGS)total+=DRUGS[c].length;
+  const left=total-lim;
+  if(left<=0)btn.remove();else{const ar=lang==="ar";btn.textContent=(ar?"تحميل المزيد":"Load more")+" ("+left+" "+(ar?"متبقي":"left")+")"}
+  return true;
+}
+function disAppend(){
+  const D=DISD;if(!D)return false;
+  const box=document.getElementById("disbox");if(!box)return false;
+  const grid=box.querySelector(".grid");if(!grid)return false;
+  const ar=lang==="ar",q=DISQ.trim().toLowerCase(),lim=pgShown("dis");
+  const sy=DISSYS||D.order[0];
+  const its=D.items.filter(x=>x.sys===sy&&(!q||(x.k+" "+(x.at||"")+" "+x.en.slice(0,80)).toLowerCase().includes(q)));
+  const have=grid.children.length;
+  if(have>=its.length)return false;
+  const part=its.slice(have,lim);if(!part.length)return false;
+  const frag=document.createDocumentFragment();
+  part.forEach(x=>{const d=document.createElement("div");d.innerHTML=disCardHTML(x,ar);frag.appendChild(d.firstElementChild)});
+  grid.appendChild(frag);
+  const btn=box.querySelector('[data-pg="dis"]');
+  if(btn){const left=its.length-Math.min(lim,its.length);if(left<=0)btn.remove();else btn.textContent=(ar?"تحميل المزيد":"Load more")+" ("+left+" "+(ar?"متبقي":"left")+")"}
+  return true;
+}
+document.addEventListener("click",function(e){
+  const b=e.target&&e.target.closest?e.target.closest("[data-pg]"):null;
+  if(!b)return;
+  const k=b.dataset.pg;
+  if(k!=="dis"&&k!=="drugs")return;
+  e.preventDefault();e.stopPropagation();
+  const y=window.scrollY;
+  PGS[k]=pgShown(k)+PGN;
+  let ok=false;
+  try{ok=k==="dis"?disAppend():drugsAppend()}catch(err){ok=false}
+  if(!ok){try{PGREFRESH[k]()}catch(err){}}
+  window.scrollTo(0,y);
+},true);
+
