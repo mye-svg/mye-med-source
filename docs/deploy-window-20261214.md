@@ -19,9 +19,14 @@ Every probe in the window is a Function invocation against a budget that just re
 - the gates stage is about 2,032 requests. Run it once, and do not re-run it without changing
   something first.
 - reader_coverage.py is 1,532. Run it once, after the deploy.
-- /packs/*, /dl/*, /notes/* and /paid-packs/* are not in _routes.json's exclude list, so every
-  static download is a Function invocation too. Excluding those four prefixes is the change
-  that stops normal traffic from spending the quota, and it needs the owner's word.
+- Static bytes that no Function owns are still routed through one, because `_routes.json` includes
+  `/*` and only 21 paths were excluded. That is now fixed: 68 excludes are staged in both the
+  tree's `_routes.json` and `tools/deploy/_routes.canonical.json` (identical, 69 rules), every one
+  checked to exist in the tree and to collide with no Functions directory. `/packs/*`,
+  `/paid-packs/*`, `/dl/*`, `/apk/*` and `/pf/*` stay routed because they have Functions that must
+  run. The pages (`index.html`, `a.html`, `boot.html`) stay routed for now: excluding them is the
+  largest single saving left, but their CSP would come from `_headers` instead of the middleware
+  and that deserves its own deploy and a render check, not a slot in this window.
 
 
 Everything below happens in one window, once /apk stops answering the static 404 and
@@ -138,3 +143,34 @@ Two things learned while preparing it:
 Order: run the verifier once with Functions up and option A not yet shipped, save that output,
 then ship option A, run it again, and diff. Anything that differs is option A's doing. If a
 route fails, revert that commit alone.
+
+## Added to the window after it was written (14 Dec, 16:00-16:20 EET)
+
+Everything here is staged in the deploy tree and ships in the same deploy as the four items above.
+
+5. Mutashabihat v5: packs/quran/mut.json replaced (1,999,421 B, sha256 7811c0a3...), the file it
+   replaces kept at /tmp/mye/mut-live-20261214.json. The fetch in index.html, a.html and boot.html
+   is versioned to /packs/quran/mut.json?v=5 and var STRONG_N is 2297 in all three - it was 2198 in
+   index.html and 4509 in the other two, which made light mode empty on those pages.
+   Verified before staging: all 5,311 texts byte-identical to q-all.json's Uthmani field, every
+   group key present in v, no pair lost (all 10,382 current pairs still present somewhere).
+6. Atlas: layers.js replaced (973,129 B, md5 e8efeab4..., previous kept at
+   /tmp/mye/layers-live-20261214.js) and cand/layers/descriptions.json created (190,156 B,
+   md5 bea85b58...). No versioned URL needed - /layers.js is max-age=0, must-revalidate and sw.js
+   does not mention it. 636 of the 1,437 cards that open empty today get text.
+7. The catalogue index, rewritten from the packs: content-index.json, 6,406,660 bytes. 1,278 of
+   2,006 parts now match their pack exactly against 727 before; 2,161 lesson rows added across 523
+   parts, 2,038 of them carrying "Lesson N" because the pack's member name carries no title. The
+   index as it was is committed at tools/index/backup/content-index-20261214.json.gz. The 337 parts
+   whose catalogue promises lessons the pack does not hold are untouched and wait on the owner.
+8. Fifteen card credits corrected where the plate is original work and the record still named a
+   photographer, plus practical/plate-patches.json (103 entries) as the record the patch pipeline
+   must append to. tools/index/check_plate_credits.py reports 0 disagreements on the tree.
+
+## Checks that must run in the window, once each
+
+    tools/index/check_pack_members.py --tree <tree> --baseline tools/index/member-baseline.json
+    tools/index/check_plate_credits.py --tree <tree>
+
+Both exit 0 on the staged tree today. A miss after the deploy means the deploy carried a different
+tree from the one that was checked, which is worth knowing before anything else is called done.
