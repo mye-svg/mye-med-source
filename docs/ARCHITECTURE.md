@@ -332,6 +332,34 @@ The last production deployment at the time of writing was `2026-12-14T05:54Z`. T
 have no Git integration (`source` is empty on every one of them), so a push to this repository does
 not deploy anything.
 
+### The pipeline has a hole in its history
+
+`publish.sh` has not been able to complete since `2026-12-12T23:55:14Z`, commit `9cbac538b1`
+("publish: refuse the deploy when packs/index/*.json (status: published) does not match the files it
+names"). That commit's entire diff is `tools/deploy/publish.sh`, +29/-2, and in that one edit it
+started calling three helpers: `credit_audit.py`, `verify_manifest_hashes.py` and `fpr.sh`. None of
+the three existed in this repository, on any branch, in any commit. Checked on 2026-12-14: zero
+commits ever touched either gate script, no path on `main`, `android-manifest-sig` or `build`
+contains them, and `fpr.sh` has exactly one commit, the one that added it.
+
+- From that commit until `2026-12-14T06:56Z` the fingerprint guard compared the gate's real md5
+  against an empty string, because `fpr.sh` did not exist, and refused at exit 12.
+- With `fpr.sh` written (`e769f4129b`) the chain gets one gate further and refuses at exit 14, on a
+  credit audit that has never existed. `verify_manifest_hashes.py` would stop it at exit 1 next.
+
+So nothing has gone through `publish.sh` to production since 12 December. Every deploy that reached
+the site in that window went around the pipeline: **279 production deployments** between
+`2026-12-12T23:56:21Z` and `2026-12-14T05:54:06Z`, every one an `ad_hoc` upload on branch `main` (3
+on 12 December after the break, 244 on 13 December, 32 on 14 December; busiest hour 27 deploys). The
+first landed 67 seconds after the commit that broke the script. `tools/gen_publish.sh` calls
+`wrangler pages deploy` directly with no gate, and the preview branches in the same window (`gate`,
+`preview-gate`, `preview-dlgate`, `fntest`, `pingtest`) include names no script in this repo
+produces, so some of those were run by hand.
+
+The gates were not wrong. They were never on the path. A statement that "the gate passed" for a
+deploy in that window describes nothing, and the content that reached users in it was never checked
+by anything in `tools/gate` or `tools/deploy`.
+
 **Two gates in step 6 call helpers that are not in this repository**, so `publish.sh` stops before
 it can deploy: `credit_audit.py` (exit 14, the CC BY / CC BY-SA credit line check) and
 `verify_manifest_hashes.py` (exit 1, the release manifest hash check). They encode real rules and are
