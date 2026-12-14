@@ -1,5 +1,5 @@
 {
- "collapsed": [
+ "same_bytes": [
   {
    "part": "pgchest ch2 p3",
    "lesson": 2,
@@ -55,958 +55,778 @@
    "bytes": 1624538
   }
  ],
- "different_bytes": [
-  {
-   "part": "chest ch5 p2",
-   "lesson": null,
-   "rows": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "sizes": [
-    480318,
-    506475,
-    575463,
-    499621,
-    557342,
-    514716
-   ],
-   "paths": [
-    "/dl/chest-ch5-p2-01.pdf",
-    "/dl/chest-ch5-p2-02.pdf",
-    "/dl/chest-ch5-p2-03.pdf",
-    "/dl/chest-ch5-p2-04.pdf",
-    "/dl/chest-ch5-p2-05.pdf",
-    "/dl/chest-ch5-p2-06.pdf"
-   ]
-  },
-  {
-   "part": "chest ch5 p3",
-   "lesson": null,
-   "rows": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "sizes": [
-    612608,
-    610172,
-    570837,
-    623910,
-    4579650,
-    3823207
-   ],
-   "paths": [
-    "/dl/chest-ch5-p3-01.pdf",
-    "/dl/chest-ch5-p3-02.pdf",
-    "/dl/chest-ch5-p3-03.pdf",
-    "/dl/chest-ch5-p3-04.pdf",
-    "/dl/chest-ch5-p3-05.pdf",
-    "/dl/chest-ch5-p3-06.pdf"
-   ]
-  },
+ "containment": [],
+ "text_identical": [],
+ "orphans": [
   {
    "part": "cvs ch1 p1",
    "lesson": 1,
-   "rows": [
-    1,
-    19
-   ],
-   "sizes": [
-    79478,
-    37608
-   ],
-   "paths": [
-    "Lessons/L01_Overview_of_the_Cardiovascular_System_the_Mediastinum_EN.pdf",
-    "Lessons/L01_Overview_of_the_Cardiovascular_System_the_Medias_EN.pdf"
-   ]
+   "kept": "Lessons/L01_Overview_of_the_Cardiovascular_System_the_Mediastinum_EN.pdf",
+   "orphan": "Lessons/L01_Overview_of_the_Cardiovascular_System_the_Medias_EN.pdf",
+   "kept_bytes": 79478,
+   "orphan_bytes": 37608,
+   "kept_pages": 2,
+   "orphan_pages": 1,
+   "kept_chars": 3098,
+   "orphan_chars": 2889,
+   "kept_first_paragraph": "Anatomy of the Cardiovascular System MedMaster · Cardiovascular System Module · Part 1/3 · Lesson 1: Overview of the Cardiovascular System & the Mediastinum 1. Overview of the Cardiovascular System & the Mediastinum The ",
+   "orphan_first_paragraph": "Overview of the Cardiovascular System & the Mediastinum The heart sits in the middle of the chest, and everything about its position and its covering serves the work of moving blood. The system as a whole The heart is a "
   },
   {
    "part": "cvs ch1 p1",
    "lesson": 11,
-   "rows": [
-    11,
-    20
-   ],
-   "sizes": [
-    89725,
-    37445
-   ],
-   "paths": [
-    "Lessons/L11_Coronary_Arteries_I_Origin_Course_and_the_Right_Coronary_Art_EN.pdf",
-    "Lessons/L11_Coronary_Arteries_I_Origin_Course_and_the_Right_EN.pdf"
-   ]
+   "kept": "Lessons/L11_Coronary_Arteries_I_Origin_Course_and_the_Right_Coronary_Art_EN.pdf",
+   "orphan": "Lessons/L11_Coronary_Arteries_I_Origin_Course_and_the_Right_EN.pdf",
+   "kept_bytes": 89725,
+   "orphan_bytes": 37445,
+   "kept_pages": 2,
+   "orphan_pages": 1,
+   "kept_chars": 2777,
+   "orphan_chars": 2599,
+   "kept_first_paragraph": "Anatomy of the Cardiovascular System MedMaster · Cardiovascular System Module · Part 1/3 · Lesson 11: Coronary Arteries I: Origin, Course and the Right Coronary Artery 11. Coronary Arteries I: Origin, Course and the Righ",
+   "orphan_first_paragraph": "Coronary Arteries I: Origin, Course and the Right Coronary Artery The heart muscle is fed by two arteries that begin at the very root of the aorta, and the right one supplies the right side and the back of the heart. Whe"
   },
   {
    "part": "cvs ch1 p1",
    "lesson": 12,
-   "rows": [
-    12,
-    21
-   ],
-   "sizes": [
-    94161,
-    37440
-   ],
-   "paths": [
-    "Lessons/L12_Coronary_Arteries_II_Left_Coronary_Artery_Dominance_and_Coll_EN.pdf",
-    "Lessons/L12_Coronary_Arteries_II_Left_Coronary_Artery_Domina_EN.pdf"
-   ]
+   "kept": "Lessons/L12_Coronary_Arteries_II_Left_Coronary_Artery_Dominance_and_Coll_EN.pdf",
+   "orphan": "Lessons/L12_Coronary_Arteries_II_Left_Coronary_Artery_Domina_EN.pdf",
+   "kept_bytes": 94161,
+   "orphan_bytes": 37440,
+   "kept_pages": 2,
+   "orphan_pages": 1,
+   "kept_chars": 2971,
+   "orphan_chars": 2601,
+   "kept_first_paragraph": "Anatomy of the Cardiovascular System MedMaster · Cardiovascular System Module · Part 1/3 · Lesson 12: Coronary Arteries II: Left Coronary Artery, Dominance and Collaterals 12. Coronary Arteries II: Left Coronary Artery, ",
+   "orphan_first_paragraph": "Coronary Arteries II: Left Coronary Artery, Dominance and Collaterals The left artery feeds the thickest muscle in the heart, and its branches are the ones most often blocked. Its origin It arises from the aorta just abo"
   },
   {
    "part": "cvs ch1 p2",
    "lesson": 1,
-   "rows": [
-    1,
-    19
-   ],
-   "sizes": [
-    83557,
-    36910
-   ],
-   "paths": [
-    "Lessons/L01_The_Aorta_Ascending_Aorta_Arch_and_Descending_Aorta_EN.pdf",
-    "Lessons/L01_The_Aorta_Ascending_Aorta_Arch_and_Descending_Ao_EN.pdf"
-   ]
+   "kept": "Lessons/L01_The_Aorta_Ascending_Aorta_Arch_and_Descending_Aorta_EN.pdf",
+   "orphan": "Lessons/L01_The_Aorta_Ascending_Aorta_Arch_and_Descending_Ao_EN.pdf",
+   "kept_bytes": 83557,
+   "orphan_bytes": 36910,
+   "kept_pages": 2,
+   "orphan_pages": 1,
+   "kept_chars": 2874,
+   "orphan_chars": 2419,
+   "kept_first_paragraph": "Anatomy of the Cardiovascular System MedMaster · Cardiovascular System Module · Part 2/3 · Lesson 1: The Aorta: Ascending Aorta, Arch and Descending Aorta 1. The Aorta: Ascending Aorta, Arch and Descending Aorta The aort",
+   "orphan_first_paragraph": "The Aorta: Ascending Aorta, Arch and Descending Aorta The aorta is the single vessel that carries blood from the heart to the whole body, and its three parts are named by where they run. The ascending part It begins at t"
   },
   {
    "part": "cvs ch1 p2",
    "lesson": 2,
-   "rows": [
-    2,
-    20
-   ],
-   "sizes": [
-    95806,
-    37270
-   ],
-   "paths": [
-    "Lessons/L02_Branches_of_the_Aortic_Arch_and_Arteries_of_the_Head_and_Nec_EN.pdf",
-    "Lessons/L02_Branches_of_the_Aortic_Arch_and_Arteries_of_the_EN.pdf"
-   ]
+   "kept": "Lessons/L02_Branches_of_the_Aortic_Arch_and_Arteries_of_the_Head_and_Nec_EN.pdf",
+   "orphan": "Lessons/L02_Branches_of_the_Aortic_Arch_and_Arteries_of_the_EN.pdf",
+   "kept_bytes": 95806,
+   "orphan_bytes": 37270,
+   "kept_pages": 2,
+   "orphan_pages": 1,
+   "kept_chars": 2880,
+   "orphan_chars": 2442,
+   "kept_first_paragraph": "Anatomy of the Cardiovascular System MedMaster · Cardiovascular System Module · Part 2/3 · Lesson 2: Branches of the Aortic Arch and Arteries of the Head and Neck 2. Branches of the Aortic Arch and Arteries of the Head a",
+   "orphan_first_paragraph": "Branches of the Aortic Arch and Arteries of the Head and Neck Three large branches leave the arch, and between them they supply the head, the neck and the arms. The branches in order The first branch runs upwards and giv"
   },
   {
    "part": "cvs ch1 p3",
    "lesson": 3,
-   "rows": [
-    3,
-    19
-   ],
-   "sizes": [
-    91642,
-    37401
-   ],
-   "paths": [
-    "Lessons/L03_Coronary_Arteries_II_Dominance_Territories_and_MI_Localizati_EN.pdf",
-    "Lessons/L03_Coronary_Arteries_II_Dominance_Territories_and_M_EN.pdf"
-   ]
+   "kept": "Lessons/L03_Coronary_Arteries_II_Dominance_Territories_and_MI_Localizati_EN.pdf",
+   "orphan": "Lessons/L03_Coronary_Arteries_II_Dominance_Territories_and_M_EN.pdf",
+   "kept_bytes": 91642,
+   "orphan_bytes": 37401,
+   "kept_pages": 2,
+   "orphan_pages": 1,
+   "kept_chars": 3110,
+   "orphan_chars": 2785,
+   "kept_first_paragraph": "Anatomy of the Cardiovascular System MedMaster · Cardiovascular System Module · Part 3/3 · Lesson 3: Coronary Arteries II: Dominance, Territories and MI Localization 3. Coronary Arteries II: Dominance, Territories and MI",
+   "orphan_first_paragraph": "Coronary Arteries II: Dominance, Territories and MI Localization Which artery is blocked decides which part of the heart dies, and the pattern of damage is predictable. The territories The artery that runs down the front"
   },
   {
    "part": "cvs ch1 p3",
    "lesson": 8,
-   "rows": [
-    8,
-    20
-   ],
-   "sizes": [
-    93784,
-    39549
-   ],
-   "paths": [
-    "Lessons/L08_Congenital_Heart_Defects_I_Left_to_Right_Shunts_ASD_VSD_PDA__EN.pdf",
-    "Lessons/L08_Congenital_Heart_Defects_I_Left_to_Right_Shunts_EN.pdf"
-   ]
+   "kept": "Lessons/L08_Congenital_Heart_Defects_I_Left_to_Right_Shunts_ASD_VSD_PDA__EN.pdf",
+   "orphan": "Lessons/L08_Congenital_Heart_Defects_I_Left_to_Right_Shunts_EN.pdf",
+   "kept_bytes": 93784,
+   "orphan_bytes": 39549,
+   "kept_pages": 2,
+   "orphan_pages": 1,
+   "kept_chars": 2973,
+   "orphan_chars": 2499,
+   "kept_first_paragraph": "Anatomy of the Cardiovascular System MedMaster · Cardiovascular System Module · Part 3/3 · Lesson 8: Congenital Heart Defects I: Left-to-Right Shunts (ASD, VSD, PDA, AVSD) 8. Congenital Heart Defects I: Left-to-Right Shu",
+   "orphan_first_paragraph": "Congenital Heart Defects I: Left-to-Right Shunts (ASD, VSD, PDA, AVSD) A hole that lets blood pass from the left side to the right overloads the lungs without causing blue colour. Why the direction is fixed The pressure "
   },
   {
    "part": "cvs ch1 p3",
    "lesson": 18,
-   "rows": [
-    18,
-    21
-   ],
-   "sizes": [
-    83423,
-    40508
-   ],
-   "paths": [
-    "Lessons/L18_Whole_System_Review_Heart_Vessels_Nerves_and_Lymph_in_One_Ma_EN.pdf",
-    "Lessons/L18_Whole_System_Review_Heart_Vessels_Nerves_and_Lym_EN.pdf"
-   ]
+   "kept": "Lessons/L18_Whole_System_Review_Heart_Vessels_Nerves_and_Lymph_in_One_Ma_EN.pdf",
+   "orphan": "Lessons/L18_Whole_System_Review_Heart_Vessels_Nerves_and_Lym_EN.pdf",
+   "kept_bytes": 83423,
+   "orphan_bytes": 40508,
+   "kept_pages": 2,
+   "orphan_pages": 1,
+   "kept_chars": 3337,
+   "orphan_chars": 2593,
+   "kept_first_paragraph": "Anatomy of the Cardiovascular System MedMaster · Cardiovascular System Module · Part 3/3 · Lesson 18: Whole-System Review: Heart, Vessels, Nerves and Lymph in One Map 18. Whole-System Review: Heart, Vessels, Nerves and L",
+   "orphan_first_paragraph": "Whole-System Review: Heart, Vessels, Nerves and Lymph in One Map The heart, its vessels, its nerves and its channels work as one system, and the whole can be held in a single map. The pump Four chambers in series, with t"
   },
   {
    "part": "cvs ch3 p3",
    "lesson": 3,
-   "rows": [
-    3,
-    19
-   ],
-   "sizes": [
-    86462,
-    41006
-   ],
-   "paths": [
-    "Lessons/L03_Aneurysm_and_Dissection_When_the_Wall_Fails_Outward_and_Inwa_EN.pdf",
-    "Lessons/L03_Aneurysm_and_Dissection_When_the_Wall_Fails_Outw_EN.pdf"
-   ]
+   "kept": "Lessons/L03_Aneurysm_and_Dissection_When_the_Wall_Fails_Outward_and_Inwa_EN.pdf",
+   "orphan": "Lessons/L03_Aneurysm_and_Dissection_When_the_Wall_Fails_Outw_EN.pdf",
+   "kept_bytes": 86462,
+   "orphan_bytes": 41006,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 2800,
+   "orphan_chars": 2547,
+   "kept_first_paragraph": "Histology of the Cardiovascular System MedMaster · Cardiovascular System Module · Part 3/3 · Lesson 3: Aneurysm and Dissection: When the Wall Fails Outward and Inward 3. Aneurysm and Dissection: When the Wall Fails Outwa",
+   "orphan_first_paragraph": "Aneurysm and Dissection: When the Wall Fails Outward and Inward When the wall of a large artery gives way, it may stretch outward or split inward, and the two look different under the microscope. The stretched wall An an"
   },
   {
    "part": "cvs ch3 p3",
    "lesson": 5,
-   "rows": [
-    5,
-    20
-   ],
-   "sizes": [
-    86758,
-    43382
-   ],
-   "paths": [
-    "Lessons/L05_Valve_Disease_Histology_Calcific_Myxomatous_Rheumatic_Infect_EN.pdf",
-    "Lessons/L05_Valve_Disease_Histology_Calcific_Myxomatous_Rheu_EN.pdf"
-   ]
+   "kept": "Lessons/L05_Valve_Disease_Histology_Calcific_Myxomatous_Rheumatic_Infect_EN.pdf",
+   "orphan": "Lessons/L05_Valve_Disease_Histology_Calcific_Myxomatous_Rheu_EN.pdf",
+   "kept_bytes": 86758,
+   "orphan_bytes": 43382,
+   "kept_pages": 2,
+   "orphan_pages": 1,
+   "kept_chars": 2664,
+   "orphan_chars": 2682,
+   "kept_first_paragraph": "Histology of the Cardiovascular System MedMaster · Cardiovascular System Module · Part 3/3 · Lesson 5: Valve Disease Histology: Calcific, Myxomatous, Rheumatic, Infected 5. Valve Disease Histology: Calcific, Myxomatous, ",
+   "orphan_first_paragraph": "Valve Disease Histology: Calcific, Myxomatous, Rheumatic, Infected Four diseases damage the valves, and each leaves a different mark in the tissue. The calcified valve A deposit of calcium forms in the core of the flap, "
   },
   {
    "part": "cvs ch3 p3",
    "lesson": 7,
-   "rows": [
-    7,
-    21
-   ],
-   "sizes": [
-    75902,
-    40408
-   ],
-   "paths": [
-    "Lessons/L07_Hypertension_in_the_Vessel_Wall_Hyaline_and_Hyperplastic_Art_EN.pdf",
-    "Lessons/L07_Hypertension_in_the_Vessel_Wall_Hyaline_and_Hype_EN.pdf"
-   ]
+   "kept": "Lessons/L07_Hypertension_in_the_Vessel_Wall_Hyaline_and_Hyperplastic_Art_EN.pdf",
+   "orphan": "Lessons/L07_Hypertension_in_the_Vessel_Wall_Hyaline_and_Hype_EN.pdf",
+   "kept_bytes": 75902,
+   "orphan_bytes": 40408,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 2632,
+   "orphan_chars": 2531,
+   "kept_first_paragraph": "Histology of the Cardiovascular System MedMaster · Cardiovascular System Module · Part 3/3 · Lesson 7: Hypertension in the Vessel Wall: Hyaline and Hyperplastic Arteriolosclerosis 7. Hypertension in the Vessel Wall: Hyal",
+   "orphan_first_paragraph": "Hypertension in the Vessel Wall: Hyaline and Hyperplastic Arteriolosclerosis A long-standing high pressure changes the smallest arteries in two ways, and the difference between them is the speed of the rise. The first ch"
   },
   {
    "part": "cvs ch3 p3",
    "lesson": 14,
-   "rows": [
-    14,
-    22
-   ],
-   "sizes": [
-    88797,
-    41671
-   ],
-   "paths": [
-    "Lessons/L14_Rheumatic_Heart_Disease_From_Aschoff_Body_to_Fish_Mouth_Valv_EN.pdf",
-    "Lessons/L14_Rheumatic_Heart_Disease_From_Aschoff_Body_to_Fis_EN.pdf"
-   ]
+   "kept": "Lessons/L14_Rheumatic_Heart_Disease_From_Aschoff_Body_to_Fish_Mouth_Valv_EN.pdf",
+   "orphan": "Lessons/L14_Rheumatic_Heart_Disease_From_Aschoff_Body_to_Fis_EN.pdf",
+   "kept_bytes": 88797,
+   "orphan_bytes": 41671,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 2444,
+   "orphan_chars": 2563,
+   "kept_first_paragraph": "Histology of the Cardiovascular System MedMaster · Cardiovascular System Module · Part 3/3 · Lesson 14: Rheumatic Heart Disease: From Aschoff Body to Fish-Mouth Valve 14. Rheumatic Heart Disease: From Aschoff Body to Fis",
+   "orphan_first_paragraph": "Rheumatic Heart Disease: From Aschoff Body to Fish-Mouth Valve The heart disease that follows a throat infection leaves a scar in three places, and each of them tells part of the story. The first lesion In the acute stag"
   },
   {
    "part": "cvs ch3 p3",
    "lesson": 18,
-   "rows": [
-    18,
-    23
-   ],
-   "sizes": [
-    79115,
-    41052
-   ],
-   "paths": [
-    "Lessons/L18_Infiltrative_and_Storage_Disease_Amyloid_Iron_and_the_Stiff__EN.pdf",
-    "Lessons/L18_Infiltrative_and_Storage_Disease_Amyloid_Iron_an_EN.pdf"
-   ]
+   "kept": "Lessons/L18_Infiltrative_and_Storage_Disease_Amyloid_Iron_and_the_Stiff__EN.pdf",
+   "orphan": "Lessons/L18_Infiltrative_and_Storage_Disease_Amyloid_Iron_an_EN.pdf",
+   "kept_bytes": 79115,
+   "orphan_bytes": 41052,
+   "kept_pages": 2,
+   "orphan_pages": 1,
+   "kept_chars": 2939,
+   "orphan_chars": 2574,
+   "kept_first_paragraph": "Histology of the Cardiovascular System MedMaster · Cardiovascular System Module · Part 3/3 · Lesson 18: Infiltrative and Storage Disease: Amyloid, Iron and the Stiff Heart 18. Infiltrative and Storage Disease: Amyloid, I",
+   "orphan_first_paragraph": "Infiltrative and Storage Disease: Amyloid, Iron and the Stiff Heart Some diseases fill the heart with material that is not muscle, and the wall becomes stiff rather than weak. The protein deposit In one disease a protein"
   },
   {
    "part": "cvs ch4 p3",
    "lesson": 1,
-   "rows": [
-    1,
-    19
-   ],
-   "sizes": [
-    74003,
-    40715
-   ],
-   "paths": [
-    "Lessons/L01_Rheumatologic_Disease_and_the_Heart_Lupus_Rheumatoid_Sclerod_EN.pdf",
-    "Lessons/L01_Rheumatologic_Disease_and_the_Heart_Lupus_Rheuma_EN.pdf"
-   ]
+   "kept": "Lessons/L01_Rheumatologic_Disease_and_the_Heart_Lupus_Rheumatoid_Sclerod_EN.pdf",
+   "orphan": "Lessons/L01_Rheumatologic_Disease_and_the_Heart_Lupus_Rheuma_EN.pdf",
+   "kept_bytes": 74003,
+   "orphan_bytes": 40715,
+   "kept_pages": 2,
+   "orphan_pages": 1,
+   "kept_chars": 2938,
+   "orphan_chars": 2533,
+   "kept_first_paragraph": "Pathology of the Cardiovascular System MedMaster · Cardiovascular System Module · Part 3/3 · Lesson 1: Rheumatologic Disease and the Heart: Lupus, Rheumatoid, Scleroderma 1. Rheumatologic Disease and the Heart: Lupus, Rh",
+   "orphan_first_paragraph": "Rheumatologic Disease and the Heart: Lupus, Rheumatoid, Scleroderma The diseases that inflame the connective tissue spare no part of the heart, and each of them has a favourite target. The disease of the whole body with "
   },
   {
    "part": "cvs ch4 p3",
    "lesson": 2,
-   "rows": [
-    2,
-    20
-   ],
-   "sizes": [
-    86014,
-    42217
-   ],
-   "paths": [
-    "Lessons/L02_Endocrine_Heart_Disease_Thyroid_Diabetes_Acromegaly_Pheochro_EN.pdf",
-    "Lessons/L02_Endocrine_Heart_Disease_Thyroid_Diabetes_Acromeg_EN.pdf"
-   ]
+   "kept": "Lessons/L02_Endocrine_Heart_Disease_Thyroid_Diabetes_Acromegaly_Pheochro_EN.pdf",
+   "orphan": "Lessons/L02_Endocrine_Heart_Disease_Thyroid_Diabetes_Acromeg_EN.pdf",
+   "kept_bytes": 86014,
+   "orphan_bytes": 42217,
+   "kept_pages": 2,
+   "orphan_pages": 1,
+   "kept_chars": 2661,
+   "orphan_chars": 2634,
+   "kept_first_paragraph": "Pathology of the Cardiovascular System MedMaster · Cardiovascular System Module · Part 3/3 · Lesson 2: Endocrine Heart Disease: Thyroid, Diabetes, Acromegaly, Pheochromocytoma 2. Endocrine Heart Disease: Thyroid, Diabete",
+   "orphan_first_paragraph": "Endocrine Heart Disease: Thyroid, Diabetes, Acromegaly, Pheochromocytoma The hormones control the work of the heart, and a gland that makes too much or too little leaves a mark on it. The overactive thyroid The rate rise"
   },
   {
    "part": "cvs ch4 p3",
    "lesson": 3,
-   "rows": [
-    3,
-    21
-   ],
-   "sizes": [
-    86745,
-    41069
-   ],
-   "paths": [
-    "Lessons/L03_Infiltrative_and_Storage_Disease_Amyloid_Sarcoid_Hemochromat_EN.pdf",
-    "Lessons/L03_Infiltrative_and_Storage_Disease_Amyloid_Sarcoid_EN.pdf"
-   ]
+   "kept": "Lessons/L03_Infiltrative_and_Storage_Disease_Amyloid_Sarcoid_Hemochromat_EN.pdf",
+   "orphan": "Lessons/L03_Infiltrative_and_Storage_Disease_Amyloid_Sarcoid_EN.pdf",
+   "kept_bytes": 86745,
+   "orphan_bytes": 41069,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 2650,
+   "orphan_chars": 2600,
+   "kept_first_paragraph": "Pathology of the Cardiovascular System MedMaster · Cardiovascular System Module · Part 3/3 · Lesson 3: Infiltrative and Storage Disease: Amyloid, Sarcoid, Hemochromatosis 3. Infiltrative and Storage Disease: Amyloid, Sar",
+   "orphan_first_paragraph": "Infiltrative and Storage Disease: Amyloid, Sarcoid, Hemochromatosis Some diseases fill the heart with material that is not muscle, and the wall becomes thick and stiff rather than weak. The protein deposit The protein is"
   },
   {
    "part": "cvs ch4 p3",
    "lesson": 4,
-   "rows": [
-    4,
-    22
-   ],
-   "sizes": [
-    74675,
-    42608
-   ],
-   "paths": [
-    "Lessons/L04_Myocarditis_and_Infectious_Heart_Disease_Viruses_Chagas_Lyme_EN.pdf",
-    "Lessons/L04_Myocarditis_and_Infectious_Heart_Disease_Viruses_EN.pdf"
-   ]
+   "kept": "Lessons/L04_Myocarditis_and_Infectious_Heart_Disease_Viruses_Chagas_Lyme_EN.pdf",
+   "orphan": "Lessons/L04_Myocarditis_and_Infectious_Heart_Disease_Viruses_EN.pdf",
+   "kept_bytes": 74675,
+   "orphan_bytes": 42608,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 2488,
+   "orphan_chars": 2634,
+   "kept_first_paragraph": "Pathology of the Cardiovascular System MedMaster · Cardiovascular System Module · Part 3/3 · Lesson 4: Myocarditis and Infectious Heart Disease: Viruses, Chagas, Lyme, HIV 4. Myocarditis and Infectious Heart Disease: Vir",
+   "orphan_first_paragraph": "Myocarditis and Infectious Heart Disease: Viruses, Chagas, Lyme, HIV An infection can reach the heart by several routes, and the route decides the part of the heart that is damaged. The common viral illness The illness f"
   },
   {
    "part": "cvs ch4 p3",
    "lesson": 5,
-   "rows": [
-    5,
-    23
-   ],
-   "sizes": [
-    86090,
-    41713
-   ],
-   "paths": [
-    "Lessons/L05_The_Kidney_Heart_Axis_Uremic_Pericarditis_CKD_MBD_and_Electr_EN.pdf",
-    "Lessons/L05_The_Kidney_Heart_Axis_Uremic_Pericarditis_CKD_MB_EN.pdf"
-   ]
+   "kept": "Lessons/L05_The_Kidney_Heart_Axis_Uremic_Pericarditis_CKD_MBD_and_Electr_EN.pdf",
+   "orphan": "Lessons/L05_The_Kidney_Heart_Axis_Uremic_Pericarditis_CKD_MB_EN.pdf",
+   "kept_bytes": 86090,
+   "orphan_bytes": 41713,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 2524,
+   "orphan_chars": 2579,
+   "kept_first_paragraph": "Pathology of the Cardiovascular System MedMaster · Cardiovascular System Module · Part 3/3 · Lesson 5: The Kidney-Heart Axis: Uremic Pericarditis, CKD-MBD and Electrolytes 5. The Kidney-Heart Axis: Uremic Pericarditis, C",
+   "orphan_first_paragraph": "The Kidney-Heart Axis: Uremic Pericarditis, CKD-MBD and Electrolytes The kidney and the heart fail together, and each makes the other worse. The effect of the kidney on the heart The kidney holds salt and water, which ra"
   },
   {
    "part": "cvs ch4 p3",
    "lesson": 13,
-   "rows": [
-    13,
-    24
-   ],
-   "sizes": [
-    75559,
-    42876
-   ],
-   "paths": [
-    "Lessons/L13_Chemotherapy_Cardiotoxicity_Anthracyclines_Trastuzumab_and_t_EN.pdf",
-    "Lessons/L13_Chemotherapy_Cardiotoxicity_Anthracyclines_Trast_EN.pdf"
-   ]
+   "kept": "Lessons/L13_Chemotherapy_Cardiotoxicity_Anthracyclines_Trastuzumab_and_t_EN.pdf",
+   "orphan": "Lessons/L13_Chemotherapy_Cardiotoxicity_Anthracyclines_Trast_EN.pdf",
+   "kept_bytes": 75559,
+   "orphan_bytes": 42876,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 2644,
+   "orphan_chars": 2586,
+   "kept_first_paragraph": "Pathology of the Cardiovascular System MedMaster · Cardiovascular System Module · Part 3/3 · Lesson 13: Chemotherapy Cardiotoxicity: Anthracyclines, Trastuzumab and the Rest 13. Chemotherapy Cardiotoxicity: Anthracycline",
+   "orphan_first_paragraph": "Chemotherapy Cardiotoxicity: Anthracyclines, Trastuzumab and the Rest Some drugs that cure a cancer damage the heart, and the damage may appear years after the treatment has ended. The drug that damages the muscle It is "
   },
   {
    "part": "cvs ch4 p3",
    "lesson": 18,
-   "rows": [
-    18,
-    25
-   ],
-   "sizes": [
-    79694,
-    41622
-   ],
-   "paths": [
-    "Lessons/L18_Devices_and_Interventions_Prosthetic_Valves_Stents_Pacemaker_EN.pdf",
-    "Lessons/L18_Devices_and_Interventions_Prosthetic_Valves_Sten_EN.pdf"
-   ]
+   "kept": "Lessons/L18_Devices_and_Interventions_Prosthetic_Valves_Stents_Pacemaker_EN.pdf",
+   "orphan": "Lessons/L18_Devices_and_Interventions_Prosthetic_Valves_Sten_EN.pdf",
+   "kept_bytes": 79694,
+   "orphan_bytes": 41622,
+   "kept_pages": 2,
+   "orphan_pages": 1,
+   "kept_chars": 2875,
+   "orphan_chars": 2561,
+   "kept_first_paragraph": "Pathology of the Cardiovascular System MedMaster · Cardiovascular System Module · Part 3/3 · Lesson 18: Devices and Interventions: Prosthetic Valves, Stents, Pacemakers 18. Devices and Interventions: Prosthetic Valves, S",
+   "orphan_first_paragraph": "Devices and Interventions: Prosthetic Valves, Stents, Pacemakers When a device is placed in the heart or a valve is replaced, the body reacts to it, and the reaction decides how long it lasts. The replaced valve A valve "
   },
   {
    "part": "pall ch2 p3",
    "lesson": 1,
-   "rows": [
-    1,
-    11
-   ],
-   "sizes": [
-    23297,
-    73247
-   ],
-   "paths": [
-    "Lessons/L01_Constipation_Diarrhoea_and_Bowel_Obstruction_EN.pdf",
-    "Lessons/L1_EN.pdf"
-   ]
+   "kept": "Lessons/L01_Constipation_Diarrhoea_and_Bowel_Obstruction_EN.pdf",
+   "orphan": "Lessons/L1_EN.pdf",
+   "kept_bytes": 23297,
+   "orphan_bytes": 73247,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 3179,
+   "orphan_chars": 2114,
+   "kept_first_paragraph": "Lesson 1: Constipation, Diarrhoea and Bowel Obstruction Clinical Rounds: Palliative Care · Symptom Control (Part 3/3) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically verified. Sour",
+   "orphan_first_paragraph": "Symptom Control MedMaster · Clinical Rounds: Palliative Care · Part 3/3 · Lesson 1: Constipation and diarrhea 1. Constipation and diarrhea Constipation Constipation is very common with opioids. Start a stimulant laxative"
   },
   {
    "part": "pall ch3 p1",
    "lesson": 1,
-   "rows": [
-    1,
-    11
-   ],
-   "sizes": [
-    23823,
-    73595
-   ],
-   "paths": [
-    "Lessons/L01_Recognising_the_Dying_Phase_EN.pdf",
-    "Lessons/L1_EN.pdf"
-   ]
+   "kept": "Lessons/L01_Recognising_the_Dying_Phase_EN.pdf",
+   "orphan": "Lessons/L1_EN.pdf",
+   "kept_bytes": 23823,
+   "orphan_bytes": 73595,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 3090,
+   "orphan_chars": 2010,
+   "kept_first_paragraph": "Lesson 1: Recognising the Dying Phase Clinical Rounds: Palliative Care · End of Life Care (Part 1/3) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically verified. Sources: National Ins",
+   "orphan_first_paragraph": "End of Life Care MedMaster · Clinical Rounds: Palliative Care · Part 1/3 · Lesson 1: Recognizing the dying phase 1. Recognizing the dying phase Signs The dying phase often shows increasing sleep, reduced intake, weakness"
   },
   {
    "part": "pall ch3 p2",
    "lesson": 1,
-   "rows": [
-    1,
-    11
-   ],
-   "sizes": [
-    23371,
-    72755
-   ],
-   "paths": [
-    "Lessons/L01_Place_of_Care_and_Hospice_Services_EN.pdf",
-    "Lessons/L1_EN.pdf"
-   ]
+   "kept": "Lessons/L01_Place_of_Care_and_Hospice_Services_EN.pdf",
+   "orphan": "Lessons/L1_EN.pdf",
+   "kept_bytes": 23371,
+   "orphan_bytes": 72755,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 2908,
+   "orphan_chars": 2072,
+   "kept_first_paragraph": "Lesson 1: Place of Care and Hospice Services Clinical Rounds: Palliative Care · End of Life Care (Part 2/3) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically verified. Sources: Natio",
+   "orphan_first_paragraph": "End of Life Care MedMaster · Clinical Rounds: Palliative Care · Part 2/3 · Lesson 1: Hospice and care settings 1. Hospice and care settings Hospice Hospice is care for people with a limited prognosis, often six months or"
   },
   {
    "part": "pall ch3 p3",
    "lesson": 1,
-   "rows": [
-    1,
-    11
-   ],
-   "sizes": [
-    23694,
-    73411
-   ],
-   "paths": [
-    "Lessons/L01_Bereavement_and_Complicated_Grief_EN.pdf",
-    "Lessons/L1_EN.pdf"
-   ]
+   "kept": "Lessons/L01_Bereavement_and_Complicated_Grief_EN.pdf",
+   "orphan": "Lessons/L1_EN.pdf",
+   "kept_bytes": 23694,
+   "orphan_bytes": 73411,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 2886,
+   "orphan_chars": 2129,
+   "kept_first_paragraph": "Lesson 1: Bereavement and Complicated Grief Clinical Rounds: Palliative Care · End of Life Care (Part 3/3) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically verified. Sources: Nation",
+   "orphan_first_paragraph": "End of Life Care MedMaster · Clinical Rounds: Palliative Care · Part 3/3 · Lesson 1: Grief and bereavement 1. Grief and bereavement Normal grief Grief includes sadness, anger, guilt, numbness and yearning. It comes in wa"
   },
   {
    "part": "pall ch4 p1",
    "lesson": 1,
-   "rows": [
-    1,
-    11
-   ],
-   "sizes": [
-    23691,
-    75082
-   ],
-   "paths": [
-    "Lessons/L01_Breaking_Bad_News_the_SPIKES_Approach_EN.pdf",
-    "Lessons/L1_EN.pdf"
-   ]
+   "kept": "Lessons/L01_Breaking_Bad_News_the_SPIKES_Approach_EN.pdf",
+   "orphan": "Lessons/L1_EN.pdf",
+   "kept_bytes": 23691,
+   "orphan_bytes": 75082,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 2750,
+   "orphan_chars": 2156,
+   "kept_first_paragraph": "Lesson 1: Breaking Bad News: the SPIKES Approach Clinical Rounds: Palliative Care · Communication & Ethics (Part 1/3) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically verified. Sour",
+   "orphan_first_paragraph": "Communication & Ethics MedMaster · Clinical Rounds: Palliative Care · Part 1/3 · Lesson 1: Breaking bad news 1. Breaking bad news SPIKES SPIKES is a six-step approach: Setting, Perception, Invitation, Knowledge, Emotions"
   },
   {
    "part": "pall ch4 p2",
    "lesson": 1,
-   "rows": [
-    1,
-    11
-   ],
-   "sizes": [
-    23668,
-    74031
-   ],
-   "paths": [
-    "Lessons/L01_Difficult_Conversations_Anger_Collusion_and_Hint_EN.pdf",
-    "Lessons/L1_EN.pdf"
-   ]
+   "kept": "Lessons/L01_Difficult_Conversations_Anger_Collusion_and_Hint_EN.pdf",
+   "orphan": "Lessons/L1_EN.pdf",
+   "kept_bytes": 23668,
+   "orphan_bytes": 74031,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 2727,
+   "orphan_chars": 2089,
+   "kept_first_paragraph": "Lesson 1: Difficult Conversations: Anger, Collusion and Hints Clinical Rounds: Palliative Care · Communication & Ethics (Part 2/3) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically v",
+   "orphan_first_paragraph": "Communication & Ethics MedMaster · Clinical Rounds: Palliative Care · Part 2/3 · Lesson 1: Difficult conversations 1. Difficult conversations Denial Denial can be a coping style. Do not confront it harshly. Explore what "
   },
   {
    "part": "pall ch4 p3",
    "lesson": 1,
-   "rows": [
-    1,
-    11
-   ],
-   "sizes": [
-    22979,
-    74023
-   ],
-   "paths": [
-    "Lessons/L01_Shared_Decision_Making_EN.pdf",
-    "Lessons/L1_EN.pdf"
-   ]
+   "kept": "Lessons/L01_Shared_Decision_Making_EN.pdf",
+   "orphan": "Lessons/L1_EN.pdf",
+   "kept_bytes": 22979,
+   "orphan_bytes": 74023,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 2587,
+   "orphan_chars": 2189,
+   "kept_first_paragraph": "Lesson 1: Shared Decision Making Clinical Rounds: Palliative Care · Communication & Ethics (Part 3/3) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically verified. Sources: National Ca",
+   "orphan_first_paragraph": "Communication & Ethics MedMaster · Clinical Rounds: Palliative Care · Part 3/3 · Lesson 1: Shared decision making 1. Shared decision making Model Shared decision making combines clinician knowledge of options with patien"
   },
   {
    "part": "pall ch5 p1",
    "lesson": 1,
-   "rows": [
-    1,
-    11
-   ],
-   "sizes": [
-    23184,
-    76171
-   ],
-   "paths": [
-    "Lessons/L01_Principles_of_Paediatric_Palliative_Care_EN.pdf",
-    "Lessons/L1_EN.pdf"
-   ]
+   "kept": "Lessons/L01_Principles_of_Paediatric_Palliative_Care_EN.pdf",
+   "orphan": "Lessons/L1_EN.pdf",
+   "kept_bytes": 23184,
+   "orphan_bytes": 76171,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 2889,
+   "orphan_chars": 2268,
+   "kept_first_paragraph": "Lesson 1: Principles of Paediatric Palliative Care Clinical Rounds: Palliative Care · Pediatric & Geriatric Palliative Care (Part 1/3) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinical",
+   "orphan_first_paragraph": "Pediatric & Geriatric Palliative Care MedMaster · Clinical Rounds: Palliative Care · Part 1/3 · Lesson 1: Principles of Paediatric Palliative Care 1. Principles of Paediatric Palliative Care Scope Palliative care for chi"
   },
   {
    "part": "pall ch5 p2",
    "lesson": 1,
-   "rows": [
-    1,
-    11
-   ],
-   "sizes": [
-    23869,
-    75879
-   ],
-   "paths": [
-    "Lessons/L01_Palliative_Care_in_Older_Adults_EN.pdf",
-    "Lessons/L1_EN.pdf"
-   ]
+   "kept": "Lessons/L01_Palliative_Care_in_Older_Adults_EN.pdf",
+   "orphan": "Lessons/L1_EN.pdf",
+   "kept_bytes": 23869,
+   "orphan_bytes": 75879,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 3044,
+   "orphan_chars": 2120,
+   "kept_first_paragraph": "Lesson 1: Palliative Care in Older Adults Clinical Rounds: Palliative Care · Pediatric & Geriatric Palliative Care (Part 2/3) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically verifi",
+   "orphan_first_paragraph": "Pediatric & Geriatric Palliative Care MedMaster · Clinical Rounds: Palliative Care · Part 2/3 · Lesson 1: Palliative Care in Older Adults 1. Palliative Care in Older Adults Scope and goals Palliative care for older adult"
   },
   {
    "part": "pall ch5 p3",
    "lesson": 1,
-   "rows": [
-    1,
-    11
-   ],
-   "sizes": [
-    23262,
-    76211
-   ],
-   "paths": [
-    "Lessons/L01_Pain_Management_in_Palliative_Care_EN.pdf",
-    "Lessons/L1_EN.pdf"
-   ]
+   "kept": "Lessons/L01_Pain_Management_in_Palliative_Care_EN.pdf",
+   "orphan": "Lessons/L1_EN.pdf",
+   "kept_bytes": 23262,
+   "orphan_bytes": 76211,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 2974,
+   "orphan_chars": 2182,
+   "kept_first_paragraph": "Lesson 1: Pain Management in Palliative Care Clinical Rounds: Palliative Care · Pediatric & Geriatric Palliative Care (Part 3/3) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically ver",
+   "orphan_first_paragraph": "Pediatric & Geriatric Palliative Care MedMaster · Clinical Rounds: Palliative Care · Part 3/3 · Lesson 1: Cancer Pain and Opioid Principles 1. Cancer Pain and Opioid Principles Cancer pain Pain may come from the tumour, "
   },
   {
    "part": "pall ch6 p1",
    "lesson": 1,
-   "rows": [
-    1,
-    11
-   ],
-   "sizes": [
-    23672,
-    76484
-   ],
-   "paths": [
-    "Lessons/L01_Spirituality_and_Meaning_in_Cancer_Care_EN.pdf",
-    "Lessons/L1_EN.pdf"
-   ]
+   "kept": "Lessons/L01_Spirituality_and_Meaning_in_Cancer_Care_EN.pdf",
+   "orphan": "Lessons/L1_EN.pdf",
+   "kept_bytes": 23672,
+   "orphan_bytes": 76484,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 2801,
+   "orphan_chars": 2171,
+   "kept_first_paragraph": "Lesson 1: Spirituality and Meaning in Cancer Care Clinical Rounds: Palliative Care · Spiritual, Cultural & Grief Care (Part 1/3) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically ver",
+   "orphan_first_paragraph": "Spiritual, Cultural & Grief Care MedMaster · Clinical Rounds: Palliative Care · Part 1/3 · Lesson 1: Spirituality and meaning in serious illness 1. Spirituality and meaning in serious illness What spirituality means Many"
   },
   {
    "part": "pall ch6 p2",
    "lesson": 1,
-   "rows": [
-    1,
-    11
-   ],
-   "sizes": [
-    23622,
-    78214
-   ],
-   "paths": [
-    "Lessons/L01_How_Children_Show_Grief_EN.pdf",
-    "Lessons/L1_EN.pdf"
-   ]
+   "kept": "Lessons/L01_How_Children_Show_Grief_EN.pdf",
+   "orphan": "Lessons/L1_EN.pdf",
+   "kept_bytes": 23622,
+   "orphan_bytes": 78214,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 2826,
+   "orphan_chars": 2342,
+   "kept_first_paragraph": "Lesson 1: How Children Show Grief Clinical Rounds: Palliative Care · Spiritual, Cultural & Grief Care (Part 2/3) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically verified. Sources: ",
+   "orphan_first_paragraph": "Spiritual, Cultural & Grief Care MedMaster · Clinical Rounds: Palliative Care · Part 2/3 · Lesson 1: How children's grief differs from adults' 1. How children's grief differs from adults' Short bursts Children show grief"
   },
   {
    "part": "pall ch6 p3",
    "lesson": 1,
-   "rows": [
-    1,
-    11
-   ],
-   "sizes": [
-    23260,
-    76045
-   ],
-   "paths": [
-    "Lessons/L01_Deciding_About_Further_Treatment_EN.pdf",
-    "Lessons/L1_EN.pdf"
-   ]
+   "kept": "Lessons/L01_Deciding_About_Further_Treatment_EN.pdf",
+   "orphan": "Lessons/L1_EN.pdf",
+   "kept_bytes": 23260,
+   "orphan_bytes": 76045,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 2649,
+   "orphan_chars": 1980,
+   "kept_first_paragraph": "Lesson 1: Deciding About Further Treatment Clinical Rounds: Palliative Care · Spiritual, Cultural & Grief Care (Part 3/3) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically verified. ",
+   "orphan_first_paragraph": "Spiritual, Cultural & Grief Care MedMaster · Clinical Rounds: Palliative Care · Part 3/3 · Lesson 1: Making new decisions when cancer is advanced 1. Making new decisions when cancer is advanced Goals can change When canc"
   },
   {
    "part": "pgchest ch3 p1",
    "lesson": 1,
-   "rows": [
-    1,
-    2
-   ],
-   "sizes": [
-    629350,
-    461976
-   ],
-   "paths": [
-    "Lessons/L1_EN.pdf",
-    "Lessons/chest-ch3-p1-L1.pdf"
-   ]
-  },
-  {
-   "part": "pgchest ch5 p3",
-   "lesson": null,
-   "rows": [
-    1,
-    2
-   ],
-   "sizes": [
-    612608,
-    610172
-   ],
-   "paths": [
-    "/dl/chest-ch5-p3-01.pdf",
-    "/dl/chest-ch5-p3-02.pdf"
-   ]
+   "kept": "Lessons/L1_EN.pdf",
+   "orphan": "Lessons/chest-ch3-p1-L1.pdf",
+   "kept_bytes": 629350,
+   "orphan_bytes": 461976,
+   "kept_pages": 9,
+   "orphan_pages": 37,
+   "kept_chars": 23421,
+   "orphan_chars": 83472,
+   "kept_first_paragraph": "Chest — Chapter 3: Interstitial lung disease (Part 1/3) 6 lessons · MYE MED Postgraduate Educational use only — not a substitute for clinical judgement. Nothing here is marked verified. Educational lecture-review draft. ",
+   "orphan_first_paragraph": "M Y E _ N C H E S T · I N T E R S T I T I A L L U N G D I S E A S E · P A R T 1 · L E S S O N 1 Recognising Interstitial Lung Disease 14 parts · self-test at the end of every part · answers at the end of the lesson · MYE"
   },
   {
    "part": "phys ch1 p2",
    "lesson": 9,
-   "rows": [
-    4,
-    6
-   ],
-   "sizes": [
-    2156556,
-    1960225
-   ],
-   "paths": [
-    "Lessons/L9_EN.pdf",
-    "Lessons/L09_Local_Control_of_Blood_Flow_and_Autoregulation_EN.pdf"
-   ]
+   "kept": "Lessons/L9_EN.pdf",
+   "orphan": "Lessons/L09_Local_Control_of_Blood_Flow_and_Autoregulation_EN.pdf",
+   "kept_bytes": 2156556,
+   "orphan_bytes": 1960225,
+   "kept_pages": 25,
+   "orphan_pages": 23,
+   "kept_chars": 58390,
+   "orphan_chars": 51956,
+   "kept_first_paragraph": "M Y E _ N P H Y S I O L O G Y · C A R D I O V A S C U L A R · P A R T 2 · L E S S O N 9 Reading the arterial waveform 14 parts · self-test at the end of every part · answers at the end of the lesson · MYE_N study materia",
+   "orphan_first_paragraph": "M Y E _ N P H Y S I O L O G Y · C A R D I O V A S C U L A R · P A R T 2 · L E S S O N 9 Local control of blood flow and autoregulation 14 parts · self-test at the end of every part · answers at the end of the lesson · MY"
   },
   {
    "part": "phys ch1 p2",
    "lesson": 10,
-   "rows": [
-    10,
-    12
-   ],
-   "sizes": [
-    2108333,
-    1996159
-   ],
-   "paths": [
-    "Lessons/L10_EN.pdf",
-    "Lessons/L10_The_Endothelium_as_an_Organ_EN.pdf"
-   ]
+   "kept": "Lessons/L10_EN.pdf",
+   "orphan": "Lessons/L10_The_Endothelium_as_an_Organ_EN.pdf",
+   "kept_bytes": 2108333,
+   "orphan_bytes": 1996159,
+   "kept_pages": 25,
+   "orphan_pages": 23,
+   "kept_chars": 56448,
+   "orphan_chars": 53138,
+   "kept_first_paragraph": "M Y E _ N P H Y S I O L O G Y · C A R D I O V A S C U L A R · P A R T 2 · L E S S O N 1 0 Oedema: mechanisms and clinical patterns 14 parts · self-test at the end of every part · answers at the end of the lesson · MYE_N ",
+   "orphan_first_paragraph": "M Y E _ N P H Y S I O L O G Y · C A R D I O V A S C U L A R · P A R T 2 · L E S S O N 1 0 The endothelium as an organ 14 parts · self-test at the end of every part · answers at the end of the lesson · MYE_N study materia"
   },
   {
    "part": "phys ch2 p2",
    "lesson": 10,
-   "rows": [
-    10,
-    19
-   ],
-   "sizes": [
-    25580,
-    39295
-   ],
-   "paths": [
-    "Lessons/L10_Oxygen_Delivery_Consumption_and_the_Critical_Thr_EN.pdf",
-    "Lessons/L10_EN.pdf"
-   ]
+   "kept": "Lessons/L10_Oxygen_Delivery_Consumption_and_the_Critical_Thr_EN.pdf",
+   "orphan": "Lessons/L10_EN.pdf",
+   "kept_bytes": 25580,
+   "orphan_bytes": 39295,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 4099,
+   "orphan_chars": 2695,
+   "kept_first_paragraph": "Lesson 10: Oxygen Delivery, Consumption and the Critical Threshold Physiology · Respiratory Physiology (Part 2/2) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically verified. Sources:",
+   "orphan_first_paragraph": "Arterial blood gases: reading a gas in practice An arterial blood gas describes the exchange of gases and the acid-base state at one moment, and it is read in a fixed order. What the sample contains The acidity, which is"
   },
   {
    "part": "phys ch2 p3",
    "lesson": 1,
-   "rows": [
-    1,
-    19
-   ],
-   "sizes": [
-    1983133,
-    220208
-   ],
-   "paths": [
-    "/dl/phys-ch2-p3-L1.pdf",
-    "Lessons/L01_The_pulmonary_circulation_pressures_and_resistan_EN.pdf"
-   ]
+   "kept": "Lessons/L01_The_pulmonary_circulation_pressures_and_resistan_EN.pdf",
+   "orphan": "/dl/phys-ch2-p3-L1.pdf",
+   "kept_bytes": 220208,
+   "orphan_bytes": 1983133,
+   "kept_pages": 20,
+   "orphan_pages": 26,
+   "kept_chars": 40619,
+   "orphan_chars": 59322,
+   "kept_first_paragraph": "M Y E _ N P H Y S I O L O G Y · 2 · P A R T 3 · L E S S O N 1 The pulmonary circulation: pressures and resistance 15 parts · self-test at the end of every part · answers at the end of the lesson · MYE_N study material C ",
+   "orphan_first_paragraph": "M Y E _ N P H Y S I O L O G Y · R E S P I R A T O R Y · P A R T 3 · L E S S O N 1 The pulmonary circulation: pressures and 15 parts · self-test at the end of every part · answers at the end of the lesson · MYE_N study ma"
   },
   {
    "part": "phys ch2 p3",
    "lesson": 2,
-   "rows": [
-    2,
-    20
-   ],
-   "sizes": [
-    1647670,
-    223652
-   ],
-   "paths": [
-    "/dl/phys-ch2-p3-L2.pdf",
-    "Lessons/L02_Distribution_of_blood_flow_and_ventilation_West_EN.pdf"
-   ]
+   "kept": "Lessons/L02_Distribution_of_blood_flow_and_ventilation_West_EN.pdf",
+   "orphan": "/dl/phys-ch2-p3-L2.pdf",
+   "kept_bytes": 223652,
+   "orphan_bytes": 1647670,
+   "kept_pages": 16,
+   "orphan_pages": 22,
+   "kept_chars": 28478,
+   "orphan_chars": 46734,
+   "kept_first_paragraph": "M Y E _ N P H Y S I O L O G Y · 2 · P A R T 3 · L E S S O N 2 Distribution of blood flow and ventilation: West's zones 14 parts · self-test at the end of every part · answers at the end of the lesson · MYE_N study materi",
+   "orphan_first_paragraph": "M Y E _ N P H Y S I O L O G Y · R E S P I R A T O R Y · P A R T 3 · L E S S O N 2 Distribution of blood flow and ventilation: West's 14 parts · self-test at the end of every part · answers at the end of the lesson · MYE_"
   },
   {
    "part": "phys ch2 p3",
    "lesson": 3,
-   "rows": [
-    3,
-    21
-   ],
-   "sizes": [
-    1984515,
-    243972
-   ],
-   "paths": [
-    "/dl/phys-ch2-p3-L3.pdf",
-    "Lessons/L03_Hypoxic_pulmonary_vasoconstriction_and_pulmonary_EN.pdf"
-   ]
+   "kept": "Lessons/L03_Hypoxic_pulmonary_vasoconstriction_and_pulmonary_EN.pdf",
+   "orphan": "/dl/phys-ch2-p3-L3.pdf",
+   "kept_bytes": 243972,
+   "orphan_bytes": 1984515,
+   "kept_pages": 18,
+   "orphan_pages": 25,
+   "kept_chars": 40504,
+   "orphan_chars": 57545,
+   "kept_first_paragraph": "M Y E _ N P H Y S I O L O G Y · 2 · P A R T 3 · L E S S O N 3 Hypoxic pulmonary vasoconstriction and pulmonary hypertension 14 parts · self-test at the end of every part · answers at the end of the lesson · MYE_N study m",
+   "orphan_first_paragraph": "M Y E _ N P H Y S I O L O G Y · R E S P I R A T O R Y · P A R T 3 · L E S S O N 3 Hypoxic pulmonary vasoconstriction and 14 parts · self-test at the end of every part · answers at the end of the lesson · MYE_N study mate"
   },
   {
    "part": "phys ch2 p3",
    "lesson": 5,
-   "rows": [
-    5,
-    22
-   ],
-   "sizes": [
-    1831967,
-    268599
-   ],
-   "paths": [
-    "/dl/phys-ch2-p3-L5.pdf",
-    "Lessons/L05_Pulmonary_function_testing_flow_volume_loops_and_EN.pdf"
-   ]
+   "kept": "Lessons/L05_Pulmonary_function_testing_flow_volume_loops_and_EN.pdf",
+   "orphan": "/dl/phys-ch2-p3-L5.pdf",
+   "kept_bytes": 268599,
+   "orphan_bytes": 1831967,
+   "kept_pages": 18,
+   "orphan_pages": 24,
+   "kept_chars": 36675,
+   "orphan_chars": 53860,
+   "kept_first_paragraph": "M Y E _ N P H Y S I O L O G Y · 2 · P A R T 3 · L E S S O N 5 Pulmonary function testing: flow volume loops and spirometry in practice 14 parts · self-test at the end of every part · answers at the end of the lesson · MY",
+   "orphan_first_paragraph": "M Y E _ N P H Y S I O L O G Y · R E S P I R A T O R Y · P A R T 3 · L E S S O N 5 Pulmonary function testing: flow volume loops 14 parts · self-test at the end of every part · answers at the end of the lesson · MYE_N stu"
   },
   {
    "part": "phys ch2 p3",
    "lesson": 7,
-   "rows": [
-    7,
-    23
-   ],
-   "sizes": [
-    1811463,
-    256208
-   ],
-   "paths": [
-    "/dl/phys-ch2-p3-L7.pdf",
-    "Lessons/L07_Asthma_physiology_of_reversible_airway_obstructi_EN.pdf"
-   ]
+   "kept": "Lessons/L07_Asthma_physiology_of_reversible_airway_obstructi_EN.pdf",
+   "orphan": "/dl/phys-ch2-p3-L7.pdf",
+   "kept_bytes": 256208,
+   "orphan_bytes": 1811463,
+   "kept_pages": 18,
+   "orphan_pages": 24,
+   "kept_chars": 37185,
+   "orphan_chars": 53681,
+   "kept_first_paragraph": "M Y E _ N P H Y S I O L O G Y · 2 · P A R T 3 · L E S S O N 7 Asthma: physiology of reversible airway obstruction 14 parts · self-test at the end of every part · answers at the end of the lesson · MYE_N study material C ",
+   "orphan_first_paragraph": "M Y E _ N P H Y S I O L O G Y · R E S P I R A T O R Y · P A R T 3 · L E S S O N 7 Asthma: physiology of reversible airway 14 parts · self-test at the end of every part · answers at the end of the lesson · MYE_N study mat"
   },
   {
    "part": "phys ch2 p3",
    "lesson": 10,
-   "rows": [
-    10,
-    24
-   ],
-   "sizes": [
-    1576680,
-    287280
-   ],
-   "paths": [
-    "/dl/phys-ch2-p3-L10.pdf",
-    "Lessons/L10_Respiratory_failure_and_the_acute_respiratory_di_EN.pdf"
-   ]
+   "kept": "Lessons/L10_Respiratory_failure_and_the_acute_respiratory_di_EN.pdf",
+   "orphan": "/dl/phys-ch2-p3-L10.pdf",
+   "kept_bytes": 287280,
+   "orphan_bytes": 1576680,
+   "kept_pages": 21,
+   "orphan_pages": 20,
+   "kept_chars": 46239,
+   "orphan_chars": 45252,
+   "kept_first_paragraph": "M Y E _ N P H Y S I O L O G Y · 2 · P A R T 3 · L E S S O N 1 0 Respiratory failure and the acute respiratory distress syndrome 7 parts · self-test at the end of every part · answers at the end of the lesson · MYE_N stud",
+   "orphan_first_paragraph": "M Y E _ N P H Y S I O L O G Y · R E S P I R A T O R Y · P A R T 3 · L E S S O N 1 0 Respiratory failure and the acute respiratory 6 parts · self-test at the end of every part · answers at the end of the lesson · MYE_N st"
   },
   {
    "part": "phys ch2 p3",
    "lesson": 12,
-   "rows": [
-    12,
-    25
-   ],
-   "sizes": [
-    1561958,
-    345691
-   ],
-   "paths": [
-    "/dl/phys-ch2-p3-L12.pdf",
-    "Lessons/L12_Sleep_and_breathing_obstructive_sleep_apnoea_and_EN.pdf"
-   ]
+   "kept": "Lessons/L12_Sleep_and_breathing_obstructive_sleep_apnoea_and_EN.pdf",
+   "orphan": "/dl/phys-ch2-p3-L12.pdf",
+   "kept_bytes": 345691,
+   "orphan_bytes": 1561958,
+   "kept_pages": 23,
+   "orphan_pages": 20,
+   "kept_chars": 47877,
+   "orphan_chars": 44989,
+   "kept_first_paragraph": "M Y E _ N P H Y S I O L O G Y · 2 · P A R T 3 · L E S S O N 1 2 Sleep and breathing: obstructive sleep apnoea and sleep related disorders 7 parts · self-test at the end of every part · answers at the end of the lesson · ",
+   "orphan_first_paragraph": "M Y E _ N P H Y S I O L O G Y · R E S P I R A T O R Y · P A R T 3 · L E S S O N 1 2 Sleep and breathing: obstructive sleep apnoea 6 parts · self-test at the end of every part · answers at the end of the lesson · MYE_N st"
   },
   {
    "part": "phys ch2 p3",
    "lesson": 14,
-   "rows": [
-    14,
-    26
-   ],
-   "sizes": [
-    2116672,
-    388524
-   ],
-   "paths": [
-    "/dl/phys-ch2-p3-L14.pdf",
-    "Lessons/L14_The_lung_through_life_ageing_pregnancy_smoking_a_EN.pdf"
-   ]
+   "kept": "Lessons/L14_The_lung_through_life_ageing_pregnancy_smoking_a_EN.pdf",
+   "orphan": "/dl/phys-ch2-p3-L14.pdf",
+   "kept_bytes": 388524,
+   "orphan_bytes": 2116672,
+   "kept_pages": 23,
+   "orphan_pages": 24,
+   "kept_chars": 52875,
+   "orphan_chars": 60567,
+   "kept_first_paragraph": "M Y E _ N P H Y S I O L O G Y · 2 · P A R T 3 · L E S S O N 1 4 The lung through life: ageing, pregnancy, smoking and training 7 parts · self-test at the end of every part · answers at the end of the lesson · MYE_N study",
+   "orphan_first_paragraph": "M Y E _ N P H Y S I O L O G Y · R E S P I R A T O R Y · P A R T 3 · L E S S O N 1 4 The lung through life: ageing, pregnancy, 7 parts · self-test at the end of every part · answers at the end of the lesson · MYE_N study "
   },
   {
    "part": "phys ch2 p3",
    "lesson": 17,
-   "rows": [
-    17,
-    27
-   ],
-   "sizes": [
-    1991528,
-    273698
-   ],
-   "paths": [
-    "/dl/phys-ch2-p3-L17.pdf",
-    "Lessons/L17_Arterial_blood_gas_interpretation_worked_example_EN.pdf"
-   ]
+   "kept": "Lessons/L17_Arterial_blood_gas_interpretation_worked_example_EN.pdf",
+   "orphan": "/dl/phys-ch2-p3-L17.pdf",
+   "kept_bytes": 273698,
+   "orphan_bytes": 1991528,
+   "kept_pages": 23,
+   "orphan_pages": 24,
+   "kept_chars": 50113,
+   "orphan_chars": 56231,
+   "kept_first_paragraph": "M Y E _ N P H Y S I O L O G Y · 2 · P A R T 3 · L E S S O N 1 7 Arterial blood gas interpretation: worked examples 7 parts · self-test at the end of every part · answers at the end of the lesson · MYE_N study material C ",
+   "orphan_first_paragraph": "M Y E _ N P H Y S I O L O G Y · R E S P I R A T O R Y · P A R T 3 · L E S S O N 1 7 Arterial blood gas interpretation: worked 7 parts · self-test at the end of every part · answers at the end of the lesson · MYE_N study "
   },
   {
    "part": "phys ch2 p3",
    "lesson": 18,
-   "rows": [
-    18,
-    28
-   ],
-   "sizes": [
-    2172011,
-    299210
-   ],
-   "paths": [
-    "/dl/phys-ch2-p3-L18.pdf",
-    "Lessons/L18_Clinical_correlations_and_exam_pearls_respirator_EN.pdf"
-   ]
+   "kept": "Lessons/L18_Clinical_correlations_and_exam_pearls_respirator_EN.pdf",
+   "orphan": "/dl/phys-ch2-p3-L18.pdf",
+   "kept_bytes": 299210,
+   "orphan_bytes": 2172011,
+   "kept_pages": 24,
+   "orphan_pages": 24,
+   "kept_chars": 53992,
+   "orphan_chars": 60973,
+   "kept_first_paragraph": "M Y E _ N P H Y S I O L O G Y · 2 · P A R T 3 · L E S S O N 1 8 Clinical correlations and exam pearls: respiratory physiology 7 parts · self-test at the end of every part · answers at the end of the lesson · MYE_N study ",
+   "orphan_first_paragraph": "M Y E _ N P H Y S I O L O G Y · R E S P I R A T O R Y · P A R T 3 · L E S S O N 1 8 Clinical correlations and exam pearls: respiratory 7 parts · self-test at the end of every part · answers at the end of the lesson · MYE"
   },
   {
    "part": "phys ch3 p1",
    "lesson": 10,
-   "rows": [
-    10,
-    19
-   ],
-   "sizes": [
-    26072,
-    41731
-   ],
-   "paths": [
-    "Lessons/L10_Renal_Endocrine_Functions_EN.pdf",
-    "Lessons/L10_EN.pdf"
-   ]
+   "kept": "Lessons/L10_Renal_Endocrine_Functions_EN.pdf",
+   "orphan": "Lessons/L10_EN.pdf",
+   "kept_bytes": 26072,
+   "orphan_bytes": 41731,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 4031,
+   "orphan_chars": 2667,
+   "kept_first_paragraph": "Lesson 10: Renal Endocrine Functions Physiology · Renal Physiology (Part 1/2) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically verified. Sources: Hall JE, Hall ME. Guyton and Hall T",
+   "orphan_first_paragraph": "The kidney as an endocrine organ The kidney is an endocrine organ as well as a filter, and its hormones explain several of the changes seen in kidney disease. What it makes A hormone that drives the production of red cel"
   },
   {
    "part": "phys ch3 p2",
    "lesson": 8,
-   "rows": [
-    8,
-    20
-   ],
-   "sizes": [
-    25449,
-    39576
-   ],
-   "paths": [
-    "Lessons/L08_Tubular_Transport_Mechanisms_by_Segment_EN.pdf",
-    "Lessons/L8_EN.pdf"
-   ]
+   "kept": "Lessons/L08_Tubular_Transport_Mechanisms_by_Segment_EN.pdf",
+   "orphan": "Lessons/L8_EN.pdf",
+   "kept_bytes": 25449,
+   "orphan_bytes": 39576,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 3992,
+   "orphan_chars": 2728,
+   "kept_first_paragraph": "Lesson 8: Tubular Transport Mechanisms by Segment Physiology · Renal Physiology (Part 2/2) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically verified. Sources: Hall JE, Hall ME. Guyt",
+   "orphan_first_paragraph": "Sodium and water balance: volume, osmolality and their control Sodium and water are controlled by two different systems, and confusing them is the commonest error in reading a fluid problem. The two questions The volume "
   },
   {
    "part": "phys ch3 p2",
    "lesson": 9,
-   "rows": [
-    9,
-    21
-   ],
-   "sizes": [
-    25692,
-    40945
-   ],
-   "paths": [
-    "Lessons/L09_Urea_Recycling_and_the_Medullary_Osmotic_Gradien_EN.pdf",
-    "Lessons/L9_EN.pdf"
-   ]
+   "kept": "Lessons/L09_Urea_Recycling_and_the_Medullary_Osmotic_Gradien_EN.pdf",
+   "orphan": "Lessons/L9_EN.pdf",
+   "kept_bytes": 25692,
+   "orphan_bytes": 40945,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 3840,
+   "orphan_chars": 2479,
+   "kept_first_paragraph": "Lesson 9: Urea Recycling and the Medullary Osmotic Gradient Physiology · Renal Physiology (Part 2/2) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically verified. Sources: Hall JE, Hal",
+   "orphan_first_paragraph": "Potassium handling and the effects of its disturbance Potassium is mostly inside the cells, and its level in the blood is a poor guide to the total in the body. Where it is Most of the potassium is inside the cells, wher"
   },
   {
    "part": "phys ch3 p2",
    "lesson": 10,
-   "rows": [
-    10,
-    19
-   ],
-   "sizes": [
-    25310,
-    41014
-   ],
-   "paths": [
-    "Lessons/L10_Free_Water_Clearance_and_Urine_Osmolality_EN.pdf",
-    "Lessons/L10_EN.pdf"
-   ]
+   "kept": "Lessons/L10_Free_Water_Clearance_and_Urine_Osmolality_EN.pdf",
+   "orphan": "Lessons/L10_EN.pdf",
+   "kept_bytes": 25310,
+   "orphan_bytes": 41014,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 3668,
+   "orphan_chars": 2667,
+   "kept_first_paragraph": "Lesson 10: Free Water Clearance and Urine Osmolality Physiology · Renal Physiology (Part 2/2) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically verified. Sources: Hall JE, Hall ME. G",
+   "orphan_first_paragraph": "Reading a urea, creatinine and electrolyte panel A urea, creatinine and electrolyte panel is a small set of numbers that answers a small set of questions, and reading it in order keeps the answer short. What each value d"
   },
   {
    "part": "phys ch5 p1",
    "lesson": 9,
-   "rows": [
-    9,
-    20
-   ],
-   "sizes": [
-    26133,
-    40412
-   ],
-   "paths": [
-    "Lessons/L09_Haemoglobin_Variants_and_Sickle_Cell_Physiology_EN.pdf",
-    "Lessons/L9_EN.pdf"
-   ]
+   "kept": "Lessons/L09_Haemoglobin_Variants_and_Sickle_Cell_Physiology_EN.pdf",
+   "orphan": "Lessons/L9_EN.pdf",
+   "kept_bytes": 26133,
+   "orphan_bytes": 40412,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 4251,
+   "orphan_chars": 2524,
+   "kept_first_paragraph": "Lesson 9: Haemoglobin Variants and Sickle Cell Physiology Physiology · Blood Physiology (Part 1/2) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically verified. Sources: Hall JE, Hall ",
+   "orphan_first_paragraph": "Reading a blood count and film: indices in practice A blood count is a set of numbers and a film is a picture, and the two are read together because each explains the other. The numbers The haemoglobin describes the amou"
   },
   {
    "part": "phys ch5 p1",
    "lesson": 10,
-   "rows": [
-    10,
-    19
-   ],
-   "sizes": [
-    25541,
-    40869
-   ],
-   "paths": [
-    "Lessons/L10_Thalassaemia_Physiology_EN.pdf",
-    "Lessons/L10_EN.pdf"
-   ]
+   "kept": "Lessons/L10_Thalassaemia_Physiology_EN.pdf",
+   "orphan": "Lessons/L10_EN.pdf",
+   "kept_bytes": 25541,
+   "orphan_bytes": 40869,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 3883,
+   "orphan_chars": 2682,
+   "kept_first_paragraph": "Lesson 10: Thalassaemia Physiology Physiology · Blood Physiology (Part 1/2) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically verified. Sources: Hall JE, Hall ME. Guyton and Hall Tex",
+   "orphan_first_paragraph": "Anaemia in pregnancy, childhood and chronic disease Anaemia appears at different ages and in different settings, and the likely cause changes with the setting. In pregnancy The plasma volume rises more than the red cell "
   },
   {
    "part": "phys ch5 p2",
    "lesson": 9,
-   "rows": [
-    9,
-    20
-   ],
-   "sizes": [
-    25287,
-    41005
-   ],
-   "paths": [
-    "Lessons/L09_Neutrophil_Function_and_Phagocyte_Disorders_EN.pdf",
-    "Lessons/L9_EN.pdf"
-   ]
+   "kept": "Lessons/L09_Neutrophil_Function_and_Phagocyte_Disorders_EN.pdf",
+   "orphan": "Lessons/L9_EN.pdf",
+   "kept_bytes": 25287,
+   "orphan_bytes": 41005,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 3807,
+   "orphan_chars": 2613,
+   "kept_first_paragraph": "Lesson 9: Neutrophil Function and Phagocyte Disorders Physiology · Blood Physiology (Part 2/2) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically verified. Sources: Hall JE, Hall ME. ",
+   "orphan_first_paragraph": "Inflammation, cytokines and the acute-phase response Inflammation is the response of the body to injury and infection, and its chemical signals explain the changes seen in the blood. What the signals do They are released"
   },
   {
    "part": "phys ch5 p2",
    "lesson": 10,
-   "rows": [
-    10,
-    19
-   ],
-   "sizes": [
-    25108,
-    41438
-   ],
-   "paths": [
-    "Lessons/L10_The_Complement_System_EN.pdf",
-    "Lessons/L10_EN.pdf"
-   ]
+   "kept": "Lessons/L10_The_Complement_System_EN.pdf",
+   "orphan": "Lessons/L10_EN.pdf",
+   "kept_bytes": 25108,
+   "orphan_bytes": 41438,
+   "kept_pages": 1,
+   "orphan_pages": 1,
+   "kept_chars": 3644,
+   "orphan_chars": 2640,
+   "kept_first_paragraph": "Lesson 10: The Complement System Physiology · Blood Physiology (Part 2/2) · MYE MED Educational use only, not a substitute for clinical judgement. Not clinically verified. Sources: Hall JE, Hall ME. Guyton and Hall Textb",
+   "orphan_first_paragraph": "Transfusion reactions and their prevention A transfusion reaction is a response to blood that the body does not accept, and recognising it early is what limits the harm. The kinds of reaction A reaction in which the red "
   }
  ]
 }

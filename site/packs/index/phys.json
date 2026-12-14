@@ -6,28 +6,6 @@
      "part_en": "Part1 Cardiac",
      "lessons": [
       {
-       "n": 1,
-       "title_en": "Overview and functional anatomy of cardiac muscle",
-       "title_ar": "نظرة عامة والتشريح الوظيفي لعضلة القلب",
-       "en": "/dl/phys-ch1-p1-L1.pdf",
-       "words_en": 14246,
-       "words_ar": 229,
-       "pages": 31,
-       "bytes": 2807003,
-       "measured_by": "pymupdf 1.28.2"
-      },
-      {
-       "n": 2,
-       "title_en": "Resting membrane potential and the ventricular action potential",
-       "title_ar": "جهد الراحة وجهد الفعل في البطين",
-       "en": "/dl/phys-ch1-p1-L2.pdf",
-       "words_en": 7982,
-       "words_ar": 312,
-       "pages": 20,
-       "bytes": 1657504,
-       "measured_by": "pymupdf 1.28.2"
-      },
-      {
        "n": 3,
        "title_en": "Pacemaker tissue and automaticity",
        "title_ar": "خلايا ضبط النظم (Pacemaker) والتلقائية",
@@ -58,17 +36,6 @@
        "words_ar": 248,
        "pages": 20,
        "bytes": 1623918,
-       "measured_by": "pymupdf 1.28.2"
-      },
-      {
-       "n": 6,
-       "title_en": "The electrocardiogram (ECG)",
-       "title_ar": "تخطيط القلب الكهربائي (ECG)",
-       "en": "/dl/phys-ch1-p1-L6.pdf",
-       "words_en": 7633,
-       "words_ar": 367,
-       "pages": 21,
-       "bytes": 1562264,
        "measured_by": "pymupdf 1.28.2"
       },
       {
@@ -134,15 +101,6 @@
        "measured_by": "pymupdf 1.28.2"
       },
       {
-       "n": 13,
-       "title_en": "Valvular disease physiology: pressure and volume overload",
-       "en": "/dl/phys-ch1-p1-L13.pdf",
-       "pages": 20,
-       "bytes": 1736052,
-       "words_en": 7935,
-       "measured_by": "pymupdf 1.28.2"
-      },
-      {
        "n": 14,
        "title_en": "Autonomic control and cardiac reflexes",
        "en": "/dl/phys-ch1-p1-L14.pdf",
@@ -170,15 +128,6 @@
        "measured_by": "pymupdf 1.28.2"
       },
       {
-       "n": 17,
-       "title_en": "Assessing cardiac function: from ejection fraction to biomarkers",
-       "en": "/dl/phys-ch1-p1-L17.pdf",
-       "pages": 20,
-       "bytes": 1624538,
-       "words_en": 8030,
-       "measured_by": "pymupdf 1.28.2"
-      },
-      {
        "n": 18,
        "title_en": "Cardiac physiology: cases and exam revision",
        "en": "/dl/phys-ch1-p1-L18.pdf",
@@ -188,7 +137,7 @@
        "measured_by": "pymupdf 1.28.2"
       },
       {
-       "n": 19,
+       "n": 1,
        "title_en": "Overview and functional anatomy of cardiac",
        "en": "Lessons/L01_Overview_and_functional_anatomy_of_cardiac_muscl_EN.pdf",
        "words_en": 14246,
@@ -196,7 +145,7 @@
        "measured_by": "pymupdf 1.28.2"
       },
       {
-       "n": 20,
+       "n": 2,
        "title_en": "Resting membrane potential and the ventricular",
        "en": "Lessons/L02_Resting_membrane_potential_and_the_ventricular_a_EN.pdf",
        "words_en": 7982,
@@ -204,7 +153,7 @@
        "measured_by": "pymupdf 1.28.2"
       },
       {
-       "n": 21,
+       "n": 6,
        "title_en": "The electrocardiogram",
        "en": "Lessons/L06_The_electrocardiogram_ECG_EN.pdf",
        "words_en": 7633,
@@ -212,7 +161,7 @@
        "measured_by": "pymupdf 1.28.2"
       },
       {
-       "n": 22,
+       "n": 13,
        "title_en": "Valvular disease physiology: pressure and",
        "en": "Lessons/L13_Valvular_Disease_Physiology_Pressure_and_Volume_EN.pdf",
        "words_en": 7935,
@@ -220,7 +169,7 @@
        "measured_by": "pymupdf 1.28.2"
       },
       {
-       "n": 23,
+       "n": 17,
        "title_en": "Assessing cardiac function: from ejection",
        "en": "Lessons/L17_Assessing_Cardiac_Function_From_Ejection_Fractio_EN.pdf",
        "words_en": 8030,
