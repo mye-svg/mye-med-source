@@ -114,9 +114,12 @@ def main():
         if f.lower().endswith('.zip'):
             with zipfile.ZipFile(os.path.join(a.downloads, f)) as z:
                 inner = [n for n in z.namelist() if n.lower().endswith('.pdf')]
-            if len(inner) == 1:
-                expanded.append({'file': os.path.basename(inner[0]), 'in_zip': os.path.join(a.downloads, f),
-                                 'inner': inner[0]})
+            if inner:
+                # A package can carry several lesson folders (5/1 L1 and L2 arrived together), so every
+                # PDF inside is placed on its own rather than the package being skipped.
+                for name in inner:
+                    expanded.append({'file': os.path.basename(name), 'in_zip': os.path.join(a.downloads, f),
+                                     'inner': name})
                 continue
             expanded.append({'file': f, 'unexpanded': True}); continue
         expanded.append(p)

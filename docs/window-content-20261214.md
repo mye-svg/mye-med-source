@@ -163,4 +163,5 @@ resolve to the new members and no row may lose a path it already had.
 
 | file | pages | sha256 | note |
 | --- | --- | --- | --- |
-| pgfamilymedicine-ch5-p1-L1-fb807bf0.zip (fami-ch5-p1-L1.pdf) | 34 | 937d7844...846a | 6.123, 24 pass / 4 declared skips. Healthy Child Programme part 2 and the WHO growth standards, both facts-only with the licence position recorded |
+| pgfamilymedicine-ch5-p1-L1-L2-8b756571.zip (part5_1/L1/fami-ch5-p1-L1.pdf) | 34 | 937d7844...846a | 6.123, 24 pass / 4 declared skips. Healthy Child Programme part 2 and the WHO growth standards, facts-only. The regenerated build is BYTE-IDENTICAL to the single-lesson zip sent earlier, so this row replaces that one without changing what ships |
+| pgfamilymedicine-ch5-p1-L1-L2-8b756571.zip (part5_1/L2/fami-ch5-p1-L2.pdf) | 34 | 77fcd44c...b8a6 | 6.123, green. gov.uk pages with no licence statement recorded as cited-only; the WHO fact sheet cited with no wording reused |
