@@ -34,7 +34,7 @@ must never go out again.
 | --- | --- | --- | --- |
 | msk-ch1-p3-L13-c50915cb.pdf | 29 | 4f63c8f3...715a | 6.106 rebuild, supersedes the 6.104 build 65cd2a5a |
 | msk-ch1-p3-L14-85251019.pdf | 27 | 58a93a52...f074 | 6.107 first build, 27 pass / 1 expected skip |
-| msk-ch1-p3-L15-33cbbb63.pdf | 38 | a687df43...96da | 6.109, 27 pass / 1 expected skip. Cites three PMC articles, one of them CC BY-NC, for facts with nothing reproduced, plus NICE NG59 and Gray's 1918 |
+| msk-ch1-p3-L15-4ffd30d9.pdf | 38 | 3e8b06c1...ac3f | 6.110, supersedes the 6.109 build a687df43; cord anatomy now sourced from Gray's 1918, two sentences left as declared absence |
 
 The earlier msk L13 built on 6.104 (65cd2a5a) and the Wikipedia-sourced version must never deploy.
 
