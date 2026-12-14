@@ -67,18 +67,25 @@ something else - the question bank's own sections, say - the extra four are not 
 
 ## What the count means
 
-The new chapter is not half the depth per topic. 199 pages over 51 topics is 3.9 pages a topic;
-115 over 30 sections is 3.8 pages a section. It is the same depth in fewer, wider sections - each
-new section carries about 1.7 live topics.
+Do the arithmetic before the reassurance, because the first version of this section got it wrong:
+
+- the live chapter: **199 pages over 47 listed topics = 4.2 pages a topic**.
+- the new chapter: **115 pages over 30 sections = 3.8 pages a section**.
+- but the 30 new sections absorb 47 live topics, so a new section carries **about 1.6 live topics**.
+- effective depth per live topic in the new chapter: **3.8 / 1.6 = 2.4 pages**, against 4.2 today.
+
+So the rewrite is **roughly 57% of the live depth per topic**, not the same depth in wider sections. That
+is a real difference and it is the number that matters for a replacement decision: a student who reads
+the new chapter gets every subject, at about half the pages each.
 
 The compression is uneven. The worst is immunodeficiency: live 4.1, 4.2 and 4.3 (the pattern, the
 antibody deficiencies, the T cell and combined defects) become one section, 2.6 Primary
-immunodeficiencies. Next is the lupus: 2.2 and 2.3 become 2.2 alone, so the kidney and the
-antiphospholipid syndrome ride inside a general SLE section.
+immunodeficiencies - three topics' worth of pages in one section's worth. Next is the lupus: 2.2 and 2.3
+become 2.2 alone, so the kidney and the antiphospholipid syndrome ride inside a general SLE section.
 
 The one live topic with no counterpart of any kind is **2.7 The systemic diseases compared**, a
-comparative section that puts lupus, RA, Sjogren and scleroderma side by side. The new chapter has
-each disease but no section that compares them.
+comparative section that puts lupus, RA, Sjogren and scleroderma side by side. The new chapter has each
+disease but no section that compares them.
 
 New material with no live counterpart: **3.5 Cytokines in disease**.
 
