@@ -161,6 +161,14 @@ if [ "$STAGE" = "gates" ]; then
   exit 0
 fi
 [ "$STAGE" = "deploy" ] || run_gates
+# One source of truth for _routes.json. On 14 Dec 2026 two trees shipped two different
+# copies - the local build did not exclude /packs/*, the CI tree did - so whoever deployed
+# decided whether every pack zip cost a Function invocation. Nobody noticed until the
+# account's daily request limit was spent. This refuses rather than warns.
+if ! python3 "$(dirname "$0")/check_routes.py" --tree .; then
+  echo "DEPLOY FAILED: the tree's _routes.json is not the canonical list (tools/deploy/_routes.canonical.json)"
+  exit 23
+fi
 OUT=$("$WR" pages deploy . --project-name="$PROJ" --branch main --commit-dirty=true 2>&1)
 RC=$?
 echo "$OUT" | tail -12
