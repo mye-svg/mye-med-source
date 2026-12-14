@@ -52,3 +52,9 @@ The earlier msk L13 built on 6.104 (65cd2a5a) and the Wikipedia-sourced version 
 | file | pages | sha256 | note |
 | --- | --- | --- | --- |
 | pgsurg-ch1-L3-preoperative-assessment-a2549956.pdf | 53 | f94c043d...4579 | 6.110, 28 gates pass / 0 skip / 0 fail. Re-sourced version: replaces any earlier L3 of this lesson. Three CC BY papers; two claims lost their support in the swap and were removed rather than softened |
+
+## anat ch5 p2
+
+| file | pages | sha256 | note |
+| --- | --- | --- | --- |
+| anat-ch5-p2-L14-5175f106.pdf | 22 | a044f7e4...26a0 | 6.110, 24 pass / 4 skip / 0 fail. The four skips are the network gates run offline after the live refs sweep timed out on five hosts, so the reference urls are UNCHECKED, not passed - declared in the lane's folder |
