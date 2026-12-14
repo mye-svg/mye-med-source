@@ -35,6 +35,14 @@ invocations came from each prefix" cannot be read from analytics. The split has 
 measured another way - and the cheapest instrument is the change itself: ship the routing
 change and read the new daily total.
 
+## The constraint that bites first
+
+Wrangler refuses a `_routes.json` whose exclude list holds a splat rule and a more specific
+rule at once: "Overlapping rules found. Please make sure that rules ending with a splat
+(eg. \"/api/*\") don't overlap any other rules (eg. \"/api/foo\")". So `/packs/*` and
+`/packs/index/*` can never both be excluded. With the gate staying routed under `/packs/*`,
+`/packs/index/*` is the one that can be excluded, and it is.
+
 ## Options
 
 **A. Invert the include list to the real Function routes.** Replace `include: ["/*"]` with the
