@@ -1,5 +1,29 @@
 # The deploy window after the 14 Dec Pages Functions outage
 
+## Why the site went dark (established 11:31)
+
+The account is on the Workers Free plan, whose daily request limit is 100,000 for the whole
+account, resetting at midnight UTC. Pages Functions invocations count toward it and are
+counted in a separate dataset from the named workers - pagesFunctionsInvocationsAdaptiveGroups,
+not workersInvocationsAdaptive. Measured: 13 Dec 103,740, 14 Dec 111,112 by 11:30, of which
+mye-med's production worker alone was 109,181. Past the limit Cloudflare answers 1027 and
+fails open: "Requests behave as if no Worker is configured" (workers/platform/limits), which
+is exactly what we saw - static assets served, every Function bypassed, deployments still
+reporting success.
+
+So the window opens when the quota resets, 00:00 UTC (02:00 EET), not when anything is fixed.
+
+## Spend the fresh quota carefully
+
+Every probe in the window is a Function invocation against a budget that just refilled:
+- the gates stage is about 2,032 requests. Run it once, and do not re-run it without changing
+  something first.
+- reader_coverage.py is 1,532. Run it once, after the deploy.
+- /packs/*, /dl/*, /notes/* and /paid-packs/* are not in _routes.json's exclude list, so every
+  static download is a Function invocation too. Excluding those four prefixes is the change
+  that stops normal traffic from spending the quota, and it needs the owner's word.
+
+
 Everything below happens in one window, once /apk stops answering the static 404 and
 /pf/ serves again. Nothing here runs before that.
 
