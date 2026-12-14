@@ -316,3 +316,53 @@ the pen drawing on the forehead).
 The measurement is over the live shards and data.json: 36,604 cards, 17,063 with a non-empty img,
 19,541 without. Every img URL that is set resolves — 80 sampled at random and all 432
 picture-asking cards with an image returned 200 — so the gap is the 15 cards, not broken files.
+
+## 6. A store the app loads is not a field the app reads
+
+On 14 Dec 2026 five stores described the same part's page count and disagreed:
+`packs/index/<subject>.json` rows, `packs/index/partpdfs.json`,
+`packs/content-index.json`, the root `content-index.json`, and
+`data/content-standard.json`. Three of them claimed 13, 36 and 75 pages for one
+part whose pack serves 550.
+
+The question that decided the urgency was not which number was right, it was
+which one a student sees. Tracing it: `js/app.js` sets `PACKBASE="packs/"` and
+fetches `packs/content-index.json` into `PACKIDX`, then reads only
+`PACKIDX.subjects` and `PACKIDX.flags`. It never reads `PACKIDX.partpdfs`. No
+JavaScript or HTML file in the tree mentions `partpdfs` at all, and nothing
+reads the root `content-index.json`.
+
+**Rule:** before repairing a derived store, grep for who reads the field, not
+just who reads the file. "The app loads this file" and "the app shows this
+number" are different claims, and only the second one is urgent. Recomputing a
+store from the packs is housekeeping; it needs the packs, not a rebuild.
+
+**Corollary, learned the same night:** a regex that parses a pack name must
+allow a hyphen in the subject. `int-med-ch1-p3.zip` silently vanished from a
+census because the pattern was `[A-Za-z0-9]+`, which made a part that the site
+serves look like an orphaned row set.
+
+## 7. Pages caps every static file at 25 MiB, not just the zips
+
+A 545-page merged document inside a pack pushed `packs/anat-ch1-p1.zip` to
+34.9 MiB and wrangler refused the deploy: "Pages only supports files up to
+25 MiB in size". Moving the merge out of the zip did not help on its own: the
+loose file was 55 MiB and was refused for the same reason. The limit is per
+static file, wherever it sits.
+
+The shape that works is the one `functions/pf/[[path]].js` already documents:
+the merge lives beside the zip at `packs/<s>/ch<C>/p<P>/merged_EN.pdf`, the zip
+carries only the lessons, and `/pf` prefers the loose file. Ghostscript at
+250 dpi with duplicate images detected took that document from 55.0 MiB to
+11.11 MiB with the page count unchanged and the text still text, and the three
+image-heaviest pages (a drawn diagram, a scanned atlas plate, a greyscale
+ultrasound with a table) still read cleanly at print size.
+
+`check_merged_identity.py` did not know that shape and refused every pack using
+it - seven packs were already using it. It now judges the loose merge and still
+fails a pack that has neither, which was proven by hiding the loose file and
+watching the gate refuse.
+
+**Rule:** a gate that refuses the mechanism the code provides will keep doing
+it. When a platform limit forces a structural change, the gate is part of the
+change, and it needs a case that must still fail.
