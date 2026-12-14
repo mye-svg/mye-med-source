@@ -467,3 +467,30 @@ is not made on a guess.
 **A 401 is not a missing file.** /dl/ answers 401 before it looks for the asset, so five
 rows pointing at absent files look healthy to an anonymous probe. Only a check against
 the tree can tell a gated file from a missing one.
+
+## 11. phys ch4 p3 published: seven lessons, and a hash where a size could not tell
+
+On 14 Dec 2026 phys ch4 p3 went live as seven lesson rows, L06 to L12, each read back
+from the site: 200, the row's byte count, the row's page count, and the sha256 of the
+bytes that came back equal to the accepted build. 7 of 7.
+
+Two of the seven were replaced mid-publish. L06 was 1,989,971 bytes before and after
+the rebuild - the same size, the same 36 pages, a different file (246993c5 to 53202905)
+- so only the digest could tell the two apart. L09 changed by 104 bytes (938b6164 to
+8351fb64). That is the case for recording a hash and not a size: a size says a file
+exists, a hash says which file.
+
+**Bracketed citation codes are text.** L07 and L08 cite by word ([HYPO], [PREC],
+[GROW], [RECEPT], [ENDO], [HCG], [FETO]) where most of the library cites [R1], [R2].
+The app has no citation regex, no footnote renderer and no superscript markup, and a
+served lesson is a PDF handed to the viewer - the app never reads a lesson's text. The
+files carry no link annotations either. So a word code and a letter code render
+identically for a student. The loss is ours: the census coverage check looks for the
+single-letter form, so eight lessons in this part cannot show a coverage line. That is
+recorded on the part as `coverage_note` in `packs/index/phys.json`, so a later reader
+does not take the missing line for an unmeasured lesson.
+
+**Queue, for a re-cut pass, not a row edit:** 16 files print a clipped page-1 title
+(anat ch1 p1 L5, L13, L14; phys ch1 p1 L1, L2, L6, L13, L17; phys ch2 p3 L1, L3, L5,
+L7, L10, L12, L14, L17); 7 pharm ch8 p1 files print no standard header at all; phys
+ch3 p3 L15, L16, L17 print "- 3 -" where the other fourteen print "- RENAL -".
