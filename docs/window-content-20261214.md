@@ -124,3 +124,27 @@ All eight chapters are now in: ch6 and ch7 came in a second hand-over and were s
 | file | pages | sha256 | note |
 | --- | --- | --- | --- |
 | chest-ch5-p3-05-74cf6821.pdf | 47 | 03272506...b557 | 6.116, 28 pass / 0 skip. Supersedes the 40-page version. The 6.115 plate change reflowed the early pages and left page 6 mostly white, so a real section 2.4 was written into it; 45 to 47 is declared in BUILD-NOTES.md |
+
+## Held out of the window pending an identity decision (physiology ch3 p3)
+
+Both lessons are finished and verified, and neither is placed, because the file name's number does not
+match any row that a student can open. The shipping index for phys/3/3 carries:
+
+| row | title | path | words_en |
+| --- | --- | --- | --- |
+| n=7 | Renal handling of urea, uric acid and organic substances | Lessons/L07_..._EN.pdf, resolves | 602 |
+| n=5 | Disorders of water and sodium concentration | Lessons/L05_..._EN.pdf, resolves | 612 |
+| n=19 to 23 | truncated duplicates of rows 4, 5, 6, 7 and 16 | none | 12,000 to 14,800 (the pack manifest's counts) |
+
+The two finished lessons match rows 22 and 20 - the duplicate rows with no file - not rows 7 and 5:
+
+| file | pages | sha256 | matches |
+| --- | --- | --- | --- |
+| phys-ch3-p3-L7-15a04916.pdf | 46 | 41eed239...45a3 | row 22 "Urea, uric acid and the organic solutes" |
+| phys-ch3-p3-L5-36131863.pdf | 51 | c35b9365...c766 | row 20 "Renal handling of water and the concentration of" |
+
+The /dl/ files the lane cites are real but orphaned: dl/phys-ch3-p3-L7.pdf is 28 pages and
+dl/phys-ch3-p3-L5.pdf is 30, and no row in the index points at either.
+
+Placing them needs a catalogue decision - retitle those two rows to the lessons' own titles and point
+them at the new members, or write two new rows - which is the owner's call and not a placement.
