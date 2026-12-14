@@ -37,7 +37,7 @@ must never go out again.
 | pgclin-ch4-p1-L2-44d21afb.pdf | 24 | 470e59e6...b6c2 | 6.119, 27 pass / 1 expected skip. First build, no page move |
 | pgclin-ch4-p1-L3-f16a0909.pdf | 23 | c46464f0...2d22 | 6.119, 27 pass / 1 expected skip. Page move 22 to 23 declared: a new section 2.3 fills a half-blank plate page |
 | pgclin-ch4-p1-L4-105b2728.pdf | 24 | e489c466...f0e3 | 6.119, 27 pass / 1 expected skip. First build, no page move |
-| pgclin-ch4-p1-L5-dec535c7.pdf | 23 | 53102ec5...b848 | 6.121, 27 pass / 1 expected skip. Page move 21 to 23 declared with its reason |
+| pgclin-ch4-p1-L5-dec535c7.pdf | 23 | 53102ec5...8488 | 6.121, 27 pass / 1 expected skip. Page move 21 to 23 declared with its reason |
 
 ## msk ch1 p3 - complete at eighteen lessons, no StatPearls and no Wikimedia page in it
 
@@ -46,7 +46,7 @@ must never go out again.
 | msk-ch1-p3-L13-c50915cb.pdf | 29 | 4f63c8f3...715a | 6.106 rebuild, supersedes the 6.104 build 65cd2a5a |
 | msk-ch1-p3-L14-85251019.pdf | 27 | 58a93a52...f074 | 6.107 first build, 27 pass / 1 expected skip |
 | msk-ch1-p3-L18-164a2bc1.pdf | 32 | 15d65cec...8944 | 6.114, 27 pass / 1 expected skip. Closes msk ch1 p3 at eighteen lessons |
-| msk-ch1-p3-L17-287c69eb.pdf | 31 | b73ef2e7...e5b4 | 6.114, 27 pass / 1 expected skip. Seven StatPearls citations gone (text scan finds none); cites four CC BY-NC reviews for facts with nothing reproduced, two CC BY, one all-rights-reserved cited only. No declared absence left | WITHDRAWN - cites USPSTF once, and USPSTF is out on its profit-making clause. Re-source and it comes back; until then the part ships L13 to L16 plus L18 |
+| msk-ch1-p3-L17-7917a802.pdf | 31 | 57ba6fbb...26df | 6.119 re-sourced, 27 pass / 1 declared skip. Replaces the withdrawn 287c69eb: the Task Force is gone, nothing of theirs quoted, the claim rests on a CC BY review that states it; page move 30 to 31 declared. Closes msk ch1 p3 at eighteen |
 | msk-ch1-p3-L16-acc1976b.pdf | 26 | e3dc4ba8...a486 | Supersedes the 1f54ca2b build (28 pages). Re-sourced: nine sentences once declared absence now come from the 1918 Internet Archive scan, so the reference list shrank to 26 pages. Its one red is the known typesize fault - the gate measures a plate caption (9.41 pt) and take-away (9.96 pt) as body prose |
 | msk-ch1-p3-L15-4ffd30d9.pdf | 38 | 3e8b06c1...ac3f | 6.110, supersedes the 6.109 build a687df43; cord anatomy now sourced from Gray's 1918, two sentences left as declared absence |
 
