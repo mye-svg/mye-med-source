@@ -518,6 +518,43 @@ The two checks do different jobs and neither replaces the other. The drift check
 live and is for the start of work, and after a deploy that changed the shell. The overlay makes the
 mirror match the repo and is for the pipeline.
 
+## 13b. Four instrument errors, one shape
+
+On 2026-12-14 four different lanes, each confident, each measuring the wrong thing and reporting it as
+the thing itself. None of the four was a mistake in the code being checked. Each was a mistake in what
+the check was looking at, and each would have passed for a clean result.
+
+1. **A base URL prepended to a path that was already absolute.** A sweep joined `https://mye-med.pages.dev`
+   with `/dl/...` paths and got 22 404s for files that were serving fine. It measured the URL builder's
+   output and reported it as the site's file set.
+2. **The serving route confused with the storage route.** A lane asked `/pf/<subject>/ch<N>/p<N>/merged_EN.pdf`
+   when the question was whether the part existed in storage, and reported 36 parts missing that were
+   served and open. The serving route answers 401 or 404 for reasons that have nothing to do with
+   whether the file is there.
+3. **A zero word count read as empty content.** 682 parts carry no lesson-level word count at all,
+   and every one of them serves a merged PDF of real text. The lane read a field nobody had filled as
+   a measurement of nothing, and was one step from deleting 61 verified numbers. The two facts have to
+   be said together: 682 parts had no lesson-level word count, while every one of them serves a merged
+   PDF.
+4. **The newest deployment of any environment.** `rebuild_deploy_dir.py` took `deps[0]`, the newest
+   deployment of any kind. At the time the newest was a preview branch, so the documented rebuild step
+   could have built a production deploy out of preview content. "Newest" was measured and "production"
+   was assumed.
+
+A fifth, caught before it shipped, belongs to the same family: a dry run subtracted "paths the rebuild
+could not fetch" from the live file list and reported "0 would be deleted". That measures intent, not
+consequence. A Pages deploy replaces the whole file set, so the 247 paid paths it could not fetch would
+have been removed by a deploy that every gate called clean.
+
+**The shape.** Every one of these reported the absence of evidence as evidence of absence. A check that
+cannot see something and a check that has seen nothing wrong produce the same empty result, and only
+one of them is a pass.
+
+Before trusting any count, ask two questions: what did it count, and can that thing be absent for a
+reason other than absence? If the answer to the second is yes, the count needs a third bucket, not a
+smaller number. That is why the deletion gate, the lessons guard and the content-index gate each carry
+"could not fetch" or "unverified" next to "missing", and why the counts are printed separately.
+
 ## 14. Not documented, do not invent
 
 These are real gaps. Each one was checked before it was written here, and none of them has an answer

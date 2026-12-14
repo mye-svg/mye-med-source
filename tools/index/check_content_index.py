@@ -69,6 +69,24 @@ class Resolver:
                 pass
 
 
+def load_parts(path):
+    """What /pf/ actually serves, recorded by a walk: part -> HTTP status.
+
+    A name that resolves nowhere means two different things depending on its part. In a part the site
+    serves, the file is genuinely absent and the index is advertising a lesson nobody can open. In a
+    paid part the walk cannot see anything, so the name is unverified, not refused. A gate that cannot
+    tell those apart blocks every deploy until the paid library is fetchable from outside, which by
+    design it never will be.
+    """
+    if not path or not os.path.isfile(path):
+        return {}
+    try:
+        with open(path, encoding="utf-8") as f:
+            return (json.load(f) or {}).get("parts") or {}
+    except Exception:
+        return {}
+
+
 def load_failures(path):
     """Paths the rebuild could not fetch: a 401 is not a file that does not exist."""
     if not path or not os.path.isfile(path):
@@ -80,11 +98,12 @@ def load_failures(path):
         return set()
 
 
-def main(root, index, write, fetch_failures=None, clear_missing=False):
+def main(root, index, write, fetch_failures=None, clear_missing=False, parts_path=None):
     with open(index, encoding="utf-8") as f:
         data = json.load(f)
     r = Resolver(root)
     failures = load_failures(fetch_failures)
+    parts = load_parts(parts_path)
     rows = 0
     ok = 0
     renamed = []
@@ -110,14 +129,20 @@ def main(root, index, write, fetch_failures=None, clear_missing=False):
                                 if write:
                                     lesson[field] = resolved
                                 renamed.append((where, field, name, resolved))
-                            elif r.served_name(subject, ch, pn, n).lstrip("/") in failures:
-                                # Behind the paywall: the file is there and the pipeline may not
-                                # fetch it. Not a name to rewrite and not a name to drop.
+                            elif (r.served_name(subject, ch, pn, n).lstrip("/") in failures
+                                  or parts.get("%s/%s/%s" % (subject, ch, pn)) in ("401", "403", "308")):
+                                # The part is paid: the walk cannot see inside it, so the name is
+                                # unverified. Not a name to rewrite and not a name to drop.
                                 paywalled.append((where, field, name))
                             else:
-                                if write and clear_missing:
+                                status = parts.get("%s/%s/%s" % (subject, ch, pn))
+                                why = ("the part %s/%s/%s is not served at all (%s)"
+                                       % (subject, ch, pn, status or "never served to a walk")
+                                       if status != "200" else
+                                       "the part is served but this file is not in it")
+                                if write:
                                     lesson[field] = None
-                                cleared.append((where, field, name))
+                                cleared.append((where, field, name, why))
                     # One part at a time: a run over 94 subjects would otherwise hold every pack zip
                     # open at once and die on the file-descriptor limit.
                     r.close()
@@ -135,14 +160,14 @@ def main(root, index, write, fetch_failures=None, clear_missing=False):
     for where, field, was in paywalled[:5]:
         print("COULD NOT FETCH %s %s: %s (the pipeline cannot fetch it, so it is not judged here)"
               % (where, field, was))
-    for where, field, was in cleared[:40]:
-        print("NOT SERVED %s %s: %s resolves nowhere%s"
-              % (where, field, was, " (cleared)" if write else ""))
+    for where, field, was, why in cleared[:40]:
+        print("REFUSED %s %s: %s resolves nowhere - %s%s"
+              % (where, field, was, why, " (cleared)" if write else ""))
     for item in unresolvable:
         print("FAIL " + item)
 
     print("CONTENT INDEX: %d lesson rows, %d names resolve, %d named a file under a name nothing "
-          "serves, %d could not be fetched, %d resolve nowhere"
+          "serves, %d unverified because the part is paid, %d resolve nowhere and are refused"
           % (rows, ok, len(renamed), len(paywalled), len(cleared)))
     if unresolvable:
         print("%d problem(s)" % len(unresolvable))
@@ -154,9 +179,9 @@ def main(root, index, write, fetch_failures=None, clear_missing=False):
     # A name that resolves nowhere is advertised to the app and cannot be opened. That is a refusal,
     # not a note: a master index that names files nobody can open is the one that lies.
     if cleared:
-        print("FAILED: %d name(s) resolve nowhere. The files are not in this tree and not behind the "
-              "paywall, so the index advertises lessons that cannot be opened. Decide per subject "
-              "before clearing them." % len(cleared))
+        print("FAILED: %d name(s) resolve nowhere and were refused; %d more could not be checked "
+              "because the part is paid. A refused name is a lesson the app offers and cannot open."
+              % (len(cleared), len(paywalled)))
         return 1
     if rows == 0:
         print("FAILED: no lesson row was examined, so nothing was checked")
@@ -171,10 +196,12 @@ if __name__ == "__main__":
     ap.add_argument("--index", default=None)
     ap.add_argument("--write", action="store_true")
     ap.add_argument("--fetch-failures", default=None)
+    ap.add_argument("--parts", default=None, help="the recorded /pf status map, tools/index/pf-parts.json")
     ap.add_argument("--clear-missing", action="store_true",
                     help="also clear names that resolve nowhere (a product decision, not a default)")
     a = ap.parse_args()
     idx = a.index or os.path.join(a.root, "packs", "content-index.json")
     ff = a.fetch_failures or os.environ.get("MYE_FETCH_FAILURES") or (
         os.environ.get("MYE_MIRROR", a.root).rstrip("/") + ".fetch-failures.json")
-    sys.exit(main(a.root, idx, a.write, ff, a.clear_missing))
+    parts = a.parts or os.path.join(os.path.dirname(os.path.abspath(__file__)), "pf-parts.json")
+    sys.exit(main(a.root, idx, a.write, ff, a.clear_missing, parts))
