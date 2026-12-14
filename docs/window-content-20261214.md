@@ -104,6 +104,7 @@ All eight chapters are now in: ch6 and ch7 came in a second hand-over and were s
 | msk-ch2-p3-L2-38bc61d3.pdf | 28 | 6626118a...d893 |
 | msk-ch2-p3-L3-225328c1.pdf | 29 | 31215025...7aa5 |
 | msk-ch2-p3-L4-5c2ab0f0.pdf | 29 | 238812c6...2a5f | 6.117, 28 pass / 0 skip. Full backbone replacement: 181 of 181 claims were on one StatPearls chapter and none are now (text scan finds none) | 6.116, 27 pass / 1 declared skip / 0 fail. Four sources, no StatPearls, 86 cited claims | 6.116, 27 pass / 1 declared skip / 0 fail. First real build to exercise the 6.116 boldlead fix: PASS naming 168 bold runs |
+| msk-ch2-p3-L5-56ca92ea.pdf | 29 | c56229ca...0e5b | 6.119, 28 pass / 0 skip. Three StatPearls chapters covering 78 claims removed; five sources, none ruled out (scan confirms) |
 
 ## pgfamilymedicine 4/1 L1 - new library part
 
