@@ -32,6 +32,42 @@ def diff(a, b):
     for x in sorted(ta - tb): out.append('  only in the tree:     %s' % x)
     return '\n'.join(out)
 
+# Routes that exist as a Functions file but are deliberately NOT in the include list.
+# functions/index.js is the only one: it existed to let _middleware add the security headers
+# to "/", and _headers already does that for a static response (proved live on 14 Dec 2026,
+# when the account's Functions were down and "/" served static with the full header set).
+STATIC_BY_DESIGN = {'/'}
+
+def derived_routes(tree):
+    """Every route the Functions tree can serve, read from the files, not from a list."""
+    import os
+    out = set()
+    fdir = os.path.join(tree, 'functions')
+    for root, _, files in os.walk(fdir):
+        for f in files:
+            if not f.endswith('.js'):
+                continue
+            rel = os.path.relpath(os.path.join(root, f), fdir)
+            if rel == '_middleware.js':
+                continue
+            parts = rel[:-3].split(os.sep)
+            if parts[-1] == 'index':
+                parts = parts[:-1]
+            out.add(('/' + '/'.join(parts)).replace('[[path]]', '*'))
+    return out
+
+def coverage(tree, routes):
+    """A Functions file with no matching include entry silently stops running."""
+    import fnmatch
+    inc = list(routes.get('include') or [])
+    missing = []
+    for r in sorted(derived_routes(tree)):
+        if r in STATIC_BY_DESIGN:
+            continue
+        if not any(fnmatch.fnmatch(r, pat) for pat in inc):
+            missing.append(r)
+    return missing
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--tree', required=True)
@@ -60,7 +96,16 @@ def main():
         print(diff(tree, canon))
         print('Whoever deploys must not decide what traffic costs an invocation.')
         return 1
-    print('ROUTES OK: the tree matches the canonical list (%d excludes).' % len(canon.get('exclude') or []))
+    print('ROUTES OK: the tree matches the canonical list (%d include, %d exclude).'
+          % (len(canon.get('include') or []), len(canon.get('exclude') or [])))
+    missing = coverage(a.tree, canon)
+    if missing:
+        print('ROUTES REFUSED: a Functions file has no include entry, so it would stop running:')
+        for r in missing:
+            print('  ' + r)
+        return 1
+    print('ROUTES OK: every Functions file has an include entry (%d routes).'
+          % (len(derived_routes(a.tree)) - len(STATIC_BY_DESIGN & derived_routes(a.tree))))
     if a.ref:
         try:
             ci = json.loads(subprocess.run(['git', '-C', os.path.dirname(os.path.abspath(__file__)) + '/../..',

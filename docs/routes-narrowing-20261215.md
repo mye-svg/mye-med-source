@@ -65,3 +65,19 @@ the edge and costs no invocation.
 1. `verify_routes.py` - one request per route, root headers present, no paid path 200.
 2. The invocation count per hour against the same hour of 14 Dec, and the projected daily
    ceiling from that.
+
+## The CSP question this raised
+
+Moving the HTML pages off the router also moved them from `_middleware.js`'s CSP to the one in
+`_headers`, and the two are not identical: `_headers` allows no third-party script host except
+Google's sign-in origins, while `_middleware` allows any `https:` script. Checked against every
+HTML page in the tree: there is no external `<script src>` and no external stylesheet at all
+(the only external hosts are links, plus Google sign-in, fonts and iframes, all permitted by
+`frame-src https:`). So the tighter CSP is safe for these pages, and it is the one the site has
+been serving all day while the Functions were down.
+
+## Self-maintaining
+
+`check_routes.py` now derives every route from the `functions/` tree and refuses the deploy when
+one of them has no include entry. `functions/index.js` ("/") is the single documented exception,
+listed in `STATIC_BY_DESIGN`. A new Functions file can no longer be added without its route.
