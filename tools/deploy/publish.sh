@@ -7,6 +7,13 @@ MODE="${1:-deploy}"
 MIRROR="${MYE_MIRROR:-/tmp/prodD}"
 VERDICT="${MYE_VERDICT:-/tmp/gate-verdict.json}"
 WR=/tmp/wr/node_modules/.bin/wrangler
+# The repo's shell goes onto the mirror before the fingerprint, the gates or the deploy read it.
+# The overlay asserts that what it copied is what the repo holds, so "mirror equals repo" is proven
+# here rather than assumed, and a shell edit that fails to land stops the publish.
+if ! bash "$(dirname "$0")/overlay_shell.sh" "$MIRROR"; then
+  echo "PUBLISH REFUSED: shell overlay failed - the mirror's shell is not the repo's"
+  exit 20
+fi
 cd "$MIRROR" || { echo "PUBLISH REFUSED: mirror $MIRROR missing"; exit 13; }
 FPR=$(bash "$(dirname "$0")/fpr.sh")
 if [ ! -f "$VERDICT" ]; then echo "PUBLISH REFUSED: no gate verdict file"; exit 10; fi

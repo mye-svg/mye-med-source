@@ -307,29 +307,36 @@ manifests: a new series enters at `series[0]`, `version` goes up by one, and `by
 
 ## 12. Where a deploy comes from
 
-**The site.** Five steps, in this order, and step 5 refuses to run without step 4's verdict:
+**The site.** Six steps, in this order. Step 6 refuses to run without step 5's verdict:
 
 1. `tools/rebuild_deploy_dir.py /tmp/prodD` rebuilds a full mirror of the current production
    deployment from the Pages API (`GET /accounts/<account>/pages/projects/mye-med/deployments/<id>/files`).
    Without this, a deploy deletes whatever the local tree is missing.
-2. `tools/deploy/stage_tree.sh` copies the mirror and breaks hardlinks, so an edit lands in one tree.
+2. `tools/deploy/overlay_shell.sh <mirror>` copies the repo's production shell (section 13) over the
+   mirror and then asserts that what landed is byte-for-byte the repo's copy. A file that fails to
+   land stops the pipeline here. A shell path the repo no longer carries is removed from the mirror
+   and named, so the deletion gate in step 6 sees it. This runs inside both `preview.sh` and
+   `publish.sh`, so there is no manual copy step left to forget.
+3. `tools/deploy/stage_tree.sh` copies the mirror and breaks hardlinks, so an edit lands in one tree.
    (A shared hardlink once shipped rows that were never meant to go out.)
-3. `tools/deploy/preview.sh` deploys the tree to branch `gate` and prints the preview URL. Production
+4. `tools/deploy/preview.sh` deploys the tree to branch `gate` and prints the preview URL. Production
    is untouched.
-4. `tools/deploy/gate_run.sh <preview-url>` runs the gate and writes a verdict file bound to the
+5. `tools/deploy/gate_run.sh <preview-url>` runs the gate and writes a verdict file bound to the
    content fingerprint. One automatic retry is allowed, and only for a cold-load console flake.
-5. `tools/deploy/publish.sh deploy` checks the verdict and the fingerprint, runs the credit audit,
-   the manifest hash check and the index guard, then
-   `wrangler pages deploy . --project-name mye-med --branch main --commit-dirty=true` from inside the
-   deploy directory.
+6. `tools/deploy/publish.sh deploy` overlays the shell again, checks the verdict and the fingerprint,
+   runs the credit audit, the manifest hash check, the index guard, the part gate and the deletion
+   gate, then `wrangler pages deploy . --project-name mye-med --branch main --commit-dirty=true` from
+   inside the deploy directory.
 
 The last production deployment at the time of writing was `2026-12-14T05:54Z`. The Pages projects
 have no Git integration (`source` is empty on every one of them), so a push to this repository does
 not deploy anything.
 
-When a change touches the shell in section 13, the repo files are copied from the repo root over the
-mirror between steps 1 and 2, before the preview is built. The pipeline does not do that for you
-today.
+**Two gates in step 6 call helpers that are not in this repository**, so `publish.sh` stops before
+it can deploy: `credit_audit.py` (exit 14, the CC BY / CC BY-SA credit line check) and
+`verify_manifest_hashes.py` (exit 1, the release manifest hash check). They encode real rules and are
+not reconstructible from the repo, so they are named here instead of guessed. Until they are
+restored, a publish runs by hand and every gate before them is skipped with it.
 
 **The Android APK.** Build through the workflow, then `tools/deploy/publish_apk.sh <version> <apk>
 <sha256> --yes`: a **non-draft** release `v<version>` holding an asset named
@@ -384,10 +391,16 @@ anything built on it is built on last week's shell. After a deploy that changed 
 `--write` and commit the result. Using `--write` to clear a failure without a deploy is how the hole
 reopens.
 
-**What it does not do.** It does not put the shell into the deploy. `publish.sh` deploys the mirror
-rebuilt from live, so a change committed here reaches users by being copied over the mirror before
-the deploy, the same way the other files do. Making the pipeline apply the repo shell automatically
-is a pipeline change and has not been made.
+**It is in the pipeline.** `preview.sh` and `publish.sh` both call `tools/deploy/overlay_shell.sh`
+before anything is built or checked, so the order is rebuild from live, overlay the repo shell,
+preview, gate, publish. After the overlay the mirror's shell is the repo's shell by construction,
+and the overlay asserts that each copied file landed byte-for-byte; a copy that does not land stops
+the pipeline instead of shipping the live shell. A shell path the repo no longer carries is deleted
+from the mirror and named in the output, which is what the deletion gate in `publish.sh` reads.
+
+The two checks do different jobs and neither replaces the other. The drift check compares the repo to
+live and is for the start of work, and after a deploy that changed the shell. The overlay makes the
+mirror match the repo and is for the pipeline.
 
 ## 14. Not documented, do not invent
 
