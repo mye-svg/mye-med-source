@@ -81,6 +81,28 @@ So the six that look thin by page count are not thin by words:
 Every one of those is at or above the median live lesson (472 words). The thinnest file in the set is
 within 25 words of the median of the 16 lessons already being served in this chapter.
 
+## The rule that follows, for every chapter
+
+**Thinness is measured in words, not pages.** Two layouts in the same book differ by more than two times
+in words per page - 180 against 380 here - so a page count says more about the type size than about how
+much a student reads.
+
+**The test:** a lesson is thin if it falls below the **median word count of the lessons already live in the
+same part**, not below a page count.
+
+Measured for this chapter:
+
+| what | words per page | words per lesson |
+|---|---|---|
+| the 16 lessons live in part 1 | 180 | median 472, range 409 to 636 |
+| the new chapter | 380 | - |
+| the 27 splits | 240 to 500 | median about 950, range 447 to 2,001 |
+
+Any lane that measures in pages will be wrong by a factor of about two, in one direction or the other.
+The nine stubs left in this chapter come out at 300 to 400 words each, which is below the 472-word median
+of what is already live - so they stay stubs, and the page count reached the right answer for the wrong
+reason.
+
 **The consequence for the threshold:** 1.5 pages of this chapter is about 570 words, which is more than a
 whole live lesson. The nine slots left as stubs were rejected on a page count that overstates thinness by
 about two times. If the threshold were read in words, several of them - the large vessel half of 3.6, the
