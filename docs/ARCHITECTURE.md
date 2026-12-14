@@ -555,6 +555,32 @@ reason other than absence? If the answer to the second is yes, the count needs a
 smaller number. That is why the deletion gate, the lessons guard and the content-index gate each carry
 "could not fetch" or "unverified" next to "missing", and why the counts are printed separately.
 
+## 13c. A pack build that writes two files per lesson
+
+Measured on 2026-12-14, and it will happen again on the next build of the two subjects named here
+unless the builder is changed.
+
+`pall` and `cvs` packs contain two files for the same lesson. In `pall ch2 p3` lesson 1 exists as
+`Lessons/L01_Constipation_Diarrhoea_and_Bowel_Obstruction_EN.pdf` (23,297 bytes) and as
+`Lessons/L1_EN.pdf` (73,247 bytes). In `cvs ch1 p1` lesson 1 exists as two truncated names of different
+lengths, 79,478 bytes and 37,608 bytes. Every pall part carries exactly one such pair, always lesson 1;
+cvs carries twenty across five parts.
+
+The index then has a row for each file, so a part that holds 10 lessons shows 11 entries and a student
+sees the same lesson twice. That is the defect behind 44 of the 61 duplicate rows measured that day.
+
+The two files are not the same lesson twice: their text shares about 38 percent of its vocabulary in
+pall and 41 percent in cvs. They are two editions, and which one is the lesson is a content decision,
+not an index one. The index keeps the pack-member row and records the other in
+`tools/index/duplicate-rows-result.json` as an orphan with both sizes, page counts and first
+paragraphs.
+
+**What the builder must do.** Write one file per lesson and retire the other, so the index and the pack
+agree by construction. Until it does, every rebuild of pall or cvs re-creates the pair, and the index
+is right for a week and wrong after. A separate case lives in `phys ch2 p3`: the served
+`/dl/phys-ch2-p3-L1.pdf` is 26 pages and the pack member 20, sharing 99 percent of their words, so
+the pack holds a shorter edition of a lesson the site serves in full.
+
 ## 14. Not documented, do not invent
 
 These are real gaps. Each one was checked before it was written here, and none of them has an answer
