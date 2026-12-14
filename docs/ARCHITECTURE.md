@@ -618,6 +618,29 @@ words a student reads are wrong.
 The 207 replacements, each with the file that was read and the heading taken from it, are in
 `tools/index/retitled-lessons.json`.
 
+## 13e. A pattern list written relative to the wrong root
+
+`tools/deploy/check_docs_gate.py` exists to fail a push that changes how the app behaves without
+touching this document or `DESIGN-SYSTEM.md`. It shipped with a `SOURCE` list of `"js/"`,
+`"css/"`, `"index.html"`, `"sw.js"`, `"functions/"` - paths as they look from inside the site
+tree. Git reports paths from the repository root, where the same files are `site/js/`,
+`site/css/`, `site/index.html`, `site/sw.js`, `site/functions/`. Not one pattern matched, so the
+gate guarded `tools/deploy/` and `tools/index/` and was blind to the app itself.
+
+The fix is the two-line change that adds the `site/`-prefixed patterns. The proof is the point:
+a scratch commit touching `site/js/app.js` with no document change went from exit 0 to exit 1
+after the fix, and the same change with `Docs-Reviewed: ARCHITECTURE DESIGN-SYSTEM` in the
+message still exited 0.
+
+Two rules fall out of it, and they are the same rule at two layers:
+- A check that names paths must be proved against the real tree, not reasoned about from the
+  file that defines the patterns. Construct the case that should fail and watch it fail.
+- When a check passes, ask what it examined. The gate was green for a day because it examined
+  nothing it was meant to examine.
+
+A smaller fragility, recorded rather than fixed: the range mode compares commit *seconds*, so a
+source commit and a document commit landing in the same second compare as equal and pass.
+
 ## 14. Not documented, do not invent
 
 These are real gaps. Each one was checked before it was written here, and none of them has an answer
@@ -632,10 +655,11 @@ in the repository or in the live system.
 4. **Which panel copy deploys.** `panel/` here and `panel-src/` in `mye-svg/mye-med-media` both hold
    it, and neither says which one is uploaded to `mye-ctl-02372ecdc6cf`.
 5. **Whatever serves `/pf/`.** Every part PDF is fetched through `/pf/<subject>/ch<N>/p<N>/merged_EN.pdf`.
-   On 2026-12-14 that route answered 200 for 1,989 parts, but there is no `pf` route in `functions/`
-   and no `_redirects` file in the tree, so its source is not in any repository here. It is also not in
-   `_routes.json`'s exclude list, which means every one of those requests runs through the Functions
-   runtime.
+   On 2026-12-14 that route answered 200 for 1,989 parts. Its source is
+   `functions/pf/[[path]].js` (22,228 bytes) on the `build` and `paywall-source` branches and in the
+   deploy tree; it is absent from `origin/main`, whose `site/functions` holds only seven files, and
+   that absence is what made it look missing from here. It is not in `_routes.json`'s exclude list,
+   which means every one of those requests runs through the Functions runtime.
 6. **The `mye-med-media` repository's role.** It holds `android-native/`, `winapp/`, `panel-src/`,
    `media/`, `config/audit` and `scripts/`. It is private and its contents are not described
    anywhere; treat it as source of truth only for the trees named in sections 7 to 9.

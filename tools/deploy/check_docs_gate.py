@@ -25,7 +25,12 @@ import subprocess
 import sys
 
 DOCS = ("docs/ARCHITECTURE.md", "docs/DESIGN-SYSTEM.md")
-SOURCE = ("js/", "css/", "index.html", "sw.js", "functions/", "tools/deploy/", "tools/index/",
+# Paths are relative to the REPOSITORY root, because that is what git reports. The site's own
+# files live under site/ in the repo, so a pattern written as "js/" never matched anything and the
+# gate was blind to the app it exists to guard. Both spellings are kept.
+SOURCE = ("js/", "css/", "index.html", "sw.js", "functions/",
+          "site/js/", "site/css/", "site/index.html", "site/sw.js", "site/functions/",
+          "tools/deploy/", "tools/index/",
           "site/packs/index/", "site/packs/content-index.json", "site/lessons.json")
 TRAILER = "Docs-Reviewed:"
 
