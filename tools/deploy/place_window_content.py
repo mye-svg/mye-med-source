@@ -53,6 +53,22 @@ def members_of(zpath):
     return {k: v[1] for k, v in best.items()}
 
 
+def free_name(zpath, name):
+    """Never let an add land on an existing member. A part can hold a chapter-level L1_EN.pdf that no
+    row points at; adding lesson 1 over it would destroy the only copy of that overview."""
+    with zipfile.ZipFile(zpath) as z:
+        present = set(z.namelist())
+    if name not in present:
+        return name
+    for i in range(2, 100):
+        cand = re.sub(r'_EN\.pdf$', '_v%d_EN.pdf' % i, name)
+        if cand == name:
+            cand = re.sub(r'\.pdf$', '_v%d.pdf' % i, name)
+        if cand not in present:
+            return cand
+    raise SystemExit('no free member name for %s' % name)
+
+
 def new_member_name(zpath, num):
     """Follow the pack's own naming, including its zero padding, so a new member looks like its
     neighbours: a part whose members are L1_EN.pdf must not gain an L04_EN.pdf."""
@@ -106,7 +122,7 @@ def main():
         f = m.group(1)
         if f in [p['file'] for p in plan]:
             continue
-        plan.append({'file': f})
+        plan.append({'file': f, 'force_add': 'ADD-ONLY' in line})
     # A lesson handed over as a package is placed by the PDF inside it, not by the package.
     expanded = []
     for p in plan:
@@ -173,6 +189,11 @@ def main():
             ops.append({'kind': 'no-pack', 'file': f}); continue
         mem = members_of(zp)
         extra = {'in_zip': p.get('in_zip'), 'inner': p.get('inner')}
+        if p.get('force_add'):
+            ops.append(dict({'kind': 'add', 'file': f, 'pack': zp,
+                             'member': free_name(zp, new_member_name(zp, num)),
+                             'subj': s, 'ch': ch, 'part': part, 'pos': num}, **extra))
+            continue
         if num in mem:
             ops.append(dict({'kind': 'replace', 'file': f, 'pack': zp, 'member': mem[num], 'subj': s,
                              'ch': ch, 'part': part, 'pos': num}, **extra))
