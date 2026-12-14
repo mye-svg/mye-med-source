@@ -95,7 +95,12 @@ def main():
     ap.add_argument('--backup', default=None)
     ap.add_argument('--drop-stale-row', action='append', default=[],
                     help='a credits-page row id with no card behind it, approved for removal')
+    ap.add_argument('--drop-stale-file', default=None,
+                    help='a file of such ids, one per line (kept in the repo next to the audit index)')
     a = ap.parse_args()
+    drop = set(a.drop_stale_row or [])
+    if a.drop_stale_file:
+        drop |= {l.strip() for l in open(a.drop_stale_file, encoding='utf-8') if l.strip()}
     files = {
         'data/horror-videos.json': ('a', 'f'),
         'vendor/bg/list.json': ('author', 'title'),
@@ -114,7 +119,7 @@ def main():
         print('%-28s %d' % (rel, n))
         total += n
     n, dropped = fix_credits_page(os.path.join(a.tree, 'practical', 'credits.html'),
-                                  a.apply, report, set(a.drop_stale_row))
+                                  a.apply, report, drop)
     print('%-28s %d gallery row(s), %d stale row(s) dropped' % ('practical/credits.html', n, len(dropped)))
     total += n
     for r in report:

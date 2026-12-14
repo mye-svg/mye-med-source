@@ -1,0 +1,529 @@
+{
+ "generated": "2026-12-15",
+ "generated_by": "tools/deploy/fix_credit_doubling_surfaces.py --drop-stale-file",
+ "source": "practical/credits.html as deployed in 5baa43f6",
+ "why": "These rows print an image credit for a card id that is not in practical/data.json. The ids are absent from all 36,604 live cards and appear in practical/audit-index.json and practical/removals-review-final.json, so they are removed cards, not renames. The rows were dropped on 15 Dec 2026 with the owner's approval; this file keeps what each one carried, so an image that returns can be re-attributed correctly instead of guessed.",
+ "count": 65,
+ "rows": [
+  {
+   "card_id": "anat-c3-m047",
+   "title": "An ultrasound of the heart in four-chamber view",
+   "part": "anat/3/2",
+   "author": "author not stated",
+   "licence": "Public domain (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File:Echocardiogram_4chambers.jpg"
+  },
+  {
+   "card_id": "bio-c7-m031",
+   "title": "Finger prick site covered with a plaster",
+   "part": "bio/12/2",
+   "author": "BruceBlaus",
+   "licence": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blausen_0301_Diabetes_GlucoseMonitoring.png"
+  },
+  {
+   "card_id": "bio-c12-m065",
+   "title": "Cholesterol crystals in urine",
+   "part": "bio/12/3",
+   "author": "Ajay Kumar Chaurasiya",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cholesterol_crystals_found_during_urine_microscopy.jpg"
+  },
+  {
+   "card_id": "bio-c12-m066",
+   "title": "Cholesterol crystals in pleural fluid",
+   "part": "bio/12/3",
+   "author": "Ajay Kumar Chaurasiya",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cholesterol_crystals_in_pleural_fluid_microscopy.jpg"
+  },
+  {
+   "card_id": "bio-c5-m084",
+   "title": "Ampoules of vitamin B12 for injection",
+   "part": "bio/5/2",
+   "author": "RicHard-59",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:B12_vitamin_ampoules.jpg"
+  },
+  {
+   "card_id": "bio-c5-m085",
+   "title": "Folic acid containing vitamin tablets",
+   "part": "bio/5/2",
+   "author": "Ragesoss",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Prenatal_vitamin_tablets.jpg"
+  },
+  {
+   "card_id": "bio-c5-m056",
+   "title": "Museum specimen of a rachitic femur",
+   "part": "bio/5/3",
+   "author": "Photo: Romainbehar | CC0 | Wikimedia Commons",
+   "licence": "CC0 (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File:Rillieux-la-Pape_-_Mus%C3%A9e_Testut-Latarjet,_squelette_d%27un_homme_de_53_ans_atteint_de_rachitisme_tardif.jpg"
+  },
+  {
+   "card_id": "bio-c5-m057",
+   "title": "Rachitic skeleton in a museum",
+   "part": "bio/5/3",
+   "author": "Anagoria",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:20251102_Rachitisches_Skelett_Medizinhistorisches_Museum_Charit%C3%A9_Berlin_anagoria.jpg"
+  },
+  {
+   "card_id": "bio-c5-m059",
+   "title": "Plaster casts of rachitic deformities",
+   "part": "bio/5/3",
+   "author": "sailko",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Istituto_di_anatomia_patologica,_museo,_gessi,_rachitismo_ed_elefantismo.JPG"
+  },
+  {
+   "card_id": "bio-c7-m017",
+   "title": "Model of the synaptonemal complex (diagram)",
+   "part": "bio/7/3",
+   "author": "Images and legend courtesy of Daniel G. Peterson, Mississippi Genome Exploration Laboratory, Mississippi State Universit",
+   "licence": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Synaptonemal_complex.png"
+  },
+  {
+   "card_id": "cvs-c3-m030",
+   "title": "Ruptured myocardial infarct",
+   "part": "cvs/3/3",
+   "author": "Narraburra",
+   "licence": "CC0 (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File:Ruptured_myocardial_infarct.jpg"
+  },
+  {
+   "card_id": "ent-c2-p2-m002",
+   "title": "An excised nasal polyp",
+   "part": "ent/2/2",
+   "author": "Klaus D. Peter, Wiehl, Germany Diese Datei aus meinem Archiv habe ich unter der",
+   "licence": "CC BY 3.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:Polyposis_nasi_1.jpg"
+  },
+  {
+   "card_id": "ent-c4-p2-m004",
+   "title": "Radiotherapy immobilisation mask",
+   "part": "ent/4/2",
+   "author": "US Air Force from USA",
+   "licence": "Public domain (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File:Radiation_(10613606134).jpg"
+  },
+  {
+   "card_id": "forensic-t1-m002",
+   "title": "The Royal Courts of Justice",
+   "part": "forensic/1/1",
+   "author": "This image was produced by me, David Castor",
+   "licence": "CC0 (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File:Royal_Courts_of_Justice_2019.jpg"
+  },
+  {
+   "card_id": "forensic-t1-m006",
+   "title": "Police tape across a cordon",
+   "part": "forensic/1/1",
+   "author": "Tony Webster from Minneapolis, Minnesota, United States",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Police_Line_Do_Not_Cross_(42422022254).jpg"
+  },
+  {
+   "card_id": "forensic-t1-m022",
+   "title": "A coroner&#x27;s court",
+   "part": "forensic/1/1",
+   "author": "Richard Symonds",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Westminster_Coroner%27s_Court,_London.jpg"
+  },
+  {
+   "card_id": "geri-c3-m016",
+   "title": "A weekly pill organiser filled with different tablets",
+   "part": "geri/3/1",
+   "author": "Stevepb",
+   "licence": "CC0 (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File:Pill_Organizer_With_Vitamins_And_Medicines.jpg"
+  },
+  {
+   "card_id": "imed-c1-m006",
+   "title": "Echocardiogram, apical 4-chamber view",
+   "part": "imed/1/1",
+   "author": "Unknown",
+   "licence": "Public domain (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File:Echocardiogram_4chambers.jpg"
+  },
+  {
+   "card_id": "imed-c5-m005",
+   "title": "Insulin aspart, rapid acting analogue",
+   "part": "imed/5/1",
+   "author": "MallardTV",
+   "licence": "CC0 (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File:Fiasp_insulin_vial_with_Euro.jpg"
+  },
+  {
+   "card_id": "imed-c5-m063",
+   "title": "Estradiol patch and sachet",
+   "part": "imed/5/5",
+   "author": "Erica-Schroeder",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sandoz_Estradiol_Transdermal_System,_estrogen_patch.jpg"
+  },
+  {
+   "card_id": "micro-c3-m043",
+   "title": "Alpha, beta and gamma haemolysis",
+   "part": "micro/3/2",
+   "author": "Mibilehre",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hemolysis_types.jpg"
+  },
+  {
+   "card_id": "micro-c4-m025",
+   "title": "Clostridioides difficile (Gram stain)",
+   "part": "micro/4/1",
+   "author": "Dr. Sahay",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Clostridium_difficile_.jpg"
+  },
+  {
+   "card_id": "nerv-c5-p3-m001",
+   "title": "Migraine visual aura",
+   "part": "nerv/5/3",
+   "author": "Tehom",
+   "licence": "Public domain (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File:Migraine_aura.jpg"
+  },
+  {
+   "card_id": "nsurg-c1-m052",
+   "title": "File:Propofol.jpeg",
+   "part": "nsurg/1/3",
+   "author": "User:JohnOyston",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Propofol.jpeg"
+  },
+  {
+   "card_id": "nsurg-c3-m082",
+   "title": "Sagittal contrast-enhanced T1 MRI of the brain",
+   "part": "nsurg/3/1",
+   "author": "Christaras A",
+   "licence": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Glioblastoma_-_MR_sagittal_with_contrast.jpg"
+  },
+  {
+   "card_id": "onco-1-1-m002",
+   "title": "Benign adenoma beside invasive carcinoma",
+   "part": "onco/1/1",
+   "author": "Ed Uthman from Houston, TX, USA",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Adenocarcinoma_(left)_and_Villous_Adenoma_(right)_in_Colon_Segment_(4768849269).jpg"
+  },
+  {
+   "card_id": "parasit-c1-v004",
+   "title": "Amoebic liver abscess",
+   "part": "parasit/1/1",
+   "author": "not stated",
+   "licence": "Public domain (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File:Liver_containing_amebic_abscess,_gross_pathology_3MG0042_lores.jpg"
+  },
+  {
+   "card_id": "pat-c6-m021",
+   "title": "Marfan Syndrome E00552 (CardioNetworks ECHOpedia)",
+   "part": "pat/6/2",
+   "author": "CardioNetworks: Secretariat",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File%3AMarfan_Syndrome_E00552_%28CardioNetworks_ECHOpedia%29.jpg"
+  },
+  {
+   "card_id": "pgandrology-c4-p1-m100",
+   "title": "An illustration of the causes of erectile dysfunction",
+   "part": "pgandrology/4/1",
+   "author": "Click2pharmacy.co.uk Images",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Common_causes_of_erectile_dysfunction.jpg"
+  },
+  {
+   "card_id": "pganes-t2-m076",
+   "title": "Vapour delivery cassette for a volatile anaesthetic agent",
+   "part": "pganes/2/12",
+   "author": "SIMV 40% 500 ml",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Evaporator_for_Desflurane.jpg"
+  },
+  {
+   "card_id": "pganesicu-c4-m010",
+   "title": "شاشة مراقبة — تعريف الصدمة على السرير",
+   "part": "pganesicu/4/1",
+   "author": "Petty Officer 1st Class James Stenberg",
+   "licence": "Public domain (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File:Vital_signs_monitor_display.jpg"
+  },
+  {
+   "card_id": "pganesicu-c4-m011",
+   "title": "إيكو أربع حجرات — الصدمة القلبية",
+   "part": "pganesicu/4/2",
+   "author": "Wikimedia Commons (no named author)",
+   "licence": "Public domain (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File:Echocardiogram_4chambers.jpg"
+  },
+  {
+   "card_id": "pganesicu-c4-m001",
+   "title": "مزرعة دم موجبة — التوقيت في الصدمة الإنتانية",
+   "part": "pganesicu/4/3",
+   "author": "Ajay Kumar Chaurasiya",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Growth_of_microbes_in_blood_culture_bottle.jpg"
+  },
+  {
+   "card_id": "pgaudiovest-c1-m078",
+   "title": "Microtia of the external ear",
+   "part": "pgaudiovest/1/1",
+   "author": "Klaus D. Peter, Wiehl, Germany",
+   "licence": "CC BY 3.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File%3AMicrotia.jpg"
+  },
+  {
+   "card_id": "pgaudiovest-c2-m096",
+   "title": "The stapes, with a ten cent coin for scale",
+   "part": "pgaudiovest/2/3",
+   "author": "Welleschik",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File%3AStapes_human_ear.jpg"
+  },
+  {
+   "card_id": "pgemer-c1-m148",
+   "title": "Bedside monitor showing heart rate, oxygen saturation, blood pressure and respiratory rate",
+   "part": "pgemer/1/3",
+   "author": "James Stenberg",
+   "licence": "Public domain (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File%3AVital_signs_monitor_display.jpg"
+  },
+  {
+   "card_id": "pgep-t3-m008",
+   "title": "Fluoroscopy image of cardiac device leads",
+   "part": "pgep/3/3",
+   "author": "Gregory Marcus, MD, MAS, FACC",
+   "licence": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cardiac_resynchronisation_therapy.png"
+  },
+  {
+   "card_id": "pgfamilymedicine-c2-m132",
+   "title": "Opened aorta with raised yellow-white atheromatous plaques and ulcerated areas",
+   "part": "pgfamilymedicine/2/3",
+   "author": "CDC / Dr. Edwin P. Ewing, Jr.",
+   "licence": "Public domain (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File%3AAtherosclerosis%2C_aorta%2C_gross_pathology_PHIL_846_lores.jpg"
+  },
+  {
+   "card_id": "pgfamplan-c3-m008",
+   "title": "Rolled condom beside its opened foil wrapper",
+   "part": "pgfamplan/3/3",
+   "author": "Anka Grzywacz",
+   "licence": "CC BY 2.5 pl",
+   "source": "https://commons.wikimedia.org/wiki/File:Condom_pack_2_1000pxw.jpg"
+  },
+  {
+   "card_id": "pggihepatology-t2-m025",
+   "title": "سونار البطن — التهاب حويصلة مرارية حاد",
+   "part": "pggihepatology/4/1",
+   "author": "Cerevisae",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Acute_cholecystitis_as_seen_on_ultrasound_axial_view.jpg"
+  },
+  {
+   "card_id": "pggihepatology-t4-m069",
+   "title": "Slice of liver whose whole cut surface is made of uniform small nodules separated by thin fibrous septa",
+   "part": "pggihepatology/6/3",
+   "author": "Denis Desaulniers / Bégin",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Macro_Foie_-_Cirrhose_55-o.apatho-1367d-foie.jpg"
+  },
+  {
+   "card_id": "pggihepatology-t4-m068",
+   "title": "Clear plastic Levin stomach tube coiled inside its packaging beside a pen for scale",
+   "part": "pggihepatology/9/1",
+   "author": "AlexNB",
+   "licence": "Public domain (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File:Kendall_stomach_tube_Fr18.jpg"
+  },
+  {
+   "card_id": "pgimed-2-12-m001",
+   "title": "Facial features of acromegaly",
+   "part": "pgimed/2/12",
+   "author": "Philippe Chanson and Sylvie Salenave",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Acromegaly_facial_features.JPEG"
+  },
+  {
+   "card_id": "pgimed-2-3-m001",
+   "title": "Exophthalmic goitre",
+   "part": "pgimed/2/3",
+   "author": "Wellcome Collection",
+   "licence": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Head_of_a_man_with_an_exophthalmic_goitre_Wellcome_L0062448.jpg"
+  },
+  {
+   "card_id": "pgneurology-3-1-m09",
+   "title": "Visual aura drawn over a landscape: the fortification spectrum",
+   "part": "pgneurology/3/1",
+   "author": "Tehom",
+   "licence": "Public domain (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File:Migraine_aura.jpg"
+  },
+  {
+   "card_id": "pgortho-c2-n001",
+   "title": "Hip fractures in older adults",
+   "part": "pgortho/2/1",
+   "author": "The original uploader was Eucla at French Wikipedia.",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fracture_du_col_du_f%C3%A9mur.jpg"
+  },
+  {
+   "card_id": "pgradonc-c3-p4-m002",
+   "title": "Analogue scale of a radiation protection dosimeter",
+   "part": "pgradonc/3/4",
+   "author": "Wusel007",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dosimeter_ablesung.jpg"
+  },
+  {
+   "card_id": "pgsurgonc-c1-p2-m004",
+   "title": "PET-CT of a Pancoast tumour",
+   "part": "pgsurgonc/1/2",
+   "author": "Soichi Oka, Kenji Ono, Kenta Kajiyam, and Katsuma Yoshimatsu",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Anterior_Pancoast_tumor_PET.jpg"
+  },
+  {
+   "card_id": "pgthoracic-t1-m058",
+   "title": "Electronic cigarette lying beside a conventional cigarette",
+   "part": "pgthoracic/1/3",
+   "author": "TBEC Review",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File%3AE-Cigarette-Electronic_Cigarette-E-Cigs-E-Liquid-Vaping-Stop_Smoking-Quit_Smoking_%2816272143521%29.jpg"
+  },
+  {
+   "card_id": "pgthoracic-t6-m004",
+   "title": "PET-CT of a Pancoast tumour",
+   "part": "pgthoracic/2/1",
+   "author": "Soichi Oka, Kenji Ono, Kenta Kajiyam, and Katsuma Yoshimatsu",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File%3AAnterior_Pancoast_tumor_PET.jpg"
+  },
+  {
+   "card_id": "pgtransfusion-c2-p3-m108",
+   "title": "A unit of red cell concentrate hanging with the blood service label attached",
+   "part": "pgtransfusion/2/3",
+   "author": "Pflegewiki-User Wuerfel",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Erythrozytenkonzentrat.jpg"
+  },
+  {
+   "card_id": "pharm-c1-m039",
+   "title": "Suppository: a solid that melts in the rectum",
+   "part": "pharm/1/1",
+   "author": "Alcibiades",
+   "licence": "Public domain (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File:Suppository_size_adults.jpg"
+  },
+  {
+   "card_id": "pharm-c1-m007",
+   "title": "Suppositories three different sizes 2",
+   "part": "pharm/1/3",
+   "author": "Alcibiades",
+   "licence": "Public domain (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File:Suppositories_three_different_sizes_2.jpg"
+  },
+  {
+   "card_id": "pharm-c2-m028",
+   "title": "Anisocoria after a mydriatic drop",
+   "part": "pharm/2/1",
+   "author": "ThomasBonini",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Anisocoroa.jpg"
+  },
+  {
+   "card_id": "pharm-c2-m029",
+   "title": "Eye after dilating drops",
+   "part": "pharm/2/1",
+   "author": "Spito",
+   "licence": "Public domain (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File:Eye_treated_with_dilating_eye_drops.jpg"
+  },
+  {
+   "card_id": "pharm-c4-m002",
+   "title": "Alprazolam blister",
+   "part": "pharm/4/1",
+   "author": "Amin",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Alprazolam_Sandoz_Xanax_0.5mg_pills.jpg"
+  },
+  {
+   "card_id": "pharm-c4-m004",
+   "title": "Diazepam blister, box and tablets",
+   "part": "pharm/4/1",
+   "author": "DMTrott",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Diazepam,_strips_10_mg_(Valium).jpg"
+  },
+  {
+   "card_id": "pharm-c4-m030",
+   "title": "Temazepam capsules, two strengths",
+   "part": "pharm/4/1",
+   "author": "Department of Justice",
+   "licence": "Public domain (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File:Restoril_15_mg_%26_30_mg.jpg"
+  },
+  {
+   "card_id": "pharm-c4-m010",
+   "title": "Buprenorphine and naloxone film strip",
+   "part": "pharm/4/2",
+   "author": "Sintegral",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:8mg_Suboxone_strip.jpg"
+  },
+  {
+   "card_id": "pharm-c5-m029",
+   "title": "Mebendazole 500 mg pack",
+   "part": "pharm/5/2",
+   "author": "AnVuong1222004 (1)",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mebendazole_(Mekophar).jpg"
+  },
+  {
+   "card_id": "pharm-c5-m038",
+   "title": "Biofilm on a catheter surface",
+   "part": "pharm/5/3",
+   "author": "Janice Carr, CDC",
+   "licence": "Public domain (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File:Staphylococcus_on_catheter.png"
+  },
+  {
+   "card_id": "pharm-c6-m002",
+   "title": "Levothyroxine pack and blister",
+   "part": "pharm/6/1",
+   "author": "Whoisjohngalt",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Generic_Euthyrox.jpg"
+  },
+  {
+   "card_id": "pharm-c6-m004",
+   "title": "Metformin hydrochloride substance",
+   "part": "pharm/6/1",
+   "author": "Rillke",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Metformin-HCl_substance_photo.jpg"
+  },
+  {
+   "card_id": "pharm-c6-m017",
+   "title": "Insulin pump with a glucose sensor",
+   "part": "pharm/6/1",
+   "author": "Medtd1",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Diabetic_Type_1_adult_man_with_insulin_pump_and_CGM_sensor.jpg"
+  },
+  {
+   "card_id": "phys-c1-m082",
+   "title": "An apical four-chamber view",
+   "part": "phys/1/5",
+   "author": "author not stated",
+   "licence": "Public domain (لا تحتاج نسبة)",
+   "source": "https://commons.wikimedia.org/wiki/File:Echocardiogram_4chambers.jpg"
+  }
+ ]
+}
