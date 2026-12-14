@@ -146,5 +146,13 @@ The two finished lessons match rows 22 and 20 - the duplicate rows with no file 
 The /dl/ files the lane cites are real but orphaned: dl/phys-ch3-p3-L7.pdf is 28 pages and
 dl/phys-ch3-p3-L5.pdf is 30, and no row in the index points at either.
 
-Placing them needs a catalogue decision - retitle those two rows to the lessons' own titles and point
-them at the new members, or write two new rows - which is the owner's call and not a placement.
+DECIDED (main, 17:12 EET): point the duplicate rows at the new members rather than write new rows.
+  row 22 "Urea, uric acid and the organic solutes" -> the L7 member; its title is already the lesson's
+        own, so only the path and the word count change.
+  row 20 -> the L5 member, and its title becomes the full "Renal handling of water and the
+        concentration of the urine", replacing the clipped form. Nothing else about the row changes.
+  rows 19, 21 and 23 stay untouched. Nothing is retired: a row that points at nothing is a bug we
+        already have, and a row deleted at five in the morning is a new one.
+
+So this is a row edit plus a placement, and it runs tomorrow with the dry run first: the two rows must
+resolve to the new members and no row may lose a path it already had.
