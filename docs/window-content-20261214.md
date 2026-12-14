@@ -156,3 +156,9 @@ DECIDED (main, 17:12 EET): point the duplicate rows at the new members rather th
 
 So this is a row edit plus a placement, and it runs tomorrow with the dry run first: the two rows must
 resolve to the new members and no row may lose a path it already had.
+
+## pgfamilymedicine 5/1 - new part
+
+| file | pages | sha256 | note |
+| --- | --- | --- | --- |
+| pgfamilymedicine-ch5-p1-L1-fb807bf0.zip (fami-ch5-p1-L1.pdf) | 34 | 937d7844...846a | 6.123, 24 pass / 4 declared skips. Healthy Child Programme part 2 and the WHO growth standards, both facts-only with the licence position recorded |
