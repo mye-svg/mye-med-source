@@ -194,13 +194,22 @@ def classify(tree):
                 STOP = {'and', 'the', 'of', 'in', 'a', 'to', 'for', 'with', 'on'}
                 def tokens(t):
                     return {w for w in t.split() if w not in STOP and len(w) > 2}
-                held_tok = [(h, tokens(h)) for h in held_titles if h]
+                def digits(t):
+                    return {w for w in t.split() if any(ch.isdigit() for ch in w)}
+                held_tok = [(h, tokens(h), digits(h)) for h in held_titles if h]
+                # Two guards on the reworded test, both learned from cases it got wrong:
+                # - a title that differs by a token carrying a number is a different lesson:
+                #   "Antibiotics acting on the 50S subunit" is not "antibiotics acting on the 30S subunit";
+                # - a part that ships one merged lesson for many rows cannot have a duplicate row - every
+                #   unheld row there is a lesson the pack does not hold, and the parent's rule says so.
+                many = len(mem) >= 2
                 def near_dup(t):
                     tt = tokens(t)
-                    if len(tt) < 2:
+                    if not many or len(tt) < 2:
                         return None
-                    for h, ht in held_tok:
-                        if not ht:
+                    td = digits(t)
+                    for h, ht, hd in held_tok:
+                        if not ht or td != hd:
                             continue
                         inter = tt & ht
                         if len(inter) >= 2 and len(inter) / len(tt | ht) >= 0.6:
