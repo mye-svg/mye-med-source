@@ -44,6 +44,17 @@ MIRROR="${MYE_MIRROR:-$MYE_MIRROR_DEFAULT}"
 VERDICT="${MYE_VERDICT:-/tmp/gate-verdict.json}"
 WR=/tmp/wr/node_modules/.bin/wrangler
 cd "$MIRROR" || { echo "PUBLISH REFUSED: mirror $MIRROR missing"; exit 13; }
+
+# 15 Dec 2026, a hard check rather than a rule someone remembers: a Pages deploy replaces the whole
+# Functions bundle, and the deploy tree is the only place the Functions exist (/tmp/src has no
+# functions/ directory at all). Deploying a checkout would delete functions/dl - the paid-lesson gate -
+# and every other Function on the site. Refuse before anything else happens.
+if [ ! -f "$MIRROR/functions/dl/[[path]].js" ] || [ ! -f "$MIRROR/functions/_middleware.js" ]; then
+  echo "PUBLISH REFUSED: $MIRROR has no functions/dl/[[path]].js and no functions/_middleware.js."
+  echo "  A deploy from this source would remove every Function, including the paid-lesson gate."
+  echo "  Deploy from the tree that carries them, never from a git checkout."
+  exit 28
+fi
 RECORD="${MYE_GATES_RECORD:-/tmp/mye/gates-record.json}"
 STATLIST="${MYE_STATLIST:-/tmp/mye/seal-stats.json}"
 if [ "$STAGE" = "deploy" ]; then
