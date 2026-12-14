@@ -1,29 +1,115 @@
-part,class,missing,count
-pgneph/1/11,"catalogue lists it, pack does not hold it",1,1
-pgneph/1/11,gap in the pack own numbering,1,1
-pgneph/1/12,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgneph/1/12,gap in the pack own numbering,1 2 3 4 5 6 7,7
-pgneph/1/13,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgneph/1/13,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12 13,13
-pgneph/2/2,"catalogue lists it, pack does not hold it",1,1
-pgneph/2/2,gap in the pack own numbering,1,1
-pgneph/2/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgneph/2/3,gap in the pack own numbering,1 2 3 4 5 6 7,7
-pgneph/2/11,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgneph/2/11,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12 13,13
-pgneph/3/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgneph/3/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pgneph/3/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgneph/3/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
-pgneph/4/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgneph/4/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pgneph/4/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgneph/4/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
-pgneph/5/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgneph/5/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pgneph/5/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgneph/5/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
-pgneph/6/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgneph/6/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pgneph/6/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgneph/6/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
+part,class,lesson,title,title_ar,count
+pgneph/1/11,"catalogue lists it, pack does not hold it",1,Definition and Staging of AKI,تعريف وتصنيف إصابة الكلى الحادة,1
+pgneph/1/12,"catalogue lists it, pack does not hold it",1,Hepatorenal Syndrome,المتلازمة الكبدية الكلوية,6
+pgneph/1/12,"catalogue lists it, pack does not hold it",2,Cardiorenal Syndrome,المتلازمة القلبية الكلوية,6
+pgneph/1/12,"catalogue lists it, pack does not hold it",3,AKI in Sepsis and Critical Illness,إصابة الكلى الحادة في الإنتان والمرض الحرج,6
+pgneph/1/12,"catalogue lists it, pack does not hold it",4,Thrombotic Microangiopathy and Rapidly Progressive Glomerulonephritis,اعتلال الأوعية الدقيقة الخثاري والتهاب كبيبات الكلى سريع التفاقم,6
+pgneph/1/12,"catalogue lists it, pack does not hold it",5,Rhabdomyolysis and Tumour Lysis Syndrome,انحلال الربيدات ومتلازمة انحلال الورم,6
+pgneph/1/12,"catalogue lists it, pack does not hold it",6,"Biomarkers, Urinalysis and Drug Dosing in AKI",المؤشرات الحيوية وتحليل البول وضبط جرعات الأدوية في إصابة الكلى الحادة,6
+pgneph/1/12,gap in the pack own numbering,7,,,7
+pgneph/1/13,"catalogue lists it, pack does not hold it",1,Renal Replacement Modalities,أنماط العلاج التعويضي الكلوي,6
+pgneph/1/13,"catalogue lists it, pack does not hold it",2,AKI in Pregnancy,إصابة الكلى الحادة في الحمل,6
+pgneph/1/13,"catalogue lists it, pack does not hold it",3,Drug-Induced Nephrotoxicity,السمية الكلوية الدوائية,6
+pgneph/1/13,"catalogue lists it, pack does not hold it",4,Vascular Causes of AKI,الأسباب الوعائية لإصابة الكلى الحادة,6
+pgneph/1/13,"catalogue lists it, pack does not hold it",5,Renal Biopsy and Diagnostic Work-up,خزعة الكلى والمنهجية التشخيصية,6
+pgneph/1/13,"catalogue lists it, pack does not hold it",6,"AKI Recovery, AKD and Transition to CKD",التعافي من إصابة الكلى الحادة ومرض الكلى الحاد والتحول للمرض المزمن,6
+pgneph/1/13,gap in the pack own numbering,7,,,13
+pgneph/1/13,gap in the pack own numbering,8,,,13
+pgneph/1/13,gap in the pack own numbering,9,,,13
+pgneph/1/13,gap in the pack own numbering,10,,,13
+pgneph/1/13,gap in the pack own numbering,11,,,13
+pgneph/1/13,gap in the pack own numbering,12,,,13
+pgneph/1/13,gap in the pack own numbering,13,,,13
+pgneph/2/2,"catalogue lists it, pack does not hold it",1,Diabetic Kidney Disease,مرض الكلى السكري,1
+pgneph/2/3,"catalogue lists it, pack does not hold it",1,Nutrition and Dietary Management in CKD,التغذية والإدارة الغذائية في مرض الكلى المزمن,6
+pgneph/2/3,"catalogue lists it, pack does not hold it",2,"Conservative Kidney Management, Prognosis and Palliative Care",الإدارة المحافظة للكلى والإنذار والرعاية التلطيفية,6
+pgneph/2/3,"catalogue lists it, pack does not hold it",3,"Infection, Vaccination and Cancer in CKD",العدوى والتطعيم والسرطان في مرض الكلى المزمن,6
+pgneph/2/3,"catalogue lists it, pack does not hold it",4,"Neurological, Endocrine and Sexual Complications of CKD",المضاعفات العصبية والهرمونية والجنسية لمرض الكلى المزمن,6
+pgneph/2/3,"catalogue lists it, pack does not hold it",5,"Cardiovascular Risk Management, Lipids and Anticoagulation in CKD",إدارة المخاطر القلبية الوعائية والدهون ومضادات التخثر في مرض الكلى المزمن,6
+pgneph/2/3,"catalogue lists it, pack does not hold it",6,"CKD of Unknown Aetiology, Environmental and Regionally Common Causes",مرض الكلى المزمن مجهول السبب والأسباب البيئية والشائعة إقليميًا,6
+pgneph/2/3,gap in the pack own numbering,7,,,7
+pgneph/2/11,"catalogue lists it, pack does not hold it",1,Definition and Staging of CKD,تعريف وتصنيف مرض الكلى المزمن,6
+pgneph/2/11,"catalogue lists it, pack does not hold it",2,Progression and Risk Factors,التفاقم وعوامل الخطورة,6
+pgneph/2/11,"catalogue lists it, pack does not hold it",3,Slowing Progression,إبطاء تفاقم المرض,6
+pgneph/2/11,"catalogue lists it, pack does not hold it",4,Anaemia and Iron in CKD,الأنيميا والحديد في مرض الكلى المزمن,6
+pgneph/2/11,"catalogue lists it, pack does not hold it",5,Mineral and Bone Disorder,اضطرابات المعادن والعظام,6
+pgneph/2/11,"catalogue lists it, pack does not hold it",6,"Metabolic, Cardiovascular and Drug Issues in CKD",المشكلات الأيضية والقلبية الوعائية والدوائية في مرض الكلى المزمن,6
+pgneph/2/11,gap in the pack own numbering,7,,,13
+pgneph/2/11,gap in the pack own numbering,8,,,13
+pgneph/2/11,gap in the pack own numbering,9,,,13
+pgneph/2/11,gap in the pack own numbering,10,,,13
+pgneph/2/11,gap in the pack own numbering,11,,,13
+pgneph/2/11,gap in the pack own numbering,12,,,13
+pgneph/2/11,gap in the pack own numbering,13,,,13
+pgneph/3/2,"catalogue lists it, pack does not hold it",1,Lupus Nephritis,التهاب الكلى الذئبي,6
+pgneph/3/2,"catalogue lists it, pack does not hold it",2,ANCA-Associated Glomerulonephritis and Anti-GBM Disease,التهاب كبيبات الكلى المصاحب لأجسام ANCA وداء الأجسام المضادة للغشاء القاعدي,6
+pgneph/3/2,"catalogue lists it, pack does not hold it",3,"Amyloidosis, Myeloma Kidney and Paraprotein-Related Renal Disease",الداء النشواني وكلى الورم النقوي وأمراض الكلى المرتبطة بالبروتينات المرضية,6
+pgneph/3/2,"catalogue lists it, pack does not hold it",4,"Thrombotic Microangiopathies: TTP, HUS and Complement-Mediated Disease",اعتلالات الأوعية الدقيقة الخثارية: فرفرية نقص الصفائح الخثارية ومتلازمة انحلال الدم البولية والأمراض المتممة,6
+pgneph/3/2,"catalogue lists it, pack does not hold it",5,"Pre-eclampsia, Pregnancy and the Kidney",ما قبل تسمم الحمل والحمل والكلى,6
+pgneph/3/2,"catalogue lists it, pack does not hold it",6,Renal Involvement in Systemic Rheumatic Disease and Sickle Cell Disease,إصابة الكلى في أمراض الروماتيزم الجهازية وفقر الدم المنجلي,6
+pgneph/3/3,"catalogue lists it, pack does not hold it",1,Immunosuppressive Drugs in Glomerular Disease,الأدوية المثبطة للمناعة في أمراض كبيبات الكلى,6
+pgneph/3/3,"catalogue lists it, pack does not hold it",2,Complications and Supportive Management of the Nephrotic Syndrome,مضاعفات المتلازمة الكلوية وإدارتها الداعمة,6
+pgneph/3/3,"catalogue lists it, pack does not hold it",3,Glomerular Disease in Children and Adolescents,أمراض كبيبات الكلى في الأطفال والمراهقين,6
+pgneph/3/3,"catalogue lists it, pack does not hold it",4,Drug-Induced and Malignancy-Associated Glomerular Disease,أمراض كبيبات الكلى الدوائية والمصاحبة للأورام,6
+pgneph/3/3,"catalogue lists it, pack does not hold it",5,Renal Biopsy Interpretation and Histological Patterns,قراءة خزعة الكلى والأنماط النسيجية,6
+pgneph/3/3,"catalogue lists it, pack does not hold it",6,"Prognosis, Response Criteria and Recurrence After Transplantation",الإنذار ومعايير الاستجابة والانتكاس بعد الزراعة,6
+pgneph/3/3,gap in the pack own numbering,7,,,12
+pgneph/3/3,gap in the pack own numbering,8,,,12
+pgneph/3/3,gap in the pack own numbering,9,,,12
+pgneph/3/3,gap in the pack own numbering,10,,,12
+pgneph/3/3,gap in the pack own numbering,11,,,12
+pgneph/3/3,gap in the pack own numbering,12,,,12
+pgneph/4/2,"catalogue lists it, pack does not hold it",1,"Approach to Acid-Base Disorders: Blood Gases, Compensation and Mixed Disorders",منهجية اضطرابات الحموضة والقلوية: غازات الدم والتعويض والاضطرابات المختلطة,6
+pgneph/4/2,"catalogue lists it, pack does not hold it",2,"High Anion Gap Metabolic Acidosis: Lactate, Ketones and Uraemia",الحماض الأيضي عالي الفجوة الأنيونية: اللاكتات والكيتونات والبولينية,6
+pgneph/4/2,"catalogue lists it, pack does not hold it",3,Normal Anion Gap Acidosis and Renal Tubular Acidosis,الحماض طبيعي الفجوة الأنيونية والحماض الأنبوبي الكلوي,6
+pgneph/4/2,"catalogue lists it, pack does not hold it",4,"Metabolic Alkalosis: Generation, Maintenance and Treatment",القلاء الأيضي: النشوء والاستمرار والعلاج,6
+pgneph/4/2,"catalogue lists it, pack does not hold it",5,Respiratory Acid-Base Disorders and Mixed Disturbances in Critical Illness,اضطرابات الحموضة والقلوية التنفسية والمختلطة في المرض الحرج,6
+pgneph/4/2,"catalogue lists it, pack does not hold it",6,"Toxic Alcohols, Salicylates, Metformin and Extracorporeal Treatment of Poisoning",الكحوليات السامة والساليسيلات والميتفورمين والعلاج خارج الجسم للتسمم,6
+pgneph/4/3,"catalogue lists it, pack does not hold it",1,"Diuretics: Pharmacology, Resistance and Complications",المدرات: علم الأدوية والمقاومة والمضاعفات,6
+pgneph/4/3,"catalogue lists it, pack does not hold it",2,"Oedema, Ascites and Clinical Assessment of Volume Status",الوذمة والاستسقاء والتقييم الإكلينيكي لحالة حجم الدم,6
+pgneph/4/3,"catalogue lists it, pack does not hold it",3,Parenteral Fluid Therapy and Resuscitation,العلاج بالسوائل الوريدية والإنعاش,6
+pgneph/4/3,"catalogue lists it, pack does not hold it",4,Fluid and Electrolyte Problems in Special Populations,مشكلات السوائل والأملاح في الفئات الخاصة,6
+pgneph/4/3,"catalogue lists it, pack does not hold it",5,"Hyperglycaemic Crises, Osmotic Diuresis and Hypertonic States",أزمات ارتفاع السكر وإدرار البول الأسمولي والحالات مفرطة التوتر,6
+pgneph/4/3,"catalogue lists it, pack does not hold it",6,"Clinical Integration: Urine Indices, Volume Assessment and Case-Based Electrolyte Interpretation",التكامل الإكلينيكي: مؤشرات البول وتقييم الحجم وقراءة الأملاح بالحالات,6
+pgneph/4/3,gap in the pack own numbering,7,,,12
+pgneph/4/3,gap in the pack own numbering,8,,,12
+pgneph/4/3,gap in the pack own numbering,9,,,12
+pgneph/4/3,gap in the pack own numbering,10,,,12
+pgneph/4/3,gap in the pack own numbering,11,,,12
+pgneph/4/3,gap in the pack own numbering,12,,,12
+pgneph/5/2,"catalogue lists it, pack does not hold it",1,"Kidney Transplantation: Recipient Evaluation, Donor Types and Allocation",زراعة الكلى: تقييم المتلقي وأنواع المتبرعين والتوزيع,6
+pgneph/5/2,"catalogue lists it, pack does not hold it",2,"Transplant Immunology: HLA, Crossmatch, Sensitisation and Incompatible Transplantation",مناعة الزراعة: HLA والاختبار المتصالب والتحسس والزراعة غير المتوافقة,6
+pgneph/5/2,"catalogue lists it, pack does not hold it",3,Transplant Surgery and Perioperative Management,جراحة الزراعة والإدارة حول الجراحة,6
+pgneph/5/2,"catalogue lists it, pack does not hold it",4,Immunosuppression in Kidney Transplantation,تثبيط المناعة في زراعة الكلى,6
+pgneph/5/2,"catalogue lists it, pack does not hold it",5,"Rejection: Diagnosis, Banff Classification and Treatment",الرفض: التشخيص وتصنيف بانف والعلاج,6
+pgneph/5/2,"catalogue lists it, pack does not hold it",6,Delayed Graft Function and Early Posttransplant Medical Complications,تأخر وظيفة الطعم والمضاعفات الطبية المبكرة بعد الزراعة,6
+pgneph/5/3,"catalogue lists it, pack does not hold it",1,"Infections After Kidney Transplantation: CMV, BK, PJP, EBV and Hepatitis",العدوى بعد زراعة الكلى: الفيروس المضخم للخلايا وفيروس BK والمتكيسة الجؤجؤية وفيروس إبشتاين-بار والتهاب الكبد,6
+pgneph/5/3,"catalogue lists it, pack does not hold it",2,"Malignancy, Cardiovascular Disease and Diabetes After Transplantation",الأورام وأمراض القلب والأوعية والسكري بعد الزراعة,6
+pgneph/5/3,"catalogue lists it, pack does not hold it",3,Chronic Allograft Dysfunction and Recurrent Disease After Transplantation,الخلل المزمن للطعم وعودة المرض بعد الزراعة,6
+pgneph/5/3,"catalogue lists it, pack does not hold it",4,"Pregnancy, Children and Special Populations in Transplantation",الحمل والأطفال والفئات الخاصة في الزراعة,6
+pgneph/5/3,"catalogue lists it, pack does not hold it",5,"Living Kidney Donation: Donor Outcomes, Paired Exchange and Ethics",التبرع الحي بالكلى: نتائج المتبرع والتبادل المزدوج والأخلاق,6
+pgneph/5/3,"catalogue lists it, pack does not hold it",6,"Pancreas-Kidney Transplantation, Retransplantation and Resource-Limited Settings",زراعة البنكرياس والكلى وإعادة الزراعة والأماكن محدودة الموارد,6
+pgneph/5/3,gap in the pack own numbering,7,,,12
+pgneph/5/3,gap in the pack own numbering,8,,,12
+pgneph/5/3,gap in the pack own numbering,9,,,12
+pgneph/5/3,gap in the pack own numbering,10,,,12
+pgneph/5/3,gap in the pack own numbering,11,,,12
+pgneph/5/3,gap in the pack own numbering,12,,,12
+pgneph/6/2,"catalogue lists it, pack does not hold it",1,"Nephrolithiasis: Epidemiology, Pathophysiology and Metabolic Evaluation",حصوات الكلى: الوبائيات والفسيولوجيا المرضية والتقييم الأيضي,6
+pgneph/6/2,"catalogue lists it, pack does not hold it",2,Acute Renal Colic and Surgical Management of Stones,المغص الكلوي الحاد والعلاج الجراحي للحصوات,6
+pgneph/6/2,"catalogue lists it, pack does not hold it",3,Stone Prevention: Dietary and Medical Therapy and Nephrocalcinosis,الوقاية من الحصوات: العلاج الغذائي والدوائي وتكلس الكلى,6
+pgneph/6/2,"catalogue lists it, pack does not hold it",4,"Urinary Tract Infection: Cystitis, Pyelonephritis, Complicated and Recurrent Infection",عدوى المسالك البولية: التهاب المثانة والتهاب الحويضة والكلية والعدوى المعقدة والمتكررة,6
+pgneph/6/2,"catalogue lists it, pack does not hold it",5,"Obstructive Uropathy, Hydronephrosis and Post- Obstructive Diuresis",اعتلال المسالك الانسدادي واستسقاء الكلية وإدرار البول بعد الانسداد,6
+pgneph/6/2,"catalogue lists it, pack does not hold it",6,"Special Urinary Tract Infections: Schistosomiasis, Tuberculosis, Emphysematous Pyelonephritis and Abscess",عدوى المسالك البولية الخاصة: البلهارسيا والدرن والتهاب الحويضة والكلية الغازي والخراج,6
+pgneph/6/3,"catalogue lists it, pack does not hold it",1,"Primary Hypertension: Diagnosis, Evaluation and Drug Treatment",ارتفاع الضغط الأولي: التشخيص والتقييم والعلاج الدوائي,6
+pgneph/6/3,"catalogue lists it, pack does not hold it",2,Secondary Hypertension: When to Look and How to Screen,ارتفاع الضغط الثانوي: متى نبحث وكيف نفحص,6
+pgneph/6/3,"catalogue lists it, pack does not hold it",3,"Primary Aldosteronism, Phaeochromocytoma and Cushing Syndrome",فرط الألدوستيرونية الأولي وورم القواتم ومتلازمة كوشينغ,6
+pgneph/6/3,"catalogue lists it, pack does not hold it",4,Renovascular Disease: Atherosclerotic Renal Artery Stenosis and Fibromuscular Dysplasia,المرض الوعائي الكلوي: تضيق الشريان الكلوي بتصلب الشرايين والتنسج الليفي العضلي,6
+pgneph/6/3,"catalogue lists it, pack does not hold it",5,"Resistant Hypertension, Hypertensive Emergencies and Malignant Hypertension",ارتفاع الضغط المقاوم والطوارئ الضغطية وارتفاع الضغط الخبيث,6
+pgneph/6/3,"catalogue lists it, pack does not hold it",6,"Hypertension in Pregnancy, Children, Older Adults and the Egyptian Context",ارتفاع الضغط في الحمل والأطفال وكبار السن والسياق المصري,6
+pgneph/6/3,gap in the pack own numbering,7,,,12
+pgneph/6/3,gap in the pack own numbering,8,,,12
+pgneph/6/3,gap in the pack own numbering,9,,,12
+pgneph/6/3,gap in the pack own numbering,10,,,12
+pgneph/6/3,gap in the pack own numbering,11,,,12
+pgneph/6/3,gap in the pack own numbering,12,,,12

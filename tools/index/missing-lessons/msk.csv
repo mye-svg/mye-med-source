@@ -1,5 +1,11 @@
-part,class,missing,count
-msk/2/2,"catalogue lists it, pack does not hold it",8,1
-msk/2/2,gap in the pack own numbering,8,1
-msk/5/1,"catalogue lists it, pack does not hold it",6 8 9 10 11 12 13 14 15,9
-msk/5/1,gap in the pack own numbering,6 8 9 10 11 12 13 14 15,9
+part,class,lesson,title,title_ar,count
+msk/2/2,"catalogue lists it, pack does not hold it",8,Fatigue and Recovery,,1
+msk/5/1,"catalogue lists it, pack does not hold it",6,Principles of Musculoskeletal Examination,,9
+msk/5/1,"catalogue lists it, pack does not hold it",8,Hand and Wrist Examination,,9
+msk/5/1,"catalogue lists it, pack does not hold it",9,Shoulder Examination,,9
+msk/5/1,"catalogue lists it, pack does not hold it",10,Elbow and Neck Examination,,9
+msk/5/1,"catalogue lists it, pack does not hold it",11,Hip Examination,,9
+msk/5/1,"catalogue lists it, pack does not hold it",12,Knee Examination,,9
+msk/5/1,"catalogue lists it, pack does not hold it",13,Ankle and Foot Examination,,9
+msk/5/1,"catalogue lists it, pack does not hold it",14,Lumbar Spine Examination,,9
+msk/5/1,"catalogue lists it, pack does not hold it",15,Neurological Examination of the Limbs,,9

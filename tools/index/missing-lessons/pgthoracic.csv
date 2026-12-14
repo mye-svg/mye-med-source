@@ -1,6 +1,46 @@
-part,class,missing,count
-pgthoracic/1/1,"catalogue lists it, pack does not hold it",2 3 4 5 6 7 8 9 10,9
-pgthoracic/2/1,"catalogue lists it, pack does not hold it",2 3 4 5 6 7 8 9 10,9
-pgthoracic/3/1,"catalogue lists it, pack does not hold it",2 3 4 5 6 7 8 9 10,9
-pgthoracic/4/1,"catalogue lists it, pack does not hold it",2 3 4 5 6 7 8 9 10,9
-pgthoracic/5/1,"catalogue lists it, pack does not hold it",2 3 4 5 6 7 8 9 10,9
+part,class,lesson,title,title_ar,count
+pgthoracic/1/1,"catalogue lists it, pack does not hold it",2,The three questions of thoracic assessment,,9
+pgthoracic/1/1,"catalogue lists it, pack does not hold it",3,History and examination of the thoracic patient,,9
+pgthoracic/1/1,"catalogue lists it, pack does not hold it",4,Lung function and the predicted postoperative values,,9
+pgthoracic/1/1,"catalogue lists it, pack does not hold it",5,Exercise testing and the borderline patient,,9
+pgthoracic/1/1,"catalogue lists it, pack does not hold it",6,Cardiac risk assessment before thoracic surgery,,9
+pgthoracic/1/1,"catalogue lists it, pack does not hold it",7,Staging workup in lung cancer,,9
+pgthoracic/1/1,"catalogue lists it, pack does not hold it",8,Optimisation before thoracic surgery,,9
+pgthoracic/1/1,"catalogue lists it, pack does not hold it",9,Consent and shared decision making in thoracic surgery,,9
+pgthoracic/1/1,"catalogue lists it, pack does not hold it",10,Enhanced recovery and the perioperative pathway,,9
+pgthoracic/2/1,"catalogue lists it, pack does not hold it",2,The resections in depth,,9
+pgthoracic/2/1,"catalogue lists it, pack does not hold it",3,The approach: minimal access and open,,9
+pgthoracic/2/1,"catalogue lists it, pack does not hold it",4,The lymph nodes in lung cancer surgery,,9
+pgthoracic/2/1,"catalogue lists it, pack does not hold it",5,Multimodality treatment and stage III disease,,9
+pgthoracic/2/1,"catalogue lists it, pack does not hold it",6,One-lung anaesthesia and the operation's conduct,,9
+pgthoracic/2/1,"catalogue lists it, pack does not hold it",7,Early care after the lung resection,,9
+pgthoracic/2/1,"catalogue lists it, pack does not hold it",8,Complications after the lung resection,,9
+pgthoracic/2/1,"catalogue lists it, pack does not hold it",9,Follow-up and surveillance after the resection,,9
+pgthoracic/2/1,"catalogue lists it, pack does not hold it",10,Special situations in lung cancer surgery,,9
+pgthoracic/3/1,"catalogue lists it, pack does not hold it",2,Evaluating a pleural effusion,,9
+pgthoracic/3/1,"catalogue lists it, pack does not hold it",3,Malignant pleural effusion and its palliation,,9
+pgthoracic/3/1,"catalogue lists it, pack does not hold it",4,Empyema and parapneumonic effusion,,9
+pgthoracic/3/1,"catalogue lists it, pack does not hold it",5,Pneumothorax,,9
+pgthoracic/3/1,"catalogue lists it, pack does not hold it",6,Mediastinal masses and thymic disease,,9
+pgthoracic/3/1,"catalogue lists it, pack does not hold it",7,Airway and vascular emergencies of the mediastinum,,9
+pgthoracic/3/1,"catalogue lists it, pack does not hold it",8,Chest wall deformity and tumours,,9
+pgthoracic/3/1,"catalogue lists it, pack does not hold it",9,The diaphragm and hiatus hernia,,9
+pgthoracic/3/1,"catalogue lists it, pack does not hold it",10,"Hyperhidrosis, trauma and other conditions",,9
+pgthoracic/4/1,"catalogue lists it, pack does not hold it",2,Airway and breathing in the primary survey,,9
+pgthoracic/4/1,"catalogue lists it, pack does not hold it",3,Haemothorax and pneumothorax after trauma,,9
+pgthoracic/4/1,"catalogue lists it, pack does not hold it",4,"Rib fractures, flail chest and pulmonary contusion",,9
+pgthoracic/4/1,"catalogue lists it, pack does not hold it",5,Cardiac injury and tamponade,,9
+pgthoracic/4/1,"catalogue lists it, pack does not hold it",6,Blunt aortic and great vessel injury,,9
+pgthoracic/4/1,"catalogue lists it, pack does not hold it",7,Tracheobronchial and oesophageal injury,,9
+pgthoracic/4/1,"catalogue lists it, pack does not hold it",8,"Penetrating injury, diaphragm and chest drains",,9
+pgthoracic/4/1,"catalogue lists it, pack does not hold it",9,"Haemoptysis, foreign bodies and thoracic emergencies",,9
+pgthoracic/4/1,"catalogue lists it, pack does not hold it",10,"Intensive care, complications and recovery after chest trauma",,9
+pgthoracic/5/1,"catalogue lists it, pack does not hold it",2,Staging and selecting patients with oesophageal cancer,,9
+pgthoracic/5/1,"catalogue lists it, pack does not hold it",3,Multimodality treatment of oesophageal cancer,,9
+pgthoracic/5/1,"catalogue lists it, pack does not hold it",4,The operation of oesophagectomy,,9
+pgthoracic/5/1,"catalogue lists it, pack does not hold it",5,Complications of oesophagectomy,,9
+pgthoracic/5/1,"catalogue lists it, pack does not hold it",6,Achalasia and oesophageal motility disorders,,9
+pgthoracic/5/1,"catalogue lists it, pack does not hold it",7,"Benign oesophageal disease: reflux, Barrett's, perforation and strictures",,9
+pgthoracic/5/1,"catalogue lists it, pack does not hold it",8,Tracheal surgery and airway stenting,,9
+pgthoracic/5/1,"catalogue lists it, pack does not hold it",9,Postoperative care after thoracic surgery,,9
+pgthoracic/5/1,"catalogue lists it, pack does not hold it",10,"Follow-up, nutrition, palliation and survivorship",,9

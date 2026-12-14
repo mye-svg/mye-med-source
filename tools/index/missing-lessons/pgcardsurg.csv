@@ -1,6 +1,26 @@
-part,class,missing,count
-pgcardsurg/1/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgcardsurg/2/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgcardsurg/3/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgcardsurg/4/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgcardsurg/5/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+part,class,lesson,title,title_ar,count
+pgcardsurg/1/1,"catalogue lists it, pack does not hold it",2,The Examination and the Murmur,,5
+pgcardsurg/1/1,"catalogue lists it, pack does not hold it",3,The Investigations,,5
+pgcardsurg/1/1,"catalogue lists it, pack does not hold it",4,The Risk Scores,,5
+pgcardsurg/1/1,"catalogue lists it, pack does not hold it",5,The Heart Team and the Consent,,5
+pgcardsurg/1/1,"catalogue lists it, pack does not hold it",6,The Timing and the Urgency,,5
+pgcardsurg/2/1,"catalogue lists it, pack does not hold it",2,The Cannulation,,5
+pgcardsurg/2/1,"catalogue lists it, pack does not hold it",3,"The Prime, the Flow and the Temperature",,5
+pgcardsurg/2/1,"catalogue lists it, pack does not hold it",4,The Anticoagulation for the Bypass,,5
+pgcardsurg/2/1,"catalogue lists it, pack does not hold it",5,The Body's Price: The Bypass's Insults,,5
+pgcardsurg/2/1,"catalogue lists it, pack does not hold it",6,Coming Off: The Weaning and the Separation,,5
+pgcardsurg/3/1,"catalogue lists it, pack does not hold it",2,The Disease and the Decision,,5
+pgcardsurg/3/1,"catalogue lists it, pack does not hold it",3,The Internal Mammary,,5
+pgcardsurg/3/1,"catalogue lists it, pack does not hold it",4,The Radial and the Arterial Grafts,,5
+pgcardsurg/3/1,"catalogue lists it, pack does not hold it",5,The Saphenous Vein,,5
+pgcardsurg/3/1,"catalogue lists it, pack does not hold it",6,The Strategy of the Grafting,,5
+pgcardsurg/4/1,"catalogue lists it, pack does not hold it",2,The Aortic Stenosis,,5
+pgcardsurg/4/1,"catalogue lists it, pack does not hold it",3,The Aortic Regurgitation,,5
+pgcardsurg/4/1,"catalogue lists it, pack does not hold it",4,The Mitral Stenosis,,5
+pgcardsurg/4/1,"catalogue lists it, pack does not hold it",5,The Degenerative Mitral Regurgitation,,5
+pgcardsurg/4/1,"catalogue lists it, pack does not hold it",6,The Functional Mitral Regurgitation,,5
+pgcardsurg/5/1,"catalogue lists it, pack does not hold it",2,The Haemodynamic Management,,5
+pgcardsurg/5/1,"catalogue lists it, pack does not hold it",3,The Inotropes and the Vasopressors,,5
+pgcardsurg/5/1,"catalogue lists it, pack does not hold it",4,The Low Cardiac Output's Syndrome,,5
+pgcardsurg/5/1,"catalogue lists it, pack does not hold it",5,The Mechanical Circulatory Support,,5
+pgcardsurg/5/1,"catalogue lists it, pack does not hold it",6,The Ventilation and the Fast-Track's Weaning,,5

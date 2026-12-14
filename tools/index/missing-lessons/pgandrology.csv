@@ -1,10 +1,46 @@
-part,class,missing,count
-pgandrology/1/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgandrology/2/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgandrology/3/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgandrology/4/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgandrology/5/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgandrology/6/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgandrology/7/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgandrology/8/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgandrology/9/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+part,class,lesson,title,title_ar,count
+pgandrology/1/1,"catalogue lists it, pack does not hold it",2,"Embryology, Testicular Descent and Anatomical Anomalies",,5
+pgandrology/1/1,"catalogue lists it, pack does not hold it",3,The Gonadal Axis and Spermatogenesis in Depth,,5
+pgandrology/1/1,"catalogue lists it, pack does not hold it",4,Clinical Assessment: History and Examination,,5
+pgandrology/1/1,"catalogue lists it, pack does not hold it",5,Laboratory Investigation and Imaging,,5
+pgandrology/1/1,"catalogue lists it, pack does not hold it",6,"Sexual Function, Counselling and the Therapeutic Relationship",,5
+pgandrology/2/1,"catalogue lists it, pack does not hold it",2,Pretesticular and Testicular Causes of Male Infertility,,5
+pgandrology/2/1,"catalogue lists it, pack does not hold it",3,"Post-testicular Causes: Obstruction, Ejaculatory Disorders and Azoospermia",,5
+pgandrology/2/1,"catalogue lists it, pack does not hold it",4,Semen Analysis in Depth and Specialised Tests,,5
+pgandrology/2/1,"catalogue lists it, pack does not hold it",5,Genetic Causes of Male Infertility,,5
+pgandrology/2/1,"catalogue lists it, pack does not hold it",6,"The Couple, Lifestyle, Treatment Pathways and Outcomes",,5
+pgandrology/3/1,"catalogue lists it, pack does not hold it",2,Medical and Empirical Treatment of Male Infertility,,5
+pgandrology/3/1,"catalogue lists it, pack does not hold it",3,"Surgical Treatment: Varicocele, Obstruction and Sperm Retrieval",,5
+pgandrology/3/1,"catalogue lists it, pack does not hold it",4,Assisted Reproduction in the Management of Male Factor Infertility,,5
+pgandrology/3/1,"catalogue lists it, pack does not hold it",5,Fertility Preservation and Oncofertility,,5
+pgandrology/3/1,"catalogue lists it, pack does not hold it",6,"Lifestyle, Psychosocial Care and Long-term Outcomes",,5
+pgandrology/4/1,"catalogue lists it, pack does not hold it",2,Pathophysiology and Epidemiology of Erectile Dysfunction,,5
+pgandrology/4/1,"catalogue lists it, pack does not hold it",3,Assessment of the Man with Erectile Dysfunction,,5
+pgandrology/4/1,"catalogue lists it, pack does not hold it",4,Phosphodiesterase Type 5 Inhibitors and Other Medical Therapy,,5
+pgandrology/4/1,"catalogue lists it, pack does not hold it",5,"Second-line, Third-line and Surgical Treatment",,5
+pgandrology/4/1,"catalogue lists it, pack does not hold it",6,"Prevention, Psychosexual Care and Special Populations",,5
+pgandrology/5/1,"catalogue lists it, pack does not hold it",2,Pathophysiology and Natural History of Peyronie Disease,,5
+pgandrology/5/1,"catalogue lists it, pack does not hold it",3,Assessment and Natural History,,5
+pgandrology/5/1,"catalogue lists it, pack does not hold it",4,Non-surgical Treatment,,5
+pgandrology/5/1,"catalogue lists it, pack does not hold it",5,Surgical Treatment,,5
+pgandrology/5/1,"catalogue lists it, pack does not hold it",6,Related Penile Disorders and Counselling,,5
+pgandrology/6/1,"catalogue lists it, pack does not hold it",2,Physiology and Classification of Hypogonadism,,5
+pgandrology/6/1,"catalogue lists it, pack does not hold it",3,Clinical Features and Diagnosis,,5
+pgandrology/6/1,"catalogue lists it, pack does not hold it",4,Testosterone Replacement Therapy,,5
+pgandrology/6/1,"catalogue lists it, pack does not hold it",5,Fertility and Hypogonadism,,5
+pgandrology/6/1,"catalogue lists it, pack does not hold it",6,"Anabolic Steroids, Special Groups and Follow-up",,5
+pgandrology/7/1,"catalogue lists it, pack does not hold it",2,Premature Ejaculation,,5
+pgandrology/7/1,"catalogue lists it, pack does not hold it",3,"Delayed Ejaculation, Anejaculation and Retrograde Ejaculation",,5
+pgandrology/7/1,"catalogue lists it, pack does not hold it",4,"Painful Ejaculation, Haematospermia and Pelvic Pain",,5
+pgandrology/7/1,"catalogue lists it, pack does not hold it",5,Disorders of Sexual Desire and Psychosexual Care,,5
+pgandrology/7/1,"catalogue lists it, pack does not hold it",6,"Referral, Education and Service Organisation",,5
+pgandrology/8/1,"catalogue lists it, pack does not hold it",2,Male Contraception: Methods and Counselling,,5
+pgandrology/8/1,"catalogue lists it, pack does not hold it",3,Vasectomy: Technique and Counselling,,5
+pgandrology/8/1,"catalogue lists it, pack does not hold it",4,Complications of Vasectomy and Reversal,,5
+pgandrology/8/1,"catalogue lists it, pack does not hold it",5,Prostatitis and Genitourinary Infection,,5
+pgandrology/8/1,"catalogue lists it, pack does not hold it",6,"Infection Control, Safety and Service Quality",,5
+pgandrology/9/1,"catalogue lists it, pack does not hold it",2,Testicular Torsion and the Acute Scrotum,,5
+pgandrology/9/1,"catalogue lists it, pack does not hold it",3,Fournier Gangrene and Severe Genital Infections,,5
+pgandrology/9/1,"catalogue lists it, pack does not hold it",4,Priapism,,5
+pgandrology/9/1,"catalogue lists it, pack does not hold it",5,"Testicular Trauma, Penile Emergencies and Acute Retention",,5
+pgandrology/9/1,"catalogue lists it, pack does not hold it",6,"Undescended Testis, Testicular Cancer and Long-term Care",,5

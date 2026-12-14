@@ -1,31 +1,121 @@
-part,class,missing,count
-pger/1/11,"catalogue lists it, pack does not hold it",1,1
-pger/1/11,gap in the pack own numbering,1,1
-pger/1/12,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pger/1/12,gap in the pack own numbering,1 2 3 4 5 6 7,7
-pger/1/13,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pger/1/13,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12 13,13
-pger/2/11,"catalogue lists it, pack does not hold it",1 2,2
-pger/2/11,gap in the pack own numbering,1 2,2
-pger/2/12,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pger/2/12,gap in the pack own numbering,1 2 3 4 5 6 7 8,8
-pger/2/13,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pger/2/13,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12 13 14,14
-pger/3/3,"catalogue lists it, pack does not hold it",1,1
-pger/3/3,gap in the pack own numbering,1,1
-pger/3/11,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pger/3/11,gap in the pack own numbering,1 2 3 4 5 6 7,7
-pger/3/12,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pger/3/12,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12 13,13
-pger/4/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pger/4/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pger/4/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pger/4/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
-pger/5/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pger/5/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pger/5/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pger/5/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
-pger/6/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pger/6/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pger/6/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pger/6/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
+part,class,lesson,title,title_ar,count
+pger/1/11,"catalogue lists it, pack does not hold it",1,Recognition of Cardiac Arrest and High-Quality CPR,التعرف على توقف القلب والإنعاش القلبي الرئوي عالي الجودة,1
+pger/1/12,"catalogue lists it, pack does not hold it",1,Peri-Arrest Bradycardias,بطء القلب حول توقف القلب,6
+pger/1/12,"catalogue lists it, pack does not hold it",2,Peri-Arrest Tachycardias,تسرع القلب حول توقف القلب,6
+pger/1/12,"catalogue lists it, pack does not hold it",3,Acute Coronary Syndromes and Arrest Prevention,المتلازمات التاجية الحادة والوقاية من توقف القلب,6
+pger/1/12,"catalogue lists it, pack does not hold it",4,Targeted Temperature Management and Neuroprognostication,ضبط درجة الحرارة المستهدف والتنبؤ العصبي,6
+pger/1/12,"catalogue lists it, pack does not hold it",5,ECPR and Mechanical CPR,الإنعاش خارج الجسم والإنعاش الميكانيكي,6
+pger/1/12,"catalogue lists it, pack does not hold it",6,Systems of Resuscitation,أنظمة الإنعاش,6
+pger/1/12,gap in the pack own numbering,7,,,7
+pger/1/13,"catalogue lists it, pack does not hold it",1,Paediatric Cardiac Arrest and Resuscitation,توقف القلب والإنعاش عند الأطفال,6
+pger/1/13,"catalogue lists it, pack does not hold it",2,Cardiac Arrest in Pregnancy,توقف القلب أثناء الحمل,6
+pger/1/13,"catalogue lists it, pack does not hold it",3,"Drowning, Hypothermia and Environmental Arrest",الغرق وانخفاض حرارة الجسم وتوقف القلب البيئي,6
+pger/1/13,"catalogue lists it, pack does not hold it",4,Toxicological Cardiac Arrest,توقف القلب السمي,6
+pger/1/13,"catalogue lists it, pack does not hold it",5,Traumatic Cardiac Arrest,توقف القلب الرضحي,6
+pger/1/13,"catalogue lists it, pack does not hold it",6,Metabolic and Electrolyte Emergencies in Arrest,الطوارئ الأيضية واضطرابات الأملاح في توقف القلب,6
+pger/1/13,gap in the pack own numbering,7,,,13
+pger/1/13,gap in the pack own numbering,8,,,13
+pger/1/13,gap in the pack own numbering,9,,,13
+pger/1/13,gap in the pack own numbering,10,,,13
+pger/1/13,gap in the pack own numbering,11,,,13
+pger/1/13,gap in the pack own numbering,12,,,13
+pger/1/13,gap in the pack own numbering,13,,,13
+pger/2/11,"catalogue lists it, pack does not hold it",1,Classification and Pathophysiology of Shock,تصنيف الصدمة وفسيولوجيتها المرضية,2
+pger/2/11,"catalogue lists it, pack does not hold it",2,Assessment and Monitoring of the Shocked Patient,تقييم ومراقبة مريض الصدمة,2
+pger/2/12,"catalogue lists it, pack does not hold it",1,Damage Control Surgery,جراحة السيطرة على الضرر,6
+pger/2/12,"catalogue lists it, pack does not hold it",2,Chest Trauma,إصابات الصدر,6
+pger/2/12,"catalogue lists it, pack does not hold it",3,Abdominal and Pelvic Trauma,إصابات البطن والحوض,6
+pger/2/12,"catalogue lists it, pack does not hold it",4,Burns and Inhalation Injury,الحروق وإصابة استنشاق الدخان,6
+pger/2/12,"catalogue lists it, pack does not hold it",5,Spinal Trauma,إصابات العمود الفقري,6
+pger/2/12,"catalogue lists it, pack does not hold it",6,Traumatic Brain Injury,إصابة الدماغ الرضحية,6
+pger/2/12,gap in the pack own numbering,7,,,8
+pger/2/12,gap in the pack own numbering,8,,,8
+pger/2/13,"catalogue lists it, pack does not hold it",1,Geriatric Trauma,إصابات المسنين,6
+pger/2/13,"catalogue lists it, pack does not hold it",2,Paediatric Trauma,إصابات الأطفال,6
+pger/2/13,"catalogue lists it, pack does not hold it",3,Trauma in Pregnancy,الإصابات أثناء الحمل,6
+pger/2/13,"catalogue lists it, pack does not hold it",4,Blast and Crush Injury,إصابات الانفجار والسحق,6
+pger/2/13,"catalogue lists it, pack does not hold it",5,Compartment Syndrome,متلازمة الحيز العضلي,6
+pger/2/13,"catalogue lists it, pack does not hold it",6,Rhabdomyolysis,انحلال الربيدات,6
+pger/2/13,gap in the pack own numbering,7,,,14
+pger/2/13,gap in the pack own numbering,8,,,14
+pger/2/13,gap in the pack own numbering,9,,,14
+pger/2/13,gap in the pack own numbering,10,,,14
+pger/2/13,gap in the pack own numbering,11,,,14
+pger/2/13,gap in the pack own numbering,12,,,14
+pger/2/13,gap in the pack own numbering,13,,,14
+pger/2/13,gap in the pack own numbering,14,,,14
+pger/3/3,"catalogue lists it, pack does not hold it",1,Acute Pericarditis and Cardiac Tamponade,التهاب التامور الحاد والانصباب التاموري,1
+pger/3/11,"catalogue lists it, pack does not hold it",1,Acute Coronary Syndrome: Pathophysiology and Spectrum,المتلازمة التاجية الحادة: الفسيولوجيا المرضية والطيف,6
+pger/3/11,"catalogue lists it, pack does not hold it",2,Diagnosis: ECG and Troponin,التشخيص: رسم القلب والتروبونين,6
+pger/3/11,"catalogue lists it, pack does not hold it",3,STEMI Reperfusion,إعادة التروية في احتشاء عضلة القلب برفع المقطع ST,6
+pger/3/11,"catalogue lists it, pack does not hold it",4,NSTEMI: Risk Stratification and Antithrombotics,احتشاء عضلة القلب بدون رفع ST: تصنيف المخاطر ومضادات التخثر,6
+pger/3/11,"catalogue lists it, pack does not hold it",5,Complications of Acute Myocardial Infarction,مضاعفات احتشاء عضلة القلب الحاد,6
+pger/3/11,"catalogue lists it, pack does not hold it",6,Post-ACS Care and Secondary Prevention,الرعاية بعد المتلازمة التاجية والوقاية الثانوية,6
+pger/3/11,gap in the pack own numbering,7,,,7
+pger/3/12,"catalogue lists it, pack does not hold it",1,Tachyarrhythmias: Narrow-Complex Rhythms,اضطرابات النظم التسرعية: الإيقاعات ضيقة المركب,6
+pger/3/12,"catalogue lists it, pack does not hold it",2,Tachyarrhythmias: Wide-Complex Rhythms,اضطرابات النظم التسرعية: الإيقاعات واسعة المركب,6
+pger/3/12,"catalogue lists it, pack does not hold it",3,Bradyarrhythmias and Heart Block,اضطرابات النظم البطيئة وحصار القلب,6
+pger/3/12,"catalogue lists it, pack does not hold it",4,Aortic Syndromes: Dissection and Aneurysm,متلازمات الأورطي: التسلخ والتمدد,6
+pger/3/12,"catalogue lists it, pack does not hold it",5,Hypertensive Crises,الأزمات الضغطية,6
+pger/3/12,"catalogue lists it, pack does not hold it",6,Acute Heart Failure and Cardiogenic Pulmonary Oedema,فشل القلب الحاد والوذمة الرئوية القلبية,6
+pger/3/12,gap in the pack own numbering,7,,,13
+pger/3/12,gap in the pack own numbering,8,,,13
+pger/3/12,gap in the pack own numbering,9,,,13
+pger/3/12,gap in the pack own numbering,10,,,13
+pger/3/12,gap in the pack own numbering,11,,,13
+pger/3/12,gap in the pack own numbering,12,,,13
+pger/3/12,gap in the pack own numbering,13,,,13
+pger/4/2,"catalogue lists it, pack does not hold it",1,Acute Ischemic Stroke: Recognition and Triage,السكتة الدماغية الإقفارية الحادة: التعرف والفرز,6
+pger/4/2,"catalogue lists it, pack does not hold it",2,Stroke Reperfusion: Thrombolysis and Thrombectomy,إعادة التروية في السكتة: إذابة الخثرة واستئصالها,6
+pger/4/2,"catalogue lists it, pack does not hold it",3,Intracerebral and Subarachnoid Hemorrhage,النزيف داخل الدماغ وتحت العنكبوتية,6
+pger/4/2,"catalogue lists it, pack does not hold it",4,Status Epilepticus,الاستمرار الصرعي,6
+pger/4/2,"catalogue lists it, pack does not hold it",5,CNS Infections: Meningitis and Encephalitis,عدوى الجهاز العصبي المركزي: التهاب السحايا والتهاب الدماغ,6
+pger/4/2,"catalogue lists it, pack does not hold it",6,Headache Red Flags and Other Neurological Emergencies,علامات الخطر في الصداع والطوارئ العصبية الأخرى,6
+pger/4/3,"catalogue lists it, pack does not hold it",1,Altered Mental Status and Coma,تغير الوعي والغيبوبة,6
+pger/4/3,"catalogue lists it, pack does not hold it",2,Dizziness and Vertigo: Peripheral vs Central,الدوخة والدوار: الطرفي مقابل المركزي,6
+pger/4/3,"catalogue lists it, pack does not hold it",3,Transient Ischemic Attack: Emergency Evaluation,النوبة الإقفارية العابرة: تقييم الطوارئ,6
+pger/4/3,"catalogue lists it, pack does not hold it",4,Acute Weakness: Guillain-Barre and Myasthenic Crisis,الضعف الحاد: متلازمة غيان باريه والأزمة الوهنية,6
+pger/4/3,"catalogue lists it, pack does not hold it",5,Spinal Cord Compression and Cauda Equina,انضغاط الحبل الشوكي ومتلازمة ذيل الفرس,6
+pger/4/3,"catalogue lists it, pack does not hold it",6,"Raised Intracranial Pressure, Herniation and Metabolic Encephalopathies",ارتفاع الضغط داخل القحف والانفتاق والاعتلالات الدماغية الأيضية,6
+pger/4/3,gap in the pack own numbering,7,,,12
+pger/4/3,gap in the pack own numbering,8,,,12
+pger/4/3,gap in the pack own numbering,9,,,12
+pger/4/3,gap in the pack own numbering,10,,,12
+pger/4/3,gap in the pack own numbering,11,,,12
+pger/4/3,gap in the pack own numbering,12,,,12
+pger/5/2,"catalogue lists it, pack does not hold it",1,"Carbon Monoxide, Cyanide and Methemoglobinemia",أول أكسيد الكربون والسيانيد وارتفاع ميتهيموغلوبين الدم,6
+pger/5/2,"catalogue lists it, pack does not hold it",2,"Withdrawal Syndromes: Alcohol, Opioids and Others",متلازمات الانسحاب: الكحول والأفيونات وغيرها,6
+pger/5/2,"catalogue lists it, pack does not hold it",3,"Envenomation: Snakes, Scorpions, Spiders and Marine",لسعات السموم: الثعابين والعقارب والعناكب والكائنات البحرية,6
+pger/5/2,"catalogue lists it, pack does not hold it",4,Heavy Metals and Iron Poisoning,التسمم بالمعادن الثقيلة والحديد,6
+pger/5/2,"catalogue lists it, pack does not hold it",5,"Corrosives, Hydrocarbons and Chemical Exposures",المواد الكاوية والهيدروكربونات والتعرضات الكيميائية,6
+pger/5/2,"catalogue lists it, pack does not hold it",6,Other High-Risk Pharmaceuticals in Overdose,أدوية أخرى عالية الخطورة في الجرعات الزائدة,6
+pger/5/3,"catalogue lists it, pack does not hold it",1,"Burns: Assessment, Fluid Resuscitation and Inhalation Injury",الحروق: التقييم وإنعاش السوائل وإصابة الاستنشاق,6
+pger/5/3,"catalogue lists it, pack does not hold it",2,"Electrical Injury, Lightning and Radiation Emergencies",الإصابة الكهربائية والصاعقة وطوارئ الإشعاع,6
+pger/5/3,"catalogue lists it, pack does not hold it",3,"Altitude Illness, Diving Injuries and Barotrauma",أمراض المرتفعات وإصابات الغوص والرضح الضغطي,6
+pger/5/3,"catalogue lists it, pack does not hold it",4,"Plant, Mushroom, Food-Borne and Pesticide Poisoning",التسمم بالنباتات والفطر والغذاء والمبيدات,6
+pger/5/3,"catalogue lists it, pack does not hold it",5,"Toxicology in Special Populations, Body Packing and Chronic Poisoning",السموم في الفئات الخاصة وبلع المخدرات والتسمم المزمن,6
+pger/5/3,"catalogue lists it, pack does not hold it",6,"Poison Centres, Antidotes, Decontamination and Extracorporeal Removal",مراكز السموم والترياق وإزالة التلوث والإزالة خارج الجسم,6
+pger/5/3,gap in the pack own numbering,7,,,12
+pger/5/3,gap in the pack own numbering,8,,,12
+pger/5/3,gap in the pack own numbering,9,,,12
+pger/5/3,gap in the pack own numbering,10,,,12
+pger/5/3,gap in the pack own numbering,11,,,12
+pger/5/3,gap in the pack own numbering,12,,,12
+pger/6/2,"catalogue lists it, pack does not hold it",1,Diabetic Ketoacidosis,الحماض الكيتوني السكري,6
+pger/6/2,"catalogue lists it, pack does not hold it",2,Hyperosmolar Hyperglycemic State,الحالة مفرطة الأسمولية بارتفاع السكر,6
+pger/6/2,"catalogue lists it, pack does not hold it",3,Hypoglycemia in the Emergency Department,هبوط السكر في الطوارئ,6
+pger/6/2,"catalogue lists it, pack does not hold it",4,Sodium Disorders: Hyponatremia and Hypernatremia,اضطرابات الصوديوم: نقص وارتفاع صوديوم الدم,6
+pger/6/2,"catalogue lists it, pack does not hold it",5,Potassium and Calcium Emergencies,طوارئ البوتاسيوم والكالسيوم,6
+pger/6/2,"catalogue lists it, pack does not hold it",6,Metabolic Acidosis at the Door: Lactate and the Anion Gap,الحماض الأيضي عند الاستقبال: اللاكتات والفجوة الأنيونية,6
+pger/6/3,"catalogue lists it, pack does not hold it",1,Urinary Tract Infection and Pyelonephritis,عدوى المسالك البولية والتهاب الحويضة والكلية,6
+pger/6/3,"catalogue lists it, pack does not hold it",2,Skin and Soft Tissue Infection: Cellulitis to Necrotizing Fasciitis,عدوى الجلد والأنسجة الرخوة: من التهاب النسيج الخلوي إلى التهاب اللفافة الناخر,6
+pger/6/3,"catalogue lists it, pack does not hold it",3,Febrile Neutropenia,الحمى بنقص العدلات,6
+pger/6/3,"catalogue lists it, pack does not hold it",4,Septic Arthritis,التهاب المفصل الإنتاني,6
+pger/6/3,"catalogue lists it, pack does not hold it",5,Clostridioides difficile Colitis,التهاب القولون بالمطثية العسيرة,6
+pger/6/3,"catalogue lists it, pack does not hold it",6,Fever in the Returning Traveler,الحمى في المسافر العائد,6
+pger/6/3,gap in the pack own numbering,7,,,12
+pger/6/3,gap in the pack own numbering,8,,,12
+pger/6/3,gap in the pack own numbering,9,,,12
+pger/6/3,gap in the pack own numbering,10,,,12
+pger/6/3,gap in the pack own numbering,11,,,12
+pger/6/3,gap in the pack own numbering,12,,,12

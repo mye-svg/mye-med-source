@@ -1,33 +1,203 @@
-part,class,missing,count
-bio/1/1,"catalogue lists it, pack does not hold it",15,1
-bio/1/2,"catalogue lists it, pack does not hold it",11 12 13 14 15,5
-bio/2/1,"catalogue lists it, pack does not hold it",11 12 13 14 15,5
-bio/2/2,"catalogue lists it, pack does not hold it",11 12 13 14 15,5
-bio/2/3,"catalogue lists it, pack does not hold it",11 12 13 14 15 16,6
-bio/3/1,"catalogue lists it, pack does not hold it",11 12 13 14 15,5
-bio/3/2,"catalogue lists it, pack does not hold it",11 12 13 14 15,5
-bio/3/3,"catalogue lists it, pack does not hold it",11 12 13 14 15,5
-bio/4/1,"catalogue lists it, pack does not hold it",11 12 13 14 15,5
-bio/4/2,"catalogue lists it, pack does not hold it",11 12 13 14 15,5
-bio/4/3,"catalogue lists it, pack does not hold it",11 12 13 14 15,5
-bio/5/1,"catalogue lists it, pack does not hold it",11 12 13 14 15,5
-bio/5/2,"catalogue lists it, pack does not hold it",11 12 13 14 15,5
-bio/5/3,"catalogue lists it, pack does not hold it",11 12 13 14 15,5
-bio/6/1,"catalogue lists it, pack does not hold it",11 12 13 14 15,5
-bio/6/2,"catalogue lists it, pack does not hold it",11 12 13 14 15,5
-bio/6/3,"catalogue lists it, pack does not hold it",11 12 13 14 15,5
-bio/7/1,"catalogue lists it, pack does not hold it",11 12 13 14 15 16 17 18,8
-bio/7/2,"catalogue lists it, pack does not hold it",11 12 13 14 15 16 17 18,8
-bio/7/3,"catalogue lists it, pack does not hold it",11 12 13 14 15 16 17 18,8
-bio/8/1,"catalogue lists it, pack does not hold it",11 12 13 14 15 16 17 18,8
-bio/8/2,"catalogue lists it, pack does not hold it",11 12 13 14 15 16 17 18,8
-bio/8/3,"catalogue lists it, pack does not hold it",11 12 13 14 15 16 17 18,8
-bio/9/1,"catalogue lists it, pack does not hold it",11 12 13 14 15 16 17 18,8
-bio/9/2,"catalogue lists it, pack does not hold it",11 12 13 14 15 16 17 18,8
-bio/9/3,"catalogue lists it, pack does not hold it",11 12 13 14 15 16 17 18,8
-bio/10/1,"catalogue lists it, pack does not hold it",11 12 13 14 15 16 17 18,8
-bio/10/2,"catalogue lists it, pack does not hold it",11 12 13 14 15 16 17 18,8
-bio/10/3,"catalogue lists it, pack does not hold it",11 12 13 14 15 16 17 18,8
-bio/11/1,"catalogue lists it, pack does not hold it",11 12 13 14 15 16 17 18,8
-bio/11/2,"catalogue lists it, pack does not hold it",11 12 13 14 15 16 17 18,8
-bio/11/3,"catalogue lists it, pack does not hold it",11 12 13 14 15 16 17 18,8
+part,class,lesson,title,title_ar,count
+bio/1/1,"catalogue lists it, pack does not hold it",15,Clinical correlations and exam pearls,الربط السريري ونقاط الامتحان,1
+bio/1/2,"catalogue lists it, pack does not hold it",11,Bisubstrate reactions: sequential and ping-pong mechanisms,التفاعلات ثنائية الركيزة: آليات تتابعية وبينغ بونغ,5
+bio/1/2,"catalogue lists it, pack does not hold it",12,"pH, ionisation and the catalytic machinery",الأس الهيدروجيني والتأين والآلة التخليقية,5
+bio/1/2,"catalogue lists it, pack does not hold it",13,Enzyme cascades and amplification,التتاليات الأنزيمية والتضخيم,5
+bio/1/2,"catalogue lists it, pack does not hold it",14,Integrated review: kinetics and inhibition in clinical cases,مراجعة متكاملة: الحركية والتثبيط في حالات سريرية,5
+bio/1/2,"catalogue lists it, pack does not hold it",15,Clinical correlations and exam pearls,الربط السريري ونقاط الامتحان,5
+bio/2/1,"catalogue lists it, pack does not hold it",11,Fructose and galactose metabolism: entry into glycolysis,أيض الفركتوز والجالاكتوز: الدخول إلى التحلل السكري,5
+bio/2/1,"catalogue lists it, pack does not hold it",12,"Red cell glucose metabolism, the Cori cycle and the glucose-alanine cycle",أيض الجلوكوز في الكريات الحمراء ودورة كوري ودورة الجلوكوز-ألانين,5
+bio/2/1,"catalogue lists it, pack does not hold it",13,"Carbohydrate chemistry in the laboratory: reducing sugars, mutarotation and osazones",كيمياء الكربوهيدرات في المختبر: السكريات المختزلة والتحول الدوراني والأوسازونات,5
+bio/2/1,"catalogue lists it, pack does not hold it",14,Integrated review: glycolysis in clinical cases,مراجعة متكاملة: التحلل السكري في حالات إكلينيكية,5
+bio/2/1,"catalogue lists it, pack does not hold it",15,Clinical correlations and exam pearls,الربط السريري ونقاط الامتحان,5
+bio/2/2,"catalogue lists it, pack does not hold it",11,The proton gradient and ATP synthase,التدرج البروتوني وATP سينثاز,5
+bio/2/2,"catalogue lists it, pack does not hold it",12,Shuttles and the complete ATP count for glucose,المكوكات وحساب ATP الكامل للجلوكوز,5
+bio/2/2,"catalogue lists it, pack does not hold it",13,Inhibitors of electron transport and oxidative phosphorylation,مثبطات نقل الإلكترون والفسفرة التأكسدية,5
+bio/2/2,"catalogue lists it, pack does not hold it",14,"Reactive oxygen species, antioxidants and mitochondrial genetics",أنواع الأكسجين الفعالة ومضادات الأكسدة ووراثيات الميتوكوندريا,5
+bio/2/2,"catalogue lists it, pack does not hold it",15,Clinical correlations and exam pearls,ارتباطات سريرية ولآلئ الامتحان,5
+bio/2/3,"catalogue lists it, pack does not hold it",11,"The non-oxidative phase: transketolase, transaldolase and thiamine",المرحلة غير التأكسدية: ترانس كيتولاز وترانس ألدولاز والثيامين,6
+bio/2/3,"catalogue lists it, pack does not hold it",12,G6PD deficiency: the commonest enzyme disease,نقص G6PD: أشيع الأمراض الإنزيمية,6
+bio/2/3,"catalogue lists it, pack does not hold it",13,Fructose metabolism and essential fructosuria,استقلاب الفركتوز وبيلة الفركتوز الأساسية,6
+bio/2/3,"catalogue lists it, pack does not hold it",14,Hereditary fructose intolerance,عدم تحمل الفركتوز الوراثي,6
+bio/2/3,"catalogue lists it, pack does not hold it",15,Galactose metabolism and classic galactosaemia,استقلاب الغالاكتوز والغالاكتوزيميا الكلاسيكية,6
+bio/2/3,"catalogue lists it, pack does not hold it",16,"Clinical correlations: blood glucose, fasting and hypoglycaemia",مشاركات سريرية: سكر الدم والصيام ونقص السكر,6
+bio/3/1,"catalogue lists it, pack does not hold it",11,HDL and reverse cholesterol transport,HDL والنقل العكسي للكوليسترول,5
+bio/3/1,"catalogue lists it, pack does not hold it",12,Atherosclerosis: from oxidised LDL to plaque,التصلب العصيدي: من LDL المؤكسد إلى الصفيحة,5
+bio/3/1,"catalogue lists it, pack does not hold it",13,The dyslipidaemias: Fredrickson classification and hypolipidaemias,اضطرابات دهون الدم: تصنيف فريدريكسون ونقص الدهون,5
+bio/3/1,"catalogue lists it, pack does not hold it",14,"The lipid profile, the Friedewald equation and lipid-lowering drugs",مخطط الدهون ومعادلة فريدوالد والأدوية الخافضة للدهون,5
+bio/3/1,"catalogue lists it, pack does not hold it",15,Clinical correlations: the lipid patient in front of you,ارتباطات إكلينيكية: مريض الدهون أمامك,5
+bio/3/2,"catalogue lists it, pack does not hold it",11,Fatty acid synthase: the assembly line,تصنيع الأحماض الدهنية المعقد: خط التجميع,5
+bio/3/2,"catalogue lists it, pack does not hold it",12,"NADPH supply, elongation and desaturation",إمداد NADPH والإطالة وإزالة الإشباع,5
+bio/3/2,"catalogue lists it, pack does not hold it",13,Triacylglycerol synthesis and the regulation of fat storage,تصنيع ثلاثي الغليسريد وتنظيم خزن الدهون,5
+bio/3/2,"catalogue lists it, pack does not hold it",14,Genetic disorders of fatty acid oxidation and sphingolipid storage,الاضطرابات الوراثية لأكسدة الأحماض الدهنية وخزن السفينغوليبيدات,5
+bio/3/2,"catalogue lists it, pack does not hold it",15,Clinical correlations: putting fatty acid metabolism together,الارتباطات الإكلينيكية: جمع أيض الأحماض الدهنية معا,5
+bio/3/3,"catalogue lists it, pack does not hold it",11,The lipoxygenase pathway: leukotrienes and asthma,مسار ليبوكسيجيناز: الليكوترينات والربو,5
+bio/3/3,"catalogue lists it, pack does not hold it",12,"Prostanoid physiology: platelets, vessels, kidney, uterus and the ductus",فسيولوجيا البروستانويدات: الصفيحات والأوعية والكلية والرحم والقناة الشريانية,5
+bio/3/3,"catalogue lists it, pack does not hold it",13,"Leptin, adipose as an endocrine organ, and metabolic syndrome",الليبتين والنسيج الدهني كغدة صماء والمتلازمة الاستقلابية,5
+bio/3/3,"catalogue lists it, pack does not hold it",14,Cholesterol elimination and the lipid-lowering drug map,طرح الكوليسترول وخريطة الأدوية الخافضة للشحوم,5
+bio/3/3,"catalogue lists it, pack does not hold it",15,"Clinical correlations: cholesterol, steroids and eicosanoids at the bedside",ارتباطات سريرية: الكوليسترول والستيرويدات والإيكوزانويدات عند سرير المريض,5
+bio/4/1,"catalogue lists it, pack does not hold it",11,Protein digestion: from pepsin to amino acids,هضم البروتين: من الببسين إلى الأحماض الأمينية,5
+bio/4/1,"catalogue lists it, pack does not hold it",12,Absorption of amino acids and the transport disorders,امتصاص الأحماض الأمينية واضطرابات النقل,5
+bio/4/1,"catalogue lists it, pack does not hold it",13,"Plasma proteins: albumin, globulins and the acute phase response",بروتينات البلازما: الألبومين والغلوبولينات واستجابة الطور الحاد,5
+bio/4/1,"catalogue lists it, pack does not hold it",14,Immunoglobulins and protein electrophoresis,الغلوبولينات المناعية والرحلان الكهربائي للبروتينات,5
+bio/4/1,"catalogue lists it, pack does not hold it",15,Clinical correlations: amino acids and proteins at the bedside,ارتباطات سريرية: الأحماض الأمينية والبروتينات عند سرير المريض,5
+bio/4/2,"catalogue lists it, pack does not hold it",11,Glucogenic and ketogenic fates in the fed and starving states,المصائر الغلوكوجينية والكيتوجينية في الشبع والصيام,5
+bio/4/2,"catalogue lists it, pack does not hold it",12,Branched-chain amino acids: muscle metabolism and maple syrup urine disease,الأحماض متفرعة السلسلة: استقلاب العضل وداء بول القيقب,5
+bio/4/2,"catalogue lists it, pack does not hold it",13,"Phenylalanine, tyrosine and the pigment pathways",الفينيل ألانين والتيروزين ومسارات الصباغ,5
+bio/4/2,"catalogue lists it, pack does not hold it",14,"Sulfur amino acids, homocysteine and one-carbon transfers",الأحماض الكبريتية والهوموسيستئين ونقل وحيد الكربون,5
+bio/4/2,"catalogue lists it, pack does not hold it",15,Clinical correlations: amino acid catabolism at the bedside,ارتباطات سريرية: هدم الأحماض الأمينية على سرير المريض,5
+bio/4/3,"catalogue lists it, pack does not hold it",11,"Proline, hydroxyproline and collagen assembly",البرولين والهيدروكسي برولين وتجميع الكولاجين,5
+bio/4/3,"catalogue lists it, pack does not hold it",12,Heme synthesis and the porphyrias,تخليق الهيم والبورفيريات,5
+bio/4/3,"catalogue lists it, pack does not hold it",13,Heme degradation and bilirubin,تحلل الهيم والبيليروبين,5
+bio/4/3,"catalogue lists it, pack does not hold it",14,Reading inborn errors as patterns,قراءة الأخطاء الاستقلابية كأنماط,5
+bio/4/3,"catalogue lists it, pack does not hold it",15,Clinical correlations: biogenic amines and inborn errors at the bedside,ارتباطات سريرية: الأمينات الحيوية والأخطاء الاستقلابية عند السرير,5
+bio/5/1,"catalogue lists it, pack does not hold it",11,Absorption of fat-soluble vitamins and malabsorption states,امتصاص الفيتامينات الذوابة في الدهون وحالات سوء الامتصاص,5
+bio/5/1,"catalogue lists it, pack does not hold it",12,"Units, doses and calculations: worked examples",الوحدات والجرعات والحسابات: أمثلة محلولة,5
+bio/5/1,"catalogue lists it, pack does not hold it",13,"Comparisons, summary tables and exam anchors",مقارنات وجداول تلخيصية ومرتكزات الامتحان,5
+bio/5/1,"catalogue lists it, pack does not hold it",14,Cases and problem solving,حالات سريرية وحل المسائل,5
+bio/5/1,"catalogue lists it, pack does not hold it",15,Clinical correlations and exam pearls,الربط السريري ونقاط الامتحان,5
+bio/5/2,"catalogue lists it, pack does not hold it",11,"Megaloblastic anaemia: folate, B12 and the methyl-folate trap",فقر الدم الأرومي: الفولات وB12 وفخ ميثيل الفولات,5
+bio/5/2,"catalogue lists it, pack does not hold it",12,Vitamin C: chemistry and collagen hydroxylation,فيتامين C: الكيمياء وهيدروكسيلة الكولاجين,5
+bio/5/2,"catalogue lists it, pack does not hold it",13,Vitamin C deficiency (scurvy) and toxicity questions,نقص فيتامين C (الاسقربوط) وأسئلة السمية,5
+bio/5/2,"catalogue lists it, pack does not hold it",14,The B-vitamin coenzyme map and toxicity limits,خريطة إنزيمات فيتامينات B المساعدة وحدود السمية,5
+bio/5/2,"catalogue lists it, pack does not hold it",15,Clinical cases and summary of water-soluble vitamins,حالات سريرية وملخص الفيتامينات الذوابة في الماء,5
+bio/5/3,"catalogue lists it, pack does not hold it",11,Selenium: the antioxidant element,السيلينيوم: عنصر مضادات الأكسدة,5
+bio/5/3,"catalogue lists it, pack does not hold it",12,"Copper: small amounts, big enzymes",النحاس: كميات صغيرة وإنزيمات كبيرة,5
+bio/5/3,"catalogue lists it, pack does not hold it",13,"Other trace elements: manganese, molybdenum, chromium, fluoride, cobalt",عناصر نزرة أخرى: منغنيز وموليبدنوم وكروم وفلوريد وكوبالت,5
+bio/5/3,"catalogue lists it, pack does not hold it",14,"Mineral interactions, toxicity and laboratory assessment",تداخلات المعادن والسمية والتقييم المخبري,5
+bio/5/3,"catalogue lists it, pack does not hold it",15,Clinical cases and summary of minerals,حالات سريرية وملخص المعادن,5
+bio/6/1,"catalogue lists it, pack does not hold it",11,The replication fork machinery,آلية شوكة التضاعف,5
+bio/6/1,"catalogue lists it, pack does not hold it",12,"Leading and lagging strands, Okazaki fragments",الشريطان المتقدم والمتأخر وقطع أوكازاكي,5
+bio/6/1,"catalogue lists it, pack does not hold it",13,Telomeres and telomerase,التيلوميرات والتيلوميراز,5
+bio/6/1,"catalogue lists it, pack does not hold it",14,Replication fidelity and DNA repair overview,دقة التضاعف ونظرة عامة على إصلاح DNA,5
+bio/6/1,"catalogue lists it, pack does not hold it",15,Clinical correlations,الارتباطات السريرية,5
+bio/6/2,"catalogue lists it, pack does not hold it",11,Eukaryotic gene regulation: transcription factors,عوامل الاستنساخ حقيقية النوى والتنظيم المعززي,5
+bio/6/2,"catalogue lists it, pack does not hold it",12,Epigenetic and chromatin-level regulation,التنظيم الإبيجيني وبنية الكروماتين,5
+bio/6/2,"catalogue lists it, pack does not hold it",13,Post-transcriptional regulation: miRNA and RNAi,miRNA والتداخل الرNAي,5
+bio/6/2,"catalogue lists it, pack does not hold it",14,Cancer and gene regulation,السرطان وتنظيم الجينات,5
+bio/6/2,"catalogue lists it, pack does not hold it",15,Clinical correlations,ارتباطات سريرية في الجزيئية,5
+bio/6/3,"catalogue lists it, pack does not hold it",11,Gene therapy and genome editing,العلاج الجيني وتحرير الجينوم,5
+bio/6/3,"catalogue lists it, pack does not hold it",12,Genetic testing and counselling,الفحص الوراثي والإرشاد,5
+bio/6/3,"catalogue lists it, pack does not hold it",13,Patterns of inheritance and pedigree analysis,أنماط الوراثة وتحليل شجرة العائلة,5
+bio/6/3,"catalogue lists it, pack does not hold it",14,Important genetic diseases: mechanisms and patterns,أمراض وراثية مهمة: آليات وأنماط,5
+bio/6/3,"catalogue lists it, pack does not hold it",15,Clinical correlations in molecular genetics,ارتباطات سريرية في الوراثة الجزيئية,5
+bio/7/1,"catalogue lists it, pack does not hold it",11,"Licensing, Firing and Origin Control in Eukaryotes",,8
+bio/7/1,"catalogue lists it, pack does not hold it",12,Chromatin and Epigenetic Copying at the Fork,,8
+bio/7/1,"catalogue lists it, pack does not hold it",13,Mitochondrial DNA Replication,,8
+bio/7/1,"catalogue lists it, pack does not hold it",14,"Plasmid, Phage and Viral Replication",,8
+bio/7/1,"catalogue lists it, pack does not hold it",15,"Replication in the Laboratory: PCR, Sequencing and Labelling",,8
+bio/7/1,"catalogue lists it, pack does not hold it",16,"Replicon Organisation, Direction and Conflicts",,8
+bio/7/1,"catalogue lists it, pack does not hold it",17,Quantitative Reasoning about Replication,,8
+bio/7/1,"catalogue lists it, pack does not hold it",18,Integrated Review and Clinical Links,,8
+bio/7/2,"catalogue lists it, pack does not hold it",11,Mismatch Repair,,8
+bio/7/2,"catalogue lists it, pack does not hold it",12,Non Homologous End Joining,,8
+bio/7/2,"catalogue lists it, pack does not hold it",13,Homologous Recombination Repair of Breaks,,8
+bio/7/2,"catalogue lists it, pack does not hold it",14,Translesion Synthesis and Damage Tolerance,,8
+bio/7/2,"catalogue lists it, pack does not hold it",15,Damage Checkpoints and p53,,8
+bio/7/2,"catalogue lists it, pack does not hold it",16,Nucleotide Excision Repair Disorders,,8
+bio/7/2,"catalogue lists it, pack does not hold it",17,Hereditary Cancer and Repair Syndromes,,8
+bio/7/2,"catalogue lists it, pack does not hold it",18,Choosing a Repair Pathway: Integrated Review,,8
+bio/7/3,"catalogue lists it, pack does not hold it",11,"Splice, Regulatory Mutations and mRNA Decay",,8
+bio/7/3,"catalogue lists it, pack does not hold it",12,"Somatic and Germline Mutation, Mosaicism and Testing",,8
+bio/7/3,"catalogue lists it, pack does not hold it",13,Nucleotide Excision Repair Disorders,,8
+bio/7/3,"catalogue lists it, pack does not hold it",14,Mismatch and Base Excision Repair Syndromes,,8
+bio/7/3,"catalogue lists it, pack does not hold it",15,Double Strand Break and Helicase Disorders,,8
+bio/7/3,"catalogue lists it, pack does not hold it",16,Review: Matching Lesions to Pathways,,8
+bio/7/3,"catalogue lists it, pack does not hold it",17,Laboratory Detection of Mutations,,8
+bio/7/3,"catalogue lists it, pack does not hold it",18,Integrated Clinical Cases,,8
+bio/8/1,"catalogue lists it, pack does not hold it",11,Special Decoding Events,,8
+bio/8/1,"catalogue lists it, pack does not hold it",12,Message Features and Stability,,8
+bio/8/1,"catalogue lists it, pack does not hold it",13,Translation Defects in Human Disease,,8
+bio/8/1,"catalogue lists it, pack does not hold it",14,Quality Control of Translation,,8
+bio/8/1,"catalogue lists it, pack does not hold it",15,Applying the Code to Sequences,,8
+bio/8/1,"catalogue lists it, pack does not hold it",16,Whole Pathway Review of Translation,,8
+bio/8/1,"catalogue lists it, pack does not hold it",17,Bacteria Compared with Eukaryotes and Experimental Tools,,8
+bio/8/1,"catalogue lists it, pack does not hold it",18,Integrated Clinical Style Cases,,8
+bio/8/2,"catalogue lists it, pack does not hold it",11,Antibiotics acting on the 50S subunit,,8
+bio/8/2,"catalogue lists it, pack does not hold it",12,Selectivity and resistance,,8
+bio/8/2,"catalogue lists it, pack does not hold it",13,Other antibiotic sites of action,,8
+bio/8/2,"catalogue lists it, pack does not hold it",14,Toxins that inhibit translation,,8
+bio/8/2,"catalogue lists it, pack does not hold it",15,Collagen and clotting factor modifications,,8
+bio/8/2,"catalogue lists it, pack does not hold it",16,Integrated review of modifications,,8
+bio/8/2,"catalogue lists it, pack does not hold it",17,Targeting signals practice,,8
+bio/8/2,"catalogue lists it, pack does not hold it",18,Integrated antibiotic and case review,,8
+bio/8/3,"catalogue lists it, pack does not hold it",11,"Libraries, selection, expression and blotting",,8
+bio/8/3,"catalogue lists it, pack does not hold it",12,Gene editing and applications of recombinant DNA,,8
+bio/8/3,"catalogue lists it, pack does not hold it",13,Principles and components of PCR,,8
+bio/8/3,"catalogue lists it, pack does not hold it",14,"PCR variants, sequencing and detection",,8
+bio/8/3,"catalogue lists it, pack does not hold it",15,PCR applications and pitfalls,,8
+bio/8/3,"catalogue lists it, pack does not hold it",16,Integrated review of gene regulation,,8
+bio/8/3,"catalogue lists it, pack does not hold it",17,Integrated review of epigenetics and recombinant DNA,,8
+bio/8/3,"catalogue lists it, pack does not hold it",18,Integrated case review of regulation and molecular methods,,8
+bio/9/1,"catalogue lists it, pack does not hold it",11,Side Chain Ionisation and Buffering,,8
+bio/9/1,"catalogue lists it, pack does not hold it",12,Light Absorption and Detection,,8
+bio/9/1,"catalogue lists it, pack does not hold it",13,The Peptide Bond,,8
+bio/9/1,"catalogue lists it, pack does not hold it",14,Naming and Direction of Peptides,,8
+bio/9/1,"catalogue lists it, pack does not hold it",15,Charge and Properties of Peptides,,8
+bio/9/1,"catalogue lists it, pack does not hold it",16,Modified and Nonstandard Amino Acids,,8
+bio/9/1,"catalogue lists it, pack does not hold it",17,Biologically Active Peptides,,8
+bio/9/1,"catalogue lists it, pack does not hold it",18,Reading Amino Acid Data,,8
+bio/9/2,"catalogue lists it, pack does not hold it",11,Protein Quality Control,,8
+bio/9/2,"catalogue lists it, pack does not hold it",12,Folding in the Cell,,8
+bio/9/2,"catalogue lists it, pack does not hold it",13,Amyloid and Misfolding,,8
+bio/9/2,"catalogue lists it, pack does not hold it",14,Prion Diseases,,8
+bio/9/2,"catalogue lists it, pack does not hold it",15,Neurodegenerative Misfolding Diseases,,8
+bio/9/2,"catalogue lists it, pack does not hold it",16,Loss of Function Misfolding,,8
+bio/9/2,"catalogue lists it, pack does not hold it",17,Reading Structure Data,,8
+bio/9/2,"catalogue lists it, pack does not hold it",18,Synthesis: Linking Structure to Disease,,8
+bio/9/3,"catalogue lists it, pack does not hold it",11,"Electrophoresis, Blotting and Immunoassays",,8
+bio/9/3,"catalogue lists it, pack does not hold it",12,"Sequencing, Mass Spectrometry and Proteomics",,8
+bio/9/3,"catalogue lists it, pack does not hold it",13,Plasma Proteins and Electrophoretic Patterns,,8
+bio/9/3,"catalogue lists it, pack does not hold it",14,Conjugated Proteins and Prosthetic Groups,,8
+bio/9/3,"catalogue lists it, pack does not hold it",15,Protein Ligand Binding and Antibody Structure,,8
+bio/9/3,"catalogue lists it, pack does not hold it",16,"Review: Collagen, Haemoglobin and Fibrous Proteins",,8
+bio/9/3,"catalogue lists it, pack does not hold it",17,Review: Choosing the Technique,,8
+bio/9/3,"catalogue lists it, pack does not hold it",18,Integrated Clinical Cases,,8
+bio/10/1,"catalogue lists it, pack does not hold it",11,Reading a Jaundice Pattern,,8
+bio/10/1,"catalogue lists it, pack does not hold it",12,Porphyrin Chemistry and Precursors,,8
+bio/10/1,"catalogue lists it, pack does not hold it",13,Porphyrias: Overview,,8
+bio/10/1,"catalogue lists it, pack does not hold it",14,Acute Hepatic Porphyrias,,8
+bio/10/1,"catalogue lists it, pack does not hold it",15,Cutaneous Porphyrias,,8
+bio/10/1,"catalogue lists it, pack does not hold it",16,Lead and Other Disruptors of Heme Synthesis,,8
+bio/10/1,"catalogue lists it, pack does not hold it",17,Other Heme Proteins,,8
+bio/10/1,"catalogue lists it, pack does not hold it",18,Synthesis: Heme Pathway Reasoning,,8
+bio/10/2,"catalogue lists it, pack does not hold it",11,Regulation of Pyrimidine Synthesis,,8
+bio/10/2,"catalogue lists it, pack does not hold it",12,Pyrimidine Disorders,,8
+bio/10/2,"catalogue lists it, pack does not hold it",13,Pyrimidine Degradation,,8
+bio/10/2,"catalogue lists it, pack does not hold it",14,Ribonucleotide Reductase and Deoxynucleotides,,8
+bio/10/2,"catalogue lists it, pack does not hold it",15,Thymidylate Synthesis and Folate,,8
+bio/10/2,"catalogue lists it, pack does not hold it",16,Antimetabolites Acting on Nucleotide Pathways,,8
+bio/10/2,"catalogue lists it, pack does not hold it",17,Energy and Signalling Nucleotides,,8
+bio/10/2,"catalogue lists it, pack does not hold it",18,Synthesis: Nucleotide Metabolism Reasoning,,8
+bio/10/3,"catalogue lists it, pack does not hold it",11,Reactive Oxygen Species Formation,,8
+bio/10/3,"catalogue lists it, pack does not hold it",12,Damage Caused by Free Radicals,,8
+bio/10/3,"catalogue lists it, pack does not hold it",13,Enzymatic Antioxidant Defences,,8
+bio/10/3,"catalogue lists it, pack does not hold it",14,The Glutathione System and NADPH,,8
+bio/10/3,"catalogue lists it, pack does not hold it",15,Non Enzymatic Antioxidants,,8
+bio/10/3,"catalogue lists it, pack does not hold it",16,Oxidative Burst and Phagocytes,,8
+bio/10/3,"catalogue lists it, pack does not hold it",17,Oxidative Stress in Disease,,8
+bio/10/3,"catalogue lists it, pack does not hold it",18,Synthesis: Biotransformation and Oxidant Reasoning,,8
+bio/11/1,"catalogue lists it, pack does not hold it",11,Glycosphingolipids and Sphingomyelin,,8
+bio/11/1,"catalogue lists it, pack does not hold it",12,Sphingolipid Storage Diseases,,8
+bio/11/1,"catalogue lists it, pack does not hold it",13,"Micelles, Bilayers and Membrane Fluidity",,8
+bio/11/1,"catalogue lists it, pack does not hold it",14,Digestion and Absorption of Lipids,,8
+bio/11/1,"catalogue lists it, pack does not hold it",15,Laboratory Analysis of Lipids,,8
+bio/11/1,"catalogue lists it, pack does not hold it",16,"Waxes, Ether Lipids and Special Lipids",,8
+bio/11/1,"catalogue lists it, pack does not hold it",17,Integrated Clinical Cases in Lipid Chemistry,,8
+bio/11/1,"catalogue lists it, pack does not hold it",18,Review: Lipid Molecules and Membrane Lipids,,8
+bio/11/2,"catalogue lists it, pack does not hold it",11,"Muscle, Bone and Tumour Markers",,8
+bio/11/2,"catalogue lists it, pack does not hold it",12,"Lipid, Heart Failure and Pancreatic Markers",,8
+bio/11/2,"catalogue lists it, pack does not hold it",13,Blood Gases and Buffers,,8
+bio/11/2,"catalogue lists it, pack does not hold it",14,Metabolic Acid-Base Disorders,,8
+bio/11/2,"catalogue lists it, pack does not hold it",15,Respiratory and Mixed Disorders,,8
+bio/11/2,"catalogue lists it, pack does not hold it",16,"Sodium, Water and Osmolality",,8
+bio/11/2,"catalogue lists it, pack does not hold it",17,"Potassium, Calcium and Magnesium",,8
+bio/11/2,"catalogue lists it, pack does not hold it",18,"Phosphate, Trace Elements and Cases",,8
+bio/11/3,"catalogue lists it, pack does not hold it",11,Ehlers Danlos Syndromes,,8
+bio/11/3,"catalogue lists it, pack does not hold it",12,Marfan Syndrome,,8
+bio/11/3,"catalogue lists it, pack does not hold it",13,Glycosaminoglycans and Mucopolysaccharidoses,,8
+bio/11/3,"catalogue lists it, pack does not hold it",14,Bone Formation and Mineralisation,,8
+bio/11/3,"catalogue lists it, pack does not hold it",15,Wound Healing and Fibrosis,,8
+bio/11/3,"catalogue lists it, pack does not hold it",16,Toxins That Hijack Signalling I,,8
+bio/11/3,"catalogue lists it, pack does not hold it",17,Toxins That Hijack Signalling II,,8
+bio/11/3,"catalogue lists it, pack does not hold it",18,Integrated Case Review,,8

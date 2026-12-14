@@ -1,28 +1,136 @@
-part,class,missing,count
-pgcriticalcare/1/11,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgcriticalcare/1/12,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgcriticalcare/1/12,gap in the pack own numbering,1 2 3 4 5 6 7 8 9,9
-pgcriticalcare/1/13,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgcriticalcare/1/13,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,15
-pgcriticalcare/2/11,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgcriticalcare/2/12,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgcriticalcare/2/12,gap in the pack own numbering,1 2 3 4 5 6 7 8,8
-pgcriticalcare/2/13,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgcriticalcare/2/13,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12 13 14,14
-pgcriticalcare/3/2,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgcriticalcare/3/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgcriticalcare/3/3,gap in the pack own numbering,1 2 3 4 5 6 7,7
-pgcriticalcare/3/11,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgcriticalcare/3/11,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12 13,13
-pgcriticalcare/4/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgcriticalcare/4/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pgcriticalcare/4/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgcriticalcare/4/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
-pgcriticalcare/5/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgcriticalcare/5/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pgcriticalcare/5/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgcriticalcare/5/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
-pgcriticalcare/6/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgcriticalcare/6/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pgcriticalcare/6/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgcriticalcare/6/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
+part,class,lesson,title,title_ar,count
+pgcriticalcare/1/11,"catalogue lists it, pack does not hold it",2,Hypovolemic and Hemorrhagic Shock,الصدمة بنقص حجم الدم والنزفية,5
+pgcriticalcare/1/11,"catalogue lists it, pack does not hold it",3,Cardiogenic Shock,الصدمة القلبية,5
+pgcriticalcare/1/11,"catalogue lists it, pack does not hold it",4,Obstructive Shock,الصدمة الانسدادية,5
+pgcriticalcare/1/11,"catalogue lists it, pack does not hold it",5,"Distributive Shock: Septic, Anaphylactic and Neurogenic",الصدمة التوزيعية: الإنتانية والتأقية والعصبية,5
+pgcriticalcare/1/11,"catalogue lists it, pack does not hold it",6,Early Recognition and Initial Resuscitation,التعرف المبكر والإنعاش الأولي,5
+pgcriticalcare/1/12,"catalogue lists it, pack does not hold it",1,Vasopressor Pharmacology: Receptors and Agents,علم أدوية مضيقات الأوعية: المستقبلات والأدوية,6
+pgcriticalcare/1/12,"catalogue lists it, pack does not hold it",2,Inotropes and Vasoactive Combinations,الأدوية المقوية للتقلص والتركيبات الوعائية,6
+pgcriticalcare/1/12,"catalogue lists it, pack does not hold it",3,Fluid Responsiveness: Static and Dynamic Assessment,الاستجابة للسوائل: التقييم الثابت والديناميكي,6
+pgcriticalcare/1/12,"catalogue lists it, pack does not hold it",4,Choosing Fluids and De-resuscitation,اختيار السوائل وإزالة الإنعاش الزائد,6
+pgcriticalcare/1/12,"catalogue lists it, pack does not hold it",5,Hemodynamic Monitoring Tools,أدوات المراقبة الديناميكية الدموية,6
+pgcriticalcare/1/12,"catalogue lists it, pack does not hold it",6,Practical Vasopressor Use and Titration,الاستخدام العملي لمضيقات الأوعية والمعايرة,6
+pgcriticalcare/1/12,gap in the pack own numbering,7,,,9
+pgcriticalcare/1/12,gap in the pack own numbering,8,,,9
+pgcriticalcare/1/12,gap in the pack own numbering,9,,,9
+pgcriticalcare/1/13,"catalogue lists it, pack does not hold it",1,Arterial Lines and Pressure Waveform Analysis,القسطرة الشريانية وتحليل موجة الضغط,6
+pgcriticalcare/1/13,"catalogue lists it, pack does not hold it",2,Central Venous Pressure: Uses and Limits,الضغط الوريدي المركزي: الاستخدامات والحدود,6
+pgcriticalcare/1/13,"catalogue lists it, pack does not hold it",3,Cardiac Output Measurement Techniques,تقنيات قياس النتاج القلبي,6
+pgcriticalcare/1/13,"catalogue lists it, pack does not hold it",4,Markers of Tissue Perfusion,مؤشرات تروية الأنسجة,6
+pgcriticalcare/1/13,"catalogue lists it, pack does not hold it",5,Microcirculation and Perfusion-Guided Resuscitation,الدورة الدقيقة والإنعاش الموجه بالتروية,6
+pgcriticalcare/1/13,"catalogue lists it, pack does not hold it",6,Shock Phenotypes and Hemodynamic Profiles,أنماط الصدمة والملامح الديناميكية الدموية,6
+pgcriticalcare/1/13,gap in the pack own numbering,7,,,15
+pgcriticalcare/1/13,gap in the pack own numbering,8,,,15
+pgcriticalcare/1/13,gap in the pack own numbering,9,,,15
+pgcriticalcare/1/13,gap in the pack own numbering,10,,,15
+pgcriticalcare/1/13,gap in the pack own numbering,11,,,15
+pgcriticalcare/1/13,gap in the pack own numbering,12,,,15
+pgcriticalcare/1/13,gap in the pack own numbering,13,,,15
+pgcriticalcare/1/13,gap in the pack own numbering,14,,,15
+pgcriticalcare/1/13,gap in the pack own numbering,15,,,15
+pgcriticalcare/2/11,"catalogue lists it, pack does not hold it",2,How the Ventilator Delivers a Breath,كيف يوصل جهاز التنفس النفس,5
+pgcriticalcare/2/11,"catalogue lists it, pack does not hold it",3,The Core Modes,الأنماط الأساسية للتهوية,5
+pgcriticalcare/2/11,"catalogue lists it, pack does not hold it",4,Initial Settings by Physiology,الإعدادات الأولية حسب الفسيولوجيا,5
+pgcriticalcare/2/11,"catalogue lists it, pack does not hold it",5,Reading the Patient on the Ventilator,قراءة المريض على جهاز التنفس,5
+pgcriticalcare/2/11,"catalogue lists it, pack does not hold it",6,Special First Settings,إعدادات أولية خاصة,5
+pgcriticalcare/2/12,"catalogue lists it, pack does not hold it",1,Recognizing ARDS at the Bedside,التعرف على متلازمة الضائقة التنفسية الحادة عند السرير,6
+pgcriticalcare/2/12,"catalogue lists it, pack does not hold it",2,What Triggers ARDS,ما الذي يطلق متلازمة الضائقة التنفسية الحادة,6
+pgcriticalcare/2/12,"catalogue lists it, pack does not hold it",3,Lung-Protective Ventilation,التهوية الحامية للرئة,6
+pgcriticalcare/2/12,"catalogue lists it, pack does not hold it",4,When Oxygen Stays Low: Escalation,عندما يبقى الأكسجين منخفضًا: التصعيد,6
+pgcriticalcare/2/12,"catalogue lists it, pack does not hold it",5,The ICU Around the ARDS Patient,العناية المركزة حول مريض الضائقة التنفسية الحادة,6
+pgcriticalcare/2/12,"catalogue lists it, pack does not hold it",6,"Recovery, Complications, and the Long Tail",التعافي والمضاعفات والآثار طويلة الأمد,6
+pgcriticalcare/2/12,gap in the pack own numbering,7,,,8
+pgcriticalcare/2/12,gap in the pack own numbering,8,,,8
+pgcriticalcare/2/13,"catalogue lists it, pack does not hold it",1,The Idea of Weaning,فكرة الفطام من جهاز التنفس,6
+pgcriticalcare/2/13,"catalogue lists it, pack does not hold it",2,The Trial on the Machine,تجربة التنفس التلقائي على الجهاز,6
+pgcriticalcare/2/13,"catalogue lists it, pack does not hold it",3,Coming Off: Extubation and After,الخروج: إزالة الأنبوب وما بعدها,6
+pgcriticalcare/2/13,"catalogue lists it, pack does not hold it",4,Complications of the Machine,مضاعفات جهاز التنفس,6
+pgcriticalcare/2/13,"catalogue lists it, pack does not hold it",5,The Long Road: Tracheostomy and Home,الطريق الطويل: فغر القصبة الهوائية والتهوية المنزلية,6
+pgcriticalcare/2/13,"catalogue lists it, pack does not hold it",6,When the Ventilator Is Not Enough,عندما لا يكفي جهاز التنفس,6
+pgcriticalcare/2/13,gap in the pack own numbering,7,,,14
+pgcriticalcare/2/13,gap in the pack own numbering,8,,,14
+pgcriticalcare/2/13,gap in the pack own numbering,9,,,14
+pgcriticalcare/2/13,gap in the pack own numbering,10,,,14
+pgcriticalcare/2/13,gap in the pack own numbering,11,,,14
+pgcriticalcare/2/13,gap in the pack own numbering,12,,,14
+pgcriticalcare/2/13,gap in the pack own numbering,13,,,14
+pgcriticalcare/2/13,gap in the pack own numbering,14,,,14
+pgcriticalcare/3/2,"catalogue lists it, pack does not hold it",2,Cultures and Tests Before Antibiotics,المزارع والتحاليل قبل المضادات الحيوية,5
+pgcriticalcare/3/2,"catalogue lists it, pack does not hold it",3,Antimicrobials: Timing and the One-Hour Question,مضادات الميكروبات: التوقيت وسؤال الساعة الواحدة,5
+pgcriticalcare/3/2,"catalogue lists it, pack does not hold it",4,Choosing and Adjusting Empiric Antimicrobials,اختيار وتعديل مضادات الميكروبات التجريبية,5
+pgcriticalcare/3/2,"catalogue lists it, pack does not hold it",5,"Stewardship: Narrowing, Stopping and Duration",الإدارة الرشيدة: التضييق والإيقاف والمدة,5
+pgcriticalcare/3/2,"catalogue lists it, pack does not hold it",6,Source Control and Escalation of Care,السيطرة على بؤرة العدوى وتصعيد الرعاية,5
+pgcriticalcare/3/3,"catalogue lists it, pack does not hold it",1,When Shock Does Not Reverse: Recognizing Refractory Septic Shock,عندما لا تستجيب الصدمة: التعرف على الصدمة الإنتانية المقاومة,6
+pgcriticalcare/3/3,"catalogue lists it, pack does not hold it",2,Vasopressors Done Right,استخدام مضيقات الأوعية بالشكل الصحيح,6
+pgcriticalcare/3/3,"catalogue lists it, pack does not hold it",3,Fluids After the Rescue: From Liters to Balance,السوائل بعد الإنقاذ: من اللترات إلى التوازن,6
+pgcriticalcare/3/3,"catalogue lists it, pack does not hold it",4,Steroids in Refractory Septic Shock,الكورتيزون في الصدمة الإنتانية المقاومة,6
+pgcriticalcare/3/3,"catalogue lists it, pack does not hold it",5,"Adjuncts: Transfusion, Bicarbonate, Beta-Blockers and Machines",العلاجات المساعدة: نقل الدم والبيكربونات وحاصرات بيتا والأجهزة,6
+pgcriticalcare/3/3,"catalogue lists it, pack does not hold it",6,Watching the Response: Monitoring and the Road Out,مراقبة الاستجابة والخروج من الأزمة,6
+pgcriticalcare/3/3,gap in the pack own numbering,7,,,7
+pgcriticalcare/3/11,"catalogue lists it, pack does not hold it",1,What Sepsis Is,ما هو الإنتان,6
+pgcriticalcare/3/11,"catalogue lists it, pack does not hold it",2,Where It Starts,من أين يبدأ,6
+pgcriticalcare/3/11,"catalogue lists it, pack does not hold it",3,"Who Is at Risk, and How Often",من المعرض للخطر وكم يحدث,6
+pgcriticalcare/3/11,"catalogue lists it, pack does not hold it",4,Early Recognition: The Signs,التعرف المبكر: العلامات,6
+pgcriticalcare/3/11,"catalogue lists it, pack does not hold it",5,Confirming the Diagnosis,تأكيد التشخيص,6
+pgcriticalcare/3/11,"catalogue lists it, pack does not hold it",6,Acting Fast - and the Antibiotic Balance,التحرك السريع وتوازن المضادات الحيوية,6
+pgcriticalcare/3/11,gap in the pack own numbering,7,,,13
+pgcriticalcare/3/11,gap in the pack own numbering,8,,,13
+pgcriticalcare/3/11,gap in the pack own numbering,9,,,13
+pgcriticalcare/3/11,gap in the pack own numbering,10,,,13
+pgcriticalcare/3/11,gap in the pack own numbering,11,,,13
+pgcriticalcare/3/11,gap in the pack own numbering,12,,,13
+pgcriticalcare/3/11,gap in the pack own numbering,13,,,13
+pgcriticalcare/4/2,"catalogue lists it, pack does not hold it",1,A Stepwise Approach to Arterial Blood Gases,منهجية متدرجة لقراءة غازات الدم الشريانية,6
+pgcriticalcare/4/2,"catalogue lists it, pack does not hold it",2,"Metabolic Acidosis: Anion Gap, Lactate and Ketoacids",الحماض الأيضي: الفجوة الأنيونية واللاكتات والأجسام الكيتونية,6
+pgcriticalcare/4/2,"catalogue lists it, pack does not hold it",3,Sodium Disorders: Hyponatraemia and Hypernatraemia,اضطرابات الصوديوم: نقص وارتفاع صوديوم الدم,6
+pgcriticalcare/4/2,"catalogue lists it, pack does not hold it",4,Potassium Disorders: Hyperkalaemia and Hypokalaemia,اضطرابات البوتاسيوم: ارتفاع ونقص بوتاسيوم الدم,6
+pgcriticalcare/4/2,"catalogue lists it, pack does not hold it",5,"Calcium, Magnesium and Phosphate",الكالسيوم والمغنيسيوم والفوسفات,6
+pgcriticalcare/4/2,"catalogue lists it, pack does not hold it",6,"Metabolic Alkalosis, Respiratory Disorders and Mixed Disturbances",القلاء الأيضي والاضطرابات التنفسية والاضطرابات المختلطة,6
+pgcriticalcare/4/3,"catalogue lists it, pack does not hold it",1,Diabetic Ketoacidosis,الحماض الكيتوني السكري,6
+pgcriticalcare/4/3,"catalogue lists it, pack does not hold it",2,Hyperosmolar Hyperglycaemic State and Glycaemic Control in the ICU,الحالة مفرطة الأسمولية بارتفاع السكر وضبط السكر في العناية المركزة,6
+pgcriticalcare/4/3,"catalogue lists it, pack does not hold it",3,Adrenal Crisis and Critical Illness-Related Corticosteroid Insufficiency,الأزمة الكظرية وقصور القشرة الكظرية المرتبط بالمرض الحرج,6
+pgcriticalcare/4/3,"catalogue lists it, pack does not hold it",4,Thyroid Storm and Myxoedema Coma,العاصفة الدرقية وغيبوبة الوذمة المخاطية,6
+pgcriticalcare/4/3,"catalogue lists it, pack does not hold it",5,Acute Liver Failure in the ICU,فشل الكبد الحاد في العناية المركزة,6
+pgcriticalcare/4/3,"catalogue lists it, pack does not hold it",6,Severe Acute Pancreatitis in Intensive Care,التهاب البنكرياس الحاد الشديد في العناية المركزة,6
+pgcriticalcare/4/3,gap in the pack own numbering,7,,,12
+pgcriticalcare/4/3,gap in the pack own numbering,8,,,12
+pgcriticalcare/4/3,gap in the pack own numbering,9,,,12
+pgcriticalcare/4/3,gap in the pack own numbering,10,,,12
+pgcriticalcare/4/3,gap in the pack own numbering,11,,,12
+pgcriticalcare/4/3,gap in the pack own numbering,12,,,12
+pgcriticalcare/5/2,"catalogue lists it, pack does not hold it",1,Traumatic Brain Injury and Raised Intracranial Pressure,إصابة الدماغ الرضحية وارتفاع الضغط داخل القحف,6
+pgcriticalcare/5/2,"catalogue lists it, pack does not hold it",2,Acute Ischaemic Stroke and Intracerebral Haemorrhage,السكتة الإقفارية الحادة والنزيف داخل الدماغ,6
+pgcriticalcare/5/2,"catalogue lists it, pack does not hold it",3,Subarachnoid Haemorrhage,النزيف تحت العنكبوتية,6
+pgcriticalcare/5/2,"catalogue lists it, pack does not hold it",4,Status Epilepticus,الاستمرار الصرعي,6
+pgcriticalcare/5/2,"catalogue lists it, pack does not hold it",5,Brain Death and Determination of Death by Neurological Criteria,الموت الدماغي وتحديد الوفاة بالمعايير العصبية,6
+pgcriticalcare/5/2,"catalogue lists it, pack does not hold it",6,"Coma, Hypoxic-Ischaemic Injury and Neuroprognostication",الغيبوبة والإصابة الإقفارية نقص الأكسجة والتنبؤ العصبي,6
+pgcriticalcare/5/3,"catalogue lists it, pack does not hold it",1,"Recognition, Basic Life Support and High-Quality CPR",التعرف والإنعاش الأساسي والإنعاش القلبي الرئوي عالي الجودة,6
+pgcriticalcare/5/3,"catalogue lists it, pack does not hold it",2,"Advanced Life Support: Rhythms, Drugs and Airway",الإنعاش المتقدم: الإيقاعات والأدوية ومجرى الهواء,6
+pgcriticalcare/5/3,"catalogue lists it, pack does not hold it",3,Reversible Causes and Special Circumstances,الأسباب القابلة للعكس والظروف الخاصة,6
+pgcriticalcare/5/3,"catalogue lists it, pack does not hold it",4,Post-Cardiac Arrest Syndrome and Care,متلازمة ما بعد توقف القلب ورعايتها,6
+pgcriticalcare/5/3,"catalogue lists it, pack does not hold it",5,Targeted Temperature Management and Extracorporeal CPR,ضبط درجة الحرارة المستهدف والإنعاش خارج الجسم,6
+pgcriticalcare/5/3,"catalogue lists it, pack does not hold it",6,"Peri-arrest Arrhythmias: Bradycardia, Tachycardia and Pacing",اضطرابات النظم حول توقف القلب: بطء القلب وتسرع القلب والتنظيم,6
+pgcriticalcare/5/3,gap in the pack own numbering,7,,,12
+pgcriticalcare/5/3,gap in the pack own numbering,8,,,12
+pgcriticalcare/5/3,gap in the pack own numbering,9,,,12
+pgcriticalcare/5/3,gap in the pack own numbering,10,,,12
+pgcriticalcare/5/3,gap in the pack own numbering,11,,,12
+pgcriticalcare/5/3,gap in the pack own numbering,12,,,12
+pgcriticalcare/6/2,"catalogue lists it, pack does not hold it",1,Nutrition Assessment and Enteral Feeding in the ICU,تقييم التغذية والتغذية المعوية في العناية المركزة,6
+pgcriticalcare/6/2,"catalogue lists it, pack does not hold it",2,"Parenteral Nutrition, Refeeding Syndrome and Micronutrients",التغذية الوريدية ومتلازمة إعادة التغذية والمغذيات الدقيقة,6
+pgcriticalcare/6/2,"catalogue lists it, pack does not hold it",3,Glycaemic Control and Metabolic Management in the ICU,ضبط السكر والإدارة الأيضية في العناية المركزة,6
+pgcriticalcare/6/2,"catalogue lists it, pack does not hold it",4,Upper and Lower Gastrointestinal Bleeding in the ICU,نزيف الجهاز الهضمي العلوي والسفلي في العناية المركزة,6
+pgcriticalcare/6/2,"catalogue lists it, pack does not hold it",5,Stress Ulcer Prophylaxis and Other Gastrointestinal Problems in the ICU,الوقاية من قرحة الشدة ومشكلات الجهاز الهضمي الأخرى في العناية المركزة,6
+pgcriticalcare/6/2,"catalogue lists it, pack does not hold it",6,Venous Thromboembolism and Pulmonary Embolism in the ICU,الجلطات الوريدية والانصمام الرئوي في العناية المركزة,6
+pgcriticalcare/6/3,"catalogue lists it, pack does not hold it",1,Blood Transfusion and Massive Haemorrhage,نقل الدم والنزيف الضخم,6
+pgcriticalcare/6/3,"catalogue lists it, pack does not hold it",2,"Coagulopathy, DIC and Thrombocytopenia in the ICU",اعتلال التخثر والتخثر المنتثر داخل الأوعية ونقص الصفائح في العناية المركزة,6
+pgcriticalcare/6/3,"catalogue lists it, pack does not hold it",3,"Haematological Emergencies: Neutropenic Sepsis, Tumour Lysis and Sickle Cell Crisis",طوارئ أمراض الدم: الإنتان بنقص العدلات وانحلال الورم وأزمة فقر الدم المنجلي,6
+pgcriticalcare/6/3,"catalogue lists it, pack does not hold it",4,End-of-Life Care and Withdrawal of Treatment in the ICU,رعاية نهاية الحياة وسحب العلاج في العناية المركزة,6
+pgcriticalcare/6/3,"catalogue lists it, pack does not hold it",5,"Ethics, Capacity, Consent and Communication in the ICU",الأخلاق والأهلية والموافقة والتواصل في العناية المركزة,6
+pgcriticalcare/6/3,"catalogue lists it, pack does not hold it",6,Organ Donation and Care of the Donor,التبرع بالأعضاء والعناية بالمتبرع,6
+pgcriticalcare/6/3,gap in the pack own numbering,7,,,12
+pgcriticalcare/6/3,gap in the pack own numbering,8,,,12
+pgcriticalcare/6/3,gap in the pack own numbering,9,,,12
+pgcriticalcare/6/3,gap in the pack own numbering,10,,,12
+pgcriticalcare/6/3,gap in the pack own numbering,11,,,12
+pgcriticalcare/6/3,gap in the pack own numbering,12,,,12

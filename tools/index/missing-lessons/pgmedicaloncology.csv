@@ -1,28 +1,112 @@
-part,class,missing,count
-pgmedicaloncology/1/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgmedicaloncology/1/2,"catalogue lists it, pack does not hold it",3 4 5 6,4
-pgmedicaloncology/1/3,"catalogue lists it, pack does not hold it",3 4 5 6,4
-pgmedicaloncology/2/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgmedicaloncology/2/2,"catalogue lists it, pack does not hold it",5 6,2
-pgmedicaloncology/2/3,"catalogue lists it, pack does not hold it",1 3 4 5 6,5
-pgmedicaloncology/2/3,gap in the pack own numbering,1,1
-pgmedicaloncology/3/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgmedicaloncology/3/2,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgmedicaloncology/3/3,"catalogue lists it, pack does not hold it",1 3 4 5 6,5
-pgmedicaloncology/3/3,gap in the pack own numbering,1,1
-pgmedicaloncology/4/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgmedicaloncology/4/2,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgmedicaloncology/4/3,"catalogue lists it, pack does not hold it",1 3 4 5 6,5
-pgmedicaloncology/4/3,gap in the pack own numbering,1,1
-pgmedicaloncology/5/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgmedicaloncology/5/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pgmedicaloncology/5/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgmedicaloncology/5/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
-pgmedicaloncology/6/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgmedicaloncology/6/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pgmedicaloncology/6/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgmedicaloncology/6/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
-pgmedicaloncology/7/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgmedicaloncology/8/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgmedicaloncology/9/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgmedicaloncology/10/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+part,class,lesson,title,title_ar,count
+pgmedicaloncology/1/1,"catalogue lists it, pack does not hold it",2,Drug classes and mechanisms,,5
+pgmedicaloncology/1/1,"catalogue lists it, pack does not hold it",3,"Dosing, pharmacokinetics and schedules",,5
+pgmedicaloncology/1/1,"catalogue lists it, pack does not hold it",4,Resistance and treatment failure,,5
+pgmedicaloncology/1/1,"catalogue lists it, pack does not hold it",5,Toxicity profiles and supportive care,,5
+pgmedicaloncology/1/1,"catalogue lists it, pack does not hold it",6,Special situations and patient selection,,5
+pgmedicaloncology/1/2,"catalogue lists it, pack does not hold it",3,Immune-related adverse events,,4
+pgmedicaloncology/1/2,"catalogue lists it, pack does not hold it",4,Endocrine therapy and bone health,,4
+pgmedicaloncology/1/2,"catalogue lists it, pack does not hold it",5,Assessing response and recognising resistance,,4
+pgmedicaloncology/1/2,"catalogue lists it, pack does not hold it",6,Supportive care and survivorship on systemic therapy,,4
+pgmedicaloncology/1/3,"catalogue lists it, pack does not hold it",3,Intrathecal chemotherapy and CNS-directed delivery,,4
+pgmedicaloncology/1/3,"catalogue lists it, pack does not hold it",4,Drug interactions in systemic therapy,,4
+pgmedicaloncology/1/3,"catalogue lists it, pack does not hold it",5,Gonadal toxicity and fertility preservation,,4
+pgmedicaloncology/1/3,"catalogue lists it, pack does not hold it",6,"Late effects, second cancers and stopping safely",,4
+pgmedicaloncology/2/1,"catalogue lists it, pack does not hold it",2,Triple assessment and pathology,,5
+pgmedicaloncology/2/1,"catalogue lists it, pack does not hold it",3,Staging and prognosis in breast cancer,,5
+pgmedicaloncology/2/1,"catalogue lists it, pack does not hold it",4,Hereditary breast and ovarian cancer,,5
+pgmedicaloncology/2/1,"catalogue lists it, pack does not hold it",5,Endometrial and cervical cancer,,5
+pgmedicaloncology/2/1,"catalogue lists it, pack does not hold it",6,Ovarian cancer: diagnosis and staging,,5
+pgmedicaloncology/2/2,"catalogue lists it, pack does not hold it",5,Ovarian cancer systemic therapy,,2
+pgmedicaloncology/2/2,"catalogue lists it, pack does not hold it",6,"Endometrial, cervical cancer and survivorship",,2
+pgmedicaloncology/2/3,"catalogue lists it, pack does not hold it",1,Ovarian cancer: who it affects and how it presents,,5
+pgmedicaloncology/2/3,"catalogue lists it, pack does not hold it",3,Ovarian cancer: systemic therapy and relapse,,5
+pgmedicaloncology/2/3,"catalogue lists it, pack does not hold it",4,Cervical cancer: prevention and screening,,5
+pgmedicaloncology/2/3,"catalogue lists it, pack does not hold it",5,"Cervical cancer: diagnosis, staging and treatment",,5
+pgmedicaloncology/2/3,"catalogue lists it, pack does not hold it",6,"Special situations, heredity and survivorship",,5
+pgmedicaloncology/3/1,"catalogue lists it, pack does not hold it",2,Staging and prognosis,,5
+pgmedicaloncology/3/1,"catalogue lists it, pack does not hold it",3,Early-stage non-small-cell lung cancer,,5
+pgmedicaloncology/3/1,"catalogue lists it, pack does not hold it",4,Locally advanced non-small-cell lung cancer,,5
+pgmedicaloncology/3/1,"catalogue lists it, pack does not hold it",5,Metastatic non-small-cell lung cancer,,5
+pgmedicaloncology/3/1,"catalogue lists it, pack does not hold it",6,Small-cell lung cancer,,5
+pgmedicaloncology/3/2,"catalogue lists it, pack does not hold it",2,"Diagnosis, staging and molecular testing",,5
+pgmedicaloncology/3/2,"catalogue lists it, pack does not hold it",3,Early colon cancer: surgery and adjuvant treatment,,5
+pgmedicaloncology/3/2,"catalogue lists it, pack does not hold it",4,Rectal cancer: neoadjuvant treatment,,5
+pgmedicaloncology/3/2,"catalogue lists it, pack does not hold it",5,Metastatic colorectal cancer: systemic therapy,,5
+pgmedicaloncology/3/2,"catalogue lists it, pack does not hold it",6,Oligometastatic disease and palliation,,5
+pgmedicaloncology/3/3,"catalogue lists it, pack does not hold it",1,Oesophageal cancer: risk factors and presentation,,5
+pgmedicaloncology/3/3,"catalogue lists it, pack does not hold it",3,"Gastric cancer: risk, pathology and diagnosis",,5
+pgmedicaloncology/3/3,"catalogue lists it, pack does not hold it",4,Gastric cancer: treatment and targeted therapy,,5
+pgmedicaloncology/3/3,"catalogue lists it, pack does not hold it",5,"Hepatocellular carcinoma: surveillance, diagnosis and staging",,5
+pgmedicaloncology/3/3,"catalogue lists it, pack does not hold it",6,Hepatocellular and biliary tract cancer: treatment,,5
+pgmedicaloncology/4/1,"catalogue lists it, pack does not hold it",2,"Hodgkin lymphoma: pathology, presentation and staging",,5
+pgmedicaloncology/4/1,"catalogue lists it, pack does not hold it",3,Hodgkin lymphoma: treatment and late effects,,5
+pgmedicaloncology/4/1,"catalogue lists it, pack does not hold it",4,Aggressive non-Hodgkin lymphoma,,5
+pgmedicaloncology/4/1,"catalogue lists it, pack does not hold it",5,Indolent lymphomas and chronic lymphocytic leukaemia,,5
+pgmedicaloncology/4/1,"catalogue lists it, pack does not hold it",6,Lymphoma emergencies and supportive care,,5
+pgmedicaloncology/4/2,"catalogue lists it, pack does not hold it",2,AML: diagnosis and risk stratification,,5
+pgmedicaloncology/4/2,"catalogue lists it, pack does not hold it",3,"AML: treatment, APL and supportive care",,5
+pgmedicaloncology/4/2,"catalogue lists it, pack does not hold it",4,Adult acute lymphoblastic leukaemia,,5
+pgmedicaloncology/4/2,"catalogue lists it, pack does not hold it",5,Chronic myeloid leukaemia,,5
+pgmedicaloncology/4/2,"catalogue lists it, pack does not hold it",6,Measurable residual disease in leukaemia,,5
+pgmedicaloncology/4/3,"catalogue lists it, pack does not hold it",1,Multiple myeloma: diagnosis and clinical features,,5
+pgmedicaloncology/4/3,"catalogue lists it, pack does not hold it",3,Myeloma complications,,5
+pgmedicaloncology/4/3,"catalogue lists it, pack does not hold it",4,Amyloidosis and other plasma cell disorders,,5
+pgmedicaloncology/4/3,"catalogue lists it, pack does not hold it",5,Supportive care in haematological malignancy,,5
+pgmedicaloncology/4/3,"catalogue lists it, pack does not hold it",6,"Survivorship, late effects and palliative care",,5
+pgmedicaloncology/5/2,"catalogue lists it, pack does not hold it",1,"Tumour lysis syndrome: definitions, mechanisms and risk",متلازمة انحلال الورم: التعريفات والآليات والخطورة,6
+pgmedicaloncology/5/2,"catalogue lists it, pack does not hold it",2,Prevention and treatment of tumour lysis syndrome,الوقاية من متلازمة انحلال الورم وعلاجها,6
+pgmedicaloncology/5/2,"catalogue lists it, pack does not hold it",3,Hypercalcaemia of malignancy: mechanisms and diagnosis,ارتفاع الكالسيوم الخبيث: الآليات والتشخيص,6
+pgmedicaloncology/5/2,"catalogue lists it, pack does not hold it",4,Treatment of hypercalcaemia of malignancy,علاج ارتفاع الكالسيوم الخبيث,6
+pgmedicaloncology/5/2,"catalogue lists it, pack does not hold it",5,Hyponatraemia and SIADH in the cancer patient,نقص صوديوم الدم ومتلازمة إفراز الهرمون المضاد للإدرار في مريض السرطان,6
+pgmedicaloncology/5/2,"catalogue lists it, pack does not hold it",6,Other metabolic emergencies and metabolic monitoring,الطوارئ الأيضية الأخرى والمراقبة الأيضية,6
+pgmedicaloncology/5/3,"catalogue lists it, pack does not hold it",1,Malignant spinal cord compression: recognition,انضغاط الحبل الشوكي الخبيث: التعرف,6
+pgmedicaloncology/5/3,"catalogue lists it, pack does not hold it",2,Management of malignant spinal cord compression,علاج انضغاط الحبل الشوكي الخبيث,6
+pgmedicaloncology/5/3,"catalogue lists it, pack does not hold it",3,Superior vena cava obstruction,انسداد الوريد الأجوف العلوي,6
+pgmedicaloncology/5/3,"catalogue lists it, pack does not hold it",4,Brain metastases: presentation and diagnosis,نقائل الدماغ: الأعراض والتشخيص,6
+pgmedicaloncology/5/3,"catalogue lists it, pack does not hold it",5,Treatment of brain metastases,علاج نقائل الدماغ,6
+pgmedicaloncology/5/3,"catalogue lists it, pack does not hold it",6,"Raised intracranial pressure, herniation and leptomeningeal disease",ارتفاع الضغط داخل القحف والانفتاق ومرض السحايا النقيلي,6
+pgmedicaloncology/5/3,gap in the pack own numbering,7,,,12
+pgmedicaloncology/5/3,gap in the pack own numbering,8,,,12
+pgmedicaloncology/5/3,gap in the pack own numbering,9,,,12
+pgmedicaloncology/5/3,gap in the pack own numbering,10,,,12
+pgmedicaloncology/5/3,gap in the pack own numbering,11,,,12
+pgmedicaloncology/5/3,gap in the pack own numbering,12,,,12
+pgmedicaloncology/6/2,"catalogue lists it, pack does not hold it",1,Chemotherapy-induced nausea and vomiting: mechanisms and risk,الغثيان والقيء المحدثان بالعلاج الكيميائي: الآليات والخطورة,6
+pgmedicaloncology/6/2,"catalogue lists it, pack does not hold it",2,Antiemetic prophylaxis: the regimens,الوقاية بمضادات القيء: البروتوكولات,6
+pgmedicaloncology/6/2,"catalogue lists it, pack does not hold it",3,"Breakthrough, refractory and anticipatory nausea",الغثيان الاختراقي والمقاوم والاستباقي,6
+pgmedicaloncology/6/2,"catalogue lists it, pack does not hold it",4,Oral mucositis and gastrointestinal mucosal injury,التهاب الغشاء المخاطي الفموي وإصابة مخاطية الجهاز الهضمي,6
+pgmedicaloncology/6/2,"catalogue lists it, pack does not hold it",5,Cancer-related fatigue: assessment,الإرهاق المرتبط بالسرطان: التقييم,6
+pgmedicaloncology/6/2,"catalogue lists it, pack does not hold it",6,"Treating fatigue, and cancer cachexia",علاج الإرهاق والهزال السرطاني,6
+pgmedicaloncology/6/3,"catalogue lists it, pack does not hold it",1,Breaking bad news and talking about prognosis,إبلاغ الأخبار السيئة والحديث عن الإنذار,6
+pgmedicaloncology/6/3,"catalogue lists it, pack does not hold it",2,Advance care planning and goals of care,التخطيط المسبق للرعاية وأهداف الرعاية,6
+pgmedicaloncology/6/3,"catalogue lists it, pack does not hold it",3,Care in the last days of life,الرعاية في الأيام الأخيرة من الحياة,6
+pgmedicaloncology/6/3,"catalogue lists it, pack does not hold it",4,"Palliative care services, hospice and the family caregiver",خدمات الرعاية التلطيفية والمستشفيات الخاصة بالمحتضرين ومقدم الرعاية الأسري,6
+pgmedicaloncology/6/3,"catalogue lists it, pack does not hold it",5,Survivorship: the long-term and late effects of treatment,البقاء على قيد الحياة بعد السرطان: الآثار طويلة الأمد والمتأخرة للعلاج,6
+pgmedicaloncology/6/3,"catalogue lists it, pack does not hold it",6,The survivorship visit and the practical aftermath,زيارة المتابعة بعد العلاج والجوانب العملية,6
+pgmedicaloncology/6/3,gap in the pack own numbering,7,,,12
+pgmedicaloncology/6/3,gap in the pack own numbering,8,,,12
+pgmedicaloncology/6/3,gap in the pack own numbering,9,,,12
+pgmedicaloncology/6/3,gap in the pack own numbering,10,,,12
+pgmedicaloncology/6/3,gap in the pack own numbering,11,,,12
+pgmedicaloncology/6/3,gap in the pack own numbering,12,,,12
+pgmedicaloncology/7/1,"catalogue lists it, pack does not hold it",2,"Prostate Cancer: Screening, Diagnosis and Risk Stratification",,5
+pgmedicaloncology/7/1,"catalogue lists it, pack does not hold it",3,"Localised Prostate Cancer: Surveillance, Surgery and Radiotherapy",,5
+pgmedicaloncology/7/1,"catalogue lists it, pack does not hold it",4,Advanced and Metastatic Prostate Cancer,,5
+pgmedicaloncology/7/1,"catalogue lists it, pack does not hold it",5,Kidney and Bladder Cancer,,5
+pgmedicaloncology/7/1,"catalogue lists it, pack does not hold it",6,"Testicular and Penile Cancer, Survivorship and Practice",,5
+pgmedicaloncology/8/1,"catalogue lists it, pack does not hold it",2,Head and Neck Squamous Carcinoma: Assessment and Staging,,5
+pgmedicaloncology/8/1,"catalogue lists it, pack does not hold it",3,Treatment of Head and Neck Cancer,,5
+pgmedicaloncology/8/1,"catalogue lists it, pack does not hold it",4,Nasopharyngeal Carcinoma and Thyroid Cancer,,5
+pgmedicaloncology/8/1,"catalogue lists it, pack does not hold it",5,Primary Brain Tumours,,5
+pgmedicaloncology/8/1,"catalogue lists it, pack does not hold it",6,"Supportive Care, Treatment Choices and Dental Planning",,5
+pgmedicaloncology/9/1,"catalogue lists it, pack does not hold it",2,Soft Tissue Sarcoma: Diagnosis and Local Treatment,,5
+pgmedicaloncology/9/1,"catalogue lists it, pack does not hold it",3,Gastrointestinal Stromal Tumour and Sarcoma Follow Up,,5
+pgmedicaloncology/9/1,"catalogue lists it, pack does not hold it",4,Melanoma,,5
+pgmedicaloncology/9/1,"catalogue lists it, pack does not hold it",5,Neuroendocrine Tumours,,5
+pgmedicaloncology/9/1,"catalogue lists it, pack does not hold it",6,Cancer of Unknown Primary and Follow Up,,5
+pgmedicaloncology/10/1,"catalogue lists it, pack does not hold it",2,Tumour Biology and the Hallmarks of Cancer,,5
+pgmedicaloncology/10/1,"catalogue lists it, pack does not hold it",3,"Oncogenes, Tumour Suppressors and Genome Instability",,5
+pgmedicaloncology/10/1,"catalogue lists it, pack does not hold it",4,Germline Genetics and Genetic Testing,,5
+pgmedicaloncology/10/1,"catalogue lists it, pack does not hold it",5,Radiotherapy Principles and Radiobiology,,5
+pgmedicaloncology/10/1,"catalogue lists it, pack does not hold it",6,"Toxicity, Palliative Radiotherapy and Practice",,5
