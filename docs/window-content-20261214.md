@@ -1,0 +1,43 @@
+# Content files handed over for the 02:00 window (14 Dec)
+
+Every file below was verified on arrival against the hash and page count in the message that carried
+it: bytes on disk, sha256 recomputed, pages counted from the PDF. A mismatch holds the file and is
+reported instead of being placed.
+
+## Notes lane - three files, replace the live pair
+
+| file | pages | sha256 | status |
+| --- | --- | --- | --- |
+| /downloads/MYE-pharm-ch1-v2-1fe11669.pdf | 102 | 9121fe2f...83fc | verified, card row 102 |
+| /downloads/MYE-pharm-ch2-fa710fcf.pdf | 111 | e7fb5e05...1bd2 | verified, card row 111 |
+| /downloads/MYE-pharm-ch3-d94828f5.pdf | 171 | bd650f25...ef91 | verified, card row 171, replaces the live 100-page 6.9 pt file |
+
+The 101-page ch1 v2 and the 10:49 ch2 are superseded and must not be picked. The live 100-page ch3
+must never go out again.
+
+## Pathology and clinical pathology - six new lessons, kit 6.104
+
+| file | pages | sha256 |
+| --- | --- | --- |
+| path-ch1-p1-L1-652f254c.pdf | 38 | bef8942e...be3a |
+| path-ch1-p1-L2-0ae8d996.pdf | 28 | 94027668...dc7c |
+| clin-ch2-p1-L2-342fb9c5.pdf | 27 | 0cc4c486...6d7e |
+| clin-ch2-p1-L3-dd9ee0d0.pdf | 25 | b81cbda2...44c8 |
+| clin-ch2-p1-L4-253ee695.pdf | 23 | 1663dbd0...4adf |
+| clin-ch2-p1-L5-94189528.pdf | 24 | 51195420...28f5 |
+
+## msk ch1 p3
+
+| file | pages | sha256 | note |
+| --- | --- | --- | --- |
+| msk-ch1-p3-L13-c50915cb.pdf | 29 | 4f63c8f3...715a | 6.106 rebuild, supersedes the 6.104 build 65cd2a5a |
+| msk-ch1-p3-L14-85251019.pdf | 27 | 58a93a52...f074 | 6.107 first build, 27 pass / 1 expected skip |
+
+The earlier msk L13 built on 6.104 (65cd2a5a) and the Wikipedia-sourced version must never deploy.
+
+## pguro ch1 p11
+
+| file | pages | sha256 |
+| --- | --- | --- |
+| pguro-ch1-p11-L1-9fdbd5fb.pdf | 37 | ec876b2f...1288 |
+| pguro-ch1-p11-L2-70c64bb6.pdf | 31 | db84a6aa...a6ee |
