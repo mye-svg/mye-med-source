@@ -41,6 +41,7 @@ def main():
     ap.add_argument("--tree", required=True)
     ap.add_argument("--manifest", required=True)
     ap.add_argument("--allow-delete", default=os.environ.get("MYE_ALLOW_DELETE", ""))
+    ap.add_argument("--fetch-failures", default=None)
     a = ap.parse_args()
 
     now = scan(a.tree)
@@ -51,28 +52,55 @@ def main():
         print("manifest recorded: %d files from %s" % (len(now), a.tree))
         return 0
 
+    # No manifest means nothing was compared, and a gate that compared nothing is not a pass. It used
+    # to print "deletion check skipped" and exit 0, which is the same fault as a credit audit that
+    # passes over zero images.
     if not os.path.isfile(a.manifest):
-        print("manifest: %s not found - deletion check skipped" % a.manifest)
-        return 0
+        print("PUBLISH REFUSED: no manifest at %s, so nothing was compared. Record one with "
+              "`tree_manifest.py record` after a publish, or pass --manifest." % a.manifest)
+        return 4
     with open(a.manifest, encoding="utf-8") as f:
-        before = (json.load(f) or {}).get("files") or {}
+        # Cloudflare records live paths with a leading slash; a walk of the tree gives them without.
+        # Comparing the two as written makes every file both new and deleted at once, which is how a
+        # real deletion hides: the gate refuses everything and stops being read.
+        before = {p.lstrip("/"): v for p, v in ((json.load(f) or {}).get("files") or {}).items()}
 
     allowed = set()
     if a.allow_delete and os.path.isfile(a.allow_delete):
         with open(a.allow_delete, encoding="utf-8") as f:
             allowed = {ln.strip().lstrip("/") for ln in f if ln.strip() and not ln.startswith("#")}
 
+    # Paths the rebuild could not fetch are not deletions. The rebuild records them; without that
+    # list every 401 and 308 in the live set reads as a file this tree would delete.
+    ff = a.fetch_failures or os.environ.get("MYE_FETCH_FAILURES") or (
+        os.environ.get("MYE_MIRROR", "/tmp/prodD").rstrip("/") + ".fetch-failures.json")
+    failures = {}
+    if ff and os.path.isfile(ff):
+        with open(ff, encoding="utf-8") as f:
+            failures = {p.lstrip("/"): why for p, why in ((json.load(f) or {}).get("failures") or {}).items()}
+        print("fetch failures read from %s (%d paths the rebuild could not fetch)" % (ff, len(failures)))
+    else:
+        print("WARNING: no fetch-failure list at %s. Every un-fetchable path will read as a deletion; "
+              "run the rebuild with tools/rebuild_deploy_dir.py so it writes one." % (ff or "(none)"))
+
     missing = sorted(p for p in before if p not in now)
-    refused = [p for p in missing if p not in allowed]
-    approved = [p for p in missing if p in allowed]
+    could_not_fetch = [p for p in missing if p in failures]
+    approved = [p for p in missing if p not in failures and p in allowed]
+    refused = [p for p in missing if p not in failures and p not in allowed]
     added = sorted(p for p in now if p not in before)
 
     for p in approved:
         print("DELETE (approved): %s" % p)
     for p in refused:
-        print("MISSING FROM TREE: %s (%d bytes live)" % (p, before[p]))
-    print("tree manifest: %d live files, %d in this tree, %d new, %d would be deleted (%d approved)"
-          % (len(before), len(now), len(added), len(missing), len(approved)))
+        # The manifest value is a size or a content hash depending on who recorded it; print it as it
+        # is rather than assuming a number.
+        print("MISSING FROM TREE: %s (live: %s)" % (p, before[p]))
+    for p in could_not_fetch[:10]:
+        print("COULD NOT FETCH: %s (%s)" % (p, failures[p]))
+    print("tree manifest: %d live files, %d in this tree, %d new, %d could not be fetched, "
+          "%d would be deleted (%d approved)"
+          % (len(before), len(now), len(added), len(could_not_fetch), len(refused) + len(approved),
+             len(approved)))
     if refused:
         print("PUBLISH REFUSED: this tree would delete %d file(s) that are live now" % len(refused))
         return 1
