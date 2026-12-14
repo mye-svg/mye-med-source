@@ -12,6 +12,10 @@
 #
 #   usage: tools/deploy/gate_run.sh <preview-url>
 set -u
+if ! python3 "$(dirname "$0")/preflight_scripts.py" --blocking; then
+  echo "GATE REFUSED: a script this pipeline calls does not exist (named above)"
+  exit 21
+fi
 URL="${1:?usage: gate_run.sh <preview-url>}"
 REPO="$(cd "$(dirname "$0")/../.." && pwd)"
 MIRROR="${MYE_MIRROR:-/tmp/prodD}"

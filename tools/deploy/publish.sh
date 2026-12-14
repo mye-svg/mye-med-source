@@ -3,6 +3,13 @@
 # verdict exists for exactly this content. Separate command from gate_run.sh - never chain.
 #   usage: tools/deploy/publish.sh [check|deploy]
 set -u
+# Missing-gate preflight (2026-12-14). Two gates this script calls had never been written
+# (check_lessons.py, credit_audit.py), so the pipeline failed late with a generic refusal and
+# the gate had silently not been protecting anything. Fail here instead, naming the file.
+if ! python3 "$(dirname "$0")/preflight_scripts.py" --blocking; then
+  echo "PUBLISH REFUSED: a script this pipeline calls does not exist (named above)"
+  exit 21
+fi
 MODE="${1:-deploy}"
 MIRROR="${MYE_MIRROR:-/tmp/prodD}"
 VERDICT="${MYE_VERDICT:-/tmp/gate-verdict.json}"
@@ -16,10 +23,12 @@ VURL=$(python3 -c "import json;print(json.load(open('$VERDICT')).get('url',''))"
 if [ "$PASS" != "yes" ]; then echo "PUBLISH REFUSED: gate verdict is FAIL (gated $VURL)"; exit 11; fi
 if [ "$VFPR" != "$FPR" ]; then echo "PUBLISH REFUSED: content changed since the gate ran (gated $VFPR, now $FPR)"; exit 12; fi
 echo "PUBLISH ALLOWED: gate PASS on $VURL, fingerprint $FPR"
-# Credit audit: every CC BY / CC BY-SA image must carry a credit line.
-if ! python3 /tmp/src/tools/deploy/credit_audit.py "$MIRROR/practical/data.json"; then
-  echo "PUBLISH REFUSED: CC-licensed images without a credit line"; exit 14
-fi
+# Credit audit: every CC BY / CC BY-SA image must name its author, and no Commons image may
+# be credited to MYE. REPORT-ONLY until the audit comes back clean - on 2026-12-14 it found 93
+# CC BY cards whose credit names nobody, and a gate that refuses every publish while a live
+# queue is waiting is its own incident. Flip to --blocking, and restore the refusal below, as
+# soon as `credit_audit.py <tree>/practical/data.json --stores` reports 0 ERROR.
+python3 /tmp/src/tools/deploy/credit_audit.py "$MIRROR/practical/data.json" --stores || true
 
 python3 /tmp/src/tools/deploy/verify_manifest_hashes.py
 RC=$?

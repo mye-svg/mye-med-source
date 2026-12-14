@@ -28,6 +28,9 @@ if [ "${MYE_PUBLISH_RUN:-}" != "1" ] && [ "$MANUAL" != "--manual" ]; then
   exit 23
 fi
 [ "$MANUAL" = "--manual" ] && echo "MANUAL DEPLOY: publish.sh gates skipped by request; the route smoke check below still runs."
+# Missing-gate preflight, REPORT-ONLY on this path (2026-12-14): the recovery path must still
+# run, but a gate that is called and was never written has to be visible in the deploy log.
+python3 "$(dirname "$0")/preflight_scripts.py" --root "$(cd "$(dirname "$0")/../.." && pwd)" || true
 WR=/tmp/wr/node_modules/.bin/wrangler
 [ -d "$TREE" ] || { echo "DEPLOY REFUSED: $TREE is not a directory"; exit 13; }
 [ -d "$TREE/functions" ] || { echo "DEPLOY REFUSED: $TREE has no functions/ - every proxied route would 404"; exit 20; }
