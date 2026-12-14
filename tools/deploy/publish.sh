@@ -151,10 +151,17 @@ fi
 # soon as `credit_audit.py <tree>/practical/data.json --stores` reports 0 ERROR.
 python3 /tmp/src/tools/deploy/credit_audit.py "$MIRROR/practical/data.json" --stores || true
 
-python3 /tmp/src/tools/deploy/verify_manifest_hashes.py
+# 14 Dec 2026: this check used to exit 0 while printing a HASH WARNING it could not verify. It now
+# blocks when an artifact cannot be fetched, and an operator can name that artifact in
+# MYE_ALLOW_UNFETCHED (e.g. "apk,exe"); the run then prints UNVERIFIED for it and carries on. A
+# conscious override that is recorded is fine; a silent pass is not.
+python3 /tmp/src/tools/deploy/verify_manifest_hashes.py --allow-unfetched "${MYE_ALLOW_UNFETCHED:-}"
 RC=$?
-if [ "$RC" = "1" ]; then echo "publish stopped: manifest hash check failed"; exit 1; fi
-if [ "$RC" = "2" ]; then echo "publish stopped: release manifest hashes are missing or stale - recompute them where version.json is signed"; exit 1; fi
+if [ "$RC" != "0" ]; then
+  echo "publish stopped: manifest hash check failed (see above). If an artifact simply cannot be fetched"
+  echo "  today, name it in MYE_ALLOW_UNFETCHED=apk,exe and it will be recorded as unverified."
+  exit 1
+fi
 # Catalogue guard (rewritten 14 Dec 2026). The old guard compared every row to the file its
 # `en` field names. For 16,990 rows that field is a build-tree label ("Lessons/<name>.pdf")
 # that is served nowhere - it lives only inside the pack zip - so the guard reported 17,849

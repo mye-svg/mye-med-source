@@ -1,12 +1,23 @@
 #!/usr/bin/env python3
 """Refuse a release publish when version.json's hash fields do not match the
 exact artifacts it points at. A release is detected by version.json differing
-from the live copy; ordinary content publishes only warn."""
-import hashlib, json, os, sys, urllib.request
+from the live copy; ordinary content publishes only warn about a mismatch.
+
+14 Dec 2026: this used to exit 0 while printing "HASH WARNING: apkSha256 mismatch ... file=ERR:HTTP
+Error 404", which is a check reporting success for something it never checked. The rule now:
+
+  - exit 0 only when every hash was fetched and matched;
+  - a hash that could not be fetched blocks, whatever kind of publish this is;
+  - unless the operator names that exact path on --allow-unfetched, in which case the run exits 0 and
+    says so in the output: a conscious override that is recorded is fine, a silent pass is not.
+
+    tools/deploy/verify_manifest_hashes.py --allow-unfetched apk,exe
+"""
+import argparse, hashlib, json, os, sys, urllib.request
+
 
 def _mirror_default():
     """The one deploy tree, from tools/deploy/mirror.conf - never a path typed here."""
-    import os
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'mirror.conf')
     try:
         for line in open(p, encoding='utf-8'):
@@ -37,6 +48,13 @@ def sha_url(url):
 
 
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--allow-unfetched', default='',
+                    help='comma-separated field names (apk, exe) or exact paths/URLs whose artifact '
+                         'cannot be fetched today; each one is recorded in the output as UNVERIFIED')
+    a = ap.parse_args()
+    allowed = {x.strip() for x in a.allow_unfetched.split(',') if x.strip()}
+
     if not os.path.exists(LOCAL):
         print("HASH CHECK: no local version.json, nothing to check")
         return 0
@@ -54,26 +72,46 @@ def main():
     except Exception as e:
         print("HASH CHECK: could not read the live manifest, treating this as a release publish:", str(e)[:60])
 
-    problems = []
+    blocked, warned, unverified = [], [], []
     for url_key, hash_key in FIELDS:
         url = v.get(url_key)
         if not url:
             continue
         want = v.get(hash_key)
         if not want:
-            problems.append(f"{hash_key} missing for {url_key}")
+            blocked.append("%s missing for %s" % (hash_key, url_key))
             continue
         got = sha_url(url)
+        if got.startswith("ERR:"):
+            line = "%s could not be fetched for %s (%s)" % (url, url_key, got[4:])
+            if url_key in allowed or url in allowed:
+                unverified.append(line)
+            else:
+                blocked.append(line + " - pass --allow-unfetched %s to publish anyway, and it will be "
+                                       "printed in the run as unverified" % url_key)
+            continue
         if got != want:
-            problems.append(f"{hash_key} mismatch for {url_key}: file={got[:16]}… manifest={str(want)[:16]}…")
+            warned.append("%s mismatch for %s: file=%s… manifest=%s…" % (hash_key, url_key, got[:16], str(want)[:16]))
 
-    if not problems:
-        print("HASH CHECK: manifest hashes match the published artifacts")
+    for u in unverified:
+        print("UNVERIFIED: %s; override recorded" % u)
+    for w in warned:
+        print(("RELEASE BLOCKED" if is_release else "HASH WARNING") + ": " + w)
+    for b in blocked:
+        print("HASH CHECK BLOCKED: " + b)
+    if blocked:
+        return 2
+    if warned and is_release:
+        return 2
+    if unverified:
+        print("HASH CHECK: every fetchable artifact matched; %d could not be fetched and was named on "
+              "the command line" % len(unverified))
         return 0
-    label = "RELEASE BLOCKED" if is_release else "HASH WARNING"
-    for p in problems:
-        print(f"{label}: {p}")
-    return 2 if is_release else 0
+    if warned:
+        print("HASH CHECK: content publish, manifest hash warning only")
+        return 0
+    print("HASH CHECK: manifest hashes match the published artifacts")
+    return 0
 
 
 sys.exit(main())
