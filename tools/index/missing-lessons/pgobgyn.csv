@@ -1,14 +1,66 @@
-part,class,missing,count
-pgobgyn/1/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgobgyn/2/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgobgyn/3/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgobgyn/4/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgobgyn/5/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgobgyn/5/3,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgobgyn/6/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgobgyn/6/2,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgobgyn/6/3,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgobgyn/7/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgobgyn/8/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgobgyn/9/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgobgyn/10/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+part,class,lesson,title,title_ar,count
+pgobgyn/1/1,"catalogue lists it, pack does not hold it",2,Physiological Changes of Pregnancy,,5
+pgobgyn/1/1,"catalogue lists it, pack does not hold it",3,Dating and Early Pregnancy Assessment,,5
+pgobgyn/1/1,"catalogue lists it, pack does not hold it",4,Routine Antenatal Care Schedule,,5
+pgobgyn/1/1,"catalogue lists it, pack does not hold it",5,Antenatal Screening and Diagnostic Tests,,5
+pgobgyn/1/1,"catalogue lists it, pack does not hold it",6,"Nutrition, Lifestyle and Common Minor Symptoms",,5
+pgobgyn/2/1,"catalogue lists it, pack does not hold it",2,Preeclampsia and Eclampsia,,5
+pgobgyn/2/1,"catalogue lists it, pack does not hold it",3,Pregestational Diabetes in Pregnancy,,5
+pgobgyn/2/1,"catalogue lists it, pack does not hold it",4,Gestational Diabetes,,5
+pgobgyn/2/1,"catalogue lists it, pack does not hold it",5,Thyroid Disorders in Pregnancy,,5
+pgobgyn/2/1,"catalogue lists it, pack does not hold it",6,Anaemia in Pregnancy,,5
+pgobgyn/3/1,"catalogue lists it, pack does not hold it",2,Placenta Praevia,,5
+pgobgyn/3/1,"catalogue lists it, pack does not hold it",3,Placental Abruption,,5
+pgobgyn/3/1,"catalogue lists it, pack does not hold it",4,Placenta Accreta Spectrum,,5
+pgobgyn/3/1,"catalogue lists it, pack does not hold it",5,Vasa Praevia and Other Causes of Bleeding,,5
+pgobgyn/3/1,"catalogue lists it, pack does not hold it",6,Management Principles in Antepartum Haemorrhage,,5
+pgobgyn/4/1,"catalogue lists it, pack does not hold it",2,Fetal Monitoring in Labour,,5
+pgobgyn/4/1,"catalogue lists it, pack does not hold it",3,Pain Relief in Labour,,5
+pgobgyn/4/1,"catalogue lists it, pack does not hold it",4,Normal Vaginal Delivery and Perineal Repair,,5
+pgobgyn/4/1,"catalogue lists it, pack does not hold it",5,Induction and Augmentation of Labour,,5
+pgobgyn/4/1,"catalogue lists it, pack does not hold it",6,Slow Progress and Dystocia,,5
+pgobgyn/5/1,"catalogue lists it, pack does not hold it",2,Heavy Menstrual Bleeding,,5
+pgobgyn/5/1,"catalogue lists it, pack does not hold it",3,Dysmenorrhoea and Adenomyosis,,5
+pgobgyn/5/1,"catalogue lists it, pack does not hold it",4,Endometriosis,,5
+pgobgyn/5/1,"catalogue lists it, pack does not hold it",5,Polycystic Ovary Syndrome,,5
+pgobgyn/5/1,"catalogue lists it, pack does not hold it",6,Bleeding in Adolescence and Perimenopause,,5
+pgobgyn/5/3,"catalogue lists it, pack does not hold it",2,Menopausal Hormone Therapy,,5
+pgobgyn/5/3,"catalogue lists it, pack does not hold it",3,Genitourinary Syndrome and Long-Term Health,,5
+pgobgyn/5/3,"catalogue lists it, pack does not hold it",4,Urinary Incontinence,,5
+pgobgyn/5/3,"catalogue lists it, pack does not hold it",5,Pelvic Organ Prolapse,,5
+pgobgyn/5/3,"catalogue lists it, pack does not hold it",6,Recurrent Urinary Tract Infection and Bladder Pain,,5
+pgobgyn/6/1,"catalogue lists it, pack does not hold it",2,Assessment of the Infertile Couple,,5
+pgobgyn/6/1,"catalogue lists it, pack does not hold it",3,Ovulation Induction and Assisted Reproduction,,5
+pgobgyn/6/1,"catalogue lists it, pack does not hold it",4,Polycystic Ovary Syndrome and Anovulation,,5
+pgobgyn/6/1,"catalogue lists it, pack does not hold it",5,Endometriosis and Adenomyosis in Reproductive Medicine,,5
+pgobgyn/6/1,"catalogue lists it, pack does not hold it",6,Miscarriage and Recurrent Pregnancy Loss,,5
+pgobgyn/6/2,"catalogue lists it, pack does not hold it",2,Ovarian Cancer,,5
+pgobgyn/6/2,"catalogue lists it, pack does not hold it",3,Vulval and Vaginal Cancer,,5
+pgobgyn/6/2,"catalogue lists it, pack does not hold it",4,Gestational Trophoblastic Disease,,5
+pgobgyn/6/2,"catalogue lists it, pack does not hold it",5,Multidisciplinary Gynae-Oncology Care,,5
+pgobgyn/6/2,"catalogue lists it, pack does not hold it",6,Survivorship and Palliative Care,,5
+pgobgyn/6/3,"catalogue lists it, pack does not hold it",2,Cervical Cancer,,5
+pgobgyn/6/3,"catalogue lists it, pack does not hold it",3,Ovarian Cancer Risk and Prevention,,5
+pgobgyn/6/3,"catalogue lists it, pack does not hold it",4,Cancer in Pregnancy,,5
+pgobgyn/6/3,"catalogue lists it, pack does not hold it",5,Fertility Preservation in Gynae-Oncology,,5
+pgobgyn/6/3,"catalogue lists it, pack does not hold it",6,Hereditary Cancer Syndromes,,5
+pgobgyn/7/1,"catalogue lists it, pack does not hold it",2,Laparoscopic and Hysteroscopic Surgery: Safe Entry and Energy,,5
+pgobgyn/7/1,"catalogue lists it, pack does not hold it",3,Hysterectomy and Pelvic Floor Surgery: Anatomy of Injury,,5
+pgobgyn/7/1,"catalogue lists it, pack does not hold it",4,"Anaesthesia, Analgesia and Enhanced Recovery in Gynaecology",,5
+pgobgyn/7/1,"catalogue lists it, pack does not hold it",5,Recognising and Managing Postoperative Complications,,5
+pgobgyn/7/1,"catalogue lists it, pack does not hold it",6,"Consent, Documentation, Discharge and Counselling After Surgery",,5
+pgobgyn/8/1,"catalogue lists it, pack does not hold it",2,"Contraception: Methods, Mechanisms and Eligibility",,5
+pgobgyn/8/1,"catalogue lists it, pack does not hold it",3,"Postpartum, Emergency and Method-Specific Counselling",,5
+pgobgyn/8/1,"catalogue lists it, pack does not hold it",4,"Cervical Screening, Colposcopy and Management of Abnormal Results",,5
+pgobgyn/8/1,"catalogue lists it, pack does not hold it",5,"Breast, Endometrial and Ovarian Risk, and Midlife and Bone Health",,5
+pgobgyn/8/1,"catalogue lists it, pack does not hold it",6,"Sexual Health, Preconception Care and Preventive Practice",,5
+pgobgyn/9/1,"catalogue lists it, pack does not hold it",2,"Cervical Cancer: Staging, Treatment and Follow-up",,5
+pgobgyn/9/1,"catalogue lists it, pack does not hold it",3,Endometrial and Uterine Cancer,,5
+pgobgyn/9/1,"catalogue lists it, pack does not hold it",4,"Ovarian, Fallopian Tube and Peritoneal Cancer",,5
+pgobgyn/9/1,"catalogue lists it, pack does not hold it",5,"Vulval and Vaginal Cancer, Pre-invasive Disease and Supportive Care",,5
+pgobgyn/9/1,"catalogue lists it, pack does not hold it",6,"Gestational Trophoblastic Disease, Genetic Risk and Multidisciplinary Care",,5
+pgobgyn/10/1,"catalogue lists it, pack does not hold it",2,"Obstetric Emergencies: Drills, Roles and Recognition",,5
+pgobgyn/10/1,"catalogue lists it, pack does not hold it",3,"Fetal Monitoring, Human Factors and Communication",,5
+pgobgyn/10/1,"catalogue lists it, pack does not hold it",4,"Medication Safety, Surgical Safety and Duty of Candour",,5
+pgobgyn/10/1,"catalogue lists it, pack does not hold it",5,Ethics in Obstetrics and Gynaecology,,5
+pgobgyn/10/1,"catalogue lists it, pack does not hold it",6,"Professionalism, Boundaries, Bereavement and Wellbeing",,5

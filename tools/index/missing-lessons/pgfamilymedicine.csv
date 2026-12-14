@@ -1,32 +1,133 @@
-part,class,missing,count
-pgfamilymedicine/1/11,"catalogue lists it, pack does not hold it",1 2,2
-pgfamilymedicine/1/11,gap in the pack own numbering,1 2,2
-pgfamilymedicine/1/12,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgfamilymedicine/1/12,gap in the pack own numbering,1 2 3 4 5 6 7 8,8
-pgfamilymedicine/1/13,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgfamilymedicine/1/13,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12 13 14,14
-pgfamilymedicine/2/2,"catalogue lists it, pack does not hold it",1,1
-pgfamilymedicine/2/2,gap in the pack own numbering,1,1
-pgfamilymedicine/2/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgfamilymedicine/2/3,gap in the pack own numbering,1 2 3 4 5 6 7,7
-pgfamilymedicine/2/11,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgfamilymedicine/2/11,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12 13,13
-pgfamilymedicine/3/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgfamilymedicine/3/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pgfamilymedicine/3/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgfamilymedicine/3/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
-pgfamilymedicine/4/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgfamilymedicine/4/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgfamilymedicine/4/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pgfamilymedicine/4/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgfamilymedicine/4/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
-pgfamilymedicine/5/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgfamilymedicine/5/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgfamilymedicine/5/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pgfamilymedicine/5/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgfamilymedicine/5/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
-pgfamilymedicine/6/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgfamilymedicine/6/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgfamilymedicine/6/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pgfamilymedicine/6/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgfamilymedicine/6/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
+part,class,lesson,title,title_ar,count
+pgfamilymedicine/1/11,"catalogue lists it, pack does not hold it",1,Diagnosis and Measurement of Hypertension,تشخيص وقياس ارتفاع ضغط الدم,2
+pgfamilymedicine/1/11,"catalogue lists it, pack does not hold it",2,Risk Stratification and Lifestyle Therapy,تصنيف المخاطر والعلاج بتعديل نمط الحياة,2
+pgfamilymedicine/1/12,"catalogue lists it, pack does not hold it",1,Diagnosis and Screening of Diabetes,تشخيص وفحص السكري,6
+pgfamilymedicine/1/12,"catalogue lists it, pack does not hold it",2,"Glycemic Targets, Lifestyle and Metformin",أهداف السكر ونمط الحياة والميتفورمين,6
+pgfamilymedicine/1/12,"catalogue lists it, pack does not hold it",3,Add-on Therapy for Type 2 Diabetes,العلاج الإضافي للسكري من النوع الثاني,6
+pgfamilymedicine/1/12,"catalogue lists it, pack does not hold it",4,Insulin Therapy and Hypoglycemia,علاج الأنسولين وهبوط السكر,6
+pgfamilymedicine/1/12,"catalogue lists it, pack does not hold it",5,Acute Complications: DKA and HHS,المضاعفات الحادة: الحماض الكيتوني والحالة مفرطة الأسمولية,6
+pgfamilymedicine/1/12,"catalogue lists it, pack does not hold it",6,Chronic Complications and Long-term Monitoring,المضاعفات المزمنة والمتابعة طويلة الأمد,6
+pgfamilymedicine/1/12,gap in the pack own numbering,7,,,8
+pgfamilymedicine/1/12,gap in the pack own numbering,8,,,8
+pgfamilymedicine/1/13,"catalogue lists it, pack does not hold it",1,Lipid Disorders: Evaluation and Cardiovascular Risk,اضطرابات الدهون: التقييم والمخاطر القلبية الوعائية,6
+pgfamilymedicine/1/13,"catalogue lists it, pack does not hold it",2,Lipid-Lowering Therapy,أدوية خفض الدهون,6
+pgfamilymedicine/1/13,"catalogue lists it, pack does not hold it",3,Obesity: Assessment and Lifestyle Management,السمنة: التقييم والعلاج بنمط الحياة,6
+pgfamilymedicine/1/13,"catalogue lists it, pack does not hold it",4,Obesity: Pharmacotherapy and Bariatric Surgery,السمنة: العلاج الدوائي وجراحات السمنة,6
+pgfamilymedicine/1/13,"catalogue lists it, pack does not hold it",5,Metabolic Syndrome and Fatty Liver Disease,المتلازمة الأيضية ومرض الكبد الدهني,6
+pgfamilymedicine/1/13,"catalogue lists it, pack does not hold it",6,Thyroid Disease in Primary Care,أمراض الغدة الدرقية في الرعاية الأولية,6
+pgfamilymedicine/1/13,gap in the pack own numbering,7,,,14
+pgfamilymedicine/1/13,gap in the pack own numbering,8,,,14
+pgfamilymedicine/1/13,gap in the pack own numbering,9,,,14
+pgfamilymedicine/1/13,gap in the pack own numbering,10,,,14
+pgfamilymedicine/1/13,gap in the pack own numbering,11,,,14
+pgfamilymedicine/1/13,gap in the pack own numbering,12,,,14
+pgfamilymedicine/1/13,gap in the pack own numbering,13,,,14
+pgfamilymedicine/1/13,gap in the pack own numbering,14,,,14
+pgfamilymedicine/2/2,"catalogue lists it, pack does not hold it",1,Principles of Immunization,مبادئ التطعيم,1
+pgfamilymedicine/2/3,"catalogue lists it, pack does not hold it",1,Cardiovascular Risk Assessment and Primary Prevention,تقييم المخاطر القلبية الوعائية والوقاية الأولية,6
+pgfamilymedicine/2/3,"catalogue lists it, pack does not hold it",2,"Aspirin, Statins and Blood Pressure Control in Prevention",الأسبرين والستاتينات وضبط الضغط في الوقاية,6
+pgfamilymedicine/2/3,"catalogue lists it, pack does not hold it",3,Diabetes and Prediabetes Prevention,الوقاية من السكري وما قبل السكري,6
+pgfamilymedicine/2/3,"catalogue lists it, pack does not hold it",4,"Obesity, Nutrition and Physical Activity Counseling",إرشاد السمنة والتغذية والنشاط البدني,6
+pgfamilymedicine/2/3,"catalogue lists it, pack does not hold it",5,"Tobacco, Alcohol and Substance Use Prevention",الوقاية من التبغ والكحول وتعاطي المواد,6
+pgfamilymedicine/2/3,"catalogue lists it, pack does not hold it",6,"Osteoporosis, Falls and Healthy Aging Prevention",الوقاية من هشاشة العظام والسقوط والشيخوخة الصحية,6
+pgfamilymedicine/2/3,gap in the pack own numbering,7,,,7
+pgfamilymedicine/2/11,"catalogue lists it, pack does not hold it",1,Principles of Screening and Evidence Grading,مبادئ الفحص المبكر وتقييم الأدلة,6
+pgfamilymedicine/2/11,"catalogue lists it, pack does not hold it",2,Breast and Cervical Cancer Screening,الفحص المبكر لسرطان الثدي وعنق الرحم,6
+pgfamilymedicine/2/11,"catalogue lists it, pack does not hold it",3,"Colorectal, Lung and Prostate Cancer Screening",الفحص المبكر لسرطان القولون والرئة والبروستاتا,6
+pgfamilymedicine/2/11,"catalogue lists it, pack does not hold it",4,Other Cancer and Organ Screening,الفحص المبكر لأورام وأعضاء أخرى,6
+pgfamilymedicine/2/11,"catalogue lists it, pack does not hold it",5,Screening for Cardiovascular and Metabolic Risk Factors,الفحص المبكر لعوامل الخطر القلبية الوعائية والأيضية,6
+pgfamilymedicine/2/11,"catalogue lists it, pack does not hold it",6,Screening in Special Populations and Prevention Counseling,الفحص المبكر في الفئات الخاصة وإرشاد الوقاية,6
+pgfamilymedicine/2/11,gap in the pack own numbering,7,,,13
+pgfamilymedicine/2/11,gap in the pack own numbering,8,,,13
+pgfamilymedicine/2/11,gap in the pack own numbering,9,,,13
+pgfamilymedicine/2/11,gap in the pack own numbering,10,,,13
+pgfamilymedicine/2/11,gap in the pack own numbering,11,,,13
+pgfamilymedicine/2/11,gap in the pack own numbering,12,,,13
+pgfamilymedicine/2/11,gap in the pack own numbering,13,,,13
+pgfamilymedicine/3/2,"catalogue lists it, pack does not hold it",1,Asthma: Diagnosis and Assessment in Primary Care,الربو: التشخيص والتقييم في الرعاية الأولية,6
+pgfamilymedicine/3/2,"catalogue lists it, pack does not hold it",2,"Asthma: Treatment, Action Plans and Exacerbations",الربو: العلاج وخطط العمل والنوبات,6
+pgfamilymedicine/3/2,"catalogue lists it, pack does not hold it",3,Chronic Obstructive Pulmonary Disease: Diagnosis and Assessment,مرض الانسداد الرئوي المزمن: التشخيص والتقييم,6
+pgfamilymedicine/3/2,"catalogue lists it, pack does not hold it",4,"COPD: Management, Exacerbations and Chronic Respiratory Failure",الانسداد الرئوي المزمن: العلاج والنوبات وفشل الجهاز التنفسي المزمن,6
+pgfamilymedicine/3/2,"catalogue lists it, pack does not hold it",5,"Bronchiectasis, Interstitial Lung Disease and Chronic Cough",توسع القصبات وأمراض الرئة الخلالية والسعال المزمن,6
+pgfamilymedicine/3/2,"catalogue lists it, pack does not hold it",6,"Sleep Apnoea, Oxygen Therapy and Lung Cancer Screening",انقطاع النفس النومي والعلاج بالأكسجين والفحص المبكر لسرطان الرئة,6
+pgfamilymedicine/3/3,"catalogue lists it, pack does not hold it",1,Urinary Tract Infections in Primary Care,عدوى المسالك البولية في الرعاية الأولية,6
+pgfamilymedicine/3/3,"catalogue lists it, pack does not hold it",2,Sexually Transmitted Infections and Pelvic Inflammatory Disease,العدوى المنقولة جنسيًا والتهاب الحوض,6
+pgfamilymedicine/3/3,"catalogue lists it, pack does not hold it",3,"HIV in Primary Care: Testing, Prevention and Long- Term Care",الإيدز في الرعاية الأولية: الفحص والوقاية والرعاية طويلة الأمد,6
+pgfamilymedicine/3/3,"catalogue lists it, pack does not hold it",4,"Viral Hepatitis: Diagnosis, Management and Vaccination",التهاب الكبد الفيروسي: التشخيص والعلاج والتطعيم,6
+pgfamilymedicine/3/3,"catalogue lists it, pack does not hold it",5,"Gastrointestinal Infections, Travel Diarrhoea and Helicobacter pylori",عدوى الجهاز الهضمي وإسهال المسافرين والجرثومة الحلزونية,6
+pgfamilymedicine/3/3,"catalogue lists it, pack does not hold it",6,"Skin and Soft Tissue Infection, Sepsis and Fever in Primary Care",عدوى الجلد والأنسجة الرخوة والإنتان والحمى في الرعاية الأولية,6
+pgfamilymedicine/3/3,gap in the pack own numbering,7,,,12
+pgfamilymedicine/3/3,gap in the pack own numbering,8,,,12
+pgfamilymedicine/3/3,gap in the pack own numbering,9,,,12
+pgfamilymedicine/3/3,gap in the pack own numbering,10,,,12
+pgfamilymedicine/3/3,gap in the pack own numbering,11,,,12
+pgfamilymedicine/3/3,gap in the pack own numbering,12,,,12
+pgfamilymedicine/4/1,"catalogue lists it, pack does not hold it",2,Lipids and the Total-Risk Conversation,الدهون ومحادثة الخطر الكلي,5
+pgfamilymedicine/4/1,"catalogue lists it, pack does not hold it",3,Diabetes Prevention and the Pre-Diabetes Window,الوقاية من السكري ونافذة ما قبل السكري,5
+pgfamilymedicine/4/1,"catalogue lists it, pack does not hold it",4,Smoking Cessation: The Very Brief Advice,الإقلاع عن التدخين: النصيحة المختصرة جدًا,5
+pgfamilymedicine/4/1,"catalogue lists it, pack does not hold it",5,The Primary Prevention Arithmetic,حسابات الوقاية الأولية,5
+pgfamilymedicine/4/1,"catalogue lists it, pack does not hold it",6,The Cardiovascular Annual Review,المراجعة السنوية للقلب والأوعية,5
+pgfamilymedicine/4/2,"catalogue lists it, pack does not hold it",1,Type 2 Diabetes: The First Year of Management,السكري من النوع الثاني: السنة الأولى من العلاج,6
+pgfamilymedicine/4/2,"catalogue lists it, pack does not hold it",2,The Modern Diabetes Drugs,أدوية السكري الحديثة,6
+pgfamilymedicine/4/2,"catalogue lists it, pack does not hold it",3,Obesity and the Metabolic Syndrome,السمنة والمتلازمة الأيضية,6
+pgfamilymedicine/4/2,"catalogue lists it, pack does not hold it",4,Thyroid in the Practice,الدرقية في العيادة,6
+pgfamilymedicine/4/2,"catalogue lists it, pack does not hold it",5,Chronic Kidney Disease: The Silent Register,مرض الكلى المزمن: السجل الصامت,6
+pgfamilymedicine/4/2,"catalogue lists it, pack does not hold it",6,Gout and the Uric Acid,النقرس وحمض اليوريك,6
+pgfamilymedicine/4/3,"catalogue lists it, pack does not hold it",1,Asthma in the Practice,الربو في العيادة,6
+pgfamilymedicine/4/3,"catalogue lists it, pack does not hold it",2,"COPD: The Smoker's Lung, Managed",الانسداد الرئوي المزمن: رئة المدخن تحت السيطرة,6
+pgfamilymedicine/4/3,"catalogue lists it, pack does not hold it",3,Spirometry and the Practice's Lungs,قياس التنفس ورئات العيادة,6
+pgfamilymedicine/4/3,"catalogue lists it, pack does not hold it",4,Respiratory Infections: The Antibiotic Discipline,عدوى الجهاز التنفسي: انضباط المضادات الحيوية,6
+pgfamilymedicine/4/3,"catalogue lists it, pack does not hold it",5,The Cough Consult,استشارة السعال,6
+pgfamilymedicine/4/3,"catalogue lists it, pack does not hold it",6,Breathlessness: The Practice's Sieve,ضيق التنفس: غربال العيادة,6
+pgfamilymedicine/4/3,gap in the pack own numbering,7,,,12
+pgfamilymedicine/4/3,gap in the pack own numbering,8,,,12
+pgfamilymedicine/4/3,gap in the pack own numbering,9,,,12
+pgfamilymedicine/4/3,gap in the pack own numbering,10,,,12
+pgfamilymedicine/4/3,gap in the pack own numbering,11,,,12
+pgfamilymedicine/4/3,gap in the pack own numbering,12,,,12
+pgfamilymedicine/5/1,"catalogue lists it, pack does not hold it",2,Immunization and the Hesitant Parent,التطعيم والوالد المتردد,5
+pgfamilymedicine/5/1,"catalogue lists it, pack does not hold it",3,The Febrile Child: The Practice's Triage,الطفل المصاب بالحمى: فرز العيادة,5
+pgfamilymedicine/5/1,"catalogue lists it, pack does not hold it",4,"Development, Behavior and the School Years",النمو والسلوك وسنوات المدرسة,5
+pgfamilymedicine/5/1,"catalogue lists it, pack does not hold it",5,The Adolescent Consultation,استشارة المراهق,5
+pgfamilymedicine/5/1,"catalogue lists it, pack does not hold it",6,Safeguarding and the Vulnerable Child,حماية الطفل والطفل المستضعف,5
+pgfamilymedicine/5/2,"catalogue lists it, pack does not hold it",1,The Well-Woman Visit and Contraception,زيارة المرأة السليمة وتنظيم الأسرة,6
+pgfamilymedicine/5/2,"catalogue lists it, pack does not hold it",2,Pregnancy in the Practice,الحمل في العيادة,6
+pgfamilymedicine/5/2,"catalogue lists it, pack does not hold it",3,The Menopause and the Midlife Woman,سن اليأس والمرأة في منتصف العمر,6
+pgfamilymedicine/5/2,"catalogue lists it, pack does not hold it",4,"Screening: Breast, Cervix and Bowel",الفحص المبكر: الثدي وعنق الرحم والقولون,6
+pgfamilymedicine/5/2,"catalogue lists it, pack does not hold it",5,Men's Health: The Reluctant Attender,صحة الرجل: المتردد في الحضور,6
+pgfamilymedicine/5/2,"catalogue lists it, pack does not hold it",6,"Prostate, Continence and the Older Man",البروستاتا والتحكم في البول والرجل المسن,6
+pgfamilymedicine/5/3,"catalogue lists it, pack does not hold it",1,The Comprehensive Assessment of the Older Adult,التقييم الشامل لكبار السن,6
+pgfamilymedicine/5/3,"catalogue lists it, pack does not hold it",2,"Frailty, Falls and Function",الهشاشة والسقوط والوظيفة,6
+pgfamilymedicine/5/3,"catalogue lists it, pack does not hold it",3,"The Mind of the Older Adult: Delirium, Dementia, Depression",عقل كبار السن: الهذيان والخرف والاكتئاب,6
+pgfamilymedicine/5/3,"catalogue lists it, pack does not hold it",4,Polypharmacy and the Medication Review,تعدد الأدوية ومراجعة الأدوية,6
+pgfamilymedicine/5/3,"catalogue lists it, pack does not hold it",5,The Care Home and the Caregiver,دار الرعاية ومقدم الرعاية,6
+pgfamilymedicine/5/3,"catalogue lists it, pack does not hold it",6,The Good Death: End of Life in the Community,الموت الكريم: نهاية الحياة في المجتمع,6
+pgfamilymedicine/5/3,gap in the pack own numbering,7,,,12
+pgfamilymedicine/5/3,gap in the pack own numbering,8,,,12
+pgfamilymedicine/5/3,gap in the pack own numbering,9,,,12
+pgfamilymedicine/5/3,gap in the pack own numbering,10,,,12
+pgfamilymedicine/5/3,gap in the pack own numbering,11,,,12
+pgfamilymedicine/5/3,gap in the pack own numbering,12,,,12
+pgfamilymedicine/6/1,"catalogue lists it, pack does not hold it",2,Depression: Recognition and the First Conversation,الاكتئاب: التعرف والمحادثة الأولى,5
+pgfamilymedicine/6/1,"catalogue lists it, pack does not hold it",3,"Treating Depression: Pills, Talking and Time",علاج الاكتئاب: الحبوب والكلام والوقت,5
+pgfamilymedicine/6/1,"catalogue lists it, pack does not hold it",4,The Anxiety Family,عائلة القلق,5
+pgfamilymedicine/6/1,"catalogue lists it, pack does not hold it",5,Trauma and OCD,الصدمة والوسواس القهري,5
+pgfamilymedicine/6/1,"catalogue lists it, pack does not hold it",6,The Risk: Suicide and Self-Harm in the Practice,الخطر: الانتحار وإيذاء النفس في العيادة,5
+pgfamilymedicine/6/2,"catalogue lists it, pack does not hold it",1,The Persistent Physical Symptom,العرض الجسدي المستمر,6
+pgfamilymedicine/6/2,"catalogue lists it, pack does not hold it",2,The Functional Diagnoses,التشخيصات الوظيفية,6
+pgfamilymedicine/6/2,"catalogue lists it, pack does not hold it",3,Chronic Pain and the Opioid Trap,الألم المزمن وفخ الأفيونات,6
+pgfamilymedicine/6/2,"catalogue lists it, pack does not hold it",4,Alcohol: The Practice's Everyday Drug,الكحول: الدواء اليومي للعيادة,6
+pgfamilymedicine/6/2,"catalogue lists it, pack does not hold it",5,Drugs and the Prescription's Shadow,المخدرات وظل الوصفات,6
+pgfamilymedicine/6/2,"catalogue lists it, pack does not hold it",6,Smoking and the Behavioral Addictions,التدخين والإدمان السلوكي,6
+pgfamilymedicine/6/3,"catalogue lists it, pack does not hold it",1,The Patient with Everything: Multimorbidity's Logic,المريض الذي عنده كل شيء: منطق تعدد الأمراض,6
+pgfamilymedicine/6/3,"catalogue lists it, pack does not hold it",2,The Consultation of Many Problems,استشارة المشكلات الكثيرة,6
+pgfamilymedicine/6/3,"catalogue lists it, pack does not hold it",3,The Family as the Unit,الأسرة كوحدة علاج,6
+pgfamilymedicine/6/3,"catalogue lists it, pack does not hold it",4,The Family's Crises,أزمات الأسرة,6
+pgfamilymedicine/6/3,"catalogue lists it, pack does not hold it",5,The Margins: The Vulnerable Adult in the Practice,الهوامش: البالغ المستضعف في العيادة,6
+pgfamilymedicine/6/3,"catalogue lists it, pack does not hold it",6,The Practice as a System: Continuity and the Long Game,العيادة كنظام: الاستمرارية واللعبة الطويلة,6
+pgfamilymedicine/6/3,gap in the pack own numbering,7,,,12
+pgfamilymedicine/6/3,gap in the pack own numbering,8,,,12
+pgfamilymedicine/6/3,gap in the pack own numbering,9,,,12
+pgfamilymedicine/6/3,gap in the pack own numbering,10,,,12
+pgfamilymedicine/6/3,gap in the pack own numbering,11,,,12
+pgfamilymedicine/6/3,gap in the pack own numbering,12,,,12

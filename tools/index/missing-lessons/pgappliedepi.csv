@@ -1,7 +1,31 @@
-part,class,missing,count
-pgappliedepi/1/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgappliedepi/2/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgappliedepi/3/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgappliedepi/4/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgappliedepi/5/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgappliedepi/6/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+part,class,lesson,title,title_ar,count
+pgappliedepi/1/1,"catalogue lists it, pack does not hold it",2,Measures of Disease Frequency and Association,,5
+pgappliedepi/1/1,"catalogue lists it, pack does not hold it",3,"Bias, Confounding and Chance",,5
+pgappliedepi/1/1,"catalogue lists it, pack does not hold it",4,"Causation, Screening and Diagnostic Evaluation",,5
+pgappliedepi/1/1,"catalogue lists it, pack does not hold it",5,"Study Designs in Depth: Cohort, Case-control, Trials",,5
+pgappliedepi/1/1,"catalogue lists it, pack does not hold it",6,"Ethics, Sampling and Applying Evidence",,5
+pgappliedepi/2/1,"catalogue lists it, pack does not hold it",2,"Mortality, Morbidity and Population Health Measures",,5
+pgappliedepi/2/1,"catalogue lists it, pack does not hold it",3,Standardisation and Comparing Populations,,5
+pgappliedepi/2/1,"catalogue lists it, pack does not hold it",4,Relative and Absolute Measures in Practice,,5
+pgappliedepi/2/1,"catalogue lists it, pack does not hold it",5,"Survival, Time-to-Event and Rates over Time",,5
+pgappliedepi/2/1,"catalogue lists it, pack does not hold it",6,"Uncertainty, Interpretation and Reporting",,5
+pgappliedepi/3/1,"catalogue lists it, pack does not hold it",2,Selection Bias in Detail,,5
+pgappliedepi/3/1,"catalogue lists it, pack does not hold it",3,Information Bias and Measurement,,5
+pgappliedepi/3/1,"catalogue lists it, pack does not hold it",4,Confounding and its Control,,5
+pgappliedepi/3/1,"catalogue lists it, pack does not hold it",5,"Effect Modification, Mediation and Causal Inference",,5
+pgappliedepi/3/1,"catalogue lists it, pack does not hold it",6,Practical Checks and Critical Appraisal,,5
+pgappliedepi/4/1,"catalogue lists it, pack does not hold it",2,Calculating Test Accuracy from a Two-by-Two Table,,5
+pgappliedepi/4/1,"catalogue lists it, pack does not hold it",3,Screening Programmes in Practice,,5
+pgappliedepi/4/1,"catalogue lists it, pack does not hold it",4,"Sequential Testing, Bayes and Diagnostic Strategies",,5
+pgappliedepi/4/1,"catalogue lists it, pack does not hold it",5,Diagnostic Accuracy Studies and Their Biases,,5
+pgappliedepi/4/1,"catalogue lists it, pack does not hold it",6,Evaluating and Governing Screening Programmes,,5
+pgappliedepi/5/1,"catalogue lists it, pack does not hold it",2,Public Health Surveillance Systems,,5
+pgappliedepi/5/1,"catalogue lists it, pack does not hold it",3,Detecting and Confirming an Outbreak,,5
+pgappliedepi/5/1,"catalogue lists it, pack does not hold it",4,"Case Definitions, Case Finding and Analysis",,5
+pgappliedepi/5/1,"catalogue lists it, pack does not hold it",5,Control Measures and Specific Outbreak Types,,5
+pgappliedepi/5/1,"catalogue lists it, pack does not hold it",6,"Communication, Ethics and Evaluation",,5
+pgappliedepi/6/1,"catalogue lists it, pack does not hold it",2,Critical Appraisal and Evidence-Based Practice,,5
+pgappliedepi/6/1,"catalogue lists it, pack does not hold it",3,Systematic Reviews and Meta-analysis,,5
+pgappliedepi/6/1,"catalogue lists it, pack does not hold it",4,Grading Evidence and Making Recommendations,,5
+pgappliedepi/6/1,"catalogue lists it, pack does not hold it",5,Prevention and Health Inequalities,,5
+pgappliedepi/6/1,"catalogue lists it, pack does not hold it",6,Evaluating Programmes and Communicating Risk,,5

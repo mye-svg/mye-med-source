@@ -1,31 +1,131 @@
-part,class,missing,count
-pganesicu/1/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganesicu/1/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pganesicu/1/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganesicu/1/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
-pganesicu/2/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganesicu/2/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pganesicu/2/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganesicu/2/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
-pganesicu/3/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganesicu/3/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pganesicu/3/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganesicu/3/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
-pganesicu/4/1,"catalogue lists it, pack does not hold it",1 3 4,3
-pganesicu/4/1,gap in the pack own numbering,1 3 4,3
-pganesicu/4/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganesicu/4/2,gap in the pack own numbering,1 2 3 4 5 6 7,7
-pganesicu/4/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganesicu/4/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12 13,13
-pganesicu/5/1,"catalogue lists it, pack does not hold it",1 3,2
-pganesicu/5/1,gap in the pack own numbering,1 3,2
-pganesicu/5/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganesicu/5/2,gap in the pack own numbering,1 2 3 4 5 6 7,7
-pganesicu/5/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganesicu/5/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12 13,13
-pganesicu/6/1,"catalogue lists it, pack does not hold it",1 2 3 4 5,5
-pganesicu/6/1,gap in the pack own numbering,1 2 3 4 5,5
-pganesicu/6/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganesicu/6/2,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10,10
-pganesicu/6/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganesicu/6/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,16
+part,class,lesson,title,title_ar,count
+pganesicu/1/2,"catalogue lists it, pack does not hold it",1,"Organization of Critical Care: Levels, Staffing and Outreach",تنظيم الرعاية الحرجة: المستويات والتوظيف وفرق الاستجابة,6
+pganesicu/1/2,"catalogue lists it, pack does not hold it",2,Infection Prevention and Control in the ICU,مكافحة العدوى في العناية المركزة,6
+pganesicu/1/2,"catalogue lists it, pack does not hold it",3,Patient Safety and Human Factors in Critical Care,سلامة المريض والعوامل البشرية في الرعاية الحرجة,6
+pganesicu/1/2,"catalogue lists it, pack does not hold it",4,"Analgesia, Sedation and the PADIS Approach",التسكين والتهدئة ومنهج PADIS,6
+pganesicu/1/2,"catalogue lists it, pack does not hold it",5,"Delirium in the ICU: Prevention, Detection and Treatment",الهذيان في العناية المركزة: الوقاية والكشف والعلاج,6
+pganesicu/1/2,"catalogue lists it, pack does not hold it",6,Life After ICU: Post-Intensive Care Syndrome and Recovery,الحياة بعد العناية المركزة: متلازمة ما بعد العناية المركزة والتعافي,6
+pganesicu/1/3,"catalogue lists it, pack does not hold it",1,"Tracheostomy in the ICU: Timing, Care and Decannulation",فغر القصبة الهوائية في العناية المركزة: التوقيت والرعاية وإزالة الأنبوب,6
+pganesicu/1/3,"catalogue lists it, pack does not hold it",2,Venous Thromboembolism in Critical Illness,الجلطات الوريدية في المرض الحرج,6
+pganesicu/1/3,"catalogue lists it, pack does not hold it",3,Transfusion and Anemia in the ICU,نقل الدم والأنيميا في العناية المركزة,6
+pganesicu/1/3,"catalogue lists it, pack does not hold it",4,"Skin, Pressure Injury and Wound Care in the ICU",الجلد وقرح الضغط والعناية بالجروح في العناية المركزة,6
+pganesicu/1/3,"catalogue lists it, pack does not hold it",5,Fever and Temperature Management in the ICU,الحمى وضبط الحرارة في العناية المركزة,6
+pganesicu/1/3,"catalogue lists it, pack does not hold it",6,"Evidence, Guidelines and Research in Critical Care",الأدلة والإرشادات والبحث في الرعاية الحرجة,6
+pganesicu/1/3,gap in the pack own numbering,7,,,12
+pganesicu/1/3,gap in the pack own numbering,8,,,12
+pganesicu/1/3,gap in the pack own numbering,9,,,12
+pganesicu/1/3,gap in the pack own numbering,10,,,12
+pganesicu/1/3,gap in the pack own numbering,11,,,12
+pganesicu/1/3,gap in the pack own numbering,12,,,12
+pganesicu/2/2,"catalogue lists it, pack does not hold it",1,"Fluid Therapy in Critical Illness: What, When and When to Stop",العلاج بالسوائل في المرض الحرج: ماذا ومتى ومتى نتوقف,6
+pganesicu/2/2,"catalogue lists it, pack does not hold it",2,Adrenal Insufficiency and Steroids in Critical Illness,قصور الكظر والكورتيزون في المرض الحرج,6
+pganesicu/2/2,"catalogue lists it, pack does not hold it",3,Thyroid and Pituitary Crises in the ICU,أزمات الدرقية والنخامية في العناية المركزة,6
+pganesicu/2/2,"catalogue lists it, pack does not hold it",4,Acute Liver Failure and Hepatic Dysfunction in Critical Illness,فشل الكبد الحاد والخلل الكبدي في المرض الحرج,6
+pganesicu/2/2,"catalogue lists it, pack does not hold it",5,The Chronic Kidney Disease and Dialysis Patient in the ICU,مريض مرض الكلى المزمن والغسيل في العناية المركزة,6
+pganesicu/2/2,"catalogue lists it, pack does not hold it",6,"Micronutrients, Trace Elements and Vitamin Therapy in the ICU",المغذيات الدقيقة والعناصر النزرة والعلاج بالفيتامينات في العناية المركزة,6
+pganesicu/2/3,"catalogue lists it, pack does not hold it",1,Obesity and the Bariatric Patient in the ICU,السمنة ومريض جراحة السمنة في العناية المركزة,6
+pganesicu/2/3,"catalogue lists it, pack does not hold it",2,"The Pregnant Patient in Critical Care: Two Patients, Changed Physiology",الحامل في الرعاية الحرجة: مريضان وفسيولوجيا متغيرة,6
+pganesicu/2/3,"catalogue lists it, pack does not hold it",3,"Starvation, Eating Disorders and the Severely Malnourished in Critical Care",الجوع واضطرابات الأكل وسوء التغذية الشديد في الرعاية الحرجة,6
+pganesicu/2/3,"catalogue lists it, pack does not hold it",4,Extracorporeal Removal of Toxins: Dialyzable Poisons,الإزالة خارج الجسم للسموم: السموم القابلة للغسيل,6
+pganesicu/2/3,"catalogue lists it, pack does not hold it",5,"The Skeleton in Critical Illness: Calcium, Bone and Immobilization",الهيكل العظمي في المرض الحرج: الكالسيوم والعظام وعدم الحركة,6
+pganesicu/2/3,"catalogue lists it, pack does not hold it",6,The Metabolic Response to Injury and Recovery Nutrition,الاستجابة الأيضية للإصابة وتغذية التعافي,6
+pganesicu/2/3,gap in the pack own numbering,7,,,12
+pganesicu/2/3,gap in the pack own numbering,8,,,12
+pganesicu/2/3,gap in the pack own numbering,9,,,12
+pganesicu/2/3,gap in the pack own numbering,10,,,12
+pganesicu/2/3,gap in the pack own numbering,11,,,12
+pganesicu/2/3,gap in the pack own numbering,12,,,12
+pganesicu/3/2,"catalogue lists it, pack does not hold it",1,"Lumbar Puncture in the ICU: Indications, Imaging First and Technique",البزل القطني في العناية المركزة: الدواعي والتصوير أولًا والتقنية,6
+pganesicu/3/2,"catalogue lists it, pack does not hold it",2,Abdominal Paracentesis: The Diagnostic Tap and the Large-Volume Drain,بزل الاستسقاء البطني: البزل التشخيصي والتصريف كبير الحجم,6
+pganesicu/3/2,"catalogue lists it, pack does not hold it",3,"Bronchoscopy at the Bedside: Airway Toilet, Sampling and the Difficult Tube",تنظير القصبات عند السرير: تنظيف المجرى والعينات والأنبوب الصعب,6
+pganesicu/3/2,"catalogue lists it, pack does not hold it",4,Pericardiocentesis: The Tamponade and the Needle,بزل التامور: الانصباب والإبرة,6
+pganesicu/3/2,"catalogue lists it, pack does not hold it",5,Intraosseous Access: The Fifteen-Second Line,الوصول داخل العظم: الخط في خمس عشرة ثانية,6
+pganesicu/3/2,"catalogue lists it, pack does not hold it",6,Procedural Sedation and Analgesia in the ICU,التهدئة والتسكين الإجرائي في العناية المركزة,6
+pganesicu/3/3,"catalogue lists it, pack does not hold it",1,"Tracheostomy in the ICU: Insertion, Care and Decannulation",فغر القصبة الهوائية في العناية المركزة: الإدخال والرعاية وإزالة الأنبوب,6
+pganesicu/3/3,"catalogue lists it, pack does not hold it",2,Advanced Hemodynamic Monitoring: The Numbers Beyond the Cuff,المراقبة الديناميكية الدموية المتقدمة: الأرقام خلف الكفة,6
+pganesicu/3/3,"catalogue lists it, pack does not hold it",3,ECMO: The Basics for the General Intensivist,الأكسجة الغشائية خارج الجسم: الأساسيات لطبيب العناية العام,6
+pganesicu/3/3,"catalogue lists it, pack does not hold it",4,The ICU Tubes and Drains Round: Every Line Accounted For,جولة الأنابيب والمصارف في العناية المركزة: كل خط محسوب,6
+pganesicu/3/3,"catalogue lists it, pack does not hold it",5,"Consent, Capacity and the Law at the Bedside",الموافقة والأهلية والقانون عند السرير,6
+pganesicu/3/3,"catalogue lists it, pack does not hold it",6,"The Procedure Safety System: Checklists, Timeouts and Learning from Harm",نظام سلامة الإجراءات: قوائم التحقق والإيقاف المؤقت والتعلم من الضرر,6
+pganesicu/3/3,gap in the pack own numbering,7,,,12
+pganesicu/3/3,gap in the pack own numbering,8,,,12
+pganesicu/3/3,gap in the pack own numbering,9,,,12
+pganesicu/3/3,gap in the pack own numbering,10,,,12
+pganesicu/3/3,gap in the pack own numbering,11,,,12
+pganesicu/3/3,gap in the pack own numbering,12,,,12
+pganesicu/4/1,"catalogue lists it, pack does not hold it",1,Shock Physiology and Classification,,3
+pganesicu/4/1,"catalogue lists it, pack does not hold it",3,"Fluid Responsiveness, Dynamic Indices and POCUS",,3
+pganesicu/4/1,"catalogue lists it, pack does not hold it",4,Vasopressors and Inotropes,,3
+pganesicu/4/2,"catalogue lists it, pack does not hold it",1,"Cardiogenic Shock: Staging, Drugs and Mechanical Support",,6
+pganesicu/4/2,"catalogue lists it, pack does not hold it",2,Obstructive Shock in the ICU,,6
+pganesicu/4/2,"catalogue lists it, pack does not hold it",3,Hemorrhagic Shock and Massive Transfusion,,6
+pganesicu/4/2,"catalogue lists it, pack does not hold it",4,"Other Distributive Shocks: Anaphylaxis, Neurogenic Shock and Adrenal Crisis",,6
+pganesicu/4/2,"catalogue lists it, pack does not hold it",5,Advanced Hemodynamic Monitoring,,6
+pganesicu/4/2,"catalogue lists it, pack does not hold it",6,"Refractory Vasoplegia, Adjuncts and Vasopressor Weaning",,6
+pganesicu/4/2,gap in the pack own numbering,7,,,7
+pganesicu/4/3,"catalogue lists it, pack does not hold it",1,Antimicrobials and Source Control in Sepsis,,6
+pganesicu/4/3,"catalogue lists it, pack does not hold it",2,"ICU-Acquired Infections: VAP, CLABSI and CAUTI",,6
+pganesicu/4/3,"catalogue lists it, pack does not hold it",3,Severe Pneumonia and Abdominal Sepsis,,6
+pganesicu/4/3,"catalogue lists it, pack does not hold it",4,Sepsis in the Immunocompromised Host,,6
+pganesicu/4/3,"catalogue lists it, pack does not hold it",5,Fluid Strategy After Resuscitation: The ROSE Model,,6
+pganesicu/4/3,"catalogue lists it, pack does not hold it",6,"Sepsis Survivorship, PICS and ICU Care Bundles",,6
+pganesicu/4/3,gap in the pack own numbering,7,,,13
+pganesicu/4/3,gap in the pack own numbering,8,,,13
+pganesicu/4/3,gap in the pack own numbering,9,,,13
+pganesicu/4/3,gap in the pack own numbering,10,,,13
+pganesicu/4/3,gap in the pack own numbering,11,,,13
+pganesicu/4/3,gap in the pack own numbering,12,,,13
+pganesicu/4/3,gap in the pack own numbering,13,,,13
+pganesicu/5/1,"catalogue lists it, pack does not hold it",1,Pathophysiology of Respiratory Failure,,2
+pganesicu/5/1,"catalogue lists it, pack does not hold it",3,Noninvasive Ventilation,,2
+pganesicu/5/2,"catalogue lists it, pack does not hold it",1,Weaning Readiness and Spontaneous Breathing Trials,,6
+pganesicu/5/2,"catalogue lists it, pack does not hold it",2,Extubation Failure and Post-Extubation Support,,6
+pganesicu/5/2,"catalogue lists it, pack does not hold it",3,Tracheostomy in the Critically Ill,,6
+pganesicu/5/2,"catalogue lists it, pack does not hold it",4,Ventilator-Associated Pneumonia,,6
+pganesicu/5/2,"catalogue lists it, pack does not hold it",5,"Sedation, Analgesia and Delirium in Ventilated Patients",,6
+pganesicu/5/2,"catalogue lists it, pack does not hold it",6,Advanced Modes and Rescue Strategies for Refractory Hypoxemia,,6
+pganesicu/5/2,gap in the pack own numbering,7,,,7
+pganesicu/5/3,"catalogue lists it, pack does not hold it",1,Ventilating Obstructive Lung Disease: COPD and Severe Asthma,,6
+pganesicu/5/3,"catalogue lists it, pack does not hold it",2,Ventilator-Induced Lung Injury and Oxygen Toxicity,,6
+pganesicu/5/3,"catalogue lists it, pack does not hold it",3,Ventilator Emergencies and Troubleshooting,,6
+pganesicu/5/3,"catalogue lists it, pack does not hold it",4,Ventilation in Obesity and Obesity Hypoventilation,,6
+pganesicu/5/3,"catalogue lists it, pack does not hold it",5,Ventilation in Neuromuscular Respiratory Failure,,6
+pganesicu/5/3,"catalogue lists it, pack does not hold it",6,Withdrawal of Ventilation and End-of-Life Care,,6
+pganesicu/5/3,gap in the pack own numbering,7,,,13
+pganesicu/5/3,gap in the pack own numbering,8,,,13
+pganesicu/5/3,gap in the pack own numbering,9,,,13
+pganesicu/5/3,gap in the pack own numbering,10,,,13
+pganesicu/5/3,gap in the pack own numbering,11,,,13
+pganesicu/5/3,gap in the pack own numbering,12,,,13
+pganesicu/5/3,gap in the pack own numbering,13,,,13
+pganesicu/6/1,"catalogue lists it, pack does not hold it",1,Acute Kidney Injury: Diagnosis and Management,,5
+pganesicu/6/1,"catalogue lists it, pack does not hold it",2,Renal Replacement Therapy in the ICU,,5
+pganesicu/6/1,"catalogue lists it, pack does not hold it",3,Acid-Base Disorders,,5
+pganesicu/6/1,"catalogue lists it, pack does not hold it",4,Electrolyte Emergencies,,5
+pganesicu/6/1,"catalogue lists it, pack does not hold it",5,Acute Liver Failure,,5
+pganesicu/6/2,"catalogue lists it, pack does not hold it",1,Glycaemic Control in the ICU,,6
+pganesicu/6/2,"catalogue lists it, pack does not hold it",2,"Endocrine Disorders: Adrenal, Thyroid and Steroids",,6
+pganesicu/6/2,"catalogue lists it, pack does not hold it",3,Enteral Nutrition,,6
+pganesicu/6/2,"catalogue lists it, pack does not hold it",4,Parenteral Nutrition,,6
+pganesicu/6/2,"catalogue lists it, pack does not hold it",5,Anaemia and Transfusion in the ICU,,6
+pganesicu/6/2,"catalogue lists it, pack does not hold it",6,"Prophylaxis, ICU-Acquired Weakness and Early Mobilisation",,6
+pganesicu/6/2,gap in the pack own numbering,7,,,10
+pganesicu/6/2,gap in the pack own numbering,8,,,10
+pganesicu/6/2,gap in the pack own numbering,9,,,10
+pganesicu/6/2,gap in the pack own numbering,10,,,10
+pganesicu/6/3,"catalogue lists it, pack does not hold it",1,Severe Traumatic Brain Injury and Intracranial Pressure,,6
+pganesicu/6/3,"catalogue lists it, pack does not hold it",2,Refractory Status Epilepticus,,6
+pganesicu/6/3,"catalogue lists it, pack does not hold it",3,Rhabdomyolysis and Crush Syndrome,,6
+pganesicu/6/3,"catalogue lists it, pack does not hold it",4,Multiple Organ Dysfunction and Severity Scores,,6
+pganesicu/6/3,"catalogue lists it, pack does not hold it",5,Critical Care Transport,,6
+pganesicu/6/3,"catalogue lists it, pack does not hold it",6,Brain Death and Organ Donation,,6
+pganesicu/6/3,gap in the pack own numbering,7,,,16
+pganesicu/6/3,gap in the pack own numbering,8,,,16
+pganesicu/6/3,gap in the pack own numbering,9,,,16
+pganesicu/6/3,gap in the pack own numbering,10,,,16
+pganesicu/6/3,gap in the pack own numbering,11,,,16
+pganesicu/6/3,gap in the pack own numbering,12,,,16
+pganesicu/6/3,gap in the pack own numbering,13,,,16
+pganesicu/6/3,gap in the pack own numbering,14,,,16
+pganesicu/6/3,gap in the pack own numbering,15,,,16
+pganesicu/6/3,gap in the pack own numbering,16,,,16

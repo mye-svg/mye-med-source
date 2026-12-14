@@ -1,10 +1,46 @@
-part,class,missing,count
-pgaudiovest/1/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgaudiovest/2/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgaudiovest/3/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgaudiovest/4/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgaudiovest/5/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgaudiovest/6/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgaudiovest/7/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgaudiovest/8/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgaudiovest/9/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+part,class,lesson,title,title_ar,count
+pgaudiovest/1/1,"catalogue lists it, pack does not hold it",2,Embryology of the Inner Ear and Auditory Nerve,,5
+pgaudiovest/1/1,"catalogue lists it, pack does not hold it",3,Anatomy of the Pinna and External Auditory Canal,,5
+pgaudiovest/1/1,"catalogue lists it, pack does not hold it",4,Tympanic Membrane and Middle Ear Anatomy,,5
+pgaudiovest/1/1,"catalogue lists it, pack does not hold it",5,Ossicular Chain and Middle Ear Muscles,,5
+pgaudiovest/1/1,"catalogue lists it, pack does not hold it",6,Eustachian Tube Anatomy and Function,,5
+pgaudiovest/2/1,"catalogue lists it, pack does not hold it",2,"Cerumen, Foreign Bodies and Canal Disorders",,5
+pgaudiovest/2/1,"catalogue lists it, pack does not hold it",3,Otitis Externa and Malignant Otitis Externa,,5
+pgaudiovest/2/1,"catalogue lists it, pack does not hold it",4,Acute Otitis Media,,5
+pgaudiovest/2/1,"catalogue lists it, pack does not hold it",5,Complications of Acute Otitis Media,,5
+pgaudiovest/2/1,"catalogue lists it, pack does not hold it",6,Traumatic Perforation and Barotrauma,,5
+pgaudiovest/3/1,"catalogue lists it, pack does not hold it",2,Presbycusis,,5
+pgaudiovest/3/1,"catalogue lists it, pack does not hold it",3,Non-syndromic Genetic Hearing Loss,,5
+pgaudiovest/3/1,"catalogue lists it, pack does not hold it",4,Syndromic Hearing Loss,,5
+pgaudiovest/3/1,"catalogue lists it, pack does not hold it",5,Vestibular Schwannoma and Retrocochlear Hearing Loss,,5
+pgaudiovest/3/1,"catalogue lists it, pack does not hold it",6,Autoimmune Inner Ear Disease and Other Systemic Causes,,5
+pgaudiovest/4/1,"catalogue lists it, pack does not hold it",2,Mechanisms of Tinnitus,,5
+pgaudiovest/4/1,"catalogue lists it, pack does not hold it",3,Clinical Assessment of Tinnitus,,5
+pgaudiovest/4/1,"catalogue lists it, pack does not hold it",4,Pulsatile and Objective Tinnitus,,5
+pgaudiovest/4/1,"catalogue lists it, pack does not hold it",5,Measuring Tinnitus and Its Impact,,5
+pgaudiovest/4/1,"catalogue lists it, pack does not hold it",6,Counselling and Initial Management,,5
+pgaudiovest/5/1,"catalogue lists it, pack does not hold it",2,Anatomy and Physiology of the Vestibular System,,5
+pgaudiovest/5/1,"catalogue lists it, pack does not hold it",3,History and Clinical Examination of the Dizzy Patient,,5
+pgaudiovest/5/1,"catalogue lists it, pack does not hold it",4,Investigations and Vestibular Function Tests,,5
+pgaudiovest/5/1,"catalogue lists it, pack does not hold it",5,Benign Paroxysmal Positional Vertigo and Peripheral Disorders,,5
+pgaudiovest/5/1,"catalogue lists it, pack does not hold it",6,"Vestibular Migraine, Bilateral Loss, Central Causes and Rehabilitation",,5
+pgaudiovest/6/1,"catalogue lists it, pack does not hold it",2,Epidemiology and Variants of BPPV,,5
+pgaudiovest/6/1,"catalogue lists it, pack does not hold it",3,Mechanism and Diagnosis in Detail,,5
+pgaudiovest/6/1,"catalogue lists it, pack does not hold it",4,Treatment by Repositioning and Role of Medication,,5
+pgaudiovest/6/1,"catalogue lists it, pack does not hold it",5,Peripheral versus Central Vertigo and Central Causes,,5
+pgaudiovest/6/1,"catalogue lists it, pack does not hold it",6,"Chronic Dizziness, Older Patients and Rehabilitation",,5
+pgaudiovest/7/1,"catalogue lists it, pack does not hold it",2,Approach to Episodic Vertigo,,5
+pgaudiovest/7/1,"catalogue lists it, pack does not hold it",3,Meniere Disease: Diagnosis and Pathophysiology,,5
+pgaudiovest/7/1,"catalogue lists it, pack does not hold it",4,Management of Meniere Disease,,5
+pgaudiovest/7/1,"catalogue lists it, pack does not hold it",5,"Vestibular Migraine, TIA, Fistula and Other Episodic Causes",,5
+pgaudiovest/7/1,"catalogue lists it, pack does not hold it",6,"Clinical Approach, Investigation and Counselling",,5
+pgaudiovest/8/1,"catalogue lists it, pack does not hold it",2,Mechanisms of Vestibular Compensation and Adaptation,,5
+pgaudiovest/8/1,"catalogue lists it, pack does not hold it",3,Assessment for Rehabilitation,,5
+pgaudiovest/8/1,"catalogue lists it, pack does not hold it",4,Exercise Components and Programme Design,,5
+pgaudiovest/8/1,"catalogue lists it, pack does not hold it",5,Special Populations and Prognosis,,5
+pgaudiovest/8/1,"catalogue lists it, pack does not hold it",6,"Falls Prevention, Medication Review and Service Delivery",,5
+pgaudiovest/9/1,"catalogue lists it, pack does not hold it",2,Auditory Development and Newborn Screening,,5
+pgaudiovest/9/1,"catalogue lists it, pack does not hold it",3,Causes of Childhood Hearing Loss,,5
+pgaudiovest/9/1,"catalogue lists it, pack does not hold it",4,Assessment of the Child with Suspected Hearing Loss,,5
+pgaudiovest/9/1,"catalogue lists it, pack does not hold it",5,"Management: Amplification, Implants, Language and Education",,5
+pgaudiovest/9/1,"catalogue lists it, pack does not hold it",6,"Family, Prevention and Longitudinal Care",,5

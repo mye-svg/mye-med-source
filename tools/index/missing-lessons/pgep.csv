@@ -1,10 +1,46 @@
-part,class,missing,count
-pgep/1/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgep/2/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgep/3/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgep/4/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgep/5/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgep/6/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgep/7/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgep/8/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgep/9/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+part,class,lesson,title,title_ar,count
+pgep/1/1,"catalogue lists it, pack does not hold it",2,Ion Channels and Currents,,5
+pgep/1/1,"catalogue lists it, pack does not hold it",3,The Conduction System: SA Node to Purkinje Fibres,,5
+pgep/1/1,"catalogue lists it, pack does not hold it",4,Autonomic Control of Heart Rhythm,,5
+pgep/1/1,"catalogue lists it, pack does not hold it",5,Mechanisms of Arrhythmia,,5
+pgep/1/1,"catalogue lists it, pack does not hold it",6,Studying the Heart's Electrical System,,5
+pgep/2/1,"catalogue lists it, pack does not hold it",2,Rate and Rhythm: The First Questions,,5
+pgep/2/1,"catalogue lists it, pack does not hold it",3,"Axis, Hypertrophy and Bundle Branch Blocks",,5
+pgep/2/1,"catalogue lists it, pack does not hold it",4,ST Segment and T Wave: Reading Ischaemia,,5
+pgep/2/1,"catalogue lists it, pack does not hold it",5,Ambulatory Monitoring: Choosing the Tool,,5
+pgep/2/1,"catalogue lists it, pack does not hold it",6,Exercise Testing and Signal-Averaged ECG,,5
+pgep/3/1,"catalogue lists it, pack does not hold it",2,Atrioventricular Block: The Degrees and Their Meaning,,5
+pgep/3/1,"catalogue lists it, pack does not hold it",3,Escape Rhythms and the Backup Systems,,5
+pgep/3/1,"catalogue lists it, pack does not hold it",4,The Patient with a Slow Pulse: Assessment,,5
+pgep/3/1,"catalogue lists it, pack does not hold it",5,Temporary Pacing: The Bridge,,5
+pgep/3/1,"catalogue lists it, pack does not hold it",6,Permanent Pacing: The Hardware and the Choice,,5
+pgep/4/1,"catalogue lists it, pack does not hold it",2,AVRT and the Accessory Pathway,,5
+pgep/4/1,"catalogue lists it, pack does not hold it",3,Atrial Tachycardia: The Focal Fires,,5
+pgep/4/1,"catalogue lists it, pack does not hold it",4,The EP Study: Mapping the Circuit,,5
+pgep/4/1,"catalogue lists it, pack does not hold it",5,Catheter Ablation: Energy and Lesions,,5
+pgep/4/1,"catalogue lists it, pack does not hold it",6,SVT in Special Circumstances,,5
+pgep/5/1,"catalogue lists it, pack does not hold it",2,Triggers and Substrate: The Pulmonary Veins and Beyond,,5
+pgep/5/1,"catalogue lists it, pack does not hold it",3,Epidemiology and Consequences,,5
+pgep/5/1,"catalogue lists it, pack does not hold it",4,Diagnosis and Documentation,,5
+pgep/5/1,"catalogue lists it, pack does not hold it",5,Symptoms and the EHRA Score,,5
+pgep/5/1,"catalogue lists it, pack does not hold it",6,The First Consultation: Framing the Management,,5
+pgep/6/1,"catalogue lists it, pack does not hold it",2,Premature Ventricular Complexes and Idiopathic Ventricular Tachycardia,,5
+pgep/6/1,"catalogue lists it, pack does not hold it",3,Ventricular Tachycardia in Structural Heart Disease,,5
+pgep/6/1,"catalogue lists it, pack does not hold it",4,Long QT Syndrome and Torsades de Pointes,,5
+pgep/6/1,"catalogue lists it, pack does not hold it",5,"Brugada Syndrome, CPVT and Other Inherited Conditions",,5
+pgep/6/1,"catalogue lists it, pack does not hold it",6,"Implantable Defibrillators, Genetics and Shared Decisions",,5
+pgep/7/1,"catalogue lists it, pack does not hold it",2,Classification and Pathophysiology of Syncope,,5
+pgep/7/1,"catalogue lists it, pack does not hold it",3,Diagnostic Assessment of Syncope,,5
+pgep/7/1,"catalogue lists it, pack does not hold it",4,Risk Stratification and Disposition,,5
+pgep/7/1,"catalogue lists it, pack does not hold it",5,"Treatment of Syncope: Reflex, Orthostatic and Cardiac",,5
+pgep/7/1,"catalogue lists it, pack does not hold it",6,"Sudden Cardiac Death Prevention, Sport, Driving and Occupation",,5
+pgep/8/1,"catalogue lists it, pack does not hold it",2,"Electrophysiology, Mechanisms and Drug Classes",,5
+pgep/8/1,"catalogue lists it, pack does not hold it",3,Sodium Channel Blockers and Potassium Channel Blockers,,5
+pgep/8/1,"catalogue lists it, pack does not hold it",4,"Beta Blockers, Calcium Blockers, Adenosine and Other Agents",,5
+pgep/8/1,"catalogue lists it, pack does not hold it",5,"Proarrhythmia, Interactions and Special Situations",,5
+pgep/8/1,"catalogue lists it, pack does not hold it",6,"Safe Prescribing, Monitoring and Deprescribing",,5
+pgep/9/1,"catalogue lists it, pack does not hold it",2,"Pacing: Indications, Modes and Device Types",,5
+pgep/9/1,"catalogue lists it, pack does not hold it",3,Implantable Defibrillators and Resynchronisation,,5
+pgep/9/1,"catalogue lists it, pack does not hold it",4,"Follow Up, Interrogation and Troubleshooting",,5
+pgep/9/1,"catalogue lists it, pack does not hold it",5,Complications of Implantation and Infection,,5
+pgep/9/1,"catalogue lists it, pack does not hold it",6,"Interference, Imaging, Surgery and Special Situations",,5

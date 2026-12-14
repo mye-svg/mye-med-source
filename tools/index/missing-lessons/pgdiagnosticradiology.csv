@@ -1,29 +1,143 @@
-part,class,missing,count
-pgdiagnosticradiology/1/11,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgdiagnosticradiology/1/12,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgdiagnosticradiology/1/12,gap in the pack own numbering,1 2 3 4 5 6 7 8,8
-pgdiagnosticradiology/1/13,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgdiagnosticradiology/1/13,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12 13 14,14
-pgdiagnosticradiology/2/11,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgdiagnosticradiology/2/12,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgdiagnosticradiology/2/12,gap in the pack own numbering,1 2 3 4 5 6 7 8,8
-pgdiagnosticradiology/2/13,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgdiagnosticradiology/2/13,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12 13 14,14
-pgdiagnosticradiology/3/2,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgdiagnosticradiology/3/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgdiagnosticradiology/3/3,gap in the pack own numbering,1 2 3 4 5 6 7,7
-pgdiagnosticradiology/3/11,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgdiagnosticradiology/3/11,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12 13,13
-pgdiagnosticradiology/4/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgdiagnosticradiology/4/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgdiagnosticradiology/4/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pgdiagnosticradiology/4/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgdiagnosticradiology/4/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
-pgdiagnosticradiology/5/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgdiagnosticradiology/5/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgdiagnosticradiology/5/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pgdiagnosticradiology/5/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgdiagnosticradiology/5/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
-pgdiagnosticradiology/6/2,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pgdiagnosticradiology/6/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pgdiagnosticradiology/6/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
+part,class,lesson,title,title_ar,count
+pgdiagnosticradiology/1/11,"catalogue lists it, pack does not hold it",2,Image Formation and Digital Radiography,تكوين الصورة والتصوير الشعاعي الرقمي,5
+pgdiagnosticradiology/1/11,"catalogue lists it, pack does not hold it",3,CT Physics and Image Reconstruction,فيزياء الأشعة المقطعية وإعادة بناء الصورة,5
+pgdiagnosticradiology/1/11,"catalogue lists it, pack does not hold it",4,CT Protocols and Dose Optimisation,بروتوكولات الأشعة المقطعية وتحسين الجرعة,5
+pgdiagnosticradiology/1/11,"catalogue lists it, pack does not hold it",5,Image Quality and Artefacts,جودة الصورة والأخطاء التصويرية,5
+pgdiagnosticradiology/1/11,"catalogue lists it, pack does not hold it",6,"Fluoroscopy, Angiography and Mammography Equipment",معدات التنظير الشعاعي وتصوير الأوعية والثدي,5
+pgdiagnosticradiology/1/12,"catalogue lists it, pack does not hold it",1,Ultrasound Wave Physics,فيزياء موجات الموجات فوق الصوتية,6
+pgdiagnosticradiology/1/12,"catalogue lists it, pack does not hold it",2,Transducers and Image Formation,المحولات وتكوين الصورة,6
+pgdiagnosticradiology/1/12,"catalogue lists it, pack does not hold it",3,Doppler Ultrasound,الدوبلر بالموجات فوق الصوتية,6
+pgdiagnosticradiology/1/12,"catalogue lists it, pack does not hold it",4,MRI Physics: Signals and Sequences,فيزياء الرنين المغناطيسي: الإشارات والتتابعات,6
+pgdiagnosticradiology/1/12,"catalogue lists it, pack does not hold it",5,MRI Weighting and Common Sequences,أوزان الرنين المغناطيسي والتتابعات الشائعة,6
+pgdiagnosticradiology/1/12,"catalogue lists it, pack does not hold it",6,MRI Safety and Artefacts,سلامة الرنين المغناطيسي والأخطاء التصويرية,6
+pgdiagnosticradiology/1/12,gap in the pack own numbering,7,,,8
+pgdiagnosticradiology/1/12,gap in the pack own numbering,8,,,8
+pgdiagnosticradiology/1/13,"catalogue lists it, pack does not hold it",1,Iodinated Contrast Media: Types and Pharmacology,الصبغات اليودية: الأنواع وعلم الأدوية,6
+pgdiagnosticradiology/1/13,"catalogue lists it, pack does not hold it",2,Contrast Reactions and Their Management,تفاعلات الصبغة وعلاجها,6
+pgdiagnosticradiology/1/13,"catalogue lists it, pack does not hold it",3,Contrast-Induced Nephropathy and Metformin,اعتلال الكلى المحدث بالصبغة والميتفورمين,6
+pgdiagnosticradiology/1/13,"catalogue lists it, pack does not hold it",4,Gadolinium-Based Contrast and Nephrogenic Systemic Fibrosis,الصبغة الجادولينيومية والتليف الجهازي الكلوي,6
+pgdiagnosticradiology/1/13,"catalogue lists it, pack does not hold it",5,Radiation Dose and Measurement,الجرعة الإشعاعية وقياسها,6
+pgdiagnosticradiology/1/13,"catalogue lists it, pack does not hold it",6,Radiation Protection and Dose Optimization,الحماية الإشعاعية وتحسين الجرعة,6
+pgdiagnosticradiology/1/13,gap in the pack own numbering,7,,,14
+pgdiagnosticradiology/1/13,gap in the pack own numbering,8,,,14
+pgdiagnosticradiology/1/13,gap in the pack own numbering,9,,,14
+pgdiagnosticradiology/1/13,gap in the pack own numbering,10,,,14
+pgdiagnosticradiology/1/13,gap in the pack own numbering,11,,,14
+pgdiagnosticradiology/1/13,gap in the pack own numbering,12,,,14
+pgdiagnosticradiology/1/13,gap in the pack own numbering,13,,,14
+pgdiagnosticradiology/1/13,gap in the pack own numbering,14,,,14
+pgdiagnosticradiology/2/11,"catalogue lists it, pack does not hold it",2,Airspace Opacification: Consolidation and Ground Glass,التعتيم السنخي: التصلب والزجاج المطحون,5
+pgdiagnosticradiology/2/11,"catalogue lists it, pack does not hold it",3,Atelectasis: Lobar Collapse Signs,الانخماص: علامات انطباق الفص,5
+pgdiagnosticradiology/2/11,"catalogue lists it, pack does not hold it",4,Airway Disease on the Chest Film,أمراض المجاري الهوائية في صورة الصدر,5
+pgdiagnosticradiology/2/11,"catalogue lists it, pack does not hold it",5,Hyperinflation and Obstructive Lung Disease,فرط الانتفاخ وأمراض الرئة الانسدادية,5
+pgdiagnosticradiology/2/11,"catalogue lists it, pack does not hold it",6,Nodules and Masses on the Plain Film,العقيدات والكتل في الصورة البسيطة,5
+pgdiagnosticradiology/2/12,"catalogue lists it, pack does not hold it",1,High-Resolution CT Technique and the Normal Lobule,تقنية الأشعة المقطعية عالية الدقة والفصيص الطبيعي,6
+pgdiagnosticradiology/2/12,"catalogue lists it, pack does not hold it",2,Patterns of Interstitial Lung Disease,أنماط أمراض الرئة الخلالية,6
+pgdiagnosticradiology/2/12,"catalogue lists it, pack does not hold it",3,The Major Interstitial Diagnoses,التشخيصات الخلالية الرئيسية,6
+pgdiagnosticradiology/2/12,"catalogue lists it, pack does not hold it",4,CT of Infection and Airway Disease,الأشعة المقطعية للعدوى وأمراض المجاري الهوائية,6
+pgdiagnosticradiology/2/12,"catalogue lists it, pack does not hold it",5,Pulmonary Embolism and CT Pulmonary Angiography,الانصمام الرئوي وتصوير الشرايين الرئوية بالأشعة المقطعية,6
+pgdiagnosticradiology/2/12,"catalogue lists it, pack does not hold it",6,Lung Cancer on CT and Staging Basics,سرطان الرئة على الأشعة المقطعية وأساسيات تحديد المرحلة,6
+pgdiagnosticradiology/2/12,gap in the pack own numbering,7,,,8
+pgdiagnosticradiology/2/12,gap in the pack own numbering,8,,,8
+pgdiagnosticradiology/2/13,"catalogue lists it, pack does not hold it",1,The Mediastinum: Compartments and Masses,المنصف: الحيزات والكتل,6
+pgdiagnosticradiology/2/13,"catalogue lists it, pack does not hold it",2,"The Pleura: Effusion, Air and Tumor",الجنبة: الانصباب والهواء والورم,6
+pgdiagnosticradiology/2/13,"catalogue lists it, pack does not hold it",3,Cardiac Imaging: The Plain Film,تصوير القلب: الصورة البسيطة,6
+pgdiagnosticradiology/2/13,"catalogue lists it, pack does not hold it",4,Pulmonary Vascularity and Pulmonary Edema,الأوعية الرئوية والوذمة الرئوية,6
+pgdiagnosticradiology/2/13,"catalogue lists it, pack does not hold it",5,The Aorta and Great Vessels,الأورطي والأوعية الكبيرة,6
+pgdiagnosticradiology/2/13,"catalogue lists it, pack does not hold it",6,"Devices, Valves and the Postoperative Chest",الأجهزة والصمامات والصدر بعد الجراحة,6
+pgdiagnosticradiology/2/13,gap in the pack own numbering,7,,,14
+pgdiagnosticradiology/2/13,gap in the pack own numbering,8,,,14
+pgdiagnosticradiology/2/13,gap in the pack own numbering,9,,,14
+pgdiagnosticradiology/2/13,gap in the pack own numbering,10,,,14
+pgdiagnosticradiology/2/13,gap in the pack own numbering,11,,,14
+pgdiagnosticradiology/2/13,gap in the pack own numbering,12,,,14
+pgdiagnosticradiology/2/13,gap in the pack own numbering,13,,,14
+pgdiagnosticradiology/2/13,gap in the pack own numbering,14,,,14
+pgdiagnosticradiology/3/2,"catalogue lists it, pack does not hold it",2,Benign Focal Liver Lesions,آفات الكبد البؤرية الحميدة,5
+pgdiagnosticradiology/3/2,"catalogue lists it, pack does not hold it",3,Malignant Liver Lesions,آفات الكبد الخبيثة,5
+pgdiagnosticradiology/3/2,"catalogue lists it, pack does not hold it",4,Gallstones and Cholecystitis,حصوات المرارة والتهاب المرارة,5
+pgdiagnosticradiology/3/2,"catalogue lists it, pack does not hold it",5,"Biliary Obstruction, Cholangitis and PSC",انسداد القنوات الصفراوية والتهاب القنوات والتهاب القنوات الصفراوية المصلب الأولي,5
+pgdiagnosticradiology/3/2,"catalogue lists it, pack does not hold it",6,The Pancreas: Pancreatitis and Tumors,البنكرياس: التهاب البنكرياس والأورام,5
+pgdiagnosticradiology/3/3,"catalogue lists it, pack does not hold it",1,Renal Masses and Renal Cell Carcinoma,الكتل الكلوية وسرطان الخلايا الكلوية,6
+pgdiagnosticradiology/3/3,"catalogue lists it, pack does not hold it",2,Hematuria and Urothelial Tumors,بيلة الدم وأورام المسالك البولية,6
+pgdiagnosticradiology/3/3,"catalogue lists it, pack does not hold it",3,"Stones, Obstruction and Renal Infection",الحصوات والانسداد وعدوى الكلى,6
+pgdiagnosticradiology/3/3,"catalogue lists it, pack does not hold it",4,The Adrenal Glands,الغدتان الكظريتان,6
+pgdiagnosticradiology/3/3,"catalogue lists it, pack does not hold it",5,Prostate and the Male Pelvis,البروستاتا وحوض الرجل,6
+pgdiagnosticradiology/3/3,"catalogue lists it, pack does not hold it",6,The Female Pelvis,حوض المرأة,6
+pgdiagnosticradiology/3/3,gap in the pack own numbering,7,,,7
+pgdiagnosticradiology/3/11,"catalogue lists it, pack does not hold it",1,Small Bowel Obstruction,انسداد الأمعاء الدقيقة,6
+pgdiagnosticradiology/3/11,"catalogue lists it, pack does not hold it",2,Large Bowel Obstruction and Volvulus,انسداد الأمعاء الغليظة والانفتال,6
+pgdiagnosticradiology/3/11,"catalogue lists it, pack does not hold it",3,Perforation and Free Gas,الانثقاب والهواء الحر,6
+pgdiagnosticradiology/3/11,"catalogue lists it, pack does not hold it",4,Appendicitis and Diverticulitis,التهاب الزائدة الدودية والتهاب الرتج,6
+pgdiagnosticradiology/3/11,"catalogue lists it, pack does not hold it",5,Bowel Ischemia and Inflammatory Bowel Disease,نقص تروية الأمعاء وأمراض الأمعاء الالتهابية,6
+pgdiagnosticradiology/3/11,"catalogue lists it, pack does not hold it",6,The Pediatric Acute Abdomen and Intussusception,البطن الحادة عند الأطفال والانغلاف المعوي,6
+pgdiagnosticradiology/3/11,gap in the pack own numbering,7,,,13
+pgdiagnosticradiology/3/11,gap in the pack own numbering,8,,,13
+pgdiagnosticradiology/3/11,gap in the pack own numbering,9,,,13
+pgdiagnosticradiology/3/11,gap in the pack own numbering,10,,,13
+pgdiagnosticradiology/3/11,gap in the pack own numbering,11,,,13
+pgdiagnosticradiology/3/11,gap in the pack own numbering,12,,,13
+pgdiagnosticradiology/3/11,gap in the pack own numbering,13,,,13
+pgdiagnosticradiology/4/1,"catalogue lists it, pack does not hold it",2,Vascular Territories and Stroke Syndromes,المناطق الوعائية ومتلازمات السكتة,5
+pgdiagnosticradiology/4/1,"catalogue lists it, pack does not hold it",3,"CT Angiography, Perfusion and the Thrombectomy Decision",تصوير الأوعية بالأشعة المقطعية والتروية وقرار استئصال الجلطة,5
+pgdiagnosticradiology/4/1,"catalogue lists it, pack does not hold it",4,Intracerebral Hemorrhage,النزيف داخل الدماغ,5
+pgdiagnosticradiology/4/1,"catalogue lists it, pack does not hold it",5,Subarachnoid Hemorrhage and Aneurysm Imaging,النزيف تحت العنكبوتية وتصوير أم الدم,5
+pgdiagnosticradiology/4/1,"catalogue lists it, pack does not hold it",6,Cerebral Venous Thrombosis and the Stroke Aftermath,خثار الأوردة الدماغية وما بعد السكتة,5
+pgdiagnosticradiology/4/2,"catalogue lists it, pack does not hold it",1,Approach to the Brain Mass: Intra-axial or Extra-axial,منهجية كتلة الدماغ: داخل المحور أم خارجه,6
+pgdiagnosticradiology/4/2,"catalogue lists it, pack does not hold it",2,Gliomas and Other Primary Intra-axial Tumours,الأورام الدبقية والأورام الأولية الأخرى داخل المحور,6
+pgdiagnosticradiology/4/2,"catalogue lists it, pack does not hold it",3,Extra-axial and Sellar Tumours,الأورام خارج المحور وأورام السرج,6
+pgdiagnosticradiology/4/2,"catalogue lists it, pack does not hold it",4,Metastases and the Ring-enhancing Lesion,النقائل والآفة الحلقية التعزيز,6
+pgdiagnosticradiology/4/2,"catalogue lists it, pack does not hold it",5,CNS Infection and Inflammation,عدوى الجهاز العصبي المركزي والالتهاب,6
+pgdiagnosticradiology/4/2,"catalogue lists it, pack does not hold it",6,White Matter Disease: MS and Its Mimics,أمراض المادة البيضاء: التصلب المتعدد ومشابهاته,6
+pgdiagnosticradiology/4/3,"catalogue lists it, pack does not hold it",1,Reading the Spine MRI: Anatomy and Approach,قراءة رنين العمود الفقري: التشريح والمنهجية,6
+pgdiagnosticradiology/4/3,"catalogue lists it, pack does not hold it",2,"Stenosis, Radiculopathy and Cervical Myelopathy",التضيق واعتلال الجذور واعتلال النخاع العنقي,6
+pgdiagnosticradiology/4/3,"catalogue lists it, pack does not hold it",3,Spinal Trauma Imaging,تصوير إصابات العمود الفقري,6
+pgdiagnosticradiology/4/3,"catalogue lists it, pack does not hold it",4,"Spinal Tumours, Cord Compression and Infection",أورام العمود الفقري وانضغاط الحبل والعدوى,6
+pgdiagnosticradiology/4/3,"catalogue lists it, pack does not hold it",5,"Sinonasal, Skull Base and Temporal Bone Imaging",تصوير الأنف والجيوب وقاع القحف والعظم الصدغي,6
+pgdiagnosticradiology/4/3,"catalogue lists it, pack does not hold it",6,"Neck Masses, Thyroid and Head and Neck Cancer Staging",كتل الرقبة والدرقية وتحديد مرحلة سرطان الرأس والرقبة,6
+pgdiagnosticradiology/4/3,gap in the pack own numbering,7,,,12
+pgdiagnosticradiology/4/3,gap in the pack own numbering,8,,,12
+pgdiagnosticradiology/4/3,gap in the pack own numbering,9,,,12
+pgdiagnosticradiology/4/3,gap in the pack own numbering,10,,,12
+pgdiagnosticradiology/4/3,gap in the pack own numbering,11,,,12
+pgdiagnosticradiology/4/3,gap in the pack own numbering,12,,,12
+pgdiagnosticradiology/5/1,"catalogue lists it, pack does not hold it",2,"Upper Limb Trauma: Shoulder, Elbow, Wrist and Hand",إصابات الطرف العلوي: الكتف والكوع والرسغ واليد,5
+pgdiagnosticradiology/5/1,"catalogue lists it, pack does not hold it",3,"Pelvis, Acetabulum and Hip Fractures",الحوض والحُق وكسور الفخذ,5
+pgdiagnosticradiology/5/1,"catalogue lists it, pack does not hold it",4,Knee and Leg Trauma: Fractures and Ligament Injury,إصابات الركبة والساق: الكسور وإصابة الأربطة,5
+pgdiagnosticradiology/5/1,"catalogue lists it, pack does not hold it",5,Ankle and Foot Trauma,إصابات الكاحل والقدم,5
+pgdiagnosticradiology/5/1,"catalogue lists it, pack does not hold it",6,"Paediatric Fractures, Growth Plate Injury and Stress Fractures",كسور الأطفال وإصابة صفيحة النمو وكسور الإجهاد,5
+pgdiagnosticradiology/5/2,"catalogue lists it, pack does not hold it",1,Approach to Arthritis and Osteoarthritis Imaging,منهجية تصوير التهاب المفاصل وخشونة المفاصل,6
+pgdiagnosticradiology/5/2,"catalogue lists it, pack does not hold it",2,Rheumatoid Arthritis,التهاب المفاصل الروماتويدي,6
+pgdiagnosticradiology/5/2,"catalogue lists it, pack does not hold it",3,Seronegative Spondyloarthropathies,اعتلالات المفاصل الفقارية سلبية المصل,6
+pgdiagnosticradiology/5/2,"catalogue lists it, pack does not hold it",4,Crystal and Infectious Arthritis,التهاب المفاصل البلوري والعدوائي,6
+pgdiagnosticradiology/5/2,"catalogue lists it, pack does not hold it",5,Osteoporosis and Bone Densitometry,هشاشة العظام وقياس كثافة العظام,6
+pgdiagnosticradiology/5/2,"catalogue lists it, pack does not hold it",6,Metabolic and Endocrine Bone Disease,أمراض العظام الأيضية والصماوية,6
+pgdiagnosticradiology/5/3,"catalogue lists it, pack does not hold it",1,Approach to Bone Tumours,منهجية أورام العظام,6
+pgdiagnosticradiology/5/3,"catalogue lists it, pack does not hold it",2,Benign Bone Tumours and Tumour Like Lesions,أورام العظام الحميدة والآفات الشبيهة بالأورام,6
+pgdiagnosticradiology/5/3,"catalogue lists it, pack does not hold it",3,Osteosarcoma and Chondrosarcoma,الساركوما العظمية والساركوما الغضروفية,6
+pgdiagnosticradiology/5/3,"catalogue lists it, pack does not hold it",4,"Ewing Sarcoma, Lymphoma and Other Malignant Bone Tumours",ساركوما إيوينغ واللمفوما وأورام العظام الخبيثة الأخرى,6
+pgdiagnosticradiology/5/3,"catalogue lists it, pack does not hold it",5,Soft Tissue Tumours of the Musculoskeletal System,أورام الأنسجة الرخوة في الجهاز العضلي الهيكلي,6
+pgdiagnosticradiology/5/3,"catalogue lists it, pack does not hold it",6,Skeletal Metastases and Myeloma,نقائل الهيكل العظمي والورم النقوي,6
+pgdiagnosticradiology/5/3,gap in the pack own numbering,7,,,12
+pgdiagnosticradiology/5/3,gap in the pack own numbering,8,,,12
+pgdiagnosticradiology/5/3,gap in the pack own numbering,9,,,12
+pgdiagnosticradiology/5/3,gap in the pack own numbering,10,,,12
+pgdiagnosticradiology/5/3,gap in the pack own numbering,11,,,12
+pgdiagnosticradiology/5/3,gap in the pack own numbering,12,,,12
+pgdiagnosticradiology/6/2,"catalogue lists it, pack does not hold it",2,The Pediatric Chest Radiograph,أشعة الصدر عند الأطفال,5
+pgdiagnosticradiology/6/2,"catalogue lists it, pack does not hold it",3,Neonatal Chest and Cardiac Imaging,تصوير الصدر والقلب عند حديثي الولادة,5
+pgdiagnosticradiology/6/2,"catalogue lists it, pack does not hold it",4,Pediatric Abdominal Imaging: Obstruction and Acute Conditions,تصوير بطن الأطفال: الانسداد والحالات الحادة,5
+pgdiagnosticradiology/6/2,"catalogue lists it, pack does not hold it",5,Pediatric Musculoskeletal Imaging and Non-Accidental Injury,تصوير العظام والعضلات عند الأطفال والإصابة غير العرضية,5
+pgdiagnosticradiology/6/2,"catalogue lists it, pack does not hold it",6,"Pediatric Neuroimaging: Brain, Spine and Tumours",التصوير العصبي عند الأطفال: الدماغ والعمود الفقري والأورام,5
+pgdiagnosticradiology/6/3,"catalogue lists it, pack does not hold it",1,"Vascular Imaging: Ultrasound, CTA, MRA and Catheter Angiography",تصوير الأوعية: الموجات فوق الصوتية والأشعة المقطعية والرنين وتصوير القسطرة,6
+pgdiagnosticradiology/6/3,"catalogue lists it, pack does not hold it",2,Peripheral Arterial Disease and Endovascular Revascularisation,مرض الشرايين الطرفية وإعادة التروية بالتداخل الوعائي,6
+pgdiagnosticradiology/6/3,"catalogue lists it, pack does not hold it",3,"Embolisation: Agents, Techniques and Clinical Applications",الانسداد بالتداخل: المواد والتقنيات والتطبيقات الإكلينيكية,6
+pgdiagnosticradiology/6/3,"catalogue lists it, pack does not hold it",4,"Venous Disease: DVT, Pulmonary Embolism and IVC Filters",أمراض الأوردة: الجلطة الوريدية والانصمام الرئوي ومرشحات الوريد الأجوف,6
+pgdiagnosticradiology/6/3,"catalogue lists it, pack does not hold it",5,"Percutaneous Biopsy, Drainage and Biliary Intervention",الخزعة عبر الجلد والتصريف والتداخل الصفراوي,6
+pgdiagnosticradiology/6/3,"catalogue lists it, pack does not hold it",6,Image-Guided Tumour Ablation and Liver Directed Therapy,الاستئصال الحراري للأورام الموجه بالصور والعلاج الموجه للكبد,6
+pgdiagnosticradiology/6/3,gap in the pack own numbering,7,,,12
+pgdiagnosticradiology/6/3,gap in the pack own numbering,8,,,12
+pgdiagnosticradiology/6/3,gap in the pack own numbering,9,,,12
+pgdiagnosticradiology/6/3,gap in the pack own numbering,10,,,12
+pgdiagnosticradiology/6/3,gap in the pack own numbering,11,,,12
+pgdiagnosticradiology/6/3,gap in the pack own numbering,12,,,12

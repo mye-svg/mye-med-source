@@ -1,29 +1,117 @@
-part,class,missing,count
-pganes/1/11,"catalogue lists it, pack does not hold it",1,1
-pganes/1/11,gap in the pack own numbering,1,1
-pganes/1/12,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganes/1/12,gap in the pack own numbering,1 2 3 4 5 6 7,7
-pganes/1/13,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganes/1/13,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12 13,13
-pganes/2/3,"catalogue lists it, pack does not hold it",1,1
-pganes/2/3,gap in the pack own numbering,1,1
-pganes/2/11,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganes/2/11,gap in the pack own numbering,1 2 3 4 5 6 7,7
-pganes/2/12,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganes/2/12,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12 13,13
-pganes/3/12,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganes/3/12,gap in the pack own numbering,1 2 3 4 5 6 7,7
-pganes/3/13,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganes/3/13,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12 13,13
-pganes/4/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganes/4/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pganes/4/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganes/4/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
-pganes/5/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganes/5/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pganes/5/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganes/5/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
-pganes/6/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganes/6/2,gap in the pack own numbering,1 2 3 4 5 6,6
-pganes/6/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
-pganes/6/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
+part,class,lesson,title,title_ar,count
+pganes/1/11,"catalogue lists it, pack does not hold it",1,Applied Airway Anatomy and Assessment,تشريح مجرى الهواء التطبيقي وتقييمه,1
+pganes/1/12,"catalogue lists it, pack does not hold it",1,Intravenous Induction Agents,عوامل التخدير الوريدية,6
+pganes/1/12,"catalogue lists it, pack does not hold it",2,Inhalational Agents and MAC,عوامل الاستنشاق وMAC,6
+pganes/1/12,"catalogue lists it, pack does not hold it",3,Neuromuscular Blockade and Reversal,الحصار العصبي العضلي وعكسه,6
+pganes/1/12,"catalogue lists it, pack does not hold it",4,Monitoring and Depth of Anesthesia,المراقبة وعمق التخدير,6
+pganes/1/12,"catalogue lists it, pack does not hold it",5,Maintenance: TIVA versus Volatile,الإبقاء على التخدير: الوريدي الكامل مقابل المتطاير,6
+pganes/1/12,"catalogue lists it, pack does not hold it",6,"Emergence, Extubation and Recovery",الإفاقة وإزالة الأنبوب والتعافي,6
+pganes/1/12,gap in the pack own numbering,7,,,7
+pganes/1/13,"catalogue lists it, pack does not hold it",1,Aspiration: Prevention and Management,الاستنشاق الرئوي: الوقاية والعلاج,6
+pganes/1/13,"catalogue lists it, pack does not hold it",2,Perioperative Anaphylaxis and Local Anaesthetic Toxicity,التأق حول الجراحة وسمية المخدر الموضعي,6
+pganes/1/13,"catalogue lists it, pack does not hold it",3,Videolaryngoscopy and Airway Adjuncts,تنظير الحنجرة بالفيديو وملحقات مجرى الهواء,6
+pganes/1/13,"catalogue lists it, pack does not hold it",4,Obesity and Obstructive Sleep Apnoea,السمنة وانقطاع النفس الانسدادي النومي,6
+pganes/1/13,"catalogue lists it, pack does not hold it",5,Preoperative Assessment and Day-Case Anaesthesia,التقييم قبل الجراحة وتخدير اليوم الواحد,6
+pganes/1/13,"catalogue lists it, pack does not hold it",6,Airway in Trauma and Special Environments,مجرى الهواء في الإصابات والبيئات الخاصة,6
+pganes/1/13,gap in the pack own numbering,7,,,13
+pganes/1/13,gap in the pack own numbering,8,,,13
+pganes/1/13,gap in the pack own numbering,9,,,13
+pganes/1/13,gap in the pack own numbering,10,,,13
+pganes/1/13,gap in the pack own numbering,11,,,13
+pganes/1/13,gap in the pack own numbering,12,,,13
+pganes/1/13,gap in the pack own numbering,13,,,13
+pganes/2/3,"catalogue lists it, pack does not hold it",1,Vasoactive and Chronotropic Drugs in Anesthesia,الأدوية الوعائية والمؤثرة على نظم القلب في التخدير,1
+pganes/2/11,"catalogue lists it, pack does not hold it",1,Propofol and Barbiturates: Pharmacokinetics and Pharmacodynamics,البروبوفول والباربيتورات: الحركية الدوائية والديناميكية الدوائية,6
+pganes/2/11,"catalogue lists it, pack does not hold it",2,Ketamine and Etomidate,الكيتامين والإيتوميدات,6
+pganes/2/11,"catalogue lists it, pack does not hold it",3,Volatile Anaesthetics: Uptake and Distribution,المخدرات المتطايرة: الامتصاص والتوزيع,6
+pganes/2/11,"catalogue lists it, pack does not hold it",4,MAC and the Mechanisms of Anaesthesia,MAC وآليات التخدير,6
+pganes/2/11,"catalogue lists it, pack does not hold it",5,Neuromuscular Blockers: Suxamethonium and Non-Depolarizing Agents,حاصرات العضلات: السكسينيل كولين وغير المزيلة للاستقطاب,6
+pganes/2/11,"catalogue lists it, pack does not hold it",6,Reversal of Neuromuscular Blockade,عكس الحصار العصبي العضلي,6
+pganes/2/11,gap in the pack own numbering,7,,,7
+pganes/2/12,"catalogue lists it, pack does not hold it",1,Local Anesthetics: Pharmacokinetics and Pharmacodynamics,المخدرات الموضعية: الحركية الدوائية والديناميكية الدوائية,6
+pganes/2/12,"catalogue lists it, pack does not hold it",2,Alpha-2 Agonists and Other Adjuncts,ناهضات ألفا-2 والمساعدات الأخرى,6
+pganes/2/12,"catalogue lists it, pack does not hold it",3,Antiemetics in Anaesthesia,مضادات القيء في التخدير,6
+pganes/2/12,"catalogue lists it, pack does not hold it",4,Total Intravenous Anaesthesia and Target-Controlled Infusion,التخدير الوريدي الكامل والتسريب الموجه بالهدف,6
+pganes/2/12,"catalogue lists it, pack does not hold it",5,Drug Interactions and Special Populations,التداخلات الدوائية والفئات الخاصة,6
+pganes/2/12,"catalogue lists it, pack does not hold it",6,Nitrous Oxide and Xenon,أكسيد النيتروز والزينون,6
+pganes/2/12,gap in the pack own numbering,7,,,13
+pganes/2/12,gap in the pack own numbering,8,,,13
+pganes/2/12,gap in the pack own numbering,9,,,13
+pganes/2/12,gap in the pack own numbering,10,,,13
+pganes/2/12,gap in the pack own numbering,11,,,13
+pganes/2/12,gap in the pack own numbering,12,,,13
+pganes/2/12,gap in the pack own numbering,13,,,13
+pganes/3/12,"catalogue lists it, pack does not hold it",1,Preoperative Cardiac Evaluation and Management,التقييم القلبي قبل الجراحة وإدارته,6
+pganes/3/12,"catalogue lists it, pack does not hold it",2,Perioperative Antiplatelet and Anticoagulant Management,إدارة مضادات الصفائح ومضادات التخثر حول الجراحة,6
+pganes/3/12,"catalogue lists it, pack does not hold it",3,"Pulmonary Evaluation, OSA and Postoperative Pulmonary Complications",التقييم الرئوي وانقطاع النفس النومي والمضاعفات الرئوية بعد الجراحة,6
+pganes/3/12,"catalogue lists it, pack does not hold it",4,"Fasting, Aspiration Risk and Rapid Sequence Induction",الصيام وخطر الاستنشاق والتنبيب السريع التتابع,6
+pganes/3/12,"catalogue lists it, pack does not hold it",5,Truncal and Fascial Plane Blocks,الحصارات الجذعية وحصارات المستوى اللفافي,6
+pganes/3/12,"catalogue lists it, pack does not hold it",6,Enhanced Recovery After Surgery and Perioperative Medication Management,التعافي المعجل بعد الجراحة وإدارة الأدوية حول الجراحة,6
+pganes/3/12,gap in the pack own numbering,7,,,7
+pganes/3/13,"catalogue lists it, pack does not hold it",1,Obstetric Anesthesia and Analgesia,التخدير والتسكين التوليدي,6
+pganes/3/13,"catalogue lists it, pack does not hold it",2,Paediatric and Ambulatory Regional Anaesthesia,التخدير الإقليمي للأطفال والعيادات الخارجية,6
+pganes/3/13,"catalogue lists it, pack does not hold it",3,Acute Postoperative Pain: Multimodal Analgesia and PCA,الألم الحاد بعد الجراحة: التسكين متعدد الأنماط والتسكين الذاتي,6
+pganes/3/13,"catalogue lists it, pack does not hold it",4,Chronic and Neuropathic Pain Management,إدارة الألم المزمن والعصبي,6
+pganes/3/13,"catalogue lists it, pack does not hold it",5,"Perioperative Crises: Anaphylaxis, Malignant Hyperthermia and Awareness",الأزمات حول الجراحة: التأق وفرط الحرارة الخبيث والوعي أثناء التخدير,6
+pganes/3/13,"catalogue lists it, pack does not hold it",6,"Perioperative Ethics, Consent and Patient Safety",أخلاقيات ما حول الجراحة والموافقة وسلامة المريض,6
+pganes/3/13,gap in the pack own numbering,7,,,13
+pganes/3/13,gap in the pack own numbering,8,,,13
+pganes/3/13,gap in the pack own numbering,9,,,13
+pganes/3/13,gap in the pack own numbering,10,,,13
+pganes/3/13,gap in the pack own numbering,11,,,13
+pganes/3/13,gap in the pack own numbering,12,,,13
+pganes/3/13,gap in the pack own numbering,13,,,13
+pganes/4/2,"catalogue lists it, pack does not hold it",1,The Renal Patient for Anesthesia,مريض الكلى والتخدير,6
+pganes/4/2,"catalogue lists it, pack does not hold it",2,The Hepatic Patient: Cirrhosis Meets the Anesthetic,مريض الكبد: التليف يلتقي بالتخدير,6
+pganes/4/2,"catalogue lists it, pack does not hold it",3,Cardiac Disease for Noncardiac Surgery,مرض القلب في الجراحات غير القلبية,6
+pganes/4/2,"catalogue lists it, pack does not hold it",4,"The Respiratory Patient: Asthma, COPD and the Smoker",مريض الجهاز التنفسي: الربو والانسداد الرئوي المزمن والمدخن,6
+pganes/4/2,"catalogue lists it, pack does not hold it",5,Diabetes and the Endocrine Patient,السكري ومريض الغدد الصماء,6
+pganes/4/2,"catalogue lists it, pack does not hold it",6,Neuromuscular Disease and the MH-Susceptible,أمراض العصب والعضل والمعرض لفرط الحرارة الخبيث,6
+pganes/4/3,"catalogue lists it, pack does not hold it",1,Day-Case and Ambulatory Anesthesia,التخدير ليوم واحد والعيادات الخارجية,6
+pganes/4/3,"catalogue lists it, pack does not hold it",2,The Frailty Pathway: Geriatric Surgical Services,مسار الهشاشة: الخدمات الجراحية للمسنين,6
+pganes/4/3,"catalogue lists it, pack does not hold it",3,"Anesthesia Outside the Theater: Radiology, ECT and Endoscopy",التخدير خارج غرفة العمليات: الأشعة والصدمات الكهربائية والمناظير,6
+pganes/4/3,"catalogue lists it, pack does not hold it",4,The Patient with Cancer and the Palliative Patient,مريض السرطان والمريض التلطيفي,6
+pganes/4/3,"catalogue lists it, pack does not hold it",5,"Hematology at the Table: Sickle Cell, Hemophilia and the Anticoagulated",أمراض الدم على طاولة العمليات: فقر الدم المنجلي والهيموفيليا ومرضى مضادات التخثر,6
+pganes/4/3,"catalogue lists it, pack does not hold it",6,Substance Use: The Alcohol-Dependent and the Drug- Using Patient,تعاطي المواد: المعتمد على الكحول ومتعاطي المخدرات,6
+pganes/4/3,gap in the pack own numbering,7,,,12
+pganes/4/3,gap in the pack own numbering,8,,,12
+pganes/4/3,gap in the pack own numbering,9,,,12
+pganes/4/3,gap in the pack own numbering,10,,,12
+pganes/4/3,gap in the pack own numbering,11,,,12
+pganes/4/3,gap in the pack own numbering,12,,,12
+pganes/5/2,"catalogue lists it, pack does not hold it",1,Anesthesia for Vascular Surgery: The Aorta and the Limbs,التخدير لجراحة الأوعية: الأورطي والأطراف,6
+pganes/5/2,"catalogue lists it, pack does not hold it",2,"Anesthesia for Transplant Surgery: Kidney, Liver and the Donor",التخدير لجراحة الزراعة: الكلى والكبد والمتبرع,6
+pganes/5/2,"catalogue lists it, pack does not hold it",3,Anesthesia for Major Abdominal and Hepatobiliary Surgery,التخدير للجراحات البطنية الكبرى وجراحة الكبد والقنوات الصفراوية,6
+pganes/5/2,"catalogue lists it, pack does not hold it",4,Anesthesia for Head and Neck Surgery: The Shared Airway,التخدير لجراحة الرأس والرقبة: مجرى الهواء المشترك,6
+pganes/5/2,"catalogue lists it, pack does not hold it",5,"Anesthesia for Orthopedic Surgery: Joints, Spines and Cement",التخدير لجراحة العظام: المفاصل والعمود الفقري والأسمنت,6
+pganes/5/2,"catalogue lists it, pack does not hold it",6,Anesthesia for Robotic and Laparoscopic Surgery,التخدير للجراحة الروبوتية والمنظارية,6
+pganes/5/3,"catalogue lists it, pack does not hold it",1,Anesthesia for Ophthalmic Surgery: The Eye and Its Blocks,التخدير لجراحة العيون: العين وحصاراتها,6
+pganes/5/3,"catalogue lists it, pack does not hold it",2,"Anesthesia for Urological Surgery: The TURP, the Stones and the Kidneys",التخدير لجراحة المسالك البولية: استئصال البروستاتا والحصوات والكلى,6
+pganes/5/3,"catalogue lists it, pack does not hold it",3,Anesthesia for Gynecological and Breast Surgery,التخدير للجراحة النسائية وجراحة الثدي,6
+pganes/5/3,"catalogue lists it, pack does not hold it",4,Anesthesia for Endocrine Surgery: The Pheochromocytoma and the Glands,التخدير لجراحة الغدد الصماء: ورم القواتم والغدد,6
+pganes/5/3,"catalogue lists it, pack does not hold it",5,Anesthesia for the Cardiac Catheter Laboratory and Interventional Radiology,التخدير في مختبر قسطرة القلب والأشعة التداخلية,6
+pganes/5/3,"catalogue lists it, pack does not hold it",6,Anesthesia for the Elderly Patient: The Aging Physiology,التخدير للمريض المسن: فسيولوجيا الشيخوخة,6
+pganes/5/3,gap in the pack own numbering,7,,,12
+pganes/5/3,gap in the pack own numbering,8,,,12
+pganes/5/3,gap in the pack own numbering,9,,,12
+pganes/5/3,gap in the pack own numbering,10,,,12
+pganes/5/3,gap in the pack own numbering,11,,,12
+pganes/5/3,gap in the pack own numbering,12,,,12
+pganes/6/2,"catalogue lists it, pack does not hold it",1,Chronic Postsurgical Pain: Prevention and the Transitional Clinic,الألم المزمن بعد الجراحة: الوقاية والعيادة الانتقالية,6
+pganes/6/2,"catalogue lists it, pack does not hold it",2,"Postoperative Respiratory Complications: Atelectasis, Pneumonia and the Non-Invasive Support",المضاعفات التنفسية بعد الجراحة: الانخماص والالتهاب الرئوي والدعم غير الباضع,6
+pganes/6/2,"catalogue lists it, pack does not hold it",3,Awareness Under General Anesthesia and the Depth of Anesthesia Monitoring,الوعي أثناء التخدير العام ومراقبة عمق التخدير,6
+pganes/6/2,"catalogue lists it, pack does not hold it",4,Human Factors and Patient Safety in the Operating Theater,العوامل البشرية وسلامة المريض في غرفة العمليات,6
+pganes/6/2,"catalogue lists it, pack does not hold it",5,"The Postoperative Ward: Early Warning Scores, Outreach and the Deteriorating Patient",جناح ما بعد الجراحة: درجات الإنذار المبكر وفريق الاستجابة والمريض المتدهور,6
+pganes/6/2,"catalogue lists it, pack does not hold it",6,"Consent, Capacity and the Law in Anesthetic Practice",الموافقة والأهلية والقانون في ممارسة التخدير,6
+pganes/6/3,"catalogue lists it, pack does not hold it",1,The Preoperative Assessment Clinic: The Anesthetist as Physician,عيادة التقييم قبل الجراحة: طبيب التخدير كطبيب باطنة,6
+pganes/6/3,"catalogue lists it, pack does not hold it",2,Perioperative Medicine: The Whole Pathway's Doctor,طب ما حول الجراحة: طبيب المسار كاملًا,6
+pganes/6/3,"catalogue lists it, pack does not hold it",3,"Audit, Quality Improvement and the Department's Governance",المراجعة وتحسين الجودة وحوكمة القسم,6
+pganes/6/3,"catalogue lists it, pack does not hold it",4,Airway Management: From the Mask to the Front of Neck,إدارة مجرى الهواء: من القناع إلى مقدمة الرقبة,6
+pganes/6/3,"catalogue lists it, pack does not hold it",5,"Research, Evidence and Statistics for the Anesthetist",البحث والأدلة والإحصاء لطبيب التخدير,6
+pganes/6/3,"catalogue lists it, pack does not hold it",6,"The Anesthetist's Professional Life: Training, Wellbeing and the Career",حياة طبيب التخدير المهنية: التدريب والرفاهية والمسار الوظيفي,6
+pganes/6/3,gap in the pack own numbering,7,,,12
+pganes/6/3,gap in the pack own numbering,8,,,12
+pganes/6/3,gap in the pack own numbering,9,,,12
+pganes/6/3,gap in the pack own numbering,10,,,12
+pganes/6/3,gap in the pack own numbering,11,,,12
+pganes/6/3,gap in the pack own numbering,12,,,12

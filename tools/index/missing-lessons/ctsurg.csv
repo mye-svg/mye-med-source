@@ -1,7 +1,31 @@
-part,class,missing,count
-ctsurg/5/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-ctsurg/5/2,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-ctsurg/5/3,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-ctsurg/6/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-ctsurg/6/2,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-ctsurg/6/3,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+part,class,lesson,title,title_ar,count
+ctsurg/5/1,"catalogue lists it, pack does not hold it",2,Acute Aortic Dissection,,5
+ctsurg/5/1,"catalogue lists it, pack does not hold it",3,Abdominal Aortic Aneurysm,,5
+ctsurg/5/1,"catalogue lists it, pack does not hold it",4,Choosing Open or Endovascular Repair,,5
+ctsurg/5/1,"catalogue lists it, pack does not hold it",5,Complications After Aortic Surgery,,5
+ctsurg/5/1,"catalogue lists it, pack does not hold it",6,"Communication, Consent and Safety in Aortic Care",,5
+ctsurg/5/2,"catalogue lists it, pack does not hold it",2,Acute Limb Ischaemia,,5
+ctsurg/5/2,"catalogue lists it, pack does not hold it",3,Deep Vein Thrombosis,,5
+ctsurg/5/2,"catalogue lists it, pack does not hold it",4,Pulmonary Embolism,,5
+ctsurg/5/2,"catalogue lists it, pack does not hold it",5,"Venous Disease, Dialysis Access and Diabetic Foot",,5
+ctsurg/5/2,"catalogue lists it, pack does not hold it",6,Communication and Adherence in Vascular Care,,5
+ctsurg/5/3,"catalogue lists it, pack does not hold it",2,Vascular Trauma,,5
+ctsurg/5/3,"catalogue lists it, pack does not hold it",3,Aortopathies and Arteritis,,5
+ctsurg/5/3,"catalogue lists it, pack does not hold it",4,Thoracic Outlet and Upper Limb Vascular Disease,,5
+ctsurg/5/3,"catalogue lists it, pack does not hold it",5,"Amputation, Graft Surveillance and Rehabilitation",,5
+ctsurg/5/3,"catalogue lists it, pack does not hold it",6,"Ethics, Consent and Team Wellbeing in Vascular Care",,5
+ctsurg/6/1,"catalogue lists it, pack does not hold it",2,Types of Heart Failure and Ejection Fraction,,5
+ctsurg/6/1,"catalogue lists it, pack does not hold it",3,Causes and Risk Factors,,5
+ctsurg/6/1,"catalogue lists it, pack does not hold it",4,Symptoms and Diagnosis,,5
+ctsurg/6/1,"catalogue lists it, pack does not hold it",5,Medicines for Heart Failure,,5
+ctsurg/6/1,"catalogue lists it, pack does not hold it",6,"Lifestyle, Devices and Advanced Therapies",,5
+ctsurg/6/2,"catalogue lists it, pack does not hold it",2,"Cardiomyopathy: Defibrillators, Ablation and Wearable Devices",,5
+ctsurg/6/2,"catalogue lists it, pack does not hold it",3,Left Ventricular Assist Devices,,5
+ctsurg/6/2,"catalogue lists it, pack does not hold it",4,Cardiogenic Shock and Temporary Support,,5
+ctsurg/6/2,"catalogue lists it, pack does not hold it",5,Hypertrophic Cardiomyopathy and Drug Side Effects,,5
+ctsurg/6/2,"catalogue lists it, pack does not hold it",6,"Heart Transplant, Palliative Care and Living With Heart Failure",,5
+ctsurg/6/3,"catalogue lists it, pack does not hold it",2,Organ Donation and Matching,,5
+ctsurg/6/3,"catalogue lists it, pack does not hold it",3,Transplant Surgery and Recovery,,5
+ctsurg/6/3,"catalogue lists it, pack does not hold it",4,Rejection,,5
+ctsurg/6/3,"catalogue lists it, pack does not hold it",5,Immunosuppressants and Infection Prevention,,5
+ctsurg/6/3,"catalogue lists it, pack does not hold it",6,"Outcomes, Support and Registration",,5

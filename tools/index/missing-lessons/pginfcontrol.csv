@@ -1,10 +1,46 @@
-part,class,missing,count
-pginfcontrol/1/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pginfcontrol/2/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pginfcontrol/3/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pginfcontrol/4/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pginfcontrol/5/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pginfcontrol/6/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pginfcontrol/7/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pginfcontrol/8/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
-pginfcontrol/9/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+part,class,lesson,title,title_ar,count
+pginfcontrol/1/1,"catalogue lists it, pack does not hold it",2,Types and Burden of Healthcare Associated Infection,,5
+pginfcontrol/1/1,"catalogue lists it, pack does not hold it",3,Standard and Transmission Based Precautions,,5
+pginfcontrol/1/1,"catalogue lists it, pack does not hold it",4,"Surveillance, Denominators and Outbreak Management",,5
+pginfcontrol/1/1,"catalogue lists it, pack does not hold it",5,"Environment, Equipment and Staffing",,5
+pginfcontrol/1/1,"catalogue lists it, pack does not hold it",6,"Implementation, Behaviour and Resource Limited Settings",,5
+pginfcontrol/2/1,"catalogue lists it, pack does not hold it",2,The Science of Hand Hygiene and the Five Moments,,5
+pginfcontrol/2/1,"catalogue lists it, pack does not hold it",3,Personal Protective Equipment and Respiratory Hygiene,,5
+pginfcontrol/2/1,"catalogue lists it, pack does not hold it",4,"Sharps, Injection Safety and Exposure Management",,5
+pginfcontrol/2/1,"catalogue lists it, pack does not hold it",5,"Skin Care, Behaviour and Auditing",,5
+pginfcontrol/2/1,"catalogue lists it, pack does not hold it",6,Standard Precautions Across Settings and Sustaining Practice,,5
+pginfcontrol/3/1,"catalogue lists it, pack does not hold it",2,Contact Precautions and Multidrug-Resistant Organisms,,5
+pginfcontrol/3/1,"catalogue lists it, pack does not hold it",3,Droplet Precautions and Respiratory Pathogens,,5
+pginfcontrol/3/1,"catalogue lists it, pack does not hold it",4,Airborne Precautions and Ventilation,,5
+pginfcontrol/3/1,"catalogue lists it, pack does not hold it",5,Personal Protective Equipment and Practice Failures,,5
+pginfcontrol/3/1,"catalogue lists it, pack does not hold it",6,"Isolation Costs, Communication and Systems",,5
+pginfcontrol/4/1,"catalogue lists it, pack does not hold it",2,Spaulding Classification and Choice of Process,,5
+pginfcontrol/4/1,"catalogue lists it, pack does not hold it",3,Cleaning and Decontamination,,5
+pginfcontrol/4/1,"catalogue lists it, pack does not hold it",4,Sterilisation Methods and Monitoring,,5
+pginfcontrol/4/1,"catalogue lists it, pack does not hold it",5,"Low Temperature Methods, Endoscopes and High Level Disinfection",,5
+pginfcontrol/4/1,"catalogue lists it, pack does not hold it",6,"Validation, Single Use Devices, Storage and Systems",,5
+pginfcontrol/5/1,"catalogue lists it, pack does not hold it",2,"Waste Streams, Treatment and Disposal",,5
+pginfcontrol/5/1,"catalogue lists it, pack does not hold it",3,"Segregation, Packaging and Audit",,5
+pginfcontrol/5/1,"catalogue lists it, pack does not hold it",4,Sharps Injury Epidemiology and Risk,,5
+pginfcontrol/5/1,"catalogue lists it, pack does not hold it",5,Exposure Management and Support,,5
+pginfcontrol/5/1,"catalogue lists it, pack does not hold it",6,"Prevention, Vaccination and Support Staff",,5
+pginfcontrol/6/1,"catalogue lists it, pack does not hold it",2,Environmental Contamination and Surface Science,,5
+pginfcontrol/6/1,"catalogue lists it, pack does not hold it",3,Cleaning Practice and Quality Management,,5
+pginfcontrol/6/1,"catalogue lists it, pack does not hold it",4,Ventilation and Air Quality,,5
+pginfcontrol/6/1,"catalogue lists it, pack does not hold it",5,Water Systems and Building Works,,5
+pginfcontrol/6/1,"catalogue lists it, pack does not hold it",6,"Outbreak Investigation, Reporting and Visible Cleaning",,5
+pginfcontrol/7/1,"catalogue lists it, pack does not hold it",2,Mechanisms and Epidemiology of Antimicrobial Resistance,,5
+pginfcontrol/7/1,"catalogue lists it, pack does not hold it",3,The Stewardship Toolkit and Prescribing Practice,,5
+pginfcontrol/7/1,"catalogue lists it, pack does not hold it",4,Diagnostic Stewardship and Testing,,5
+pginfcontrol/7/1,"catalogue lists it, pack does not hold it",5,Multidrug Resistant Organisms and Infection Control,,5
+pginfcontrol/7/1,"catalogue lists it, pack does not hold it",6,"Teams, Behaviour, Measurement and Community",,5
+pginfcontrol/8/1,"catalogue lists it, pack does not hold it",2,Pre Employment and Health Surveillance,,5
+pginfcontrol/8/1,"catalogue lists it, pack does not hold it",3,Immunisation Programmes and Exclusion from Work,,5
+pginfcontrol/8/1,"catalogue lists it, pack does not hold it",4,Respiratory Protection Programme,,5
+pginfcontrol/8/1,"catalogue lists it, pack does not hold it",5,"Pregnancy, Special Groups and Support",,5
+pginfcontrol/8/1,"catalogue lists it, pack does not hold it",6,"Records, Cluster Response and Service Design",,5
+pginfcontrol/9/1,"catalogue lists it, pack does not hold it",2,Programme Structure and Governance,,5
+pginfcontrol/9/1,"catalogue lists it, pack does not hold it",3,"Standards, Indicators and Surveillance",,5
+pginfcontrol/9/1,"catalogue lists it, pack does not hold it",4,Audit and Quality Improvement,,5
+pginfcontrol/9/1,"catalogue lists it, pack does not hold it",5,Education and Outbreak Preparedness,,5
+pginfcontrol/9/1,"catalogue lists it, pack does not hold it",6,"Surge Capacity, Communication, Design and Data Use",,5
