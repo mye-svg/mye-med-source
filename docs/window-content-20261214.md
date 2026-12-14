@@ -36,6 +36,7 @@ must never go out again.
 | pgclin-ch4-p1-L1-db1ab0cd.pdf | 27 | 2abf0d6a...cc55 | 6.118, 27 pass / 1 expected skip. New part 4/1; the longer page count is deliberate (ten parts, 33 sections, ten tables, a plate) and the lane was told not to pad or merge to a uniform length | 6.117, new. Closes pgclinicalpathology 3/1 at six lessons |
 | pgclin-ch4-p1-L2-44d21afb.pdf | 24 | 470e59e6...b6c2 | 6.119, 27 pass / 1 expected skip. First build, no page move |
 | pgclin-ch4-p1-L3-f16a0909.pdf | 23 | c46464f0...2d22 | 6.119, 27 pass / 1 expected skip. Page move 22 to 23 declared: a new section 2.3 fills a half-blank plate page |
+| pgclin-ch4-p1-L4-105b2728.pdf | 24 | e489c466...0e3b | 6.119, 27 pass / 1 expected skip. First build, no page move |
 
 ## msk ch1 p3 - complete at eighteen lessons, no StatPearls and no Wikimedia page in it
 
@@ -54,8 +55,8 @@ The earlier msk L13 built on 6.104 (65cd2a5a) and the Wikipedia-sourced version 
 
 | file | pages | sha256 |
 | --- | --- | --- |
-| pguro-ch1-p11-L1-64bfe78c.pdf | 37 | 35f86440...4326 | 6.115 rebuild, supersedes the ec876b2f build: page 18 had about 68 mm of white above the plate and the plate now starts at the top margin with the text under it. The lane checked the rendered page, not just the gate |
-| pguro-ch1-p11-L2-70c64bb6.pdf | 31 | db84a6aa...a6ee |
+| pguro-ch1-p11-L1-64bfe78c.pdf | 37 | 35f86440...4326 | 6.115 rebuild, supersedes the ec876b2f build: page 18 had about 68 mm of white above the plate and the plate now starts at the top margin with the text under it. The lane checked the rendered page, not just the gate | WITHDRAWN - built on EAU chapters, and EAU terms forbid commercial and AI use. Lane re-sourcing on NCI PDQ; must not deploy |
+| pguro-ch1-p11-L2-70c64bb6.pdf | 31 | db84a6aa...a6ee | WITHDRAWN - same EAU basis; must not deploy |
 
 ## pgsurg ch1
 

@@ -46,7 +46,7 @@ def main():
     a = ap.parse_args()
     seen = []
     for line in open(a.doc, encoding='utf-8'):
-        if not line.strip().startswith('|'):
+        if not line.strip().startswith('|') or 'WITHDRAWN' in line:
             continue
         m = re.search(r'([A-Za-z0-9._\-]+\.pdf)', line)
         if not m:
