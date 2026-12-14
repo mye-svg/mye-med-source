@@ -27,6 +27,19 @@ Every probe in the window is a Function invocation against a budget that just re
 Everything below happens in one window, once /apk stops answering the static 404 and
 /pf/ serves again. Nothing here runs before that.
 
+## FIRST VERIFICATION AFTER THE DEPLOY: the app is downloadable again
+
+Today nobody can install or update the app: /apk/* and /media/manifest are Functions and the
+Functions are dead. That outranks every content item. The moment the window's deploy lands, before
+anything else is called done:
+
+    /apk/mye-med-android-9.0.86.apk   must be 200 with content-length 78,036,746
+    /media/manifest                   must not be the static 404
+    /apk/mye-med-android-9.0.89.apk   must be 200 with content-length 139,041,142
+
+(asset sizes read from the mye-svg/mye-med release assets: android-v9.0.86 and v9.0.89).
+If /apk is still 404 after the deploy, stop and report that instead of continuing down the list.
+
 ## What ships
 
 1. Pharm ch1 + ch2 and their books.json numbers, one change:
