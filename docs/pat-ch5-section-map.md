@@ -89,6 +89,14 @@ disease but no section that compares them.
 
 New material with no live counterpart: **3.5 Cytokines in disease**.
 
+## A defect in the live file, not in the new one
+
+The live chapter's title page says **51 topics**. Its contents list carries **47 numbered subsections**.
+Four topics are claimed and cannot be found: no reader can navigate to them, and no index points at
+them. Whatever the 51 counts - question-bank sections, sub-subheadings - it is not what the contents
+offers, and a chapter that miscounts its own contents is a chapter whose front matter was written
+before its body was final.
+
 ## What this cannot tell you
 
 Titles are not content. A section titled Primary immunodeficiencies may be thinner than the three
