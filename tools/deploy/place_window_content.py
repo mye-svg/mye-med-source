@@ -140,6 +140,11 @@ def main():
             expanded.append({'file': f, 'unexpanded': True}); continue
         expanded.append(p)
     plan = expanded
+    # The list is the one artefact whose loss costs a night: a truncated file parses to almost nothing
+    # and a placer that trusts it would report a successful window with nothing in it.
+    if len(plan) < 10:
+        print('REFUSING: the list parsed to %d rows, which is not a window list. Nothing written.' % len(plan))
+        return 2
     ops = []
     for p in plan:
         f = p['file']
