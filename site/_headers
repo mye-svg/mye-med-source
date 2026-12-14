@@ -1,18 +1,23 @@
 /*
-  Access-Control-Allow-Origin: *
   Cross-Origin-Opener-Policy: same-origin-allow-popups
   X-Permitted-Cross-Domain-Policies: none
   Strict-Transport-Security: max-age=31536000; includeSubDomains
-  Content-Security-Policy: object-src 'none'; base-uri 'self'; form-action 'self'
-  Content-Security-Policy-Report-Only: default-src 'self' https: data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'self' 'unsafe-inline' https:; img-src 'self' https: data: blob:; media-src 'self' https: blob: data:; connect-src 'self' https: wss: blob: data:; frame-ancestors 'self'; object-src 'none'; base-uri 'self'
-  Permissions-Policy: geolocation=(self), camera=(), microphone=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob: https://accounts.google.com https://accounts.google.com/gsi/client https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' https: data: blob:; media-src 'self' https: blob: data:; connect-src 'self' https: wss: blob: data:; frame-src 'self' blob: https:; worker-src 'self' blob:; child-src 'self' blob: https:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self' capacitor: ionic: http://127.0.0.1:* http://localhost:* https://localhost http://localhost https://appassets.androidplatform.net file:
+  Permissions-Policy: geolocation=(self), camera=(), microphone=(self), payment=(self)
   Referrer-Policy: strict-origin-when-cross-origin
   X-Content-Type-Options: nosniff
 /js/app-*.js
   Cache-Control: public, max-age=31536000, immutable
+/css/app-*.css
+  Cache-Control: public, max-age=31536000, immutable
 /qp/*
   Cache-Control: public, max-age=2592000, immutable
   X-Robots-Tag: noindex, noarchive, nosnippet
+/dl/*
+  Cache-Control: public, max-age=31536000, immutable
+  X-Robots-Tag: noindex, noarchive
+  Content-Disposition: inline
+
 /icons/*
   Cache-Control: public, max-age=604800
 /packs/*
@@ -31,13 +36,38 @@
   X-Robots-Tag: noindex
 /version.json
   Cache-Control: no-store
-  ! Strict-Transport-Security
-  ! Content-Security-Policy
-  ! Content-Security-Policy-Report-Only
-  ! Permissions-Policy
-  ! Referrer-Policy
-  ! X-Content-Type-Options
-  ! Cross-Origin-Opener-Policy
-  ! X-Permitted-Cross-Domain-Policies
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
 /
-  ! Access-Control-Allow-Origin
+  Cache-Control: public, max-age=0, must-revalidate
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Permissions-Policy: geolocation=(self), camera=(), microphone=(self), payment=(self)
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Content-Type-Options: nosniff
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  X-Permitted-Cross-Domain-Policies: none
+/sw.js
+  Cache-Control: no-cache, no-store, must-revalidate
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+/js/app.js
+  Cache-Control: no-cache
+/a.html
+  Cache-Control: no-store
+
+/boot
+  Cache-Control: no-store
+  X-Robots-Tag: noindex
+
+/practical/*
+  Cache-Control: no-cache
+
+/*.html
+  Access-Control-Allow-Origin: https://mye-med.pages.dev
+
+/
+  Access-Control-Allow-Origin: https://mye-med.pages.dev
+
+/preview/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: public, max-age=60

@@ -1,0 +1,262 @@
+// The /dl/ folder is a flat file store for the app: per-lesson PDFs, subject-wide
+// documents, nothing browsable. The directory listing answers 404; a named file is
+// served to a caller entitled to it.
+//
+// Why this file exists at all: /dl/ used to hand every file to anyone who knew a name,
+// with no session and no section check. A paid part's lessons are sitting in the same
+// folder as the free study PDFs, so the folder itself cannot tell them apart. The index
+// can: every lesson row carries its /dl/ name beside the part it belongs to, and
+// tools/deploy/gen_dl_map.py turns that into data/dl-map.json at deploy time.
+//
+// The rule, in order:
+//   1. No map, or an unreadable one -> fail closed. A gate that cannot tell what it is
+//      serving does not serve.
+//   2. Name not in the map -> fail closed (404). Every name the app links is in the map;
+//      anything else is not a file this route is responsible for.
+//   3. Name in the map, part not paid -> serve exactly as before, no call to the bot,
+//      so free traffic stays anonymous and fast.
+//   4. Name in the map, part paid -> serve only to a session the bot confirms as active.
+//      A refusal is a 401 with words a student can act on, and every refusal is logged
+//      with the name and the part so a paying student who is locked out can be found
+//      later instead of argued about.
+//
+// Auth is the same channel /pf/ uses: `authorization: Bearer` first (what the app
+// sends), `?token=` second (what a plain link can carry). Same known debt: a query
+// token lands in logs and Referer.
+
+const PAY_ME = 'https://medmaster-bot.mye-med.workers.dev/pay/me';
+const PAY_CONFIG = 'https://medmaster-bot.mye-med.workers.dev/pay/config';
+let PAID_SEC_CACHE = null;
+const SUB_PAGE = '/sub';
+
+let MAP_CACHE = null;   // { at: epoch ms, map: {name: key} }
+let PAID_CACHE = null;  // { at: epoch ms, set: Set }
+const TTL = 60000;
+
+function callerToken(request, url) {
+  const h = request.headers.get('authorization') || '';
+  const m = /^Bearer\s+(\S.*)$/i.exec(h.trim());
+  if (m) return m[1].trim();
+  const q = url.searchParams.get('token');
+  return q ? q.trim() : '';
+}
+
+async function isActive(token) {
+  if (!token) return false;
+  try {
+    // The bot reads the token from the Authorization header only - it ignores ?token=.
+    // Sending it as a query param made every link-carried token fail closed, which looks
+    // exactly like a student who paid and is still refused.
+    const r = await fetch(PAY_ME, {
+      headers: { accept: 'application/json', 'user-agent': 'mye-dl-gate', authorization: 'Bearer ' + token }
+    });
+    if (!r.ok) return false;
+    const j = await r.json();
+    return !!(j && j.ok && j.active === true);
+  } catch (e) { return false; }
+}
+
+async function dlMap(env, url) {
+  const now = Date.now();
+  if (MAP_CACHE && now - MAP_CACHE.at < TTL) return MAP_CACHE.map;
+  try {
+    const r = await env.ASSETS.fetch(new URL('/data/dl-map.json', url.origin).toString());
+    if (!r || !r.ok) return null;
+    const j = await r.json();
+    const map = (j && j.map) || null;
+    if (!map || typeof map !== 'object') return null;
+    MAP_CACHE = { at: now, map };
+    return map;
+  } catch (e) { return null; }
+}
+
+// The paid list lives in the deploy tree, exactly as /pf/ reads it. A key is either a
+// whole part ("msk/2/1") or a whole subject ("pgnutrition"); both count here, because
+// paid-parts.json itself uses both shapes.
+async function paidParts(env, url) {
+  const now = Date.now();
+  if (PAID_CACHE && now - PAID_CACHE.at < TTL) return PAID_CACHE.set;
+  try {
+    const r = await env.ASSETS.fetch(new URL('/data/paid-parts.json', url.origin).toString());
+    if (!r || !r.ok) return null;
+    const j = await r.json();
+    const parts = Array.isArray(j && j.parts) ? j.parts : [];
+    const set = new Set(parts.map((s) => String(s).toLowerCase()));
+    PAID_CACHE = { at: now, set };
+    return set;
+  } catch (e) { return null; }
+}
+
+function isPaid(set, key) {
+  if (!set) return false;
+  const k = String(key).toLowerCase();
+  if (set.has(k)) return true;
+  const subj = k.split('/')[0];
+  return !!subj && set.has(subj);
+}
+
+function deniedHtml(url) {
+  const back = SUB_PAGE;
+  return '<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8">' +
+    '<meta name="viewport" content="width=device-width,initial-scale=1">' +
+    '<title>محتوى مدفوع — MYE_N</title>' +
+    '<body style="font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;background:#0e1512;color:#e8f0e9;margin:0;display:grid;place-items:center;min-height:100vh">' +
+    '<div style="max-width:30rem;padding:2rem;text-align:center;line-height:1.9">' +
+    '<h1 style="font-size:1.25rem;color:#c6ff00;margin:0 0 .75rem">الملف ده ضمن قسم مدفوع</h1>' +
+    '<p style="margin:0 0 1rem">سجّل دخول بحسابك المفعّل وافتح الملف من داخل التطبيق، أو اشترك من صفحة الاشتراك.</p>' +
+    '<p style="margin:0"><a href="' + back + '" style="display:inline-block;background:#c6ff00;color:#0e1512;padding:.7rem 1.4rem;border-radius:.6rem;text-decoration:none;font-weight:700">صفحة الاشتراك</a></p>' +
+    '<p style="margin:1.25rem 0 0;font-size:.85rem;opacity:.7">لو أنت مشترك بالفعل، افتح الملف من التطبيق بعد تسجيل الدخول.</p>' +
+    '</div></body></html>';
+}
+
+function denied(request) {
+  const wantsHtml = /text\/html/i.test(request.headers.get('accept') || '');
+  const headers = {
+    'cache-control': 'no-store',
+    'www-authenticate': 'Bearer',
+    'access-control-allow-origin': '*'
+  };
+  if (wantsHtml) {
+    headers['content-type'] = 'text/html; charset=utf-8';
+    return new Response(deniedHtml(new URL(request.url)), { status: 401, headers });
+  }
+  headers['content-type'] = 'application/json; charset=utf-8';
+  return new Response(JSON.stringify({
+    ok: false,
+    error: 'paid',
+    msg: 'الملف ده ضمن قسم مدفوع. سجّل دخول بحسابك المفعّل وافتح الملف من التطبيق، أو اشترك من صفحة الاشتراك.',
+    subscribe: SUB_PAGE
+  }), { status: 401, headers });
+}
+
+// Best-effort: a refusal must never depend on the log succeeding, and the file must
+// never be delayed by it. Counters plus a short rolling list of the last refusals.
+function logDeny(context, name, part) {
+  const kv = context.env && context.env.AUDIT_KV;
+  if (!kv) return;
+  const now = new Date();
+  const day = now.toISOString().slice(0, 10);
+  const entry = { ts: now.toISOString(), name: name.slice(0, 120), part: String(part).slice(0, 60) };
+  const bump = async (key) => {
+    const cur = parseInt(await kv.get(key), 10) || 0;
+    await kv.put(key, String(cur + 1));
+  };
+  const job = (async () => {
+    await bump('dl401:d:' + day);
+    await bump('dl401:p:' + String(part).toLowerCase());
+    let last = [];
+    try { last = JSON.parse(await kv.get('dl401:last')) || []; } catch (e) { last = []; }
+    last.unshift(entry);
+    await kv.put('dl401:last', JSON.stringify(last.slice(0, 50)));
+  })();
+  try { context.waitUntil(job); } catch (e) {}
+}
+
+// ---- the section switch and the file gate must be the same switch ----
+// The panel switches SECTIONS on (bot /pay/config `paid`). The file gate used to read a
+// separate hand-kept list (data/paid-parts.json), so the first section switched on would be
+// gated in the app and open in the files. A section key now gates its subject's parts here:
+//   "modules:anat" -> anat, "anat3d" -> anat3d, "pharm" -> pharm
+// A key that maps to no subject is a section the app gates and the files do not - the deploy
+// refuses on those (tools/deploy/check_paid_sections.py) instead of guessing.
+function sectionSubject(key) {
+  const k = String(key || '').toLowerCase().trim();
+  if (!k) return '';
+  const i = k.indexOf(':');
+  if (i >= 0) return k.slice(i + 1).trim();
+  return k;
+}
+
+async function paidSections(env) {
+  const now = Date.now();
+  if (PAID_SEC_CACHE && now - PAID_SEC_CACHE.at < TTL) return PAID_SEC_CACHE.set;
+  try {
+    const r = await fetch(PAY_CONFIG, { headers: { accept: 'application/json', 'user-agent': 'mye-gate' } });
+    if (!r || !r.ok) return null;
+    const j = await r.json();
+    const list = Array.isArray(j && j.paid) ? j.paid : [];
+    const set = new Set(list.map(sectionSubject).filter(Boolean));
+    PAID_SEC_CACHE = { at: now, set };
+    return set;
+  } catch (e) { return null; }
+}
+
+export async function onRequest(context) {
+  const { request, env } = context;
+  const url = new URL(request.url);
+  const name = url.pathname.replace(/^\/dl\/?/, '');
+  if (name === '' || /^index\.html?$/i.test(name) || name.indexOf('/') >= 0) {
+    return new Response('Not found', {
+      status: 404,
+      headers: { 'content-type': 'text/plain;charset=UTF-8', 'x-robots-tag': 'noindex, nofollow', 'cache-control': 'no-store' }
+    });
+  }
+
+  const map = await dlMap(env, url);
+  if (!map) {
+    return new Response(JSON.stringify({
+      ok: false, error: 'gate_unavailable',
+      msg: 'خدمة الملفات مش متاحة دلوقتي. جرّب تاني بعد شوية.'
+    }), {
+      status: 503,
+      headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'retry-after': '60' }
+    });
+  }
+
+  const part = map[name];
+  if (!part) {
+    return new Response('Not found', {
+      status: 404,
+      headers: { 'content-type': 'text/plain;charset=UTF-8', 'x-robots-tag': 'noindex, nofollow', 'cache-control': 'no-store' }
+    });
+  }
+
+  const paidSet = await paidParts(env, url);
+  const secs = await paidSections(env);
+  const paidHit = isPaid(paidSet, part) ||
+    !!(secs && secs.has(String(part).split('/')[0].toLowerCase()));
+  if (paidHit) {
+    const ok = await isActive(callerToken(request, url));
+    if (!ok) {
+      logDeny(context, name, part);
+      return denied(request);
+    }
+  }
+
+  // A paid file's bytes are not kept in the free tree: they live under /paid-packs/dl/,
+  // which nothing serves without a paying token. This route reads them from there after the
+  // check above, so a paying student still downloads, and a future route change or a listing
+  // bug cannot hand the same bytes out from /dl/.
+  // A paid lesson file is not a static asset either: it is one KV value, read only after the
+  // session check above, so the same bytes are not reachable by asking the site for the file.
+  let res;
+  if (paidHit) {
+    let kvBuf = null;
+    try { kvBuf = await env.AUDIT_KV.get('paid:file:' + name, 'arrayBuffer'); } catch (e) { kvBuf = null; }
+    res = kvBuf ? new Response(kvBuf, { status: 200, headers: { 'content-type': 'application/pdf' } })
+                : new Response('', { status: 404 });
+  } else {
+    res = await env.ASSETS.fetch(request);
+  }
+  if (paidHit && (!res || !res.ok)) {
+    /* A paying student asking for a file that is not there must never look like a locked part:
+       401 means "buy it", this means "we owe you a file". Different status, a body that says
+       which part and which row, and a log line, so this class of fault cannot hide behind a
+       refusal again. */
+    try { console.log(JSON.stringify({ t: 'dl_missing_paid', part, name, upstream: (res && res.status) || 0 })); } catch (e) {}
+    return new Response('missing_file_behind_valid_session\npart=' + part + '\nfile=' + name + '\n',
+      { status: 500, headers: { 'content-type': 'text/plain;charset=UTF-8', 'x-mye-missing': '1',
+        'cache-control': 'no-store', 'x-dl-part': encodeURIComponent(part), 'x-robots-tag': 'noindex, nofollow' } });
+  }
+  if (!res || !res.ok) return res;
+  const h = new Headers(res.headers);
+  if (paidHit) {
+    h.set('cache-control', 'private, max-age=86400');
+    h.set('vary', 'authorization');
+  } else if (!h.has('cache-control')) {
+    h.set('cache-control', 'public, max-age=86400');
+  }
+  h.set('x-content-type-options', 'nosniff');
+  h.set('x-dl-part', encodeURIComponent(part));
+  return new Response(res.body, { status: res.status, statusText: res.statusText, headers: h });
+}

@@ -1,4 +1,4 @@
-const TAGS=new Set(["stories-v1","sakina-v1","lesson-videos-drama-v1"]);
+const TAGS=new Set(["stories-v1","sakina-v1","lesson-videos-drama-v1","tajweed-v1","horror-v1","prophets-v1","lesson-videos-shebl-v1"]);
 const REPO="mye-svg/mye-med";
 const cache=new Map();
 let preferred=null;
@@ -45,7 +45,9 @@ export async function onRequest({request,env}){
   if(!up||up.status===404||up.status===401) return new Response("Not found",{status:404});
   const o=new Headers();
   for(const k of ["content-length","content-range","etag","last-modified"]){const v=up.headers.get(k);if(v)o.set(k,v)}
-  o.set("content-type","audio/mpeg");
+  const CT={mp4:"video/mp4",m4v:"video/mp4",webm:"video/webm",mov:"video/quicktime",jpg:"image/jpeg",jpeg:"image/jpeg",png:"image/png",webp:"image/webp",gif:"image/gif",mp3:"audio/mpeg",m4a:"audio/mp4",wav:"audio/wav",ogg:"audio/ogg",pdf:"application/pdf",vtt:"text/vtt",srt:"text/plain",json:"application/json",txt:"text/plain"};
+  const ext=(f.split(".").pop()||"").toLowerCase();
+  o.set("content-type",CT[ext]||up.headers.get("content-type")||"application/octet-stream");
   o.set("accept-ranges","bytes");
   o.set("cache-control","private, max-age=86400");
   o.set("x-robots-tag","noindex, noarchive");

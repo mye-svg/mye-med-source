@@ -1,4 +1,4 @@
-const TAGS=new Set(["lesson-videos-split720-v1","lesson-videos-paramicro-v1","lesson-videos-pharm-v1","lesson-videos-patcomm-v1","lesson-videos-forgen-v1"]);
+const TAGS=new Set(["lesson-videos-split720-v1","lesson-videos-paramicro-v1","lesson-videos-pharm-v1","lesson-videos-patcomm-v1","lesson-videos-forgen-v1","lesson-videos-pg-v1"]);
 const REPO="mye-svg/mye-med";
 const cache=new Map();
 let preferred=null;
@@ -15,7 +15,7 @@ async function assetMap(tag,tok,idx){
 }
 export async function onRequest({request,env}){
   const u=new URL(request.url);
-  const t=u.searchParams.get("t")||"";
+  const t=u.searchParams.get("t")||u.searchParams.get("r")||"";
   const f=u.searchParams.get("f")||"";
   if(!TAGS.has(t)) return new Response(JSON.stringify({error:"signin"}),{status:401,headers:{"content-type":"application/json","cache-control":"no-store"}});
   if(!/^[A-Za-z0-9._-]+$/.test(f)) return new Response("bad",{status:400});
@@ -45,7 +45,9 @@ export async function onRequest({request,env}){
   if(!up||up.status===404||up.status===401) return new Response("Not found",{status:404});
   const o=new Headers();
   for(const k of ["content-length","content-range","etag","last-modified"]){const v=up.headers.get(k);if(v)o.set(k,v)}
-  o.set("content-type","application/pdf");
+  const ext=(f.split(".").pop()||"").toLowerCase();
+  const CT={pdf:"application/pdf",mp4:"video/mp4",m4v:"video/mp4",mov:"video/quicktime",webm:"video/webm",mp3:"audio/mpeg",m4a:"audio/mp4",wav:"audio/wav",jpg:"image/jpeg",jpeg:"image/jpeg",png:"image/png",webp:"image/webp",gif:"image/gif",svg:"image/svg+xml",txt:"text/plain; charset=utf-8",json:"application/json"};
+  o.set("content-type",CT[ext]||"application/octet-stream");
   o.set("content-disposition","inline");
   o.set("accept-ranges","bytes");
   o.set("cache-control","private, max-age=86400");
