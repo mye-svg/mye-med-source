@@ -98,7 +98,8 @@ prose that pointed at it rewritten. All eight chapters are now in: ch6 and ch7 c
 
 | file | pages | sha256 | note |
 | --- | --- | --- | --- |
-| pgfamilymedicine-ch4-p1-L1-418abcc0.zip (part/fami-ch4-p1-L1.pdf) | 44 | 70e515e6...a282 | 6.116, 24 pass / 4 declared skips / 0 fail. Arrived as a full package with its gate outputs. NICE NG136 checked for verbatim reproduction: no 8-word phrase in common, longest shared run is the guideline's own title (6 words) |
+| pgfamilymedicine-ch4-p1-L1-418abcc0.zip (part/fami-ch4-p1-L1.pdf) | 44 | 70e515e6...a282 |
+| pgfamilymedicine-ch4-p1-L2-27110ab2.zip (part2/fami-ch4-p1-L2.pdf) | 38 | 936339b5...d1b2 | 6.117, 24 pass / 4 declared skips. One source, NICE NG238, facts-only with the UK-only licence recorded; the corpus is truncated at 50,000 characters and sources.json says so | 6.116, 24 pass / 4 declared skips / 0 fail. Arrived as a full package with its gate outputs. NICE NG136 checked for verbatim reproduction: no 8-word phrase in common, longest shared run is the guideline's own title (6 words) |
 
 ## chest ch5 p3
 
