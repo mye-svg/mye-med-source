@@ -39,3 +39,9 @@ today. Recording is no longer the bottleneck; writing is.
 Playback proof through `/gha` for anything in this release: the Function is down on quota, so the check
 that a student can actually hear a file comes after the window. That now applies to the live long
 recordings, not to the three unused uploads.
+
+## loghz-el-ghorfa, for the record
+
+Live with one real episode of **2,244 s = 37.4 minutes** (`loghz-el-ghorfa-e1.mp3`, 26,935,529 bytes).
+That is **under the owner's new 40-minute rule but already shipped**, so it stays exactly as it is. If it
+is ever re-recorded it would need to be longer, not merely different.

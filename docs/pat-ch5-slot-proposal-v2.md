@@ -72,3 +72,27 @@ not improve tonight.
   That is the trade you chose, and it is the right way round: a lesson with extra material inside it beats
   a half-page lesson, and the alternative was a stub.
 - Part 1's 16 real lessons are untouched.
+
+## Correction before cutting: two of the splits cannot be cut at a page boundary
+
+The cuts have to be page-level, because the chapter's PDF cannot be re-flowed without the builder that
+made it. Checked against the subsection start pages:
+
+- **1.4** - 1.4.1 to 1.4.3 all start on p14 and 1.4.4 to 1.4.6 all start on p15. **Cuts cleanly at p14/p15.**
+- **3.1** - 3.1.1 starts on p46, and 3.1.5 and 3.1.6 also start on p46, while 3.1.2 to 3.1.4 run from p46
+  into p47. Both halves occupy **the same two pages**, so no page cut separates them.
+- **3.4** - 3.4.1 starts on p59; 3.4.2 to 3.4.6 all start on p60. The first half runs p59 into p60, the
+  second half is p60, so they **share p60**.
+
+A page cut on either of those would put the same page in two lessons, which is the defect the whole
+exercise exists to avoid. So:
+
+- **3.1 goes whole to p2 L7 Transplant Rejection** (the broader title), and p2 L8 Patterns of Rejection
+  stays a stub.
+- **3.4 goes whole to p3 L2 Complement System** (the broader title), and p3 L3 Complement Deficiencies
+  stays a stub.
+
+That makes the revised table **27 filled and 9 stubs**, not 29 and 7. The two extra stubs are the honest
+cost of not duplicating a page. If the splits are wanted anyway, the only clean way is to cut inside the
+page at the text-block boundary, which means re-rendering those pages rather than extracting them - a
+different job from this one, and not one to start at the end of a deploy night.
