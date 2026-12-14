@@ -393,3 +393,12 @@ Two things to know before repeating it:
 190 rows still name an `en` path that is not in their pack. Those are the
 genuine "listed but not served" rows: a lesson nobody wrote, which is a content
 gap to fill rather than a row to delete.
+
+**A row with no file is a claim about the pack, and the pack is the authority on
+what the part contains - not the row.** On 14 Dec 2026 the renal lane showed that
+five rows listed as "missing lessons" in phys ch3 p3 were restatements of lessons
+already built in that part: two exact title matches, one a truncation of a built
+title, two the same topics in the same sequence. Writing them would have produced
+five duplicate lessons. Before calling a row missing, compare its title against
+the titles the part's own lesson PDFs carry - exact, truncated, or strong word
+overlap - and call the rest unclear rather than missing.
