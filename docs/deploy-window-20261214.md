@@ -43,6 +43,29 @@ Everything below happens in one window, once /apk stops answering the static 404
 The counter is its own commit and its own concern. Reverting it does not touch the pharm
 files, and reverting pharm does not touch the counter.
 
+## Step 4b: take the four emergency redirects out, once the gates are proven alive
+
+The 11:12 rules that stopped the leak also stop a paying student: a `_redirects` rule runs before
+any Function, so no session check happens at all. Once the Functions are back these four are
+duplicates of a working gate and must come out, or the lockout becomes permanent and invisible:
+
+    /dl/msk-*            -> remove (the /dl function gates it)
+    /paid-packs/*        -> remove (functions/paid-packs gates it)
+    /packs/msk-*         -> remove (functions/packs isPaid() gates it)
+    /packs/pgnutrition-* -> remove (same)
+
+These stay, because no Function covers them: /packs/video-links/msk.json,
+/packs/video-links/pgnutrition.json, /packs/qbank/msk.json, /packs/index/msk.json,
+/packs/index/msk.json.bak.rows, /packs/index/pgnutrition.json, /packs/les/msk.json,
+/packs/les/pgnutrition.json, /packs/library/Modules%20and%20Rounds/MSK/*.
+
+Proof, both directions on the same tree:
+- anonymous request to one paid /dl path and one paid pack zip: the refusal must now come from the
+  Function (401 from the gate), not from a 302 to /dl/_blocked;
+- the same request with a paid session: the file arrives.
+
+The window's success criterion is that pair, not "the deploys succeeded".
+
 ## Counter: exact steps
 
 a. Create the database:
