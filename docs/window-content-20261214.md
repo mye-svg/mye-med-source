@@ -51,3 +51,5 @@ The earlier msk L13 built on 6.104 (65cd2a5a) and the Wikipedia-sourced version 
 | file | pages | sha256 | note |
 | --- | --- | --- | --- |
 | pgsurg-ch1-L3-preoperative-assessment-a2549956.pdf | 53 | f94c043d...4579 | 6.110, 28 gates pass / 0 skip / 0 fail. Re-sourced version: replaces any earlier L3 of this lesson. Three CC BY papers; two claims lost their support in the swap and were removed rather than softened |
+
+| clin-ch3-p1-L1-0c5cc91d.pdf | 22 | cb6fcd99...4794 | 6.110, 28 pass / 0 fail, declared page move 20 to 22 (two sections and a drawn plate); three CC BY reviews |
