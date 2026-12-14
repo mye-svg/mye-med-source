@@ -22,13 +22,20 @@ The plain names are already taken, by **different, longer recordings of the same
 Uploading under new names keeps the old audio in place, so pointing the manifest at the new files is
 reversible and nothing was deleted.
 
-## Not done yet, and why
+## The owner's decision: uploaded, verified, NOT adopted
 
-The manifest edit (duration 2452 -> 608, 2780 -> 545, 2809 -> 570, and the three audioUrls moved to the
--192k names) is **not applied**. The live manifest (version 43, identical to the tree copy) shows these
-three series live with the long recordings and with **no `comingSoon` on any episode** - the flag exists
-only at series level, on 29 other series. Whether tonight's ten-minute files replace the long ones or sit
-beside them is the owner's decision and was asked of him directly on 14 Dec.
+Asked and answered on 14 Dec. **The long recordings stay and the manifest does not change.** The live
+episodes are 40 to 47 minutes and he does not want a shorter cut beside them.
 
-Playback proof through `/gha` is also outstanding: the Function is down on quota, so the check that a
-student can actually hear the file comes after the window.
+So the three `-192k` assets sit in the release unused. They are harmless and reversible, and nothing is
+deleted - not the new uploads, not the long recordings.
+
+**The rule that follows, for future work:** no drama episode under 40 minutes. The scripts have to be
+written at length before anything is recorded, and the three remaining episodes are ten-minute scripts
+today. Recording is no longer the bottleneck; writing is.
+
+## Still outstanding
+
+Playback proof through `/gha` for anything in this release: the Function is down on quota, so the check
+that a student can actually hear a file comes after the window. That now applies to the live long
+recordings, not to the three unused uploads.
