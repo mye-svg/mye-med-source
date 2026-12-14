@@ -1,0 +1,27 @@
+part,class,missing,count
+pgchest/1/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+pgchest/1/2,"catalogue lists it, pack does not hold it",3 4 5 6,4
+pgchest/1/3,"catalogue lists it, pack does not hold it",3 4 5 6,4
+pgchest/2/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+pgchest/2/2,"catalogue lists it, pack does not hold it",5 6,2
+pgchest/2/3,"catalogue lists it, pack does not hold it",5 6,2
+pgchest/3/1,"catalogue lists it, pack does not hold it",5 6,2
+pgchest/3/2,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+pgchest/3/3,"catalogue lists it, pack does not hold it",1 3 4 5 6,5
+pgchest/3/3,gap in the pack own numbering,1,1
+pgchest/4/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+pgchest/4/2,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+pgchest/4/3,"catalogue lists it, pack does not hold it",1 3 4 5 6,5
+pgchest/4/3,gap in the pack own numbering,1,1
+pgchest/5/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
+pgchest/5/2,gap in the pack own numbering,1 2 3 4 5 6,6
+pgchest/5/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6 7 8,8
+pgchest/5/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
+pgchest/6/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
+pgchest/6/2,gap in the pack own numbering,1 2 3 4 5 6,6
+pgchest/6/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
+pgchest/6/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
+pgchest/7/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+pgchest/8/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+pgchest/9/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+pgchest/10/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5

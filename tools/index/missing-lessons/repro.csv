@@ -1,0 +1,7 @@
+part,class,missing,count
+repro/2/3,"catalogue lists it, pack does not hold it",12,1
+repro/2/3,gap in the pack own numbering,12,1
+repro/5/1,"catalogue lists it, pack does not hold it",9 10 11 12 13 14 15 17,8
+repro/5/1,gap in the pack own numbering,9 10 11 12 13 14 15 17,8
+repro/5/2,"catalogue lists it, pack does not hold it",10 14,2
+repro/5/2,gap in the pack own numbering,10 14,2

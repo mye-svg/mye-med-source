@@ -1,0 +1,28 @@
+part,class,missing,count
+pgmedicaloncology/1/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+pgmedicaloncology/1/2,"catalogue lists it, pack does not hold it",3 4 5 6,4
+pgmedicaloncology/1/3,"catalogue lists it, pack does not hold it",3 4 5 6,4
+pgmedicaloncology/2/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+pgmedicaloncology/2/2,"catalogue lists it, pack does not hold it",5 6,2
+pgmedicaloncology/2/3,"catalogue lists it, pack does not hold it",1 3 4 5 6,5
+pgmedicaloncology/2/3,gap in the pack own numbering,1,1
+pgmedicaloncology/3/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+pgmedicaloncology/3/2,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+pgmedicaloncology/3/3,"catalogue lists it, pack does not hold it",1 3 4 5 6,5
+pgmedicaloncology/3/3,gap in the pack own numbering,1,1
+pgmedicaloncology/4/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+pgmedicaloncology/4/2,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+pgmedicaloncology/4/3,"catalogue lists it, pack does not hold it",1 3 4 5 6,5
+pgmedicaloncology/4/3,gap in the pack own numbering,1,1
+pgmedicaloncology/5/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
+pgmedicaloncology/5/2,gap in the pack own numbering,1 2 3 4 5 6,6
+pgmedicaloncology/5/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
+pgmedicaloncology/5/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
+pgmedicaloncology/6/2,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
+pgmedicaloncology/6/2,gap in the pack own numbering,1 2 3 4 5 6,6
+pgmedicaloncology/6/3,"catalogue lists it, pack does not hold it",1 2 3 4 5 6,6
+pgmedicaloncology/6/3,gap in the pack own numbering,1 2 3 4 5 6 7 8 9 10 11 12,12
+pgmedicaloncology/7/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+pgmedicaloncology/8/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+pgmedicaloncology/9/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
+pgmedicaloncology/10/1,"catalogue lists it, pack does not hold it",2 3 4 5 6,5
