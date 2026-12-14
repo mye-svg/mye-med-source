@@ -11,17 +11,28 @@ Exit 0 only when every route answers and no paid path is 200.
 """
 import argparse, json, sys, urllib.request, urllib.error
 
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    # A 302 to /dl/_blocked is the block working. Following it would report the 404 behind it
+    # and hide the fact that the rule matched at all.
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+_OPENER = urllib.request.build_opener(NoRedirect)
+
 def get(url, method='GET'):
     req = urllib.request.Request(url, method=method, headers={'user-agent': 'mye-verify-routes'})
     try:
-        with urllib.request.urlopen(req, timeout=25) as r:
+        with _OPENER.open(req, timeout=25) as r:
             return r.status, dict(r.headers)
     except urllib.error.HTTPError as e:
         return e.code, dict(e.headers or {})
     except Exception:
         return 0, {}
 
-# route -> a URL that exercises it and the statuses that mean "the Function answered"
+# route -> a URL that exercises it and the statuses that mean "the Function answered".
+# 302 on a paid path is the _redirects block working, which is a correct answer too.
+# Until the account's daily request limit resets, every Function route answers the static 404;
+# the meaningful comparison is before/after option A inside the window, both with Functions up.
 PROBES = {
     '/':                    ('/', {200}),
     '/apk/*':               ('/apk', {200, 206, 302, 307}),
@@ -31,8 +42,8 @@ PROBES = {
     '/gha':                 ('/gha?t=sakini-v1&f=x', {400, 401}),
     '/lv':                  ('/lv', {200, 400, 404}),
     '/media/manifest':      ('/media/manifest', {200, 404}),
-    '/packs/*':             ('/packs/msk-ch1-p1.zip', {401, 403, 404}),
-    '/paid-packs/*':        ('/paid-packs/msk-ch1-p1.zip', {401, 403, 404}),
+    '/packs/*':             ('/packs/msk-ch1-p1.zip', {302, 401, 403, 404}),
+    '/paid-packs/*':        ('/paid-packs/msk-ch1-p1.zip', {302, 401, 403, 404}),
     '/pf/*':                ('/pf/anat/ch1/p1/en', {200, 206, 401, 404}),
     '/pv':                  ('/pv', {200, 400, 404}),
     '/report':              ('/report', {200, 400, 405}),
