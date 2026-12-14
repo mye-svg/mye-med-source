@@ -30,6 +30,21 @@ def norm(t):
     t = re.sub(r'[^a-z0-9\u0600-\u06ff ]+', ' ', t)
     return re.sub(r'\s+', ' ', t).strip()
 
+JUNK = re.compile(r'(mye[ _\-]?med|mye_n|\bpage\s*\d+\b|^\W*$|^\s*\d+\s*$)', re.I)
+
+def junk_title(t):
+    """A running header or footer captured as a lesson title: the product name, "Page N", a separator
+    or a bare number. pgchest/2/3 lesson 5 appears twice, the second time titled "MYE MED - Page 1".
+    Such a row fails every title match it is put through and is not content."""
+    if not t:
+        return False
+    t = t.strip()
+    if JUNK.search(t):
+        return True
+    if len(re.sub(r'[^a-z0-9\u0600-\u06ff]+', '', t.lower())) <= 3:
+        return True
+    return False
+
 def compatible(a, b):
     if not a or not b:
         return True
@@ -159,6 +174,11 @@ def classify(tree):
                                          'title': r.get('title_en') or '', 'title_ar': r.get('title_ar') or ''})
                         continue
                     t = norm(r.get('title_en'))
+                    if junk_title(r.get('title_en') or ''):
+                        counts['junk title, a header or footer captured'] += 1
+                        rows_out.append({'part': key, 'lesson': n, 'class': 'junk title, a header or footer captured',
+                                         'title': r.get('title_en') or '', 'title_ar': r.get('title_ar') or ''})
+                        continue
                     hit = by_title.get(t)
                     if hit:
                         counts['held, title matches a member'] += 1
@@ -263,7 +283,7 @@ def main():
     print('rows classified: %d' % sum(counts.values()))
     for k in ('held, path resolves', 'held, title matches a member', 'held, position matches a member',
               'duplicate of a held row by title', 'possible duplicate of a held row, title reworded',
-              'genuinely missing', 'no pack for the part', 'gap in the pack numbering'):
+              'junk title, a header or footer captured', 'genuinely missing', 'no pack for the part', 'gap in the pack numbering'):
         print('  %-38s %6d' % (k, counts[k]))
     held = sum(v for k, v in counts.items() if k.startswith('held'))
     dups = counts['duplicate of a held row by title'] + counts['possible duplicate of a held row, title reworded']
@@ -280,6 +300,7 @@ def main():
     if a.csv_dir:
         F = ['part', 'class', 'lesson', 'title', 'title_ar']
         miss = [r for r in rows if r['class'] in ('genuinely missing', 'no pack for the part')] + gaps
+        junk = [r for r in rows if r['class'] == 'junk title, a header or footer captured']
         dup = [r for r in rows if r['class'] in ('duplicate of a held row by title',
                                                  'possible duplicate of a held row, title reworded')]
         pos = [r for r in rows if r['class'] == 'held, position matches a member']
@@ -292,14 +313,15 @@ def main():
         w(os.path.join(a.csv_dir, 'missing-lessons.csv'), miss)
         w(os.path.join(a.csv_dir, 'rows-duplicate-title.csv'), dup)
         w(os.path.join(a.csv_dir, 'rows-held-by-position.csv'), pos)
+        w(os.path.join(a.csv_dir, 'rows-junk-title.csv'), junk)
         by = collections.defaultdict(list)
         for r in miss:
             by[r['part'].split('/')[0]].append(r)
         subs = sorted({r['part'].split('/')[0] for r in rows})
         for s in subs:
             w(os.path.join(a.csv_dir, 'missing-lessons', '%s.csv' % s), by.get(s, []))
-        print('csv: %d missing rows (%d to write + %d gaps), %d duplicates, %d held-by-position, %d subject files'
-              % (len(miss), len(miss) - len(gaps), len(gaps), len(dup), len(pos), len(subs)))
+        print('csv: %d missing rows (%d to write + %d gaps), %d duplicates, %d junk titles, %d held-by-position, %d subject files'
+              % (len(miss), len(miss) - len(gaps), len(gaps), len(dup), len(junk), len(pos), len(subs)))
     return 0
 
 if __name__ == '__main__':
