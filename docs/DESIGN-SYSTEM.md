@@ -305,21 +305,22 @@ Listed, not resolved. Nothing here is a decision for this document.
 8. **Two header treatments.** `identity` paints a navy band with a flat green logo and rectangular
    chips; `style-c` repaints it to the page background with a lime logo, `9px` radius, and pill
    chips. Only the second is visible.
-9. **The font he approved is not in the product.** See the open item in section 12. The shipped
-   surfaces do not agree with each other either: the site loads IBM Plex Sans Arabic, the Android APK
-   carries no font files at all, and the admin panel names Noto Naskh Arabic in its stack without
-   shipping it.
-10. **Dead theme data still ships.** The page still carries the old teal `:root` block and a list of
-    theme presets (`T4b` Ocean Glass, `T7` Violet Night and others) that no picker exposes. A screen
-    that reads `--accent` gets teal, not lime.
+9. **Dead theme data still ships.** The page still carries the old teal `:root` block and a list of
+   theme presets (`T4b` Ocean Glass, `T7` Violet Night and others) that no picker exposes. A screen
+   that reads `--accent` gets teal, not lime.
 
-## 12. Open item: the font he approved is not in the product
+## 12. The font: decided on 2026-12-14, and the one font defect
 
-On 2026-12-10 the owner asked for the typeface from the app-tour reel, exactly
+IBM Plex Sans Arabic is the app's face. Noto Naskh Arabic Bold is not adopted. That is a decision,
+not a drift, and it is closed.
+
+How it got there. On 2026-12-10 the owner asked for the typeface from the app-tour reel, exactly
 (`عاوز الخط زي الفيديو`). It was identified at the time as Noto Naskh Arabic Bold, and he answered
-(`جامده`). That face is not in the product on any surface.
+(`جامده`). The build shipped IBM Plex Sans Arabic instead. On 2026-12-14 he was shown the difference
+and chose to keep what is shipping, in two words: `زي ماحنا`, as we are. So the 10 December approval
+is resolved by the 14 December answer, the product does not change, and nobody should reopen it.
 
-What each surface actually loads, checked on 2026-12-14:
+What each surface loads, checked on 2026-12-14:
 
 | Surface | Arabic face that renders | How it was checked |
 | --- | --- | --- |
@@ -329,14 +330,10 @@ What each surface actually loads, checked on 2026-12-14:
 | Android, native (held back) | the system face: the layouts set `android:fontFamily="sans-serif-condensed"` and there are no font resources | `android-native/app/src/main/res/layout` and `res/values` |
 | Admin panel | Segoe UI, Tahoma, system-ui, with `"Noto Naskh Arabic"` named as a fallback that exists only if the device has it | the font stack in `panel/index.html`, no `@font-face` |
 
-Noto Naskh Arabic Bold exists nowhere in the product: no `@font-face` on the site, no file in the
-APK, and `/vendor/notonaskh-ar-400-700.woff2` returns 404. The name survives in two places that do
-not load it: a dead home layout in `index.html` (`body.on-home[data-ly="L4"]`, from the
-layout-picker era) and the panel's font stack.
+**The one font defect: Android.** The APK carries no font files while its bundled page asks for them,
+so Android renders in the device face and does not look like the site. The fix is to bundle the files
+the page already requests, not to substitute a family: `plexar-400/500/700.woff2` for Arabic, and
+`plexlat-400/500/700.woff2` with `noto-emoji.woff2` for Latin and symbols, or those fall back to the
+device too.
 
-So the question for him is not "which font do you want". It is "the face you approved on 10 December
-is not in the app: do we bundle Noto Naskh Arabic Bold, or keep IBM Plex Sans Arabic and change the
-record". That is his decision, and this document does not make it.
-
-The Android gap stands on its own as a defect: the APK ships no fonts at all, so Android renders in
-the device face while the site renders in IBM Plex Sans Arabic, and the two do not match.
+Nothing else changes. No new font work on any other surface, and no surface gets a different face.
