@@ -168,3 +168,5 @@ resolve to the new members and no row may lose a path it already had.
 | pgfamilymedicine-ch5-p1-L1toL3-0b3606d8.zip (part5_1/L3/fami-ch5-p1-L3.pdf) | 34 | 23a95294...00ef | 6.123, 24 pass / 4 declared skips. One source, NICE NG143, facts-only. The L1 and L2 in this package are byte-identical to the builds already listed | 6.123, green. gov.uk pages with no licence statement recorded as cited-only; the WHO fact sheet cited with no wording reused |
 
 | pgclin-ch5-p1-L1-82d39642.pdf | 22 | ddfbcebb...b9a4 | 6.123, 27 pass / 1 expected skip. New part 5/1, first of six planned. ADD-ONLY: the pack holds a 5-page chapter-level Lessons/L1_EN.pdf that no row points at, and adding the lesson over it would destroy the only copy of that overview, so the lesson goes in beside it under a free name and row 1 points at the new member |
+
+| pgclin-ch5-p1-L2-cb0735d3.pdf | 23 | 93be8c2c...a164 | 6.123, 27 pass / 1 expected skip. New row, part 5/1. The lane found and did not use the StatPearls Gram Staining chapter, which the scan confirms |
