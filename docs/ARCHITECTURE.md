@@ -4,7 +4,7 @@ What exists, what each piece owns, what it may not touch, and how a change to it
 
 Read this before writing code in this repository. It is not a plan and not a template. Every line
 below was taken from the repository or from the live system on 2026-12-14, and where a piece could
-not be found in either place it is listed in section 13 instead of being filled in.
+not be found in either place it is listed in section 14 instead of being filled in.
 
 Rules for the reader:
 
@@ -17,7 +17,7 @@ Rules for the reader:
 
 | Piece | Runs on | Owns | Source |
 | --- | --- | --- | --- |
-| Web app and site | Cloudflare Pages `mye-med` | nothing (static bytes) | live deployment; see 13.1 |
+| Web app and site | Cloudflare Pages `mye-med` | nothing (static bytes) | repo root, section 13 |
 | Site server side | Pages Functions in `site/functions/` | nothing (proxies and gates) | this repo |
 | Database | Cloudflare D1, binding `DB` | accounts, sync, codes, payments | not in any repo; see 13.2 |
 | Auth worker | Worker `mye-med-auth` | the D1 database | not in any repo; see 13.2 |
@@ -47,8 +47,11 @@ worker. Content lives in packs (section 11) and in the release assets.
 Functions read secrets from the Pages environment, and `_headers` keeps a strict Content Security
 Policy in front of the whole origin.
 
-**How a change is verified.** Three gates, in this order, all of them in the repo:
+**How a change is verified.** Four gates. The first one is not about your change, it is about whether
+you are looking at the right code:
 
+0. `tools/deploy/check_shell_drift.py` proves the shell committed in this repo is byte-identical to
+   what production serves (section 13). Run it before you start.
 1. `tools/gate/gate.sh <url>` runs `tools/gate/gate.py` (HTTP and content checks) and
    `tools/gate/gate_browser.mjs` (a real browser pass, console errors included). It prints
    `GATE: OK` or `GATE: BLOCKED` and exits non-zero on a block.
@@ -114,7 +117,7 @@ Function, no Android build, no Windows build has a D1 binding, and none should g
 
 **What it may not touch.** Nothing outside its own tables. Content, packs and media are not in D1.
 
-**How a change is verified.** There is no schema in any repository I can see (section 13.2). Until
+**How a change is verified.** There is no schema in any repository I can see (section 14.1). Until
 that changes, a change to D1 is verified the only way it is possible today: through the auth worker's
 own endpoints, by the panel's security audit page (`/secaudit`), whose login probe sends a quote
 character as an email and fails on a `SQLITE` or `syntax error` reply, and by the account flow
@@ -145,7 +148,7 @@ KV or to any Pages project.
 
 **How a change is verified.** By its callers: the app's sign-in and sync flow, the panel's
 `/secaudit` login probe, and the panel's activation-code path (approve a payment request and the
-code email must arrive). Source is not in the repo (section 13.2), so there is no local test.
+code email must arrive). Source is not in the repo (section 14.1), so there is no local test.
 
 ## 6. The bot worker (`medmaster-bot`)
 
@@ -198,7 +201,7 @@ unindexed.
 change touches. `panel/lib/deploys.js` reads deployment state, so a deploy change is verified by the
 panel showing the new deployment.
 
-**Which copy is live is not documented** (section 13.5): `panel/` here and `panel-src/` in
+**Which copy is live is not documented** (section 14.4): `panel/` here and `panel-src/` in
 `mye-svg/mye-med-media` both hold the panel.
 
 ## 8. The Android app
@@ -324,6 +327,10 @@ The last production deployment at the time of writing was `2026-12-14T05:54Z`. T
 have no Git integration (`source` is empty on every one of them), so a push to this repository does
 not deploy anything.
 
+When a change touches the shell in section 13, the repo files are copied from the repo root over the
+mirror between steps 1 and 2, before the preview is built. The pipeline does not do that for you
+today.
+
 **The Android APK.** Build through the workflow, then `tools/deploy/publish_apk.sh <version> <apk>
 <sha256> --yes`: a **non-draft** release `v<version>` holding an asset named
 `mye-med-android-<version>.apk`. Then sign the manifest with `tools/deploy/sign_manifest.sh` where
@@ -333,24 +340,68 @@ the key lives.
 to `mye-svg/mye-med-installers`, point `version.json` at them (`exe`, `winsize`, `winmd5`, bump
 `content`), then deploy the site.
 
-## 13. Not documented, do not invent
+## 13. The production shell is in this repo
+
+Until today the shell that production serves existed only on the live site. The repo held
+`site/index.html`, a 10.6 MB single-file build that the site does not serve, while the page students
+load was a 661 KB shell that pulled `/css/`, `/js/` and `/vendor/` files no repository contained.
+Every check that compared the repo to production was therefore measuring something other than what
+students load.
+
+The shell is now committed at the paths the site serves it from, so the repo root mirrors the
+production URL space:
+
+| Served path | In the repo |
+| --- | --- |
+| `/` (and `/index.html`, which 308s to `/`) | `index.html` |
+| `/css/app-66770de752.css`, `/css/stylec2.css` | `css/` |
+| `/js/app.js`, `/js/app-7d37b1e974.js`, `/js/exampanel.js`, `/js/vplay.js`, `/js/rchips.js`, `/js/qwhy.js`, `/js/trial.js`, `/js/map-panel.js`, `/js/player-ui.js`, `/js/notes-map.js`, `/js/lesson-map.js` | `js/` |
+| `/vendor/noto-emoji.woff2`, `/vendor/plexar-400/500/700.woff2`, `/vendor/plexlat-400/500/700.woff2` | `vendor/` |
+| `/drama/drama.css` | `drama/drama.css` |
+| `/sw.js`, `/site.webmanifest`, `/favicon-16.png`, `/favicon-32.png`, `/icon-192.png` | same names at the root |
+
+Two rules:
+
+- These files are byte-identical to production. They are the source for the shell now, not a mirror
+  to tidy: do not reformat, rename, minify or reorganise them.
+- `site/index.html` is still the old single-file build, and production does not serve it. Both stay
+  until someone decides which one wins. Do not delete either, and do not "fix" one to match the
+  other.
+
+Not included on purpose: `/data/*` payloads (including `/data/spdfn.js`, which the shell loads as a
+script), `/packs/`, and the rest of the generated content. Those are build artefacts and the deploy
+mirror carries them.
+
+**The drift check.** `tools/deploy/check_shell_drift.py` reads `tools/deploy/live-shell.sha256`, one
+`sha256  <served path>` line per file, fetches each path from `https://mye-med.pages.dev`, and fails
+if the live bytes, the manifest and the repo file disagree.
+
+    tools/deploy/check_shell_drift.py             # exit 0 = the repo copy is what students load
+    tools/deploy/check_shell_drift.py --write     # refresh the copy and the manifest from live
+
+Run it before starting work on a screen. A failure means the repo copy is behind production, and
+anything built on it is built on last week's shell. After a deploy that changed the shell, run
+`--write` and commit the result. Using `--write` to clear a failure without a deploy is how the hole
+reopens.
+
+**What it does not do.** It does not put the shell into the deploy. `publish.sh` deploys the mirror
+rebuilt from live, so a change committed here reaches users by being copied over the mirror before
+the deploy, the same way the other files do. Making the pipeline apply the repo shell automatically
+is a pipeline change and has not been made.
+
+## 14. Not documented, do not invent
 
 These are real gaps. Each one was checked before it was written here, and none of them has an answer
 in the repository or in the live system.
 
-1. **The source of the live web app.** Production's `/` is a 636 KB shell that loads
-   `/css/app-66770de752.css`, `/css/stylec2.css?v=74` and `/js/app.js?v=7f4b53d5`. None of those
-   files exist in any repository I can see. `site/index.html` in this repo is a 10.6 MB single-file
-   build, and production does not serve it. `android-app/tools/make_assets.py` fetches the live files
-   from the site, which is currently the only reliable way to obtain them.
-2. **The auth worker's source and the D1 schema.** Neither is in a repository. The bindings and the
+1. **The auth worker's source and the D1 schema.** Neither is in a repository. The bindings and the
    endpoints in section 5 were read from the live worker and from its callers.
-3. **The `mye-deploy-probe` and `mye-drug-reports` workers.** They exist in the account. No source,
+2. **The `mye-deploy-probe` and `mye-drug-reports` workers.** They exist in the account. No source,
    no documentation, purpose unknown.
-4. **The Pages projects `mye-med-plates` and `mye-med-assets`.** They exist. No source in any repo,
+3. **The Pages projects `mye-med-plates` and `mye-med-assets`.** They exist. No source in any repo,
    purpose unknown.
-5. **Which panel copy deploys.** `panel/` here and `panel-src/` in `mye-svg/mye-med-media` both hold
+4. **Which panel copy deploys.** `panel/` here and `panel-src/` in `mye-svg/mye-med-media` both hold
    it, and neither says which one is uploaded to `mye-ctl-02372ecdc6cf`.
-6. **The `mye-med-media` repository's role.** It holds `android-native/`, `winapp/`, `panel-src/`,
+5. **The `mye-med-media` repository's role.** It holds `android-native/`, `winapp/`, `panel-src/`,
    `media/`, `config/audit` and `scripts/`. It is private and its contents are not described
    anywhere; treat it as source of truth only for the trees named in sections 7 to 9.

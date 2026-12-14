@@ -5,16 +5,18 @@ the app already ships. It does not introduce a design, and it does not settle a 
 has not settled itself: where the shipped surfaces disagree, section 11 lists the disagreement and
 picks nothing.
 
-Every value below is copied from a file that is live today. The source is named next to it:
+Every value below is copied from a file that is live today and is committed in this repository at
+the path the site serves it from (section 13 of `docs/ARCHITECTURE.md`). The source is named next to
+it:
 
-- `identity`: the inline style block in https://mye-med.pages.dev/ that starts with
+- `identity`: the inline style block in `index.html` that starts with
   `/* MYE_N identity layer. Load LAST. Navy + cream paper + one green. */`
-- `style-c`: https://mye-med.pages.dev/css/stylec2.css?v=74, the design layer v2, loaded after the
-  app CSS. Its own header calls it "matte dark + lime; light with olive accent".
+- `style-c`: `css/stylec2.css`, the design layer v2, served at `/css/stylec2.css?v=74` and loaded
+  after the app CSS. Its own header calls it "matte dark + lime; light with olive accent".
 - `android`: `android-native/app/src/main/res/values/colors.xml`, `styles.xml`, `dimens.xml` in
   `mye-svg/mye-med-media`.
 - `panel`: the `:root` block in `panel/index.html`.
-- `drama`: https://mye-med.pages.dev/drama/drama.css
+- `drama`: `drama/drama.css`, served at `/drama/drama.css`.
 
 Where a rule is the owner's instruction rather than a value in a file, it is marked with its date.
 
@@ -242,10 +244,14 @@ where it was written. The same applies to `+`, `-`, `±`, `=`, `≤`, `≥`, `<`
 unit (`5 mg`), and to a Latin abbreviation dropped into Arabic text.
 
 Where it stands in the shipped code: there is no isolate helper and no `unicode-bidi` rule anywhere
-in the app today. The live `/js/app.js`, `/css/app-66770de752.css` and `site/index.html` contain zero
-`U+2068` / `U+2069` characters and no `unicode-bidi` declaration; the app sets `dir` on the root and
-uses nine literal `dir="rtl"` fragments, nothing finer. So this is a rule a new screen applies
-itself, not a utility it can reuse.
+in the app today. `js/app.js`, `css/app-66770de752.css` and `index.html` contain zero `U+2068` /
+`U+2069` characters and no `unicode-bidi` declaration; the app sets `dir` on the root and uses nine
+literal `dir="rtl"` fragments, nothing finer.
+
+The bidi fix in flight does not live in the app. It is applied to the card text itself, so the
+isolates travel with the data and hold whatever the CSS says. Checked on 2026-12-14, the live
+`practical/data.json` carried no isolates yet, so until that deploy lands the rule below is the only
+protection a screen has. A new screen applies it to its own markup; it cannot assume a helper exists.
 
 ## 10. What a new screen must do
 
