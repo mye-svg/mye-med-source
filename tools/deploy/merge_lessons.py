@@ -38,7 +38,10 @@ from check_new_parts import lessons_sig  # noqa: E402
 
 import pymupdf  # noqa: E402
 
-PACK_RE = re.compile(r"^([a-z]+)-ch(\d+)-p(\d+)\.zip$")
+PACK_RE = re.compile(r"^(.+)-ch(\d+)-p(\d+)(?:-[0-9a-f]{8})?\.zip$")
+
+# Below this many pages per lesson, a part's lesson files are stubs, not lessons.
+STUB_AVG_PAGES = 2.0
 
 
 def part_of(zpath):
@@ -64,15 +67,27 @@ def index_parts(tree):
         return {}
 
 
+def split_part_file(f, part):
+    """(zip path or "", loose path or "", member name) for a content-index 'file' value.
+
+    A part whose subject has no loose lesson folder records its document as a zip member:
+        packs/<subj>-ch<c>-p<p>.zip::merged_EN.pdf
+    A part with a loose tree records the loose path, as before. The record says where the
+    document actually is; it does not invent a folder that does not exist.
+    """
+    f = f or ""
+    if "::" in f:
+        zp, member = f.split("::", 1)
+        return zp, "", (member or "merged_EN.pdf")
+    tail = f.split("/p%s/" % part)[-1]
+    return "", f, (tail or "merged_EN.pdf")
+
+
 def merged_target(parts, subj, ch, part):
     """The file the part route serves for this part's EN document."""
     rec = parts.get("%s/%s/%s/EN" % (subj, ch, part)) or {}
-    f = rec.get("file") or ""
-    if f:
-        tail = f.split("/p%s/" % part)[-1]
-        if tail:
-            return tail
-    return "merged_EN.pdf"
+    _zp, _loose, member = split_part_file(rec.get("file"), part)
+    return member
 
 
 def pages(b):
@@ -130,16 +145,56 @@ def replace_entry(zpath, name, data):
     os.replace(tmp, zpath)
 
 
-def write_index_pages(tree, subj, ch, part, n):
+def part_title(tree, subj, ch, part):
+    try:
+        with open(os.path.join(tree, "packs", "index", subj + ".json"), encoding="utf-8") as f:
+            idx = json.load(f)
+        pp = ((idx.get("chapters") or {}).get(str(ch)) or {}).get("parts") or {}
+        return ((pp.get(str(part)) or {}).get("part_en") or "")
+    except Exception:
+        return ""
+
+
+def write_index_pages(tree, subj, ch, part, n, target="merged_EN.pdf"):
+    """State the page count this part's merged EN document really has.
+
+    Creates the entry when the part has none - a part new to the tree used to reach
+    check_new_parts with no record at all and blocked the publish, which made every new
+    part a hand-written entry. This is the component that has just built the document, so
+    it is the one that knows the count and the target. The file value names where the
+    document actually is: the loose path when the subject has a loose tree, otherwise the
+    zip member.
+    """
     p = os.path.join(tree, "content-index.json")
     try:
         with open(p, encoding="utf-8") as f:
             ci = json.load(f)
     except Exception:
         return None
-    rec = (ci.get("partpdfs") or {}).get("%s/%s/%s/EN" % (subj, ch, part))
-    if rec is None:
+    parts = ci.get("partpdfs")
+    if parts is None:
         return None
+    key = "%s/%s/%s/EN" % (subj, ch, part)
+    rec = parts.get(key)
+    if rec is None:
+        loose = "packs/%s/ch%s/p%s/%s" % (subj, ch, part, target)
+        zrel = ""
+        for d in ("packs", "paid-packs"):
+            cand = "%s/%s-ch%s-p%s.zip" % (d, subj, ch, part)
+            if os.path.isfile(os.path.join(tree, cand)):
+                zrel = cand
+                break
+        if os.path.isfile(os.path.join(tree, loose)):
+            where = loose
+        elif zrel:
+            where = zrel + "::" + target
+        else:
+            return None
+        rec = {"file": where, "pages": n, "part_en": part_title(tree, subj, ch, part), "part_ar": ""}
+        parts[key] = rec
+        with open(p, "w", encoding="utf-8") as f:
+            json.dump(ci, f, ensure_ascii=False, separators=(",", ":"))
+        return "created"
     was = rec.get("pages")
     rec["pages"] = n
     with open(p, "w", encoding="utf-8") as f:
@@ -248,9 +303,34 @@ def main():
             # A declared rebuild is rebuilt even when the page count matches: a lesson replaced
             # by a corrected file of the same length leaves a part document that has the right
             # number of pages and the wrong content, which no size check can see.
+            # A part whose lesson FILES are stubs rebuilds to a stub document that equals
+            # its rows perfectly and is still a loss: twenty parts were rebuilt this way on
+            # 13 Dec 2026, replacing real documents with one-page-per-lesson stubs. The
+            # average pages per lesson is the cheapest signal that the lessons are not
+            # written yet, so a pack like that is left alone and named instead of rebuilt.
+            avg = (want / len(names)) if names else 0
+            if avg < STUB_AVG_PAGES:
+                per = ", ".join("%s=%d" % (n.split("/")[-1], max(pages(zf.read(n)), 0)) for n in names)
+                if was:
+                    print("MERGE REFUSED: %s %s - its %d lesson(s) average %.1f pages, so the "
+                          "lessons are stubs; the existing %d-page document is kept. Per lesson: %s"
+                          % (os.path.basename(zpath), target, len(names), avg, was, per))
+                    continue
+                print("MERGE REFUSED: %s %s - its %d lesson(s) average %.1f pages and there is no "
+                      "existing document to keep. Per lesson: %s"
+                      % (os.path.basename(zpath), target, len(names), avg, per))
+                bad += 1
+                continue
             if was == want and why != "declared":
                 print("MERGE OK (already whole): %s %s %d pages = %d lesson pages"
                       % (os.path.basename(zpath), target, was, want))
+                # A part whose document is already whole still needs its content-index entry,
+                # and a part new to the tree has none. Record it here too, so the deploy never
+                # depends on a merge having happened for the entry to exist.
+                if not a.dry:
+                    made = write_index_pages(tree, subj, ch, part, want, target)
+                    if made == "created":
+                        print("INDEX: %s/%s/%s/EN entry CREATED, %d pages" % (subj, ch, part, want))
             else:
                 if a.dry:
                     print("MERGE WOULD REBUILD: %s %s %d -> %d pages (%s, %d lessons)"
@@ -267,7 +347,7 @@ def main():
                     print("MERGED: %s %s %d -> %d pages (%s, %d lessons)"
                           % (os.path.basename(zpath), target, was, got, why, len(names)))
         if not a.dry:
-            was_pages = write_index_pages(tree, subj, ch, part, want)
+            was_pages = write_index_pages(tree, subj, ch, part, want, target)
             print("INDEX: %s/%s/%s/EN pages %s -> %d" % (subj, ch, part, was_pages, want))
     return 1 if bad else 0
 

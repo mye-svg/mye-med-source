@@ -30,7 +30,7 @@ import re
 import sys
 import zipfile
 
-PACK_RE = re.compile(r"^([a-z]+)-ch(\d+)-p(\d+)\.zip$")
+PACK_RE = re.compile(r"^(.+)-ch(\d+)-p(\d+)(?:-[0-9a-f]{8})?\.zip$")
 
 
 def part_of(path):
@@ -108,10 +108,17 @@ def main():
     shards = {}
     rows_out = []
     blocked = 0
+    parsed = 0
     for p in packs:
         bits = part_of(p)
         if not bits:
+            # A pack whose name the pattern cannot read used to be counted as checked and then
+            # silently skipped: the printed number included it and nothing else did. int-med and
+            # anat-planned were invisible to this check for that reason until 14 Dec 2026.
+            print("INDEX PARITY SKIPPED: %s does not read as a part pack name"
+                  % os.path.basename(p))
             continue
+        parsed += 1
         subj, ch, part = bits
         if subj not in shards:
             shards[subj] = load_json(os.path.join(tree, "packs", "index", "%s.json" % subj))
@@ -167,9 +174,9 @@ def main():
                         print("INDEX PARITY BLOCKED: %s %s: %d row(s) name a file the pack does not "
                               "carry, e.g. %s" % (key, lang, len(dead), dead[0]))
                         blocked += 1
-    print("INDEX PARITY: %d pack(s) checked, %d part-language(s) out of parity, "
+    print("INDEX PARITY: %d pack(s) seen, %d parsed as parts, %d part-language(s) out of parity, "
           "%d invisible file(s), %d dead row(s), %d file(s) missing from content-index (counted, not blocked)"
-          % (len(packs), len(rows_out), sum(r[6] for r in rows_out), sum(r[7] for r in rows_out),
+          % (len(packs), parsed, len(rows_out), sum(r[6] for r in rows_out), sum(r[7] for r in rows_out),
              sum(r[8] for r in rows_out)))
     if a.csv:
         with open(a.csv, "w", newline="", encoding="utf-8") as f:

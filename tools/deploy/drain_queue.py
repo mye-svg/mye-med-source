@@ -39,7 +39,7 @@ def kv_put(key, value, meta=None):
 
 def valid_key(k):
     import re
-    return bool(re.match(r'^[a-z]{2,12}/\d{1,2}/\d{1,2}$', k or ''))
+    return bool(re.match(r'^[a-z][a-z0-9_-]{1,30}/\d{1,3}/\d{1,3}$', k or ''))
 
 
 def paths(key):

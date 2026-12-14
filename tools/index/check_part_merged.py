@@ -93,7 +93,7 @@ def pdf_pages_zip(z, name):
 
 def loose_merged(zip_path):
     """merged_*.pdf that sits beside the zip instead of inside it (packs/<s>/ch<C>/p<P>/)."""
-    m = re.match(r"([a-z0-9_]+)-ch(\d+)-p(\d+)\.zip$", os.path.basename(zip_path), re.I)
+    m = re.match(r"(.+)-ch(\d+)-p(\d+)(?:-[0-9a-f]{8})?\.zip$", os.path.basename(zip_path), re.I)
     if not m:
         return []
     d = os.path.join(os.path.dirname(zip_path), m.group(1),
@@ -104,7 +104,7 @@ def loose_merged(zip_path):
 def check(zip_path):
     z = zipfile.ZipFile(zip_path)
     infos = z.infolist()
-    lessons = [i for i in infos if re.match(r"Lessons/L\d+.*\.pdf$", i.filename, re.I)]
+    lessons = [i for i in infos if re.match(r"Lessons/.*(?<![A-Za-z0-9])L0*(\d+)[^/]*\.pdf$", i.filename, re.I)]
     merged = [i for i in infos if re.match(r"merged_.*\.pdf$", i.filename, re.I)]
     if not lessons:
         return "skip"  # a pack without individual lessons has nothing to compare
@@ -162,10 +162,12 @@ def check(zip_path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--packs", required=True, help="the tree's packs directory")
+    ap.add_argument("--packs", required=True, action="append",
+                    help="a pack directory; repeat it to cover paid-packs/ as well")
     ap.add_argument("--zip", action="append", default=[], help="check only these zips (repeatable)")
     a = ap.parse_args()
-    paths = a.zip or sorted(p for p in glob.glob(os.path.join(a.packs, "*-ch*-p*.zip"))
+    paths = a.zip or sorted(p for d in a.packs
+                            for p in glob.glob(os.path.join(d, "*-ch*-p*.zip"))
                             if not re.search(r"-[0-9a-f]{8}\.zip$", p))
     checked = bad = 0
     for p in paths:

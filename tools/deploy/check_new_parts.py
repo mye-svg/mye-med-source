@@ -78,6 +78,22 @@ def lesson_pages(path):
 
 
 
+def lesson_entries(raw):
+    """The lesson rows of a pack's lessons.json, whichever shape it uses.
+
+    About half the packs carry a bare list and about half wrap the rows in an object with a
+    "lessons" key. Iterating the object directly yields strings, so every reader of this
+    file has to unwrap it first.
+    """
+    if isinstance(raw, list):
+        return [e for e in raw if isinstance(e, dict)]
+    if isinstance(raw, dict):
+        rows = raw.get("lessons")
+        if isinstance(rows, list):
+            return [e for e in rows if isinstance(e, dict)]
+    return []
+
+
 def pack_titles(zpath):
     """{lesson number: title_en} from the pack's lessons.json, or None when it has none."""
     try:
@@ -85,13 +101,19 @@ def pack_titles(zpath):
             if "lessons.json" not in zf.namelist():
                 return None
             out = {}
-            for e in json.loads(zf.read("lessons.json")):
+            for e in lesson_entries(json.loads(zf.read("lessons.json"))):
                 # Rebuilt packs number their entries "lesson"; older ones used "n". Reading
                 # only one of the two made every rebuilt pack look untitled, which is why
-                # this rule has to accept both.
+                # this rule has to accept both. Some packs wrap the rows in an object
+                # ({"lessons": [...]}) instead of a bare list: iterating that object yields
+                # its KEYS, so on 14 Dec 2026 every such pack looked untitled and a real
+                # change to peds ch1 p1 was refused as if it carried no titles at all.
                 try:
                     num = e.get("lesson", e.get("n", 0))
-                    out[int(num)] = e.get("title_en") or ""
+                    title = e.get("title_en")
+                    if title is None:
+                        title = e.get("title")
+                    out[int(num)] = title or ""
                 except Exception:
                     pass
             return out
@@ -113,7 +135,7 @@ def lesson_row_numbers(zpath):
             names = zf.namelist()
             if "lessons.json" in names:
                 try:
-                    for e in json.loads(zf.read("lessons.json")):
+                    for e in lesson_entries(json.loads(zf.read("lessons.json"))):
                         num = e.get("lesson", e.get("n"))
                         if num is not None:
                             nums.append(int(num))
@@ -121,7 +143,7 @@ def lesson_row_numbers(zpath):
                     nums = []
             if not nums:
                 for n in names:
-                    m = re.search(r"(?:^|/)L(\d+)[^/]*\.pdf$", n, re.I)
+                    m = re.search(r"(?<![A-Za-z0-9])L0*(\d+)[^/]*\.pdf$", n, re.I)
                     if m:
                         nums.append(int(m.group(1)))
     except Exception:
@@ -181,7 +203,7 @@ def pdf_pages(data):
 
 def merged_state(tree, zpath):
     """(part key, target name, merged pages, lesson sum, lesson count) for a pack, or None."""
-    m = re.match(r"([a-z]+)-ch(\d+)-p(\d+)\.zip$", os.path.basename(zpath))
+    m = re.match(r"(.+)-ch(\d+)-p(\d+)(?:-[0-9a-f]{8})?\.zip$", os.path.basename(zpath))
     if not m:
         return None
     sid, ch, part = m.group(1), m.group(2), m.group(3)
@@ -194,7 +216,11 @@ def merged_state(tree, zpath):
         except Exception:
             parts = {}
     rec = parts.get("%s/%s/%s/EN" % (sid, ch, part)) or {}
-    target = (rec.get("file") or "").split("/p%s/" % part)[-1] or "merged_EN.pdf"
+    f = rec.get("file") or ""
+    if "::" in f:
+        target = (f.split("::", 1)[1] or "merged_EN.pdf")
+    else:
+        target = f.split("/p%s/" % part)[-1] or "merged_EN.pdf"
     with zipfile.ZipFile(zpath) as zf:
         names = en_lesson_names(zf)
         if not names:
@@ -301,9 +327,27 @@ def main():
         with open(a.manifest, encoding="utf-8") as f:
             base = json.load(f) or {}
             before = set(base.get("files") or {})
-    zips = [p for p in sorted(glob.glob(os.path.join(a.tree, "packs", "*-ch*-p*.zip")))
-            if not re.search(r"-[0-9a-f]{8}\.zip$", p)]
-    new = [p for p in zips if os.path.relpath(p, a.tree).replace(os.sep, "/") not in before]
+    # Both roots: a pack we sell is a pack a student opens, and until 14 Dec 2026 this glob
+    # read packs/ only, so a new paid pack was never judged as a new part at all.
+    zips = []
+    for d in ("packs", "paid-packs"):
+        zips += [p for p in sorted(glob.glob(os.path.join(a.tree, d, "*-ch*-p*.zip")))
+                 if not re.search(r"-[0-9a-f]{8}\.zip$", p)]
+    # Published is a fact about the PART, not about which root the zip sits in: a paid part
+    # was recorded in the manifest under packs/ before it moved to paid-packs/, and comparing
+    # paths made every paid pack look new the moment this glob started reading both roots.
+    def part_key_of(path):
+        m = re.match(r"(.+)-ch(\d+)-p(\d+)(?:-[0-9a-f]{8})?\.zip$", os.path.basename(path))
+        return "%s/%s/%s" % m.groups() if m else None
+
+    published_keys = set()
+    for f in before:
+        k = part_key_of(f)
+        if k:
+            published_keys.add(k)
+    new = [p for p in zips
+           if os.path.relpath(p, a.tree).replace(os.sep, "/") not in before
+           and part_key_of(p) not in published_keys]
     # A pack that already exists but whose lessons were rewritten this deploy is the same
     # case as a new one: what a student opens is new. The publisher names those parts in
     # MYE_REBUILT_PARTS (subject/ch/part, comma separated) - hashing 2000 zips to guess
@@ -327,13 +371,20 @@ def main():
             continue
         changed.append(p)
     rows = spartm_rows(a.tree)
-    print("packs: %d, new in this tree: %d, lessons replaced in this tree: %d"
-          % (len(zips), len(new), len(changed)))
+    # Count what was examined, not what was found: a pack whose name the pattern cannot read
+    # used to be inside the first number and outside every check. Paid packs live in
+    # paid-packs/ and are only judged here when the publisher declares them.
+    parsed = [p for p in zips if re.match(r"(.+)-ch(\d+)-p(\d+)(?:-[0-9a-f]{8})?\.zip$", os.path.basename(p))]
+    paid = [p for p in sorted(glob.glob(os.path.join(a.tree, "paid-packs", "*-ch*-p*.zip")))
+            if not re.search(r"-[0-9a-f]{8}\.zip$", p)]
+    print("packs seen: %d (%d parsed as parts), paid-packs seen: %d (judged like any new part), "
+          "new in this tree: %d, lessons replaced in this tree: %d"
+          % (len(zips), len(parsed), len(paid), len(new), len(changed)))
 
     blocked = 0
     for p in new:
         rel = os.path.relpath(p, a.tree)
-        m = re.match(r"([a-z]+)-ch(\d+)-p(\d+)\.zip$", os.path.basename(p))
+        m = re.match(r"(.+)-ch(\d+)-p(\d+)(?:-[0-9a-f]{8})?\.zip$", os.path.basename(p))
         if not m:
             continue
         sid, ch, part = m.group(1), m.group(2), m.group(3)
@@ -432,7 +483,7 @@ def main():
     # Whole-tree debt: counted every run so it cannot be forgotten, never blocking here.
     missing = 0
     for p in zips:
-        m = re.match(r"([a-z]+)-ch(\d+)-p(\d+)\.zip$", os.path.basename(p))
+        m = re.match(r"(.+)-ch(\d+)-p(\d+)(?:-[0-9a-f]{8})?\.zip$", os.path.basename(p))
         if not m:
             continue
         ar, en = zip_langs(p)
