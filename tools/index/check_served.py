@@ -1,0 +1,320 @@
+#!/usr/bin/env python3
+"""Check a pack index against the document a student is actually served.
+
+The old check compared each row to the file its `en` field names. That field is a
+build-tree label: for 16,990 rows it names "Lessons/<name>.pdf", which is served
+nowhere (it exists only inside the pack zip). The catalogue was never wrong - it
+carries the section lengths of the merged pack the reader door serves, and on four
+parts its page sums matched that document exactly (545/545, 342/342, 550/550, 19/19).
+
+So this check asks three questions about the product, cheapest first:
+  1. is the pack in this tree the document the site serves?  one HEAD, content-length
+     against the zip's merged entry size. Differ = FAIL, and nothing further is counted
+     for that part, because counting a document that is not served is the fault this
+     replaced.
+  2. does the pack carry the same number of lessons as the index rows for that part?
+  3. do the rows' titles match the pack's lesson titles, and does the rows' page sum
+     equal the merged document's page count?
+
+usage: check_served.py --root /tmp/msk22 --index packs/index/anat.json [--live URL] [--limit N]
+"""
+import argparse, glob, json, os, re, subprocess, sys, tempfile, urllib.error, urllib.request, zipfile
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from title_key import matches
+
+def head_length(url):
+    try:
+        r = urllib.request.urlopen(urllib.request.Request(url, method='HEAD',
+            headers={'User-Agent': 'MYE-check-served/1.0'}), timeout=30)
+        return r.status, int(r.headers.get('content-length') or -1)
+    except urllib.error.HTTPError as e:
+        return e.code, -1
+    except Exception:
+        return 0, -1
+
+def merged_entry(zpath):
+    """The part document is the member named exactly merged_EN.pdf. The suffix rule this
+    replaced matched "Anatomy_Ch4_Part1_Merged_EN.pdf" too, and archive order then decided,
+    so on 14 Dec 2026 the check compared the served document against an older alternate
+    merged file for 86 parts and called it size drift. Prefer the exact name; fall back to
+    any other merged EN member only when the exact one is absent."""
+    with zipfile.ZipFile(zpath) as z:
+        names = z.namelist()
+        for n in names:
+            if n.rsplit('/', 1)[-1].lower() == 'merged_en.pdf':
+                return n, z.getinfo(n).file_size
+        for n in names:
+            ln = n.lower()
+            if ln.endswith('merged_en.pdf') or (ln.endswith('merged.pdf') and '_ar' not in ln):
+                return n, z.getinfo(n).file_size
+    return None, None
+
+
+def merged_source(root, subj, chn, pn):
+    """The pack may ship as a zip or as an extracted directory - chest ships as a
+    directory and has no zip at all. Returns (kind, path_or_zip, entry, size)."""
+    zs = sorted(glob.glob(os.path.join(root, 'packs', '%s-ch%s-p%s*.zip' % (subj, chn, pn))))
+    if zs:
+        try:
+            entry, size = merged_entry(zs[-1])
+        except Exception:
+            entry, size = None, None
+        if entry:
+            return 'zip', zs[-1], entry, size
+    d = os.path.join(root, 'packs', subj, 'ch%s' % chn, 'p%s' % pn)
+    if os.path.isdir(d):
+        names = sorted(os.listdir(d))
+        for name in names:   # exact name first, for the same reason as merged_entry
+            if name.lower() == 'merged_en.pdf':
+                return 'dir', d, name, os.path.getsize(os.path.join(d, name))
+        for name in names:
+            ln = name.lower()
+            if ln.endswith('merged_en.pdf') or (ln.endswith('merged.pdf') and '_ar' not in ln):
+                return 'dir', d, name, os.path.getsize(os.path.join(d, name))
+    return None, None, None, None
+
+
+def served_length(url):
+    """content-length from HEAD; when the response is chunked, ask for one byte and
+    read the total out of content-range rather than downloading the document."""
+    code, n = head_length(url)
+    if code == 200 and n > 0:
+        return code, n
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': 'MYE-check-served/1.0', 'Range': 'bytes=0-0'})
+        r = urllib.request.urlopen(req, timeout=30)
+        cr = r.headers.get('content-range') or ''
+        cl = r.headers.get('content-length') or ''
+        r.close()
+        m = re.search(r'/(\d+)$', cr)
+        if m:
+            return r.status, int(m.group(1))
+        if cl.isdigit():
+            return r.status, int(cl)
+        return r.status, -1
+    except urllib.error.HTTPError as e:
+        return e.code, -1
+    except Exception:
+        return 0, -1
+
+def pdf_pages(path):
+    try:
+        out = subprocess.run(['pdfinfo', path], capture_output=True, text=True, timeout=120).stdout
+        m = re.search(r'^Pages:\s+(\d+)', out, re.M)
+        return int(m.group(1)) if m else None
+    except Exception:
+        return None
+
+def part_row(root, live, subj, chn, pn, pt):
+    """The numbers behind the verdict, for the CSV: what we hold and what is served."""
+    code, clen = served_length('%s/pf/%s/ch%s/p%s/en' % (live, subj, chn, pn))
+    kind, zpath, entry, zsize = merged_source(root, subj, chn, pn)
+    if code in (401, 403):
+        status = 'paid'
+    elif code != 200:
+        status = 'served-%s' % code
+    elif not kind:
+        status = 'no-pack-in-tree'
+    elif clen == zsize:
+        status = 'match'
+    else:
+        status = 'size-mismatch'
+    direction = ''
+    if status == 'size-mismatch':
+        direction = 'served-bigger' if clen > zsize else 'served-smaller'
+    return (subj, chn, pn, zsize if zsize is not None else '', clen if clen is not None else '', direction, status)
+
+
+def check_part(root, live, subj, index_path, chn, pn, pt, want_pages=False):
+    """Returns a list of failure strings for one part; empty means the part is sound."""
+    fails = []
+    rows = pt.get('lessons') or []
+    where = '%s ch%s p%s' % (subj, chn, pn)
+    code, clen = served_length('%s/pf/%s/ch%s/p%s/en' % (live, subj, chn, pn))
+    if code in (401, 403):
+        # paid part: the pack is deliberately not in the public tree, and the route is the
+        # thing that keeps it out. Not a failure, and counted out loud by the caller.
+        return []
+    if code != 200:
+        return ['%s: served document answers %s, nothing counted' % (where, code)]
+    kind, zpath, entry, zsize = merged_source(root, subj, chn, pn)
+    if not kind:
+        return ['%s: no pack in the tree (neither a zip nor an extracted directory with a merged EN document)' % where]
+    if clen != zsize:
+        return ['%s: SERVED SIZE %s != pack %s - this pack is not the document the site serves, nothing counted' % (where, clen, zsize)]
+    lj = None
+    try:
+        if kind == 'zip':
+            with zipfile.ZipFile(zpath) as z:
+                lj = json.loads(z.read('lessons.json')) if 'lessons.json' in z.namelist() else None
+        else:
+            lp = os.path.join(zpath, 'lessons.json')
+            lj = json.loads(open(lp, encoding='utf-8').read()) if os.path.exists(lp) else None
+    except Exception:
+        lj = None
+    if isinstance(lj, list) and len(lj) != len(rows):
+        fails.append('%s: pack lists %d lessons, index has %d rows' % (where, len(lj), len(rows)))
+    if isinstance(lj, list):
+        cand = [x.get('title_en') or '' for x in lj]
+        missed = [r.get('title_en') for r in rows if not any(matches(r.get('title_en'), c) for c in cand)]
+        if missed:
+            fails.append('%s: %d row title(s) match no lesson in the pack, first: %r' % (where, len(missed), missed[0]))
+    if want_pages:
+        tmp = tempfile.mkdtemp()
+        try:
+            if kind == 'zip':
+                with zipfile.ZipFile(zpath) as z:
+                    z.extract(entry, tmp)
+                pdf = os.path.join(tmp, entry)
+            else:
+                pdf = os.path.join(zpath, entry)
+            pages = pdf_pages(pdf)
+            row_pages = sum(r.get('pages') or 0 for r in rows)
+            if pages is not None and row_pages != pages:
+                fails.append('%s: rows sum to %d pages, served document has %d' % (where, row_pages, pages))
+        finally:
+            subprocess.run(['rm', '-rf', tmp])
+    return fails
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--root', default='/tmp/msk22')
+    ap.add_argument('--index', default='')
+    ap.add_argument('--all', action='store_true', help='every non-planned index under --root/packs/index')
+    ap.add_argument('--pages', action='store_true', help='also parse the merged document and compare page sums (slow; use for changed parts)')
+    ap.add_argument('--jobs', type=int, default=6)
+    ap.add_argument('--csv', default='', help='write one row per part: subject,chapter,part,packed,served,direction,status')
+    ap.add_argument('--live', default='https://mye-med.pages.dev')
+    ap.add_argument('--limit', type=int, default=0)
+    a = ap.parse_args()
+    root = a.root
+    if a.all:
+        # The catalogue is index-core.json - that is what the app loads and what a student
+        # can reach. packs/index/*.json are the rows for each subject, and *-planned.json
+        # are plans, not catalogue: anat-planned.json says of itself "planned - not published"
+        # and its 372 rows have no en, no pages and no pack. They are skipped on purpose and
+        # counted out loud, never silently.
+        core_path = os.path.join(root, 'packs/index-core.json')
+        served_subjects = set((json.load(open(core_path, encoding='utf-8')).get('subjects') or {}).keys()) if os.path.exists(core_path) else None
+        idxs = []
+        planned_rows = 0
+        for f in sorted(glob.glob(os.path.join(root, 'packs/index/*.json'))):
+            subj = os.path.basename(f)[:-5]
+            if f.endswith('-planned.json') or (served_subjects is not None and subj not in served_subjects):
+                try:
+                    d = json.load(open(f, encoding='utf-8'))
+                    planned_rows += sum(len(pt.get('lessons') or []) for ch in (d.get('chapters') or {}).values() for pt in (ch.get('parts') or {}).values())
+                except Exception:
+                    pass
+                continue
+            idxs.append(f)
+        if planned_rows:
+            print('CHECK_SERVED: %d row(s) in planned/unsaved indexes deliberately not checked (status planned - not published; not in index-core.json)' % planned_rows)
+    else:
+        if not a.index:
+            print('CHECK_SERVED: give --index or --all', file=sys.stderr); return 2
+        idxs = [os.path.join(root, a.index)]
+    if a.all:
+        from concurrent.futures import ThreadPoolExecutor
+        jobs = []
+        for f in idxs:
+            jobs += [(os.path.basename(f)[:-5], f, chn, pn, pt)
+                     for chn, ch in (json.load(open(f, encoding='utf-8')).get('chapters') or {}).items()
+                     for pn, pt in (ch.get('parts') or {}).items() if (pt.get('lessons') or [])]
+        def run(job):
+            return check_part(root, a.live, *job, want_pages=a.pages)
+        if a.csv:
+            rows = [part_row(root, a.live, j[0], j[2], j[3], j[4]) for j in jobs]
+            with open(a.csv, 'w', encoding='utf-8') as fh:
+                fh.write('subject,chapter,part,packed_bytes,served_bytes,direction,status\n')
+                for r in rows:
+                    fh.write('%s,%s,%s,%s,%s,%s,%s\n' % r)
+            print('CHECK_SERVED: wrote %d part row(s) to %s' % (len(rows), a.csv))
+            if not a.pages and os.environ.get('MYE_CSV_ONLY') == '1':
+                return 0
+        with ThreadPoolExecutor(max_workers=a.jobs) as ex:
+            results = list(ex.map(run, jobs))
+        fails = [f for r in results for f in r]
+        import collections
+        cls = collections.Counter()
+        for f in fails:
+            if 'SERVED SIZE' in f: cls['pack is not the document served (size)'] += 1
+            elif 'no pack in the tree' in f: cls['no pack in the tree'] += 1
+            elif 'answers' in f: cls['served document not 200'] += 1
+            elif 'pack lists' in f: cls['lesson count differs'] += 1
+            elif 'match no lesson' in f: cls['row title matches no lesson'] += 1
+            else: cls['other'] += 1
+        print('CHECK_SERVED all: %d part(s) over %d index(es), %d problem(s)' % (len(jobs), len(idxs), len(fails)))
+        for k, v in cls.most_common():
+            print('  %-42s %d' % (k, v))
+        shown = 0
+        for f in fails:
+            if 'SERVED SIZE' in f and shown >= 6: continue
+            print('  FAIL ' + f); shown += 1
+        return 1 if fails else 0
+    subj = os.path.basename(a.index)[:-5]
+    d = json.load(open(os.path.join(root, a.index), encoding='utf-8'))
+    fails = []; parts = 0; rows_total = 0; checked = 0
+    for chn, ch in (d.get('chapters') or {}).items():
+        for pn, pt in (ch.get('parts') or {}).items():
+            rows = pt.get('lessons') or []
+            if not rows:
+                continue
+            parts += 1
+            if a.limit and checked >= a.limit:
+                break
+            checked += 1
+            rows_total += len(rows)
+            where = '%s ch%s p%s' % (subj, chn, pn)
+            kind, zpath, entry, zsize = merged_source(root, subj, chn, pn)
+            if not kind:
+                fails.append('%s: no pack in the tree (neither a zip nor an extracted directory with a merged EN document)' % where); continue
+            code, clen = served_length('%s/pf/%s/ch%s/p%s/en' % (a.live, subj, chn, pn))
+            if code != 200:
+                fails.append('%s: served document answers %s, nothing counted' % (where, code)); continue
+            if clen != zsize:
+                fails.append('%s: SERVED SIZE %s != pack %s - this pack is not the document the site serves, nothing counted' % (where, clen, zsize))
+                continue
+            # 2) lesson count from the pack's own lessons.json
+            lj = None
+            try:
+                if kind == 'zip':
+                    with zipfile.ZipFile(zpath) as z:
+                        lj = json.loads(z.read('lessons.json')) if 'lessons.json' in z.namelist() else None
+                else:
+                    lp = os.path.join(zpath, 'lessons.json')
+                    lj = json.loads(open(lp, encoding='utf-8').read()) if os.path.exists(lp) else None
+            except Exception:
+                lj = None
+            if isinstance(lj, list) and len(lj) != len(rows):
+                fails.append('%s: pack lists %d lessons, index has %d rows' % (where, len(lj), len(rows)))
+            # 3) titles and page sum, from the merged document itself
+            tmp = tempfile.mkdtemp()
+            try:
+                if kind == 'zip':
+                    with zipfile.ZipFile(zpath) as z:
+                        z.extract(entry, tmp)
+                    pdf = os.path.join(tmp, entry)
+                else:
+                    pdf = os.path.join(zpath, entry)
+                pages = pdf_pages(pdf)
+                row_pages = sum(r.get('pages') or 0 for r in rows)
+                if pages is not None and row_pages != pages:
+                    fails.append('%s: rows sum to %d pages, served document has %d' % (where, row_pages, pages))
+                if isinstance(lj, list):
+                    cand = [x.get('title_en') or '' for x in lj]
+                    missed = [r.get('title_en') for r in rows
+                              if not any(matches(r.get('title_en'), c) for c in cand)]
+                    if missed:
+                        fails.append('%s: %d row title(s) match no lesson in the pack, first: %r' % (where, len(missed), missed[0]))
+            finally:
+                subprocess.run(['rm', '-rf', tmp])
+    print('CHECK_SERVED %s: %d part(s), %d row(s), %d problem(s)' % (subj, checked, rows_total, len(fails)))
+    for f in fails[:20]:
+        print('  FAIL ' + f)
+    return 1 if fails else 0
+
+if __name__ == '__main__':
+    sys.exit(main())

@@ -24,7 +24,11 @@ import sys
 def scan(tree):
     out = {}
     for root, dirs, files in os.walk(tree):
-        dirs[:] = [d for d in dirs if d not in (".git", "node_modules")]
+        # .wrangler is the build's own scratch space (dev KV state, bundled worker, account id).
+        # It was uploaded by every deploy until 14 Dec 2026 and served at guessable paths.
+        # It is not content and no student opens it: never record it, so the deletion check
+        # does not treat its removal as a loss, and never re-add it silently.
+        dirs[:] = [d for d in dirs if d not in (".git", "node_modules", ".wrangler")]
         for fn in files:
             p = os.path.join(root, fn)
             rel = os.path.relpath(p, tree).replace(os.sep, "/")
@@ -47,7 +51,12 @@ def main():
     if a.action == "record":
         os.makedirs(os.path.dirname(a.manifest) or ".", exist_ok=True)
         with open(a.manifest, "w", encoding="utf-8") as f:
-            json.dump({"files": now}, f, sort_keys=True)
+            json.dump({"files": now,
+                       "excluded_prefixes": [".wrangler/"],
+                       "note": "recorded 14 Dec 2026 from the live deployment's own file map "
+                               "(production 345d3c77): drop list empty, 17 build-time additions "
+                               "named, .wrangler/ removed on purpose"},
+                      f, sort_keys=True)
         print("manifest recorded: %d files from %s" % (len(now), a.tree))
         return 0
 
