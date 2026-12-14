@@ -8,8 +8,8 @@ reported instead of being placed.
 
 | file | pages | sha256 | status |
 | --- | --- | --- | --- |
-| /downloads/MYE-pharm-ch1-v2-1fe11669.pdf | 102 | 9121fe2f...83fc | verified, card row 102 |
-| /downloads/MYE-pharm-ch2-fa710fcf.pdf | 111 | e7fb5e05...1bd2 | verified, card row 111 | HELD 14 Dec - p15 Figure 4: the connector passes through the "70 to 80%" label. Not shipping tonight; ch1 goes alone |
+| /downloads/MYE-pharm-ch1-v2-1fe11669.pdf | 102 | 9121fe2f...83fc | verified, card row 102 | HELD 14 Dec - same-page "(continued)" captions on p19 Table 3, p58 Table 15, p76 Table 21 (the kit continued_captions() detector flags exactly these three). Ships only if the pharm lane rebuilds it clean before 00:00 |
+| /downloads/MYE-pharm-ch2-fa710fcf.pdf | 111 | e7fb5e05...1bd2 | verified, card row 111 | HELD 14 Dec - p15 Figure 4: the connector passes through the "70 to 80%" label, and the chapter prints nine tables in fragments on one page with a false "(continued)" caption (p11, 17, 37, 43, 46, 57, 62, 63, 74) |
 | /downloads/MYE-pharm-ch3-d94828f5.pdf | 171 | bd650f25...ef91 | verified, card row 171, replaces the live 100-page 6.9 pt file | WITHDRAWN - credits 14 CC BY-SA images (8 at 3.0, 6 at 4.0); share-alike in a paid product is out until the lane removes them. The live 100-page 6.9 pt ch3 therefore stays live another day |
 
 The 101-page ch1 v2 and the 10:49 ch2 are superseded and must not be picked. The live 100-page ch3
