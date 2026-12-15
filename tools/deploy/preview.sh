@@ -7,6 +7,7 @@ MIRROR="${MYE_MIRROR:-/tmp/prodD}"
 # lives in /tmp/wr and pages_deploy.sh already points there; override with WR if it moves.
 WR="${WR:-/tmp/wr/node_modules/.bin/wrangler}"
 [ -x "$WR" ] || { echo "PREVIEW REFUSED: no wrangler at $WR" >&2; exit 2; }
+HERE="$(cd "$(dirname "$0")" && pwd)"   # absolute before the cd below, or fpr.sh resolves inside the tree
 cd "$MIRROR" || exit 1
 export CLOUDFLARE_API_TOKEN=$(cat /home/sandbox/.vault/cloudflare-api-token-677521/password)
 URL=$("$WR" pages deploy . --project-name=mye-med --branch gate --commit-dirty=true 2>&1 | grep -oE 'https://[a-z0-9]+\.mye-med\.pages\.dev' | head -1)
@@ -15,7 +16,7 @@ URL=$("$WR" pages deploy . --project-name=mye-med --branch gate --commit-dirty=t
 # only output was a file no script created, so the supported route could not be walked at all
 # on 15 Dec 2026. The value is fpr.sh's whole line, because that is what pages_deploy compares
 # the verdict against.
-python3 - "$URL" "$(bash "$(dirname "$0")/fpr.sh")" <<'JSON'
+python3 - "$URL" "$(bash "$HERE/fpr.sh")" <<'JSON'
 import json, sys
 json.dump({"url": sys.argv[1], "fingerprint": sys.argv[2]}, open("/tmp/preview-fingerprint.json", "w"))
 JSON
