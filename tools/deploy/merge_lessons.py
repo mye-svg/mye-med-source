@@ -225,6 +225,36 @@ def replace_entry(zpath, name, data):
     os.replace(tmp, zpath)
 
 
+def sync_loose(tree, subj, ch, part, zpath, target="merged_EN.pdf"):
+    """Keep the loose copy of the part document the same bytes as the zip member.
+
+    15 Dec 2026: 22 of the 494 parts with a loose tree carried a loose merged_EN.pdf shorter
+    than their own lessons - metab/1/1 was 36 pages against 550 - while /pf served the whole
+    zip member. The loose file is a second copy that nothing rebuilt: content-index.json names
+    it in all 1,503 partpdfs entries and it is fetchable at its static path, so it goes stale in
+    public exactly as 1_Explanation_EN.pdf did. A merge now updates it too.
+    """
+    loose = os.path.join(tree, "packs", subj, "ch%s" % ch, "p%s" % part, target)
+    if not os.path.isfile(loose):
+        return None
+    try:
+        with zipfile.ZipFile(zpath) as zf:
+            data = zf.read(target)
+    except Exception:
+        return None
+    try:
+        old = os.path.getsize(loose)
+        if old == len(data):
+            with open(loose, "rb") as f:
+                if f.read() == data:
+                    return "same"
+        with open(loose, "wb") as f:
+            f.write(data)
+        return "written:%d->%d" % (old, len(data))
+    except Exception as e:
+        return "error:%s" % e
+
+
 def part_title(tree, subj, ch, part):
     try:
         with open(os.path.join(tree, "packs", "index", subj + ".json"), encoding="utf-8") as f:
@@ -411,6 +441,9 @@ def main():
                     made = write_index_pages(tree, subj, ch, part, want, target)
                     if made == "created":
                         print("INDEX: %s/%s/%s/EN entry CREATED, %d pages" % (subj, ch, part, want))
+                    lo = sync_loose(tree, subj, ch, part, zpath, target)
+                    if lo and lo.startswith("written"):
+                        print("LOOSE SYNCED: %s/%s/%s %s" % (subj, ch, part, lo))
             else:
                 if a.dry:
                     print("MERGE WOULD REBUILD: %s %s %d -> %d pages (%s, %d lessons)"
@@ -440,6 +473,9 @@ def main():
                               % (os.path.basename(zpath), target))
         if not a.dry:
             was_pages = write_index_pages(tree, subj, ch, part, want, target)
+            lo = sync_loose(tree, subj, ch, part, zpath, target)
+            if lo and lo.startswith("written"):
+                print("LOOSE SYNCED: %s/%s/%s %s" % (subj, ch, part, lo))
             print("INDEX: %s/%s/%s/EN pages %s -> %d" % (subj, ch, part, was_pages, want))
     return 1 if bad else 0
 
