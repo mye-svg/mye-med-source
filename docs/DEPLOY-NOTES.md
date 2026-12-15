@@ -696,3 +696,14 @@ reads the same thing the reader gets.
   3. the pack's own lessons.json still listed 5 lessons with `en` at L2..L7, so merge_lessons
      built a 144-page merged; rewriting lessons.json from the source and re-running gave 170;
   4. the index row's `files` list still named L2..L7 and had to be replaced with the members.
+
+## phys ch6 p3: its served part document is not a merge of its own lessons
+
+Measured 15 Dec 2026 while testing tools/deploy/assemble_part.py: /packs/phys-ch6-p3.zip
+carries 18 lesson stubs of 2 pages each (36 pages) and its merged_EN.pdf is 5 pages. An
+assembly of those same 18 lessons merges to 36 pages, so the served document is not a
+short merge of this pack's lessons - it is a merge of something else.
+
+Not chased. The lane's rebuilt lessons replace the document when they arrive, and
+assemble_part.py builds the honest merge at that point. Recorded so nobody reads the
+5-page file as "the merge lost content" and rebuilds it by hand.
