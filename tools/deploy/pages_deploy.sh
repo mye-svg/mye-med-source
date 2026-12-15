@@ -90,7 +90,7 @@ if [ "$STAGE" = "deploy" ] && [ "${MYE_MANUAL_RECOVERY:-0}" != "1" ] && [ -z "$D
       exit 26
     fi
   fi
-elif [ "$STAGE" = "deploy" ]; then
+elif [ "$STAGE" = "deploy" ] && [ "${MYE_MANUAL_RECOVERY:-0}" = "1" ]; then
   echo "GATE BYPASSED: MYE_MANUAL_RECOVERY=1 - this deploy did NOT check a gate verdict"
 fi
 
