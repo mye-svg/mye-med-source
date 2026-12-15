@@ -707,3 +707,31 @@ short merge of this pack's lessons - it is a merge of something else.
 Not chased. The lane's rebuilt lessons replace the document when they arrive, and
 assemble_part.py builds the honest merge at that point. Recorded so nobody reads the
 5-page file as "the merge lost content" and rebuilds it by hand.
+
+## A deploy that carries no lesson is allowed by name (15 Dec 2026)
+
+`pages_deploy.sh --deploy-only` now refuses unless a PASS gate verdict exists for this tree
+(exit 24 when there is none, 25 when the verdict is FAIL, 26 when the content changed since
+the gate ran, with the failing gate named in the output). The path that made this necessary
+was `--manual --deploy-only`, which skipped the gates entirely and never read the verdict.
+
+A deploy that carries no lesson does not need a lesson gate. Those are allowed by name:
+
+    MYE_DEPLOY_CLASS=data    # site-only data merge
+    MYE_DEPLOY_CLASS=media   # media upload
+    MYE_DEPLOY_CLASS=notes   # notes-book chapter
+
+and each prints `DEPLOY CLASS: <class> - no lesson gate required for this deploy`. An
+unknown class is refused at exit 27, so a typo cannot become a bypass.
+
+`MYE_MANUAL_RECOVERY=1` is the separate, louder hatch for a real recovery deploy; it prints
+`GATE BYPASSED: MYE_MANUAL_RECOVERY=1 - this deploy did NOT check a gate verdict`. It is not
+a substitute for a class, and a class is not a substitute for it: one says "no lesson gate
+applies", the other says "I bypassed the gate".
+
+`publish_part.sh` calls `pages_deploy.sh --manual`, so a rebuilt part now needs a verdict too.
+That is the rule working, not an accident: a part publish is a lesson publish.
+
+Still missing, and named here so it is not mistaken for done: the verdict carries one PASS
+for the whole tree, so it cannot yet say "lesson X failed" and cannot tell a FAIL from an
+EXPECTED skip or the 6.299 undeclared-plate class at the lesson level.
