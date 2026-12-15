@@ -49,10 +49,20 @@ cd "$MIRROR" || { echo "PUBLISH REFUSED: mirror $MIRROR missing"; exit 13; }
 # Functions bundle, and the deploy tree is the only place the Functions exist (/tmp/src has no
 # functions/ directory at all). Deploying a checkout would delete functions/dl - the paid-lesson gate -
 # and every other Function on the site. Refuse before anything else happens.
-if [ ! -f "$MIRROR/functions/dl/[[path]].js" ] || [ ! -f "$MIRROR/functions/_middleware.js" ]; then
-  echo "PUBLISH REFUSED: $MIRROR has no functions/dl/[[path]].js and no functions/_middleware.js."
-  echo "  A deploy from this source would remove every Function, including the paid-lesson gate."
-  echo "  Deploy from the tree that carries them, never from a git checkout."
+# 15 Dec 2026: four named Functions, not two. dl is the paid gate, _middleware sets the headers,
+# pf is the lesson reader and packs serves the zips - a tree missing any of them publishes a site
+# where that surface silently 404s. The repo keeps all of this under site/ and its default branch
+# (main) has seven Functions and no dl at all, so a checkout fails this check by design.
+FNMISSING=""
+for f in "functions/dl/[[path]].js" "functions/_middleware.js" "functions/pf/[[path]].js" "functions/packs/[[path]].js"; do
+  [ -f "$MIRROR/$f" ] || FNMISSING="$FNMISSING $f"
+done
+if [ -n "$FNMISSING" ]; then
+  echo "PUBLISH REFUSED: $MIRROR is missing:$FNMISSING"
+  echo "  A deploy from this source would remove Functions the site runs: the paid-lesson gate, the"
+  echo "  lesson reader, the pack handler. Deploy from the tree that carries them (its root is the"
+  echo "  site tree, functions/ at the top), never from a git checkout - and never from origin/main,"
+  echo "  which has seven Functions and no dl. See docs/deploy-from-where-20261214.md."
   exit 28
 fi
 
