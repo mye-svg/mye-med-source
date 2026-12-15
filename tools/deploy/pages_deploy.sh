@@ -73,7 +73,13 @@ esac
 
 # Plan-only: prove which class a deploy runs under without uploading anything.
 if [ "${MYE_DEPLOY_PLAN_ONLY:-0}" = "1" ]; then
-  echo "PLAN ONLY: would deploy $TREE to ${PROJECT:-mye-med} as ${DEPLOY_CLASS:-lesson} (nothing uploaded)"
+  if [ -n "$DEPLOY_CLASS" ]; then
+    echo "PLAN ONLY: would deploy $TREE to ${PROJECT:-mye-med} as $DEPLOY_CLASS - no lesson gate applies (nothing uploaded)"
+  elif [ "${MYE_MANUAL_RECOVERY:-0}" = "1" ]; then
+    echo "PLAN ONLY: would deploy $TREE to ${PROJECT:-mye-med} with GATE BYPASSED (MYE_MANUAL_RECOVERY=1) - nothing uploaded"
+  else
+    echo "PLAN ONLY: would deploy $TREE to ${PROJECT:-mye-med} as a lesson deploy - requires a PASS verdict bound to this tree, and is refused if that verdict is missing, stale or FAIL (nothing uploaded)"
+  fi
   exit 0
 fi
 if [ "$STAGE" = "deploy" ] && [ "${MYE_MANUAL_RECOVERY:-0}" != "1" ] && [ -z "$DEPLOY_CLASS" ]; then
