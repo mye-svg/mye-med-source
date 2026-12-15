@@ -38,12 +38,15 @@ line is not found. So the Store build's behaviour is a visible line in the file 
 packaging step, not a silent `return;` inside `setupUpdater` — which is what it used to be, and why
 the Store build verified nothing at all for a while.
 
-The Store build does not self-update: a packaged app that downloads and runs its own installer
-installs a second, unpackaged copy beside itself, and the Store delivers updates to packaged apps.
-Policy check, 15 Dec 2026, Microsoft Store Policies v7.20 (effective 22 Oct 2026): 10.2.5 requires
-install-and-update-only-through-the-Store for **game products and Xbox** products; nothing in the
-policies requires it of a non-game app. So this is a product decision we make on purpose, not a
-policy obligation we are dodging.
+The Store build does not self-update, for a product reason that does not depend on any rule
+changing: **a packaged app that downloads and runs its own installer installs a second, unpackaged
+copy beside itself**, and the student then has two apps, one of which the Store knows nothing
+about. The Store also delivers updates to packaged apps already.
+
+Policy was checked so nobody has to guess later: Microsoft Store Policies v7.20 (effective
+22 Oct 2026), clause 10.2.5, requires install-and-update-only-through-the-Store for **game
+products and Xbox** products — nothing there requires it of a non-game app. That clause may change;
+the second-copy problem will not.
 
 ## Timeouts
 
