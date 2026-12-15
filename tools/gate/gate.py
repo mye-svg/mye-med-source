@@ -95,7 +95,11 @@ if st == 200:
     try:
         d = json.loads(body.decode("utf-8", "replace"))
         for im in [i["img"] for v in d.values() for i in v["items"] if i.get("img")][:3]:
-            samples.append((BASE + im, ".png"))
+            # An img field may be a path or a whole URL: the media host is a separate origin
+            # (mye-med-assets.pages.dev). Prefixing unconditionally produced verdict lines like
+            # "https://<preview>https://mye-med-assets.pages.dev/practical/img/..." - an
+            # unverified check nobody can look up, which is the one thing a verdict must not do.
+            samples.append((im if im.startswith(("http://", "https://")) else BASE + im, ".png"))
     except Exception as e:
         warns.append("data.json parse failed: %s" % e)
 else:

@@ -787,3 +787,40 @@ identical), which is why the served 66 and 72 pages were 33 and 36 pages read tw
 others. Re-merging all 21 from disk membership returned 17 of them page-for-page identical to
 what was already served: the omission lived in the manifest, and the documents had been built
 from the files. The lesson: measure the document, not the index that describes it.
+
+## The front door was nailed shut: why a day of deploys used the recovery hatch (15 Dec 2026)
+
+Read this before concluding that the hatch was laziness. For a day, every deploy went through
+`pages_deploy.sh --manual --deploy-only` because the supported route could not succeed. Five
+separate faults, each fatal on its own, none of them the deploy's content:
+
+1. `publish.sh` moved the gate verdict away (`mv "$VERDICT" "$VERDICT.used.<ts>"`) *before*
+   calling `pages_deploy.sh`, which then looked for that same path, found nothing and refused
+   with "no gate verdict - run publish.sh". The deploy stage could never work. The verdict is
+   now retired after the deploy, so it stays single use without hiding it from the step that
+   has to read it.
+2. `preview.sh` pointed at an npx cache path that no longer existed, so it cd'd into the tree,
+   ran nothing and printed no URL: a preview that silently did not happen.
+3. Nothing in the repo wrote `/tmp/preview-fingerprint.json`, and `gate_run.sh` refuses without
+   it (exit 24). The pipeline had a step whose only output was a file no script created.
+   `preview.sh` now writes it, with `fpr.sh`'s whole line, because that is what `pages_deploy`
+   compares the verdict against.
+4. `check_served.py` was called with no `--baseline`, so all 76 pre-existing findings counted
+   as new and the gate could never pass. A gate that can never pass is not a gate; it is a
+   reason to use the hatch. The baseline is now passed and printed with its own path, mtime,
+   sha256 and count, and anything absent from it still refuses.
+5. The seal's stat list included `.wrangler/cache/pages.json`, which every wrangler run
+   rewrites, so the seal refused 586 files the deploy itself had touched.
+
+**The sandbox kills detached processes.** `setsid nohup ... &` returns, and the child is
+terminated the moment the call ends ("detached child processes were terminated after bash
+returned"). So the two-minute tool-call limit is the sandbox's, not just the call's, and
+"start it and walk away" is not available here. What is available is making the steps fit:
+`fpr.sh` hashed 16,426 files one at a time (57 s, most of what pushed `gate_run.sh` over the
+limit) and now hashes eight at a time (34 s), with the digest for the same tree proven
+unchanged (32764f80 before and after) so the speed changed and the measurement did not.
+
+**A verdict must be readable by the person who acts on it.** `gate.py` built its media samples
+as `BASE + img`, and an `img` field that is already a whole URL on the separate media origin
+produced `https://<preview>https://mye-med-assets.pages.dev/practical/img/...` in the
+UNVERIFIED list: a check nobody can look up, which is the one thing a verdict must not do.
