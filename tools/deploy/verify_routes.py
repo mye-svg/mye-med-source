@@ -35,18 +35,21 @@ def get(url, method='GET'):
 # the meaningful comparison is before/after option A inside the window, both with Functions up.
 PROBES = {
     '/':                    ('/', {200}),
-    '/apk/*':               ('/apk', {200, 206, 302, 307}),
+    # A Function that answers is the point, not a particular status. /apk with no file name
+    # answers 400 "bad", /lv with no valid tag answers 401, /report only accepts POST - all
+    # three are the Function running, and the static 404 is what a broken route looks like.
+    '/apk/*':               ('/apk', {200, 206, 302, 307, 400}),
     '/dl/*':                ('/dl/surg-ch1-p1-L1.pdf', {200, 206, 401}),
     '/dlc':                 ('/dlc', {405}),          # GET is refused by the counter itself
     '/exe/*':               ('/exe/latest.yml', {200}),
     '/gha':                 ('/gha?t=sakini-v1&f=x', {400, 401}),
-    '/lv':                  ('/lv', {200, 400, 404}),
+    '/lv':                  ('/lv', {200, 400, 401, 404}),
     '/media/manifest':      ('/media/manifest', {200, 404}),
     '/packs/*':             ('/packs/msk-ch1-p1.zip', {302, 401, 403, 404}),
     '/paid-packs/*':        ('/paid-packs/msk-ch1-p1.zip', {302, 401, 403, 404}),
     '/pf/*':                ('/pf/anat/ch1/p1/en', {200, 206, 401, 404}),
     '/pv':                  ('/pv', {200, 400, 404}),
-    '/report':              ('/report', {200, 400, 405}),
+    '/report':              ('/report', {200, 400, 403, 405}),
     '/tools-audit/*':       ('/tools-audit/x', {401, 403, 404}),
 }
 

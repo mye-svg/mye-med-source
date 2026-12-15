@@ -70,6 +70,7 @@ def main():
     ap.add_argument('--part', default='msk/ch1/p1', help='a paid part for the /pf probe')
     ap.add_argument('--dl-name', default='msk-ch1-p1.pdf', help='a paid /dl name')
     ap.add_argument('--expect-wallet', default='01554979577')
+    ap.add_argument('--student-email', default='', help='the test account address, needed to undo the entitlement')
     ap.add_argument('--apply', action='store_true')
     a = ap.parse_args()
     cookie = open(a.panel_cookie).read().strip()
@@ -92,6 +93,7 @@ def main():
               % (a.section, baseline or '[]'))
         return 0
 
+    code_id = ''
     want = baseline + [a.section]
     try:
         print('\nSTEP 1  switch %s on through the panel API' % a.section)
@@ -119,6 +121,7 @@ def main():
         if not codes:
             raise SystemExit(3)
         code = codes[0]['code']
+        code_id = codes[0].get('id', '')
 
         print('\nSTEP 5  a student redeems it')
         st, _, raw = r.student('/pay/redeem', 'POST', {'code': code})
@@ -142,11 +145,34 @@ def main():
         st2, _, _ = call(a.site, '/dl/%s' % a.dl_name)
         r.step('dl without token', st2 in (302, 401, 403), 'status %s' % st2)
     finally:
-        print('\nRESTORE  put the paid list back exactly as it was: %s' % (baseline or '[]'))
+        print('\nRESTORE 1/3  the paid list goes back exactly as it was: %s' % (baseline or '[]'))
         st, _, raw = r.panel('/admin/api/pay/cfg', 'POST', {'paid': baseline})
         st2, _, raw2 = r.panel('/admin/api/pay/state')
         back = list(jget(raw2).get('cfg', {}).get('paid') or [])
-        r.step('restored', back == baseline, 'paid now %s' % back)
+        r.step('paid list restored', back == baseline, 'paid now %s' % back)
+
+        print('\nRESTORE 2/3  the entitlement this run wrote is removed, not left behind')
+        if not a.student_email:
+            print('  SKIP  no --student-email given: the entitlement CANNOT be undone by this run')
+            r.fails.append('entitlement not undone')
+        else:
+            st, _, raw = r.panel('/admin/api/pay/cancel-sub', 'POST', {'email': a.student_email})
+            r.step('cancel-sub', st == 200 and jget(raw).get('ok'), 'status %s' % st)
+            st, _, raw = r.panel('/admin/api/pay/lookup?email=' + a.student_email)
+            j = jget(raw)
+            r.step('lookup shows nothing active', j.get('active') is False,
+                   'active %r until %r' % (j.get('active'), j.get('until')))
+            try:
+                st, _, raw = r.panel('/admin/api/pay/revoke', 'POST', {'id': code_id})
+                print('  revoke the used code: status %s (not required for the entitlement, kept for tidiness)' % st)
+            except Exception as e:
+                print('  revoke the used code failed: %s' % e)
+
+        print('\nRESTORE 3/3  the student is asked directly, through their own token')
+        st, _, raw = r.student('/pay/me')
+        j = jget(raw)
+        r.step('student sees nothing active', j.get('active') is False,
+               'active %r until %r' % (j.get('active'), j.get('until')))
 
     print('\n%s' % ('CHAIN PASSED' if not r.fails else 'CHAIN FAILED at: ' + ', '.join(r.fails)))
     return 0 if not r.fails else 1
