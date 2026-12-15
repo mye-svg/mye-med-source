@@ -111,9 +111,22 @@ def en_lessons(zf):
                 order.append(n)
     except Exception:
         order = []
+    # A lesson member is one whose filename carries a lesson number: 1_Explanation_EN and
+    # 7b_References_EN are part furniture, not lessons, and must not be merged as if they were.
+    on_disk = sorted(n for n in names
+                     if re.search(r"(^|/)(Lessons/)?.*_EN\.pdf$", n, re.I)
+                     and re.search(r"(?:^|[_-])L\d+", os.path.basename(n), re.I))
     if not order:
-        order = sorted(n for n in names
-                       if re.search(r"(^|/)Lessons/.*_EN\.pdf$", n, re.I))
+        return on_disk
+    # lessons.json is an ORDER, not the membership list. On 15 Dec 2026 phys ch2 p1's merged was two
+    # lessons short because lessons.json did not list L11 and L14: the merge took its member list from
+    # the manifest and silently dropped files sitting in the same zip. A lesson file that exists is
+    # part of the part, whatever the index says.
+    missing = [n for n in on_disk if n not in order]
+    if missing:
+        print("MERGE MEMBER ADDED (not in lessons.json): %s"
+              % ", ".join(os.path.basename(n) for n in missing[:8]))
+        order = order + missing
     return order
 
 
