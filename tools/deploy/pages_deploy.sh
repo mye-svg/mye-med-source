@@ -184,6 +184,12 @@ if ! python3 "$HERE/check_pack_index_parity.py" --tree .; then
   exit 33
 fi
 
+# The error reporter: proved at 02:20 on 15 Dec, silently unshipped by the 09:00 publish because
+# the tag was never in the tree. Top level for the same reason as the two checks above.
+if ! python3 "$HERE/check_err_reporter.py" --tree .; then
+  exit 34
+fi
+
 if [ "$STAGE" = "gates" ]; then
   run_gates
   echo "STAGE gates: every check in pages_deploy.sh passed, nothing uploaded"
