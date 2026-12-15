@@ -546,3 +546,21 @@ Open after the window: one line each for the six `mye-med-media` references - wh
 what it tries to reach - and then a decision, not a blind fix. If that repository existed under another
 name the fix is a rename; if it never existed, those controls are aspirational and go, or point at
 whatever does the job now. The build button is removed, not re-pointed.
+
+## A check that fails is telling you about its own expectation first (15 Dec 2026)
+
+Two checks in one night reported a problem that was not there, and both times the fault was
+the expectation, not the system:
+
+- The credits page was compared against card ids by substring, so `imed-c1-m006` was "found"
+  inside `pgimed-c1-m006` and a real gap would have been skipped.
+- The DOM pass read a card id and its title as one string, because in the rendered DOM the id
+  runs straight into the title with no separator, and it reported 33 stale rows on a page with
+  none.
+- verify_routes.py called /apk (400 with no file name), /lv (401 with no valid tag) and
+  /report (403 to a GET) broken, when a Function answering with a refusal is the route working;
+  the static 404 is what a broken route looks like.
+
+The rule: before believing a red, say what the check expected, and whether that expectation came
+from the system or from whoever wrote the check. A matcher reading a boundary that is not there
+produces a fault that looks exactly like a real one.
