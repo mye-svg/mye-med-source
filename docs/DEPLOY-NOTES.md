@@ -662,3 +662,20 @@ reads the same thing the reader gets.
 - Parity gate after: 2,010 parts checked, 1,911 agree, 3 known, 0 unknown (was 1,809 / 105).
 - Introduced and fixed: msk/1/2's rebuilt rows carried an `ar` path the phantom check could not
   resolve (msk/1/2/AR/L2). Cleared to match its siblings; PHANTOM back to 0 before the deploy.
+
+## 15 Dec 2026 09:05:38 EET - Sakina batch 2 (122) + the error reporter put back in the tree
+
+- data/sakina-videos.json 117 -> 122, five entries appended in the manifest's own shape, nothing
+  removed. Ten assets uploaded to the sakina-v1 release under clean names; all ten live URLs
+  return the right content type and real bytes, and the fs episode decodes from its served URL.
+- The runtime error reporter was proved at 02:20 and gone by 09:00. Cause: the tag lived only in
+  the published index.html, and site/js/err.js existed only on origin/main, so the build branch
+  had neither. A correct 9.0.89 publish replaced index.html and deleted /js/err.js from production.
+- Fixed in the tree, not on top of a deploy: site/js/err.js committed on build (3e86a41), the tag
+  inserted before </body> in /tmp/msk22/index.html, and a new gate tools/deploy/check_err_reporter.py
+  (exit 34, top level) refuses any deploy whose tree lacks either (7a1a4ee).
+- Verified live: /js/err.js 200 application/javascript 8,846 bytes md5 d8ad46e0, and / 662,284 bytes
+  carrying the tag.
+- Hazard confirmed by the errors lane: a hand-built manifest deployment ships with no Functions
+  bundle and still reports success (their preview served the paid PDF at /dl and 500'd on /).
+  Never publish this project from a manifest; it must come from a tree that carries functions/.
