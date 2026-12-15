@@ -73,7 +73,7 @@ esac
 
 # Plan-only: prove which class a deploy runs under without uploading anything.
 if [ "${MYE_DEPLOY_PLAN_ONLY:-0}" = "1" ]; then
-  echo "PLAN ONLY: would deploy $TREE to $PROJECT as ${DEPLOY_CLASS:-lesson} (nothing uploaded)"
+  echo "PLAN ONLY: would deploy $TREE to ${PROJECT:-mye-med} as ${DEPLOY_CLASS:-lesson} (nothing uploaded)"
   exit 0
 fi
 if [ "$STAGE" = "deploy" ] && [ "${MYE_MANUAL_RECOVERY:-0}" != "1" ] && [ -z "$DEPLOY_CLASS" ]; then
