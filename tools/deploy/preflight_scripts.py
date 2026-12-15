@@ -61,6 +61,19 @@ def first_token(line, start):
     return ''.join(out).rstrip(')').rstrip(';').rstrip('&'), i
 
 
+_TOP_CACHE = {}
+
+
+def _top_dirs(root):
+    """Top-level directories of the repo, so a path like tools/x.py is read from the root."""
+    if root not in _TOP_CACHE:
+        try:
+            _TOP_CACHE[root] = {d for d in os.listdir(root) if os.path.isdir(os.path.join(root, d))}
+        except OSError:
+            _TOP_CACHE[root] = set()
+    return _TOP_CACHE[root]
+
+
 def resolve(token, script_dir, root):
     """Turn a token as written in the shell into a filesystem path, or None if not a script."""
     t = token.strip().strip('"').strip("'")
@@ -77,7 +90,19 @@ def resolve(token, script_dir, root):
     if '$' in t or not t.endswith(SCRIPT_EXT):
         return None                            # still a variable, or not a script: not our job
     if not t.startswith('/'):
-        t = os.path.normpath(os.path.join(script_dir, t))
+        # 15 Dec 2026: a relative reference runs from wherever the caller runs it, and this
+        # checker assumed the script's own directory every time. install_hooks.sh writes
+        # `python3 tools/deploy/check_docs_gate.py --staged` into a git hook, which git runs
+        # from the repo root, and the checker reported the doubled path
+        # tools/deploy/tools/deploy/check_docs_gate.py as a missing script that does exist.
+        # A red that is the checker's own expectation teaches people to ignore the checker.
+        cand_dir = os.path.normpath(os.path.join(script_dir, t))
+        cand_root = os.path.normpath(os.path.join(root, t))
+        if os.path.exists(cand_dir):
+            return cand_dir
+        if os.path.exists(cand_root) or t.split('/', 1)[0] in _top_dirs(root):
+            return cand_root
+        return cand_dir
     return t
 
 
