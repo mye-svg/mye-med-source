@@ -371,6 +371,14 @@ probe "/dl/surg-ch1-p1-L1.pdf" '^(200|206)$' 100000 "free lesson pdf"
 probe "/" '^200$' 1000 "site root"
 [ "$fail" = "0" ] || { echo "DEPLOY SMOKE FAILED: the site is deployed but a route the app needs is not answering"; exit 22; }
 [ -z "$unverified" ] || echo "DEPLOY SMOKE UNVERIFIED: these probes never reached the site, so they proved nothing: $unverified"
+# Post-publish, from the live site, with no cookie: every paid path must refuse. On 15 Dec 2026 a
+# hand-built manifest publish shipped with no Functions at all and served /dl/msk-ch1-p1-L1.pdf to
+# anyone while reporting success. This asks the live site rather than the tree, so it catches a
+# deployment that lost its Functions no matter which tool made it.
+if ! python3 "$HERE/check_paid_gate.py" --base "$BASE"; then
+  echo "DEPLOY SMOKE FAILED: a paid path answers an anonymous caller - the paywall is not in front of it"
+  exit 35
+fi
 # What is published now becomes the baseline the next deploy compares against, so a pack
 # whose lessons change without being declared still gets caught.
 python3 "$HERE/gen_dl_map.py" --tree . --snapshot "$DLSNAP" --commit-snapshot >/dev/null
