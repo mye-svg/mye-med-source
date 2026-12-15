@@ -647,3 +647,18 @@ reads the same thing the reader gets.
 - Mistake to remember: api/lessons-index.new.json was left in the tree for the first deploy,
   so it went live for two minutes and needed a second deploy to remove. Delete a dead file
   from the tree before deploying, not after.
+
+## 15 Dec 2026 08:53-08:54 EET - every pack/index lesson row rebuilt from its pack
+
+- 299 parts rebuilt: 52 changed lesson count (39 down, 13 up), 247 kept the count and had
+  numbering or order drift. 243 of those 247 numbered their lessons from something other
+  than 1 (52 from 7, 50 from 13, 28 from 8, 27 from 2), so lesson k opened a later lesson.
+  All now 1..N in the pack's order, with the pack's own file paths.
+- 5 titles left alone: the pack's title is cut off mid-phrase (anat/8/1 L17, phys/4/3 L6/L8/L18,
+  resp/4/2 L7). Fix those at source, not in the row.
+- Verified against the served PDFs where the document uses "Lesson N:" headings:
+  pganes/1/11 6/6, pganes/1/12 6/6, pall/1/1 10/10. anes, cvs and pgchest documents have no
+  such headings, so the same check cannot run there.
+- Parity gate after: 2,010 parts checked, 1,911 agree, 3 known, 0 unknown (was 1,809 / 105).
+- Introduced and fixed: msk/1/2's rebuilt rows carried an `ar` path the phantom check could not
+  resolve (msk/1/2/AR/L2). Cleared to match its siblings; PHANTOM back to 0 before the deploy.
