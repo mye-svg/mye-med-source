@@ -14,6 +14,15 @@ ceiling, so content is stored per subject and retrieved in two tiers:
 The index and the subject records are produced here in one pass and carry each other's
 versions, so an index naming a record that was not written is detectable instead of served.
 
+UNIT IDENTITY IS THE PAIR (subject, unit name). Unit names are not unique across subjects:
+"Emergency Medicine - Cardiovascular Emergencies P3" exists under both `er` and `pgemer`
+(measured 15 Dec 2026). Anything reading this index must key on the pair, never on the name
+alone. The Worker's own merge already keys on subject plus the name suffix after " - ".
+
+Units that carry no text are listed with an empty keyword list and counted, never dropped:
+an empty unit that disappears reads as "the bot does not know this", while an empty unit that
+is counted reads as "this unit was never built".
+
     python3 build_content.py --tree /tmp/msk22                 # build only
     python3 build_content.py --tree /tmp/msk22 --push --confirm # build, then push
 """
