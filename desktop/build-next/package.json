@@ -1,0 +1,12 @@
+{
+  "name": "mye-med",
+  "productName": "MYE_N",
+  "version": "9.0.85",
+  "description": "MYE_N - medical study companion",
+  "author": "MYE_N",
+  "main": "main.js",
+  "private": true,
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  }
+}

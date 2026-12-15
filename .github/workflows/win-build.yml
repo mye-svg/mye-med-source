@@ -71,11 +71,13 @@ jobs:
       - name: Prepare store source
         shell: pwsh
         run: |
-          $src = 'desktop/shipped-9.0.43'
+          # One shell source for both variants. It verifies version.json against the pinned
+          # RSA key before reading versionCode or apkSha256, and it is the same file the NSIS
+          # build ships: a Store build with its own main-store.js meant it verified nothing,
+          # because that file returned from setupUpdater before any check could run.
+          $src = 'desktop/build-next'
           New-Item -ItemType Directory -Force -Path build/app | Out-Null
           Copy-Item "$src/*" 'build/app' -Recurse -Force
-          # Store build: returns early in setupUpdater (no self-update, the Store updates it)
-          Copy-Item "$src/main-store.js" 'build/app/main.js' -Force
           $pkg = Get-Content 'build/app/package.json' -Raw | ConvertFrom-Json
           $pkg.version = '${{ steps.ver.outputs.version }}'
           $pkg | ConvertTo-Json -Depth 10 | Set-Content 'build/app/package.json' -Encoding utf8
