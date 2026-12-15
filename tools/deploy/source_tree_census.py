@@ -91,6 +91,7 @@ def main():
     alias = {subj: subject_aliases(a.root, subj) for subj in {p[0] for p in parts}}
 
     found = {}
+    lessons = {}
     for t in trees:
         s = norm(t['subject'])
         for subj, al in alias.items():
@@ -98,24 +99,37 @@ def main():
                 key = (subj, t['chapter'], t['part'])
                 if key in parts:
                     found.setdefault(key, []).append(t['path'])
+                    if t.get('lesson') is not None:
+                        lessons.setdefault(key, set()).add(str(t['lesson']))
     with_tree = sorted(found)
     output_only = sorted(k for k in parts if k not in found)
-    res = {'parts_in_catalogue': len(parts), 'with_tree': len(with_tree), 'output_only': len(output_only),
+    # A part is only fully sourced when the trees hold one lesson.json per lesson the
+    # catalogue lists for it. A lane that keeps only the lesson it is working on otherwise
+    # makes a half-sourced part look sourced, and a plan built on that number is wrong.
+    full = [k for k in with_tree if len(lessons.get(k, ())) >= parts[k]]
+    partial = [k for k in with_tree if k not in full]
+    res = {'parts_in_catalogue': len(parts), 'with_tree': len(with_tree), 'fully_sourced': len(full),
+           'partly_sourced': len(partial), 'output_only': len(output_only),
            'neither': 0, 'source_roots': a.sources, 'source_trees_seen': len(trees)}
     print('SOURCE TREE CENSUS')
     print('  parts in catalogue   %d' % len(parts))
     print('  with a source tree   %d' % res['with_tree'])
+    print('    fully sourced      %d  (one lesson.json per lesson the catalogue lists)' % res['fully_sourced'])
+    print('    partly sourced     %d' % res['partly_sourced'])
     print('  output only          %d' % res['output_only'])
     print('  neither              %d' % res['neither'])
     print('  roots searched       %s' % (', '.join(a.sources) or '(none)'))
     print('  lesson.json trees seen %d' % len(trees))
     for k in with_tree[:20]:
-        print('    TREE  %-10s ch%s p%s  %s' % (k[0], k[1], k[2], found[k][0]))
+        print('    %-7s %-10s ch%s p%s  %d of %d lesson(s)  %s' % ('FULL' if k in full else 'PARTIAL', k[0], k[1], k[2],
+              len(lessons.get(k, ())), parts[k], found[k][0]))
     if a.list_output_only:
         for k in output_only:
             print('    OUTPUT-ONLY %-14s ch%s p%s  %d lesson(s)' % (k[0], k[1], k[2], parts[k]))
     if a.json:
-        json.dump({'summary': res, 'with_tree': {('%s ch%s p%s' % k): v for k, v in found.items()},
+        json.dump({'summary': res, 'fully_sourced': ['%s ch%s p%s' % k for k in full],
+                   'partly_sourced': ['%s ch%s p%s' % k for k in partial],
+                   'with_tree': {('%s ch%s p%s' % k): v for k, v in found.items()},
                    'output_only': ['%s ch%s p%s' % k for k in output_only]}, open(a.json, 'w'), indent=0)
         print('  written to %s' % a.json)
     return 0
