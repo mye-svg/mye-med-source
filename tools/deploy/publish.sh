@@ -314,10 +314,13 @@ fi
 [ "$MODE" = "check" ] && exit 0
 export CLOUDFLARE_API_TOKEN=$(cat /home/sandbox/.vault/cloudflare-api-token-677521/password)
 export CLOUDFLARE_ACCOUNT_ID=bb4e7184eb527fd010fdcb596f4d23ff
-mv "$VERDICT" "$VERDICT.used.$(date +%s)"
-# Deploy through the one wrapper: it runs from inside the tree (wrangler resolves
-# functions/ from the working directory) and verifies the proxied routes afterwards.
+# The verdict is retired AFTER the deploy, not before it (15 Dec 2026). It used to be moved
+# away first, and pages_deploy.sh then looked for that same path, found nothing and refused with
+# "no gate verdict - run publish.sh": the deploy stage could never work, which is the real reason
+# every deploy for a day went through the recovery hatch. Retiring it afterwards keeps it single
+# use without hiding it from the step that must read it.
 if ! MYE_PUBLISH_RUN=1 bash "$HERE/pages_deploy.sh" "$MIRROR" mye-med $([ "$STAGE" = "deploy" ] && echo --deploy-only); then
   echo "PUBLISH FAILED: the deploy did not pass its own route smoke check"; exit 19
 fi
+mv "$VERDICT" "$VERDICT.used.$(date +%s)"
 python3 "$HERE/tree_manifest.py" record --tree "$MIRROR" --manifest "$MANIFEST"
