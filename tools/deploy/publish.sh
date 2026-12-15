@@ -55,6 +55,23 @@ if [ ! -f "$MIRROR/functions/dl/[[path]].js" ] || [ ! -f "$MIRROR/functions/_mid
   echo "  Deploy from the tree that carries them, never from a git checkout."
   exit 28
 fi
+
+# The Functions check above only proves the tree HAS a gate; it does not prove the tree is the
+# site. A partial checkout can pass it and still deploy a site with no packs, no lesson files and
+# no card data - a Pages deploy replaces everything. So check the shape too: the three things
+# whose absence would be catastrophic and silent.
+MISSING=""
+[ -f "$MIRROR/version.json" ] || MISSING="$MISSING version.json"
+[ -f "$MIRROR/practical/data.json" ] || MISSING="$MISSING practical/data.json"
+PACKS=$(ls "$MIRROR"/packs/*.zip 2>/dev/null | wc -l)
+[ "$PACKS" -ge 1000 ] || MISSING="$MISSING packs/*.zip($PACKS)"
+DLFILES=$(ls "$MIRROR"/dl 2>/dev/null | wc -l)
+[ "$DLFILES" -ge 100 ] || MISSING="$MISSING dl/($DLFILES files)"
+if [ -n "$MISSING" ]; then
+  echo "PUBLISH REFUSED: $MIRROR is not the deploy tree. Missing or short:$MISSING"
+  echo "  A Pages deploy replaces the whole file set, so a partial tree publishes a partial site."
+  exit 29
+fi
 RECORD="${MYE_GATES_RECORD:-/tmp/mye/gates-record.json}"
 STATLIST="${MYE_STATLIST:-/tmp/mye/seal-stats.json}"
 if [ "$STAGE" = "deploy" ]; then
