@@ -29,3 +29,25 @@ Taken from `shipped-9.0.85` on 15 Dec 2026 and changed in two ways:
 
 `shipped-9.0.85` is left untouched: it records what shipped, and rewriting it would make the
 name mean something else.
+
+## The variant line
+
+`main.js` carries `const BUILD_VARIANT = 'installer';` near the top. `win-build.yml` copies this
+directory twice and rewrites that one line to `'store'` for the MSIX tree, failing the build if the
+line is not found. So the Store build's behaviour is a visible line in the file plus a guard in the
+packaging step, not a silent `return;` inside `setupUpdater` — which is what it used to be, and why
+the Store build verified nothing at all for a while.
+
+The Store build does not self-update: a packaged app that downloads and runs its own installer
+installs a second, unpackaged copy beside itself, and the Store delivers updates to packaged apps.
+Policy check, 15 Dec 2026, Microsoft Store Policies v7.20 (effective 22 Oct 2026): 10.2.5 requires
+install-and-update-only-through-the-Store for **game products and Xbox** products; nothing in the
+policies requires it of a non-game app. So this is a product decision we make on purpose, not a
+policy obligation we are dodging.
+
+## Timeouts
+
+The page proxy keeps 30 s (a real page over a slow line). Manifest and signature reads use
+`fetchTimed(url, 10000)` — a few KB, and a hung read is worse than a fast refusal. The installer
+download is not capped: it is a large file streamed with progress, and a timeout there would abort
+an update that is working.

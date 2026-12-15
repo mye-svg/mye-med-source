@@ -8,6 +8,14 @@ const { pathToFileURL } = require('url');
 const ASSETS_DIR = path.join(__dirname, 'assets');
 const APP_HOST = 'mye-med.pages.dev';
 
+// Which variant this shell is. The packaging step sets it: win-build.yml rewrites this one
+// line to 'store' for the MSIX build. It is a line in the file on purpose - the Store build
+// must not download and run its own installer (a packaged app that does installs a second,
+// unpackaged copy beside itself, and the Store delivers updates to packaged apps anyway).
+// It used to be a bare `return;` at the top of setupUpdater, which read like a bug.
+const BUILD_VARIANT = 'installer';   // 'installer' | 'store'
+
+
 function iconFile() { return path.join(app.getPath('userData'), 'app-icon.json'); }
 function savedIcon() { try { const j = JSON.parse(require('fs').readFileSync(iconFile(), 'utf8')); return /^[0-5]$/.test(String(j.id)) ? String(j.id) : '0'; } catch (e) { return '0'; } }
 function iconImage(id) {
@@ -23,6 +31,26 @@ function winIcon() {
   const c = [path.join(process.resourcesPath || '', 'app.asar.unpacked', 'assets', 'icon.ico'), path.join(process.resourcesPath || '', 'app.asar.unpacked', 'assets', 'icon-512.png'), path.join(ASSETS_DIR, 'icon-512.png')];
   for (const f of c) { try { if (fs.existsSync(f)) return f; } catch (e) {} }
   return undefined;
+}
+
+
+// The only way an external URL is handed to the OS. http(s) only; file:, javascript:, ms-msdt:
+// and custom schemes are dropped silently rather than opened.
+function __safeOpen(raw) {
+  try {
+    const u = new URL(String(raw));
+    if (u.protocol === 'https:' || u.protocol === 'http:') { shell.openExternal(u.href); return true; }
+  } catch (e) {}
+  return false;
+}
+// mye-open: links are only ever our own site or GitHub, over https.
+const MYE_OPEN_HOSTS = new Set(['mye-med.pages.dev', 'github.com', 'www.github.com']);
+function __safeOpenMye(raw) {
+  try {
+    const u = new URL(String(raw));
+    if (u.protocol === 'https:' && MYE_OPEN_HOSTS.has(u.hostname)) { shell.openExternal(u.href); return true; }
+  } catch (e) {}
+  return false;
 }
 
 function offlineResponse() {
@@ -49,6 +77,12 @@ async function appFetch(req) {
 // ---- Auto-update of this shell (installer from GitHub Releases, tag win-latest) ----
 // The site itself always loads live. This only updates the desktop shell. Any failure is ignored.
 function setupUpdater(win) {
+  if (BUILD_VARIANT === 'store') {
+    // Set by the packaging step. The Store delivers updates to a packaged app, so this shell
+    // must not fetch or run an installer of its own.
+    try { require('fs').appendFileSync(path.join(app.getPath('userData'), 'updater.log'), new Date().toISOString() + ' store build: self-update disabled by BUILD_VARIANT\n'); } catch (e) {}
+    return;
+  }
   if (!app.isPackaged) return;
   let autoUpdater;
   try { ({ autoUpdater } = require('electron-updater')); } catch (e) { return; }
@@ -114,8 +148,23 @@ function verifyRsa(rawBuf, sigB64){
     return crypto.verify('sha256', Buffer.from(rawBuf), crypto.createPublicKey(MANIFEST_PUBKEY_PEM), sig) === true;
   }catch(e){ return false }
 }
+
+// A small fetch with a deadline. Manifest and signature reads get 10 s: they are a few KB, and a
+// hung read is worse than a fast refusal. Page loads keep the 30 s above, and the installer
+// download is not capped - it is a large file streamed with progress, and a timeout there would
+// abort an update that is working.
+async function fetchTimed(url, ms) {
+  const ac = new AbortController();
+  const t = setTimeout(() => ac.abort(), ms);
+  try {
+    return await net.fetch(url, { cache: 'no-store', signal: ac.signal });
+  } finally {
+    clearTimeout(t);
+  }
+}
+
 async function getSig(name){
-  const r = await net.fetch('https://' + APP_HOST + '/' + name + '?t=' + Date.now(), { cache: 'no-store' });
+  const r = await fetchTimed('https://' + APP_HOST + '/' + name + '?t=' + Date.now(), 10000);
   return r.ok ? String(await r.text()) : '';
 }
 async function verifyManifestSig(rawBuf){
@@ -131,7 +180,7 @@ function verNum(v){ return String(v||'').replace(/[^0-9.]/g,'').split('.').map(f
 function verGt(a,b){ const A=verNum(a),B=verNum(b); for(let i=0;i<Math.max(A.length,B.length);i++){ const x=A[i]||0,y=B[i]||0; if(x!==y) return x>y } return false }
 async function siteVersionCheck(win){
   try{
-    const r = await net.fetch('https://' + APP_HOST + '/version.json?t=' + Date.now(), { cache: 'no-store' });
+    const r = await fetchTimed('https://' + APP_HOST + '/version.json?t=' + Date.now(), 10000);
     if(!r.ok) return;
     const rawV = Buffer.from(await r.arrayBuffer());
     if(!(await verifyManifestSig(rawV))){ updToast(win, '\u0627\u0644\u062a\u062d\u062f\u064a\u062b \u0645\u0645\u0646\u0648\u0639: \u062a\u0648\u0642\u064a\u0639 version.json \u0644\u0645 \u064a\u062a\u062d\u0642\u0642', -1); return }
@@ -173,7 +222,7 @@ async function selfUpdate(win){
   if(_updRunning) return;
   const fs=require('fs'), os=require('os'), crypto=require('crypto');
   try{
-    const r = await net.fetch('https://'+APP_HOST+'/version.json?t='+Date.now(),{cache:'no-store'});
+    const r = await fetchTimed('https://'+APP_HOST+'/version.json?t='+Date.now(),10000);
     if(!r.ok) return;
     const rawV = Buffer.from(await r.arrayBuffer());
     if(!(await verifyManifestSig(rawV))){ updToast(win, '\u0627\u0644\u062a\u062d\u062f\u064a\u062b \u0645\u0645\u0646\u0648\u0639: \u062a\u0648\u0642\u064a\u0639 version.json \u0644\u0645 \u064a\u062a\u062d\u0642\u0642', -1); _updRunning=false; return }
@@ -292,13 +341,13 @@ else {
     // Never open an in-app popup from the shell: http(s) goes to the OS browser, anything else is dropped.
     try {
       win.webContents.setWindowOpenHandler(({ url }) => {
-        try { const u = new URL(String(url)); if (/^https?:$/.test(u.protocol) && u.hostname !== APP_HOST) shell.openExternal(u.toString()); } catch (e) {}
+        try { const u = new URL(String(url)); if (/^https?:$/.test(u.protocol) && u.hostname !== APP_HOST) __safeOpen(u.toString()); } catch (e) {}
         return { action: 'deny' };
       });
       win.webContents.on('will-navigate', (ev, url) => {
         try {
           const u = new URL(String(url));
-          if (u.protocol !== 'https:' || (u.hostname !== APP_HOST && !/^(localhost|127\.0\.0\.1)$/.test(u.hostname))) { ev.preventDefault(); if (/^https?:$/.test(u.protocol)) shell.openExternal(u.toString()); }
+          if (u.protocol !== 'https:' || (u.hostname !== APP_HOST && !/^(localhost|127\.0\.0\.1)$/.test(u.hostname))) { ev.preventDefault(); if (/^https?:$/.test(u.protocol)) __safeOpen(u.toString()); }
         } catch (e) { ev.preventDefault(); }
       });
     } catch (e) {}
@@ -321,7 +370,7 @@ else {
           { label: '\u2190', click: () => { try { if (nav.canGoBack()) nav.goBack(); } catch (e) {} } },
           { label: '\u2192', click: () => { try { if (nav.canGoForward()) nav.goForward(); } catch (e) {} } },
           { label: '\u21BB', click: () => { try { nav.reload(); } catch (e) {} } },
-          { label: 'Browser', click: () => { try { shell.openExternal(nav.getURL()); } catch (e) {} } },
+          { label: 'Browser', click: () => { try { __safeOpen(nav.getURL()); } catch (e) {} } },
           { label: '\u2715', click: () => { try { w.close(); } catch (e) {} } }
         ]));
         nav.setWindowOpenHandler(({ url: n }) => { try { if (/^https?:/.test(n)) nav.loadURL(n); } catch (e) {} return { action: 'deny' }; });
@@ -370,7 +419,7 @@ else {
       try {
         const u = new URL(url);
         if (u.hostname !== APP_HOST && (u.protocol === 'https:' || u.protocol === 'http:')) {
-          shell.openExternal(url);
+          __safeOpen(url);
           return { action: 'deny' };
         }
       } catch (e) {}
@@ -379,9 +428,9 @@ else {
     win.webContents.on('will-navigate', (e, url) => {
       try {
         if (url.startsWith('mye-restart:')) { e.preventDefault(); app.emit('mm-restart'); return; }
-        if (url.startsWith('mye-open:')) { e.preventDefault(); try { shell.openExternal(decodeURIComponent(url.slice(9))); } catch (er) {} return; }
+        if (url.startsWith('mye-open:')) { e.preventDefault(); try { __safeOpenMye(decodeURIComponent(url.slice(9))); } catch (er) {} return; }
         const u = new URL(url);
-        if (u.hostname !== APP_HOST) { e.preventDefault(); shell.openExternal(url); }
+        if (u.hostname !== APP_HOST) { e.preventDefault(); __safeOpen(url); }
       } catch (e2) {}
     });
 

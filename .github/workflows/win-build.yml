@@ -68,23 +68,38 @@ jobs:
           git commit -m "ci: win-build ${{ steps.ver.outputs.version }} started [skip ci]"
           if ($LASTEXITCODE -eq 0) { git push } else { Write-Host 'status unchanged' }
 
-      - name: Prepare store source
+      - name: Prepare both variants from one shell source
         shell: pwsh
         run: |
-          # One shell source for both variants. It verifies version.json against the pinned
-          # RSA key before reading versionCode or apkSha256, and it is the same file the NSIS
-          # build ships: a Store build with its own main-store.js meant it verified nothing,
-          # because that file returned from setupUpdater before any check could run.
+          # One shell source (desktop/build-next), two trees. The only difference between them
+          # is one visible line: BUILD_VARIANT. The installer build self-updates; the Store
+          # build does not, because a packaged app that downloads and runs its own installer
+          # installs a second, unpackaged copy beside itself. That intent used to be a bare
+          # `return;` inside setupUpdater, which is why the Store build verified nothing.
           $src = 'desktop/build-next'
-          New-Item -ItemType Directory -Force -Path build/app | Out-Null
-          Copy-Item "$src/*" 'build/app' -Recurse -Force
-          $pkg = Get-Content 'build/app/package.json' -Raw | ConvertFrom-Json
-          $pkg.version = '${{ steps.ver.outputs.version }}'
-          $pkg | ConvertTo-Json -Depth 10 | Set-Content 'build/app/package.json' -Encoding utf8
+          foreach ($t in @('build/app', 'build/msixapp')) {
+            New-Item -ItemType Directory -Force -Path $t | Out-Null
+            Copy-Item "$src/*" $t -Recurse -Force
+          }
+          $p = 'build/msixapp/main.js'
+          $j = Get-Content $p -Raw
+          $j2 = $j.Replace("const BUILD_VARIANT = 'installer';", "const BUILD_VARIANT = 'store';")
+          if ($j2 -eq $j) { throw 'BUILD_VARIANT line not found in build/msixapp/main.js - refusing to ship a Store build that self-updates' }
+          Set-Content $p $j2 -NoNewline
+          foreach ($t in @('build/app', 'build/msixapp')) {
+            $pkg = Get-Content "$t/package.json" -Raw | ConvertFrom-Json
+            $pkg.version = '${{ steps.ver.outputs.version }}'
+            $pkg | ConvertTo-Json -Depth 10 | Set-Content "$t/package.json" -Encoding utf8
+          }
+          Write-Host 'variants: build/app installer, build/msixapp store'
 
       - name: Install deps
         working-directory: build/app
         run: npm install --omit=dev --no-audit --no-fund
+
+      - name: Share deps with the store tree
+        shell: pwsh
+        run: Copy-Item 'build/app/node_modules' 'build/msixapp/node_modules' -Recurse -Force
 
       - name: Pack unpacked app (electron-packager)
         shell: pwsh
@@ -95,13 +110,19 @@ jobs:
             --out=build/dist --overwrite --asar `
             --app-version=${{ steps.ver.outputs.version }} `
             --icon=desktop/ci/app.ico
+          npx --yes @electron/packager@18 build/msixapp MYE_N `
+            --platform=win32 --arch=x64 `
+            --electron-version=${{ env.ELECTRON_VERSION }} `
+            --out=build/dist-msix --overwrite --asar `
+            --app-version=${{ steps.ver.outputs.version }} `
+            --icon=desktop/ci/app.ico
 
       - name: Build MSIX
         shell: pwsh
         run: |
           $pkgdir = 'build/msix/pkg'
           New-Item -ItemType Directory -Force -Path $pkgdir | Out-Null
-          Copy-Item 'build/dist/MYE_N-win32-x64/*' $pkgdir -Recurse -Force
+          Copy-Item 'build/dist-msix/MYE_N-win32-x64/*' $pkgdir -Recurse -Force
           Copy-Item 'desktop/ci/msix-assets' "$pkgdir/Assets" -Recurse -Force
           $m = Get-Content 'desktop/ci/AppxManifest.xml' -Raw
           $m = $m.Replace('__APPVER__', '${{ steps.ver.outputs.version }}')
