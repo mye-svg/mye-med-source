@@ -41,7 +41,8 @@ function scrub(v, len) {
 
 const DDL = [
   `CREATE TABLE IF NOT EXISTS rt_errors (fp TEXT PRIMARY KEY, kind TEXT, msg TEXT, stack TEXT, file TEXT, line INTEGER, col INTEGER, path TEXT, ver TEXT, surf TEXT, lang TEXT, count INTEGER NOT NULL DEFAULT 0, first INTEGER, last INTEGER, status TEXT NOT NULL DEFAULT 'new', status_at INTEGER, versions TEXT DEFAULT '{}', surfaces TEXT DEFAULT '{}')`,
-  `CREATE INDEX IF NOT EXISTS rt_errors_last ON rt_errors(last DESC)`
+  `CREATE INDEX IF NOT EXISTS rt_errors_last ON rt_errors(last DESC)`,
+  `CREATE TABLE IF NOT EXISTS rt_fixes (fp TEXT PRIMARY KEY, no INTEGER, url TEXT, at INTEGER)`
 ];
 
 async function ensure(env) {
@@ -153,6 +154,12 @@ async function list(env, url) {
   const status = url.searchParams.get('status') || '';
   const surf = url.searchParams.get('surf') || '';
   const items = rows.filter((x) => (!status || x.status === status) && (!surf || x.surf === surf));
+  try {
+    const fx = await withTable(env, async () => (await env.DB.prepare('SELECT fp, no, url FROM rt_fixes').all()).results || []);
+    const m = {};
+    for (const f of fx) m[f.fp] = f;
+    for (const it of items) if (m[it.fp]) { it.fix_no = m[it.fp].no; it.fix_url = m[it.fp].url; }
+  } catch (e) {}
   return json({ ok: true, count: items.length, items });
 }
 
@@ -178,6 +185,93 @@ async function setStatus(env, request) {
   return json({ ok: true, fp, status });
 }
 
+const GH_REPO = 'mye-svg/mye-med-source';
+const FIX_BRANCH = 'panel-fixes';
+
+function b64utf8(str) {
+  const bytes = new TextEncoder().encode(String(str));
+  let bin = '';
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+  return btoa(bin);
+}
+
+function ghHeaders(env) {
+  return { authorization: 'Bearer ' + env.GH_TOKEN, accept: 'application/vnd.github+json', 'user-agent': 'mye-errors', 'content-type': 'application/json' };
+}
+
+async function ghJson(env, path, init) {
+  const r = await fetch('https://api.github.com/repos/' + GH_REPO + path, Object.assign({ headers: ghHeaders(env) }, init || {}));
+  let j = null;
+  try { j = await r.json(); } catch (e) { j = null; }
+  return { status: r.status, ok: r.ok, body: j };
+}
+
+async function ensureBranch(env) {
+  const have = await ghJson(env, '/git/ref/heads/' + FIX_BRANCH);
+  if (have.ok) return null;
+  const repo = await ghJson(env, '');
+  if (!repo.ok) return 'repo_' + repo.status;
+  const def = (repo.body && repo.body.default_branch) || 'main';
+  const head = await ghJson(env, '/git/ref/heads/' + def);
+  if (!head.ok) return 'head_' + head.status;
+  const made = await ghJson(env, '/git/refs', { method: 'POST', body: JSON.stringify({ ref: 'refs/heads/' + FIX_BRANCH, sha: head.body.object.sha }) });
+  if (!made.ok && made.status !== 422) return 'mkbranch_' + made.status;
+  return null;
+}
+
+async function writeFixFile(env, fp, md) {
+  const e0 = await ensureBranch(env);
+  if (e0) return { error: e0 };
+  const path = '/contents/panel-fixes/' + fp + '.md';
+  const cur = await ghJson(env, path + '?ref=' + FIX_BRANCH);
+  const sha = cur.ok && cur.body && cur.body.sha ? cur.body.sha : null;
+  const payload = { message: (sha ? 'fix request update: ' : 'fix request: ') + fp, content: b64utf8(md), branch: FIX_BRANCH };
+  if (sha) payload.sha = sha;
+  const put = await ghJson(env, path, { method: 'PUT', body: JSON.stringify(payload) });
+  if (!put.ok) return { error: 'put_' + put.status, detail: String((put.body && put.body.message) || '').slice(0, 160) };
+  const c = put.body && put.body.content;
+  return { url: (c && c.html_url) || ('https://github.com/' + GH_REPO + '/blob/' + FIX_BRANCH + '/panel-fixes/' + fp + '.md') };
+}
+
+function iso(t) { try { return new Date(Number(t)).toISOString().replace('.000Z', 'Z'); } catch (e) { return ''; } }
+
+async function openFix(env, request) {
+  let d;
+  try { d = await request.json(); } catch (e) { return json({ ok: false, error: 'json' }, 400); }
+  const fp = String(d && d.fp || '').toLowerCase();
+  if (!/^[a-f0-9]{4,16}$/.test(fp)) return json({ ok: false, error: 'fp' }, 400);
+  const prev = await withTable(env, async () => env.DB.prepare('SELECT no, url FROM rt_fixes WHERE fp = ?').bind(fp).first());
+  if (prev && prev.url) return json({ ok: true, already: true, fix_no: prev.no, fix_url: prev.url });
+  const row = await withTable(env, async () => env.DB.prepare('SELECT * FROM rt_errors WHERE fp = ?').bind(fp).first());
+  if (!row) return json({ ok: false, error: 'notfound' }, 404);
+  if (!env.GH_TOKEN) return json({ ok: false, error: 'no_token' }, 503);
+  const where = (row.path || '(no path)');
+  const title = '[runtime error] ' + String(row.msg || '').slice(0, 90) + ' - ' + where;
+  const md = [
+    '# ' + title,
+    '',
+    'Opened from the admin panel (Errors card).',
+    '',
+    '- fingerprint: `' + fp + '`',
+    '- message: ' + String(row.msg || ''),
+    '- page: `' + where + '`',
+    '- surface: ' + String(row.surf || '') + (row.ver ? ' | version: ' + String(row.ver) : ''),
+    '- times seen: ' + String(row.count || 0) + ' | first ' + iso(row.first) + ' | last ' + iso(row.last),
+    '- where in the code: `' + String(row.file || '?') + (row.line ? ':' + row.line : '') + (row.col ? ':' + row.col : '') + '`',
+    '',
+    '```',
+    String(row.stack || '(no stack)').slice(0, 1500),
+    '```',
+    '',
+    'Raised automatically by the device and redacted there before sending: no account, no name, no email, no lesson text.'
+  ].join('\n');
+  const made = await writeFixFile(env, fp, md + '\n');
+  if (made.error) return json({ ok: false, error: made.error, detail: made.detail || '' }, 502);
+  await withTable(env, async () => env.DB.prepare('INSERT OR REPLACE INTO rt_fixes (fp, no, url, at) VALUES (?, ?, ?, ?)').bind(fp, 0, made.url, Date.now()).run());
+  await withTable(env, async () => env.DB.prepare('UPDATE rt_errors SET status = ?, status_at = ? WHERE fp = ?').bind('fixing', Date.now(), fp).run());
+  return json({ ok: true, fix_url: made.url });
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -200,6 +294,10 @@ export default {
       if (p === '/item' && request.method === 'GET') {
         if (!(await isAdmin(request))) return json({ ok: false, error: 'auth' }, 401);
         return await item(env, url);
+      }
+      if (p === '/fix' && request.method === 'POST') {
+        if (!(await isAdmin(request))) return json({ ok: false, error: 'auth' }, 401);
+        return await openFix(env, request);
       }
       if (p === '/status' && request.method === 'POST') {
         if (!(await isAdmin(request))) return json({ ok: false, error: 'auth' }, 401);
