@@ -175,6 +175,15 @@ if ! python3 "$HERE/check_books.py" --tree .; then
   exit 32
 fi
 
+# Same reasoning as check_books.py above: top level, so --deploy-only cannot skip it. A part whose
+# packs/index row lists lessons the pack does not carry is a wrong label on a document a student
+# opens, and nobody reports a wrong label. Known drift is recorded in data/index-parity-known.json
+# with a reason and printed; anything not on that list refuses the deploy.
+if ! python3 "$HERE/check_pack_index_parity.py" --tree .; then
+  echo "DEPLOY REFUSED: a pack and its packs/index row disagree (parts listed above)"
+  exit 33
+fi
+
 if [ "$STAGE" = "gates" ]; then
   run_gates
   echo "STAGE gates: every check in pages_deploy.sh passed, nothing uploaded"
