@@ -873,3 +873,28 @@ there tomorrow: docs/baselines/served-baseline-2026-12-15-pre-globfix.json holds
 baseline the fix replaced (87 of them this comparison), and
 docs/baselines/served-baseline-2026-12-15-post-globfix.json holds the 1-row baseline that
 replaced it. The live file publish.sh reads is still /tmp/mye/served-baseline.json.
+
+## A tracked defect is named every run, not suppressed and not blocking
+
+pgcard ch1 p13 serves a merged document of 218 pages against 206 pages of its own six lessons: twelve
+pages of two-page draft lessons appended after the full lessons, marked not clinically verified, one of
+them discussing endoscopy inside a catheter-ablation block. Production is byte-identical to the tree, so
+no deploy changes it, and refusing every unrelated change until it is fixed would get the gate routed
+around within a week.
+
+`docs/audits/known-issues.json` holds it with its todo id. `check_new_parts.py --known` prints it on
+every run as `KNOWN (tracked, not blocking): ... [todo-...]` and does not count it as a blocker. Nothing
+goes in that file without a todo id, and the line disappears when the defect does.
+
+## The two gate suites are complementary, and a ceiling made that visible
+
+publish.sh runs: preflight, fpr, credit_audit, verify_manifest_hashes, scope_cards, check_served,
+check_lessons, check_prices, check_parts, tree_manifest. pages_deploy --gates-only runs: check_new_parts,
+check_merged_size, check_index_parity, check_merged_identity, check_practical_parity, check_img_assets,
+gen_dl_map. The lists are disjoint - not one script appears in both - so the stage is long because both
+run inside one invocation, not because either duplicates the other.
+
+What surfaced it was a 118-second call ceiling turning a ~140-second stage into a timeout. The lesson is
+not "delete the duplicate"; it is "measure before assuming a long stage is wasteful", because the fix for
+a real duplication (delete it) and the fix for two complementary suites (split the invocation, recording
+both halves) are opposite, and guessing wrong either drops checks or adds bookkeeping to a fault.

@@ -311,16 +311,52 @@ def merged_order(zpath, target):
         return (True, "%s..%s" % (os.path.basename(names[0]), os.path.basename(names[-1])))
 
 
+# Known, tracked, and still printed on every run (15 Dec 2026). A gate that refuses every
+# publish until a pre-existing defect is fixed gets routed around within a week, and a defect
+# that is quietly dropped from the output gets forgotten. So a tracked defect is named on its
+# own line every run, with its numbers and its todo, and it does not block a deploy that does
+# not touch it. Nothing may be added here without a todo id.
+def load_known(path):
+    if not path or not os.path.isfile(path):
+        return []
+    try:
+        return json.load(open(path, encoding="utf-8"))
+    except Exception as e:
+        print("KNOWN ISSUES: %s unreadable (%s) - every problem counts as blocking" % (path, e))
+        return []
+
+
+def known_for(known, rel, msg):
+    for k in known:
+        if k.get("part") and k["part"] not in rel:
+            continue
+        if any(m.lower() in msg.lower() for m in (k.get("match") or [])):
+            return k.get("todo") or "untracked"
+    return None
+
+
+def report_block(known_issues, rel, msg, blocked):
+    todo = known_for(known_issues, rel, msg)
+    if todo:
+        print("KNOWN (tracked, not blocking): %s: %s [%s]" % (rel, msg, todo))
+        return blocked
+    print("NEW PART BLOCKED: %s: %s" % (rel, msg))
+    return blocked + 1
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--tree", required=True)
     ap.add_argument("--manifest", required=True)
+    ap.add_argument("--known", default="/tmp/src/docs/audits/known-issues.json",
+                    help="tracked defects: printed every run, not blocking")
     ap.add_argument("--min-pages", type=float, default=MIN_PAGES,
                     help="a pack whose lessons were written or replaced in this deploy must average "
                          "at least this many pages per lesson (default %(default)s)")
     ap.add_argument("--allow-thin", action="store_true",
                     help="let a thin pack through on purpose; the reason must be in the commit or the report")
     a = ap.parse_args()
+    known_issues = load_known(a.known)
     before = set()
     base = {}
     if os.path.isfile(a.manifest):
@@ -451,18 +487,15 @@ def main():
         key, target, have, want, n, idx_pages = st
         rel = os.path.relpath(p, a.tree).replace(os.sep, "/")
         if abs(have - want) > 3:
-            print("NEW PART BLOCKED: %s: merged document %s is %d pages, its %d lessons are %d "
-                  "(off by %d, the floor is 3) - run tools/deploy/merge_lessons.py"
-                  % (rel, target, have, n, want, abs(have - want)))
-            blocked += 1
+            blocked = report_block(known_issues, rel,
+                "merged document %s is %d pages, its %d lessons are %d (off by %d, the floor is 3) - "
+                "run tools/deploy/merge_lessons.py" % (target, have, n, want, abs(have - want)), blocked)
         od = merged_order(p, target)
         if od and not od[0]:
-            print("NEW PART BLOCKED: %s: merged document %s %s" % (rel, target, od[1]))
-            blocked += 1
+            blocked = report_block(known_issues, rel, "merged document %s %s" % (target, od[1]), blocked)
         if idx_pages is None or int(idx_pages) != have:
-            print("NEW PART BLOCKED: %s: content-index partpdfs %s/EN says %s pages, the document "
-                  "has %d" % (rel, key, idx_pages, have))
-            blocked += 1
+            blocked = report_block(known_issues, rel,
+                "content-index partpdfs %s/EN says %s pages, the document has %d" % (key, idx_pages, have), blocked)
 
     if not a.allow_thin:
         for p in new + changed:

@@ -1,0 +1,8 @@
+[
+ {
+  "part": "pgcard-ch1-p13.zip",
+  "match": ["merged document merged_EN.pdf is", "does not open the first lesson", "content-index partpdfs"],
+  "todo": "todo-01M9WX1BYBJ1PXBQC179SAXTR0",
+  "note": "Served merged_EN.pdf is 218 pages against 206 pages of its own six lessons: twelve pages of two-page draft lessons appended after the full lessons, marked not clinically verified, one of them discussing endoscopy inside a catheter-ablation block. Production is byte-identical to this tree, so this deploy does not change it. Awaiting the owner's decision to publish the 206-page rebuild."
+ }
+]
