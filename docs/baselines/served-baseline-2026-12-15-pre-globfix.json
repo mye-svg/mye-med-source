@@ -1,0 +1,705 @@
+[
+{
+"part": "anat ch1 p1",
+"class": "size",
+"value": [
+11652588,
+630193
+]
+},
+{
+"part": "anat ch1 p2",
+"class": "size",
+"value": [
+11528450,
+637162
+]
+},
+{
+"part": "ctsurg ch1 p1",
+"class": "size",
+"value": [
+488594,
+36610
+]
+},
+{
+"part": "ctsurg ch2 p11",
+"class": "size",
+"value": [
+256719,
+250538
+]
+},
+{
+"part": "ctsurg ch2 p12",
+"class": "size",
+"value": [
+260162,
+253979
+]
+},
+{
+"part": "ctsurg ch2 p13",
+"class": "size",
+"value": [
+258940,
+252759
+]
+},
+{
+"part": "ctsurg ch2 p1",
+"class": "size",
+"value": [
+479046,
+252759
+]
+},
+{
+"part": "ctsurg ch3 p11",
+"class": "size",
+"value": [
+261101,
+254920
+]
+},
+{
+"part": "ctsurg ch3 p12",
+"class": "size",
+"value": [
+260438,
+254255
+]
+},
+{
+"part": "ctsurg ch3 p1",
+"class": "size",
+"value": [
+462567,
+38923
+]
+},
+{
+"part": "ctsurg ch4 p1",
+"class": "size",
+"value": [
+526222,
+38500
+]
+},
+{
+"part": "cvs ch1 p1",
+"class": "size",
+"value": [
+1595322,
+1573460
+]
+},
+{
+"part": "derm ch1 p2",
+"class": "size",
+"value": [
+705985,
+409441
+]
+},
+{
+"part": "derm ch2 p2",
+"class": "size",
+"value": [
+655561,
+410856
+]
+},
+{
+"part": "derm ch3 p2",
+"class": "size",
+"value": [
+663517,
+397685
+]
+},
+{
+"part": "derm ch4 p2",
+"class": "size",
+"value": [
+652796,
+381304
+]
+},
+{
+"part": "hist ch4 p2",
+"class": "size",
+"value": [
+1180903,
+481901
+]
+},
+{
+"part": "hist ch4 p3",
+"class": "size",
+"value": [
+1248207,
+500914
+]
+},
+{
+"part": "micro ch4 p2",
+"class": "size",
+"value": [
+86463,
+463693
+]
+},
+{
+"part": "micro ch4 p3",
+"class": "size",
+"value": [
+84754,
+467364
+]
+},
+{
+"part": "parasit ch3 p1",
+"class": "size",
+"value": [
+678525,
+691561
+]
+},
+{
+"part": "pganes ch1 p1",
+"class": "size",
+"value": [
+351081,
+211729
+]
+},
+{
+"part": "pganes ch2 p1",
+"class": "size",
+"value": [
+324450,
+209917
+]
+},
+{
+"part": "pganes ch3 p1",
+"class": "size",
+"value": [
+209182,
+208117
+]
+},
+{
+"part": "pganesicu ch4 p1",
+"class": "size",
+"value": [
+105039,
+71617
+]
+},
+{
+"part": "pganesicu ch5 p1",
+"class": "size",
+"value": [
+138354,
+69319
+]
+},
+{
+"part": "pganesicu ch6 p1",
+"class": "size",
+"value": [
+69565,
+68871
+]
+},
+{
+"part": "pgcard ch1 p1",
+"class": "size",
+"value": [
+423244,
+275367
+]
+},
+{
+"part": "pgcard ch2 p1",
+"class": "size",
+"value": [
+419416,
+276701
+]
+},
+{
+"part": "pgcard ch3 p1",
+"class": "size",
+"value": [
+404661,
+279405
+]
+},
+{
+"part": "pgclinicalhematology ch1 p1",
+"class": "size",
+"value": [
+34770,
+207257
+]
+},
+{
+"part": "pgclinicalhematology ch2 p1",
+"class": "size",
+"value": [
+35167,
+209028
+]
+},
+{
+"part": "pgclinicalinfectiousdiseases ch1 p1",
+"class": "size",
+"value": [
+270160,
+208896
+]
+},
+{
+"part": "pgclinicalinfectiousdiseases ch2 p1",
+"class": "size",
+"value": [
+223513,
+206720
+]
+},
+{
+"part": "pgcriticalcare ch1 p1",
+"class": "size",
+"value": [
+338503,
+205042
+]
+},
+{
+"part": "pgcriticalcare ch2 p1",
+"class": "size",
+"value": [
+221199,
+206068
+]
+},
+{
+"part": "pgcriticalcare ch3 p1",
+"class": "size",
+"value": [
+283581,
+206353
+]
+},
+{
+"part": "pgdermatology ch1 p1",
+"class": "size",
+"value": [
+233482,
+135849
+]
+},
+{
+"part": "pgdermatology ch2 p1",
+"class": "size",
+"value": [
+216336,
+138045
+]
+},
+{
+"part": "pgdiagnosticradiology ch1 p1",
+"class": "size",
+"value": [
+318707,
+58971
+]
+},
+{
+"part": "pgdiagnosticradiology ch2 p1",
+"class": "size",
+"value": [
+296504,
+56329
+]
+},
+{
+"part": "pgdiagnosticradiology ch3 p1",
+"class": "size",
+"value": [
+288278,
+58015
+]
+},
+{
+"part": "pgent ch1 p1",
+"class": "size",
+"value": [
+219786,
+138389
+]
+},
+{
+"part": "pgent ch2 p1",
+"class": "size",
+"value": [
+218674,
+131575
+]
+},
+{
+"part": "pger ch1 p1",
+"class": "size",
+"value": [
+282949,
+204112
+]
+},
+{
+"part": "pger ch2 p1",
+"class": "size",
+"value": [
+248515,
+203980
+]
+},
+{
+"part": "pger ch3 p1",
+"class": "size",
+"value": [
+246648,
+202819
+]
+},
+{
+"part": "pgfamilymedicine ch1 p1",
+"class": "size",
+"value": [
+230898,
+139280
+]
+},
+{
+"part": "pgfamilymedicine ch2 p1",
+"class": "size",
+"value": [
+216517,
+137178
+]
+},
+{
+"part": "pgimed ch1 p1",
+"class": "size",
+"value": [
+95369,
+275924
+]
+},
+{
+"part": "pgimed ch2 p1",
+"class": "size",
+"value": [
+423591,
+275909
+]
+},
+{
+"part": "pgneph ch1 p1",
+"class": "size",
+"value": [
+412167,
+276572
+]
+},
+{
+"part": "pgneph ch2 p1",
+"class": "size",
+"value": [
+404368,
+274438
+]
+},
+{
+"part": "pgneurosurgery ch1 p1",
+"class": "size",
+"value": [
+301182,
+58721
+]
+},
+{
+"part": "pgneurosurgery ch2 p1",
+"class": "size",
+"value": [
+294949,
+57088
+]
+},
+{
+"part": "pgneurosurgery ch3 p1",
+"class": "size",
+"value": [
+300909,
+58287
+]
+},
+{
+"part": "pgophthalmology ch1 p1",
+"class": "size",
+"value": [
+224843,
+137877
+]
+},
+{
+"part": "pgophthalmology ch2 p1",
+"class": "size",
+"value": [
+223790,
+135439
+]
+},
+{
+"part": "pgortho ch1 p1",
+"class": "size",
+"value": [
+455018,
+136744
+]
+},
+{
+"part": "pgortho ch2 p1",
+"class": "size",
+"value": [
+404964,
+137123
+]
+},
+{
+"part": "pgortho ch3 p1",
+"class": "size",
+"value": [
+396995,
+137622
+]
+},
+{
+"part": "pgortho ch4 p1",
+"class": "size",
+"value": [
+402604,
+137687
+]
+},
+{
+"part": "pgortho ch5 p1",
+"class": "size",
+"value": [
+399896,
+140161
+]
+},
+{
+"part": "pgortho ch6 p1",
+"class": "size",
+"value": [
+397381,
+142415
+]
+},
+{
+"part": "pgpediatricsurgery ch1 p1",
+"class": "size",
+"value": [
+10150,
+58611
+]
+},
+{
+"part": "pgpediatricsurgery ch2 p1",
+"class": "size",
+"value": [
+292201,
+57635
+]
+},
+{
+"part": "pgpsych ch1 p1",
+"class": "size",
+"value": [
+264888,
+210811
+]
+},
+{
+"part": "pgpsych ch2 p1",
+"class": "size",
+"value": [
+269692,
+210960
+]
+},
+{
+"part": "pgpsych ch3 p1",
+"class": "size",
+"value": [
+301161,
+210012
+]
+},
+{
+"part": "pgpsych ch4 p1",
+"class": "size",
+"value": [
+343457,
+208930
+]
+},
+{
+"part": "pgpsych ch5 p1",
+"class": "size",
+"value": [
+322264,
+208192
+]
+},
+{
+"part": "pgrheumpmr ch1 p1",
+"class": "size",
+"value": [
+237208,
+206503
+]
+},
+{
+"part": "pgrheumpmr ch2 p1",
+"class": "size",
+"value": [
+223804,
+206396
+]
+},
+{
+"part": "pgsurg ch1 p1",
+"class": "size",
+"value": [
+464399,
+293960
+]
+},
+{
+"part": "pgsurg ch2 p1",
+"class": "size",
+"value": [
+461166,
+295090
+]
+},
+{
+"part": "pgsurg ch3 p1",
+"class": "size",
+"value": [
+396804,
+292390
+]
+},
+{
+"part": "pgsurg ch4 p1",
+"class": "size",
+"value": [
+386523,
+293274
+]
+},
+{
+"part": "pgsurg ch5 p1",
+"class": "size",
+"value": [
+396904,
+295624
+]
+},
+{
+"part": "pgsurg ch6 p1",
+"class": "size",
+"value": [
+401697,
+293745
+]
+},
+{
+"part": "pguro ch1 p1",
+"class": "size",
+"value": [
+383956,
+294881
+]
+},
+{
+"part": "pguro ch2 p1",
+"class": "size",
+"value": [
+399997,
+294430
+]
+},
+{
+"part": "pguro ch3 p1",
+"class": "size",
+"value": [
+394592,
+294582
+]
+},
+{
+"part": "pguro ch4 p1",
+"class": "size",
+"value": [
+419066,
+294256
+]
+},
+{
+"part": "pguro ch5 p1",
+"class": "size",
+"value": [
+398655,
+294493
+]
+},
+{
+"part": "pguro ch6 p1",
+"class": "size",
+"value": [
+390639,
+293289
+]
+},
+{
+"part": "phys ch2 p1",
+"class": "size",
+"value": [
+1003059,
+1034451
+]
+},
+{
+"part": "phys ch4 p3",
+"class": "title",
+"value": [
+3
+]
+},
+{
+"part": "phys ch6 p3",
+"class": "size",
+"value": [
+81272,
+551964
+]
+}
+]

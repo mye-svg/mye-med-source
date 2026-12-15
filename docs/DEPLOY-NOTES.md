@@ -863,5 +863,13 @@ ever served a different document. Only one real finding is left in the catalogue
 Positive control, so the gate is known to still fire: a fake pack of 51 bytes for a real part
 still fails with SERVED SIZE 564264 != pack 51. A check that cannot fail proves nothing.
 
-**Rule:** anchor a part number when it becomes a filename pattern, and prefer the published
-artifact over the staging copy of it.
+**Rule:** anchor a part number when it becomes a filename pattern. Then two more, because the
+same fault has two halves: prefer the published artifact over the staging copy of it, and the
+exact name over a legacy one. A check that reads a staging file, or a legacy-named one, is
+reporting on something a student will never see.
+
+The evidence for the change to gate state is in the repo, not in /tmp, because /tmp is not
+there tomorrow: docs/baselines/served-baseline-2026-12-15-pre-globfix.json holds the 88-row
+baseline the fix replaced (87 of them this comparison), and
+docs/baselines/served-baseline-2026-12-15-post-globfix.json holds the 1-row baseline that
+replaced it. The live file publish.sh reads is still /tmp/mye/served-baseline.json.
