@@ -9,7 +9,7 @@ const SURFS = { web: 1, win: 1, android: 1, bot: 1 };
 
 // Rows our own probes created before the test flag existed. They are flagged, never
 // deleted: the panel hides test rows by default and "show tests" still lists them.
-const TEST_FPS = ['5f0c49611d', 'beef0001', 'c97cb33a39', 'd54411d03f', 'cafe9999', 'deadbeef1', 'cafe1234', 'fc27998a4c', '1a4aa2fb5c'];
+const TEST_FPS = ['5f0c49611d', 'beef0001', 'c97cb33a39', 'd54411d03f', 'cafe9999', 'deadbeef1', 'cafe1234', 'fc27998a4c', '1a4aa2fb5c', 'e8c1c66b37'];
 let __seeded = 0;
 async function seedTest(env) {
   if (__seeded) return;
