@@ -679,3 +679,20 @@ reads the same thing the reader gets.
 - Hazard confirmed by the errors lane: a hand-built manifest deployment ships with no Functions
   bundle and still reports success (their preview served the paid PDF at /dl and 500'd on /).
   Never publish this project from a manifest; it must come from a tree that carries functions/.
+
+## 15 Dec 2026 09:43-09:48 EET - pharm ch6 chapter replaced, PSYCH 1/11 published
+
+- notes/MYE-pharm-ch6-endocrine-drugs.pdf replaced with the corrected 161-page build:
+  3,183,072 bytes, sha256 d3dc388d1867e8e750bfebf6194962b2c74e70119d118e5321125f1baae571d7.
+  books.json p 162 -> 161, s 3.2 -> 3.0 MB; books gate 26 rows OK. Old file at
+  /tmp/rollback-pharm-ch6. /dl/ has no ch6 entry and never has: the download door does not
+  carry this chapter, only the notes door.
+- pgpsych 1/11 published from six lane zips: part door 200, 170 pages; L1..L6 all 200 with
+  26/26/29/28/28/33 pages. Hand-work needed, and the reason to change the tooling:
+  1. the lane's zips carry one `lesson.json` per zip, which neither lesson_nums.py (wants
+     `<stem>.json`) nor lesson_titles.py (wants `*-L{n}-lesson-*.json`) accepts;
+  2. the pack carried L2..L7 against a source numbered 1..6, so publish_part.sh refused and the
+     six members had to be renamed down by one (backup /tmp/rollback-psych11);
+  3. the pack's own lessons.json still listed 5 lessons with `en` at L2..L7, so merge_lessons
+     built a 144-page merged; rewriting lessons.json from the source and re-running gave 170;
+  4. the index row's `files` list still named L2..L7 and had to be replaced with the members.
