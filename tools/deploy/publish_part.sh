@@ -94,10 +94,25 @@ if missing:
     print("REFUSED: %d lesson file(s) have no number in %s: %s"
           % (len(missing), numfile, ", ".join(os.path.basename(m) for m in missing)))
     sys.exit(1)
+renumber = {}
+map_new = {}
 if names and set(names) != set(nums):
-    print("REFUSED: the pack carries L%s but the source has L%s"
+    # A pack numbered L2..L7 against a source numbered 1..6 is the defect this used to refuse.
+    # Refusing was right while the cause was unknown. Now the cause is known and the fix belongs
+    # to the pack, not the source: the source is what the lane wrote, and renumbering the content
+    # to match a broken pack would move the defect into the lessons. Members are renamed by
+    # position, and sync_part_titles.py then writes each row's `en` from the member that actually
+    # carries the lesson, so the row and the file cannot disagree.
+    if len(names) != len(nums):
+        print("REFUSED: the pack carries %d lessons (L%s) and the source has %d (L%s) - a count "
+              "change is not a renumber, so this part needs a person"
+              % (len(names), sorted(names), len(nums), sorted(nums)))
+        sys.exit(1)
+    for old_n, new_n in zip(sorted(names), sorted(nums)):
+        renumber[names[old_n]] = re.sub(r"L\d+", "L%d" % new_n, names[old_n], count=1)
+        map_new[old_n] = new_n
+    print("RENUMBER  : pack L%s -> L%s (members renamed, rows re-pointed)"
           % (sorted(names), sorted(nums)))
-    sys.exit(1)
 tmp = zp + ".tmp"
 dropped = 0
 with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zo:
@@ -106,7 +121,8 @@ with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zo:
             dropped += 1
             continue
         if n in names.values():
-            data = open(by_num[int(re.match(r"Lessons/L(\d+)", n, re.I).group(1))], "rb").read()
+            src_n = int(re.match(r"Lessons/L(\d+)", n, re.I).group(1))
+            data = open(by_num[map_new.get(src_n, src_n)], "rb").read()
         if n == "manifest.json":
             j = json.loads(data)
             j["lessons"] = len(files)
@@ -116,7 +132,7 @@ with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zo:
             j["merged_location"] = ("beside the zip: packs/%s/merged_EN.pdf (keeps the pack under "
                                     "the 25 MiB asset limit)" % os.path.basename(os.path.dirname(merged)))
             data = json.dumps(j, indent=1, ensure_ascii=False).encode()
-        zo.writestr(n, data)
+        zo.writestr(renumber.get(n, n), data)
 os.replace(tmp, zp)
 print("pack      : %d lessons replaced, merged_EN entries dropped: %d" % (len(files), dropped))
 PY

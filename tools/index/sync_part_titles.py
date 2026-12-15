@@ -74,6 +74,17 @@ def main():
         tmp = zp + '.tmp'
         with zipfile.ZipFile(zp) as z:
             entries = [(i.filename, z.read(i.filename)) for i in z.infolist()]
+        # The row must name the member that actually carries the lesson. On 15 Dec 2026 pgpsych
+        # 1/11's rows pointed at L2..L7 while the members were L1..L6, so lesson 1 opened lesson
+        # 2's document - the defect that reads as a wrong lesson rather than a missing one.
+        member = {}
+        for name, _ in entries:
+            m = re.match(r'(?:.*/)?L(\d+)[_.].*\.pdf$', name, re.I)
+            if m:
+                member[int(m.group(1))] = name
+        for r in rows:
+            if r['n'] in member:
+                r['en'] = member[r['n']]
         with zipfile.ZipFile(tmp, 'w', zipfile.ZIP_DEFLATED) as zo:
             for name, data in entries:
                 if name.lower() == 'lessons.json':
