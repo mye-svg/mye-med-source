@@ -160,12 +160,23 @@ async function report(env, request, origin) {
 }
 
 async function list(env, url) {
-  const rows = await withTable(env, async () => {
-    const r = await env.DB.prepare(
-      'SELECT fp, msg, count, last, first, status, surf, path, ver, kind, test FROM rt_errors ORDER BY last DESC LIMIT 300'
-    ).all();
-    return (r && r.results) || [];
-  });
+  let rows = [];
+  try {
+    rows = await withTable(env, async () => {
+      const r = await env.DB.prepare(
+        'SELECT fp, msg, count, last, first, status, surf, path, ver, kind, test FROM rt_errors ORDER BY last DESC LIMIT 300'
+      ).all();
+      return (r && r.results) || [];
+    });
+  } catch (e) {
+    // the test column is added lazily; if it is not there yet the listing must still work
+    rows = await withTable(env, async () => {
+      const r = await env.DB.prepare(
+        'SELECT fp, msg, count, last, first, status, surf, path, ver, kind FROM rt_errors ORDER BY last DESC LIMIT 300'
+      ).all();
+      return (r && r.results) || [];
+    });
+  }
   const status = url.searchParams.get('status') || '';
   const surf = url.searchParams.get('surf') || '';
   const inclTest = url.searchParams.get('incl') === 'test';
