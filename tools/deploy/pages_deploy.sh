@@ -70,6 +70,12 @@ case "$DEPLOY_CLASS" in
   "") : ;;
   *) echo "DEPLOY REFUSED: unknown MYE_DEPLOY_CLASS=$DEPLOY_CLASS (data, media, notes)"; exit 27 ;;
 esac
+
+# Plan-only: prove which class a deploy runs under without uploading anything.
+if [ "${MYE_DEPLOY_PLAN_ONLY:-0}" = "1" ]; then
+  echo "PLAN ONLY: would deploy $TREE to $PROJECT as ${DEPLOY_CLASS:-lesson} (nothing uploaded)"
+  exit 0
+fi
 if [ "$STAGE" = "deploy" ] && [ "${MYE_MANUAL_RECOVERY:-0}" != "1" ] && [ -z "$DEPLOY_CLASS" ]; then
   GV="${MYE_VERDICT:-/tmp/gate-verdict.json}"
   if [ ! -f "$GV" ]; then
