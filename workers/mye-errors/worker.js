@@ -7,6 +7,21 @@ const PANEL_ADMIN = 'https://mye-ctl-02372ecdc6cf.pages.dev/api/errreps';
 const STATUSES = { new: 1, fixing: 1, fixed: 1, ignored: 1 };
 const SURFS = { web: 1, win: 1, android: 1, bot: 1 };
 
+// Rows our own probes created before the test flag existed. They are flagged, never
+// deleted: the panel hides test rows by default and "show tests" still lists them.
+const TEST_FPS = ['5f0c49611d', 'beef0001', 'c97cb33a39', 'd54411d03f', 'cafe9999', 'deadbeef1', 'cafe1234', 'fc27998a4c', '1a4aa2fb5c'];
+let __seeded = 0;
+async function seedTest(env) {
+  if (__seeded) return;
+  __seeded = 1;
+  try { await env.DB.prepare('ALTER TABLE rt_errors ADD COLUMN test INTEGER NOT NULL DEFAULT 0').run(); } catch (e) {}
+  try {
+    const q = 'UPDATE rt_errors SET test = 1 WHERE fp IN (' + TEST_FPS.map(function () { return '?'; }).join(',') + ')';
+    const st = env.DB.prepare(q);
+    await st.bind.apply(st, TEST_FPS).run();
+  } catch (e) {}
+}
+
 const OK_ORIGIN = /^https:\/\/([a-z0-9-]+\.)?mye-med\.pages\.dev$|^https?:\/\/localhost(:\d+)?$|^https?:\/\/127\.0\.0\.1(:\d+)?$/;
 
 function cors(origin) {
@@ -147,13 +162,14 @@ async function report(env, request, origin) {
 async function list(env, url) {
   const rows = await withTable(env, async () => {
     const r = await env.DB.prepare(
-      'SELECT fp, msg, count, last, first, status, surf, path, ver, kind FROM rt_errors ORDER BY last DESC LIMIT 300'
+      'SELECT fp, msg, count, last, first, status, surf, path, ver, kind, test FROM rt_errors ORDER BY last DESC LIMIT 300'
     ).all();
     return (r && r.results) || [];
   });
   const status = url.searchParams.get('status') || '';
   const surf = url.searchParams.get('surf') || '';
-  const items = rows.filter((x) => (!status || x.status === status) && (!surf || x.surf === surf));
+  const inclTest = url.searchParams.get('incl') === 'test';
+  const items = rows.filter((x) => (!status || x.status === status) && (!surf || x.surf === surf) && (inclTest || !x.test));
   try {
     const fx = await withTable(env, async () => (await env.DB.prepare('SELECT fp, no, url FROM rt_fixes').all()).results || []);
     const m = {};
@@ -283,12 +299,25 @@ async function deleteRow(env, request) {
   return json({ ok: true, fp, deleted: changed });
 }
 
+async function markTest(env, request) {
+  let d;
+  try { d = await request.json(); } catch (e) { return json({ ok: false, error: 'json' }, 400); }
+  const fp = String(d && d.fp || '').toLowerCase();
+  if (!/^[a-f0-9]{4,16}$/.test(fp)) return json({ ok: false, error: 'fp' }, 400);
+  const on = d && d.test === false ? 0 : 1;
+  const res = await withTable(env, async () => env.DB.prepare('UPDATE rt_errors SET test = ? WHERE fp = ?').bind(on, fp).run());
+  const changed = (res && res.meta && res.meta.changes) || 0;
+  if (!changed) return json({ ok: false, error: 'notfound' }, 404);
+  return json({ ok: true, fp, test: on });
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const p = url.pathname.replace(/\/+$/, '') || '/';
     const origin = request.headers.get('origin') || '';
     try {
+      try { await seedTest(env); } catch (e) {}
       if (request.method === 'OPTIONS') {
         if (origin && !OK_ORIGIN.test(origin)) return new Response(null, { status: 403 });
         return new Response(null, { status: 204, headers: cors(origin) });
@@ -305,6 +334,10 @@ export default {
       if (p === '/item' && request.method === 'GET') {
         if (!(await isAdmin(request))) return json({ ok: false, error: 'auth' }, 401);
         return await item(env, url);
+      }
+      if (p === '/mark-test' && request.method === 'POST') {
+        if (!(await isAdmin(request))) return json({ ok: false, error: 'auth' }, 401);
+        return await markTest(env, request);
       }
       if (p === '/delete' && request.method === 'POST') {
         if (!(await isAdmin(request))) return json({ ok: false, error: 'auth' }, 401);
