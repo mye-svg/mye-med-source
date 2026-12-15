@@ -75,7 +75,7 @@ the two releases needs the owner's approval and has not been asked for yet.
 To check a build before trusting it: extract the signing certificate and compare the
 SHA-256 fingerprint with the one above.
 
-## Ed25519 rotation (15 Dec 2026)
+## Ed25519 fallback removed (15 Dec 2026) — rotation reversed
 
 The published `version.json.sig` (64 bytes) did not verify against `version.json.pub`
 (SPKI sha256 `209159e3…`) over the served manifest — measured on 15 Dec, and it also failed
@@ -83,8 +83,11 @@ over the previous 9.0.86 manifest, so it was not merely one version behind. The 
 unaffected: `version.json.rsa.sig` verifies against the pinned `27df86af…` key, and the
 shipped Windows shell checks RSA first and only falls back to Ed25519 when RSA fails.
 
-Because the fallback was dead for every shell carrying the old key, the key was rotated
-rather than searched for:
+A rotation was started and then reversed the same hour, by the owner's decision: the vault
+cannot hold a 160-character PEM (`vault create --password-path` caps at 128), and this box is
+ephemeral, so a rotated key would have produced the same dead signature in a few weeks. The
+fallback is **removed** instead, and the RSA path is the only verification. The rotated key
+pair was deleted; the table below records what was generated and why it is gone.
 
 | item | value |
 | --- | --- |
@@ -93,12 +96,12 @@ rather than searched for:
 | SPKI sha256 | `beba891ff86aa9aade8f3ed6278ae2104b2c900b201cf6a6e7a75ed6c7c88114` |
 | SPKI base64 (what a shell embeds) | `MCowBQYDK2VwAyEAzhS8gjpXtJaDPuNIqSoaxUAeyiYml21rWLO4HTSEpXw=` |
 
-To ship it: publish that public key as `version.json.pub`, publish `version.json.sig` made
-with the new private key over the exact served bytes, and replace the constant
-`MANIFEST_ED25519_SPKI_B64` in the next Windows build. That constant currently exists in one
-place only — `desktop/shipped-9.0.85/main.js:109` — and `win-build.yml` packages
-`desktop/shipped-9.0.43` for the Store variant, whose `main-store.js` returns early in
-`setupUpdater` and verifies nothing. The RSA path stays first and unchanged.
+What ships instead: `desktop/build-next/` is the next shell, taken from 9.0.85 with the
+Ed25519 constant, verifier and fallback branch removed, and `win-build.yml` packages it for
+**both** variants. The Store variant previously shipped `main-store.js`, which returned from
+`setupUpdater` before any check could run, so it verified nothing at all. `shipped-9.0.85` is
+untouched: it records what shipped. `version.json.sig` should stop being published, since
+nothing verifies it after this change.
 
 The vault cannot hold this key: `vault create --password-path` refuses more than 128
 characters and the PEM in base64 is 160. It lives in `/home/sandbox/.mye/`, the same place
