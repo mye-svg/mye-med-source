@@ -92,7 +92,10 @@ tree,stl=sys.argv[1],sys.argv[2]
 want=json.load(open(stl))
 now={}
 for r,d,fs in os.walk(tree):
-    if '/node_modules' in r: continue
+    # .wrangler is wrangler's own cache and pages.json inside it is rewritten by every deploy,
+    # including the preview deploy that gating needs, so the seal refused 586 files the deploy
+    # itself had touched. Excluded for the same reason node_modules is.
+    if '/node_modules' in r or '/.wrangler' in r: continue
     for f in fs:
         p=os.path.join(r,f)
         try: st=os.stat(p)
