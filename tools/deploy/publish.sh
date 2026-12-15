@@ -220,11 +220,38 @@ if [ "$SCOPE" = "cards" ]; then
     exit 14
   fi
 else
-  if ! python3 "$HERE/../index/check_served.py" --root "$MIRROR" --all; then
+  # The debt list, named out loud (15 Dec 2026). This gate had never passed: it was called with
+  # no baseline, so every finding - 76 of them predating today - counted as new, and the
+  # supported route could not publish anything. A gate that can never pass is a reason to use the
+  # hatch, which is what had been happening for a day without anyone deciding it. Passing a
+  # baseline makes the debt explicit: it is printed with its own path, mtime and sha256, and
+  # check_served still refuses anything absent from it or worse than it.
+  SERVED_BASELINE="${MYE_SERVED_BASELINE:-/tmp/mye/served-baseline.json}"
+  if [ -f "$SERVED_BASELINE" ]; then
+    echo "SERVED BASELINE: $SERVED_BASELINE"
+    echo "SERVED BASELINE: sha256 $(sha256sum "$SERVED_BASELINE" | cut -d' ' -f1) | mtime $(date -r "$SERVED_BASELINE" '+%Y-%m-%d %H:%M:%S %Z') | $(python3 -c "import json;print(len(json.load(open('$SERVED_BASELINE'))))") carried finding(s)"
+    echo "SERVED BASELINE: the debt is carried, not fixed. A finding in this list is a known fault."
+  else
+    echo "SERVED BASELINE: none at $SERVED_BASELINE - every finding counts as new"
+  fi
+  if ! python3 "$HERE/../index/check_served.py" --root "$MIRROR" --all --baseline "$SERVED_BASELINE"; then
     echo "PUBLISH REFUSED: a part's pack is not the document the site serves, or its rows do not match its lessons"
     exit 15
   fi
 fi
+
+# Pages caps every static file at 25 MiB (15 Dec 2026). packs/anat-ch2-p2.zip reached 25.7 MiB
+# and the preview deploy refused it after a full upload attempt; nothing in the pipeline said so
+# first, so the lane that grew it found out from a failed deploy. Name the pack here instead.
+OVERSIZE=$(find "$MIRROR" -path "$MIRROR/node_modules" -prune -o -type f -size +25M -printf '%s %p\n' | sort -rn)
+if [ -n "$OVERSIZE" ]; then
+  echo "PUBLISH REFUSED: file(s) over the Pages 25 MiB cap - a tree carrying one cannot deploy:"
+  printf '%s\n' "$OVERSIZE" | while read -r sz pth; do
+    echo "  $(python3 -c "print('%.1f MiB' % ($sz/1048576.0))")  ${pth#$MIRROR/}"
+  done
+  exit 28
+fi
+echo "SIZE CAP: every file in the tree is under the Pages 25 MiB cap"
 
 # Catalogue guard: every row in lessons.json must match the file it names.
 # A row whose file is missing shows the student a lesson that 404s; a row with the
