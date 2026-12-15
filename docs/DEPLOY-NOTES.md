@@ -824,3 +824,23 @@ unchanged (32764f80 before and after) so the speed changed and the measurement d
 as `BASE + img`, and an `img` field that is already a whole URL on the separate media origin
 produced `https://<preview>https://mye-med-assets.pages.dev/practical/img/...` in the
 UNVERIFIED list: a check nobody can look up, which is the one thing a verdict must not do.
+
+## A part document may live beside the zip, not inside it (15 Dec 2026)
+
+Pages refuses any file over 25 MiB, and the refusal blocks the whole tree: one oversized pack
+stopped a preview deploy of everything else. Two parts crossed the cap when their merged
+document was rebuilt (community ch3 p3 24.7 to 35.6 MiB, surg ch1 p1 22.6 to 34.9 MiB).
+
+The decision, taken by main on 15 Dec: do not shrink the document to fit the host. For a part
+whose merged is too large, the merged lives beside the zip at packs/<subj>/ch<C>/p<P>/merged_EN.pdf
+and is removed from the zip. functions/pf/[[path]].js already supports this - when the zip has
+no merged for the requested language it serves the loose file (the `looseFirst` path) - so the
+route is unchanged for a student. Both parts verified after the change: /pf/community/ch3/p3/en
+280 pages, /pf/surg/ch1/p1/en 279 pages, zips now 13.7 and 11.8 MiB.
+
+A fresh preview answers 404 for roughly its first minute; a 404 on a preview is not a broken
+part until the second fetch. Measured again at the second fetch both routes were correct.
+
+Standing note: the loose copy must be kept in step with the zip member, which merge_lessons now
+does for every part it merges (sync_loose). A loose copy nothing rebuilds goes stale - 22 of 494
+parts were carrying one shorter than their own lessons.
