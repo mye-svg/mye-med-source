@@ -55,6 +55,35 @@ for a in "$@"; do
   esac
 done
 [ -d "$TREE" ] || { echo "DEPLOY REFUSED: $TREE is not a directory"; exit 13; }
+# 15 Dec 2026: the deploy path must not be able to step around the gate verdict.
+# publish.sh has refused a deploy without a PASS verdict since the pipeline existed, but a
+# manual --deploy-only run never read it, so a lesson with a failing gate could still reach
+# /pf/. This closes that path. A recovery deploy stays possible and says out loud that it
+# bypassed the gate - a silent bypass is the thing that has to die, not the bypass.
+if [ "$STAGE" = "deploy" ] && [ "${MYE_MANUAL_RECOVERY:-0}" != "1" ]; then
+  GV="${MYE_VERDICT:-/tmp/gate-verdict.json}"
+  if [ ! -f "$GV" ]; then
+    echo "DEPLOY REFUSED: no gate verdict at $GV - run publish.sh, or pass MYE_MANUAL_RECOVERY=1 for a recovery deploy"
+    exit 24
+  fi
+  GPASS=$(python3 -c "import json;print('yes' if json.load(open('$GV')).get('pass') else 'no')" 2>/dev/null || echo no)
+  GNAME=$(python3 -c "import json;v=json.load(open('$GV'));print(v.get('failed') or v.get('unverified') or v.get('url') or '')" 2>/dev/null || true)
+  if [ "$GPASS" != "yes" ]; then
+    echo "DEPLOY REFUSED: the gate verdict for this content is FAIL (${GNAME:-no gate named})"
+    exit 25
+  fi
+  GFPR=$(python3 -c "import json;print(json.load(open('$GV')).get('fingerprint',''))" 2>/dev/null || true)
+  if [ -n "$GFPR" ]; then
+    NOWFPR=$(bash "$HERE/fpr.sh" 2>/dev/null || true)
+    if [ -n "$NOWFPR" ] && [ "$GFPR" != "$NOWFPR" ]; then
+      echo "DEPLOY REFUSED: content changed since the gate ran (gated $GFPR, now $NOWFPR)"
+      exit 26
+    fi
+  fi
+elif [ "$STAGE" = "deploy" ]; then
+  echo "GATE BYPASSED: MYE_MANUAL_RECOVERY=1 - this deploy did NOT check a gate verdict"
+fi
+
 [ -d "$TREE/functions" ] || { echo "DEPLOY REFUSED: $TREE has no functions/ - every proxied route would 404"; exit 20; }
 cd "$TREE" || exit 13
 export CLOUDFLARE_API_TOKEN=$(cat /home/sandbox/.vault/cloudflare-api-token-677521/password)
