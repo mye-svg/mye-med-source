@@ -115,7 +115,7 @@
       if (inReporter) return;
       var q = queue();
       if (!q.length) return;
-      if (navigator.onLine === false) return;
+      if (navigator.onLine === false) { flushSoon(15000); return; }
       var now = Date.now();
       var item = null, idx = -1;
       for (var i = 0; i < q.length; i++) {
