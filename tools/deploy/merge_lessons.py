@@ -225,6 +225,26 @@ def replace_entry(zpath, name, data):
     os.replace(tmp, zpath)
 
 
+def stamp_pack_provenance(zpath, target, n_lessons, pages_n, why):
+    """Say on the pack itself that its part document was rebuilt from lessons, and when.
+
+    A rebuilt merged document contains our own delivered lesson text, so a lane that seeds a
+    census from a downloaded pack is measuring the lesson against itself - one reported 2,937
+    shared eight-word runs, which was the whole lesson mirrored. Nothing on the file said the
+    document was a rebuild. This writes that fact into manifest.json, where a reader finds the
+    pack's other provenance (merged_en_sha256, merged_en_restored_from).
+    """
+    try:
+        with zipfile.ZipFile(zpath) as zf:
+            raw = zf.read('manifest.json') if 'manifest.json' in zf.namelist() else None
+        m = json.loads(raw) if raw else {}
+        m['merged_rebuilt'] = {'from_lessons': n_lessons, 'pages': pages_n, 'reason': why,
+                               'at': time.strftime('%Y-%m-%dT%H:%M:%S'), 'by': 'merge_lessons'}
+        replace_entry(zpath, 'manifest.json', json.dumps(m, ensure_ascii=False, indent=1).encode())
+    except Exception as e:
+        print('PROVENANCE NOT RECORDED: %s (%s)' % (os.path.basename(zpath), e))
+
+
 def sync_loose(tree, subj, ch, part, zpath, target="merged_EN.pdf"):
     """Keep the loose copy of the part document the same bytes as the zip member.
 
@@ -459,6 +479,7 @@ def main():
                     replace_entry(zpath, target, data)
                     print("MERGED: %s %s %d -> %d pages (%s, %d lessons)"
                           % (os.path.basename(zpath), target, was, got, why, len(names)))
+                    stamp_pack_provenance(zpath, target, len(names), got, why)
                     # 1_Explanation_EN.pdf is a byte-identical twin of merged_EN in the packs that
                     # carry one (pgclinicalinfectiousdiseases ch5 p3: 290 pages, same text page for
                     # page). Nothing in the deploy built it - it comes from the writer lane - so it

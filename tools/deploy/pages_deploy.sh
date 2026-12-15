@@ -52,9 +52,22 @@ for a in "$@"; do
   case "$a" in
     --gates-only) STAGE=gates ;;
     --deploy-only) STAGE=deploy ;;
+    --merge-only) STAGE=merge ;;
   esac
 done
 [ -d "$TREE" ] || { echo "DEPLOY REFUSED: $TREE is not a directory"; exit 13; }
+# 15 Dec 2026: a gate that mutates the thing it judges cannot judge it. This stage used to run
+# inside the gates, so the gates rebuilt a changed pack's merged document and then compared its
+# own output against production and refused. The write now happens here, in its own stage, and
+# the gates run against a tree that does not move.
+if [ "$STAGE" = "merge" ]; then
+  cd "$TREE" || exit 13
+  if ! python3 "$HERE/merge_lessons.py" --tree . --manifest "${MYE_MANIFEST:-/tmp/mye/published-manifest.json}" --auto; then
+    echo "MERGE REFUSED: a changed pack's merged document could not be rebuilt"; exit 27
+  fi
+  echo "STAGE merge complete: the tree is quiet now. Run --stage gates against it."
+  exit 0
+fi
 # 15 Dec 2026: the deploy path must not be able to step around the gate verdict.
 # publish.sh has refused a deploy without a PASS verdict since the pipeline existed, but a
 # manual --deploy-only run never read it, so a lesson with a failing gate could still reach
@@ -150,8 +163,12 @@ run_gates() {
 # lesson changes: on 13 Dec 2026 anat ch4 p1 went on serving a 128-page document while its
 # lessons totalled 218. So the merge happens here, for every pack whose Lessons/ content
 # changed in this deploy, before the gate below judges it.
-if ! python3 "$HERE/merge_lessons.py" --tree . --manifest "$MANIFEST" --auto; then
-  echo "PUBLISH REFUSED: a changed pack's merged document could not be rebuilt"; exit 27
+if [ "${MYE_NO_MERGE:-0}" != "1" ]; then
+  if ! python3 "$HERE/merge_lessons.py" --tree . --manifest "$MANIFEST" --auto; then
+    echo "PUBLISH REFUSED: a changed pack's merged document could not be rebuilt"; exit 27
+  fi
+else
+  echo "GATES READ-ONLY: the merge ran in its own stage (--merge-only); this stage writes nothing to the tree"
 fi
 # No switch lifts the page floor from here. It was tried once (MYE_ALLOW_THIN) for rebuilding a
 # part document whose lessons are stubs, and removed the same day: a variable that turns a gate

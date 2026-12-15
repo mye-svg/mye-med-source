@@ -39,7 +39,7 @@ while [ "$#" -gt 0 ]; do
     *) echo "PUBLISH REFUSED: unknown argument $1"; exit 2 ;;
   esac
 done
-case "$STAGE" in all|gates|seal|deploy) ;; *) echo "PUBLISH REFUSED: unknown stage $STAGE (all, gates, seal, deploy)"; exit 2 ;; esac
+case "$STAGE" in all|merge|gates|seal|deploy) ;; *) echo "PUBLISH REFUSED: unknown stage $STAGE (all, merge, gates, seal, deploy)"; exit 2 ;; esac
 MIRROR="${MYE_MIRROR:-$MYE_MIRROR_DEFAULT}"
 VERDICT="${MYE_VERDICT:-/tmp/gate-verdict.json}"
 WR=/tmp/wr/node_modules/.bin/wrangler
@@ -214,6 +214,15 @@ fi
 # does the pack carry the rows' lessons; do the row titles match the pack's. It walks the
 # served catalogue, packs/index-core.json - what the app loads and a student can reach -
 # and reports planned indexes as deliberately unchecked rather than silently skipped.
+# 15 Dec 2026: the merge is its own stage, run before any check, so every check below reads a
+# tree that no check will change. The gates then run with MYE_NO_MERGE=1 and write nothing.
+if [ "$STAGE" = "merge" ] || [ "$STAGE" = "all" ]; then
+  if ! MYE_PUBLISH_RUN=1 bash "$HERE/pages_deploy.sh" "$MIRROR" mye-med --merge-only; then
+    echo "PUBLISH REFUSED: a changed pack's merged document could not be rebuilt"; exit 27
+  fi
+  if [ "$STAGE" = "merge" ]; then echo "STAGE merge complete: run --stage gates."; exit 0; fi
+fi
+
 if [ "$SCOPE" = "cards" ]; then
   echo "CATALOGUE GUARD SKIPPED (scope=cards): this deploy's changed set is card files only,"
   echo "  so the catalogue surface is byte-identical to the deployment being replaced and the"
@@ -293,7 +302,7 @@ if ! python3 "$HERE/tree_manifest.py" check --tree "$MIRROR" --manifest "$MANIFE
 fi
 
 if [ "$STAGE" = "gates" ]; then
-  if ! MYE_PUBLISH_RUN=1 bash "$HERE/pages_deploy.sh" "$MIRROR" mye-med --gates-only; then
+  if ! MYE_NO_MERGE=1 MYE_PUBLISH_RUN=1 bash "$HERE/pages_deploy.sh" "$MIRROR" mye-med --gates-only; then
     echo "PUBLISH REFUSED: a pages_deploy gate failed (see above)"
     exit 20
   fi

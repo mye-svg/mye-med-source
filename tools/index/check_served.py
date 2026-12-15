@@ -150,10 +150,13 @@ def served_length(url):
         cl = r.headers.get('content-length') or ''
         r.close()
         m = re.search(r'/(\d+)$', cr)
+        # A Range answer is a successful measurement, not a refusal. On 15 Dec 2026 peds ch4 p3
+        # came back 206 here and the check reported "served document answers 206, nothing
+        # counted" - a part that serves perfectly well, refused for the shape of its reply.
         if m:
-            return r.status, int(m.group(1))
+            return 200, int(m.group(1))
         if cl.isdigit():
-            return r.status, int(cl)
+            return 200, int(cl)
         return r.status, -1
     except urllib.error.HTTPError as e:
         return e.code, -1
