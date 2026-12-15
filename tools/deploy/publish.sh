@@ -237,7 +237,7 @@ else
   else
     echo "SERVED BASELINE: none at $SERVED_BASELINE - every finding counts as new"
   fi
-  if ! python3 "$HERE/../index/check_served.py" --root "$MIRROR" --all --baseline "$SERVED_BASELINE"; then
+  if ! python3 "$HERE/../index/check_served.py" --root "$MIRROR" --all --baseline "$SERVED_BASELINE" --jobs "${MYE_SERVED_JOBS:-16}"; then
     echo "PUBLISH REFUSED: a part's pack is not the document the site serves, or its rows do not match its lessons"
     exit 15
   fi
