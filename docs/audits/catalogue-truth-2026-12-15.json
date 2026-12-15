@@ -1,0 +1,14079 @@
+{
+"resolve": [
+{
+"part": "bio ch1 p1",
+"rows": 15,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 15
+},
+{
+"part": "bio ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "bio ch1 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "bio ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "bio ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "bio ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "bio ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "bio ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "bio ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "bio ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "bio ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "bio ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "bio ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "bio ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "bio ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "bio ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "bio ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "bio ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "bio ch7 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "bio ch7 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "bio ch7 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "bio ch8 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "bio ch8 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "bio ch8 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "bio ch9 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "bio ch9 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "bio ch9 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "bio ch10 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "bio ch10 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "bio ch10 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "bio ch11 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "bio ch11 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "bio ch11 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "community ch1 p1",
+"rows": 15,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "community ch1 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "community ch1 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "community ch2 p1",
+"rows": 15,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "community ch2 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "community ch2 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "community ch3 p1",
+"rows": 15,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "community ch3 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "community ch3 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "community ch4 p1",
+"rows": 15,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "community ch4 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "community ch4 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "community ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "community ch5 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "community ch5 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "forensic ch1 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "forensic ch1 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "forensic ch1 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "forensic ch2 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "forensic ch2 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "forensic ch2 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "forensic ch3 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "forensic ch3 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "forensic ch3 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "forensic ch4 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "forensic ch4 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "forensic ch4 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "hist ch1 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "hist ch1 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "hist ch1 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "hist ch2 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "hist ch2 p2",
+"rows": 14,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "hist ch2 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "hist ch3 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "hist ch3 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "hist ch3 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "hist ch4 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "hist ch4 p2",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "hist ch4 p3",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "hist ch4 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pharm ch1 p1",
+"rows": 15,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 15
+},
+{
+"part": "pharm ch1 p2",
+"rows": 15,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 15
+},
+{
+"part": "pharm ch1 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pharm ch2 p1",
+"rows": 15,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 15
+},
+{
+"part": "pharm ch2 p2",
+"rows": 15,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 15
+},
+{
+"part": "pharm ch2 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pharm ch3 p1",
+"rows": 15,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 15
+},
+{
+"part": "pharm ch3 p2",
+"rows": 15,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 15
+},
+{
+"part": "pharm ch3 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pharm ch4 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pharm ch4 p2",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "pharm ch4 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pharm ch5 p1",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "pharm ch5 p2",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "pharm ch5 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pharm ch6 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "pharm ch6 p2",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "pharm ch6 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pharm ch7 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "pharm ch7 p2",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "pharm ch7 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pharm ch8 p1",
+"rows": 7,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "micro ch1 p1",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "micro ch1 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "micro ch1 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "micro ch2 p1",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "micro ch2 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "micro ch2 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "micro ch3 p1",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "micro ch3 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "micro ch3 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "micro ch4 p1",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "micro ch4 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "micro ch4 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "micro ch4 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "micro ch4 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "micro ch4 p6",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "micro ch4 p7",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "micro ch5 p1",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "micro ch5 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "micro ch5 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "micro ch6 p1",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "micro ch6 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "micro ch6 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "phys ch1 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "phys ch1 p2",
+"rows": 20,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 5
+},
+{
+"part": "phys ch1 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "phys ch2 p1",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "phys ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "phys ch2 p3",
+"rows": 28,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "phys ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "phys ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "phys ch3 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "phys ch4 p1",
+"rows": 12,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 12
+},
+{
+"part": "phys ch4 p2",
+"rows": 13,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 13
+},
+{
+"part": "phys ch4 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "phys ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "phys ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "phys ch5 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "phys ch5 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "phys ch5 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "phys ch5 p6",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "phys ch5 p7",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "phys ch6 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "phys ch6 p2",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "phys ch6 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "phys ch6 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "phys ch7 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "phys ch7 p2",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "phys ch7 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "phys ch8 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "phys ch8 p2",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "phys ch8 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "phys ch8 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "phys ch8 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "phys ch8 p6",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "phys ch8 p7",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "phys ch8 p8",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "phys ch8 p9",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "parasit ch1 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "parasit ch1 p2",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "parasit ch1 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "parasit ch2 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "parasit ch2 p2",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "parasit ch2 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "parasit ch3 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "parasit ch3 p2",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "parasit ch3 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "parasit ch4 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "parasit ch4 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "parasit ch4 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "pat ch1 p1",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "pat ch1 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pat ch1 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pat ch2 p1",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "pat ch2 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pat ch2 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pat ch3 p1",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "pat ch3 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pat ch3 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pat ch4 p1",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "pat ch4 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pat ch4 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pat ch5 p1",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "pat ch5 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pat ch5 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pat ch6 p1",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "pat ch6 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pat ch6 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pat ch7 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pat ch7 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pat ch7 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "anat ch1 p1",
+"rows": 15,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 15
+},
+{
+"part": "anat ch1 p2",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "anat ch1 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "anat ch2 p1",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "anat ch2 p2",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "anat ch2 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "anat ch3 p1",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "anat ch3 p2",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "anat ch3 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "anat ch4 p1",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "anat ch4 p2",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "anat ch4 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "anat ch5 p1",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "anat ch5 p2",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "anat ch5 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "anat ch6 p1",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "anat ch6 p2",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "anat ch6 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "anat ch7 p1",
+"rows": 16,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 16
+},
+{
+"part": "anat ch7 p2",
+"rows": 16,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "anat ch7 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "anat ch8 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "anat ch8 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "anat ch8 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "cvs ch1 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch1 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch1 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch2 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch2 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch2 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch3 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch3 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch3 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch4 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch4 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch4 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch5 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch5 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch5 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch6 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch6 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch6 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch7 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch7 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch7 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch8 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch8 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "cvs ch8 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch1 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch1 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch1 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch2 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch2 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch2 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch3 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch3 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch3 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch4 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch4 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch4 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch5 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch5 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch5 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch6 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch6 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "resp ch6 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch7 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch7 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch7 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch8 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch8 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "resp ch8 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "genmed ch1 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "genmed ch1 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "genmed ch1 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "genmed ch2 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "genmed ch2 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "genmed ch2 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "genmed ch3 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "genmed ch3 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "genmed ch3 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "genmed ch4 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 14
+},
+{
+"part": "genmed ch4 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "genmed ch4 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "postgrad ch1 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "postgrad ch2 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "postgrad ch3 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "postgrad ch4 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "metab ch1 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "metab ch1 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "metab ch1 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "metab ch2 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "metab ch2 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "metab ch2 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "metab ch3 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "metab ch3 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "metab ch3 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "metab ch4 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "metab ch4 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "metab ch4 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "metab ch5 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "metab ch5 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "metab ch5 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "metab ch6 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "metab ch6 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "metab ch6 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "imed ch1 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "imed ch1 p2",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "imed ch1 p3",
+"rows": 17,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "imed ch1 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch1 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch2 p1",
+"rows": 14,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "imed ch2 p2",
+"rows": 13,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "imed ch2 p3",
+"rows": 13,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "imed ch2 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch2 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch3 p1",
+"rows": 12,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "imed ch3 p2",
+"rows": 13,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "imed ch3 p3",
+"rows": 12,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "imed ch3 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch3 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch4 p1",
+"rows": 12,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "imed ch4 p2",
+"rows": 12,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "imed ch4 p3",
+"rows": 12,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "imed ch4 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch4 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch5 p1",
+"rows": 12,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "imed ch5 p2",
+"rows": 12,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "imed ch5 p3",
+"rows": 12,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "imed ch5 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch5 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch6 p1",
+"rows": 12,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "imed ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch6 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch6 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch7 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch7 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch7 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch7 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch7 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch8 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch8 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch8 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch8 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "imed ch8 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "git ch1 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "git ch1 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "git ch1 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "git ch2 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "git ch2 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "git ch2 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "git ch3 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "git ch3 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "git ch3 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "git ch4 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "git ch4 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "git ch4 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "git ch5 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "git ch5 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "git ch5 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "renal ch1 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "renal ch1 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "renal ch1 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "renal ch2 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "renal ch2 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "renal ch2 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "renal ch3 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "renal ch3 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "renal ch3 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "renal ch4 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "renal ch4 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "renal ch4 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "renal ch5 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "renal ch5 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "renal ch5 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "endo ch1 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "endo ch1 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "endo ch1 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "endo ch2 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "endo ch2 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "endo ch2 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "endo ch3 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "endo ch3 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "endo ch3 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "endo ch4 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "endo ch4 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "endo ch4 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "endo ch5 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "endo ch5 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "endo ch5 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "heme ch1 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "heme ch1 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "heme ch1 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "heme ch2 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "heme ch2 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "heme ch2 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "heme ch3 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "heme ch3 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "heme ch3 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "heme ch4 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "heme ch4 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "heme ch4 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "heme ch5 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "heme ch5 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "heme ch5 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "nerv ch1 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "nerv ch1 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "nerv ch1 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "nerv ch2 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "nerv ch2 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "nerv ch2 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "nerv ch3 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "nerv ch3 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "nerv ch3 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "nerv ch4 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "nerv ch4 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "nerv ch4 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "nerv ch5 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "nerv ch5 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "nerv ch5 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "msk ch1 p1",
+"rows": 18,
+"http": 401,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "msk ch1 p2",
+"rows": 18,
+"http": 401,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "msk ch1 p3",
+"rows": 18,
+"http": 401,
+"pack": "zip",
+"pack_lessons": 18
+},
+{
+"part": "msk ch2 p1",
+"rows": 18,
+"http": 401,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "msk ch2 p2",
+"rows": 18,
+"http": 401,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "msk ch2 p3",
+"rows": 18,
+"http": 401,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "msk ch3 p1",
+"rows": 18,
+"http": 401,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "msk ch3 p2",
+"rows": 18,
+"http": 401,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "msk ch3 p3",
+"rows": 18,
+"http": 401,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "msk ch4 p1",
+"rows": 18,
+"http": 401,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "msk ch4 p2",
+"rows": 18,
+"http": 401,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "msk ch4 p3",
+"rows": 18,
+"http": 401,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "msk ch5 p1",
+"rows": 18,
+"http": 401,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "msk ch5 p2",
+"rows": 18,
+"http": 401,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "msk ch5 p3",
+"rows": 18,
+"http": 401,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "repro ch1 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "repro ch1 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "repro ch1 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "repro ch2 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "repro ch2 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "repro ch2 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "repro ch3 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "repro ch3 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "repro ch3 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "repro ch4 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "repro ch4 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "repro ch4 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "repro ch5 p1",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "repro ch5 p2",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "repro ch5 p3",
+"rows": 18,
+"http": 200,
+"pack": "zip-nojson",
+"pack_lessons": null
+},
+{
+"part": "peds ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "peds ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "peds ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "peds ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "peds ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "peds ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "peds ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "peds ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "peds ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "peds ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "peds ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "peds ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "peds ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "peds ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "peds ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "peds ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "peds ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "peds ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "anes ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "anes ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "anes ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "anes ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "anes ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "anes ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "anes ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "anes ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "anes ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "anes ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "anes ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "anes ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "anes ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "anes ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "anes ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "anes ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "anes ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "anes ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "neuro ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "neuro ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "neuro ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "neuro ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "neuro ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "neuro ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "neuro ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "neuro ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "neuro ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "neuro ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "neuro ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "neuro ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "neuro ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "neuro ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "neuro ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "neuro ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "neuro ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "neuro ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nucmed ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "nucmed ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "nucmed ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nucmed ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nucmed ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nucmed ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nucmed ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nucmed ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nucmed ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nucmed ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nucmed ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nucmed ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nucmed ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nucmed ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nucmed ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "nucmed ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nucmed ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nucmed ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "onco ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "onco ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "onco ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "onco ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "onco ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "onco ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "onco ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "onco ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "onco ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "onco ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "onco ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "onco ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "onco ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "onco ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "onco ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "onco ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "onco ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "onco ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ophth ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ophth ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ophth ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ophth ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ophth ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ophth ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ophth ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ophth ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ophth ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ophth ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ophth ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "ophth ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ophth ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "ophth ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ophth ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ophth ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ophth ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ophth ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "pedsg ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pedsg ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pedsg ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pedsg ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pedsg ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pedsg ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pedsg ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pedsg ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pedsg ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pedsg ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pedsg ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pedsg ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pedsg ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "pedsg ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "pedsg ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "pedsg ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "pedsg ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "pedsg ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "rheum ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "rheum ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "rheum ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "rheum ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "rheum ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "rheum ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "rheum ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "rheum ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "rheum ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "rheum ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "rheum ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "rheum ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "rheum ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "rheum ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "rheum ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "rheum ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "rheum ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "rheum ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "surg ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "surg ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "surg ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "surg ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "surg ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "surg ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "surg ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "surg ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "surg ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "surg ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "surg ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "surg ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "surg ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "surg ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "surg ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "surg ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "surg ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "surg ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "surg ch7 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "surg ch7 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "surg ch7 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "trop ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "trop ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "trop ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "trop ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "trop ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "trop ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "trop ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "trop ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "trop ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "trop ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "trop ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "trop ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "trop ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "trop ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "trop ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "trop ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "trop ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "trop ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ortho ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "ortho ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "ortho ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "ortho ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "ortho ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "ortho ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "ortho ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "ortho ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ortho ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ortho ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ortho ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ortho ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ortho ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ortho ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ortho ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ortho ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "ortho ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ortho ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "fam ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "fam ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "fam ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "fam ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "fam ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "fam ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "fam ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "fam ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "fam ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "fam ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "fam ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "fam ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "fam ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "fam ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "fam ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "fam ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "fam ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "fam ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "obgyn ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "obgyn ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "obgyn ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "obgyn ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "obgyn ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "obgyn ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "obgyn ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "obgyn ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "obgyn ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "obgyn ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "obgyn ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "obgyn ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "obgyn ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "obgyn ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "obgyn ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "obgyn ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "obgyn ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "obgyn ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ent ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ent ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ent ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ent ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ent ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ent ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ent ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ent ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ent ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ent ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "ent ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "ent ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ent ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ent ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ent ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ent ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "ent ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "ent ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "er ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "er ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "er ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "er ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "er ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "er ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "er ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "er ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "er ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "er ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "er ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "er ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "er ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "er ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "er ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "er ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "er ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "er ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "geri ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "geri ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "geri ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "geri ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "geri ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "geri ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "geri ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "geri ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "geri ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "geri ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "geri ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "geri ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "geri ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "geri ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "geri ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "geri ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "geri ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "geri ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "radio ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "radio ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "radio ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "radio ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "radio ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "radio ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "radio ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "radio ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "radio ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "radio ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "radio ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "radio ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "radio ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "radio ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "radio ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "radio ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "radio ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "radio ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "derm ch1 p1",
+"rows": 17,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 17
+},
+{
+"part": "derm ch1 p2",
+"rows": 17,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 17
+},
+{
+"part": "derm ch1 p3",
+"rows": 17,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 17
+},
+{
+"part": "derm ch2 p1",
+"rows": 17,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 17
+},
+{
+"part": "derm ch2 p2",
+"rows": 17,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 17
+},
+{
+"part": "derm ch2 p3",
+"rows": 17,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 17
+},
+{
+"part": "derm ch3 p1",
+"rows": 17,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 17
+},
+{
+"part": "derm ch3 p2",
+"rows": 17,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 17
+},
+{
+"part": "derm ch3 p3",
+"rows": 17,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 17
+},
+{
+"part": "derm ch4 p1",
+"rows": 17,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 17
+},
+{
+"part": "derm ch4 p2",
+"rows": 17,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 17
+},
+{
+"part": "derm ch4 p3",
+"rows": 17,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 17
+},
+{
+"part": "derm ch5 p1",
+"rows": 17,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 17
+},
+{
+"part": "derm ch5 p2",
+"rows": 17,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 17
+},
+{
+"part": "derm ch5 p3",
+"rows": 17,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 17
+},
+{
+"part": "derm ch6 p1",
+"rows": 17,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 17
+},
+{
+"part": "derm ch6 p2",
+"rows": 17,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 17
+},
+{
+"part": "derm ch6 p3",
+"rows": 17,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 17
+},
+{
+"part": "psych ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "psych ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "psych ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "psych ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "psych ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "psych ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "psych ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "psych ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "psych ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "psych ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "psych ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "psych ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "psych ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "psych ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "psych ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "psych ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "psych ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "psych ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nsurg ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nsurg ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nsurg ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nsurg ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nsurg ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nsurg ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nsurg ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nsurg ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nsurg ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nsurg ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nsurg ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nsurg ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nsurg ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nsurg ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nsurg ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nsurg ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nsurg ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "nsurg ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 10
+},
+{
+"part": "pganes ch1 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganes ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganes ch1 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganes ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pganes ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pganes ch1 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pganes ch2 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganes ch2 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganes ch2 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganes ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pganes ch2 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pganes ch3 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganes ch3 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganes ch3 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganes ch3 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pganes ch3 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pganes ch4 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganes ch4 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganes ch4 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganes ch5 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganes ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganes ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganes ch6 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganes ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganes ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcard ch1 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcard ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcard ch1 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcard ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgcard ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgcard ch1 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgcard ch2 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcard ch2 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcard ch2 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcard ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgcard ch3 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcard ch3 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcard ch3 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcard ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgcard ch4 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcard ch4 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcard ch4 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcard ch5 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcard ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcard ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcard ch6 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcard ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcard ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgimed ch1 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgimed ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgimed ch1 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgimed ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgimed ch1 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgimed ch2 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgimed ch2 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgimed ch2 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgimed ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgimed ch2 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgimed ch3 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgimed ch3 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgimed ch3 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgimed ch4 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgimed ch4 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgimed ch4 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgimed ch5 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgimed ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgimed ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgimed ch6 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgimed ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgimed ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgsurg ch1 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgsurg ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgsurg ch1 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgsurg ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgsurg ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgsurg ch1 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgsurg ch2 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgsurg ch2 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgsurg ch2 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgsurg ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgsurg ch2 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgsurg ch2 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgsurg ch3 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgsurg ch3 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgsurg ch3 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgsurg ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgsurg ch3 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgsurg ch3 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgsurg ch4 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgsurg ch4 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgsurg ch4 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgsurg ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgsurg ch4 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgsurg ch4 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgsurg ch5 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgsurg ch5 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgsurg ch5 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgsurg ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgsurg ch5 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgsurg ch5 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgsurg ch6 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgsurg ch6 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgsurg ch6 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgsurg ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgsurg ch6 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgsurg ch6 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgneph ch1 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneph ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneph ch1 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneph ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgneph ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgneph ch1 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgneph ch2 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneph ch2 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneph ch2 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneph ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgneph ch3 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneph ch3 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneph ch3 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneph ch4 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneph ch4 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneph ch4 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneph ch5 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneph ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneph ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneph ch6 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneph ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneph ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgobgyn ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgobgyn ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgobgyn ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgobgyn ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgobgyn ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgobgyn ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgobgyn ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgobgyn ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgobgyn ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgobgyn ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgobgyn ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgobgyn ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgobgyn ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgobgyn ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgobgyn ch5 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgobgyn ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgobgyn ch6 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgobgyn ch6 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgobgyn ch7 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgobgyn ch8 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgobgyn ch9 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgobgyn ch10 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgortho ch1 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgortho ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgortho ch1 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgortho ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgortho ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgortho ch1 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgortho ch2 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgortho ch2 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgortho ch2 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgortho ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgortho ch2 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgortho ch2 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgortho ch3 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgortho ch3 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgortho ch3 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgortho ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgortho ch3 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgortho ch3 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgortho ch4 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgortho ch4 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgortho ch4 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgortho ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgortho ch4 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgortho ch4 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgortho ch5 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgortho ch5 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgortho ch5 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgortho ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgortho ch5 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgortho ch5 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgortho ch6 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgortho ch6 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgortho ch6 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgortho ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgortho ch6 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgortho ch6 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgpeds ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpeds ch1 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgpeds ch1 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgpeds ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpeds ch2 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgpeds ch2 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgpeds ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpeds ch3 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgpeds ch3 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgpeds ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpeds ch4 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgpeds ch4 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgpeds ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpeds ch5 p2",
+"rows": 8,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgpeds ch5 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpeds ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpeds ch6 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpeds ch6 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpeds ch7 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpeds ch8 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpeds ch9 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpeds ch10 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpeds ch11 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpeds ch12 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpeds ch13 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpeds ch14 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpeds ch15 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pguro ch1 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pguro ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pguro ch1 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pguro ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pguro ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pguro ch1 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pguro ch2 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pguro ch2 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pguro ch2 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pguro ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pguro ch2 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pguro ch2 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pguro ch3 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pguro ch3 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pguro ch3 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pguro ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pguro ch3 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pguro ch3 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pguro ch4 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pguro ch4 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pguro ch4 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pguro ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pguro ch4 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pguro ch4 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pguro ch5 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pguro ch5 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pguro ch5 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pguro ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pguro ch5 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pguro ch5 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pguro ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pguro ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pguro ch6 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pguro ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgneo ch1 p1",
+"rows": 4,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneo ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgneo ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgneo ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneo ch2 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgneo ch2 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgneo ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneo ch3 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgneo ch3 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgneo ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneo ch4 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgneo ch4 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgneo ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneo ch5 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneo ch5 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneo ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneo ch6 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneo ch6 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneo ch7 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneo ch8 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneo ch9 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneo ch10 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneo ch11 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneo ch12 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneo ch13 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pger ch1 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pger ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pger ch1 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pger ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pger ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pger ch1 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pger ch2 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pger ch2 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pger ch2 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pger ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pger ch2 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pger ch2 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pger ch3 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pger ch3 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pger ch3 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pger ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pger ch3 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pger ch4 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pger ch4 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pger ch4 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pger ch5 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pger ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pger ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pger ch6 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pger ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pger ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpsych ch1 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpsych ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpsych ch1 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpsych ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgpsych ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgpsych ch1 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgpsych ch2 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpsych ch2 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpsych ch2 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpsych ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgpsych ch2 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgpsych ch2 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgpsych ch3 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpsych ch3 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpsych ch3 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpsych ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgpsych ch3 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgpsych ch3 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgpsych ch4 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpsych ch4 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpsych ch4 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpsych ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgpsych ch4 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgpsych ch4 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgpsych ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpsych ch5 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpsych ch5 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpsych ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgpsych ch5 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgpsych ch6 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpsych ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpsych ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pggihepatology ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pggihepatology ch1 p2",
+"rows": 2,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pggihepatology ch1 p3",
+"rows": 2,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pggihepatology ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pggihepatology ch2 p2",
+"rows": 4,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pggihepatology ch2 p3",
+"rows": 4,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pggihepatology ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pggihepatology ch3 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pggihepatology ch3 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pggihepatology ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pggihepatology ch4 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pggihepatology ch4 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pggihepatology ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pggihepatology ch5 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pggihepatology ch5 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pggihepatology ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pggihepatology ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pggihepatology ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pggihepatology ch7 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pggihepatology ch8 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pggihepatology ch9 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneurology ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneurology ch1 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgneurology ch1 p3",
+"rows": 2,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgneurology ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneurology ch2 p2",
+"rows": 4,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgneurology ch2 p3",
+"rows": 4,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgneurology ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneurology ch3 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneurology ch3 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneurology ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneurology ch4 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneurology ch4 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneurology ch5 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneurology ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneurology ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneurology ch6 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneurology ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneurology ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneurology ch7 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneurology ch8 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneurology ch9 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchest ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchest ch1 p2",
+"rows": 2,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgchest ch1 p3",
+"rows": 2,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgchest ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchest ch2 p2",
+"rows": 4,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgchest ch2 p3",
+"rows": 4,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 4
+},
+{
+"part": "pgchest ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchest ch3 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchest ch3 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchest ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchest ch4 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchest ch4 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchest ch5 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgchest ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgchest ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgchest ch6 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgchest ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgchest ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgchest ch7 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchest ch8 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchest ch9 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchest ch10 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgdiagnosticradiology ch1 p11",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgdiagnosticradiology ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdiagnosticradiology ch1 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdiagnosticradiology ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgdiagnosticradiology ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgdiagnosticradiology ch1 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgdiagnosticradiology ch2 p11",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgdiagnosticradiology ch2 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdiagnosticradiology ch2 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdiagnosticradiology ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgdiagnosticradiology ch2 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgdiagnosticradiology ch2 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgdiagnosticradiology ch3 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgdiagnosticradiology ch3 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdiagnosticradiology ch3 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdiagnosticradiology ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgdiagnosticradiology ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgdiagnosticradiology ch4 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdiagnosticradiology ch4 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdiagnosticradiology ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgdiagnosticradiology ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdiagnosticradiology ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdiagnosticradiology ch6 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdiagnosticradiology ch6 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgdiagnosticradiology ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgmedicaloncology ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgmedicaloncology ch1 p2",
+"rows": 2,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgmedicaloncology ch1 p3",
+"rows": 2,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgmedicaloncology ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgmedicaloncology ch2 p2",
+"rows": 4,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgmedicaloncology ch2 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgmedicaloncology ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgmedicaloncology ch3 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgmedicaloncology ch3 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgmedicaloncology ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgmedicaloncology ch4 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgmedicaloncology ch4 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgmedicaloncology ch5 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgmedicaloncology ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgmedicaloncology ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgmedicaloncology ch6 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgmedicaloncology ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgmedicaloncology ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgmedicaloncology ch7 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgmedicaloncology ch8 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgmedicaloncology ch9 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgmedicaloncology ch10 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneurosurgery ch1 p11",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneurosurgery ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneurosurgery ch1 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneurosurgery ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgneurosurgery ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgneurosurgery ch1 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgneurosurgery ch2 p11",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneurosurgery ch2 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneurosurgery ch2 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneurosurgery ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgneurosurgery ch2 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgneurosurgery ch2 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgneurosurgery ch3 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgneurosurgery ch3 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneurosurgery ch3 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneurosurgery ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgneurosurgery ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneurosurgery ch4 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneurosurgery ch4 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneurosurgery ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneurosurgery ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneurosurgery ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneurosurgery ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgneurosurgery ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgneurosurgery ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdermatology ch1 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdermatology ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdermatology ch1 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdermatology ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgdermatology ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgdermatology ch1 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgdermatology ch2 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgdermatology ch2 p3",
+"rows": 5,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 5
+},
+{
+"part": "pgdermatology ch2 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdermatology ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgdermatology ch3 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdermatology ch3 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdermatology ch3 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdermatology ch4 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdermatology ch4 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdermatology ch4 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdermatology ch5 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdermatology ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdermatology ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdermatology ch6 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdermatology ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgdermatology ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgophthalmology ch1 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgophthalmology ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgophthalmology ch1 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgophthalmology ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgophthalmology ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgophthalmology ch1 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgophthalmology ch2 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgophthalmology ch2 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgophthalmology ch2 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgophthalmology ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgophthalmology ch2 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgophthalmology ch3 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgophthalmology ch3 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgophthalmology ch3 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgophthalmology ch4 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgophthalmology ch4 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgophthalmology ch4 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgophthalmology ch5 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgophthalmology ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgophthalmology ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgophthalmology ch6 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgophthalmology ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgophthalmology ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpediatricsurgery ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpediatricsurgery ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpediatricsurgery ch1 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpediatricsurgery ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgpediatricsurgery ch1 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgpediatricsurgery ch2 p11",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpediatricsurgery ch2 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpediatricsurgery ch2 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpediatricsurgery ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgpediatricsurgery ch2 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgpediatricsurgery ch2 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgpediatricsurgery ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpediatricsurgery ch3 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgpediatricsurgery ch3 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpediatricsurgery ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpediatricsurgery ch4 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpediatricsurgery ch4 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpediatricsurgery ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpediatricsurgery ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpediatricsurgery ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpediatricsurgery ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpediatricsurgery ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgpediatricsurgery ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgent ch1 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgent ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgent ch1 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgent ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgent ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgent ch1 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgent ch2 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgent ch2 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgent ch2 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgent ch2 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgent ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgent ch3 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgent ch3 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgent ch3 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgent ch4 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgent ch4 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgent ch4 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgent ch5 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgent ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgent ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgent ch6 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgent ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgent ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcriticalcare ch1 p11",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcriticalcare ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcriticalcare ch1 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcriticalcare ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgcriticalcare ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgcriticalcare ch1 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgcriticalcare ch2 p11",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcriticalcare ch2 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcriticalcare ch2 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcriticalcare ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgcriticalcare ch2 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgcriticalcare ch2 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgcriticalcare ch3 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcriticalcare ch3 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcriticalcare ch3 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcriticalcare ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgcriticalcare ch4 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcriticalcare ch4 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcriticalcare ch4 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcriticalcare ch5 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcriticalcare ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcriticalcare ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcriticalcare ch6 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcriticalcare ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgcriticalcare ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgfamilymedicine ch1 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgfamilymedicine ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgfamilymedicine ch1 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgfamilymedicine ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgfamilymedicine ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgfamilymedicine ch1 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgfamilymedicine ch2 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgfamilymedicine ch2 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgfamilymedicine ch2 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgfamilymedicine ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgfamilymedicine ch3 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgfamilymedicine ch3 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgfamilymedicine ch3 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgfamilymedicine ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamilymedicine ch4 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgfamilymedicine ch4 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgfamilymedicine ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamilymedicine ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgfamilymedicine ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgfamilymedicine ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamilymedicine ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgfamilymedicine ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalinfectiousdiseases ch1 p11",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalinfectiousdiseases ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalinfectiousdiseases ch1 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalinfectiousdiseases ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgclinicalinfectiousdiseases ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgclinicalinfectiousdiseases ch1 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgclinicalinfectiousdiseases ch2 p11",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalinfectiousdiseases ch2 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalinfectiousdiseases ch2 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalinfectiousdiseases ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgclinicalinfectiousdiseases ch2 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgclinicalinfectiousdiseases ch2 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgclinicalinfectiousdiseases ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalinfectiousdiseases ch3 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalinfectiousdiseases ch3 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalinfectiousdiseases ch4 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalinfectiousdiseases ch4 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalinfectiousdiseases ch4 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalinfectiousdiseases ch5 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalinfectiousdiseases ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalinfectiousdiseases ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalinfectiousdiseases ch6 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalinfectiousdiseases ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalinfectiousdiseases ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgrheumpmr ch1 p11",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgrheumpmr ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgrheumpmr ch1 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgrheumpmr ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgrheumpmr ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgrheumpmr ch1 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgrheumpmr ch2 p11",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgrheumpmr ch2 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgrheumpmr ch2 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgrheumpmr ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgrheumpmr ch2 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgrheumpmr ch2 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pgrheumpmr ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgrheumpmr ch3 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgrheumpmr ch3 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgrheumpmr ch4 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgrheumpmr ch4 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgrheumpmr ch4 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgrheumpmr ch5 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgrheumpmr ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgrheumpmr ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgrheumpmr ch6 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgrheumpmr ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgrheumpmr ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalhematology ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalhematology ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalhematology ch1 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalhematology ch1 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalhematology ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalhematology ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalhematology ch2 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgclinicalhematology ch2 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgclinicalhematology ch2 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalhematology ch2 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalhematology ch3 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalhematology ch3 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalhematology ch3 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalhematology ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalhematology ch4 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalhematology ch4 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalhematology ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalhematology ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalhematology ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalhematology ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalhematology ch6 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalhematology ch6 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganesicu ch1 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganesicu ch1 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganesicu ch1 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganesicu ch2 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganesicu ch2 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganesicu ch2 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganesicu ch3 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganesicu ch3 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganesicu ch3 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganesicu ch4 p1",
+"rows": 3,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pganesicu ch4 p2",
+"rows": 5,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 5
+},
+{
+"part": "pganesicu ch4 p3",
+"rows": 5,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 5
+},
+{
+"part": "pganesicu ch4 p11",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pganesicu ch4 p12",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pganesicu ch4 p13",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pganesicu ch5 p1",
+"rows": 4,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 4
+},
+{
+"part": "pganesicu ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pganesicu ch5 p3",
+"rows": 5,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 5
+},
+{
+"part": "pganesicu ch5 p11",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pganesicu ch5 p12",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pganesicu ch5 p13",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pganesicu ch6 p1",
+"rows": 2,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 2
+},
+{
+"part": "pganesicu ch6 p2",
+"rows": 2,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 2
+},
+{
+"part": "pganesicu ch6 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pganesicu ch6 p11",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pganesicu ch6 p12",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pganesicu ch6 p13",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "ctsurg ch1 p11",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "ctsurg ch1 p12",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "ctsurg ch1 p13",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "ctsurg ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "ctsurg ch1 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "ctsurg ch1 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "ctsurg ch2 p11",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "ctsurg ch2 p12",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "ctsurg ch2 p13",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "ctsurg ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "ctsurg ch2 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "ctsurg ch2 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "ctsurg ch3 p11",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "ctsurg ch3 p12",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "ctsurg ch3 p13",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "ctsurg ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "ctsurg ch3 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "ctsurg ch3 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "ctsurg ch4 p11",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "ctsurg ch4 p12",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "ctsurg ch4 p13",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "ctsurg ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "ctsurg ch4 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "ctsurg ch4 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "ctsurg ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "ctsurg ch5 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "ctsurg ch5 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "ctsurg ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "ctsurg ch6 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "ctsurg ch6 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 3
+},
+{
+"part": "pall ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pall ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pall ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pall ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pall ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pall ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pall ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pall ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pall ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pall ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pall ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pall ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pall ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pall ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pall ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pall ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pall ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pall ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "plastics ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "plastics ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "plastics ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "plastics ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "plastics ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "plastics ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "plastics ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "plastics ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "plastics ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "plastics ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "plastics ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "plastics ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "plastics ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "plastics ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "plastics ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "plastics ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "plastics ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "plastics ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgemer ch1 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgemer ch1 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgemer ch1 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgemer ch2 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgemer ch2 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgemer ch2 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgemer ch3 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgemer ch3 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgemer ch3 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgemer ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgemer ch4 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgemer ch4 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgemer ch5 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgemer ch5 p2",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgemer ch5 p3",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgemer ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgemer ch6 p2",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgemer ch6 p3",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch1 p1",
+"rows": 6,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 6
+},
+{
+"part": "pgclinicalpathology ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch1 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch1 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch2 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch2 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch2 p6",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch3 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch3 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch4 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch4 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch5 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch5 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch6 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch6 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch7 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch7 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch7 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch7 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch7 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch8 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch8 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch8 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch8 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch8 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch9 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch9 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch9 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch9 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgclinicalpathology ch9 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pganatpath ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pganatpath ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pganatpath ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pganatpath ch1 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pganatpath ch1 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pganatpath ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pganatpath ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pganatpath ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pganatpath ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pganatpath ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch1 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch1 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch2 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch2 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch3 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch3 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch4 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch4 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgtransfusion ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgtransfusion ch5 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgtransfusion ch5 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgtransfusion ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgtransfusion ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgtransfusion ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgtransfusion ch6 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgtransfusion ch6 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgappliedepi ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgappliedepi ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgappliedepi ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgappliedepi ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgappliedepi ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgappliedepi ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgnutrition ch1 p1",
+"rows": 1,
+"http": 401,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgnutrition ch2 p1",
+"rows": 1,
+"http": 401,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgnutrition ch3 p1",
+"rows": 1,
+"http": 401,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgnutrition ch4 p1",
+"rows": 1,
+"http": 401,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgnutrition ch5 p1",
+"rows": 1,
+"http": 401,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgnutrition ch6 p1",
+"rows": 1,
+"http": 401,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch1 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch1 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch2 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch2 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch3 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch3 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch4 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch4 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch5 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgfamplan ch5 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch1 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch1 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch2 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch2 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch3 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch3 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch4 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch4 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch5 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgforensic ch5 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch1 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch1 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch2 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch2 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch3 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch3 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch4 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch4 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch5 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgradonc ch5 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch1 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch1 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch2 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch2 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch3 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch3 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch4 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch4 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch5 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgcardsurg ch5 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch1 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch1 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch2 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch2 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch3 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch3 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch4 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch4 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch5 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgthoracic ch5 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgsurgonc ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgsurgonc ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgsurgonc ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgsurgonc ch1 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgsurgonc ch1 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgsurgonc ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgsurgonc ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgsurgonc ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgsurgonc ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgsurgonc ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgvascular ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgvascular ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgvascular ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgvascular ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgvascular ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgvascular ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgvascular ch7 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgvascular ch8 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgvascular ch9 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgplastic ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgplastic ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgplastic ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgplastic ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgplastic ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgplastic ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgplastic ch7 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgplastic ch8 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgplastic ch9 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch1 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch1 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch2 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch2 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch3 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch3 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch4 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch4 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch5 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch5 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch6 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch6 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch7 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch7 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch7 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch7 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch7 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch8 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch8 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch8 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch8 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch8 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch9 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch9 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch9 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch9 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgchildpsych ch9 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch1 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch1 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch2 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch2 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch2 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch3 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch3 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch3 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch4 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch4 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch4 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch5 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch5 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch5 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch6 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch6 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch6 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch6 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch6 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch7 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch7 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch7 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch7 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch7 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch8 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch8 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch8 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch8 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch8 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch9 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch9 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch9 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch9 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgpedonc ch9 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch1 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch1 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch2 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch2 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch3 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch3 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch4 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch4 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch5 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch5 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch5 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch5 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch7 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch8 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgep ch9 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgaudiovest ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgaudiovest ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgaudiovest ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgaudiovest ch1 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgaudiovest ch1 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgaudiovest ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgaudiovest ch2 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgaudiovest ch2 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgaudiovest ch2 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgaudiovest ch2 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgaudiovest ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgaudiovest ch3 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgaudiovest ch3 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgaudiovest ch3 p4",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgaudiovest ch3 p5",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgaudiovest ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgaudiovest ch4 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgaudiovest ch4 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 7
+},
+{
+"part": "pgaudiovest ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgaudiovest ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgaudiovest ch7 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgaudiovest ch8 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgaudiovest ch9 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgandrology ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgandrology ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgandrology ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgandrology ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgandrology ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgandrology ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgandrology ch7 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgandrology ch8 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pgandrology ch9 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pginfcontrol ch1 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pginfcontrol ch2 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pginfcontrol ch3 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pginfcontrol ch4 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pginfcontrol ch5 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pginfcontrol ch6 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pginfcontrol ch7 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pginfcontrol ch8 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "pginfcontrol ch9 p1",
+"rows": 1,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "int-med ch1 p1",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "int-med ch1 p2",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+},
+{
+"part": "int-med ch1 p3",
+"rows": 10,
+"http": 200,
+"pack": "zip",
+"pack_lessons": 1
+}
+],
+"row_check": {
+"mismatch": [],
+"unusable": [
+"forensic ch1 p2 (no lessons.json)",
+"forensic ch1 p3 (no lessons.json)",
+"forensic ch2 p2 (no lessons.json)",
+"forensic ch2 p3 (no lessons.json)",
+"forensic ch3 p2 (no lessons.json)",
+"forensic ch3 p3 (no lessons.json)",
+"forensic ch4 p2 (no lessons.json)",
+"forensic ch4 p3 (no lessons.json)",
+"hist ch1 p1 (no lessons.json)",
+"hist ch2 p1 (no lessons.json)",
+"hist ch2 p2 (no lessons.json)",
+"micro ch1 p3 (no lessons.json)",
+"micro ch2 p2 (no lessons.json)",
+"micro ch2 p3 (no lessons.json)",
+"micro ch3 p2 (no lessons.json)",
+"micro ch3 p3 (no lessons.json)",
+"micro ch4 p2 (no lessons.json)",
+"micro ch4 p3 (no lessons.json)",
+"micro ch5 p2 (no lessons.json)",
+"micro ch5 p3 (no lessons.json)",
+"micro ch6 p2 (no lessons.json)",
+"micro ch6 p3 (no lessons.json)",
+"phys ch2 p3 (no lessons.json)",
+"phys ch5 p3 (no lessons.json)",
+"parasit ch1 p3 (no lessons.json)",
+"parasit ch2 p3 (no lessons.json)",
+"parasit ch3 p3 (no lessons.json)",
+"parasit ch4 p3 (no lessons.json)",
+"anat ch7 p2 (no lessons.json)",
+"git ch2 p1 (no lessons.json)",
+"git ch2 p2 (no lessons.json)",
+"git ch2 p3 (no lessons.json)",
+"git ch3 p1 (no lessons.json)",
+"git ch3 p3 (no lessons.json)",
+"git ch4 p1 (no lessons.json)",
+"git ch4 p2 (no lessons.json)",
+"git ch4 p3 (no lessons.json)",
+"git ch5 p1 (no lessons.json)",
+"git ch5 p2 (no lessons.json)",
+"git ch5 p3 (no lessons.json)",
+"renal ch4 p1 (no lessons.json)",
+"renal ch4 p2 (no lessons.json)",
+"renal ch4 p3 (no lessons.json)",
+"renal ch5 p1 (no lessons.json)",
+"renal ch5 p2 (no lessons.json)",
+"renal ch5 p3 (no lessons.json)",
+"endo ch1 p1 (no lessons.json)",
+"endo ch1 p2 (no lessons.json)",
+"endo ch2 p1 (no lessons.json)",
+"heme ch1 p1 (no lessons.json)",
+"heme ch1 p2 (no lessons.json)",
+"heme ch1 p3 (no lessons.json)",
+"heme ch2 p1 (no lessons.json)",
+"heme ch2 p2 (no lessons.json)",
+"heme ch2 p3 (no lessons.json)",
+"heme ch3 p1 (no lessons.json)",
+"heme ch3 p2 (no lessons.json)",
+"heme ch3 p3 (no lessons.json)",
+"heme ch4 p1 (no lessons.json)",
+"heme ch4 p2 (no lessons.json)",
+"nerv ch1 p1 (no lessons.json)",
+"nerv ch1 p2 (no lessons.json)",
+"nerv ch1 p3 (no lessons.json)",
+"nerv ch2 p1 (no lessons.json)",
+"nerv ch2 p2 (no lessons.json)",
+"nerv ch2 p3 (no lessons.json)",
+"nerv ch3 p1 (no lessons.json)",
+"nerv ch3 p2 (no lessons.json)",
+"nerv ch3 p3 (no lessons.json)",
+"nerv ch4 p1 (no lessons.json)",
+"msk ch1 p1 (no lessons.json)",
+"msk ch2 p3 (no lessons.json)",
+"msk ch3 p1 (no lessons.json)",
+"msk ch3 p2 (no lessons.json)",
+"msk ch3 p3 (no lessons.json)",
+"msk ch4 p1 (no lessons.json)",
+"msk ch4 p2 (no lessons.json)",
+"msk ch4 p3 (no lessons.json)",
+"msk ch5 p1 (no lessons.json)",
+"msk ch5 p2 (no lessons.json)",
+"msk ch5 p3 (no lessons.json)",
+"repro ch5 p1 (no lessons.json)",
+"repro ch5 p2 (no lessons.json)",
+"repro ch5 p3 (no lessons.json)"
+]
+}
+}

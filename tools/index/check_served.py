@@ -51,6 +51,26 @@ def merged_entry(zpath):
     return None, None
 
 
+def lesson_list(raw):
+    """The pack's own lesson list, from either shape of lessons.json.
+
+    lessons.json is written two ways in this library: a plain array, and an object with a
+    "lessons" array. Measured 15 Dec 2026 over 1,998 parts: 1,011 arrays, 903 objects, and
+    84 with no lessons.json at all. The check this replaces only accepted an array, so the
+    lesson-count comparison was silently skipped for 987 of 1,998 parts - a check that could
+    not fail on half the library.
+    """
+    try:
+        d = json.loads(raw) if isinstance(raw, (bytes, bytearray, str)) else raw
+    except Exception:
+        return None
+    if isinstance(d, list):
+        return d
+    if isinstance(d, dict) and isinstance(d.get('lessons'), list):
+        return d['lessons']
+    return None
+
+
 def part_zips(root, subj, chn, pn):
     """Zips for exactly this part. The glob this replaced was '%s-ch%s-p%s*.zip', which for
     part 1 also matched p11, p12 and p13, and zs[-1] then compared part 1 against part 13's
@@ -189,10 +209,10 @@ def check_part(root, live, subj, index_path, chn, pn, pt, want_pages=False):
     try:
         if kind == 'zip':
             with zipfile.ZipFile(zpath) as z:
-                lj = json.loads(z.read('lessons.json')) if 'lessons.json' in z.namelist() else None
+                lj = lesson_list(z.read('lessons.json')) if 'lessons.json' in z.namelist() else None
         else:
             lp = os.path.join(zpath, 'lessons.json')
-            lj = json.loads(open(lp, encoding='utf-8').read()) if os.path.exists(lp) else None
+            lj = lesson_list(open(lp, encoding='utf-8').read()) if os.path.exists(lp) else None
     except Exception:
         lj = None
     if isinstance(lj, list) and len(lj) != len(rows):
@@ -374,10 +394,10 @@ def main():
             try:
                 if kind == 'zip':
                     with zipfile.ZipFile(zpath) as z:
-                        lj = json.loads(z.read('lessons.json')) if 'lessons.json' in z.namelist() else None
+                        lj = lesson_list(z.read('lessons.json')) if 'lessons.json' in z.namelist() else None
                 else:
                     lp = os.path.join(zpath, 'lessons.json')
-                    lj = json.loads(open(lp, encoding='utf-8').read()) if os.path.exists(lp) else None
+                    lj = lesson_list(open(lp, encoding='utf-8').read()) if os.path.exists(lp) else None
             except Exception:
                 lj = None
             if isinstance(lj, list) and len(lj) != len(rows):
