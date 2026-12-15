@@ -159,6 +159,13 @@ fi
 if ! python3 "$HERE/check_new_parts.py" --tree . --manifest "$MANIFEST"; then
   echo "PUBLISH REFUSED: a pack that is new in this deploy is not whole or has no SPARTM row"; exit 25
 fi
+# A changed part must not ship a merged reader smaller than the lessons it carries. Only parts whose
+# Lessons/ content changed in this deploy are judged; the rest of the tree's debt is counted and
+# printed, never enforced, because refusing 104 parts for a defect this deploy did not cause is how a
+# gate gets bypassed. See check_merged_size.py.
+if ! python3 "$HERE/check_merged_size.py" --tree . --manifest "$MANIFEST" ${MYE_DECLARED:+--declared "$MYE_DECLARED"}; then
+  echo "PUBLISH REFUSED: a changed part's merged reader is smaller than the lesson members it ships"; exit 28
+fi
 
 # Every image a practical card advertises must resolve before the deploy ships. A broken
 # img looks broken to a student and nothing else catches it: the card is valid JSON and the
