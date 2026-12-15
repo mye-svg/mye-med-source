@@ -51,27 +51,69 @@ def merged_entry(zpath):
     return None, None
 
 
+def part_zips(root, subj, chn, pn):
+    """Zips for exactly this part. The glob this replaced was '%s-ch%s-p%s*.zip', which for
+    part 1 also matched p11, p12 and p13, and zs[-1] then compared part 1 against part 13's
+    document. On 15 Dec 2026 that reported 74 parts as "pack is not the document the site
+    serves" when the served bytes were the p1 pack's own merged_EN.pdf exactly. Anchor the
+    part number."""
+    out = []
+    for z in sorted(glob.glob(os.path.join(root, 'packs', '%s-ch%s-p*.zip' % (subj, chn)))):
+        m = re.search(r'-p(\d+)', os.path.basename(z))
+        if m and int(m.group(1)) == int(pn):
+            out.append(z)
+    return out
+
+
 def merged_source(root, subj, chn, pn):
     """The pack may ship as a zip or as an extracted directory - chest ships as a
-    directory and has no zip at all. Returns (kind, path_or_zip, entry, size)."""
-    zs = sorted(glob.glob(os.path.join(root, 'packs', '%s-ch%s-p%s*.zip' % (subj, chn, pn))))
-    if zs:
+    directory and has no zip at all. Returns (kind, path_or_zip, entry, size).
+
+    The exact name merged_EN.pdf wins wherever it lives, and the published pack
+    ("{subj}-ch{ch}-p{pn}.zip", no hash suffix) wins over the hashed build copies beside it.
+    What the route actually serves was measured, not assumed: anat ch1 p3 serves the canonical
+    zip's 4,917,340 while the loose directory copy is 3,460,115 (zip wins), and anat ch1 p1
+    serves the directory's 11,652,588 because its canonical zip carries only the legacy
+    "Anatomy_Ch1_Part1_Merged_EN.pdf" (directory used when the zip has no merged_EN.pdf).
+    Hashed staging copies are compared only when neither of those has the exact name."""
+    canon = os.path.join(root, 'packs', '%s-ch%s-p%s.zip' % (subj, chn, pn))
+    zs = part_zips(root, subj, chn, pn)
+    staged = [z for z in zs if os.path.abspath(z) != os.path.abspath(canon)]
+    d = os.path.join(root, 'packs', subj, 'ch%s' % chn, 'p%s' % pn)
+    names = sorted(os.listdir(d)) if os.path.isdir(d) else []
+
+    def exact_in_zip(z):
         try:
-            entry, size = merged_entry(zs[-1])
+            with zipfile.ZipFile(z) as zz:
+                for n in zz.namelist():
+                    if n.rsplit('/', 1)[-1].lower() == 'merged_en.pdf':
+                        return n, zz.getinfo(n).file_size
+        except Exception:
+            return None
+        return None
+
+    if os.path.exists(canon):
+        hit = exact_in_zip(canon)
+        if hit:
+            return 'zip', canon, hit[0], hit[1]
+    for name in names:
+        if name.lower() == 'merged_en.pdf':
+            return 'dir', d, name, os.path.getsize(os.path.join(d, name))
+    for z in staged:
+        hit = exact_in_zip(z)
+        if hit:
+            return 'zip', z, hit[0], hit[1]
+    for z in ([canon] if os.path.exists(canon) else []) + staged:
+        try:
+            entry, size = merged_entry(z)
         except Exception:
             entry, size = None, None
         if entry:
-            return 'zip', zs[-1], entry, size
-    d = os.path.join(root, 'packs', subj, 'ch%s' % chn, 'p%s' % pn)
-    if os.path.isdir(d):
-        names = sorted(os.listdir(d))
-        for name in names:   # exact name first, for the same reason as merged_entry
-            if name.lower() == 'merged_en.pdf':
-                return 'dir', d, name, os.path.getsize(os.path.join(d, name))
-        for name in names:
-            ln = name.lower()
-            if ln.endswith('merged_en.pdf') or (ln.endswith('merged.pdf') and '_ar' not in ln):
-                return 'dir', d, name, os.path.getsize(os.path.join(d, name))
+            return 'zip', z, entry, size
+    for name in names:
+        ln = name.lower()
+        if ln.endswith('merged_en.pdf') or (ln.endswith('merged.pdf') and '_ar' not in ln):
+            return 'dir', d, name, os.path.getsize(os.path.join(d, name))
     return None, None, None, None
 
 

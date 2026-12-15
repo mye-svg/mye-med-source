@@ -844,3 +844,24 @@ part until the second fetch. Measured again at the second fetch both routes were
 Standing note: the loose copy must be kept in step with the zip member, which merge_lessons now
 does for every part it merges (sync_loose). A loose copy nothing rebuilds goes stale - 22 of 494
 parts were carrying one shorter than their own lessons.
+
+## A part number is not a prefix
+
+check_served.py compared each part with the document the site serves by globbing
+`packs/<subj>-ch<C>-p<P>*.zip` and taking the last match. For part 1 that glob also matched
+p11, p12 and p13, so part 1 was measured against part 13's document. Its second fault was
+picking a hashed staging copy over the published pack of the same part, and a legacy-named
+member over the exact `merged_EN.pdf` beside it.
+
+Measured on 15 Dec 2026 before the fix: 74 parts reported "this pack is not the document the
+site serves" out of 1,998 checked. After anchoring the part number and preferring the
+published pack, then the exact name, 1,977 match, 21 are paid, and 0 size findings remain.
+The whole 87-row size class in the served baseline was this comparison, not drift: no part
+ever served a different document. Only one real finding is left in the catalogue
+(phys ch4 p3, three row titles match no lesson in the pack).
+
+Positive control, so the gate is known to still fire: a fake pack of 51 bytes for a real part
+still fails with SERVED SIZE 564264 != pack 51. A check that cannot fail proves nothing.
+
+**Rule:** anchor a part number when it becomes a filename pattern, and prefer the published
+artifact over the staging copy of it.
