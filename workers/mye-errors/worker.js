@@ -272,6 +272,17 @@ async function openFix(env, request) {
   return json({ ok: true, fix_url: made.url });
 }
 
+async function deleteRow(env, request) {
+  let d;
+  try { d = await request.json(); } catch (e) { return json({ ok: false, error: 'json' }, 400); }
+  const fp = String(d && d.fp || '').toLowerCase();
+  if (!/^[a-f0-9]{4,16}$/.test(fp)) return json({ ok: false, error: 'fp' }, 400);
+  const res = await withTable(env, async () => env.DB.prepare('DELETE FROM rt_errors WHERE fp = ?').bind(fp).run());
+  try { await withTable(env, async () => env.DB.prepare('DELETE FROM rt_fixes WHERE fp = ?').bind(fp).run()); } catch (e) {}
+  const changed = (res && res.meta && res.meta.changes) || 0;
+  return json({ ok: true, fp, deleted: changed });
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -294,6 +305,10 @@ export default {
       if (p === '/item' && request.method === 'GET') {
         if (!(await isAdmin(request))) return json({ ok: false, error: 'auth' }, 401);
         return await item(env, url);
+      }
+      if (p === '/delete' && request.method === 'POST') {
+        if (!(await isAdmin(request))) return json({ ok: false, error: 'auth' }, 401);
+        return await deleteRow(env, request);
       }
       if (p === '/fix' && request.method === 'POST') {
         if (!(await isAdmin(request))) return json({ ok: false, error: 'auth' }, 401);
