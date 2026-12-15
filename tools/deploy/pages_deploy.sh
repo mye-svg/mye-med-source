@@ -60,7 +60,17 @@ done
 # manual --deploy-only run never read it, so a lesson with a failing gate could still reach
 # /pf/. This closes that path. A recovery deploy stays possible and says out loud that it
 # bypassed the gate - a silent bypass is the thing that has to die, not the bypass.
-if [ "$STAGE" = "deploy" ] && [ "${MYE_MANUAL_RECOVERY:-0}" != "1" ]; then
+# A deploy that carries no lesson is not a lesson publish: a site-only data merge, a media
+# upload, a notes chapter. Those are allowed by NAME through MYE_DEPLOY_CLASS rather than
+# through the recovery hatch, so the hatch keeps meaning "I bypassed the gate" and this keeps
+# meaning "no lesson gate applies". An unknown class is refused, not ignored.
+DEPLOY_CLASS="${MYE_DEPLOY_CLASS:-}"
+case "$DEPLOY_CLASS" in
+  data|media|notes) echo "DEPLOY CLASS: $DEPLOY_CLASS - no lesson gate required for this deploy" ;;
+  "") : ;;
+  *) echo "DEPLOY REFUSED: unknown MYE_DEPLOY_CLASS=$DEPLOY_CLASS (data, media, notes)"; exit 27 ;;
+esac
+if [ "$STAGE" = "deploy" ] && [ "${MYE_MANUAL_RECOVERY:-0}" != "1" ] && [ -z "$DEPLOY_CLASS" ]; then
   GV="${MYE_VERDICT:-/tmp/gate-verdict.json}"
   if [ ! -f "$GV" ]; then
     echo "DEPLOY REFUSED: no gate verdict at $GV - run publish.sh, or pass MYE_MANUAL_RECOVERY=1 for a recovery deploy"
