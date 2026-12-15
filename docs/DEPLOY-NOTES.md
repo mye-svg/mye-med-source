@@ -631,3 +631,19 @@ recorded here rather than fixed at 3am.
 
 The pattern to watch for: a check that picks its own subject. A check is only worth its name if it
 reads the same thing the reader gets.
+
+## 15 Dec 2026 08:48-08:51 EET - lesson titles resynced, pack/index parity gate added
+
+- packs/index/<subject>.json: 1,304 lesson titles across 245 parts re-synced from each pack's
+  own lessons.json (46 subject files, backups *.before-titles in the tree). anes/1/2 listed
+  "lessons" as its first lesson; it now matches the pack. 5 pack titles were refused because
+  they are cut off mid-phrase.
+- New gate tools/deploy/check_pack_index_parity.py, top level next to check_books.py so
+  --deploy-only cannot skip it; exits 33. Known drift in data/index-parity-known.json.
+  First run: 2010 parts, 1809 agree, 105 known (52 lesson-count, 50 rows numbered != 1..N,
+  3 refused titles), 96 parts with no lessons.json.
+- /api/lessons-index.json is read by nothing (no reference in the tree, the bot, the app or
+  the panel). Do not regenerate it; the app reads packs/index/<subject>.json.
+- Mistake to remember: api/lessons-index.new.json was left in the tree for the first deploy,
+  so it went live for two minutes and needed a second deploy to remove. Delete a dead file
+  from the tree before deploying, not after.
