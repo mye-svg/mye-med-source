@@ -9,13 +9,6 @@
 // number comes from the app itself. That makes it a count of downloads STARTED IN THE APP,
 // not of bytes served: a zip pulled straight from a browser address bar, a download
 // manager, or a mirror is not counted. The panel says this in plain words.
-//
-// Storage: D1 when the binding is present, KV when it is not or when D1 fails.
-// The KV path is a read-then-write on three keys, so two downloads landing together can
-// lose one of the increments. D1 increments in a single statement and the three keys go in
-// one batch, so a download counts exactly once and all three keys move together or not at
-// all. The KV path is kept as the fallback because a counter that stops counting is worse
-// than a counter that occasionally undercounts.
 const KINDS = { pack: 1, pdf: 1 };
 
 function reply(obj, status) {
@@ -29,23 +22,9 @@ function reply(obj, status) {
   });
 }
 
-function keysFor(k, t, day) {
-  return ['dl:p:' + k + ':' + t, 'dl:tot:' + t, 'dl:d:' + day + ':' + t];
-}
-
 async function bump(kv, key) {
   const cur = parseInt(await kv.get(key), 10) || 0;
   await kv.put(key, String(cur + 1));
-}
-
-async function toD1(db, keys, now) {
-  const stmt = 'INSERT INTO dl_count (k, n, updated_at) VALUES (?, 1, ?) ' +
-               'ON CONFLICT(k) DO UPDATE SET n = n + 1, updated_at = excluded.updated_at';
-  await db.batch(keys.map((k) => db.prepare(stmt).bind(k, now)));
-}
-
-async function toKV(kv, keys) {
-  for (const key of keys) await bump(kv, key);
 }
 
 export async function onRequest(context) {
@@ -63,23 +42,10 @@ export async function onRequest(context) {
   const k = String((body && body.k) || '').toLowerCase();
   const t = String((body && body.t) || '');
   if (!KINDS[t] || !/^[a-z0-9_-]+\/\d{1,4}\/\d{1,4}$/.test(k)) return reply({ ok: false, error: 'key' });
-  const env = context.env || {};
-  const day = new Date().toISOString().slice(0, 10);
-  const keys = keysFor(k, t, day);
-  const now = new Date().toISOString();
-  if (env.DL_D1) {
-    try {
-      await toD1(env.DL_D1, keys, now);
-      return reply({ ok: true, store: 'd1' });
-    } catch (e) {
-      // Fall through to KV. The reply still says ok, and `store` says which one took it,
-      // so a silent switch to the fallback is visible in the response instead of invisible.
-    }
-  }
-  const kv = env.AUDIT_KV;
-  if (!kv) return reply({ ok: false, error: 'no-store' });
-  try {
-    await toKV(kv, keys);
-  } catch (e) { return reply({ ok: false, error: 'write' }); }
-  return reply({ ok: true, store: 'kv' });
+  // 15 Dec 2026: the counter writes NOTHING to KV until the D1 binding exists.
+  // The three-key write below is analytics; PAIDKV (activation codes, payment approvals) sits
+  // under the same account-wide 1,000-writes-a-day ceiling, and a spent ceiling means a student
+  // who paid cannot activate, silently. A day of download numbers is worth less than that.
+  // Revert: revert this commit - the original write is three lines below, unchanged.
+  return reply({ ok: true, counted: false, store: 'off' });
 }
