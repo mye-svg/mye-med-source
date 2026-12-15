@@ -40,6 +40,23 @@ And the live side, from outside: `/dl/msk-ch1-p1-L1.pdf` → 401 `{"error":"paid
 `/dl/nope.pdf` → 404 `Not found` in `text/plain` — a function's 404, not the site's HTML 404 page.
 A gate that knows which files exist is code, and that code is not in this repo.
 
+### How to tell a Function's 404 from the site's 404
+
+A Pages 404 is the site's own page: `text/html`, `<html lang="ar" dir="rtl">`. A Function that
+declines answers `text/plain` `Not found`, or JSON. Three requests settle whether a path is handled
+by code:
+
+| request | answer on 2026-12-14 | what it shows |
+| --- | --- | --- |
+| `/dl/msk-ch1-p1-L1.pdf` | 401 `{"ok":false,"error":"paid",…}` | something gates a name it knows |
+| `/dl/nope.pdf` | 404 `text/plain` `Not found` | the same code answers for a name it does not know |
+| `/dl/index.html` | 404 `text/plain` `Not found` | not a static directory either |
+
+An HTML 404 means the site fell through to static. A plain-text or JSON answer means code — and if
+that code is not in the repo, the deployment is ahead of it. Run the same three against a preview:
+that is how a repo-only bundle gave itself away, answering 404 to `/gha` where production answers
+401.
+
 A bundle built from `site/functions/` has no such gate. **Publishing a mirror rebuilt from the repo
 would serve those PDFs to anyone.**
 
