@@ -1,5 +1,42 @@
 var __ORI = "https://mye-med.pages.dev";
 
+// --- runtime error reporting to the mye-errors worker (surf "bot") -----------
+// Every update used to be swallowed by an empty .catch(), so a failure while handling a
+// command was invisible: no log anyone reads, no record anywhere. These helpers post the
+// error (class, message, top of stack and the command word only - never the message text)
+// to the store the admin panel reads.
+// A Worker cannot fetch another Worker on the same workers.dev zone (Cloudflare error
+// 1042), so this goes through the ERRW service binding; the public URL is only a fallback.
+var __ERRW_URL = "https://mye-errors.mye-med.workers.dev/report";
+function __botFp(str) {
+  var h = 5381;
+  for (var i = 0; i < str.length; i++) h = (h << 5) + h + str.charCodeAt(i) | 0;
+  return (h >>> 0).toString(16) + (str.length % 97).toString(16);
+}
+function __botHint(u) {
+  try {
+    var t = u && u.message && u.message.text;
+    if (typeof t === "string" && t.charAt(0) === "/") return "/" + t.slice(1).split(/[\s@]/)[0].slice(0, 24);
+    if (u && u.callback_query) return "/callback";
+    if (u && u.edited_message) return "/edit";
+    return "/update";
+  } catch (e) { return "/update"; }
+}
+function __botReport(env, e, where, hint) {
+  try {
+    var msg = String(e && (e.name ? e.name + ": " : "") + (e.message || e) || "unknown").slice(0, 180);
+    var stack = String(e && e.stack || "").split("\n").slice(0, 6).join(" | ").slice(0, 800);
+    var body = JSON.stringify({
+      v: 1, fp: __botFp(where + "|" + msg), k: "js", msg: msg, stack: stack,
+      file: "bot/worker.js", line: 0, col: 0, path: hint || "/" + where, ver: "", surf: "bot", lang: ""
+    });
+    var init = { method: "POST", headers: { "content-type": "application/json" }, body: body };
+    if (env && env.ERRW && env.ERRW.fetch) return env.ERRW.fetch("https://mye-errors/report", init).catch(function () {});
+    return fetch(__ERRW_URL, init).catch(function () {});
+  } catch (x) { return null; }
+}
+
+
 const fcmSendTopic = (() => {
 // FCM HTTP v1 sender for a Cloudflare Worker (free). Needs only WebCrypto + fetch.
 // Secret: FCM_SA (the Firebase service-account JSON as a Worker secret). No tokens stored: devices subscribe to topic "all".
@@ -3661,16 +3698,31 @@ var worker_default = {
     }
     { const _cid = u && ((u.message && u.message.chat && u.message.chat.id) || (u.callback_query && u.callback_query.from && u.callback_query.from.id)); if (_cid && await __rl("tg", String(_cid), 30, env)) return new Response("ok"); }
     { const _id = u && u.update_id; if (typeof _id === "number") { const _S = globalThis.__upd || (globalThis.__upd = []); if (_S.includes(_id)) return new Response("ok"); _S.push(_id); if (_S.length > 500) _S.shift(); } }
-    ctx.waitUntil(handle(env, u).catch((e) => {
-    }));
+    ctx.waitUntil(handle(env, u).catch((e) => __botReport(env, e, "update", __botHint(u))));
     return new Response("ok");
   },
   async scheduled(ev, env, ctx) {
-    ctx.waitUntil(cron(env).catch((e) => {
-    }));
+    ctx.waitUntil(cron(env).catch((e) => __botReport(env, e, "cron")));
+  }
+};
+var __botDefault = {
+  async fetch(req, env, ctx) {
+    try {
+      return await worker_default.fetch(req, env, ctx);
+    } catch (e) {
+      await __botReport(env, e, "fetch");
+      return new Response("ok");
+    }
+  },
+  async scheduled(ev, env, ctx) {
+    try {
+      return await worker_default.scheduled(ev, env, ctx);
+    } catch (e) {
+      await __botReport(env, e, "scheduled");
+    }
   }
 };
 export {
-  worker_default as default
+  __botDefault as default
 };
 //# sourceMappingURL=worker.js.map
