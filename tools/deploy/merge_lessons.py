@@ -426,6 +426,18 @@ def main():
                     replace_entry(zpath, target, data)
                     print("MERGED: %s %s %d -> %d pages (%s, %d lessons)"
                           % (os.path.basename(zpath), target, was, got, why, len(names)))
+                    # 1_Explanation_EN.pdf is a byte-identical twin of merged_EN in the packs that
+                    # carry one (pgclinicalinfectiousdiseases ch5 p3: 290 pages, same text page for
+                    # page). Nothing in the deploy built it - it comes from the writer lane - so it
+                    # could only ever lag: after the L15 correction the merged carried the new
+                    # wording and the Explanation still carried the old New York attribution.
+                    # Writing the same bytes to it keeps the pair identical by construction.
+                    expname = next((e.filename for e in zf.infolist()
+                                    if e.filename.split("/")[-1] == "1_Explanation_EN.pdf"), None)
+                    if expname:
+                        replace_entry(zpath, expname, data)
+                        print("EXPLANATION SYNCED: %s now the same bytes as %s"
+                              % (os.path.basename(zpath), target))
         if not a.dry:
             was_pages = write_index_pages(tree, subj, ch, part, want, target)
             print("INDEX: %s/%s/%s/EN pages %s -> %d" % (subj, ch, part, was_pages, want))
