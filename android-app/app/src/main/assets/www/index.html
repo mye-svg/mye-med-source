@@ -4060,7 +4060,7 @@ async function bindSubject(m,s){const key=m.id+"/"+s.id,ar=lang==="ar";sysLinkHi
    const line=document.createElement("div");line.className="pkline";
    line.innerHTML=`<span>${icSvg("box")} ${ar?"حزمة الدروس":"Lesson pack"} · ${ovrPName(s.id,+chn,pn)||(+pn>20?(ar?"الجزء "+toArN(+pn-20)+" (منقّح)":"Revised · P"+(+pn-20)):+pn>10?(ar?"دروس الجزء "+toArN(+pn-10):"Lessons · P"+(+pn-10)):(ar?"الجزء "+toArN(+pn):"P"+pn))}</span><span class="pkst">${packInstalled(pk)?"✓":""}${icSvg("chev")}</span>`;
    line.onclick=()=>openPackSheet(s.id,+chn,+pn);
-    try{const __fs=((pdef.parts[pn]||{}).files)||[];const __f=__fs.find(f=>/1_Explanation_EN\.pdf$/i.test(f))||__fs.find(f=>/merged_EN\.pdf$/i.test(f))||__fs.find(f=>/\.pdf$/i.test(f));if(__f){const pb=document.createElement("button");pb.className="btn mini sec";pb.setAttribute("data-packf",pk+"|"+__f);pb.style.marginInlineStart="6px";pb.textContent="PDF";pb.onclick=ev=>{ev.stopPropagation();go({p:"view",packf:[pk,__f],prev:view})};line.appendChild(pb)}}catch(e){}
+    try{const __fs=((pdef.parts[pn]||{}).files)||[];const __f=__fs.find(f=>/merged_EN\.pdf$/i.test(f))||__fs.find(f=>/1_Explanation_EN\.pdf$/i.test(f))||__fs.find(f=>/\.pdf$/i.test(f));if(__f){const pb=document.createElement("button");pb.className="btn mini sec";pb.setAttribute("data-packf",pk+"|"+__f);pb.style.marginInlineStart="6px";pb.textContent="PDF";pb.onclick=ev=>{ev.stopPropagation();go({p:"view",packf:[pk,__f],prev:view})};line.appendChild(pb)}}catch(e){}
     panel.appendChild(line);
    panel.appendChild(line);
    if(typeof SPOTDATA!=="undefined"&&SPOTDATA[s.id+"/"+chn+"/"+pn]){

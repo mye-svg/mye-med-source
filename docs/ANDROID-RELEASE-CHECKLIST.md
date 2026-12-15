@@ -47,3 +47,28 @@ live site disagree, which is the intended behaviour: a stale bundle ships 404s t
 - Five `ctsurg` parts (`2/11`, `2/12`, `2/13`, `3/11`, `3/12`) have a pack with lessons but no main
   PDF at all, so their `SPARTM` row answers `404 file not in pack`. The fix is to build a merged
   from the lessons already inside those packs.
+
+## Generated files vs files that can go stale
+
+`android-app/app/src/main/assets/www` is **gitignored and generated**: `make_assets.py`
+rebuilds `index.html` from the live site on every build, so a stale checked-in page cannot
+reach the APK. The APK shipped as 9.0.89 had the fixed PDF order while the copy on disk still
+had the old one, and that is why: the generated copy was never the thing that shipped.
+
+The rule to carry forward: a file the build regenerates cannot go stale in the artefact, and
+a file it does not regenerate can. `mye-med-media/appa/app/src/main/assets/www/index.html` was
+the second kind — the same PDF-order fix was missing there and had to be made by hand. Do not
+"fix" a file under `assets/www` in this repo and expect it to last; fix `make_assets.py`, the
+site, or the repo that owns the copy.
+
+## What a content update can and cannot deliver (15 Dec 2026)
+
+The published content zip is 12 entries / 5.8 MB: `www/index.html`, `www/version.json`, seven
+fonts, an icon, a webmanifest. It carries **no** `data/*.js`, no `packs/`, no `practical/*`,
+no `study-notes.json`. So the channel is a **page-update channel**: it can change the UI, the
+copy and whatever is inlined in the page, and it cannot change a lesson index, a catalogue, a
+pack or a count. Those stay frozen at build time until either a new APK ships or the zip is
+changed to carry the data and the app reads it from the content directory.
+
+Measured: that page, served over the APK's own data files in the app's precedence order
+(content first, assets second), boots with zero console errors and zero failed requests.
