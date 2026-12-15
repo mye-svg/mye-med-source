@@ -564,3 +564,70 @@ the expectation, not the system:
 The rule: before believing a red, say what the check expected, and whether that expectation came
 from the system or from whoever wrote the check. A matcher reading a boundary that is not there
 produces a fault that looks exactly like a real one.
+
+## A check that only runs on one of the two deploy paths is missing on the other (15 Dec 2026)
+
+`pages_deploy.sh` declares `DLSNAP` and `DLPROBE` inside `run_gates()`, and the script runs with
+`set -u`. The `--deploy-only` path skips `run_gates` entirely, so at the `/dl` read-back the script
+died with
+
+    tools/deploy/pages_deploy.sh: line 274: DLPROBE: unbound variable
+
+and exited 1 **after the upload had already succeeded**. On 15 Dec that happened on the 9.0.89
+manifest deploy: three files uploaded, deployment complete, routes verified, four smoke checks
+passed, and then the script reported failure. The `/dl` probe never ran. Anyone reading only the
+exit status would have called a good deploy broken, and anyone trusting the exit status would have
+believed the next broken deploy was fine.
+
+Fixed by declaring both at top level, beside `WR`, where both paths can see them. The deeper gap
+stays: in `--deploy-only` no probe list is generated at all (that is `gen_dl_map.py`, which writes
+`data/dl-map.json` and so belongs to the gates), which means the deploy-only path never reads back a
+newly added `/dl` file. Until it does, a `--deploy-only` publish of a new `/dl` file needs that file
+fetched by hand and its status read.
+
+Related noise, same cause: the deploy-only path also prints
+
+    python3: can't open file '/tmp/msk22/tools/deploy/gen_dl_map.py'
+    python3: can't open file '/tmp/msk22/tools/deploy/merge_lessons.py'
+
+because a post-deploy step resolves `$(dirname "$0")` after the script has cd'd into the tree. It
+does not change the exit status, and it should not be read as "the map was regenerated".
+
+## Replacing a notes PDF means replacing its row in books.json (15 Dec 2026)
+
+`notes/books.json` describes each book chapter with `p` (pages), `s` (a size string) and `f` (the
+file). None of it is derived from the file at deploy time. So a PDF that is replaced at the same name
+leaves its old description behind, and the reader shows a page count for a document that no longer
+has that many pages.
+
+On 15 Dec `notes/MYE-pharm-ch2-v2.pdf` was replaced with a 110-page build while `books.json` still
+said `"p": 111`, the page count of the build it replaced. The served PDF and the served metadata
+disagreed by a page, and nothing in the pipeline compares them.
+
+**The rule: replacing a notes PDF is one operation that includes its row.** Before the deploy, set
+`p` to the new document's own page count (measure it: `pdfinfo <file>`), and check `s` while you are
+there if it was written by hand rather than computed. Then read the served `books.json` back with the
+PDF, not instead of it.
+
+The check that would catch this automatically does not exist. It would be one loop over
+`notes/books.json`: for every row, open the file at `f`, compare its page count to `p`. Worth writing
+the first time a book chapter is replaced in a batch.
+
+## Open: checks that measure a file they chose instead of the file that is served (15 Dec 2026)
+
+Two checks resolve a file by name from a set rather than by what the catalogue says, and both are
+recorded here rather than fixed at 3am.
+
+1. **`tools/index/check_served.py`, `merged_source()`** resolves a part's merged document with
+   `sorted(glob('packs/<subj>-ch<ch>-p<p>*.zip'))` and takes `zs[-1]`, the lexicographic last - which
+   is the hash suffix, not the date. If two builds of one part ever coexist in `packs/`, the
+   catalogue guard measures whichever sorts last, not the one the catalogue serves, and then vouches
+   for the wrong file. That is worse than not checking. The fix is to take the pack name from the
+   catalogue row (`partpdfs[...]['file']`) and only fall back to a glob when the row is silent,
+   refusing when the glob matches more than one file.
+2. **`pages_deploy.sh --deploy-only`** generates no `/dl` probe list at all, because that list comes
+   from `gen_dl_map.py` inside `run_gates()`. So a deploy-only publish of a newly added `/dl` file
+   never reads it back. Until it does, fetch the new file by hand and read its status.
+
+The pattern to watch for: a check that picks its own subject. A check is only worth its name if it
+reads the same thing the reader gets.

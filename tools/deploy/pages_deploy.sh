@@ -32,7 +32,14 @@ fi
 [ "$MANUAL" = "--manual" ] && echo "MANUAL DEPLOY: publish.sh gates skipped by request; the route smoke check below still runs."
 # Missing-gate preflight, REPORT-ONLY on this path (2026-12-14): the recovery path must still
 # run, but a gate that is called and was never written has to be visible in the deploy log.
-python3 "$(dirname "$0")/preflight_scripts.py" --root "$(cd "$(dirname "$0")/../.." && pwd)" || true
+python3 "$HERE/preflight_scripts.py" --root "$(cd "$HERE/../.." && pwd)" || true
+# Declared here, not inside run_gates(): the deploy-only path skips run_gates entirely, and
+# on 15 Dec 2026 that made `[ -s "$DLPROBE" ]` abort the whole smoke check with
+# "DLPROBE: unbound variable" AFTER the upload had already succeeded. The deploy landed, the
+# /dl read-back never ran, and the script exited 1. A check that only exists on one of the
+# two paths is a check that is missing on the other.
+DLSNAP=/tmp/mye/dl-snapshot.json
+DLPROBE=/tmp/mye/dl-probe.txt
 WR=/tmp/wr/node_modules/.bin/wrangler
 # Two-stage publish (14 Dec 2026). The whole pipeline takes longer than one 120-second tool
 # call, so the checks and the upload are separate invocations bound together by the tree
@@ -92,13 +99,13 @@ run_gates() {
 # lesson changes: on 13 Dec 2026 anat ch4 p1 went on serving a 128-page document while its
 # lessons totalled 218. So the merge happens here, for every pack whose Lessons/ content
 # changed in this deploy, before the gate below judges it.
-if ! python3 "$(dirname "$0")/merge_lessons.py" --tree . --manifest "$MANIFEST" --auto; then
+if ! python3 "$HERE/merge_lessons.py" --tree . --manifest "$MANIFEST" --auto; then
   echo "PUBLISH REFUSED: a changed pack's merged document could not be rebuilt"; exit 27
 fi
 # No switch lifts the page floor from here. It was tried once (MYE_ALLOW_THIN) for rebuilding a
 # part document whose lessons are stubs, and removed the same day: a variable that turns a gate
 # off is a hole, and holes get left set. Those parts wait until their lessons are rebuilt.
-if ! python3 "$(dirname "$0")/check_new_parts.py" --tree . --manifest "$MANIFEST"; then
+if ! python3 "$HERE/check_new_parts.py" --tree . --manifest "$MANIFEST"; then
   echo "PUBLISH REFUSED: a pack that is new in this deploy is not whole or has no SPARTM row"; exit 25
 fi
 
@@ -111,7 +118,7 @@ if [ "${MYE_SKIP_IMG_GATE:-}" != "1" ]; then
 # exists. The plastics fault was ten lesson files and six rows: every record agreed with every
 # other record and all of them disagreed with the pack, so four lessons were unreachable and
 # nothing looked wrong. Blocks for a part this deploy touches; counts the rest.
-if ! python3 "$(dirname "$0")/check_index_parity.py" --tree .; then
+if ! python3 "$HERE/check_index_parity.py" --tree .; then
   echo "PUBLISH REFUSED: a part this deploy touches carries a lesson file no row names, or a row that names no file"; exit 28
 fi
 
@@ -124,11 +131,11 @@ fi
 # document: phys ch3 p3 was reported on 14 Dec 2026 with a merge that was a byte copy of
 # 1_Explanation_EN.pdf, five pages of contents over eighteen lessons. The tree was clean and
 # nothing in the tree could say so, which is why this reads the bytes rather than the counts.
-if ! python3 "$(dirname "$0")/check_merged_identity.py" --tree . --json-out /tmp/mye/merged-identity.json; then
+if ! python3 "$HERE/check_merged_identity.py" --tree . --json-out /tmp/mye/merged-identity.json; then
   echo "PUBLISH REFUSED: a part's merged_EN.pdf is not a merge of its own lessons (see the FAIL lines above)"; exit 31
 fi
 
-if ! python3 "$(dirname "$0")/check_practical_parity.py" --tree .; then
+if ! python3 "$HERE/check_practical_parity.py" --tree .; then
   echo "PUBLISH REFUSED: practical/d/*.json and practical/data.json disagree on a field a student sees"; exit 30
 fi
 
@@ -137,11 +144,11 @@ fi
 # on 14 Dec 2026 (msk/2/1 and msk/2/2), which reads as a working part and is a 503. This
 # WARNS rather than blocks while the tree is still being filled: an unwritten lesson is
 # expected to have no file, and the validator reports those separately as not-written.
-if ! python3 "$(dirname "$0")/../index/check_row_files.py" --tree .; then
+if ! python3 "$HERE/../index/check_row_files.py" --tree .; then
   echo "DEPLOY WARNING: rows above name a file that exists at neither door (phantom rows) - continuing"
 fi
 
-if ! python3 "$(dirname "$0")/check_img_assets.py" --tree . --cache /tmp/mye/img-check-cache.json; then
+if ! python3 "$HERE/check_img_assets.py" --tree . --cache /tmp/mye/img-check-cache.json; then
     echo "DEPLOY REFUSED: a practical card advertises an image that does not resolve (see the ids above)"; exit 26
   fi
 fi
@@ -150,13 +157,24 @@ fi
 # deploy looks healthy. Eleven files shipped that way in one deploy on 13 Dec 2026, because
 # the map was maintained by hand. It is now derived from the index rows on every deploy, and
 # this step refuses rather than let a published file be unreachable.
-DLSNAP=/tmp/mye/dl-snapshot.json
-DLPROBE=/tmp/mye/dl-probe.txt
-if ! python3 "$(dirname "$0")/gen_dl_map.py" --tree . --snapshot "$DLSNAP" --probe-out "$DLPROBE"; then
+if ! python3 "$HERE/gen_dl_map.py" --tree . --snapshot "$DLSNAP" --probe-out "$DLPROBE"; then
   echo "PUBLISH REFUSED: data/dl-map.json and the files in dl/ disagree (see above)"; exit 29
 fi
 
 }
+# books.json against the files it names (15 Dec 2026). The page count and the size string are
+# written by hand, so replacing a PDF at the same name leaves the reader showing a page count for a
+# document that no longer has that many pages.
+#
+# THIS SITS OUTSIDE run_gates() ON PURPOSE. The first version of this check was written inside it,
+# and --deploy-only skips run_gates, so a deploy with a deliberately broken page count sailed
+# through and uploaded it - the check existed and never ran on the path that was being used. Same
+# fault as DLPROBE, one hour apart. Read-only and 0.2 s, so both paths run it.
+if ! python3 "$HERE/check_books.py" --tree .; then
+  echo "DEPLOY REFUSED: notes/books.json disagrees with the file it names (book and field above)"
+  exit 32
+fi
+
 if [ "$STAGE" = "gates" ]; then
   run_gates
   echo "STAGE gates: every check in pages_deploy.sh passed, nothing uploaded"
@@ -264,7 +282,7 @@ fi
 # we uploaded. Set MYE_EXPECT_ROWS and/or MYE_PREV_LESSONS (a snapshot taken before the deploy).
 if [ -n "${MYE_EXPECT_ROWS:-}" ] || [ -n "${MYE_PREV_LESSONS:-}" ]; then
   curl -s "$BASE/lessons.json?cb=$RANDOM" -o /tmp/postcheck-live-lessons.json
-  if ! python3 "$(dirname "$0")/postcheck_lessons.py" --live /tmp/postcheck-live-lessons.json \
+  if ! python3 "$HERE/postcheck_lessons.py" --live /tmp/postcheck-live-lessons.json \
         ${MYE_EXPECT_ROWS:+--expect-rows "$MYE_EXPECT_ROWS"} ${MYE_PREV_LESSONS:+--prev "$MYE_PREV_LESSONS"}; then
     fail=1
   fi
@@ -340,6 +358,6 @@ probe "/" '^200$' 1000 "site root"
 [ -z "$unverified" ] || echo "DEPLOY SMOKE UNVERIFIED: these probes never reached the site, so they proved nothing: $unverified"
 # What is published now becomes the baseline the next deploy compares against, so a pack
 # whose lessons change without being declared still gets caught.
-python3 "$(dirname "$0")/gen_dl_map.py" --tree . --snapshot "$DLSNAP" --commit-snapshot >/dev/null
-python3 "$(dirname "$0")/merge_lessons.py" --tree . --manifest "$MANIFEST" --record-packs
+python3 "$HERE/gen_dl_map.py" --tree . --snapshot "$DLSNAP" --commit-snapshot >/dev/null
+python3 "$HERE/merge_lessons.py" --tree . --manifest "$MANIFEST" --record-packs
 echo "DEPLOY OK: files + functions uploaded, routes verified"
