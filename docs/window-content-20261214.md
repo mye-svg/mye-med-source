@@ -173,3 +173,4 @@ resolve to the new members and no row may lose a path it already had.
 
 | pgclin-ch5-p1-L3-1bee57de.pdf | 22 | 726a27eb...aa22 | 6.123, 27 pass / 1 expected skip. New row, part 5/1. Word floor met by three real sections, not padding |
 | pgclin-ch5-p1-L4-0612af2b.pdf | 25 | 7bbd27e3...c400 | 6.123, 27 pass / 1 expected skip. New row, part 5/1, first build |
+| /downloads/paed-ch1-p1-L1-f56d4675.pdf | 37 | 4b6d3eb3...b054 | verified 14 Dec, 37 pages, 30 gates pass 0 skip 0 fail, all 37 pages read as images. Replaces the shipped 20-page state-C L01 that named StatPearls 35 times |

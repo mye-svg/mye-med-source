@@ -421,7 +421,31 @@ async function onRequestInner(context) {
     'access-control-allow-origin': '*'
   };
   if (paidHit) headers['vary'] = 'authorization';
-  return counted(new Response(out, { status: 200, headers }));
+  // Range: a lesson that cannot resume is a lesson a student re-downloads from zero. The member
+  // is already inflated in memory, so a range is a slice of it and costs nothing extra.
+  headers['accept-ranges'] = 'bytes';
+  let status = 200;
+  let body = out;
+  const rng = /^bytes=(\d*)-(\d*)$/.exec((context.request.headers.get('range') || '').trim());
+  if (rng && (rng[1] || rng[2])) {
+    const total = out.length;
+    let start, end;
+    if (!rng[1]) {
+      const n = parseInt(rng[2], 10);
+      start = Math.max(0, total - n); end = total - 1;
+    } else {
+      start = parseInt(rng[1], 10);
+      end = rng[2] ? Math.min(parseInt(rng[2], 10), total - 1) : total - 1;
+    }
+    if (!(start >= 0) || start > end || start >= total) {
+      return new Response(null, { status: 416, headers: { 'content-range': 'bytes */' + total, 'accept-ranges': 'bytes' } });
+    }
+    body = out.subarray(start, end + 1);
+    status = 206;
+    headers['content-range'] = 'bytes ' + start + '-' + end + '/' + total;
+  }
+  headers['content-length'] = String(body.length);
+  return counted(new Response(body, { status, headers }));
 }
 
 // One policy for every branch, refusals included: a Function that answers with two policies
