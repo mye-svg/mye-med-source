@@ -765,3 +765,25 @@ Arabic merges shorter than their Arabic members.
 A census that cannot be falsified by the operation it prescribes is not a census: any count of
 short merges must survive one real re-merge before it is reported. The 104 that did not survive
 one was wrong because it counted Arabic lessons into an English document.
+
+**A manifest that lies about the file it names (15 Dec 2026).** `hist-ch3-p1` and `hist-ch4-p1`
+carry a `lessons.json` whose `en` field points at `_AR.pdf` files: nine of hist ch3 p1's fourteen
+"English" lessons are Arabic documents. A merge that trusts the manifest's `en` field therefore
+puts Arabic pages inside an English part document. It happened here on 15 Dec (44 pages and 42
+pages before it was caught, both in the tree, neither deployed) and the rule now is that the
+merge refuses an `en` value that does not end in `_EN.pdf` instead of believing it. A field is a
+claim about a file; when the file disagrees, the file wins.
+
+**The same lesson twice under two names (15 Dec 2026).** Eight packs ship every lesson twice:
+`hist-ch4-p2`, `hist-ch4-p3`, and `micro-ch1-p1` through `micro-ch6-p1`. One family is named
+`Microbiology_ChN_PartM_LNN_EN.pdf` (created 25 Nov 2026), the other `LNN_<title>_EN.pdf`
+(created 3 Dec 2026). Taking membership from disk without a per-lesson-number check merged both
+and doubled the document: micro ch1 p1 went from 35 pages to 81. The check now keeps one member
+per lesson number, prefers the newer file, breaks ties on the manifest, and prints every copy it
+skipped. In the two hist parts the two families are the same text word for word (28 pairs, all
+identical), which is why the served 66 and 72 pages were 33 and 36 pages read twice.
+
+**A partial manifest is not a lost lesson.** 21 packs list some of their lesson files and not
+others. Re-merging all 21 from disk membership returned 17 of them page-for-page identical to
+what was already served: the omission lived in the manifest, and the documents had been built
+from the files. The lesson: measure the document, not the index that describes it.

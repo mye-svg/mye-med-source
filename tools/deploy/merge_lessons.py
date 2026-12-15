@@ -107,7 +107,10 @@ def en_lessons(zf):
     try:
         for e in json.loads(zf.read("lessons.json")):
             n = e.get("en")
-            if n and n in names and n.lower().endswith(".pdf"):
+            # An "en" field that names an _AR.pdf is a corrupt manifest, not an English member:
+            # hist ch3 p1 and ch4 p1 list AR files as their English lessons, and trusting that
+            # put Arabic pages inside an English part document.
+            if n and n in names and n.lower().endswith("_en.pdf"):
                 order.append(n)
     except Exception:
         order = []
@@ -127,7 +130,71 @@ def en_lessons(zf):
         print("MERGE MEMBER ADDED (not in lessons.json): %s"
               % ", ".join(os.path.basename(n) for n in missing[:8]))
         order = order + missing
-    return order
+    return one_per_lesson(zf, order)
+
+
+LESSON_NO = re.compile(r"(?:^|[_-])L(\d+)", re.I)
+
+
+def _created(zf, name):
+    """The PDF's own creation date, so a duplicate is settled by the file, not by its name."""
+    try:
+        d = pymupdf.open(stream=zf.read(name), filetype="pdf")
+        c = (d.metadata or {}).get("creationDate") or ""
+        d.close()
+        return c
+    except Exception:
+        return ""
+
+
+def one_per_lesson(zf, names):
+    """One member per lesson number.
+
+    Eight packs (hist ch4 p2/p3, micro ch1-ch6) ship the same sixteen lessons twice: an older
+    Microbiology_ChN_PartM_LNN_EN.pdf family created 25 Nov 2026 and a newer LNN_..._EN.pdf
+    family created 3 Dec 2026 that lessons.json names. Merging membership from disk without
+    this check put both copies in the document and doubled it - micro ch1 p1 went 35 pages to
+    81. The newer file wins, the manifest's own choice breaks a tie, and every skip is printed
+    so a duplicate can never disappear quietly.
+    """
+    groups = {}
+    order = []
+    for n in names:
+        if not n.lower().endswith("_en.pdf"):
+            continue
+        m = LESSON_NO.search(os.path.basename(n))
+        if not m:
+            order.append(n)
+            continue
+        k = int(m.group(1))
+        if k not in groups:
+            groups[k] = []
+            order.append(k)
+        groups[k].append(n)
+    listed = set()
+    try:
+        for e in json.loads(zf.read("lessons.json")):
+            if isinstance(e, dict) and str(e.get("en") or "").lower().endswith("_en.pdf"):
+                listed.add(e["en"])
+    except Exception:
+        pass
+    out = []
+    for item in order:
+        if isinstance(item, str):
+            out.append(item)
+            continue
+        cands = groups[item]
+        if len(cands) == 1:
+            out.append(cands[0])
+            continue
+        best = sorted(cands, key=lambda n: (_created(zf, n), n in listed,
+                                           bool(re.match(r"L\d+_", os.path.basename(n), re.I)),
+                                           os.path.basename(n)), reverse=True)[0]
+        out.append(best)
+        print("MERGE DUPLICATE LESSON %d: kept %s (created %s), skipped %s"
+              % (item, os.path.basename(best), _created(zf, best) or "?",
+                 ", ".join(os.path.basename(n) for n in cands if n != best)))
+    return out
 
 
 def merge_pdfs(zf, names):
