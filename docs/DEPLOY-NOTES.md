@@ -735,3 +735,33 @@ That is the rule working, not an accident: a part publish is a lesson publish.
 Still missing, and named here so it is not mistaken for done: the verdict carries one PASS
 for the whole tree, so it cannot yet say "lesson X failed" and cannot tell a FAIL from an
 EXPECTED skip or the 6.299 undeclared-plate class at the lesson level.
+
+## Part documents: what the merged reader must be (15 Dec 2026)
+
+A part document has one job: to be the document for that part. Two ways it fails, measured by
+page count against the lesson members the same zip carries, never against an expected size:
+
+- **shorter than its members** - the student gets less than the part holds. This is the defect
+  `todo-01M9SND5VE0E589SXZVA81FWRX` exists for.
+- **longer than its members** - the merged carries content the part does not ship.
+
+The stub guard in `merge_lessons.py` is load-bearing and must stay: it refuses to replace an
+existing document with a pile of stub lessons ("its 10 lesson(s) average 1.4 pages, so the
+lessons are stubs; the existing 12-page document is kept"), and it refuses to create one from
+stubs at all. Without it, "fixing" a short merge means overwriting a real document with stubs.
+A future lane must not treat that refusal as a blocker to route around.
+
+**Known shape, not a defect, 15 Dec 2026:** 149 parts have a merged_EN longer than their own
+English members because the last part of those chapters carries a chapter-wide reader (anat/1/3
+is 507 pages against 144 pages in 18 lessons) while the other parts of the same chapter have no
+merged_EN at all. Removing it would delete pages a student can read. If that reader was meant to
+be a chapter document it belongs at chapter level; that is a catalogue decision, taken once,
+deliberately - not a re-merge.
+
+Measured classes on 15 Dec, distinct parts: 48 EN merges shorter than their members (mostly stub
+parts where the merged is already the larger document), 149 longer, 9 with no merged_EN, and 44
+Arabic merges shorter than their Arabic members.
+
+A census that cannot be falsified by the operation it prescribes is not a census: any count of
+short merges must survive one real re-merge before it is reported. The 104 that did not survive
+one was wrong because it counted Arabic lessons into an English document.
