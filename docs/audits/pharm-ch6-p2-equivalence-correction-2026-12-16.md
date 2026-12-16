@@ -76,3 +76,43 @@ packs/pharm-ch6-p2.zip and the library Part 02 PDF.
 * calcium 1000-1200 mg daily - no carrier in either source.
 
 Both should carry a visible unsourced mark until a carrier is read.
+
+## Is p2's text recoverable, or lost? (measured 16 Dec 06:40)
+
+Not lost. Not a source either.
+
+Every printed word survives in the PDFs' text layers. The PDFs also keep font size, weight,
+colour and position for each run: pdftohtml -xml on L02 EN returns 12 font specifications
+(title at 29pt, headings at 23pt, body at 19pt, bold marked by a subset prefix, coloured
+callouts at 19pt) plus top/left/width/height per text run. So headings, bold and callouts are
+mechanically recoverable, not guesswork.
+
+No authored source exists. Searching all of /downloads and /tmp for a distinctive L02 sentence
+("Equivalent doses are worth memorizing roughly") returns only PDF extractions and the notes
+lane's own handover PDF (pharm-ch6-p2-en.pdf, 41 pages, itself a rendering). There is no
+markdown, HTML or JSON carrying this lesson's text anywhere on this machine.
+
+The Arabic side is worse than the English. The L02 AR text layer holds 348 bidi control
+characters in a 6,156-character lesson - 5.7 per cent of the characters - with runs split
+across lines and padded with spaces. That text has to be cleaned and re-shaped before it can
+be typeset, which is a separate pass per lesson.
+
+What is gone for good: the authored HTML/CSS that mkhtml.py produced, footnote markers as
+structure rather than characters, figure placement and alt text.
+
+### A route that would work, with an acceptance test
+
+extract text and structure -> reconstruct the page -> re-render with mkhtml.py and topdf.js ->
+diff the new PDF against the original page by text, order, font size and page count. The diff
+is the acceptance test: a re-render that reproduces the original page is a rebuild, and one
+that does not is visible rather than plausible. That turns "rebuildable?" into a measurement
+per lesson.
+
+### Correction to the handover
+
+p2 does not print the equivalence as a table. Lesson 2 prints it as one prose sentence:
+"Equivalent doses are worth memorizing roughly: hydrocortisone 20 mg equals prednisolone 5 mg
+equals methylprednisolone 4 mg equals dexamethasone 0.75 mg." The table the lane describes is
+Endotext's Table 1, not anything in the pack. This does not change the fix, and it puts p2 at
+the easy end of the rebuild problem: one sentence in prose, no column structure to
+reconstruct.
