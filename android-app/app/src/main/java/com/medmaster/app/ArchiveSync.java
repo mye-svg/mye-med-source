@@ -57,6 +57,27 @@ final class ArchiveSync {
         }
     }
 
+
+    /**
+     * old -> aside, staging -> live, then delete the aside copy. If the second move fails the
+     * first is undone, so a failed update leaves the student on the content they already had
+     * rather than on a half tree. Returns false when it could not be done and the tree is back
+     * where it started.
+     */
+    static boolean swapIntoPlace(File staging, File root, File old) {
+        ContentUpdater.deleteTree(old);
+        boolean hadOld = root.isDirectory() && ContentUpdater.rename.move(root, old);
+        if (root.exists() && !hadOld) return false;
+        if (!ContentUpdater.rename.move(staging, root)) {
+            if (hadOld && !ContentUpdater.rename.move(old, root)) {
+                Log.w(TAG, "rollback failed too: the previous content is at " + old);
+            }
+            return false;
+        }
+        ContentUpdater.deleteTree(old);
+        return true;
+    }
+
     /**
      * Unpacks only a file whose bytes hash to the manifest value, and never leaves a half tree
      * behind. A wrong hash is the one case that must not reach the unpacker at all.
@@ -193,14 +214,7 @@ final class ArchiveSync {
         if (!idx.isFile() || idx.length() < 1024) return "المحتوى النازل مفيهوش index.html";
         File root = ArchiveGate.root(app);
         File old = new File(app.getFilesDir(), "content-old");
-        ContentUpdater.deleteTree(old);
-        boolean hadOld = root.isDirectory() && ContentUpdater.rename.move(root, old);
-        if (root.exists() && !hadOld) return "مش قادر أزحّف المحتوى القديم";
-        if (!ContentUpdater.rename.move(staging, root)) {
-            if (hadOld) ContentUpdater.rename.move(old, root);
-            return "مش قادر أحطّ المحتوى الجديد";
-        }
-        ContentUpdater.deleteTree(old);
+        if (!swapIntoPlace(staging, root, old)) return "مش قادر أبدّل المحتوى";
         ContentUpdater.deleteTree(staging);
         //noinspection ResultOfMethodCallIgnored
         part.delete();
