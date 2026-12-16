@@ -166,3 +166,48 @@ is not the same claim as "recoverable cheaply". The Arabic pass adds the bidi cl
 Marginal cost per lesson after the corpus-level calibration: one extraction, one
 reconstruction, one render, one diff - minutes, not hours. The calibration itself does not
 repeat per lesson.
+
+## Shape recovery attempt, L02 EN (16 Dec 06:50)
+
+Second pass: read the vector operators instead of only the text XML, so background boxes and
+bullets come from the page content stream rather than from an inference about indentation.
+mutool draw -F trace gives every fill with its colour and its geometry.
+
+What the original draws on the three pages, deduplicated by colour and bounding box:
+
+    page 1: 2 backgrounds, 15 highlights, 9 markers, 1 other
+    page 2: 4 backgrounds, 18 highlights, 6 markers, 2 other
+    page 3: 4 backgrounds, 0 highlights, 0 markers, 1 rule, 1 other
+
+Backgrounds are exactly the structural boxes: the header band, the section callout with its
+5.2 pt gold left bar, the written-questions panel, and each question box. Highlights are the
+pale rectangles behind emphasised phrases. Markers are zero-area fills - a degenerate path at
+x = 53.2 pt, 9 pt left of the text - so the original marker carries no geometry at all.
+
+Result of the second pass, on the same five measures:
+
+    page count        3 vs 3
+    text              720 vs 712 tokens, word multisets identical
+    order             same sequence
+    font size         identical mix across all seven sizes
+    drawn elements    backgrounds 10 vs 10, per page 2/4/4 on both sides - exact
+                      highlights 33 vs 27 (page 1: 15 vs 19, page 2: 18 vs 8)
+                      markers 15 vs 0
+
+So background recovery is exact and corpus-level: geometry in, box out, no judgement. The
+highlights are recovered but paint at a different granularity - the original draws one
+rectangle per highlighted phrase, the reconstruction one per span, so a phrase that crosses a
+line break or a block boundary becomes two. The markers are the hard case: the original shape
+is degenerate, so a marker has to be synthesised, which is an inference rather than a
+recovery, and the synthesised square is not appearing in the output yet.
+
+Visually the second pass is closer and still not the same page: the callout and the panel are
+back, the highlights are back, the bullets are not, and the header band's two lines run
+together because the reconstructed spacing between them is wrong.
+
+Time spent on the two passes: about 25 minutes, most of it in the reconstruction script rather
+than in the calibration. The honest cost answer at this point is that backgrounds and type
+scale are corpus-level, highlights need a merge rule that is also corpus-level, and markers
+need a per-corpus decision about what shape to synthesise - but the reconstruction's vertical
+rhythm (the spacing that decides where pages break) is per-lesson tuning, because it is being
+recovered from measured gaps rather than from a style the source declared.
