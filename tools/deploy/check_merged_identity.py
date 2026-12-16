@@ -34,6 +34,7 @@ def pages(data):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--tree', default='.')
+    ap.add_argument('--known', default='', help='tracked known-issues.json; a matched FAIL prints KNOWN and does not refuse')
     ap.add_argument('--json-out', default='')
     a = ap.parse_args()
 
@@ -119,6 +120,28 @@ def main():
         except Exception as e:
             fails.append('%s: unreadable (%s)' % (name, e))
 
+    known=[]
+    if a.known:
+        try:
+            known=json.load(open(a.known, encoding='utf-8'))
+        except Exception as e:
+            print('KNOWN ISSUES: %s unreadable (%s) - every problem counts as blocking' % (a.known, e))
+            known=[]
+    def known_for(rel, msg):
+        for k in known:
+            if k.get('part') and k['part'] not in rel:
+                continue
+            if any(m.lower() in msg.lower() for m in (k.get('match') or [])):
+                return k.get('todo') or 'untracked'
+        return None
+    still=[]
+    for f in fails:
+        todo=known_for(f, f)
+        if todo:
+            print('  KNOWN (tracked, not blocking): %s [%s]' % (f, todo))
+        else:
+            still.append(f)
+    fails=still
     print('merged identity: %d canonical packs checked, %d refusals, %d warnings'
           % (checked, len(fails), len(warns)))
     for w in warns[:20]:

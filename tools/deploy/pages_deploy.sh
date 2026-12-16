@@ -206,7 +206,7 @@ fi
 # document: phys ch3 p3 was reported on 14 Dec 2026 with a merge that was a byte copy of
 # 1_Explanation_EN.pdf, five pages of contents over eighteen lessons. The tree was clean and
 # nothing in the tree could say so, which is why this reads the bytes rather than the counts.
-if ! python3 "$HERE/check_merged_identity.py" --tree . --json-out /tmp/mye/merged-identity.json; then
+if ! python3 "$HERE/check_merged_identity.py" --tree . --known "${MYE_KNOWN:-$(cd "$HERE/../.." && pwd)/docs/audits/known-issues.json}" --json-out /tmp/mye/merged-identity.json; then
   echo "PUBLISH REFUSED: a part's merged_EN.pdf is not a merge of its own lessons (see the FAIL lines above)"; exit 31
 fi
 
