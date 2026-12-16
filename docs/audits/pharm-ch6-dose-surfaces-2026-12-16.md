@@ -51,8 +51,8 @@ Probes for the five things the chapter prints:
 * SGLT2 dose - ABSENT from every pack. The packs name dapagliflozin, empagliflozin and
   canagliflozin; the labelled 5/10 mg, 10/25 mg and 100/300 mg are in the chapter only.
 * vasopressin/desmopressin dose - ABSENT from every pack. The packs discuss desmopressin's V2
-  action and its hyponatraemia risk with no number. The only numeric dose found anywhere
-  outside the chapter is none: 0.1-0.8 mg a day and 0.05 mg appear in the chapter alone.
+  action and its hyponatraemia risk with no number. The numeric doses - 0.1 to 0.8 mg a day
+  in divided doses, and 0.05 mg - appear in the chapter alone.
 
 The library part PDFs are renderings of the packs, not slices of the chapter: 88 per cent of
 pack p1's sampled sentences appear in library part 1, and 0 per cent of the chapter's do.
