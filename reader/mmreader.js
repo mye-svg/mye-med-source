@@ -7,10 +7,17 @@
 /* palette deliberately avoids the two colours the books already print:
    salmon-orange on key terms and pale yellow on "Worked example" bands.
    Legacy keys y/o are aliased so nothing already stored breaks. */
-var COL_ORDER=["b","g","v","p","t"];
+/* twelve colours. The five quick picks sit in the bar; the rest open from the palette button.
+   The book already prints salmon-orange on key terms and pale yellow on "Worked example" bands,
+   so the two warm colours here are dark enough to tint over those instead of covering them,
+   and they carry a lower alpha. Legacy keys y/o point at those same two dark colours. */
+var COL_ORDER=["b","g","v","p","t","i","l","r","y","o","n","s"];
+var QUICK=["b","g","v","p","t"];
 var COLS={b:"#7fbcf7",g:"#7bd88f",v:"#b39ddb",p:"#f49ac1",t:"#4db6ac",
-          y:"#b39ddb",o:"#4db6ac"};
+          i:"#6f86e8",l:"#b6d95c",r:"#d1544f",y:"#b58900",o:"#c2410c",n:"#b08968",s:"#9fb0b6"};
+var COL_ALPHA={y:0.42,o:0.42};
 var ICON={
+ palette:'<circle cx="12" cy="12" r="8.5"/><circle cx="9" cy="9" r="1.6" fill="currentColor"/><circle cx="15" cy="9" r="1.6" fill="currentColor"/><circle cx="9" cy="15" r="1.6" fill="currentColor"/>',
  back:'<path d="M15 5l-7 7 7 7"/>',
  bookmark:'<path d="M7 4h10v16l-5-4-5 4z"/>',
  search:'<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/>',
@@ -174,7 +181,8 @@ Reader.prototype._build=function(){
          '<button class="act" data-a="ul"><span class="gl ul">A</span></button>'+
        '</span><span class="sep"></span>'+
        '<span style="display:flex;gap:8px;align-items:center" class="cols">'+
-         COL_ORDER.map(function(k){return '<button class="dot" data-col="'+k+'" style="background:'+COLS[k]+'"></button>';}).join("")+
+         QUICK.map(function(k){return '<button class="dot" data-col="'+k+'" style="background:'+COLS[k]+'"></button>';}).join("")+
+         '<button class="act palt" data-a="cols">'+svg(ICON.palette)+'</button>'+
        '</span>'+
      '</div>'+
    '</div>'+
@@ -201,13 +209,14 @@ Reader.prototype._bind=function(){
   this.el.addEventListener("click",function(e){
     var t=e.target.closest("[data-a],[data-col],[data-page]");
     if(!t) return;
-    if(t.dataset.col){ self.barCol=t.dataset.col; self._markCols(); self._createFromSelection("hl"); return; }
+    if(t.dataset.col){ self.barCol=t.dataset.col; self._markCols(); if(self.sheetEl.classList.contains("show")&&self.sheetEl.querySelector(".mmr-pal")) self._closeSheet(); self._createFromSelection("hl"); return; }
     if(t.dataset.page){ self.goto(+t.dataset.page); self._closeSheet(); return; }
     var a=t.dataset.a;
     if(a==="close") self.destroy();
     else if(a==="bm") self.toggleBookmark();
     else if(a==="search") self.openSearch();
     else if(a==="toc") self.openToc();
+    else if(a==="cols") self.openColors();
     else if(a==="more") self.openMore();
     else if(a==="theme") self.openThemes();
     else if(a==="zin"){ self.zoom=Math.min(self.zoom+0.25,4); self.render(); }
@@ -322,7 +331,7 @@ Reader.prototype._drawAnn=function(){
       d.className=a.k==="ul"?"ul":a.k==="st"?"st":"hl";
       d.style.left=(r[0]*100)+"%"; d.style.top=(r[1]*100)+"%";
       d.style.width=(r[2]*100)+"%"; d.style.height=(r[3]*100)+"%";
-      if(a.k==="hl"){ d.style.background=col; d.style.opacity=".55"; }
+      if(a.k==="hl"){ d.style.background=col; d.style.opacity=String(COL_ALPHA[a.c]||0.55); }
       else { d.style.color=col; }
       el.appendChild(d);
     });
@@ -601,6 +610,17 @@ Reader.prototype.openMore=function(){
   this.sheetEl.querySelector('[data-x="txt"]').onclick=function(){ self.exportTXT(); };
   this.sheetEl.querySelector('[data-x="share"]').onclick=function(){ self.share(); };
   var tb=this.sheetEl.querySelector('[data-x="tools"]'); if(tb) tb.onclick=function(){ self.openTools(); };
+};
+Reader.prototype.openColors=function(){
+  var self=this;
+  this.sheetEl.innerHTML='<div class="mmr-grab"></div>'+
+   '<div class="mmr-lbl">كل الألوان — '+COL_ORDER.length+'</div>'+
+   '<div class="mmr-pal">'+COL_ORDER.map(function(k){
+      return '<button class="sw" data-col="'+k+'" style="background:'+COLS[k]+'"></button>';
+   }).join("")+'</div>'+
+   '<div class="mmr-lbl" style="padding-top:14px">الألوان الدافية (البرتقالي والأصفر) أغمق من طبعة الكتاب عشان العلامة المطبوعة تفضل باينة تحتها.</div>';
+  this.sheetEl.classList.add("show");
+  this._markCols();
 };
 Reader.prototype.openTools=function(){
   var self=this;
