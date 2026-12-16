@@ -119,3 +119,14 @@ part and is wrong both times was not carried forward - it was **written without 
 So content-index's word counts cannot be trusted anywhere, and the rows are **not repairable one
 at a time**: the honest fix is to recount every row from the served files in bulk, once the
 Functions are back and the files can be read. Do not patch individual counts in the meantime.
+
+**Third number, 16 Dec - the field is generated, not stale.** msk ch1 p2 again: L14 **633**
+(real 10,154), L15 **619** (real 11,433), L16 **581** (real 11,625). Three consecutive rows of
+one part, all three wrong, all three far below the real count. Nobody types 581 for an
+eleven-thousand-word lesson: whatever writes `words_en` fills it with something that is not a
+measurement.
+
+**Queued work (not tonight): recount every `words_en` row of content-index.json from the PDFs in
+the deploy tree** - the files are on disk, so this does not need the Functions. Report how many
+rows disagreed and by how much, because the same generator may have filled other fields the same
+way, and a measured number is the only way to find out.
