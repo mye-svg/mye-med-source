@@ -1,8 +1,8 @@
 #!/bin/bash
 # Install the pre-commit hook that runs the docs gate, once per clone.
 #
-# The hook is the courtesy: it catches a lane before the commit exists. The workflow in
-# .github/workflows/docs-gate.yml is the gate: it cannot be skipped by anyone's local setup.
+# The hook is the only thing enforcing this today: it catches a lane before the commit exists,
+# and `git commit --no-verify` skips it. A workflow would not be skippable; none exists yet.
 #
 #   bash tools/deploy/install_hooks.sh
 set -u
@@ -15,8 +15,8 @@ fi
 cat > "$HOOK" <<'EOF'
 #!/bin/bash
 # Installed by tools/deploy/install_hooks.sh - fails a commit that changes app behaviour without
-# touching docs/ARCHITECTURE.md or docs/DESIGN-SYSTEM.md, unless the message carries
-#   Docs-Reviewed: ARCHITECTURE DESIGN-SYSTEM
+# touching docs/HAZARDS.md or docs/design-system-diff.md. There is no trailer: the documents
+# have to be changed in the same commit.
 exec python3 tools/deploy/check_docs_gate.py --staged
 EOF
 chmod +x "$HOOK"

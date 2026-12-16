@@ -73,3 +73,17 @@ what the library contains. It is the second such drift found on 16 Dec (the bank
 the first), and it means any census is a census of one file. Do not reconcile it inside a
 feature lane: it belongs to the catalogue-truth work, and until it is settled, say which file
 a number came from in the same sentence as the number.
+
+## 8. A gate that names a file nobody wrote checks nothing, and a trailer is not a reading
+
+`tools/deploy/check_docs_gate.py` was written on 14 Dec to make a lane read the documents before
+writing code. It pointed at `docs/ARCHITECTURE.md` and `docs/DESIGN-SYSTEM.md`. **Neither file was
+ever written.** The only way past it was the line `Docs-Reviewed: ARCHITECTURE DESIGN-SYSTEM` in
+the commit message, and 18 commits carry it - three of them titled `scratch: app source,
+reviewed`. So the gate passed on a typed sentence for two days while the two documents that do
+exist, this file and `docs/design-system-diff.md`, sat beside it unread.
+
+The rule: **a gate whose input does not exist is not a gate.** When a check names a file, an
+account, a route or a counter, open it and confirm it is there before trusting a green. The gate
+now names the two real documents and accepts only a real change to one of them in the same
+commit.
