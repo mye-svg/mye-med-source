@@ -45,3 +45,12 @@ the served bytes:
 
 Nothing that changes behaviour - `app.js`, `index.html`, the reader, route changes - goes out
 until `/pf` and `/apk` are verified back from the served URL.
+
+## CSS edits need the ?v= bump, or returning browsers never see them
+
+index.html requests the stylesheets with a version query (/css/stylec2.css?v=76). Editing the
+file and deploying changes what the URL serves, but a browser that already fetched ?v=76 keeps
+its copy. On 16 Dec a drama-title rule was deployed twice and measured as unchanged both times,
+because the page was still loading ?v=76; bumping it to ?v=77 made the same rule apply at once
+(1.04:1 to 17.29:1). Bump the query on every stylesheet edit, and when measuring, check which
+versioned URL the page actually loaded before concluding a rule did not win.
