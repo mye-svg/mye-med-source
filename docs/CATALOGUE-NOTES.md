@@ -1,0 +1,32 @@
+# Catalogue notes
+
+## content-index.json: duplicate lesson numbers (measured 16 Dec 2026)
+
+Scope: 2,005 parts carry lesson rows, 18,995 rows in total. **13 parts carry a repeated `n`,
+46 extra rows in the whole file.**
+
+The thirteen: forensic 1/1 (4 extra), phys 2/1 (6), parasit 1/1, 1/2, 2/1, 2/2, 3/1, 3/2, 4/1
+(4, 4, 4, 4, 3, 4, 4), pat 1/1 and 2/1 (2 each), pgchest 2/3 (1), pgchest 3/1 (4).
+
+**The duplicates are the same lesson recorded twice with different word counts, not extra
+lessons.** parasit 1/1 n=15 "Blastocystis, Microsporidia..." appears at 547 words and again at
+659; pat 1/1 n=17 "Ischaemia-Reperfusion Injury..." at 543 and again at 651. One of the two
+records describes a file that no longer exists: a **stale record, not a duplicate one**.
+
+pgchest 3/1 is a numbering offset, not lost content: new n=1 "Recognising interstitial disease"
+is old n=2 "Recognising Interstitial Lung Disease" (13,066 words), n=2 is old n=3 (12,619), n=3
+is old n=4 (14,362), n=4 is old n=5 (12,527). The newer set adds two lessons the old set lacks:
+n=5 "Non-fibrotic interstitial disease" and n=6 "Monitoring and prognosis". Keeping either set
+alone loses something: the new one has no word counts, the old one is missing two lessons.
+
+Consumers: the app fetches packs/index/<subject>.json first (cache no-cache) and falls back to
+the content-index (PACKIDX) only when that fails. packs/index/*.json has **0 duplicate numbers
+across 2,032 parts**.
+
+Fallback tested 16 Dec with /packs/index/ returning 404 in the live page: subjIndex('parasit')
+returned the same 14-row part as the live index, no duplicates, so that fallback path is not
+where the duplicated rows surface. The search path was **not** verified: the same network block
+that starves the subject index also left the search page at "Searching...", so that consumer
+still needs its own test with only the subject indexes blocked.
+
+**Rule for any future dedup: keep the row whose file exists.** Title recency is not evidence.
