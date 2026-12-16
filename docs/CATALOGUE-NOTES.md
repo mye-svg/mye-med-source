@@ -90,3 +90,23 @@ written (L6 is next, already sourced); the lane holds L5 at
 16-row build ships it **replaces** Malignant Haematology - a content removal by replacement, so
 it needs the owner's word, named in the same message as the deploy (standing rule: nothing is
 deleted without his approval).
+
+## Numbers that were never true (running list, 16 Dec 2026)
+
+Each of these is a value in a catalogue that no measurement ever produced. The pattern is the
+same every time: a number that was copied forward, guessed, or generated before the thing it
+describes existed.
+
+- `content-index.json`, msk ch1 p2 L14: `words_en` **633**. The deployed PDF is 9,547 words; the
+  replacement built today is **10,081**. 633 was never a count of anything.
+- `content-index.json`, duplicated rows: the same lesson recorded at **547 and 659** words
+  (parasit 1/1 n=15) and **543 and 651** (pat 1/1 n=17). One of each pair describes a file that
+  no longer exists.
+- `/lessons.json` `count`: **177** while the array held **180**. Fixed 16 Dec (deploy 88c4dd12);
+  the live file now reports 180 and holds 180.
+- `lessons.json` for anat-ch8-p1: **9 pages, 2,888-3,392 words** for sixteen rows whose PDFs are
+  **5-7 pages, 1,919-2,850 words**.
+
+Conclusion to act on later: these are not repairable one at a time with confidence. The rows
+need a **rebuild from source** (page count and word count measured off the shipped PDF), not
+another round of repairs - a repaired number is still a number nobody measured.
