@@ -66,3 +66,27 @@ regenerating that file would put the 46 stale rows in front of a student for the
 
 When titles do go in: check that title hits do not bury the pack result, because today
 "related by meaning" is doing the work the title index would do.
+
+## NAMED REPLACEMENT: pgclinicalpathology ch4 p1 (recorded 16 Dec, not yet made)
+
+Two packs exist for one part and the site serves the older one.
+
+**Deployed today** - `packs/pgclinicalpathology-ch4-p1.zip`, live 200, 207,725 bytes,
+sha256 `ce75ee8b53506d59...`, byte-identical to the deploy tree copy. Inside: 5 entries;
+`lessons.json` has **1 row** - n=1 "Malignant Haematology", `Lessons/L1_EN.pdf`, 1,523 words;
+`Lessons/L1_EN.pdf`, `1_Explanation_EN.pdf` and `merged_EN.pdf` are byte-identical
+(80,577 bytes, sha `a225a960...`); `manifest.json` built **2026-12-10**, `chapter_pdf: true`,
+source "chapter-level PDF already published on the site; this part is that PDF, not a lesson
+split". Deployed index row agrees: 1 lesson, 5 pages, 80,577 bytes.
+
+**Not yet deployed** - the pathology lane's rebuilt pack for the same part: **16 lesson rows**,
+row 5 is "Haemostasis I: primary haemostasis and platelets" (L5 of 16, numbered by that pack's
+own catalogue). "Malignant Haematology" does not appear in it at all. L1-L4 are still being
+written (L6 is next, already sourced); the lane holds L5 at
+`/downloads/MYE_N Clinical Pathology ch4 p1 L5 - Haemostasis I primary haemostasis and platelets-8275f330.pdf`
+(33 pp, sha `a0cae1c08df9aa818e07707db00f2ca66c3bb118fa833fd9d17c0648e7b625d8`, kit 6.380).
+
+**Nothing is stale.** The deployed pack carries the lesson its catalogue row names. When the
+16-row build ships it **replaces** Malignant Haematology - a content removal by replacement, so
+it needs the owner's word, named in the same message as the deploy (standing rule: nothing is
+deleted without his approval).
