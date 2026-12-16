@@ -133,6 +133,16 @@ async function isActive(token) {
 // and never delays or breaks the file: it runs in waitUntil, and any failure is swallowed.
 // A 401 (paid and not active) and a 404 count nothing, which is the point.
 async function countOpen(context, subj, ch, p) {
+  // 16 Dec 2026: the per-open write is OFF. Nothing that exists in the repo, the deploy tree,
+  // the bot or the panel document reads dl:p:/dl:tot:/dl:d: - the 2,005 per-part counters in
+  // AUDIT_KV are 99% of that namespace and no code reads one - while three KV writes per open
+  // spent the account-wide 1,000-writes-a-day ceiling that PAIDKV needs for activation codes.
+  // At three writes an open that ceiling is gone after roughly 333 opens, and every write after
+  // it fails silently, which is how a paid activation can be refused with nobody watching.
+  // The existing keys are deliberately NOT deleted: they are the baseline if the counter moves
+  // to D1, which is the intended destination and needs a binding the owner must add.
+  // Revert: delete the return below; the three-key write underneath is unchanged.
+  return;
   try {
     const kv = context.env && context.env.AUDIT_KV;
     if (!kv) return;
@@ -186,7 +196,7 @@ async function staticTry(context, url, subj, ch, p, wanted, langMode, root) {
         if (/pdf|image\/|json|html/i.test(ct) || /\.pdf$/i.test(c)) {
           return new Response(r.body, { status: 200, headers: {
             'content-type': /pdf/i.test(ct) || /\.pdf$/i.test(c) ? 'application/pdf' : (ct || 'application/octet-stream'),
-            'cache-control': 'public, max-age=86400',
+            'cache-control': 'public, max-age=900, stale-while-revalidate=86400, stale-if-error=86400',
             'x-content-type-options': 'nosniff',
       'content-security-policy': "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob: https://accounts.google.com https://accounts.google.com/gsi/client https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https: data: blob:; media-src 'self' https: blob: data:; connect-src 'self' https: wss: blob: data:; frame-ancestors 'self'",
             'x-pf-file': encodeURIComponent(c),
@@ -275,7 +285,7 @@ async function onRequestInner(context) {
         const ct = r.headers.get('content-type') || (/[.]pdf$/i.test(wanted) ? 'application/pdf' : 'application/octet-stream');
         const h = new Headers();
         h.set('content-type', ct);
-        h.set('cache-control', paidHit ? 'private, max-age=86400' : 'public, max-age=86400');
+        h.set('cache-control', paidHit ? 'private, max-age=900, must-revalidate' : 'public, max-age=900, stale-while-revalidate=86400, stale-if-error=86400');
         if (paidHit) h.set('vary', 'authorization');
         h.set('x-content-type-options', 'nosniff');
         h.set('x-pf-abs', encodeURIComponent(wanted));
@@ -311,7 +321,7 @@ async function onRequestInner(context) {
       if (!res || !res.ok) {
         const st = await staticTry(context, url, subj, ch, p, wanted, langMode, PACK_ROOT);
         if (st) {
-          st.headers.set('cache-control', 'private, max-age=86400');
+          st.headers.set('cache-control', 'private, max-age=900, must-revalidate');
           st.headers.set('vary', 'authorization');
           return counted(st);
         }
@@ -328,7 +338,7 @@ async function onRequestInner(context) {
   if (!paidHit && (!res || !res.ok)) {
     const st = await staticTry(context, url, subj, ch, p, wanted, langMode, PACK_ROOT);
     if (st) {
-      if (paidHit) { st.headers.set('cache-control', 'private, max-age=86400'); st.headers.set('vary', 'authorization'); }
+      if (paidHit) { st.headers.set('cache-control', 'private, max-age=900, must-revalidate'); st.headers.set('vary', 'authorization'); }
       return counted(st);
     }
     return missingPage(subj, ch, p, wanted, langMode);
@@ -372,7 +382,7 @@ async function onRequestInner(context) {
   if (looseFirst) {
     const st = await staticTry(context, url, subj, ch, p, wanted, langMode, PACK_ROOT);
     if (st) {
-      if (paidHit) { st.headers.set('cache-control', 'private, max-age=86400'); st.headers.set('vary', 'authorization'); }
+      if (paidHit) { st.headers.set('cache-control', 'private, max-age=900, must-revalidate'); st.headers.set('vary', 'authorization'); }
       return counted(st);
     }
   }
@@ -414,7 +424,7 @@ async function onRequestInner(context) {
   const headers = {
     'content-type': types[ext] || 'application/octet-stream',
     'content-length': String(out.length),
-    'cache-control': paidHit ? 'private, max-age=86400' : 'public, max-age=86400',
+    'cache-control': paidHit ? 'private, max-age=900, must-revalidate' : 'public, max-age=900, stale-while-revalidate=86400, stale-if-error=86400',
     'x-content-type-options': 'nosniff',
       'content-security-policy': "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob: https://accounts.google.com https://accounts.google.com/gsi/client https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https: data: blob:; media-src 'self' https: blob: data:; connect-src 'self' https: wss: blob: data:; frame-ancestors 'self'",
     'x-pf-file': encodeURIComponent(found.name),
@@ -450,6 +460,13 @@ async function onRequestInner(context) {
 
 // One policy for every branch, refusals included: a Function that answers with two policies
 // ends up enforcing the one on the path that was tested and not the one that was not.
+// Cache policy for this route, chosen on 15 Dec 2026 after measuring that these responses carry no
+// cf-cache-status and no age: the day-long max-age was being honoured by the student's own browser,
+// not by an edge copy shared between students, so a correction was invisible on that device for a day
+// after their last fetch. Now: 15 minutes fresh, then served instantly from cache while a background
+// revalidation fetches the correction, and a stale copy is served rather than an error if the origin
+// is unavailable. Cost is one revalidation per student per 15-minute window instead of one per day,
+// measured against the Workers daily cap before it is kept.
 export async function onRequest(context) {
   const res = await onRequestInner(context);
   const h = new Headers(res.headers);
