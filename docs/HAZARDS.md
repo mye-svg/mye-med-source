@@ -112,3 +112,30 @@ The rule: **read the deployment host first, then the alias.** A 404 on the alias
 minute after a deploy is evidence about propagation, not about the file. The same asymmetry runs
 the other way too - the alias can serve a mix of old and new bytes while it settles, which is why
 every read-back in this project carries a `?cb=` query string and is repeated on both hosts.
+
+## 11. There are two copies of every merged document, and only one of them is the document
+
+Every part has its PDF inside the pack zip (`merged_EN.pdf`) and a copy under `/rd/<subj>/<ch>/p<M>.pdf`
+that the reader fetches. **The pack member is the document. `/rd` is a delivery copy and must be
+byte-identical to it.** If the two ever differ, the `/rd` file is wrong by definition - not "a
+different build" - because the student's download and the reader would then be two different
+documents under one name.
+
+This was created on 16 Dec by compressing the copy instead of the source: `phys-ch1-p2.zip` still
+carries 45,583,424 B (sha `96f9c2b1…`) while `rd/phys/ch1/p2.pdf` serves 8,704,545 B (sha
+`0c420076…`). The rule for any future pass: compress the source member, write the output to a temp
+file, hash it, then replace the member and copy the same bytes to `/rd` in the same step, and hash
+both afterwards - refusing if they disagree.
+
+## 12. Nothing in this tree validates the bytes of a pack zip
+
+`notes/books.json` carries a sha256 per document card; `packs/index/<subject>.json` carries file
+names and sizes and **no hash at all**; `packs/*.zip` has no recorded hash anywhere. So a pack that
+uploads half-written, or is replaced by a different build, is undetectable today by anything in the
+repo. That matters beyond compression: it is a silent-corruption hole in the pack pipeline.
+
+Consequence for any change that rewrites a zip member: adding the missing hash is a **new field**,
+never a change to an existing one. A client that validates size or file count today must keep seeing
+exactly those values; a new field cannot break an old client, a changed existing field can. And what
+the Android updater actually validates has to be read out of the APK before the field is added -
+"it probably checks the hash" is not a fact.
