@@ -149,8 +149,18 @@ def main():
                         'title': titles.get(n) or '', 'file': '/dl/' + fname,
                         'bytes': os.path.getsize(fp), 'pages': pages_of(fp)})
     inv_path = os.path.join(MIRROR, 'lessons.json')
-    json.dump({'generated_by': 'tools/sync_lesson_rows.py', 'count': len(inv), 'lessons': inv},
-              open(inv_path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    # 16 Dec 2026: the live file said count 177 over 180 rows. Whatever wrote the extra rows, a
+    # catalogue that reports a number other than the one it is carrying is the same defect as a
+    # manifest that records what was found instead of what was placed. So the count is taken from
+    # the array in the same object that is written, and read back after the write to prove it.
+    payload = {'generated_by': 'tools/sync_lesson_rows.py', 'lessons': inv}
+    payload['count'] = len(payload['lessons'])
+    with open(inv_path, 'w', encoding='utf-8') as fh:
+        json.dump(payload, fh, ensure_ascii=False, indent=1)
+    _back = json.load(open(inv_path, encoding='utf-8'))
+    if _back.get('count') != len(_back.get('lessons') or []):
+        raise SystemExit('lessons.json count %r disagrees with %d rows; refusing to continue'
+                         % (_back.get('count'), len(_back.get('lessons') or [])))
     print('inventory written: %s (%d lessons)' % (inv_path, len(inv)))
 
     total_files = sum(len(v) for v in files.values())
