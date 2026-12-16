@@ -281,9 +281,18 @@ def lesson_rows_from_dir(lessons_dir, subject, chapter, part, require_verdict=Fa
                 fail("the kit's gates did not pass %s: verdict %s, failed %s, unchecked %s"
                      % (f, verdict.get("verdict"), verdict.get("failed"),
                         [u.get("gate") for u in (verdict.get("unchecked") or [])]))
-            if verdict.get("completeness") == "UNCHECKED":
-                fail("%s reports completeness UNCHECKED: a gate had work to do and could not "
-                     "do it" % f)
+            # kit 6.380 added completeness values beyond UNCHECKED (UNDECLARED among them) and a
+            # counts.unchecked field. A verdict derived from a value the gate could not read is not
+            # a verdict about the content, so anything that is not COMPLETE or PARTIAL is refused,
+            # and so is a run that counted an unchecked gate however it worded the verdict.
+            _c = verdict.get("completeness")
+            _n_unchecked = (verdict.get("counts") or {}).get("unchecked")
+            if _c not in ("COMPLETE", "PARTIAL"):
+                fail("%s reports completeness %r, which is not COMPLETE or PARTIAL: something the "
+                     "kit's gates could not read is not a verdict about the content" % (f, _c))
+            if isinstance(_n_unchecked, int) and _n_unchecked > 0:
+                fail("%s reports %d unchecked gate(s) in its counts, so the run is not a pass"
+                     % (f, _n_unchecked))
         pages = pages_of_path(p)
         words, ar = words_of(p)
         rows.append({"lesson": num, "title": title, "pdf": p, "json": jp, "pages": pages,
