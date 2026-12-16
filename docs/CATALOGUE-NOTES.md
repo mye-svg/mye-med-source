@@ -46,3 +46,23 @@ So the 46 duplicated rows surface in neither tested path - part list (falls back
 for parasit 1/1) nor search (lesson titles not indexed). Treat them as a **stale artefact in a
 fallback file**, not a student-visible fault. Do not deduplicate: if no consumer reads those
 arrays, the honest fix is regenerating content-index.json.
+
+## Lesson-title search hit rate (measured 16 Dec, clean page, real search box)
+
+Ten exact lesson titles, one per subject, typed into `#sinput`:
+
+- **10 of 10 returned the pack that contains the lesson; 0 of 10 returned the lesson row.**
+- Example: "Atrophy and hypertrophy" -> LESSON PACKS (1) "Cell Injury, Cell Death and
+  Adaptations", 16 lessons, plus 2 videos and 5 related packs; no row for the lesson itself.
+- Closest to a lesson hit: "Mechanics of breathing" -> "Part 1: Mechanics, Volumes and
+  Ventilation INTERACTIVE LESSON · PHYS/2/1" (an interactive-lesson object, not the lesson row).
+- Two of the ten still read "Searching..." at 2.4 s after typing (cold index). Slow index, not
+  a missing one - but a student who types fast sees it often. **Cold-index time not yet
+  measured.**
+
+Decision (owner, 16 Dec): pack-level results are good enough for now. **Fix the data first,
+then index lesson titles** - indexing titles from content-index's lesson arrays before
+regenerating that file would put the 46 stale rows in front of a student for the first time.
+
+When titles do go in: check that title hits do not bury the pack result, because today
+"related by meaning" is doing the work the title index would do.
