@@ -87,3 +87,28 @@ The rule: **a gate whose input does not exist is not a gate.** When a check name
 account, a route or a counter, open it and confirm it is there before trusting a green. The gate
 now names the two real documents and accepts only a real change to one of them in the same
 commit.
+
+## 9. A checker without a User-Agent gets 403, and a wall of 403s reads as an outage
+
+Fetching a chapter PDF from `mye-med.pages.dev` with a plain scripted client (Python `urllib`,
+default UA) returns **403 Forbidden** for every file. The same URLs return 200 through `curl`
+or a browser. The failure is indistinguishable, in a report, from the site being down - and it
+arrived in the middle of a night spent diagnosing an actual outage, which is the worst possible
+time for a false one.
+
+The rule: **any script that fetches from the live site sets a User-Agent**, and any check whose
+result is "everything failed" states the status code and the client it used before the
+conclusion. A checker that cannot say how it asked cannot say what it found.
+
+## 10. The alias serves the previous deployment for a few seconds, so a 404 there is not a missing file
+
+After `wrangler pages deploy` reports complete, `mye-med.pages.dev` can keep serving the
+previous deployment for several seconds while the new one is already live at its own
+`<hash>.mye-med.pages.dev` host. On 16 Dec this produced a 404 on a document that had just been
+deployed and verified in the tree, and the 404 was one command away from being reported as a
+failed upload.
+
+The rule: **read the deployment host first, then the alias.** A 404 on the alias inside the first
+minute after a deploy is evidence about propagation, not about the file. The same asymmetry runs
+the other way too - the alias can serve a mix of old and new bytes while it settles, which is why
+every read-back in this project carries a `?cb=` query string and is repeated on both hosts.
