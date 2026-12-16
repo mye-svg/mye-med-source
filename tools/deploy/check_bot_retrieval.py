@@ -13,8 +13,9 @@ DATA plus the site overlay, so the absolute numbers are not the bot's live accur
 comparison between two corpora under the same code is what this is for.
 
 usage:
-  check_bot_retrieval.py --monolith /tmp/msk22/data/bot-content.json --split /tmp/msk22
-Exit 0 when the split is not worse, 1 when it is, 2 when it cannot measure.
+  check_bot_retrieval.py            # reads the deploy tree at /tmp/msk22
+  TREE=/path/to/tree check_bot_retrieval.py
+It prints the two tables and the control; read the change line, not the absolute score.
 """
 import json, glob, math, re
 
@@ -50,9 +51,10 @@ class Index:
             for c in p: sc[c] = sc.get(c, 0) + idf
         return sorted(sc.items(), key=lambda e: -e[1])[:top]
 
-mono = json.load(open('/tmp/msk22/data/bot-content.json', encoding='utf-8'))['units']
+TREE = __import__('os').environ.get('TREE', '/tmp/msk22')
+mono = json.load(open(TREE + '/data/bot-content.json', encoding='utf-8'))['units']
 split = []
-for f in sorted(glob.glob('/tmp/msk22/data/bot-content/*.json')):
+for f in sorted(glob.glob(TREE + '/data/bot-content/*.json')):
     split.extend(json.load(open(f, encoding='utf-8'))['units'])
 mk = {(u['sid'], u['unit']): u for u in mono}
 sk = {(u['sid'], u['unit']): u for u in split}
