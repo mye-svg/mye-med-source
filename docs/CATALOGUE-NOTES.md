@@ -30,3 +30,19 @@ that starves the subject index also left the search page at "Searching...", so t
 still needs its own test with only the subject indexes blocked.
 
 **Rule for any future dedup: keep the row whose file exists.** Title recency is not evidence.
+
+## Retraction and the search consumer (16 Dec, later)
+
+My first reading said search returned "No results" in a clean page and might be dead. **That was
+my harness, not the app.** Search works: fresh page, nothing blocked, the app's own box
+(`#sinput`), "anatomy" returns "LESSONS AND CHAPTERS (14)". The first keystroke shows
+"Searching..." while the index loads, and my earlier runs also typed into the wrong input.
+
+Search does **not** index lesson titles. "Blastocystis", a title that exists twice in
+content-index, returns "No results"; "Ischaemia-Reperfusion" returns 3 videos and 8
+related-by-meaning items and no lesson row.
+
+So the 46 duplicated rows surface in neither tested path - part list (falls back clean, 14 rows
+for parasit 1/1) nor search (lesson titles not indexed). Treat them as a **stale artefact in a
+fallback file**, not a student-visible fault. Do not deduplicate: if no consumer reads those
+arrays, the honest fix is regenerating content-index.json.
