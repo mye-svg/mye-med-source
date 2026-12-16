@@ -1,0 +1,22 @@
+<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><link rel="stylesheet" href="mmreader.css">
+<style>
+html,body{width:430px;height:932px;overflow:hidden;margin:0;background:#eef6f6;font-family:'Noto Sans Arabic',sans-serif}
+.mmr{position:absolute!important;inset:0!important;width:430px;height:932px}
+</style></head><body>
+<script>window.Worker=undefined;</script>
+<script type="module">
+import * as pdfjs from './pdf.mjs';
+pdfjs.GlobalWorkerOptions.workerSrc='./pdf.worker.mjs';
+window.pdfjsLib=pdfjs; window.__pdfjs=pdfjs;
+await import('./mmreader.js');
+await import('./drive.js');
+const q=new URLSearchParams(location.search);
+const cfg=JSON.parse(q.get('c')||'{}');
+try{ await window.demo(cfg);
+ const R=window.R; const sp=R.txtEl.querySelector('span');
+ const cs=sp?getComputedStyle(sp):{};
+ const c=R.cv, ctx=c.getContext('2d');
+ let dark=0; try{const d=ctx.getImageData(0,0,Math.min(c.width,200),Math.min(c.height,200)).data; for(let i=0;i<d.length;i+=4){ if(d[i]<200) dark++; }}catch(e){}
+ document.title='READY spans='+R.txtEl.querySelectorAll('span').length+' vp='+R._vp.width.toFixed(1)+' scale='+R._scale.toFixed(3)+' cv='+c.width+'x'+c.height+' cssw='+getComputedStyle(c).width+' pagew='+getComputedStyle(R.pageEl).width+' stageW='+R.stage.clientWidth+' tlw='+getComputedStyle(R.txtEl).width+' darkpx='+dark;
+}catch(e){ document.title='ERR '+e.message; var pe=document.createElement('pre'); pe.id='err'; pe.textContent=String(e.stack||e.message); document.body.appendChild(pe); }
+</script></body></html>
