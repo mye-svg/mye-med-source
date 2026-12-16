@@ -70,6 +70,25 @@ def place(a):
         return 1
 
     old = row.get('f')
+    # A chapter that would give the student less does not get placed on a green gate alone.
+    # Every check in this project asks whether a file is correct; none asked whether it is
+    # worse than the file it replaces, and on 16 Dec 2026 a licence rebuild reached this step
+    # with no photographs where the live chapter carried 74 full-page plates, every gate green.
+    # The check runs before anything is written, and a loss passes only when someone has
+    # declared it, with the reason printed.
+    if old:
+        old_path = os.path.join(tree, old)
+        if os.path.exists(old_path):
+            delta = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'check_chapter_delta.py')
+            cmd = [sys.executable, delta, '--old', old_path, '--new', a.pdf, '--tolerance', str(a.tolerance)]
+            if a.declared_loss:
+                cmd += ['--declared', a.declared_loss]
+            print('delta against the live file:')
+            if subprocess.run(cmd).returncode != 0:
+                print('REFUSED: the incoming chapter is worse than the live one (table above); nothing was written')
+                return 1
+        else:
+            print('delta: no live file at %s, so there is nothing to compare against' % old_path)
     print('books.json row: subject=%s chapter=%s  f=%s  p=%s  s=%s' % (a.subject, a.chapter, old, row.get('p'), row.get('s')))
     print('placing: %s  (%d pages, %d bytes, sha256 %s)' % (a.name, pages, size, src_sha[:16]))
     print('  -> notes/%s' % a.name)
@@ -140,6 +159,10 @@ def main(argv):
     ap.add_argument('--pages', type=int)
     ap.add_argument('--holding', default='/tmp/mye/chapter-holding')
     ap.add_argument('--dry', action='store_true')
+    ap.add_argument('--tolerance', type=float, default=3.0,
+                    help='per cent of words the incoming chapter may lose before it is refused')
+    ap.add_argument('--declared-loss', default='',
+                    help='who accepted a figures or words loss and why; without it a loss is refused')
     ap.add_argument('--verify', nargs='*')
     ap.add_argument('--local', default='')
     a = ap.parse_args(argv[1:])
