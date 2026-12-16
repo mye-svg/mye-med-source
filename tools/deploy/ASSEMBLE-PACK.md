@@ -3,6 +3,9 @@
 Written 16 Dec 2026 for the app lane. Two scripts, both in `tools/deploy/`:
 `assemble_pack.py` (the stage) and `check_pack_shape.py` (its gate). Nothing here publishes.
 
+The kit this was written and re-gated against is **6.380** (archive sha256
+`fac18472…c817a59`, identity `c3506f2d…168c3ab61`).
+
 ## The one sentence to hold on to
 
 **The stage produces a pack; the app lane produces a publish; a part is not migrated until both
@@ -111,15 +114,29 @@ parts, and it is being fixed there, not here.
    and fails with "placed 2 of 0 plates". A lesson with plates but no spec fails "plates-spec.md
    present beside the PDF".
 
-Two more, from the same afternoon, that are defects at the source rather than documentation:
+Two more, from the same afternoon:
 
-- Neither source shipped inside kit 6.97 builds with kit 6.97. `lesson_example_ch1p1L1.json` fails
-  on four figure captions that name no section (the rule changed in 6.13);
-  `regress/fixture/lesson.json` fails on "part 2: has 0 comparison tables, the rule is one".
-- A lesson that declares `plates_spec: none` still runs the figure gates over zero plates, they
-  report UNCHECKED, and in 6.87 an unchecked gate makes the verdict FAIL. A figure-free lesson is
-  therefore refused for having nothing to measure. A declared absence should make those gates
-  EXPECTED, not UNCHECKED; that is the kit lane's call, not this one's.
+- **Neither source shipped inside the kit builds with its own kit.** Verified again on 6.380:
+  `lesson_example_ch1p1L1.json` fails "figure 6.1: the caption names no section" and "figure 10.1:
+  the caption names no section" (the rule changed in 6.13); `regress/fixture/lesson.json` fails
+  "part 2: has 0 comparison tables, the rule is one" and the same for part 3. A lane that starts
+  from the shipped example gets a refusal it did not cause.
+- **`markers` does not read a declared absence.** A lesson that declares `references: none` is
+  read as SKIP EXPECTED by `refs`, `licence`, `census`, `numbers` and `reforder`, and as a FAIL by
+  `markers` the moment it states a number ("states 43 units and carries no citation marker").
+  Every medical lesson states numbers, so for those the declaration is unusable. This is with the
+  kit lane; do not work around it in a lesson source.
+
+**The verdict shape moved in 6.380 and the stage moved with it.** 6.380 added `completeness`
+values beyond `UNCHECKED` (`UNDECLARED` among them) and a `counts.unchecked` field. The stage
+refuses any completeness outside `COMPLETE` or `PARTIAL`, refuses a non-zero unchecked count
+whatever the verdict says, and names the failed gates. A verdict derived from a value the gate
+could not read is not a verdict about the content.
+
+**A figure-free lesson can now reach PASS.** On 6.97 it could not: the figure gates ran over zero
+plates, reported UNCHECKED, and an unchecked gate made the verdict FAIL, so a lesson was refused
+for having nothing to measure. 6.380 reads a declared `plates_spec: none` as a declared absence.
+If you are on an older kit, that refusal is the kit, not your lesson.
 
 ## What is not done
 
