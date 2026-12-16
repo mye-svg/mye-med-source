@@ -211,3 +211,44 @@ scale are corpus-level, highlights need a merge rule that is also corpus-level, 
 need a per-corpus decision about what shape to synthesise - but the reconstruction's vertical
 rhythm (the spacing that decides where pages break) is per-lesson tuning, because it is being
 recovered from measured gaps rather than from a style the source declared.
+
+## Verdict, 16 Dec 06:50: the answer is no, and the reason is the page rhythm
+
+Closed here. The question was never whether a page can be rebuilt; it was whether a lesson can
+be rebuilt cheaply enough to matter at 10,961 pre-standard lessons.
+
+Corpus-level and matched: type scale (seven sizes, identical mix), paragraph threshold (37
+units from the gap histogram), background boxes (10 against 10, per page 2/4/4 on both sides).
+
+Needs one more corpus-level rule: highlights, because the original draws one rectangle per
+highlighted phrase and a span-based reconstruction splits a phrase that crosses a line break.
+
+Not cheap, and this is the deciding piece: the vertical rhythm that decides where pages break
+is per-lesson tuning. A rebuilt lesson whose pages break in different places is not the same
+lesson; it is a lesson that needs layout work per lesson, which is weeks of work however good
+the calibration gets. The marker is a detail that cannot change that verdict - it is
+synthesised because the original shape is degenerate, and its failure to paint is a
+render-layer issue worth chasing only if the verdict had been yes.
+
+## What this establishes for the record
+
+* The site's lessons exist as renderings; the authored text behind them survives only as a
+  rendering of itself.
+* 10,439 of 10,961 pre-standard lessons sit in parts with no sources.json (95.2 per cent);
+  2,001 of 2,007 packs exist only as a pack.
+* The PDF text layers carry every printed word, so a lesson's words are not lost even though
+  its source is. The Arabic text layer is polluted: 348 bidi control characters in a
+  6,156-character lesson, 5.7 per cent, with runs split and padded.
+* Text, order, type scale and background boxes are mechanically recoverable. Bullets and the
+  page rhythm are not, cheaply.
+
+## The correction's status
+
+The p2 equivalence correction is QUEUED BEHIND A REBUILD THAT WILL NOT HAPPEN, and it is
+recorded that way rather than as work in progress. It is not blocked on a lane, a handover or
+a decision: applying it needs L02's source, L02's source does not exist, and reconstructing
+L02 is not worth the cost. Questions 10, 167 and exam item 2 stay as ruled - reworded to ask
+what Endotext's table gives, with the answer naming the source - if and when the pack is ever
+rebuilt for another reason.
+
+Nothing was applied, nothing rebuilt, nothing deployed.
