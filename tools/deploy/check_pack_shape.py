@@ -326,6 +326,15 @@ def main():
                      % (i + 1, num, en))
             else:
                 named.add(en.lstrip("/"))
+                # A row's `en` field is a claim about a file. hist ch3 p1 and ch4 p1 carry rows
+                # whose `en` points at _AR.pdf members (nine of hist ch3 p1's fourteen "English"
+                # lessons are Arabic documents), and a merge that trusts the field puts Arabic
+                # pages inside an English part document. When the file disagrees with the field,
+                # the file wins, so this fails instead of believing it.
+                if re.search(r"(?i)(?:[-_ ]AR)\.pdf$", en.lstrip("/")):
+                    fail("lessons.json row %d (lesson %d) says en=%s, which is an Arabic member: "
+                         "a merge that trusts this field puts Arabic pages in the English part "
+                         "document" % (i + 1, num, en))
             if num in meta_by_num:
                 meta = meta_by_num[num]
                 if (meta.get("title") or "").strip() and title and \
