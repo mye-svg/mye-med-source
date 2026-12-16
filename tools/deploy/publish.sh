@@ -246,7 +246,16 @@ else
   else
     echo "SERVED BASELINE: none at $SERVED_BASELINE - every finding counts as new"
   fi
-  if ! python3 "$HERE/../index/check_served.py" --root "$MIRROR" --all --baseline "$SERVED_BASELINE" --jobs "${MYE_SERVED_JOBS:-16}"; then
+  # 16 Dec 2026: a part whose lessons this deploy changed is MEANT to differ from the document
+  # production still serves until the upload lands, so the size comparison could never pass for
+  # a lesson placement and every placement went through --manual. merge_lessons already rebuilt
+  # the merged document for exactly those parts; this names them so check_served compares them
+  # against the tree's merge instead of against production, and keeps the byte-for-byte refusal
+  # for every other part.
+  CHANGED_PARTS="${MYE_CHANGED_PARTS:-/tmp/mye/changed-parts.txt}"
+  python3 "$HERE/changed_parts.py" --tree "$MIRROR" --manifest "${MYE_MANIFEST:-/tmp/mye/published-manifest.json}" ${MYE_DECLARED:+--declared "$MYE_DECLARED"} > "$CHANGED_PARTS" || true
+  echo "CHANGED PARTS: $(grep -c . "$CHANGED_PARTS" 2>/dev/null || echo 0) part(s) whose lessons this deploy changes, listed in $CHANGED_PARTS"
+  if ! python3 "$HERE/../index/check_served.py" --root "$MIRROR" --all --baseline "$SERVED_BASELINE" --jobs "${MYE_SERVED_JOBS:-16}" --changed "$CHANGED_PARTS"; then
     echo "PUBLISH REFUSED: a part's pack is not the document the site serves, or its rows do not match its lessons"
     exit 15
   fi

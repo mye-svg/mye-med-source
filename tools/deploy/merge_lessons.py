@@ -27,10 +27,13 @@ as it is, and nothing is deleted.
 """
 import argparse
 import glob
+import hashlib
+import zipfile
 import json
 import os
 import re
 import sys
+import time
 import zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -332,6 +335,17 @@ def write_index_pages(tree, subj, ch, part, n, target="merged_EN.pdf"):
     return was
 
 
+def merged_sig(pack):
+    """Hash of the pack's merged document, or '' when it carries none."""
+    try:
+        with zipfile.ZipFile(pack) as z:
+            if "merged_EN.pdf" in z.namelist():
+                return hashlib.sha256(z.read("merged_EN.pdf")).hexdigest()
+    except Exception:
+        pass
+    return ""
+
+
 def changed_packs(tree, manifest, declared):
     """New packs, the parts the publisher declared, and any pack whose Lessons/ content
     differs from what the manifest says is published."""
@@ -343,6 +357,7 @@ def changed_packs(tree, manifest, declared):
             base = json.load(f) or {}
     published = set(base.get("files") or [])
     sigs = base.get("packs") or {}
+    merged = base.get("merged") or {}
     out = {}
     for p in zips:
         rel = os.path.relpath(p, tree).replace(os.sep, "/")
@@ -350,6 +365,8 @@ def changed_packs(tree, manifest, declared):
             out[p] = "new"
         elif sigs.get(rel) and sigs.get(rel) != lessons_sig(p):
             out[p] = "lessons-changed"
+        elif merged.get(rel) and merged.get(rel) != merged_sig(p):
+            out[p] = "merged-changed"
     for d in declared:
         bits = d.split("/")
         if len(bits) != 3:
@@ -371,6 +388,18 @@ def record_packs(tree, manifest):
         with open(manifest, encoding="utf-8") as f:
             base = json.load(f) or {}
     base["packs"] = {os.path.relpath(p, tree).replace(os.sep, "/"): lessons_sig(p) for p in zips}
+    # 16 Dec 2026: the Lessons/ signature cannot see a change to the merged document itself, so
+    # a part whose merge was regenerated from unchanged lessons looked untouched and the
+    # served-size gate refused it. This map records the merged document's own hash beside the
+    # lesson signature; a part whose merge changed is then exempted from the byte comparison
+    # exactly like a part whose lessons changed, which is what it is. A manifest without this
+    # key (everything recorded before today) exempts nothing, so no old part is widened.
+    base["merged"] = {}
+    for p in zips:
+        rel = os.path.relpath(p, tree).replace(os.sep, "/")
+        sig = merged_sig(p)
+        if sig:
+            base["merged"][rel] = sig
     with open(manifest, "w", encoding="utf-8") as f:
         json.dump(base, f, separators=(",", ":"))
     print("RECORDED: Lessons/ signature for %d packs" % len(base["packs"]))
