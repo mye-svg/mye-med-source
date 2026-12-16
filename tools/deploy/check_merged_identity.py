@@ -45,6 +45,28 @@ def main():
             zips.extend(sorted(os.path.join(d, f) for f in os.listdir(d) if f.endswith('.zip')))
     canonical = [z for z in zips if not DUPSUF.search(os.path.basename(z))]
 
+    # 16 Dec 2026: a part may ship with no merged document at all when its index accounts for
+    # every lesson - each row resolves to a member this pack carries or to a /dl/ name. That is
+    # the per-lesson shape a paid part too big to merge publishes in, and the /pf/ door answers
+    # with a contents page listing the pack's lessons instead of a document. The rule is about
+    # the index accounting for every lesson, not about the document being optional: a pack that
+    # simply loses its merged_EN.pdf with rows pointing at nothing still fails below.
+    idx = {}
+    idxdir = os.path.join(a.tree, 'packs', 'index')
+    if os.path.isdir(idxdir):
+        for fn in sorted(os.listdir(idxdir)):
+            if not fn.endswith('.json'):
+                continue
+            sid = fn[:-5]
+            try:
+                j = json.load(open(os.path.join(idxdir, fn), encoding='utf-8'))
+            except Exception:
+                continue
+            for ck, cv in ((j.get('chapters') or {}).items()):
+                for pk, pv in ((cv or {}).get('parts') or {}).items():
+                    rows = [r for r in (pv or {}).get('lessons') or [] if isinstance(r, dict)]
+                    idx[(sid, str(ck), str(pk))] = [str(r.get('en') or '') for r in rows]
+
     fails, warns, checked = [], [], 0
     for zp in canonical:
         name = os.path.relpath(zp, a.tree)
@@ -94,7 +116,16 @@ def main():
             exp = z.read('1_Explanation_EN.pdf') if '1_Explanation_EN.pdf' in names else None
 
             if merged_raw is None:
-                if real:
+                served = None
+                if m:
+                    rows = idx.get((m.group(1), str(int(m.group(2))), str(int(m.group(3)))))
+                    if rows:
+                        if all(r.startswith('/dl/') or r in names for r in rows):
+                            served = len(rows)
+                if served is not None:
+                    warns.append('%s: no merged_EN.pdf; index accounts for all %d lessons, served one file at a time'
+                                 % (name, served))
+                elif real:
                     fails.append('%s: %d real lessons (%d pages) and no merged_EN.pdf' % (name, len(en), total))
                 else:
                     warns.append('%s: stub part, no merged_EN.pdf' % name)

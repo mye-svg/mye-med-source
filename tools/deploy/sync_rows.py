@@ -27,7 +27,7 @@ import argparse, io, json, os, re, sys, zipfile
 WORD = re.compile(r"[A-Za-z0-9']+")
 
 
-def pdf_info(data):
+def pdf_info(data, want_words=True):
     """(pages, words) or (None, None) when the bytes are not a readable PDF."""
     try:
         from pypdf import PdfReader
@@ -35,6 +35,8 @@ def pdf_info(data):
         pages = len(r.pages)
     except Exception:
         return None, None
+    if not want_words:
+        return pages, None
     words = 0
     try:
         for pg in r.pages:
@@ -58,6 +60,8 @@ def main():
     ap.add_argument('--dry', action='store_true')
     ap.add_argument('--parts', default='', help='comma-separated sid/ch/p to limit the run')
     ap.add_argument('--json-out', default='')
+    ap.add_argument('--subjects', default='', help='comma-separated subject ids to limit the run')
+    ap.add_argument('--no-words', action='store_true', help='skip the word count (the expensive part); pages and bytes only')
     a = ap.parse_args()
 
     only = set()
@@ -115,7 +119,7 @@ def main():
                     if data is None:
                         out['unresolved'].append('%s/%s/%s L%s: no file for %s' % (sid, ck, pk, r.get('n'), en))
                         continue
-                    pages, words = pdf_info(data)
+                    pages, words = pdf_info(data, not a.no_words)
                     if pages is None:
                         out['unresolved'].append('%s/%s/%s L%s: not a readable PDF (%s)' % (sid, ck, pk, r.get('n'), en))
                         continue
@@ -123,6 +127,13 @@ def main():
                     if words:
                         nv['words_en'] = words
                     diff = {k: (r.get(k), v) for k, v in nv.items() if r.get(k) != v}
+                    out.setdefault('rows', []).append({
+                        'part': '%s/%s/%s' % (sid, ck, pk), 'n': r.get('n'),
+                        'file': os.path.basename(en),
+                        'pages_before': r.get('pages'), 'pages_after': pages,
+                        'words_before': r.get('words_en'), 'words_after': words,
+                        'changed': bool(diff),
+                    })
                     if diff:
                         out['changed'].append('%s/%s/%s L%s %s: %s' % (
                             sid, ck, pk, r.get('n'), os.path.basename(en),
@@ -138,18 +149,27 @@ def main():
             json.dump(doc, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         return out
 
+    all_rows = []
     files = [fn for fn in sorted(os.listdir(idxdir)) if fn.endswith('.json')]
+    if a.subjects:
+        want = {x.strip() for x in a.subjects.split(',') if x.strip()}
+        files = [fn for fn in files if fn[:-5] in want]
     # tools/deploy/queue.py shadows the stdlib queue module for anything run from this directory,
     # and concurrent.futures imports it. Drop our own directory from sys.path before importing,
     # rather than renaming a file another tool owns.
     _here = os.path.dirname(os.path.abspath(__file__))
     sys.path[:] = [p for p in sys.path if os.path.abspath(p or '.') != _here]
+    # CPU-bound (pypdf), so processes rather than threads: a thread pass took 115 s on the full
+    # tree, which is longer than a deploy step can afford.
+    # The work is CPU-bound (pypdf), so threads buy little on one core - but a chunk of the tree
+    # stays inside a couple of minutes, and --subjects splits a full pass.
     from concurrent.futures import ThreadPoolExecutor
-    with ThreadPoolExecutor(max_workers=8) as ex:
+    with ThreadPoolExecutor(max_workers=4) as ex:
         for res in ex.map(one_subject, files):
             scanned += res['scanned']
             changed.extend(res['changed'])
             unresolved.extend(res['unresolved'])
+            all_rows.extend(res.get('rows') or [])
 
     print('sync_rows: %d row(s) scanned, %d row(s) %s, %d unresolved'
           % (scanned, len(changed), 'would change' if a.dry else 'changed', len(unresolved)))
@@ -162,7 +182,35 @@ def main():
     if len(unresolved) > 20:
         print('  ... %d more unresolved' % (len(unresolved) - 20))
     if a.json_out:
-        json.dump({'scanned': scanned, 'changed': changed, 'unresolved': unresolved},
+        deltas = []
+        for r in all_rows:
+            pb, pa = r.get('pages_before'), r.get('pages_after')
+            if pa is None or pb == pa:
+                continue
+            deltas.append(abs((pa or 0) - (pb or 0)) if pb is not None else None)
+        buckets = {'moved_1_3': 0, 'moved_4_10': 0, 'moved_11_plus': 0, 'had_no_pages': 0}
+        biggest = 0
+        for d in deltas:
+            if d is None:
+                buckets['had_no_pages'] += 1
+                continue
+            biggest = max(biggest, d)
+            if d <= 3:
+                buckets['moved_1_3'] += 1
+            elif d <= 10:
+                buckets['moved_4_10'] += 1
+            else:
+                buckets['moved_11_plus'] += 1
+        json.dump({'scanned': scanned, 'changed': changed, 'unresolved': unresolved,
+                   'rows': all_rows,
+                   'summary': {
+                       'rows_scanned': scanned,
+                       'rows_changed': len(changed),
+                       'rows_unchanged': scanned - len(changed) - len(unresolved),
+                       'rows_unresolved': len(unresolved),
+                       'pages_delta_buckets': buckets,
+                       'largest_single_page_move': biggest,
+                   }},
                   open(a.json_out, 'w'), indent=1)
     return 0
 

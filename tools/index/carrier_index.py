@@ -32,6 +32,10 @@ TABLE = [
     ('nbk', 'NCBI Bookshelf (NBK)', 'mixed: public domain or proprietary per book', 'unknown'),
     ('libretexts', 'LibreTexts', 'CC BY-NC-SA', 'not_allowed'),
     ('ويكيبيديا', 'Wikipedia (Arabic)', 'CC BY-SA 4.0 (attribution required)', 'allowed_with_attribution'),
+    # TWO ROWS, NOT ONE. "OpenStax (CC BY 4.0)" and "OpenStax (CC BY-NC-SA 4.0)" are different
+    # licences with different obligations, and folding the permissive spelling into the NC row
+    # would let the safer licence cover the stricter one - the direction that ends in a problem.
+    ('openstax (cc by 4.0)', 'OpenStax (CC BY 4.0)', 'CC BY 4.0', 'allowed_with_attribution'),
     ('openstax', 'OpenStax', 'CC BY-NC-SA 4.0', 'not_allowed'),
     ('cdc', 'CDC', 'US government work (public domain)', 'allowed'),
     ('who', 'WHO', 'CC BY-NC-SA 3.0 IGO', 'not_allowed'),
@@ -55,14 +59,24 @@ TABLE = [
 CODE_ONLY = re.compile(r'^[A-Za-z]{1,6}\d{0,3}[A-Za-z]?$')
 
 
-def normalise(raw):
+def host_of(url):
+    m = re.match(r'https?://([^/]+)', str(url or ''))
+    return m.group(1).lower().lstrip('www.') if m else ''
+
+
+def normalise(raw, url=None):
     s = str(raw or '').strip()
     low = s.lower()
-    # A bare citation code (G18I, CAV, R3) is an id, not a carrier: the pack's sources.json is
-    # keyed by code and never says who publishes it. Naming it "unnamed" is the honest answer;
-    # treating it as a carrier would invent one.
+    # A bare citation code (G18I, CAV, R3) is an id, not a carrier: a sources.json keyed by code
+    # never says who publishes it. But a code with a link DOES say who publishes it - the host -
+    # and an all-caps acronym can be a real organisation (OHCHR was being swallowed as a "code"
+    # on the first run of this rule). So the code branch only fires when there is no host to read,
+    # and when there is one the host is named instead of the entry being called nameless.
     if CODE_ONLY.match(s) and len(s) <= 8:
-        return 'code-only entry (carrier not named)', 'no licence stated', 'unknown', ''
+        h = host_of(url)
+        if h:
+            return 'not named in sources.json; link to %s' % h, 'no licence stated', 'unknown', ''
+        return 'code-only entry (carrier not named, no link)', 'no licence stated', 'unknown', ''
     for needle, name, lic, reuse in TABLE:
         if needle in low:
             # a licence written into the string wins over the table's default
@@ -137,7 +151,7 @@ def main():
                 continue
             for raw, title, url in carrier_entries(data):
                 links += 1
-                name, lic, reuse, inline = normalise(raw)
+                name, lic, reuse, inline = normalise(raw, url)
                 c = carriers.setdefault(name, {'licence': lic, 'reuse': reuse, 'packs': set(),
                                                'links': 0, 'spellings': set(), 'inline': 0})
                 c['packs'].add(rel)

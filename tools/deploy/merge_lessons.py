@@ -330,6 +330,29 @@ def write_index_pages(tree, subj, ch, part, n, target="merged_EN.pdf"):
         return "created"
     was = rec.get("pages")
     rec["pages"] = n
+    # A record that names a document which is no longer there is the catalogue lying about what
+    # a student can open. The 16 Dec msk ch1 p2 repack rebuilt that pack from its 18 EN lesson
+    # members and dropped merged_EN.pdf, and this entry went on naming
+    # packs/msk/ch1/p2/merged_EN.pdf with 479 pages - a document that had not existed since the
+    # repack, while 479 was really the sum of the members. Verify the named file still resolves
+    # before keeping it; when it does not, say there is no single document and keep the count
+    # with its source, rather than deleting the row and losing the number.
+    named = rec.get("file") or ""
+    ok = False
+    if named:
+        if "::" in named:
+            zp, member = named.split("::", 1)
+            try:
+                with zipfile.ZipFile(os.path.join(tree, zp)) as z:
+                    ok = member in z.namelist()
+            except Exception:
+                ok = False
+        else:
+            ok = os.path.isfile(os.path.join(tree, named))
+    if not ok:
+        rec["file"] = ""
+        rec["pages_source"] = "sum of the lesson members (the part carries no single document)"
+        rec.setdefault("reason", "the document this entry named is no longer in the tree")
     with open(p, "w", encoding="utf-8") as f:
         json.dump(ci, f, ensure_ascii=False, separators=(",", ":"))
     return was

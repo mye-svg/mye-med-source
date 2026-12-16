@@ -250,6 +250,15 @@ if ! python3 "$HERE/check_books.py" --tree .; then
   exit 32
 fi
 
+# Per-file size cap (16 Dec 2026). Pages rejects the WHOLE deploy when one file crosses 25 MiB and
+# names nothing, and data/bot-content.json sat at 24.45 MiB with 0.55 MiB of headroom on the morning
+# a lesson batch was ordered. Top level for the same reason as check_books.py: --deploy-only skips
+# run_gates, so a check inside it would not run on the path that uploads.
+if ! python3 "$HERE/check_file_sizes.py" --tree "$TREE"; then
+  echo "DEPLOY REFUSED: a file is over the Pages per-file size cap (path and overage above)"
+  exit 35
+fi
+
 # Same reasoning as check_books.py above: top level, so --deploy-only cannot skip it. A part whose
 # packs/index row lists lessons the pack does not carry is a wrong label on a document a student
 # opens, and nobody reports a wrong label. Known drift is recorded in data/index-parity-known.json

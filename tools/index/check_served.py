@@ -191,7 +191,7 @@ def part_row(root, live, subj, chn, pn, pt):
     return (subj, chn, pn, zsize if zsize is not None else '', clen if clen is not None else '', direction, status)
 
 
-def check_part(root, live, subj, index_path, chn, pn, pt, want_pages=False):
+def check_part(root, live, subj, index_path, chn, pn, pt, want_pages=False, changed=None):
     """Returns a list of failure strings for one part; empty means the part is sound."""
     fails = []
     rows = pt.get('lessons') or []
@@ -207,7 +207,15 @@ def check_part(root, live, subj, index_path, chn, pn, pt, want_pages=False):
     if not kind:
         return ['%s: no pack in the tree (neither a zip nor an extracted directory with a merged EN document)' % where]
     if clen != zsize:
-        return ['%s: SERVED SIZE %s != pack %s - this pack is not the document the site serves, nothing counted' % (where, clen, zsize)]
+        # A part whose Lessons/ content changed in THIS deploy is meant to differ from the
+        # document production still serves until the upload lands: merge_lessons has already
+        # rebuilt its merged document from the new lessons, and the row and page checks below
+        # run against the tree's merge. Every other part must still match production byte for
+        # byte, because for those this comparison is the only thing that catches a pack that
+        # silently is not what the site serves. Before this exemption the size check could
+        # never pass for a lesson placement, so every one of them went through --manual.
+        if not (changed and (str(subj).lower(), str(chn), str(pn)) in changed):
+            return ['%s: SERVED SIZE %s != pack %s - this pack is not the document the site serves, nothing counted' % (where, clen, zsize)]
     lj = None
     try:
         if kind == 'zip':
@@ -257,10 +265,27 @@ def main():
                     help='write every finding as JSON: part, class, values, so two runs can be '
                          'diffed. A finding is a fact about the catalogue; the baseline file is '
                          'the debt list, and only NEW or WORSE findings should stop a deploy.')
+    ap.add_argument('--changed', default='',
+                    help='file of subject/chapter/part lines whose Lessons/ content this deploy '
+                         'changes; those parts are compared against the tree merge instead of '
+                         'against the document production serves, which they are meant to differ '
+                         'from until the upload lands')
     ap.add_argument('--baseline', default='',
                     help='refuse only on findings absent from, or worse than, this baseline file')
     a = ap.parse_args()
     root = a.root
+    CHANGED = set()
+    if a.changed and os.path.isfile(a.changed):
+        with open(a.changed, encoding='utf-8') as fh:
+            for line in fh:
+                bits = line.strip().split('/')
+                if len(bits) == 3 and all(bits):
+                    try:
+                        CHANGED.add((bits[0].lower(), str(int(bits[1])), str(int(bits[2]))))
+                    except ValueError:
+                        pass
+        print('CHECK_SERVED: %d part(s) changed in this deploy - compared against the tree merge, '
+              'not against production' % len(CHANGED))
     if a.all:
         # The catalogue is index-core.json - that is what the app loads and what a student
         # can reach. packs/index/*.json are the rows for each subject, and *-planned.json
@@ -295,7 +320,7 @@ def main():
                      for chn, ch in (json.load(open(f, encoding='utf-8')).get('chapters') or {}).items()
                      for pn, pt in (ch.get('parts') or {}).items() if (pt.get('lessons') or [])]
         def run(job):
-            return check_part(root, a.live, *job, want_pages=a.pages)
+            return check_part(root, a.live, *job, want_pages=a.pages, changed=CHANGED)
         if a.csv:
             rows = [part_row(root, a.live, j[0], j[2], j[3], j[4]) for j in jobs]
             with open(a.csv, 'w', encoding='utf-8') as fh:
