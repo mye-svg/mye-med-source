@@ -88,9 +88,17 @@ for label, qs in (('the 294 differing units', questions_for(diff, mk)), ('the wh
     print('   split     self-hit@1 %.3f  self-hit@3 %.3f  mean rank %.2f' % b)
     print('   change    %+.3f / %+.3f / %+.2f' % (b[0]-a[0], b[1]-a[1], b[2]-a[2]))
 
-big = max(diff, key=lambda k: len(sk[k].get('words') or []) - len(mk[k].get('words') or []))
-print('\n-- control: a question unrelated to the largest-gap unit')
-print('   unit: %s / %s (split %d words, monolith %d words)' % (big[0], big[1][-40:], len(sk[big].get('words') or []), len(mk[big].get('words') or [])))
-for name, ix in (('monolith', im), ('split', isp)):
-    hits = ix.search('tectonic plate subduction zone earthquake magnitude', top=3)
-    print('   %-8s top-3: %s' % (name, [ix.chunks[c][0][1][-34:] for c, _ in hits]))
+if not diff:
+    # Nothing differs, so there is no largest gap to test. Say so instead of crashing on an
+    # empty max() - a clean split is a result, not an error.
+    print('\nno differing units, so the largest-gap control does not apply')
+    diff = []
+    big = None
+else:
+    big = max(diff, key=lambda k: len(sk[k].get('words') or []) - len(mk[k].get('words') or []))
+if big:
+    print('\n-- control: a question unrelated to the largest-gap unit')
+    print('   unit: %s / %s (split %d words, monolith %d words)' % (big[0], big[1][-40:], len(sk[big].get('words') or []), len(mk[big].get('words') or [])))
+    for name, ix in (('monolith', im), ('split', isp)):
+        hits = ix.search('tectonic plate subduction zone earthquake magnitude', top=3)
+        print('   %-8s top-3: %s' % (name, [ix.chunks[c][0][1][-34:] for c, _ in hits]))
