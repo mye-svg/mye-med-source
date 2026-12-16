@@ -362,20 +362,48 @@ def main():
         expected("no Arabic lesson members in this pack, and the pack does not claim any")
 
     # ---- E: the merged document -----------------------------------------------------
-    merged_members = [n for n in names if n.lower() == "merged_en.pdf"]
+    # A part carries a MERGED DOCUMENT; it does not have to be called merged_EN.pdf. Eight of
+    # the ten packs the app lane found without that exact name carry one under another -
+    # Anatomy_Ch1_PartN_Merged_EN.pdf on the anat parts, merged_AR_EN.pdf on anat ch1 p3,
+    # community ch3 p3, surg ch1 p1 and two paid msk parts. A gate that failed those eight on
+    # its first run would be the same fault as the ones this file exists to catch, so the test
+    # is "is there a merged document, and what is it called", not "is there a file with this
+    # exact name".
+    merged_re = re.compile(r"(?i)(^|/)merged[^/]*\.pdf$")
+    merged_all = sorted(n for n in names if merged_re.search(n))
+    # Prefer the English document. A pack can carry both (merged_AR_EN.pdf beside the part's own
+    # ..._Merged_EN.pdf), and comparing the Arabic document's page count to the English lessons'
+    # is how the earlier census produced 104 short merges that did not survive a re-merge.
+    def is_ar(n):
+        return re.search(r"(?i)_AR(\.pdf)?$|_AR_EN\.pdf$", os.path.basename(n)) is not None
+    merged_members = [n for n in merged_all if os.path.basename(n).lower() == "merged_en.pdf"]
     if not merged_members:
-        unchecked("the pack carries no merged_EN.pdf. That is a legitimate shape for a part "
-                  "served as per-lesson files, but this gate cannot tell a declared absence "
-                  "from a lost document inside the zip, so it is not a pass")
+        merged_members = [n for n in merged_all if not is_ar(n)]
+    if merged_members:
+        if os.path.basename(merged_members[0]).lower() != "merged_en.pdf":
+            note("this pack carries its English merged document as %s, not merged_EN.pdf - "
+                 "compared against that member" % merged_members[0])
+    elif merged_all:
+        note("this pack carries a merged document only in Arabic (%s); no English document was "
+             "compared against the English lessons" % ", ".join(merged_all[:3]))
+    if not merged_all:
+        unchecked("the pack carries no merged document under any name. That is a legitimate shape "
+                  "for a part served as per-lesson files, but this gate cannot tell a declared "
+                  "absence from a lost document inside the zip, so it is not a pass")
+    elif not merged_members:
+        unchecked("the pack carries a merged document only in Arabic (%s), so this gate had no "
+                  "English document to compare with the %d English lesson members"
+                  % (", ".join(merged_all[:3]), len(lessons)))
     else:
         try:
             with pymupdf.open(stream=z.read(merged_members[0]), filetype="pdf") as doc:
                 merged_pages = doc.page_count
         except Exception as exc:
-            fail("merged_EN.pdf does not open (%s)" % exc)
+            fail("%s does not open (%s)" % (merged_members[0], exc))
             merged_pages = None
-        member_pages = {}
-        total = 0
+    member_pages = {}
+    total = 0
+    if merged_members:
         for num, d in sorted(lessons.items()):
             try:
                 with pymupdf.open(stream=z.read(d["pdf"]), filetype="pdf") as doc:
@@ -392,13 +420,13 @@ def main():
               % (merged_pages, total, len(member_pages)))
         if merged_pages is not None:
             if merged_pages < total:
-                fail("merged_EN.pdf is %d pages and the lesson members it should hold are %d - "
+                fail("%s is %d pages and the lesson members it should hold are %d - "
                      "a student opening this part gets less than the part holds"
-                     % (merged_pages, total))
+                     % (merged_members[0], merged_pages, total))
             elif merged_pages > total:
-                fail("merged_EN.pdf is %d pages and the lesson members are %d - the document "
+                fail("%s is %d pages and the lesson members are %d - the document "
                      "carries %d page(s) that are not in the lessons: the append class"
-                     % (merged_pages, total, merged_pages - total))
+                     % (merged_members[0], merged_pages, total, merged_pages - total))
         if total and total < 40:
             note("this part is %d pages across %d lessons: the merged document agrees with its "
                  "members, so the members are thin. That is a finding about the content, not a "
@@ -446,17 +474,18 @@ def main():
             else:
                 with open(loose, "rb") as fh:
                     ldata = fh.read()
-                if not merged_members:
-                    fail("the loose door %s carries a merged document and the pack carries none: "
-                         "/pf/ serves the loose copy, so this part serves a document the pack "
-                         "does not hold" % loose)
+                if not merged_all:
+                    fail("the loose door %s carries a merged document and the pack carries none "
+                         "under any name: /pf/ serves the loose copy, so this part serves a "
+                         "document the pack does not hold" % loose)
                 elif sha_bytes(ldata) != sha_bytes(z.read(merged_members[0])):
-                    fail("the two doors disagree: loose %s (%s) and pack merged_EN.pdf (%s). "
+                    fail("the two doors disagree: loose %s (%s) and the pack's %s (%s). "
                          "/pf/ serves the loose copy first, so the pack's document is not the one "
-                         "a student gets" % (loose, sha_bytes(ldata)[:16],
+                         "a student gets" % (loose, sha_bytes(ldata)[:16], merged_members[0],
                                              sha_bytes(z.read(merged_members[0]))[:16]))
                 else:
-                    print("loose door: %s carries the same bytes as the pack" % loose)
+                    print("loose door: %s carries the same bytes as the pack's %s"
+                          % (loose, merged_members[0]))
     else:
         unchecked("the loose door was not checked: no --tree given. /pf/ serves "
                   "packs/<subj>/ch<C>/p<P>/merged_EN.pdf BEFORE the pack, so this gate cannot "
@@ -478,7 +507,9 @@ def main():
                   "read them without --index", shape=False)
 
     # ---- the kit's own gates ---------------------------------------------------------
-    verdicts = [n for n in names if os.path.basename(n) == "qa-verdict.json"]
+    verdicts = [n for n in names
+                if os.path.basename(n) == "qa-verdict.json"
+                or os.path.basename(n).lower().endswith(".verdict.json")]
     if not verdicts:
         unchecked("the kit's own gates were not read: this pack carries no qa-verdict.json for "
                   "any of its %d lesson members. A part migrated from the old shape has none, "

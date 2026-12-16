@@ -271,6 +271,12 @@ def lesson_rows_from_dir(lessons_dir, subject, chapter, part, require_verdict=Fa
         if verdict is None:
             unchecked.append(f)
         else:
+            verdict_path = None
+            for cand in (os.path.join(lessons_dir, "qa-verdict.json"),
+                         os.path.join(lessons_dir, os.path.splitext(f)[0] + ".verdict.json")):
+                if os.path.isfile(cand):
+                    verdict_path = cand
+                    break
             if verdict.get("verdict") != "PASS":
                 fail("the kit's gates did not pass %s: verdict %s, failed %s, unchecked %s"
                      % (f, verdict.get("verdict"), verdict.get("failed"),
@@ -282,6 +288,7 @@ def lesson_rows_from_dir(lessons_dir, subject, chapter, part, require_verdict=Fa
         words, ar = words_of(p)
         rows.append({"lesson": num, "title": title, "pdf": p, "json": jp, "pages": pages,
                      "words": words, "ar_tokens": ar, "sha256": h,
+                     "verdict_path": verdict_path if verdict else None,
                      "title_ar": (meta.get("title_ar") or j.get("title_ar") or ""),
                      "figures": len(j.get("figures") or []) or int(meta.get("figures") or 0),
                      "written_questions": len(j.get("answers") or []) or 0,
@@ -533,6 +540,7 @@ def main():
     manifest.update({"subject": manifest.get("subject") or subj,
                      "chapter": ch, "part": part})
     manifest["lessons"] = len(rows)
+    manifest["lessons_listed"] = len(rows)
     if a.remerge:
         manifest["lessons"] = len(seed_lessons_by_num)
         manifest["lessons_listed"] = len(seed_lessons_by_num)
@@ -597,6 +605,12 @@ def main():
                     if not a.no_json:
                         zo.writestr("Lessons/%s.json" % slug_of[r["lesson"]],
                                     open(r["json"], "rb").read())
+                    # The kit's verdict travels with the lesson. Without it the pack cannot say
+                    # its own content was graded, and the gate would have to report the kit's
+                    # gates as unseen on a part that was in fact graded and passed.
+                    if r.get("verdict_path"):
+                        zo.writestr("Lessons/%s.verdict.json" % slug_of[r["lesson"]],
+                                    open(r["verdict_path"], "rb").read())
             zo.writestr("merged_EN.pdf", merged_data)
             zo.writestr("manifest.json",
                         json.dumps(manifest, ensure_ascii=False, indent=1).encode("utf-8"))
