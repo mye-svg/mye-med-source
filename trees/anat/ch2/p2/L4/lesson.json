@@ -1,0 +1,1100 @@
+{
+  "meta": {
+    "subject": "Anatomy",
+    "chapter": "Lower Limb",
+    "chapter_no": 2,
+    "part": 2,
+    "lesson": 4,
+    "part_lessons": 16,
+    "title": "The knee: capsule, bursae, locking and the extensor mechanism",
+    "footer_left": "MYE_N  Anatomy ch2 p2 L4"
+  },
+  "intro_box": {
+    "kind": "def",
+    "label": "How to study this lesson",
+    "text": "Trace the force from quadriceps to tibial tuberosity, and locate each fluid space relative to that chain. Use the correct moving segment when explaining terminal rotation and unlocking. The clinical examples are for anatomy study, not a substitute for patient assessment."
+  },
+  "contents": [
+    [
+      "1 The envelope around the joint",
+      "7 Localise disruption of the extensor chain"
+    ],
+    [
+      "2 Synovial reflections, recesses and fat",
+      "8 Terminal extension and the screw-home movement"
+    ],
+    [
+      "3 The anterior bursae in layers",
+      "9 Popliteus and the start of flexion"
+    ],
+    [
+      "4 Medial and posterior bursae",
+      "10 Compare fluid, tendon and traction symptoms"
+    ],
+    [
+      "5 From the quadriceps to the tibial tuberosity",
+      "11 Use three planes to check the anatomy"
+    ],
+    [
+      "6 Patellofemoral tracking and load",
+      "12 Resolve three confusing knee presentations"
+    ]
+  ],
+  "parts": [
+    {
+      "num": 1,
+      "title": "The envelope around the joint",
+      "summary": "The knee capsule is a fibrous boundary reinforced by regional ligaments and tendon expansions.<br>Synovium takes a different route inside it, so a structure may be intracapsular without lying inside the synovial cavity.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "1.1",
+          "title": "Trace the capsule around the articular margins",
+          "items": [
+            "The fibrous envelope anchors near the distal femoral and proximal tibial articular margins. Its relationship to the contours changes around the femoral condyles and the notch. On a cross section, identify the outer fibrous boundary before deciding which tissues share a fluid space.",
+            "Anteriorly, the extensor mechanism and retinacula contribute to the soft-tissue boundary. The quadriceps tendon, patella and patellar ligament are arranged in series, not as interchangeable layers. The capsule is reinforced by tissue expansions beside that chain rather than acting as a second tendon carrying extension force to the tibia.",
+            "Posteriorly, the capsule and associated structures restrain the joint behind the condyles. Describe the posterior reinforcement separately from the arterial and neural structures behind the entire joint. The same word posterior identifies a region, not a claim that an artery or nerve lies within the cavity."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.2",
+          "title": "Explain regional reinforcement",
+          "items": [
+            "The oblique popliteal ligament is associated with an expansion of semimembranosus and crosses the posterior capsule. Its name describes the direction and region of reinforcement. It is different from the popliteus tendon, which belongs to a separate structure with a lateral relation and a muscle belly inserting on posterior tibia.",
+            "Arcuate reinforcement and popliteus-related structures occupy the posterolateral region. Their configuration can vary, so locate them in relation to the fibular head, lateral capsule and popliteus rather than drawing one unvarying line for every paper specimen.",
+            "The popliteus tendon passes through a region of the lateral capsule where a simple circumferential sleeve would be misleading. The tendon relationship helps explain the interval between the lateral meniscus and fibular collateral ligament. A named gap is more informative than saying the entire lateral capsule is absent."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.3",
+          "title": "Classify the relationships to synovium",
+          "items": [
+            "Synovial lining covers the inner noncartilaginous side of the joint and reflects around internal structures. The cruciates remain inside the fibrous envelope yet separated from the joint cavity by synovial reflections. An intact articular cartilage surface is not described as another sheet of synovial membrane.",
+            "The distinction is particularly useful for localising fluid. A joint effusion distends communicating recesses; fluid in an extra-articular bursa may remain sharply localised outside the main compartment. The observed swelling is evidence of where fluid has collected, not necessarily of the original cause.",
+            "With the knee moved through flexion, receding soft-tissue folds and a changing contour accommodate the motion. A region can be relatively loose in one position and recruited as a restraint in another. Do not guess exact capacity or pressure from the fact that the joint envelope has recesses."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: intracapsular and extrasynovial",
+          "text": "Intracapsular means inside the fibrous boundary. Extrasynovial means outside the fluid-filled synovial space. The cruciate ligaments demonstrate why these are not opposites."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Region",
+            "Main anatomical boundary",
+            "Distinguish from"
+          ],
+          "rows": [
+            [
+              "Anterior",
+              "Extensor chain and adjacent retinacular tissues",
+              "Superficial bursa in front of the patella"
+            ],
+            [
+              "Posterior",
+              "Capsule and posterior reinforcement",
+              "Popliteal vessels outside the capsule"
+            ],
+            [
+              "Lateral popliteus interval",
+              "Relationship of tendon to capsule and meniscus",
+              "Fibular collateral cord"
+            ],
+            [
+              "Intercondylar region",
+              "Cruciates inside fibrous boundary, outside synovial cavity",
+              "Free intra-articular fluid"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The fibrous capsule and synovial cavity have different boundaries.",
+        "Posterior reinforcement includes the oblique popliteal relation to semimembranosus.",
+        "The cruciates are intracapsular and extrasynovial."
+      ],
+      "questions": [
+        "How can the anterior and posterior cruciates be inside the capsule yet outside the synovial cavity?",
+        "Which named reinforcement is related to semimembranosus and why should it not be confused with popliteus?"
+      ]
+    },
+    {
+      "num": 2,
+      "title": "Synovial reflections, recesses and fat",
+      "summary": "Synovium changes course around tendons, fat and the intercondylar structures.<br>Normal recesses and folds can explain the location of fluid or symptoms without proving that a specific structure is injured.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "2.1",
+          "title": "Follow the suprapatellar recess",
+          "items": [
+            "The suprapatellar recess lies deep to the quadriceps tendon and anterior to the distal femur above the patella. It typically communicates with the rest of the joint. A larger effusion can therefore create fullness proximal to the patella, rather than swelling only at the level of the tibiofemoral joint line.",
+            "A suprapatellar plica can partly separate the recess from the remaining synovial cavity, and variations in that partition alter how fluid distributes. The common term suprapatellar bursa does not mean it is always isolated. Explain normal communication before discussing a less common variant.",
+            "A focal swelling directly between skin and patella is more superficial than enlargement of the recess. On a sagittal image identify the quadriceps tendon and patellar cortex first. Their relationship is more reliable than comparing the same external outline on different people."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.2",
+          "title": "Recognise the infrapatellar fat pad and folds",
+          "items": [
+            "The infrapatellar fat pad sits behind the patellar ligament and in front of the proximal tibiofemoral joint region. It is intracapsular but extrasynovial. It changes shape with motion instead of behaving as a free fragment inside the joint cavity.",
+            "Synovial folds may include infrapatellar, mediopatellar or suprapatellar plicae. The infrapatellar fold can run toward the intercondylar notch. The folds represent normal variants of synovial anatomy, so identifying a fold on imaging does not by itself explain pain.",
+            "Synovial folds near the fat pad can be illustrated using a sagittal layer diagram. Draw the fat pad behind the ligament and the synovial boundary behind or around it, rather than painting the whole anterior knee one colour. A patient with a complaint at the front of the knee may have several competing anatomical explanations."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.3",
+          "title": "Describe what effusion means",
+          "items": [
+            "Increased joint fluid follows paths of communication and distends recesses. Trauma, synovial inflammation and other intra-articular processes can all create this finding. The shape of fluid collection is a useful clue to its space, not a direct reading of the material or its cause.",
+            "Knee position changes how apparent the suprapatellar recess is. A cross section that looks empty in one angle cannot be used as a universal expectation for every position. Compare fluid with the tendon, patella and bony contours on the available view.",
+            "The prepatellar bursa and the superficial infrapatellar bursa normally sit outside the synovial cavity. Fluid in either of them should be named differently from a joint effusion. A patient can also have more than one fluid collection, so finding one does not exclude the other."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error: saying every anterior fluid space is a bursa outside the joint",
+          "text": "The suprapatellar space generally communicates with the joint. The prepatellar and superficial infrapatellar bursae are separate superficial spaces, although all three can be discussed under regional bursal anatomy."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Landmark",
+            "Layer relationship",
+            "Why it is useful"
+          ],
+          "rows": [
+            [
+              "Suprapatellar recess",
+              "Deep to quadriceps tendon, above patella",
+              "Often enlarges with joint effusion"
+            ],
+            [
+              "Prepatellar bursa",
+              "Anterior to patella and beneath skin",
+              "More superficial, usually separate from joint"
+            ],
+            [
+              "Infrapatellar fat pad",
+              "Behind patellar ligament",
+              "Intracapsular, extrasynovial tissue"
+            ],
+            [
+              "Plica",
+              "Synovial fold",
+              "Can be a normal anatomical finding"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The suprapatellar recess usually communicates with the joint.",
+        "The infrapatellar fat pad is behind the patellar ligament and extrasynovial.",
+        "The presence of a plica does not prove it causes a symptom."
+      ],
+      "questions": [
+        "How does a joint effusion cause swelling above the patella?",
+        "Why cannot a visible plica, on its own, diagnose anterior knee pain?"
+      ]
+    },
+    {
+      "num": 3,
+      "title": "The anterior bursae in layers",
+      "summary": "The anterior bursae occupy different planes around the patella and patellar ligament.<br>Localising fluid to a plane explains why superficially similar swellings need different descriptions.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "3.1",
+          "title": "Find superficial fluid over bone or tendon",
+          "items": [
+            "The prepatellar bursa is anterior to the patella, outside the joint and just below the skin and neighbouring superficial tissue. Repeated pressure from kneeling may irritate this region. A lump centred on the patella is not in the same place as fluid tracking above it under the quadriceps.",
+            "The superficial infrapatellar bursa lies between the skin and the distal patellar ligament or tibial tuberosity region. Continued pressure during kneeling can affect this bursa too. Compare the level of the swelling relative to the inferior patellar pole and tuberosity before naming the involved bursa.",
+            "Housemaid's knee and clergyman's knee are historical descriptions, not different diseases established by occupation or posture alone. The former commonly refers to prepatellar bursitis and the latter to the superficial infrapatellar bursa. State the actual site because the anatomical name carries the useful information."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.2",
+          "title": "Identify the deep infrapatellar bursa",
+          "items": [
+            "The deep infrapatellar bursa lies behind the distal patellar ligament and in front of the proximal tibia, close to the distal ligament attachment. This is deeper than a swelling between the ligament and skin. It is typically a separate bursa rather than a routine extension of the joint cavity.",
+            "Above it, the infrapatellar fat pad is also posterior to the patellar ligament but has different tissue, depth and continuity. The short answer behind the ligament can locate both structures in a general region without distinguishing them. Refer to the distal attachment and the neighbouring tibial cortex to locate the bursa more precisely.",
+            "Anterior knee pain from tendon loading and a small deep bursal collection can overlap in site. A teaching image can show which tissue plane contains fluid, but it does not identify the cause of all symptoms without the clinical pattern. Keep a finding on an image distinct from the diagnosis inferred from it.",
+            "The side view maps the superficial bursae in front of the extensor chain and the deep spaces behind it. Reading the sagittal layers from skin to bone is more reliable than memorising three similar names."
+          ]
+        },
+        {
+          "type": "figure",
+          "num": "3.1",
+          "src": "figs/knee-bursae.png",
+          "caption": "Anterior knee fluid spaces and extensor landmarks (section 3.2). Side view, schematic.",
+          "takeaway": "Find the extensor chain first. The prepatellar and superficial infrapatellar bursae lie in front of it; the deep infrapatellar bursa lies behind the distal patellar ligament."
+        },
+        {
+          "type": "section",
+          "n": "3.3",
+          "title": "Apply the layer map to a swelling",
+          "items": [
+            "Start at the skin and locate the quadriceps tendon, patella, patellar ligament and tibial tuberosity in sequence. Then describe whether the collection is superficial to the chain, behind part of it or extending into a communicating joint recess. The relation to a landmark is more useful than using front of knee as the only description.",
+            "Warmth or redness over a superficial collection can have inflammatory or infectious explanations. Repeated kneeling is a risk for irritation but does not exclude infection. In a real clinical setting, morphology is one part of the evaluation and cannot substitute for professional assessment.",
+            "A diagram showing all four spaces is deliberately more crowded than a patient study showing one focus. Follow each label to the correct layer. Similar name endings should not tempt a reader to swap the superficial view of the patella for the deep view of the tibia."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Fluid space",
+            "Position",
+            "Usual relation to joint space"
+          ],
+          "rows": [
+            [
+              "Suprapatellar recess",
+              "Deep to quadriceps tendon",
+              "Typically communicates"
+            ],
+            [
+              "Prepatellar bursa",
+              "Between skin and patella",
+              "Usually separate"
+            ],
+            [
+              "Superficial infrapatellar bursa",
+              "Superficial to distal patellar ligament",
+              "Usually separate"
+            ],
+            [
+              "Deep infrapatellar bursa",
+              "Between distal ligament and proximal tibia",
+              "Typically separate"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Prepatellar fluid lies directly in front of patella.",
+        "Superficial infrapatellar fluid sits in front of the distal patellar ligament.",
+        "The deep infrapatellar bursa sits behind the distal ligament and usually does not communicate with the joint."
+      ],
+      "questions": [
+        "A fluid collection lies directly superficial to the tibial tuberosity instead of directly over the patella. Which superficial bursa fits that level?",
+        "Why does fluid behind the distal patellar ligament not automatically count as an effusion?"
+      ]
+    },
+    {
+      "num": 4,
+      "title": "Medial and posterior bursae",
+      "summary": "The pes anserine and gastrocnemius-semimembranosus spaces lie in different regions outside the front of the knee.<br>A posterior cyst can communicate with the joint; a local medial bursal complaint is not automatically an effusion.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "4.1",
+          "title": "Place the pes anserinus and its bursa",
+          "items": [
+            "Sartorius, gracilis and semitendinosus converge at the anteromedial proximal tibia. Their tendons form the pes anserinus and lie superficial to deeper tissues near the tibial insertion. The fact that three tendons share a region does not make them a single muscle.",
+            "The bursa in this region lies deep to the tendon group, near the tibial surface and medial collateral structures. Tenderness below the medial joint line can help distinguish this site from pain directly at the line. The anserine bursa is generally separate from the main knee cavity.",
+            "A medial collateral injury and a bursal complaint can present with pain on the same side, but the involved layers and responses to loading differ. First locate the symptom relative to the joint line and the tibial tendon insertion. Then ask whether there is evidence that medial restraint fails under valgus stress."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.2",
+          "title": "Find the origin of a Baker cyst",
+          "items": [
+            "The gastrocnemius-semimembranosus bursa lies between the medial head of gastrocnemius and semimembranosus in the posteromedial region. Distension there is the usual origin of a Baker, or popliteal, cyst. The characteristic interval is not between the two gastrocnemius heads.",
+            "Joint pathology and fluid can contribute when communication exists between the joint and the bursa. A narrow opening may permit preferential flow, which helps explain persistence of a cyst despite changes in the visible joint effusion. The bursal collection and the joint still occupy different anatomical spaces.",
+            "On an image, look for the fluid neck at the interval between the named tendons rather than calling every cyst-like structure behind the knee a Baker cyst. A mass seen outside that interval may require a different anatomical explanation. The popliteal artery, vein and tibial nerve are also nearby structures, not parts of the cyst."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.3",
+          "title": "Explain the significance of an atypical swelling",
+          "items": [
+            "A larger posterior collection can change with flexion and extension. A popliteal mass may also have vascular or other causes. Mark the size, position and relation to surrounding tissue without mistaking one physical feature for a diagnosis.",
+            "Fluid from a ruptured cyst may track distally and create calf symptoms. Those symptoms can resemble other disorders, including important venous causes. Anatomical resemblance is a reason to differentiate the conditions clinically, not to assume the cyst when there is new calf swelling.",
+            "Compare anserine discomfort with fullness in the back of the knee and a superficial prepatellar collection. Each can be called bursitis or a related fluid problem, but each occupies a different depth and region. The body map is more useful than grouping them by the fact that they may all contain fluid."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical: identify the posteromedial space",
+          "text": "In a teaching image, a neck between semimembranosus and medial gastrocnemius supports a Baker cyst. A posterior mass is not a Baker cyst merely because it is behind the knee."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Space",
+            "Relation",
+            "Typical concern"
+          ],
+          "rows": [
+            [
+              "Pes anserine bursa",
+              "Deep to sartorius, gracilis and semitendinosus near medial tibia",
+              "Pain below medial joint line"
+            ],
+            [
+              "Gastrocnemius-semimembranosus bursa",
+              "Between medial gastrocnemius and semimembranosus",
+              "May distend as a Baker cyst"
+            ],
+            [
+              "Joint cavity",
+              "Within synovial boundaries and communicating recesses",
+              "Effusion may coexist with a posterior cyst"
+            ],
+            [
+              "Central popliteal neurovascular region",
+              "Separate from bursal neck",
+              "Other masses must be considered"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The pes anserine bursa sits below the medial joint line and deep to the tendons.",
+        "The usual Baker cyst arises between semimembranosus and medial gastrocnemius.",
+        "A posterior mass or painful calf still needs assessment for other causes."
+      ],
+      "questions": [
+        "Where does a typical Baker cyst arise?",
+        "What does below the joint line add to a description of medial knee pain?"
+      ]
+    },
+    {
+      "num": 5,
+      "title": "From the quadriceps to the tibial tuberosity",
+      "summary": "The extensor apparatus transfers tension from the anterior thigh to the proximal tibia.<br>Its links and side expansions let you distinguish failed extension from patellar tracking or a local anterior pain syndrome.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "5.1",
+          "title": "Locate the four quadriceps contributions",
+          "items": [
+            "Rectus femoris has proximal attachments in the region of the anterior inferior iliac spine and above the acetabulum. It crosses the hip as well as the knee. The vasti attach on the femur, so their main proximal landmarks differ from rectus femoris.",
+            "Vastus lateralis has broad femoral origins including proximal lateral structures and the lateral region of the linea aspera. Vastus medialis arises from the medial femoral region including the medial lip of the linea aspera. The lower oblique medial fibres can alter the medial component of force at the patella.",
+            "Vastus intermedius lies deep to rectus femoris on the anterior and lateral femur. Draw its insertion into the layered quadriceps tendon while preserving its deep position. A view where rectus femoris covers it is not evidence that it has no tendon contribution."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.2",
+          "title": "Follow the chain below the muscle",
+          "items": [
+            "The common quadriceps tendon attaches to the patella, with fibres arranged in layers and expansions alongside the bone. Its principal superior attachment is near the upper pole. An injury above the patella therefore interrupts the chain at a different point from injury below its lower pole.",
+            "The patellar ligament or patellar tendon runs from the inferior patella to the tibial tuberosity. Both names occur in anatomical or clinical sources because it connects two bones while continuing the force of a tendon apparatus. Identifying its attachments matters more than choosing one label as the only valid term.",
+            "The tibial tuberosity is the final bony anchor. It should not be confused with the tibial plateau, which receives articular load, or the nearby Gerdy tubercle, which receives the iliotibial tract. Separate a tension line from the compressive articular route through the knee."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.3",
+          "title": "Distinguish side expansions from the main chain",
+          "items": [
+            "The medial and lateral retinacula include tissue expansions from the quadriceps and other fascia along the patella. They contribute to tracking and can preserve some transmission even when part of the main chain is injured. They are not the same as the centrally located patellar ligament.",
+            "The medial patellofemoral ligament runs between the medial patellar region and a femoral attachment near the medial epicondylar and adductor tubercle region. It is a passive check to excessive lateral patellar translation, especially before deeper trochlear engagement, rather than a distinct quadriceps head.",
+            "Following the chain is a practical method to assess which segment might fail to transmit force. If active extension is difficult, weakness, pain inhibition, tendon injury and local fracture are different possibilities. Anatomical localisation precedes any decision about how severe the problem is."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Link",
+            "Proximal relation",
+            "Distal relation"
+          ],
+          "rows": [
+            [
+              "Quadriceps musculature",
+              "Pelvis for rectus, femur for vasti",
+              "Quadriceps tendon and expansions"
+            ],
+            [
+              "Quadriceps tendon",
+              "Convergence above the patella",
+              "Superior patella"
+            ],
+            [
+              "Patellar ligament",
+              "Inferior patella",
+              "Tibial tuberosity"
+            ],
+            [
+              "Retinacula",
+              "Expansions alongside extensor chain",
+              "Sides of patella and neighbouring tissues"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Rectus femoris has a pelvic origin and the three vasti have femoral origins.",
+        "The extensor line passes through quadriceps tendon, patella and patellar ligament to the tibial tuberosity.",
+        "The retinacula and medial patellofemoral ligament have different roles from the central tendon."
+      ],
+      "questions": [
+        "Which part of the quadriceps crosses both hip and knee and why?",
+        "A visible defect lies below the lower patellar pole. Which part of the extensor chain lies there?"
+      ]
+    },
+    {
+      "num": 6,
+      "title": "Patellofemoral tracking and load",
+      "summary": "The patella redirects quadriceps force and contacts the femoral trochlea.<br>Patellar tracking depends on both joint shape and soft-tissue balance, and neither a single angle nor a single muscle explains every case.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "6.1",
+          "title": "Identify surfaces and lever arm",
+          "items": [
+            "A vertical ridge divides the major medial and lateral articular facets on the posterior patella. Their contacts change as the patella moves relative to the femur. A patella seen fully in the trochlea at one flexion angle will not have exactly the same contact at a different angle.",
+            "The patella holds the extensor line away from the flexion-extension axis and contributes to the leverage of quadriceps. Contact force increases or changes with muscle force and angle during activities such as climbing or squatting. Exact multiples depend on the task and measurement assumptions, so they should not be presented as universal.",
+            "Compressive load on the patellofemoral surface and longitudinal tension in the extensor chain are related but different forces. A patient can have symptoms with a loaded, flexed knee without losing continuity of the patellar tendon. Distinguish the structural link being loaded from the articular region receiving contact."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.2",
+          "title": "Explain early flexion and medial restraint",
+          "items": [
+            "Near extension and early flexion the patella may have less stabilising contact with the trochlea than when it is more engaged. The soft-tissue restraints then play a greater relative role. The precise angle of engagement depends on knee anatomy, positioning and how engagement is defined.",
+            "The medial patellofemoral ligament resists excessive lateral patellar movement. Medial retinacular structures and dynamic muscle actions also influence tracking. Do not call one fibre group the exclusive stabiliser when several structures influence a changing joint relationship.",
+            "The medial oblique quadriceps fibres can contribute a medial pull and balance other vectors. A broad statement about that contribution is more defensible than saying one subdivision should always be isolated or always explains a patient's symptoms. Bony shape, limb position and muscle activity matter together."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.3",
+          "title": "Read tracking findings without overclaiming",
+          "items": [
+            "The quadriceps angle is a description based on lines from the anterior superior iliac spine to the patellar centre and from the centre to the tibial tuberosity. Measurement changes with position and method. A single universal male or female value does not determine whether an individual patella is tracking abnormally.",
+            "A J sign describes lateral deviation during terminal active extension in the usual clinical observation. Patellar apprehension involves the patient's response to a lateral stress. The two findings ask related but different questions and do not directly measure patellar contact force.",
+            "Patellofemoral symptoms can be provoked by loading the knee in flexion and may coexist with other anterior pain sources. Symptoms during stairs or squats fit a load pattern but are not proof of dislocation, cartilage damage or a specific retinacular tear. Locate pain and movement before naming a cause."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error: one angle does not diagnose tracking",
+          "text": "The quadriceps angle describes lines between landmarks. The trochlea, medial and lateral restraints, limb position and active movement all affect what the patella does."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "What it shows",
+            "What it does not establish"
+          ],
+          "rows": [
+            [
+              "Posterior patellar facets",
+              "Contact with trochlea",
+              "Same loading in all positions"
+            ],
+            [
+              "Trochlear engagement",
+              "Bony constraint changes with flexion",
+              "One exact threshold for all knees"
+            ],
+            [
+              "Medial patellofemoral restraint",
+              "Checks lateral displacement",
+              "Sole cause of tracking"
+            ],
+            [
+              "J sign",
+              "Visible direction change in active movement",
+              "Definitive mechanism without more evidence"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Patellar contact and leverage change with flexion.",
+        "The medial patellofemoral structures help restrain lateral displacement.",
+        "A quadriceps angle alone cannot diagnose a tracking problem."
+      ],
+      "questions": [
+        "Why can the role of medial soft-tissue restraints be greater near extension?",
+        "Why is contact force in a deep squat not the same thing as force within the tendon?"
+      ]
+    },
+    {
+      "num": 7,
+      "title": "Localise disruption of the extensor chain",
+      "summary": "An extensor injury can reduce active extension even if passive movement is still possible.<br>Identify the broken or interrupted point rather than using the broad clinical finding as if it named the tissue.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "7.1",
+          "title": "Separate active and passive extension",
+          "items": [
+            "Active extension requires quadriceps contraction and transmission of force through the tendon, patella and patellar ligament. Passive extension does not require the same intact active path. That difference explains why the examiner may move a knee that the patient cannot fully straighten under their own power.",
+            "An extensor lag describes a difference between active and available passive extension. Pain inhibition, weakness and structural disruption can all contribute. Record the amount or presence of lag in its context without assuming the tendon is torn whenever lag appears.",
+            "Loss of an active straight-leg raise after trauma raises concern about the extensor mechanism, but intact retinacular tissues can sometimes allow some movement despite substantial injury. No single movement result can reliably rule out every partial or complete interruption without the rest of the assessment."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.2",
+          "title": "Find the level of the interruption",
+          "items": [
+            "A quadriceps tendon injury occurs above the patella near the superior attachment. It may change the balance of forces on the patella, and an above-patella defect can be a local clue even if swelling makes palpation difficult. The defining relation is to the proximal side of the patella.",
+            "A patellar ligament injury is below the patella, between the inferior pole and the tibial tuberosity. Loss of distal tether can be associated with a higher patellar position. A different injury to the proximal attachment can produce a different position, so interpret patellar height relative to fixed bony landmarks and imaging technique.",
+            "A transverse patellar fracture can interrupt bony continuity along the chain. Patellar movement may still be partially preserved if peripheral expansions remain intact. Injury to bone and failure to extend are related findings, not interchangeable names for the same event."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.3",
+          "title": "Consider age and the force route",
+          "items": [
+            "In a growing patient, a traction injury can involve the tibial tuberosity attachment or a patellar pole through age-dependent structures. The diagnosis differs from labelling every defect in the same region a midsubstance tendon rupture. Surface landmarks remain useful even when the vulnerable tissue differs by age.",
+            "Landing from a jump can load the quadriceps while it lengthens to control flexion. This is a useful example of eccentric loading. State whether the clinical problem followed high force through a chain, direct trauma to bone, or gradual pain under repeated load rather than assigning one mechanism universally.",
+            "A study case should separate the amount of active movement that was demonstrable from the reason it was lost. In an actual recent injury with loss of extension, professional clinical assessment is needed. Anatomy identifies the link to look at, not a universal repair plan from one symptom."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical: passive range and active lag are not the same measurement",
+          "text": "Passive straightening can remain possible when muscle force is poorly transmitted. Look for the level of the deficit and for the contribution of pain, weakness or an interrupted chain."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Site",
+            "Landmark above or below",
+            "Local clue"
+          ],
+          "rows": [
+            [
+              "Quadriceps tendon",
+              "Above superior patellar pole",
+              "Proximal discontinuity in extensor chain"
+            ],
+            [
+              "Patella",
+              "Within extensor course",
+              "Bony continuity and retinacula may differ"
+            ],
+            [
+              "Patellar ligament",
+              "Below inferior patellar pole",
+              "Loss of distal tether can alter patellar height"
+            ],
+            [
+              "Tibial tuberosity",
+              "Distal anchor",
+              "Traction injury may involve developing bone"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Active extension requires the force chain to reach the tibia.",
+        "Above-patella and below-patella defects occur at different links.",
+        "Some retinacular continuity can preserve limited movement despite injury."
+      ],
+      "questions": [
+        "Why does passive extension not settle whether the extensor mechanism works?",
+        "How would an anatomical description distinguish knee extension loss from tendon damage above or below the patella?"
+      ]
+    },
+    {
+      "num": 8,
+      "title": "Terminal extension and the screw-home movement",
+      "summary": "Terminal extension involves coupled rotation between the femur and tibia.<br>Whether it is described as tibial external rotation or femoral internal rotation depends on which segment is moving.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "8.1",
+          "title": "State the reference segment clearly",
+          "items": [
+            "With the lower leg free, the tibia externally rotates relative to the femur as the knee approaches terminal extension in the usual teaching model. It is not a separate movement that starts only after the knee is completely straight. It accompanies the final part of the extension arc.",
+            "With the foot fixed and the tibia relatively stationary, the equivalent relative movement is femoral internal rotation on the tibia. This is not a contradiction. The second description reverses which bone is the moving reference, not the rotation between the joint surfaces.",
+            "A diagram must mark both the view and the reference bone. If an arrow is seen from above in one picture and below in another, clockwise and counterclockwise can switch in the drawing. Use anatomical internal and external directions and state the moving segment rather than naming an arrow orientation alone."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.2",
+          "title": "Explain why the surfaces do not simply hinge",
+          "items": [
+            "The geometry and differing surface lengths of the femoral condyles contribute to coupled rotation in terminal extension. Ligament tension and muscular action can influence the actual movement. It is better to explain the combination than to claim the entire result is caused by a single condylar length.",
+            "Tension in restraints generally increases stability near full extension. This is called locking in a functional sense. The joint can still be flexed again; a normal terminal position is not a bone or soft tissue fragment blocking the arc.",
+            "Measured degrees of coupling vary with task, load and method. A motion pattern observed during a passive manoeuvre need not appear with an identical magnitude during gait. State the expected relative direction and why a particular measurement would need its measurement conditions."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.3",
+          "title": "Explain the purpose without overgeneralising",
+          "items": [
+            "The more stable near-extension posture allows body weight to be supported without the same continual large flexion-control demand. Active muscles still contribute as needed for balance and movement. Do not explain quiet standing as proof that all quadriceps activity stops in every individual.",
+            "An ACL injury, altered articular surface or knee replacement can change movement patterns. The anatomy does not support a rule that all terminal rotation disappears in every one of these circumstances. Compare the measured motion in the specific setting rather than assigning it from a diagnostic name.",
+            "Terminal coupling and knee locking in an injury history are different uses of the same word. Physiological locking occurs near extension and reverses as flexion begins. A mechanical block preventing extension after injury can arise from a loose fragment or another problem and needs its own assessment."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: screw-home movement",
+          "text": "Coupled tibiofemoral rotation during terminal extension. In a free leg the usual description is external tibial rotation; with the foot fixed, use the equivalent inward turn of the femur."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Condition",
+            "Moving bone in the description",
+            "Usual terminal extension component"
+          ],
+          "rows": [
+            [
+              "Foot free",
+              "Tibia relative to femur",
+              "External tibial rotation"
+            ],
+            [
+              "Foot fixed",
+              "Femur relative to tibia",
+              "Internal femoral rotation"
+            ],
+            [
+              "Normal functional lock",
+              "Tibiofemoral joint near extension",
+              "Increased stability, reversible with flexion"
+            ],
+            [
+              "Mechanical block after injury",
+              "Obstruction within or around joint",
+              "Motion fails to complete for a different reason"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Free-tibia terminal extension is coupled with external rotation.",
+        "With the foot fixed, describe reciprocal femoral internal rotation.",
+        "A physiological lock is not a pathological mechanical block."
+      ],
+      "questions": [
+        "Why can terminal extension involve external rotation in one description and internal rotation in another?",
+        "Why should a student avoid giving one exact degree of rotation for every knee?"
+      ]
+    },
+    {
+      "num": 9,
+      "title": "Popliteus and the start of flexion",
+      "summary": "Popliteus lies in the posterior knee and can reverse the relative rotation of terminal extension.<br>Its attachment and relation to the lateral meniscus explain its role without making it the only active structure during flexion.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "9.1",
+          "title": "Trace the muscle and tendon",
+          "items": [
+            "The popliteus tendon has a lateral femoral attachment and passes in close relation to the lateral meniscus and capsule. The muscle inserts on the posterior proximal tibia above the soleal line. This route makes it a bridge between the lateral femoral region and the posterior tibia.",
+            "The tendon crosses the neighbourhood between the lateral meniscus and the fibular collateral ligament. Popliteus-related attachments can influence the lateral meniscal region during movement. Do not draw the proximal attachment as if every fibre originates solely from the meniscus.",
+            "The popliteus is supplied by the tibial nerve. Its small size does not make it an independent hinge motor capable of performing every part of flexion by itself. The anatomy is about reversing the coupled rotation and contributing to control of the joint."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.2",
+          "title": "Reverse the direction correctly",
+          "items": [
+            "With the tibia free, popliteus can internally rotate it relative to the femur during initiation of flexion from terminal extension. This reverses the customary external tibial rotation of the screw-home movement. The sequence makes sense only if both statements use the same reference bone.",
+            "With the foot fixed, the reverse relative movement is femoral external rotation on the tibia. This is the reciprocal description of the same joint action. Name which bone moved before comparing a standing movement with a seated open-chain movement.",
+            "After this small rotational change, flexion can proceed with larger contributions from other muscles and altered joint contact. The term unlock does not imply that popliteus must remove a physical obstacle like a torn fragment. It helps reverse a stable joint position in an intact mechanism."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.3",
+          "title": "Connect the posterior teaching view to injury",
+          "items": [
+            "A posterior specialist view shows the popliteus situated near the posterior capsule and lateral meniscus. Deeper or more superficial structures may overlap in projection. Let the lateral femoral course and posterior tibial insertion orient the tracing rather than relying on colour alone in an illustration.",
+            "Popliteus belongs to the posterolateral stability discussion as well as the movement discussion. The same tendon can contribute to support during loaded motion and move relative to its neighbours. A complete mechanism answer should not split those functions into unrelated names for different structures.",
+            "A patient with pain in the posterior knee on beginning flexion could have several possible sources. The anatomy explains why popliteus is one candidate, but the direction of pain, tissue localisation and accompanying findings determine whether the hypothesis fits."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Setting",
+            "Expected popliteus contribution",
+            "Relative bone movement"
+          ],
+          "rows": [
+            [
+              "Free tibia beginning flexion",
+              "Reverse terminal screw-home rotation",
+              "Internal tibial rotation"
+            ],
+            [
+              "Fixed tibia beginning flexion",
+              "Reverse terminal screw-home rotation",
+              "External femoral rotation"
+            ],
+            [
+              "Lateral joint line",
+              "Tendon near lateral meniscal region",
+              "Anatomical relation, not a meniscal diagnosis"
+            ],
+            [
+              "Posterior tibial surface",
+              "Insertion above soleal line",
+              "Distinct from semimembranosus ligament expansion"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Popliteus reverses the usual relative terminal rotation and assists the start of flexion.",
+        "The tendon relates to the lateral meniscus and posterolateral structures.",
+        "Identify the posterior tibial insertion above the soleal line."
+      ],
+      "questions": [
+        "Which movement begins unlocking when the tibia is free, and which muscle assists it?",
+        "What sort of locking would contraction of popliteus not be expected to fix?"
+      ]
+    },
+    {
+      "num": 10,
+      "title": "Compare fluid, tendon and traction symptoms",
+      "summary": "The same surface landmark can have bone, tendon and bursa beneath or beside it.<br>Use the changing tissue relationship and its response to pressure or active loading to locate the anatomical problem.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "10.1",
+          "title": "Separate local anterior collections from effusion",
+          "items": [
+            "A superficially fluctuant swelling immediately in front of the patella is anatomically different from fullness deep to the quadriceps above the patella. The first fits the prepatellar plane and the second fits a communicating suprapatellar space. This anatomical difference determines what a clinical examination is attempting to localise.",
+            "A tense painful joint with limited motion may need assessment for inflammatory, traumatic or infectious causes. Fluid tests can help discriminate among them, but no single cell count safely excludes or proves joint infection in all patients. This material describes the spaces, not a drainage procedure or treatment decision.",
+            "Rapid swelling can suggest blood after acute trauma, whereas swelling with repetitive surface pressure raises a different question. These are context clues, not diagnostic dichotomies. Joint and superficial fluid may coexist and their locations should be recorded separately."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.2",
+          "title": "Relate tendon and growing bone to the same landmark",
+          "items": [
+            "Repetitive traction at the tibial tuberosity in a growing adolescent can cause the local symptoms known as Osgood-Schlatter disease. The pain and prominence refer to the distal attachment of the patellar ligament, not automatically the superior patellar pole or medial tibial joint line.",
+            "Age and development matter because the structure of the apophysis changes as the skeleton matures. A fragmented appearance alone does not rule in an acute fracture or explain every symptom over the tuberosity. Match the age, timeline, loading and clinical location.",
+            "Tendon pain after repeated jumping is a different mechanism from acute loss of tendon continuity after a single high-load event. Both can occur near the same points of attachment. Describe preserved or lost active extension and the exact site instead of grouping all anterior pain under one label."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.3",
+          "title": "Describe tracking and instability with defined endpoints",
+          "items": [
+            "A lateral patellar dislocation can affect medial patellar soft tissues and can accompany an osteochondral injury. A displaced or reduced patella is a position finding, and a cartilage or bone fragment is a separate finding. The anatomy explains why both are considered, not why every patient must have the same injury.",
+            "If a posterior cyst is seen, describe its interval and ask whether a joint process coexists. A cyst-like finding in a child does not justify assuming an identical underlying joint disorder to that in an adult with arthritis. Location, age and features on the examination matter to the differential.",
+            "The clinical regions in this lesson are useful when linked by depth and movement rather than by names alone. For every finding state the landmark, whether motion or pressure reproduces it, and the nearest alternative. This structure makes an anatomical hypothesis clearer and easier to correct."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Finding",
+            "Where to look first",
+            "A different nearby explanation"
+          ],
+          "rows": [
+            [
+              "Swelling over patella",
+              "Prepatellar bursa",
+              "Deep joint recess above patella"
+            ],
+            [
+              "Active extension failure",
+              "Main extensor chain",
+              "Pain inhibition without loss of continuity"
+            ],
+            [
+              "Tuberosity loading pain in adolescent",
+              "Patellar ligament attachment and apophysis",
+              "Superficial or deep infrapatellar fluid"
+            ],
+            [
+              "Posteromedial fullness",
+              "Gastrocnemius-semimembranosus interval",
+              "Other mass or vascular cause"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Separate superficial swelling from joint fluid and extensor deficit.",
+        "Tuberosity pain in a growing patient may reflect traction at the apophysis.",
+        "Patellar displacement and associated osteochondral injury are different findings."
+      ],
+      "questions": [
+        "Why should an anterior knee swelling and an extension deficit be described separately?",
+        "How does skeletal age change the anatomical interpretation of pain at the tibial tuberosity?"
+      ]
+    },
+    {
+      "num": 11,
+      "title": "Use three planes to check the anatomy",
+      "summary": "A sagittal view is useful for the extensor chain and anterior fluid spaces, a frontal view for alignment, and a posterior view for named intervals.<br>Explain which view proves which relationship instead of demanding every structure appear on one picture.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "11.1",
+          "title": "Build the sagittal map from front to back",
+          "items": [
+            "Start with the patella and its upper and lower tendon attachments. Add the prepatellar space in front of bone, and add the suprapatellar recess behind the upper tendon rather than in front of it. The layer order matters more than exact drawing proportions in a simplified teaching sketch.",
+            "Continue inferiorly to the tibial tuberosity. Separate the superficial bursa between skin and distal tendon from the deep bursa between distal tendon and anterior tibia. The fat pad lies behind the patellar ligament higher up, so distinguish different levels on the same side of the tendon.",
+            "The extensor chain and joint boundary can overlap in a study view. Point to a visible structural discontinuity if present and then describe fluid in its own plane. An image which shows one of these findings need not show the other clearly in the same slice."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.2",
+          "title": "Build the back and medial views with named soft tissues",
+          "items": [
+            "Map semimembranosus and medial gastrocnemius before naming a posterior cyst. An axial image lets the interval be assigned relative to the knee, which supports the localisation more clearly than a vague midline label. The popliteal vessels occupy a different relationship that can overlap in projection.",
+            "At the anteromedial tibia trace the pes tendons to their insertion and distinguish the bursa beneath them from fluid at the joint line. Some imaging appearances require more than one slice to see continuity. The first visible bright pocket need not tell the whole story of the tissue plane.",
+            "For posterior capsular reinforcement, trace the oblique popliteal relation to semimembranosus and contrast the popliteus tendon on the lateral side. Similar names point to the same general region but not the same attachment or role. A one-line diagram needs endpoints and an orientation marker to distinguish them."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.3",
+          "title": "Describe motion without losing the frame",
+          "items": [
+            "On a moving model with a free foot, trace external tibial rotation in terminal extension then its reversal at the beginning of flexion. On a fixed-foot model move the femur instead and show the reciprocal direction. The views reinforce the same relative movement rather than showing two contrary rules.",
+            "A stable locked stance and a suddenly blocked joint after a twist both feature a word that sounds the same. In the first, normal rotation is reversible; in the second, abnormal obstruction may limit the arc. The history and examination determine which description is on point.",
+            "Verify bursal locations in published radiology anatomy and tendon continuity in standard extensor mechanism descriptions. Use kinematics references for the direction and limits of terminal rotation. A remembered image without a label or reference frame is not a safe source for a clinically relevant direction."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "View or observation",
+            "First structure to locate",
+            "Best comparison"
+          ],
+          "rows": [
+            [
+              "Sagittal anterior",
+              "Patella and patellar ligament",
+              "Layers in front of and behind chain"
+            ],
+            [
+              "Posteromedial cross section",
+              "Semimembranosus and medial gastrocnemius",
+              "Cyst neck vs separate mass"
+            ],
+            [
+              "Medial proximal tibia",
+              "Pes tendons",
+              "Bursal site vs joint line"
+            ],
+            [
+              "Free or fixed-foot movement",
+              "Moving bone",
+              "Reciprocal descriptions of the same relative rotation"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Choose a view to prove the relationship needed.",
+        "Posterior and medial bursal locations should be named by the nearby tendons.",
+        "State the moving bone before assigning the direction of rotation."
+      ],
+      "questions": [
+        "Why is a sagittal diagram helpful for distinguishing the superficial and deep infrapatellar bursae?",
+        "Which piece of information must come before saying the knee rotates inward as it unlocks?"
+      ]
+    },
+    {
+      "num": 12,
+      "title": "Resolve three confusing knee presentations",
+      "summary": "A careful anatomy answer keeps the location of a fluid space, interruption of an active force chain and the direction of coupled movement separate.<br>These applied comparisons test what information is still missing in each situation.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "12.1",
+          "title": "Decide how much a swelling tells you",
+          "items": [
+            "A superficial prepatellar collection and joint fluid can both change the outline of the front of the knee. To distinguish them anatomically, give the depth relative to patellar cortex and quadriceps tendon before naming the likely space. Anterior is an orientation, not a sufficient diagnosis.",
+            "A posteromedial cyst and general popliteal fullness can also resemble each other on inspection. The characteristic interval between medial gastrocnemius and semimembranosus is one way to be more specific. Establish whether the features actually indicate that space and whether a communication or joint effusion is seen.",
+            "An early examination may show swelling but not establish whether infection, inflammation or injury caused it. In practice an examiner considers vital signs, symptoms and the whole knee, and when fluid is examined the results are interpreted together. A study answer should not declare infection present or absent from a lone count or a bursal label."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.2",
+          "title": "Decide what an extension deficit demonstrates",
+          "items": [
+            "An extensor lag after landing might reflect pain or actual interruption of the force chain. Check the active and passive observations separately and use the patella as a reference for where the loss could occur. A normal passive arc does not measure tendon continuity under muscle tension.",
+            "A proximal defect and a distal defect can both reduce active extension; their location relative to the patella is different. Observe whether the difference occurs above its upper pole, below its lower pole or at the distal insertion. The question can often be made much sharper before a specific rupture label is assigned.",
+            "If movement is partly preserved, some force may still be transmitted through intact peripheral structures. Conversely, inability to straighten actively is not unique to a damaged retinaculum. Partial preserved force is a finding that modifies the examination, not permission to ignore a possible main-chain injury."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.3",
+          "title": "Decide what the word locking refers to",
+          "items": [
+            "In the normal mechanics lesson, locking refers to the relatively stable end of extension with coupled rotation. The movement can reverse when flexion starts. Ask whether a description means stable stance or loss of the ability to move through the arc.",
+            "A knee that is suddenly unable to straighten after a twist raises concern about a different problem, such as a mechanical block or marked guarding. The normal popliteus role explains relative rotation but does not show that a physical obstruction is absent. State which observation prompted the question.",
+            "When one explanation remains uncertain, name the next relationship that would distinguish it rather than treating uncertainty as a failure to recall an eponym. For an extension deficit the relationship may be tendon continuity; for a swelling it may be the tissue plane; for a movement question it may be which bone is fixed."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Presentation",
+            "Anatomical first question",
+            "Contrast"
+          ],
+          "rows": [
+            [
+              "Anterior swelling",
+              "Is fluid superficial to the patella or deep to the quadriceps?",
+              "Prepatellar bursa versus joint recess"
+            ],
+            [
+              "Posteromedial swelling",
+              "Does its neck lie between the named tendons?",
+              "Baker cyst versus another popliteal cause"
+            ],
+            [
+              "Active lag",
+              "Is force reaching the tibial tuberosity?",
+              "Extensor interruption versus inhibition or weakness"
+            ],
+            [
+              "Locked knee",
+              "Does the term describe reversible coupling or lost movement?",
+              "Normal terminal stability versus possible obstruction"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Use the tissue plane to distinguish near-surface swelling from effusion.",
+        "Assess active transmission through the extensor chain separately from passive range.",
+        "Do not confuse reversible normal coupling with a knee unable to complete its arc."
+      ],
+      "questions": [
+        "A student says the knee can be passively extended, so the tendon must be intact. What is missing from the reasoning?",
+        "Why do two patients with anterior swelling need different anatomy descriptions if the visible contour is similar?"
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "part": 1,
+      "title": "The envelope around the joint",
+      "answers": [
+        "Synovium reflects around the ligaments and separates their surfaces from the fluid space. The larger fibrous envelope and its inner lining define different anatomical boundaries.",
+        "The oblique popliteal ligament is associated with semimembranosus expansion posteriorly. Popliteus is a separate muscle and tendon with a lateral joint relation and a posterior tibial insertion."
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Synovial reflections, recesses and fat",
+      "answers": [
+        "Fluid can extend into the communicating suprapatellar recess deep to the quadriceps tendon. The position of this recess explains the fullness above the patella.",
+        "Synovial folds can be normal and asymptomatic. The relationship to the patient's symptoms and other findings matters before attributing pain to a particular fold."
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The anterior bursae in layers",
+      "answers": [
+        "The superficial infrapatellar bursa is near the distal patellar ligament and tibial tuberosity beneath the skin. A prepatellar collection is centred over the patella itself.",
+        "The deep infrapatellar bursa lies in that plane and is generally separate from the main joint cavity. A communicating recess is a different anatomical finding."
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Medial and posterior bursae",
+      "answers": [
+        "It normally arises from distension of the gastrocnemius-semimembranosus bursa at the interval between the medial gastrocnemius head and semimembranosus. A communication with the knee may contribute.",
+        "It helps distinguish the pes tendon and bursa region near their tibial insertion from the meniscus and deep collateral relations at the joint line. The location guides, but does not by itself settle, the assessment."
+      ]
+    },
+    {
+      "part": 5,
+      "title": "From the quadriceps to the tibial tuberosity",
+      "answers": [
+        "Rectus femoris starts on the pelvis and joins the knee extensor mechanism. The three vasti originate on the femur rather than crossing from the pelvis.",
+        "The patellar ligament, also called the patellar tendon, lies between the inferior patella and tibial tuberosity. A defect above the patella would implicate a different link."
+      ]
+    },
+    {
+      "part": 6,
+      "title": "Patellofemoral tracking and load",
+      "answers": [
+        "The patella can have less bony constraint from the trochlea near extension and early flexion. Medial structures matter when the groove offers less restraint against lateral displacement.",
+        "Tendon tension is the force transmitted along the muscle-tendon chain. Patellofemoral contact force is the resultant pressing the patella against its articular partner, affected by angle and the lines of pull."
+      ]
+    },
+    {
+      "part": 7,
+      "title": "Localise disruption of the extensor chain",
+      "answers": [
+        "An examiner can move the joint without requiring quadriceps tension to reach the tibia. Active extension tests the entire force path, and a lag may reflect several potential problems in that path.",
+        "Name the active movement deficit first, then locate the suspected discontinuity. Above the patella is the quadriceps tendon; below it is the patellar ligament toward the tibial tuberosity."
+      ]
+    },
+    {
+      "part": 8,
+      "title": "Terminal extension and the screw-home movement",
+      "answers": [
+        "The two descriptions specify different moving bones. External rotation of tibia relative to femur corresponds to internal rotation of femur relative to tibia when the tibia is fixed.",
+        "The observed amount depends on the task, knee angle range, loading, individual anatomy and how it was measured. The relative direction is the useful general relationship for this lesson."
+      ]
+    },
+    {
+      "part": 9,
+      "title": "Popliteus and the start of flexion",
+      "answers": [
+        "Internal rotation of the tibia relative to the femur reverses terminal extension rotation. Popliteus assists that motion.",
+        "A literal obstruction, for example a displaced meniscal fragment blocking extension, is different from the reversible stable position near terminal extension. It is not opened by normal unlocking alone."
+      ]
+    },
+    {
+      "part": 10,
+      "title": "Compare fluid, tendon and traction symptoms",
+      "answers": [
+        "A fluid collection concerns a tissue plane, while lost active extension concerns the ability to transmit force through the extensor chain. The findings can coexist without coming from the same structure.",
+        "The growing apophysis is an attachment region exposed to traction. Pain there during growth can indicate a different process from an adult tendon or bursal problem, even when the palpable landmark is the same."
+      ]
+    },
+    {
+      "part": 11,
+      "title": "Use three planes to check the anatomy",
+      "answers": [
+        "It shows whether the collection lies in front of or behind the distal patellar ligament and can relate it to the tibial surface. The names become visible layers instead of two memorised words.",
+        "State which bone is moving relative to which. With tibia free the unlocking component is internal tibial rotation; with tibia fixed the reciprocal movement is external femoral rotation."
+      ]
+    },
+    {
+      "part": 12,
+      "title": "Resolve three confusing knee presentations",
+      "answers": [
+        "Passive movement does not test the whole quadriceps-to-tibia tension chain. The conclusion needs active movement, location and structural findings. The reasoning also needs to account for pain inhibition and remaining retinacular transmission.",
+        "The location relative to the skin, patella and quadriceps tendon distinguishes an extra-articular bursa from fluid in a communicating joint recess. Similar contour can reflect different depths and should not settle the cause of either collection."
+      ]
+    }
+  ],
+  "answer_intro": "Each group gives the anatomical explanation for the two self-test questions in its part."
+}

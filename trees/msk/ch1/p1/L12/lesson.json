@@ -1,0 +1,1073 @@
+{
+ "meta": {
+  "subject": "MSK",
+  "chapter": "Anatomy",
+  "chapter_no": 1,
+  "part": 1,
+  "lesson": 12,
+  "title": "Bursae and Joint Receptors",
+  "footer_left": "MYE_N  MSK ch1 p1 L12"
+ },
+ "contents": [
+  [
+   "1 Bursae create glide planes",
+   "8 Articular fluid: findings without false certainty"
+  ],
+  [
+   "2 Anterior knee: three levels around the patella",
+   "9 Joint receptors and their sensory signals"
+  ],
+  [
+   "3 The suprapatellar recess and joint effusion",
+   "10 Proprioception involves muscle, skin and joints"
+  ],
+  [
+   "4 Posterior knee: the Baker cyst and other causes",
+   "11 Pain, referral and muscle activation"
+  ],
+  [
+   "5 Elbow and shoulder glide interfaces",
+   "12 Recovery, protective sensation and fall risk"
+  ],
+  [
+   "6 Hip, heel and other gliding planes",
+   "13 Practice localizing by compartment"
+  ],
+  [
+   "7 Bursitis: causes that can look alike",
+   "14 How to describe movement-related findings precisely"
+  ]
+ ],
+ "intro_box": {
+  "kind": "def",
+  "label": "How to use this lesson",
+  "text": "First locate a collection relative to skin, tendon, bone and joint capsule. Then use the same anatomical discipline to map sensory signals back to their possible tissues. Clinical examples illustrate interpretation and why some findings warrant assessment; they are not instructions to aspirate a swelling or diagnose it at home."
+ },
+ "parts": [
+  {
+   "num": 1,
+   "title": "Bursae create glide planes",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "1.1",
+     "title": "Trace the interface instead of looking for a wide space",
+     "items": [
+      "<b>What a bursa does.</b> Bursae are positioned where layers shift relative to one another, such as skin over a bone or a tendon beneath a bony arch. The opposed walls are usually close together with a small amount of lubricating fluid between them. This arrangement allows motion without requiring the tissues to scrape directly across the same area under every load.",
+      "<b>What the lining means.</b> Many established bursae have a synovial lining. This describes a tissue that can support a lubricated space and respond to irritation. It does not establish a connection to an adjacent synovial joint. The fibrous capsule and reflections of synovium determine the contours of the joint's space; a neighboring lining is a separate anatomical question.",
+      "<b>How the space becomes visible.</b> An uninflamed bursa can be inconspicuous because it is collapsed and thin. Fluid, blood or thickening can expand the space and make it easier to identify. A normal bursa is not necessarily absent because it is not visible on a normal image. Conversely, a visible small amount of fluid does not by itself establish the symptom source."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.2",
+     "title": "Describe whether the finding is fixed, variable or acquired",
+     "items": [
+      "<b>Usual versus adventitious.</b> Some bursae develop at recognizable sites with relatively consistent relationships. This does not guarantee identical shape or presence in every specimen. An adventitious bursa can develop where repeated pressure or rubbing acts on soft tissue over a prominence, such as near a prominent first metatarsal head. Its lining and outline can differ from those of a named normal bursa.",
+      "<b>Varying communication.</b> Communication with a joint may be usual, variable or absent depending on the bursa and location. A connection lets joint fluid extend into a space that may look periarticular from outside. A collection separated by a wall does not become a joint effusion merely because it sits near one. State the evidence for a connection, not only proximity.",
+      "<b>A bursa is not a tendon sheath.</b> A tendon sheath forms a more extensive synovial sleeve around part of a tendon, often at a site where the tendon changes direction. A bursa usually serves a more localized interface. Both structures can contain fluid and both can become inflamed. Follow the shape around the tendon and along its course to distinguish the arrangements in a section."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.3",
+     "title": "Two kinds of bursa, and how they are named",
+     "items": [
+      "<b>Synovial and adventitious.</b> Most bursae are synovial: constant in position, predictable, and formed during embryonic development, lined by a cellular intima that secretes the lubricating film. The adventitious bursa is the other kind and the only non-native one, forming in response to repeated friction or pressure rather than developing with the body [BS].",
+      "<b>Where adventitious bursae appear.</b> They cover bony prominences, which is why they are also called accidental bursae. The bunion over the base of the big toe in hallux valgus is one, and tightly fitting shoes are a major factor in its development [BS].",
+      "<b>What the sac is made of.</b> A synovial bursa is a thin sac lined by synovial membrane and holding synovial fluid of about the consistency of raw egg white. The sac is semi-permeable, so material moves in and out of it, and after injury blood can fill it and irritate it [BS].",
+      "<b>Naming follows position.</b> A bursa is called subcutaneous, subtendinous, submuscular or subfascial according to where it lies. Where a bursa communicates with the joint cavity, its synovial membrane is continuous with that of the joint [BS].",
+      "<b>The number is not fixed.</b> About 160 bursae are present in the adult body, varying in size and shape between people and between sites, and some are not present at birth but develop as friction accumulates with age [BS]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "def",
+     "label": "Definition",
+     "text": "A bursa is a thin sac at a tissue interface. A joint recess is an extension of the joint cavity. Some named bursae also communicate with a cavity; the relationship must be determined for the site."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Structure",
+      "Main arrangement",
+      "Key question"
+     ],
+     "rows": [
+      [
+       "Bursal space",
+       "Localized glide plane",
+       "Which tissues form its walls?"
+      ],
+      [
+       "Synovial tendon sheath",
+       "Sleeve around part of a tendon",
+       "Does the fluid follow the tendon?"
+      ],
+      [
+       "Joint recess",
+       "Continuation of the joint cavity",
+       "Where does it communicate with the rest of the cavity?"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A synovial lining does not prove joint communication.",
+    "Site and boundary matter more than the generic word swelling.",
+    "Some friction-related sacs are acquired rather than standard parts of the joint."
+   ],
+   "questions": [
+    "Why can a normal bursa be difficult to see in a healthy image?",
+    "Is a bursa that sits near a joint necessarily an extension of that joint?"
+   ],
+   "summary": "A bursa is a thin sac that helps tissues move past each other.<br>Its name and clinical meaning depend on its location, normal connections and the structures it separates."
+  },
+  {
+   "num": 2,
+   "title": "Anterior knee: three levels around the patella",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "2.1",
+     "title": "Orient the extensor apparatus",
+     "items": [
+      "<b>Find the patella and tibial tuberosity.</b> The quadriceps tendon reaches the upper patella. The patellar ligament, often called the patellar tendon in clinical descriptions, connects the lower patella to the tibial tuberosity. These landmarks establish where a collection could lie relative to the tendon, patella and proximal tibia. Avoid naming a bursa from the direction anterior without marking which structure it is anterior to.",
+      "<b>Prepatellar space.</b> The prepatellar bursa lies in the superficial tissues in front of the patella. Kneeling can repeatedly load this plane, which explains the traditional housemaid's knee association. The distribution becomes important when comparing diffuse joint swelling with a more discrete prepatellar collection. The occupation term is historical; it does not identify the cause of an individual swelling.",
+      "<b>Superficial infrapatellar space.</b> This bursa is lower, between skin or superficial tissues and the area of the distal patellar tendon or tibial tuberosity. Repetitive kneeling or direct pressure can affect it. Some old descriptions associate it with clergy, but the location is the more reliable distinction. Ask which contact point in the tissue plane is actually involved."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.2",
+     "title": "Separate the deep infrapatellar space from superficial findings",
+     "items": [
+      "<b>Deep infrapatellar space.</b> The deep bursa lies between the distal patellar tendon and anterior proximal tibia, in contrast with the superficial bursa in front of the extensor mechanism. A fluid collection deep to the tendon may not produce the same obvious skin-level lump as a superficial collection. The spatial relationship matters more than whether the region is tender to pressure.",
+      "<b>What the figure shows.</b> The side-view schematic locates the patella and extensor tendons, then marks three sacs at the superficial patellar and infrapatellar sites. The suprapatellar recess is drawn above the patella and deep to the quadriceps tendon. Each colored sac is exaggerated so the small tissue spaces are visible; the drawing is not a guide for inserting a needle.",
+      "<b>Tendon versus adjacent bursa.</b> Pain around the distal patella can involve the tendon, one of the adjacent bursae or other tissue. If pain is described only below the kneecap, localization remains incomplete. Imaging or an examination may identify whether the tissue is thickened within the tendon or whether fluid lies in a separate plane. Both findings can occur together."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/anterior.png",
+     "num": "2.1",
+     "width": "836px",
+     "caption": "Schematic lateral view of anterior knee bursal planes and suprapatellar recess, not to scale (section 2.2).",
+     "takeaway": "Identify the patella and the patellar tendon before comparing superficial and deep swelling. Upper extension of the joint cavity is behind quadriceps tendon, not in front of the patella."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Space",
+      "Relation to landmarks",
+      "Distinguish from"
+     ],
+     "rows": [
+      [
+       "Prepatellar",
+       "Superficial to patella",
+       "Intra-articular effusion"
+      ],
+      [
+       "Superficial infrapatellar",
+       "In front of distal patellar tendon or tuberosity region",
+       "Deep collection behind tendon"
+      ],
+      [
+       "Deep infrapatellar",
+       "Between distal patellar tendon and proximal tibia",
+       "Tendon thickening or superficial sac"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Depth and landmark together distinguish the three spaces.",
+    "Occupation names do not establish a cause.",
+    "A fluid plane can be adjacent to a tendon rather than within it."
+   ],
+   "questions": [
+    "Which bursa lies behind the distal patellar tendon near the anterior tibia?",
+    "Why is below the patella insufficient to localize a bursal finding?"
+   ],
+   "summary": "The prepatellar, superficial infrapatellar and deep infrapatellar spaces lie in different tissue planes.<br>Name the landmark and depth instead of using front of the knee as a diagnosis."
+  },
+  {
+   "num": 3,
+   "title": "The suprapatellar recess and joint effusion",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "3.1",
+     "title": "Follow the capsule superiorly",
+     "items": [
+      "<b>Suprapatellar relationship.</b> The recess lies above the patella and deep to the quadriceps tendon, in relation to the anterior distal femur. Synovial space extending in this direction gives joint fluid room to collect visibly. The historical name suprapatellar bursa is still used, but the usual communicating arrangement is why it is commonly described as a recess of the joint.",
+      "<b>Variation in partitioning.</b> Septa or folds can alter the degree of communication. Complete separation is not the usual arrangement in adults but a variant may matter when interpreting an isolated fluid space. The precise upper level of the recess differs with position and distension. A handbreadth or other fixed height is not reliable for every patient or imaging view.",
+      "<b>Compare fluid with normal structures.</b> On a lateral view the quadriceps tendon is a useful depth marker. Fat pads and other soft tissues can outline or be displaced by an effusion. Do not treat all soft tissue above the patella as fluid. An assessment should describe the location and appearance in an appropriate view or modality before calling it a communicating collection."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.2",
+     "title": "Read the compartment first, the cause second",
+     "items": [
+      "<b>Distension is not the cause.</b> A joint effusion means there is excess cavity fluid. Injury, inflammation, infection and other processes can produce it. A communicating recess shows where some fluid has gone, not why it was produced or whether it is infected. If the question describes sudden swelling, consider timing, trauma and other findings separately from the anatomy.",
+      "<b>Anterior examination clues.</b> A lump isolated over the patella suggests a superficial plane, while a broader change in contours in a region communicating with the joint may support an effusion. Surface findings are often imperfect, especially when there is widespread swelling. Discrete shape and palpation findings can guide localization but are not enough to rule out concurrent joint or soft-tissue disease.",
+      "<b>Fluid or synovium.</b> Distension may involve free fluid, thickened lining or both. The image or examination can contain clues, but the two findings describe different structures. It is useful to report whether the recess contains excess liquid, whether tissue looks thickened and whether there is a separate superficial collection. That makes the location of the abnormality reproducible."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Finding",
+      "Expected plane",
+      "Explanation to keep open"
+     ],
+     "rows": [
+      [
+       "Suprapatellar recess fluid",
+       "Deep to quadriceps in joint-related space",
+       "Several reasons for effusion"
+      ],
+      [
+       "Prepatellar collection",
+       "In front of patella in superficial tissues",
+       "Bursal inflammation, bleeding or other causes"
+      ],
+      [
+       "Lining thickening",
+       "Along a synovial boundary",
+       "May coexist with free fluid"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Anterior location does not specify depth.",
+    "The common suprapatellar connection explains distribution of effusion.",
+    "Separate evidence of fluid from evidence of tissue thickening and cause."
+   ],
+   "questions": [
+    "What tissue lies superficial to the usual suprapatellar recess?",
+    "Why does suprapatellar fluid not establish separate suprapatellar bursitis?"
+   ],
+   "summary": "The suprapatellar space commonly communicates with the knee cavity.<br>An effusion can extend above the patella without becoming a superficial bursal swelling."
+  },
+  {
+   "num": 4,
+   "title": "Posterior knee: the Baker cyst and other causes",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "4.1",
+     "title": "Identify the typical communication",
+     "items": [
+      "<b>Two landmarks.</b> A Baker cyst is usually centered between the medial head of gastrocnemius and the semimembranosus tendon. The bursal space there often relates to the knee cavity through a narrow communication. This is different from saying all popliteal cysts use this route or that the bursa itself is the connecting gap. Identify the two structures and the communicating neck separately.",
+      "<b>Effusion can distend the bursa.</b> In adults, an associated intra-articular process may increase joint fluid and pressure. Meniscal pathology, osteoarthritis or another reason for effusion can coexist. The cyst alone does not confirm which joint problem is present. The connection may behave in a valve-like way, so fluid behavior may not be identical in both directions or positions.",
+      "<b>Change with position.</b> Some cysts become more tense in extension and less tense in flexion, an observation sometimes described as Foucher's sign. It may support the anatomical explanation but does not establish it. Size and firmness vary. Do not press a pulsatile or unexplained mass to decide its cause, and do not rely on a posture finding to exclude a vascular condition."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.2",
+     "title": "Recognize the important look-alikes",
+     "items": [
+      "<b>Rupture or leakage.</b> Fluid may track into calf tissues after a cyst ruptures, causing pain and swelling. This can resemble deep vein thrombosis clinically. The resemblance is a safety issue, not permission to label a calf syndrome ruptured cyst without appropriate evaluation. A previously known cyst does not exclude a new clot or another problem.",
+      "<b>Other masses.</b> Other possibilities in the popliteal region include collections from trauma, masses arising from tissue and vascular abnormalities, including an aneurysm. A posteromedial location makes a typical cyst plausible but is not sufficient proof. Assessment can establish whether a mass is fluid, whether it follows the typical landmarks and whether blood vessels need further evaluation.",
+      "<b>Urgent evaluation when indicated.</b> Sudden unexplained calf pain or swelling deserves timely medical assessment to address potentially serious causes. The intended anatomical lesson is recognition of overlapping presentations. It is not a self-test using calf compression or activity. A change in pain or swelling should be evaluated in context even if a previous examination described a benign cyst."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Finding",
+      "Typical relation or effect",
+      "Limitation"
+     ],
+     "rows": [
+      [
+       "Baker cyst",
+       "Between medial gastrocnemius and semimembranosus structures",
+       "Other posterior masses occur"
+      ],
+      [
+       "Ruptured cyst",
+       "Fluid can track down the calf",
+       "May mimic deep vein thrombosis"
+      ],
+      [
+       "Posterior swelling with unclear structure",
+       "Could be bursal, vascular or another compartment",
+       "Position and firmness alone are inadequate"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Name the bursa, its anatomical neighbors and the communicating neck separately.",
+    "A leak can cause calf symptoms distant from the cyst itself.",
+    "A known cyst does not exclude thrombosis or another acute cause."
+   ],
+   "questions": [
+    "Where does a typical Baker cyst sit relative to posterior knee tendons or muscles?",
+    "Why is new calf swelling unsafe to attribute to a known cyst without assessment?"
+   ],
+   "summary": "A typical Baker cyst expands the gastrocnemius-semimembranosus bursa at the medial posterior knee.<br>A posterior swelling or a new painful swollen calf cannot safely be attributed to a cyst by location alone."
+  },
+  {
+   "num": 5,
+   "title": "Elbow and shoulder glide interfaces",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "5.1",
+     "title": "Locate the bursa around the elbow",
+     "items": [
+      "<b>Olecranon landmark.</b> The subcutaneous olecranon bursa is between the skin and the posterior bony point of the elbow. Pressure when leaning can stress this bursa without requiring primary disease in the elbow joint. Fluid here can make the bony point seem to have a relatively discrete covering lump. The triceps tendon and nearby joint remain separate structures.",
+      "<b>Skin and superficial infection risk.</b> Because the sac is superficial, skin breakdown can provide a route for infection. Do not assume swelling from repeated pressure must be sterile, or that redness always proves infection. Compare skin changes, injury history, motion and other findings. Fever can support concern but may be absent in septic bursitis.",
+      "<b>Joint versus bursa.</b> Deep pain with joint movement, a clearly intra-articular effusion or wider symptoms may point beyond the subcutaneous bursa. Conversely, pressure directly onto a superficial lump can cause pain even when much of joint motion is possible. Neither clue alone safely excludes infection or another diagnosis. Think about whether the region itself or the underlying articulation is abnormal."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.2",
+     "title": "Locate the subacromial-subdeltoid interface",
+     "items": [
+      "<b>Deep tissue plane.</b> At the shoulder the subacromial-subdeltoid bursal space facilitates movement between the rotator cuff region below and the acromial and deltoid region above. The supraspinatus tendon lies in the lower relationship. The bursa is not normally continuous with the glenohumeral cavity in the way the usual suprapatellar recess is continuous with the knee.",
+      "<b>Abnormal communication.</b> A full-thickness rotator cuff defect can create a route between the glenohumeral space and the bursa. A bursal collection alone does not prove that route exists, just as the normal lack of communication does not exclude an acquired path. Trace the defect and neighboring tissues with appropriate evidence when a connection is the clinical question.",
+      "<b>Pain with elevation.</b> Several shoulder tissues are loaded as the arm elevates. Pain in the subacromial region may involve bursa, cuff or several related structures. The older label impingement does not prove a single mechanical source. Separate the fact of reproduced symptoms from the anatomical and clinical evidence needed to identify what contributes."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.3",
+     "title": "The named bursae and where each one sits",
+     "items": [
+      "<b>Shoulder.</b> The subacromial bursa lies between the acromion and the rotator cuff, protruding laterally below the acromion at rest and moving medially under the bone as the arm is lifted away from the body. The subscapular bursa lies between the front of the scapula and the chest wall [BS].",
+      "<b>Elbow.</b> There are two olecranon bursae: one between the triceps tendon, the posterior ligament of the elbow and the olecranon, and a second and more superficial one between the triceps insertion and the skin [BS].",
+      "<b>Hip.</b> The ischiogluteal bursa lies deep to gluteus maximus over the ischial tuberosity. The iliopsoas bursa is the largest bursa in the body, extending into the iliac fossa between the lesser trochanter and the iliopsoas tendon. The trochanteric bursa lies both superficially under the skin and deeply against the greater trochanter [BS].",
+      "<b>Knee.</b> The medial collateral ligament bursa sits between the superficial and the deep layer of that ligament, and the pes anserinus bursa between the hamstring tendons and the superficial collateral ligament. The prepatellar bursa lies under the skin over the patella, and the infrapatellar bursa has a superficial part between the patellar ligament and the skin and a deep part between the patellar ligament and the front of the tibia [BS].",
+      "<b>Ankle and heel.</b> The retrocalcaneal bursa lies at the back of the heel, deep to the Achilles tendon and above the calcaneus, with a subcutaneous calcaneal bursa behind the heel and sometimes a subcutaneous bursa over the medial malleolus [BS]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Site",
+      "Contact plane",
+      "Reason it is not the adjacent joint"
+     ],
+     "rows": [
+      [
+       "Olecranon bursa",
+       "Skin over posterior olecranon",
+       "Subcutaneous sac outside the joint cavity"
+      ],
+      [
+       "Subacromial-subdeltoid bursa",
+       "Cuff relative to arch and deltoid",
+       "Separate glide plane in the usual intact cuff anatomy"
+      ],
+      [
+       "Glenohumeral cavity",
+       "Around the articular contact",
+       "Acquired communication with bursa can occur through cuff defects"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The olecranon bursa lies in the superficial pressure plane.",
+    "The subacromial-subdeltoid bursa usually does not communicate with the glenohumeral joint.",
+    "Elevation pain does not identify one shoulder tissue in isolation."
+   ],
+   "questions": [
+    "Why can an olecranon bursal problem be distinct from a primary elbow effusion?",
+    "When might a shoulder bursa and the glenohumeral cavity communicate abnormally?"
+   ],
+   "summary": "Superficial elbow and deep shoulder bursae occupy contrasting tissue planes.<br>The provocative contact differs, and a common symptom label does not identify the diseased tissue for every patient."
+  },
+  {
+   "num": 6,
+   "title": "Hip, heel and other gliding planes",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "6.1",
+     "title": "Use the tendon and bony landmark together",
+     "items": [
+      "<b>Greater trochanter.</b> Several bursae occur around the greater trochanter where tendons and fascial tissues move over the region. Lateral hip pain can involve the gluteal tendons as well as bursal tissues. Greater trochanteric pain syndrome is broader than a claim of isolated bursitis. In an image or case, identify which bursal or tendon plane the report actually names.",
+      "<b>Ischial region.</b> The ischial tuberosity receives load in sitting and is near hamstring origins and the ischial bursal region. A superficial pressure-related pattern can coexist with other sources of buttock pain. The complaint that sitting hurts gives a load relationship, not a specific tissue diagnosis. For deeper symptoms and nerve-related features, extend the anatomical differential beyond the local bursa.",
+      "<b>Retrocalcaneal versus superficial heel.</b> The retrocalcaneal bursa lies anterior to the distal Achilles tendon near its relationship to the posterosuperior calcaneus. A superficial heel bursa is on the other side of the tendon, nearer the skin and footwear contact. Identify side of tendon and insertion region before attributing symptoms or swelling to either tissue plane."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.2",
+     "title": "Use prior examples to orient unfamiliar bursae",
+     "items": [
+      "<b>Pes anserine region.</b> The sartorius, gracilis and semitendinosus tendons approach the anteromedial proximal tibia. A bursa at their deeper interface can contribute to symptoms below the knee joint line. This is not the same as injury of the medial meniscus inside the joint. The site and depth help explain why those findings require different confirmation.",
+      "<b>Compare pressure with excursion.</b> Symptoms over a bony point when sitting or leaning can have a different mechanism from symptoms caused by a moving tendon rubbing beneath an arch. Both mechanisms can irritate tissue, and the same region can experience both. Describe what changes the contact rather than assuming that all named bursae respond to the same activity.",
+      "<b>Region before diagnosis.</b> A location label is often more secure than a tissue attribution early in an assessment. State whether a collection is superficial or deep to the Achilles or whether tenderness lies over the lateral hip, then distinguish what is proven from what could explain it. That practice prevents a named bursa from becoming a reflex diagnosis."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Site",
+      "Relationship",
+      "Neighboring explanation to remember"
+     ],
+     "rows": [
+      [
+       "Greater trochanteric region",
+       "Bursa or tendons beside lateral bony prominence",
+       "Gluteal tendinopathy can coexist"
+      ],
+      [
+       "Ischial region",
+       "Pressure and movement near sitting bone",
+       "Hamstring origin and other posterior structures"
+      ],
+      [
+       "Retrocalcaneal bursa",
+       "Between Achilles region and calcaneus",
+       "Distinguish superficial heel bursal plane"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Identify the specific layer, including which side of a tendon.",
+    "Regional syndromes are broader than isolated bursal inflammation.",
+    "Medial knee pain below the joint line need not come from the joint itself."
+   ],
+   "questions": [
+    "Where is the retrocalcaneal bursa relative to the Achilles tendon?",
+    "Why is calling all lateral hip pain trochanteric bursitis anatomically incomplete?"
+   ],
+   "summary": "The word bursa recurs around several load-bearing prominences, but the tissues forming each interface differ.<br>A regional pain syndrome may include tendon and other tissue changes even if the bursa is visible."
+  },
+  {
+   "num": 7,
+   "title": "Bursitis: causes that can look alike",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "7.1",
+     "title": "Compare noninfectious mechanisms",
+     "items": [
+      "<b>Continued pressure.</b> Repeated loading of a superficial bursa can cause irritation and distension. The same act that placed pressure on the bursa may also injure the skin. History supports the mechanism but does not establish the presence or absence of infection. A deeply placed bursa near a moving tendon has a different loading pattern from a sac directly between skin and bone.",
+      "<b>Trauma and blood.</b> An impact can cause bleeding into a bursa. A blood-stained collection is not a fluid sample from the joint unless its source is established. Anticoagulation and other factors can alter bleeding risk and interpretation. Describe the compartment before making claims about the mechanics of a swollen joint or the origin of bloody fluid.",
+      "<b>Crystal or systemic inflammation.</b> Crystals and inflammatory diseases can involve bursae as well as joint cavities. The tissue reaction can overlap with other causes. A known inflammatory diagnosis does not prove that each new region of swelling shares the same explanation. Changes in temperature, redness, appearance and tissue depth need to be interpreted together with the overall health and recent history."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.2",
+     "title": "Take possible infection seriously",
+     "items": [
+      "<b>Superficial septic bursitis.</b> Local warmth, redness, tenderness, skin damage and systemic symptoms may raise concern, with no single finding present in every case. Staphylococcus aureus is a common cause of septic superficial bursitis, but a suspected organism cannot be identified by looking at the bursa. Fever may be absent. Concern about deep joint infection or spreading infection changes the assessment.",
+      "<b>Sampling decisions are not identical.</b> When infection or crystals are suspected, clinicians may choose a sterile diagnostic sample and request fluid studies appropriate to the situation. Routine aspiration of an uncomplicated, apparently aseptic superficial bursa may be avoided because it can introduce infection. Do not transfer synovial joint cell-count cutoffs directly to a bursal specimen; the source and context matter.",
+      "<b>Care varies with the case.</b> Management of septic bursitis can include antimicrobial therapy and, in selected situations, drainage or surgery. Such actions depend on clinician assessment, severity, site and response. The presence of warmth or pain does not support self-drainage, and the absence of a fever does not clear infection. Uncertain worsening or significant local or systemic features warrant timely assessment."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.3",
+     "title": "Pressure, trauma and the names that record them",
+     "items": [
+      "<b>Prolonged pressure first.</b> The commonest cause is pressure that crushes the bursa between a hard surface and a bony prominence, as when elbows rest on a desk or knees work without padding. Repetitive motion is the next mechanism, and direct trauma the second commonest cause, often with an incident the patient cannot recall [BU].",
+      "<b>The names are a record of the pressure.</b> Prepatellar bursitis is housemaid's knee, olecranon bursitis student's elbow, infrapatellar bursitis clergyman's knee, and ischial bursitis weaver's bottom [BU].",
+      "<b>Acute and chronic behave differently.</b> Acute bursitis usually follows trauma, infection or crystal disease, while chronic bursitis more often follows inflammatory arthropathy or repeated microtrauma. Pain on active movement with little pain on passive movement is the pattern when the muscles that compress the bursa are not contracting [BU].",
+      "<b>How infection gets in.</b> Septic bursitis most often follows direct penetration of the bursa through the skin. Haematogenous spread is rare because the bursa has a relatively poor blood supply, and Staphylococcus aureus causes the majority of cases [BU].",
+      "<b>The name is not always accurate.</b> Bursitis is a swelling of a bursa after a noxious stimulus, and not every case is a primary inflammatory process, which is why friction, crystals and infection can produce the same appearance [BU]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "Do not aspirate a swelling outside clinical care. A hot or rapidly worsening swelling, particularly with illness or severe joint symptoms, needs assessment even if fever is absent."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Mechanism",
+      "Anatomical clue",
+      "Important caution"
+     ],
+     "rows": [
+      [
+       "Pressure or trauma",
+       "Superficial contact point or recent injury",
+       "Can coexist with skin damage or infection"
+      ],
+      [
+       "Crystal or systemic inflammation",
+       "Can affect bursa and joint",
+       "Does not exclude a new competing cause"
+      ],
+      [
+       "Infection",
+       "Possible skin route and local inflammatory findings",
+       "Fever and a specific fluid appearance may be absent"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Clinical appearance alone cannot determine whether a bursa is septic.",
+    "The source of fluid affects laboratory interpretation.",
+    "Aspiration is not routine care for every swollen bursa."
+   ],
+   "questions": [
+    "Why is a swollen superficial bursa with no fever not automatically aseptic?",
+    "Why are routine bursal aspiration and diagnostic sampling in suspected infection different decisions?"
+   ],
+   "summary": "Pressure, trauma, inflammation and infection can produce local bursal swelling.<br>Symptoms and fluid appearance overlap; deciding whether a sample is appropriate requires clinical judgment."
+  },
+  {
+   "num": 8,
+   "title": "Articular fluid: findings without false certainty",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "8.1",
+     "title": "Separate composition, origin and visible features",
+     "items": [
+      "<b>Baseline fluid.</b> Healthy synovial fluid is usually clear to pale and viscous, with relatively few cells. The articular cavity contains little free fluid at baseline. A larger volume or change in appearance is a sign of altered conditions, not one disease. Local and systemic inflammatory reactions can change viscosity and cell concentration.",
+      "<b>Hemarthrosis.</b> Hemarthrosis is blood within a joint cavity. It can arise after injury or from other causes, and blood can also contaminate a specimen during collection. The site and timing matter. A red fluid sample need not be from an articular cavity at all if it came from a separate bursal space. Confirm compartment and clinical context.",
+      "<b>Lipohemarthrosis.</b> A fat-fluid level in an articular cavity after trauma raises concern for a fracture that communicates with the cavity, letting fat and blood enter from marrow. Not every fracture shows a visible level, and a fat-fluid level outside the capsule is a different observation. The result should guide appropriate fracture assessment, not determine fracture location by itself."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.2",
+     "title": "Use laboratory clues in context",
+     "items": [
+      "<b>Crystal appearances.</b> Under appropriate compensated polarized microscopy, monosodium urate crystals are classically needle shaped and strongly negatively birefringent. Calcium pyrophosphate crystals are often rhomboidal or rod shaped and weakly positively birefringent when birefringence is seen. Orientation and technical factors affect what is observed, so simple shape alone is not a complete classification.",
+      "<b>Infection can overlap.</b> Purulent appearance raises concern but does not by itself identify the cause; infected fluid need not look obviously purulent. An inflammatory count, stain, culture and crystal result address separate questions. A stain or count that is not strongly suggestive does not rule out infection, and crystals do not exclude infection occurring at the same time.",
+      "<b>Put the specimen in the right clinical pathway.</b> A bursal specimen and a joint specimen are not identical despite overlapping test names. A prosthetic joint may need a different evaluation from a native joint. A laboratory finding should be read with where and when it was taken and what treatment preceded it. Severe acute symptoms require assessment rather than waiting for an expected textbook appearance."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Result",
+      "What it suggests or describes",
+      "Does not establish automatically"
+     ],
+     "rows": [
+      [
+       "Blood",
+       "Hemorrhage or contamination, depending on sample context",
+       "Same diagnosis in bursa and cavity"
+      ],
+      [
+       "Intra-articular fat-fluid level after injury",
+       "Concern for fracture communicating with cavity",
+       "Exact fracture site or absence of other injury"
+      ],
+      [
+       "Crystals",
+       "Supports crystal-associated inflammation",
+       "Absence of concurrent infection"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Separate cavity fluid from bursal fluid before interpreting a result.",
+    "Fat in an injured joint is an important clue to an intra-articular fracture.",
+    "The presence of crystals cannot clear infection."
+   ],
+   "questions": [
+    "Why does a traumatic articular fat-fluid level raise suspicion of fracture?",
+    "Why should a crystal-containing sample still be interpreted alongside other findings?"
+   ],
+   "summary": "Joint fluid reflects the anatomy of a cavity and its response to injury or disease.<br>Read the sample source, appearance and test findings together, without assuming any one result excludes every urgent cause."
+  },
+  {
+   "num": 9,
+   "title": "Joint receptors and their sensory signals",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "9.1",
+     "title": "Match the classical categories with plausible roles",
+     "items": [
+      "<b>Ruffini-like endings.</b> These endings are traditionally associated with relatively sustained deformation and can occur in capsular or ligamentous tissue. Depending on their location and tissue tension, some contribute information when the joint approaches parts of its range. Do not claim they independently encode the full joint position for every angle or replace muscle-based input.",
+      "<b>Pacinian-like endings.</b> These endings adapt rapidly and can respond to changes in deformation or movement. A transient response can carry different information from a sustained signal while a joint is held still. The tissue site and the stimulus matter. Saying acceleration alone is too narrow and can confuse a descriptive association with a complete physiological function.",
+      "<b>Golgi-like ligament endings.</b> Some ligament and capsular regions contain endings described as Golgi-like, traditionally associated with tissue tension, often at higher strain. Do not confuse those names with Golgi tendon organs at musculotendinous sites. Similar naming does not mean the receptors are identical in distribution or that all ligament loading activates one type alone."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.2",
+     "title": "Remember pain and mixed information",
+     "items": [
+      "<b>Free nerve endings.</b> Free endings in joint tissues include nociceptive and other sensory afferents. Pain-related activity can change with inflammation, chemical milieu or mechanical load. Not every free ending gives the same sensation. The person feels an interpreted output of sensory systems rather than a label telling them exactly which nerve ending fired.",
+      "<b>Multiple signals reach the afferent system.</b> A change in movement affects skin stretch, muscle length, tendon tension and pressure within or around the joint. Signals can overlap. Arthrogenic pain or swelling may change some of this input, but a perceived error in joint position cannot ordinarily be localized to a lost capsule receptor based solely on a simple movement task.",
+      "<b>Classification is not a clinical test.</b> Older structural classifications are useful for study. Types, distributions and evidence for exact receptor functions vary by joint, species and method of study. An anatomical illustration can list representative endings without claiming all are present in every ligament or that each one predicts an individual recovery course."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Classical ending",
+      "Typical teaching association",
+      "Do not generalize to"
+     ],
+     "rows": [
+      [
+       "Ruffini-like",
+       "Sustained deformation and position-related information",
+       "A complete position detector across all angles"
+      ],
+      [
+       "Pacinian-like",
+       "Rapid changes in deformation and movement-related information",
+       "Every signal about movement"
+      ],
+      [
+       "Golgi-like and free endings",
+       "Tissue strain or diverse sensory and nociceptive activity",
+       "One fixed source for all tension or pain perception"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Receptor terms are useful categories, not rigid one-signal labels.",
+    "Joint sensation depends on tissue context and multiple sources.",
+    "A Golgi-like ligament ending is not the same term as a Golgi tendon organ."
+   ],
+   "questions": [
+    "Which class is usually associated with relatively rapid adaptation to deformation?",
+    "Why cannot joint pain be mapped to one exact receptor class from the way a patient describes it?"
+   ],
+   "summary": "Joint tissues contain endings that respond to mechanical changes and harmful stimuli.<br>Historic receptor names describe tendencies, not an exact chart assigning every signal to one structure."
+  },
+  {
+   "num": 10,
+   "title": "Proprioception involves muscle, skin and joints",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "10.1",
+     "title": "Distinguish three questions about limb state",
+     "items": [
+      "<b>Position sense.</b> Position sense concerns where a segment lies relative to other segments or a reference. Muscle spindle information contributes strongly by reflecting muscle length and changes in length. Capsular and other signals can provide additional information, especially where tissue tension changes. No single receptor makes the entire calculation.",
+      "<b>Movement sense.</b> Perceiving the direction or onset of a movement differs from recognizing an endpoint. Skin stretch, changes in muscle length and joint deformation can co-occur as a limb moves. Attention and task conditions influence performance. A finding on a movement perception task does not automatically provide the same information as static position matching.",
+      "<b>Force and effort.</b> The perceived force of a contraction involves more than one pathway, including sensory input and information related to motor command. Tendon organs respond to tension, but a subjective effort report does not directly measure their activity. Strength, fatigue and confidence can change how a movement feels even if initial joint position has not changed."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.2",
+     "title": "Place these signals in the motor-control loop",
+     "items": [
+      "<b>Feedback and preparation.</b> Sensory information can help tune muscle response after a perturbation. The nervous system also prepares for expected demands, and vision or vestibular input can provide context. Protection is a coordinated behavior, not a single reflex triggered with a guaranteed response whenever a ligament sees force.",
+      "<b>Balance as an integrated task.</b> Holding a stance uses information about the support surface, body position and ongoing sway. Performance can change with fatigue, pain, eye closure or the reliability of the supporting surface. The task cannot isolate articular mechanoreceptors. Use it as a functional observation with the relevant constraints instead of an assay showing exactly which receptor has failed.",
+      "<b>Compare what the task measures.</b> Position matching, balance, movement detection and functional performance each measure a different output. One person can perform well on one and poorly on another. Specify whether the observation concerns sensory discrimination or control of movement under a load. A measured deficit can guide further assessment without proving a local injury mechanism."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Sensory or functional task",
+      "Main question",
+      "Other contributions to remember"
+     ],
+     "rows": [
+      [
+       "Position matching",
+       "Can positions be compared or reproduced?",
+       "Muscle, joint, skin and task constraints"
+      ],
+      [
+       "Movement detection",
+       "Was movement perceived and in what direction?",
+       "Changes in multiple tissue signals"
+      ],
+      [
+       "Balance performance",
+       "Can body position be controlled?",
+       "Vision, vestibular input, strength and confidence"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Proprioception is not supplied only by joint receptors.",
+    "Position, perceived movement and force are related but distinct.",
+    "Balance performance combines sensing and action."
+   ],
+   "questions": [
+    "Why does changing visual input affect a balance test without directly changing the capsule?",
+    "Why does a position-matching error not prove a ligament receptor injury?"
+   ],
+   "summary": "Position, movement and force are related perceptions with multiple sources.<br>Joint endings contribute, but the brain also uses muscles, tendons, skin and other information to estimate the task."
+  },
+  {
+   "num": 11,
+   "title": "Pain, referral and muscle activation",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "11.1",
+     "title": "Identify possible local and referred sources",
+     "items": [
+      "<b>Local tissues.</b> Capsule, ligaments, periosteum, synovium and subchondral regions contain sensory pathways. Healthy mature articular cartilage itself is normally aneural. Degenerative joint disease still causes symptoms through its effects on neighboring innervated tissues and other changes. An aneural surface does not make a structurally altered joint incapable of producing pain.",
+      "<b>Hilton's law and regional innervation.</b> Nerves supplying muscles at a joint often contribute articular branches and supply skin in related regions. This is a guide to shared regional patterns, not a rule locating every symptom to the nerve under the tender point. The hip can produce referred pain felt around the knee, and shoulder symptoms can be felt around the lateral upper arm.",
+      "<b>Competing explanations.</b> Referred pain arrives at a site distinct from its source. It does not settle whether the intervening nerve is injured or prove the local tissues are normal. Comparing movement, neurological findings and symptoms elsewhere can help build a more credible explanation. Name referral as a possibility rather than ignoring the local region."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.2",
+     "title": "Separate activation from muscle size",
+     "items": [
+      "<b>Arthrogenic muscle inhibition.</b> After joint injury or irritation, altered joint-related input can reduce the ability to fully activate a muscle. The quadriceps after knee injury is a common example. Effusion and pain can contribute, but inhibition is not identical to the patient giving less effort voluntarily. Neural changes can affect performance before any large difference in muscle mass is visible.",
+      "<b>Weakness can have several causes.</b> Reduced activity over time can also produce atrophy and loss of strength. Nerve injury, altered mechanics and pain can add to poor force. Explain how activation failure and reduced muscle size can coexist without assuming either from appearance alone. The expected time course is not fixed for every injury or limb.",
+      "<b>Clinical implications.</b> Exercise planning can consider range, swelling, activation, strength, coordination and tolerance. The proper timing and intensity depend on tissue status and the person's treatment plan. Retrying a painful motion is not a reliable way to diagnose which mechanism limits contraction. Use the categories to interpret a clinician's observations rather than to prescribe load remotely."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Finding",
+      "Relevant distinction",
+      "Avoid equating with"
+     ],
+     "rows": [
+      [
+       "Joint-region pain",
+       "Innervated joint or periarticular sources, or referral",
+       "A direct measure of cartilage damage"
+      ],
+      [
+       "Early activation limitation",
+       "Neural and task factors can precede visible wasting",
+       "Proof of small muscle size or poor motivation"
+      ],
+      [
+       "Later weakness",
+       "Can involve atrophy and other changes",
+       "A single anatomical cause in all cases"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Normal cartilage does not carry its own pain signals.",
+    "Referral is a regional possibility, not proof of a specific lesion.",
+    "Muscle activation and muscle size are different parts of weakness."
+   ],
+   "questions": [
+    "How can joint injury reduce quadriceps performance before visible atrophy?",
+    "Why might symptoms around the knee still warrant consideration of the hip?"
+   ],
+   "summary": "Normal articular cartilage lacks sensory nerves, but adjacent joint tissues can generate pain.<br>Sensory changes after injury can alter muscle activation before substantial muscle wasting develops."
+  },
+  {
+   "num": 12,
+   "title": "Recovery, protective sensation and fall risk",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "12.1",
+     "title": "Put movement recovery in context",
+     "items": [
+      "<b>Sprain recovery has several elements.</b> Ligaments contribute both mechanical restraint and sensory input. After sprain, symptoms can improve while weakness, motion limits, confidence or dynamic control remain altered. Persistent instability is not inevitable, and impaired recovery cannot be attributed entirely to ligament receptors. It is helpful to distinguish tissue healing from performance during a task.",
+      "<b>Rehabilitation often addresses coordination.</b> Appropriately selected balance, strengthening and task practice may be used after a sprain or other joint injury. Progress depends on injury severity, protection of healing tissues, symptoms and clinical advice. A goal may be to regain the whole movement, not to train a named ending in isolation. Do not interpret the anatomical description as an exercise schedule.",
+      "<b>Falls have many contributors.</b> Joint and muscle sensory changes can affect balance, but vision, medication, environment, muscle power and other health factors can also change risk. A fall history deserves a wider assessment than joint position sense alone. The same sensory deficit can lead to different functional implications depending on support and the task."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.2",
+     "title": "Recognize the risk of reduced protective sensation",
+     "items": [
+      "<b>Charcot neuro-osteoarthropathy.</b> In people with neuropathy, especially diabetes-related neuropathy, an inflammatory and destructive process can involve bones, joints and soft tissues of the foot and ankle. Loss of protective sensation can contribute to unrecognized load and injury, alongside other biological factors. This is not simply a severe sprain or a single isolated receptor disorder.",
+      "<b>Pain is not a severity scale.</b> A relatively painless but unusually warm, swollen foot in someone with neuropathy can be important. Infection, fracture and other conditions can overlap. Active Charcot disease requires prompt clinical recognition and assessment; waiting for strong pain is unsafe. The lesson distinguishes the biological meaning of altered protective sensation from diagnosis based on touch alone.",
+      "<b>Define the outcome before comparing change.</b> Improved strength, better balance, reduced swelling and safe return to a task are related but distinct milestones. One does not guarantee all of the others. Functional control emerges from the person and the setting. Describe which capacity or protective signal is impaired before drawing a conclusion about recovery."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Context",
+      "Main idea",
+      "Limit"
+     ],
+     "rows": [
+      [
+       "Sprain recovery",
+       "Strength, range, coordination and confidence can all matter",
+       "Not a single receptor problem"
+      ],
+      [
+       "Falls",
+       "Balance and sensory changes can combine with other risks",
+       "Not a diagnosis from one stance test"
+      ],
+      [
+       "Active Charcot process",
+       "Neuropathy and altered tissue response affect foot or ankle",
+       "Low pain does not exclude serious disease"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Pain relief does not prove complete functional recovery.",
+    "Joint control is part of a larger sensorimotor system.",
+    "A warm swollen neuropathic foot warrants prompt evaluation even with little pain."
+   ],
+   "questions": [
+    "What can remain limited after a sprain even when pain has improved?",
+    "Why is it unsafe to wait for severe pain in a person with neuropathy and new foot swelling?"
+   ],
+   "summary": "Restoring control can require more than relieving pain or improving isolated strength.<br>Reduced protective sensation is especially important because destructive joint change may occur with less pain than expected."
+  },
+  {
+   "num": 13,
+   "title": "Practice localizing by compartment",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "13.1",
+     "title": "Two anterior examples",
+     "items": [
+      "<b>A lump directly over the patella.</b> A discrete collection superficial to patella fits the prepatellar plane. Repeated kneeling might explain local pressure, but redness or a wound changes the questions to ask about infection. The presence of ordinary movement does not rule out a septic bursa. State what is compatible with the plane without asserting the process is harmless.",
+      "<b>A deeper collection above the patella.</b> If fluid extends upward behind quadriceps tendon, the suprapatellar recess is a candidate. It may be the extension of a broader joint effusion. Ask whether the collection communicates, whether the lining is thick and whether other findings suggest trauma or inflammation. Document a separate anterior lump independently if the two features coexist.",
+      "<b>A small distal collection.</b> An infrapatellar label is incomplete without a side of the patellar tendon. Fluid between the tendon and tibia lies in a different plane from superficial swelling over the tibial tuberosity. A linear abnormality within the tendon is a different tissue finding. If the view does not show the distinction, avoid inventing a precision it cannot support."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.2",
+     "title": "Two ways posterior and distal signs can mislead",
+     "items": [
+      "<b>A posteromedial pocket.</b> The relationship between gastrocnemius and semimembranosus helps identify the usual Baker cyst. That inference is stronger when the communication or shape is visible and competing causes have been assessed. A bulge behind the knee is not automatically a cyst. Vascular and other causes require consideration in context.",
+      "<b>A newly swollen calf.</b> Fluid can travel from a posterior cyst into tissues below it. The current symptom may then be far from the original sac. Deep vein thrombosis is an important competing explanation, and personal history of a cyst does not resolve the choice. Timely clinical evaluation is appropriate rather than using the location to rule out a clot.",
+      "<b>A separate sensory observation.</b> In a case with pain-related instability or weak movement, ask whether it concerns tissue position, an affected afferent system or reduced muscular control. A new sensory deficit is not a normal consequence to assume merely from seeing a bursal collection. Separate the anatomical description of the lump from the functional observation."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Location",
+      "First useful distinction",
+      "What is still not known"
+     ],
+     "rows": [
+      [
+       "Superficial to patella",
+       "Prepatellar rather than joint recess plane",
+       "Cause of local swelling"
+      ],
+      [
+       "Deep to quadriceps above patella",
+       "Communicating recess likely",
+       "Cause and full extent of joint effusion"
+      ],
+      [
+       "Posteromedial knee or calf",
+       "Consider bursal route and important alternatives",
+       "Whether fluid, thrombosis or another process explains current symptoms"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Name the landmark and depth before choosing the compartment.",
+    "More than one finding can coexist in different planes.",
+    "A location clue cannot safely settle time-sensitive alternatives."
+   ],
+   "questions": [
+    "Which structure divides the superficial and deep infrapatellar planes?",
+    "What should be considered when someone with a known Baker cyst develops new calf swelling?"
+   ],
+   "summary": "Four locations around the knee illustrate why the bone and tendon landmarks matter.<br>Use the site to organize the differential, then identify what you still need to know."
+  },
+  {
+   "num": 14,
+   "title": "How to describe movement-related findings precisely",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "14.1",
+     "title": "Keep the kind of signal separate from its anatomical source",
+     "items": [
+      "<b>Report pain with its provocation.</b> Pressure directly over a superficial bursa and muscle movement under load put stress on different tissue planes. Both can hurt in one person. Describe the exact site, what movement or contact affected it, and what changed. A nerve receives information from a region; pain does not arrive with a definitive label for the exact tissue source.",
+      "<b>Report an estimate of position with its conditions.</b> Position matching can be influenced by how a limb is supported and whether vision is available. Movement detection also depends on the task and instructions. A reproducible error can be worth documenting without concluding that one receptor has been destroyed. Describe joint angle or limb arrangement when the comparison depends on it.",
+      "<b>Report strength and control with the task.</b> Holding steady in stance and producing force during an isolated test require overlapping but different capacities. A person can have good force in a supported setting and poor control in a changed task. Observed control may also reflect strategy, fear or pain. Describe the task in enough detail that the result can be compared later."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.2",
+     "title": "Decide whether the next question is structural or functional",
+     "items": [
+      "<b>Evidence of structural change.</b> A visible or otherwise identified bursal collection can localize a compartment. It does not measure proprioception or muscle activation. Imaging may help answer whether fluid surrounds a tendon or connects with a recess. A person may have the same imaging finding with a very different movement response.",
+      "<b>Evidence of functional change.</b> A change in balance or joint performance can matter even if no single related receptor is visible on imaging. It need not identify a damaged capsule. Clinical history, physical findings and repeated comparisons can help relate function to structure. Clarify the goal of any test before treating its result as proof of a competing explanation.",
+      "<b>Evidence of clinical urgency.</b> A new loss of protective sensation, suspected infection or sudden unexplained swelling can require timely assessment. The appropriate question changes when the potential consequence is serious. Do not wait for a classroom pattern to become complete. Report concerning features and the anatomical uncertainty separately rather than relying on a definitive-sounding name."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Observation",
+      "What it measures or describes",
+      "What it cannot name on its own"
+     ],
+     "rows": [
+      [
+       "Local tenderness",
+       "Pain response to contact or load",
+       "Exact tissue in every case"
+      ],
+      [
+       "Position error",
+       "Performance in a specified sensory and motor task",
+       "One failed receptor"
+      ],
+      [
+       "Imaging collection",
+       "Structure and location under the chosen view",
+       "Cause, symptoms or motor control by itself"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Distinguish pain, position sense and force production.",
+    "Structural and functional observations can both matter without being interchangeable.",
+    "Clinical urgency can be apparent before the source is certain."
+   ],
+   "questions": [
+    "Why might the same visible bursal finding coexist with different movement performance in two people?",
+    "What should a student record before assigning a position-matching difference to a tissue injury?"
+   ],
+   "summary": "A pain response, a position-sense error and a strength deficit answer different questions.<br>Clear descriptions preserve useful evidence before an interpretation is made."
+  }
+ ],
+ "answers": [
+  {
+   "part": 1,
+   "title": "Bursae create glide planes",
+   "answers": [
+    "Its walls usually lie close together, with only a thin amount of fluid between them.",
+    "No. Some communicate and others do not. Proximity and a similar lining are not evidence of an open connection."
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Anterior knee: three levels around the patella",
+   "answers": [
+    "The deep infrapatellar bursa occupies that plane.",
+    "The superficial and deep infrapatellar sites are both below the patella, and tendon or other nearby tissue can also produce symptoms."
+   ]
+  },
+  {
+   "part": 3,
+   "title": "The suprapatellar recess and joint effusion",
+   "answers": [
+    "The quadriceps tendon lies superficial to the recess.",
+    "The recess usually communicates with the knee joint, so fluid can reflect a joint effusion rather than inflammation isolated to a separate sac."
+   ]
+  },
+  {
+   "part": 4,
+   "title": "Posterior knee: the Baker cyst and other causes",
+   "answers": [
+    "It usually lies between the medial head of gastrocnemius and the semimembranosus tendon, often with a neck communicating with the joint.",
+    "Rupture can resemble thrombosis and other causes. A previous cyst does not settle what is causing the new symptom."
+   ]
+  },
+  {
+   "part": 5,
+   "title": "Elbow and shoulder glide interfaces",
+   "answers": [
+    "The olecranon bursa is superficial over bone. An elbow effusion collects within the joint capsule and its recesses.",
+    "A full-thickness rotator cuff defect can connect the joint with the subacromial-subdeltoid bursal space."
+   ]
+  },
+  {
+   "part": 6,
+   "title": "Hip, heel and other gliding planes",
+   "answers": [
+    "It lies anterior to the distal tendon, near the posterior calcaneus. A more superficial bursa lies on the other side of the tendon.",
+    "Gluteal tendons and other neighboring tissues can produce or contribute to the same regional symptoms."
+   ]
+  },
+  {
+   "part": 7,
+   "title": "Bursitis: causes that can look alike",
+   "answers": [
+    "Local infection can occur without fever, particularly early or in some patients. Consider the whole presentation and seek appropriate evaluation.",
+    "Sampling can provide important evidence if infection is suspected, but puncturing an uncomplicated aseptic bursa can introduce infection with little diagnostic benefit."
+   ]
+  },
+  {
+   "part": 8,
+   "title": "Articular fluid: findings without false certainty",
+   "answers": [
+    "Fat from marrow can enter the cavity when a fracture communicates with it, producing a layer with blood or other liquid.",
+    "Crystals explain one possible inflammatory process, but they do not exclude concurrent joint infection or another cause."
+   ]
+  },
+  {
+   "part": 9,
+   "title": "Joint receptors and their sensory signals",
+   "answers": [
+    "Pacinian-like endings are classically associated with rapid adaptation.",
+    "Pain perception combines afferent activity and processing, and several tissues and ending types can contribute to a regional symptom."
+   ]
+  },
+  {
+   "part": 10,
+   "title": "Proprioception involves muscle, skin and joints",
+   "answers": [
+    "Vision contributes to the body-state estimate, so removing it changes the task even when the capsule is unchanged.",
+    "The task depends on multiple inputs and motor decisions. Muscle, skin, joint and attention factors can contribute to the result."
+   ]
+  },
+  {
+   "part": 11,
+   "title": "Pain, referral and muscle activation",
+   "answers": [
+    "Altered joint input can inhibit full voluntary activation, and pain and swelling can contribute even before mass changes greatly.",
+    "Shared regional patterns can permit hip-related pain to be felt at the knee. The symptom alone does not establish the source."
+   ]
+  },
+  {
+   "part": 12,
+   "title": "Recovery, protective sensation and fall risk",
+   "answers": [
+    "Range, strength, movement control or confidence can remain limited; their recovery does not necessarily follow the same pattern as pain.",
+    "Reduced protective sensation can obscure important injury or disease, including Charcot change or other serious causes, so prompt assessment matters."
+   ]
+  },
+  {
+   "part": 13,
+   "title": "Practice localizing by compartment",
+   "answers": [
+    "The distal patellar tendon lies between the superficial and deep compartments.",
+    "A ruptured or leaking cyst is possible, but deep vein thrombosis and other causes need timely assessment rather than exclusion by history alone."
+   ]
+  },
+  {
+   "part": 14,
+   "title": "How to describe movement-related findings precisely",
+   "answers": [
+    "Pain, motor control, strength and task demands vary independently of the structural finding.",
+    "Record the task, position, sensory conditions and actual response. Those details do not by themselves identify one injured tissue or receptor."
+   ]
+  }
+ ],
+ "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers. The answers explain the anatomical reasoning, not just the names."
+}

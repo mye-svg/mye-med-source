@@ -1,0 +1,1457 @@
+{
+  "meta": {
+    "subject": "Anatomy",
+    "chapter": "Lower Limb",
+    "chapter_no": 2,
+    "part": 2,
+    "lesson": 6,
+    "part_lessons": 16,
+    "title": "The anterior compartment of the leg and the dorsum of the foot",
+    "footer_left": "MYE_N  Anatomy ch2 p2 L6"
+  },
+  "intro_box": {
+    "kind": "def",
+    "label": "How to study this lesson",
+    "text": "Read the fascial sleeve first, because it creates the four compartments. Place each muscle with its nerve and its artery, then follow the nerve and the vessel into the foot. The clinical examples are for anatomy study, not a substitute for patient assessment."
+  },
+  "contents": [
+    [
+      "1 The fascial sleeve and the four compartments",
+      "9 Chronic exertional compartment syndrome"
+    ],
+    [
+      "2 The four muscles that lift the foot",
+      "10 Foot drop: localising the lesion"
+    ],
+    [
+      "3 The anterior tibial artery",
+      "11 What the dorsiflexors do in walking"
+    ],
+    [
+      "4 The deep fibular nerve",
+      "12 Surface anatomy of the compartment"
+    ],
+    [
+      "5 The dorsum of the foot",
+      "13 Trauma, casts and tendon injuries"
+    ],
+    [
+      "6 The dorsalis pedis artery and its pulse",
+      "14 The other three compartments"
+    ],
+    [
+      "7 Anterior compartment syndrome: the mechanism",
+      "15 Answering questions about this region"
+    ],
+    [
+      "8 Recognising the compartment syndrome",
+      "16 Consolidate the compartment and the dorsum"
+    ]
+  ],
+  "parts": [
+    {
+      "num": 1,
+      "title": "The fascial sleeve and the four compartments",
+      "summary": "The deep fascia of the leg is a strong sleeve.<br>With the bones, the interosseous membrane and two septa it divides the leg into four closed compartments, and that arrangement explains both how the muscles work and how the compartment syndrome happens.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "1.1",
+          "title": "Trace the sleeve and its attachments",
+          "items": [
+            "The crural fascia is attached above to the tibial tuberosity, the head of the fibula and the capsule of the knee. Below, it is continuous with the extensor retinacula in front and the flexor retinaculum medially, and it blends with the periosteum of the malleoli. It is thickest where tendons cross the ankle.",
+            "Two intermuscular septa pass from the deep fascia to the fibula. The anterior septum reaches the anterior border of the fibula and separates the anterior from the lateral compartment. The posterior septum reaches the posterior border and separates the lateral from the posterior compartment.",
+            "The sleeve does not close on its own. The tibia forms the medial wall, the fibula and the interosseous membrane complete the central wall, and the septa with the deep fascia close the lateral side. Together they make four compartments: anterior, lateral, superficial posterior and deep posterior."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.2",
+          "title": "Place the anterior compartment",
+          "items": [
+            "The anterior compartment lies in front of the interosseous membrane and lateral to the tibia. It is bounded in front by the deep fascia, behind by the interosseous membrane and the fibula, medially by the lateral surface of the tibia and laterally by the anterior intermuscular septum.",
+            "Its contents are four muscles, one nerve and one artery. The muscles are the tibialis anterior, the extensor digitorum longus, the extensor hallucis longus and the peroneus tertius. The nerve is the deep fibular nerve and the artery is the anterior tibial artery.",
+            "Because the compartment is closed, a swelling inside it raises the pressure rather than pushing the wall outward. This is why the anterior compartment is the one most often described in compartment syndrome, even though the other three can be affected in the same way.",
+            "Read the cross section as a closed ring. The deep fascia and the two septa complete the walls that the tibia, the fibula and the interosseous membrane leave open."
+          ]
+        },
+        {
+          "type": "figure",
+          "num": "1.1",
+          "src": "figs/leg-cross-section.png",
+          "caption": "Four compartments of the leg (section 1.2). Cross section through the middle of the leg.",
+          "takeaway": "The anterior compartment is the one bounded in front by the deep fascia and behind by the interosseous membrane. Its nerve is the deep fibular nerve and its artery is the anterior tibial artery."
+        },
+        {
+          "type": "section",
+          "n": "1.3",
+          "title": "Use the retinacula as landmarks",
+          "items": [
+            "The fascia thickens in places to form retinacula. The superior and inferior extensor retinacula cross the front of the ankle and hold the extensor tendons against the bones. The flexor retinaculum crosses the medial side and holds the flexor tendons and the tibial nerve.",
+            "A retinaculum is a strap, not a separate compartment. Tendons pass beneath it in a defined order, and the order is what makes the retinacula useful landmarks when tracing a tendon to its insertion.",
+            "Each retinaculum is also a site where a nerve can be compressed against bone. The deep fibular nerve passes beneath the extensor retinaculum on the dorsum of the foot, and the tibial nerve passes beneath the flexor retinaculum behind the medial malleolus."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: compartment",
+          "text": "A space bounded by deep fascia, bone and intermuscular septa, containing muscles, vessels and nerves, and closed so that fluid or blood inside it raises the pressure."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Compartment",
+            "Position",
+            "Main contents"
+          ],
+          "rows": [
+            [
+              "Anterior",
+              "In front of the interosseous membrane",
+              "Four dorsiflexors, deep fibular nerve, anterior tibial artery"
+            ],
+            [
+              "Lateral",
+              "Lateral to the fibula",
+              "Fibularis longus and brevis, superficial fibular nerve"
+            ],
+            [
+              "Superficial posterior",
+              "Behind the deep transverse fascia",
+              "Gastrocnemius, soleus, plantaris"
+            ],
+            [
+              "Deep posterior",
+              "Against the tibia and interosseous membrane",
+              "Deep flexors, tibial nerve, posterior tibial and fibular vessels"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Deep fascia, two septa, bones and membrane make four closed compartments.",
+        "The anterior compartment lies in front of the interosseous membrane.",
+        "Each compartment is closed, so fluid inside raises pressure."
+      ],
+      "questions": [
+        "Why is the anterior compartment described as closed even though it has no bony wall in front?",
+        "What do the two intermuscular septa attach to, and which compartments does each separate?"
+      ]
+    },
+    {
+      "num": 2,
+      "title": "The four muscles that lift the foot",
+      "summary": "All four muscles of the anterior compartment are supplied by the deep fibular nerve.<br>Each has a different insertion, and the insertion tells you which movement it produces.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "2.1",
+          "title": "Place tibialis anterior",
+          "items": [
+            "Tibialis anterior arises from the lateral surface of the tibia, from the interosseous membrane and from the deep fascia. Its tendon passes under the extensor retinacula and inserts on the medial cuneiform and the base of the first metatarsal.",
+            "It is the strongest dorsiflexor of the ankle and the main invertor of the foot. Because its tendon inserts on the medial side, its pull lifts the foot and turns the sole inward at the same time.",
+            "Its position against the lateral surface of the tibia makes it the most medial of the four muscles and the easiest to palpate. When it contracts, its belly stands out just lateral to the tibial crest, which is why it is used as the landmark for the anterior compartment."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.2",
+          "title": "Place the long extensors",
+          "items": [
+            "Extensor digitorum longus arises from the lateral condyle of the tibia, the upper fibula and the interosseous membrane. Its four tendons pass under the retinacula and cross the dorsum of the foot to the dorsal expansions of the second to fifth toes, where each divides into a central slip to the middle phalanx and two lateral slips to the distal phalanx.",
+            "Extensor hallucis longus arises from the middle part of the fibula and the interosseous membrane, and its tendon inserts on the base of the distal phalanx of the great toe. It extends the great toe and assists dorsiflexion of the ankle.",
+            "Peroneus tertius is the most lateral and the smallest of the four. It arises from the lower part of the fibula and the interosseous membrane and inserts on the dorsum of the base of the fifth metatarsal. It dorsiflexes the ankle and everts the foot, and it is sometimes described as part of extensor digitorum longus."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.3",
+          "title": "Compare the actions and the tests",
+          "items": [
+            "Dorsiflexion is shared by all four, so testing dorsiflexion alone cannot separate them. Testing the great toe isolates extensor hallucis longus. Testing the toes isolates extensor digitorum longus. Inversion with dorsiflexion points to tibialis anterior, and eversion with dorsiflexion points to peroneus tertius.",
+            "The insertions explain the actions. A tendon that crosses the ankle in front lifts the foot. A tendon that continues to a toe also extends that toe. A tendon that inserts on the lateral border everts rather than inverts.",
+            "The muscles share a nerve, so a lesion of the deep fibular nerve weakens all four together. The pattern of loss is therefore a compartment pattern rather than a single muscle pattern, and the first web space becomes the sensory marker."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Muscle",
+            "Origin",
+            "Insertion and action"
+          ],
+          "rows": [
+            [
+              "Tibialis anterior",
+              "Lateral tibia, interosseous membrane, deep fascia",
+              "Medial cuneiform and base of first metatarsal; dorsiflexion and inversion"
+            ],
+            [
+              "Extensor digitorum longus",
+              "Lateral tibial condyle, upper fibula, interosseous membrane",
+              "Dorsal expansions of toes two to five; extends toes, dorsiflexes ankle"
+            ],
+            [
+              "Extensor hallucis longus",
+              "Middle fibula and interosseous membrane",
+              "Base of distal phalanx of great toe; extends great toe, dorsiflexes ankle"
+            ],
+            [
+              "Peroneus tertius",
+              "Lower fibula and interosseous membrane",
+              "Base of fifth metatarsal; dorsiflexion and eversion"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Four muscles share the deep fibular nerve.",
+        "Their insertions explain their individual actions.",
+        "Tibialis anterior is the strongest dorsiflexor and invertor."
+      ],
+      "questions": [
+        "Why does tibialis anterior invert the foot as well as dorsiflex it?",
+        "Which muscle would you test to isolate extension of the great toe, and why?"
+      ]
+    },
+    {
+      "num": 3,
+      "title": "The anterior tibial artery",
+      "summary": "The artery of the compartment is the smaller terminal branch of the popliteal artery.<br>It enters through the upper interosseous membrane, runs down on the membrane, and leaves the leg as the dorsalis pedis artery on the dorsum of the foot.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "3.1",
+          "title": "Follow its course",
+          "items": [
+            "The anterior tibial artery begins at the lower border of popliteus and passes forwards through the aperture in the upper part of the interosseous membrane. From there it runs downwards on the anterior surface of the membrane, between the tibialis anterior and the extensor digitorum longus.",
+            "It stays in the anterior compartment for the whole of its course in the leg. In the lower third it lies on the tibia and then on the ankle joint, between the tendons of extensor hallucis longus and extensor digitorum longus.",
+            "It passes under the extensor retinaculum and continues on the dorsum of the foot as the dorsalis pedis artery. The change of name marks the change of surface, not a change of vessel."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.2",
+          "title": "Name its branches",
+          "items": [
+            "The anterior tibial recurrent artery arises near the origin and ascends to take part in the genicular anastomosis. Muscular branches supply the compartment along its course.",
+            "The anterior medial and anterior lateral malleolar arteries arise near the ankle and join the network around the joint. That network also receives the perforating branch of the fibular artery and the malleolar branches of the posterior tibial artery.",
+            "Two venae comitantes accompany the artery. They are the veins that drain the compartment and they lie on either side of it, which is why the bundle appears as three parallel structures in a cross section."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.3",
+          "title": "Explain the variations",
+          "items": [
+            "The artery may be absent or replaced by a perforating branch of the fibular artery in a small proportion of limbs. When that happens the dorsalis pedis pulse may be absent in a foot that is perfectly normal.",
+            "The variation matters for two reasons. A missing pulse is not automatically a sign of disease, and a proposed operation on the vessels of the leg depends on knowing which artery supplies the foot.",
+            "The artery's position on the interosseous membrane also explains two clinical statements. It is the vessel compressed in the anterior compartment syndrome, and its small size means it can be sacrificed in a compartment release without consequence to the foot."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: recurrent and malleolar branches",
+          "text": "A recurrent branch runs back toward the joint it came from. A malleolar branch runs to the region of the malleolus. Both join the networks around the knee and the ankle."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Branch",
+            "Arises",
+            "Joins"
+          ],
+          "rows": [
+            [
+              "Anterior tibial recurrent",
+              "Near the origin",
+              "Genicular anastomosis at the knee"
+            ],
+            [
+              "Muscular branches",
+              "Along the course",
+              "Muscles of the anterior compartment"
+            ],
+            [
+              "Anterior medial malleolar",
+              "Near the ankle",
+              "Network around the medial malleolus"
+            ],
+            [
+              "Anterior lateral malleolar",
+              "Near the ankle",
+              "Network around the lateral malleolus"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The anterior tibial artery enters through the upper interosseous membrane.",
+        "It runs on the membrane between tibialis anterior and extensor digitorum longus.",
+        "It continues as the dorsalis pedis artery."
+      ],
+      "questions": [
+        "Why does the anterior tibial artery change its name on the dorsum of the foot?",
+        "Why can an absent dorsalis pedis pulse be a normal finding?"
+      ]
+    },
+    {
+      "num": 4,
+      "title": "The deep fibular nerve",
+      "summary": "The deep fibular nerve is the nerve of the compartment and the nerve of the swing phase.<br>Its course across the artery and its small sensory territory explain most of the clinical findings attached to it.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "4.1",
+          "title": "Follow it into the compartment",
+          "items": [
+            "The deep fibular nerve is one of the two terminal branches of the common fibular nerve. It begins in the lateral compartment after the common fibular nerve has wound round the fibular neck and passed through the fibres of peroneus longus.",
+            "It passes forwards through the anterior intermuscular septum into the anterior compartment. There it lies lateral to the anterior tibial artery at first, then crosses the artery to lie medial to it in the lower part of the leg.",
+            "It supplies all four muscles of the compartment and gives a sensory branch to the ankle joint. Because it crosses the artery, the two structures swap sides between the upper and the lower leg."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.2",
+          "title": "Follow it onto the foot",
+          "items": [
+            "The nerve continues on the dorsum of the foot under the extensor retinaculum. There it divides into a lateral branch to the extensor digitorum brevis and a medial branch that supplies the skin of the adjacent sides of the first and second toes.",
+            "Its sensory territory is the small diamond of skin between the first and second toes. That patch is the most sensitive clinical test of the nerve, because no other nerve supplies it.",
+            "Loss of sensation in that patch with a foot drop places the lesion in the deep fibular nerve rather than in the common fibular nerve or a nerve root."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.3",
+          "title": "Recognise where it can be compressed",
+          "items": [
+            "The nerve may be compressed under the inferior extensor retinaculum, which is described as the anterior tarsal tunnel syndrome. It may be injured by a tight cast, by a fracture of the fibula or by a direct blow.",
+            "It may also be compressed by the extensor digitorum brevis in a muscle herniation of the leg. The brevis arises from the calcaneus and lies over the nerve on the dorsum, so an enlarged belly can press on it.",
+            "Because the nerve supplies the dorsiflexors and the first web space, its loss produces a foot drop with that sensory loss and with eversion preserved. The preservation of eversion is what separates it from a lesion of the common fibular nerve."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Testing only the dorsiflexion and calling it a deep fibular nerve lesion. Without the first web space, the same weakness could come from the common fibular nerve or from the L5 root."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Level",
+            "Motor loss",
+            "Sensory loss"
+          ],
+          "rows": [
+            [
+              "Deep fibular nerve",
+              "Dorsiflexion and toe extension",
+              "First web space only"
+            ],
+            [
+              "Common fibular nerve",
+              "Dorsiflexion, toe extension and eversion",
+              "First web space and the dorsum of the foot"
+            ],
+            [
+              "L5 root",
+              "Dorsiflexion, eversion and hip abduction",
+              "Lateral leg, with gluteal weakness"
+            ],
+            [
+              "Anterior tarsal tunnel",
+              "Dorsiflexion of the toes, brevis weakness",
+              "First web space"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The deep fibular nerve crosses the artery from lateral to medial.",
+        "It supplies all four muscles of the compartment.",
+        "Its sensory territory is the first web space."
+      ],
+      "questions": [
+        "Why is the first web space the best sensory test of the deep fibular nerve?",
+        "Why does the nerve cross the artery in the leg?"
+      ]
+    },
+    {
+      "num": 5,
+      "title": "The dorsum of the foot",
+      "summary": "The dorsum is a thin-skinned surface over tendons, a small muscle and one artery.<br>Its veins are the most superficial structures and its artery is the one that carries the pulse named after it.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "5.1",
+          "title": "Trace the superficial layer",
+          "items": [
+            "The dorsum is covered by thin skin and by a layer of superficial fascia that contains the dorsal venous arch. The arch is formed by the dorsal digital veins and drains medially into the great saphenous vein and laterally into the small saphenous vein.",
+            "The arch is the site chosen for a venous cannula in the foot. Its position on the dorsum, away from the weight-bearing sole, is what makes it usable.",
+            "The deep fascia of the dorsum is thin and continuous with the extensor retinacula. It is not a closed compartment in the way the leg fascial sleeve is, so swelling on the dorsum spreads rather than raising pressure."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.2",
+          "title": "Place the tendons and the brevis",
+          "items": [
+            "Beneath the deep fascia lie the tendons of extensor digitorum longus, extensor hallucis longus and peroneus tertius. The extensor digitorum brevis arises from the upper surface of the calcaneus and inserts on the dorsal expansions of the toes.",
+            "The long tendons cross the ankle under the retinacula and fan out to the toes. The brevis lies deep to them near its origin and becomes superficial further forward, which is why it can press on the deep fibular nerve.",
+            "The dorsal expansions are the attachments that the long and short extensors share. A tendon injury on the dorsum therefore affects the extension of a toe in a way that depends on which slip is divided."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.3",
+          "title": "Name the nerve supply of the skin",
+          "items": [
+            "The superficial fibular nerve supplies the skin of the dorsum and the sides of the toes, except for the first web space. The deep fibular nerve supplies that web space.",
+            "The sural nerve supplies the lateral side of the foot and the lateral part of the sole. The saphenous nerve reaches the medial border.",
+            "Four named nerves therefore meet on a small surface. Mapping a sensory loss on the dorsum is only useful if each territory is named, and the boundaries overlap more than a diagram suggests."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "Position on the dorsum",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Dorsal venous arch",
+              "Superficial fascia",
+              "Drains to great and small saphenous veins"
+            ],
+            [
+              "Extensor tendons",
+              "Deep to the deep fascia",
+              "Cross under the retinacula"
+            ],
+            [
+              "Extensor digitorum brevis",
+              "From the calcaneus, over the deep fibular nerve",
+              "Can compress the nerve"
+            ],
+            [
+              "Dorsalis pedis artery",
+              "Between extensor hallucis longus and extensor digitorum longus",
+              "Palpated here"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The dorsum carries the dorsal venous arch in the superficial fascia.",
+        "Tendons and the brevis lie deep to the thin fascia.",
+        "Four named nerves meet on the dorsum."
+      ],
+      "questions": [
+        "Why does swelling on the dorsum of the foot spread rather than raise pressure?",
+        "Which nerve supplies the skin between the first and second toes, and why does it matter?"
+      ]
+    },
+    {
+      "num": 6,
+      "title": "The dorsalis pedis artery and its pulse",
+      "summary": "One artery crosses the dorsum and gives its name to a pulse that is examined in every vascular assessment.<br>Its position between two tendons is what makes it findable.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "6.1",
+          "title": "Locate the artery",
+          "items": [
+            "The dorsalis pedis artery is the continuation of the anterior tibial artery after it passes under the extensor retinaculum. It lies on the dorsum between the tendons of extensor hallucis longus medially and extensor digitorum longus laterally.",
+            "It is crossed superficially by the extensor hallucis brevis, so the vessel is deep to part of the short extensor. That relationship is why the artery is described as lying on the bones under a thin covering of muscle and fascia.",
+            "It gives the first dorsal metatarsal artery, which supplies the great toe and takes part in the anastomosis of the sole, and the arcuate artery, which gives the dorsal metatarsal arteries."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.2",
+          "title": "Find the pulse",
+          "items": [
+            "The pulse is palpated lateral to the tendon of extensor hallucis longus and just distal to the extensor retinaculum. The tendon is the landmark, so the pulse is found by finding the tendon first.",
+            "The pulse is used in the assessment of the peripheral circulation and in the comparison of the two feet. Its presence is evidence that the anterior tibial route is open, and its absence may mean disease or a variation.",
+            "The artery is also a site of access for angiography and for the harvest of a free flap. Both uses depend on the same facts: it is superficial, it is on bone, and it has a named course between two tendons."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.3",
+          "title": "Compare the two pedal pulses",
+          "items": [
+            "The dorsalis pedis pulse reflects the anterior tibial artery. The posterior tibial pulse, behind the medial malleolus, reflects the posterior tibial artery. Each can be present or absent independently.",
+            "This is why the examination records both. A single pulse establishes that one route is open and says nothing about the other, and the two together give a better picture than either alone.",
+            "A pulse that is present does not exclude a compartment syndrome, and a pulse that is absent does not prove an arterial occlusion. The same two cautions apply to both pedal pulses."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: dorsalis pedis",
+          "text": "The name given to the continuation of the anterior tibial artery on the dorsum of the foot, from the extensor retinaculum to the first interosseous space."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pulse",
+            "Artery",
+            "Landmark"
+          ],
+          "rows": [
+            [
+              "Dorsalis pedis",
+              "Anterior tibial continuation",
+              "Lateral to the extensor hallucis longus tendon"
+            ],
+            [
+              "Posterior tibial",
+              "Posterior tibial artery",
+              "Behind the medial malleolus"
+            ],
+            [
+              "Fibular (perforating branch)",
+              "Fibular artery",
+              "Above and behind the lateral malleolus"
+            ],
+            [
+              "Popliteal",
+              "Popliteal artery",
+              "Midline behind the knee, knee flexed"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The dorsalis pedis lies between extensor hallucis longus and extensor digitorum longus.",
+        "Its pulse is felt lateral to that tendon.",
+        "An absent pulse may be a normal variation."
+      ],
+      "questions": [
+        "Why is the extensor hallucis longus tendon the landmark for the dorsalis pedis pulse?",
+        "What does an absent dorsalis pedis pulse tell you about the posterior tibial artery?"
+      ]
+    },
+    {
+      "num": 7,
+      "title": "Anterior compartment syndrome: the mechanism",
+      "summary": "The syndrome is a rise of pressure inside a closed space above the pressure that perfuses the tissue.<br>The anatomy of the sleeve is what makes it possible.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "7.1",
+          "title": "Explain the pressure rise",
+          "items": [
+            "Bleeding or swelling inside the anterior compartment cannot expand the deep fascia. The pressure inside the compartment therefore rises, and once it exceeds the capillary pressure the muscle and the nerve stop being perfused.",
+            "The nerve is affected before the muscle in terms of sensation, because the sensory fibres are more sensitive to ischaemia than the motor fibres. That is why numbness in the first web space precedes weakness of dorsiflexion.",
+            "The pressure that stops capillary flow is far below the pressure that stops arterial flow. This single fact explains why the pulses stay palpable while the tissue inside the compartment is failing."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.2",
+          "title": "List the causes",
+          "items": [
+            "A fracture of the tibia is the commonest cause in a trauma setting, because bleeding inside the compartment follows the fracture. A crush injury does the same on a larger scale.",
+            "A tight cast or a bandage can raise the pressure from outside. So can prolonged exercise, and so can a period of unconsciousness with the leg pressed against a hard surface.",
+            "The list is not a list of diseases but of ways to add volume or to reduce the space. Any cause that bleeds into the compartment or squeezes it from outside belongs on it."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.3",
+          "title": "Separate it from the other compartments",
+          "items": [
+            "The same mechanism can affect the lateral, superficial posterior and deep posterior compartments. Each has its own contents, so each produces its own pattern of loss.",
+            "The deep posterior compartment contains the tibial nerve and the posterior tibial vessels, so its syndrome threatens the flexors and the sole. The anterior compartment threatens the dorsiflexors and the first web space.",
+            "This is why the examination after a tibial fracture records sensation and movement in more than one territory. A single compartment can fail while its neighbour is intact."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Cause",
+            "How it raises the pressure",
+            "Typical setting"
+          ],
+          "rows": [
+            [
+              "Tibial fracture",
+              "Bleeding inside the compartment",
+              "Trauma"
+            ],
+            [
+              "Crush injury",
+              "Muscle damage and swelling",
+              "Industrial or road injury"
+            ],
+            [
+              "Tight cast or bandage",
+              "External compression",
+              "After fracture treatment"
+            ],
+            [
+              "Prolonged exercise",
+              "Muscle swelling in a fixed space",
+              "Sport, marching"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Pressure above capillary pressure stops perfusion.",
+        "Bleeding, crush, cast and prolonged pressure all raise it.",
+        "The nerve fails before the muscle."
+      ],
+      "questions": [
+        "Why do the pulses remain palpable in a compartment syndrome?",
+        "Why does numbness in the first web space come before weakness of dorsiflexion?"
+      ]
+    },
+    {
+      "num": 8,
+      "title": "Recognising the compartment syndrome",
+      "summary": "The diagnosis is made on the examination and confirmed by measurement.<br>The order of the signs follows the anatomy of what fails first.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "8.1",
+          "title": "Read the early signs",
+          "items": [
+            "The earliest sign is pain out of proportion to the injury. It is increased by passive stretching of the compartment, which for the anterior compartment means passive plantarflexion of the foot.",
+            "The compartment is tense and tender. Sensation in the first web space is diminished before dorsiflexion weakens, and the weakness follows if the pressure is not relieved.",
+            "Passive stretch is the test that uses the anatomy directly. Stretching the muscles inside a closed space raises the pressure further and produces pain that the injury alone does not explain."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.2",
+          "title": "Read the signs that come late",
+          "items": [
+            "Weakness of dorsiflexion, a cold foot and a pulseless foot are late signs. Waiting for them means waiting for tissue to die, which is why the examination is directed at the early signs instead.",
+            "A foot that is warm with palpable pulses is entirely compatible with a compartment syndrome. Neither finding is reassuring on its own, and both are commonly present in the early stage.",
+            "The measurement of compartment pressure confirms the diagnosis. The number is the confirmation, not the diagnosis, and the decision to treat belongs to the treating team."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.3",
+          "title": "Explain the treatment in anatomical terms",
+          "items": [
+            "The treatment is an urgent fasciotomy through a longitudinal incision over the anterior compartment, dividing the deep fascia and the anterior interosseous septum.",
+            "Dividing the fascia opens the closed space, which is the only way to lower the pressure without removing the volume. The anterior tibial artery is small enough that its sacrifice in a release is not a problem for the foot.",
+            "Delay produces necrosis of the muscles and a permanent foot drop with sensory loss in the first web space. The sequence from pressure to necrosis is the reason the time matters."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Excluding the diagnosis because the foot is warm and the pulses are present. Both are expected in the early stage."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Sign",
+            "Timing",
+            "Anatomical reason"
+          ],
+          "rows": [
+            [
+              "Pain on passive plantarflexion",
+              "Earliest",
+              "Stretch raises pressure in the closed space"
+            ],
+            [
+              "Diminished first web space sensation",
+              "Early",
+              "Sensory fibres fail before motor fibres"
+            ],
+            [
+              "Weak dorsiflexion",
+              "Later",
+              "Motor fibres and muscle are ischaemic"
+            ],
+            [
+              "Absent pulses, cold foot",
+              "Late",
+              "Arterial flow has failed as well"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Pain on passive plantarflexion is the earliest sign.",
+        "First web space sensation goes before dorsiflexion weakens.",
+        "Pulses usually remain palpable."
+      ],
+      "questions": [
+        "Why is passive plantarflexion the stretch test for the anterior compartment?",
+        "What does the fasciotomy achieve in anatomical terms?"
+      ]
+    },
+    {
+      "num": 9,
+      "title": "Chronic exertional compartment syndrome",
+      "summary": "The same mechanism operates on exercise, without a fracture and without bleeding.<br>The history is the diagnostic clue and the measurement confirms it.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "9.1",
+          "title": "Recognise the pattern",
+          "items": [
+            "The patient describes a pain in the front of the leg after a fixed distance of running. The distance is often the same each time, and the pain resolves with rest over minutes.",
+            "There is no injury and the leg is normal at rest. Between episodes the examination can be entirely unremarkable, which is why the history carries the diagnosis.",
+            "The fixed distance is the useful detail. It suggests a pressure that rises with a predictable amount of work rather than an injury that happened at one moment."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.2",
+          "title": "Explain the mechanism",
+          "items": [
+            "Exercise increases the volume of the muscle inside a compartment that cannot expand. The pressure rises during the effort and falls again with rest, which is why the symptoms are exercise-limited.",
+            "The anterior compartment is commonly affected because its muscles work hard during running and because the sleeve is tight. The same reasoning applies to the other compartments.",
+            "The chronic form is a functional version of the acute one. The tissue recovers between episodes, but the mechanism and the anatomy are the same."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.3",
+          "title": "Use the measurement",
+          "items": [
+            "The diagnosis is confirmed by measuring the compartment pressure before and after exercise. The resting value and the response to exercise are both part of the interpretation.",
+            "The measurement is only meaningful when it is taken with the anatomy in mind: the needle must be in the compartment in question, at the depth where the muscle lies.",
+            "A normal resting pressure does not exclude the diagnosis, and a single high reading does not make it. The pattern over time is what the test provides."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Acute compartment syndrome",
+            "Chronic exertional form"
+          ],
+          "rows": [
+            [
+              "Trigger",
+              "Fracture, crush, cast, prolonged pressure",
+              "Repeated exercise"
+            ],
+            [
+              "Onset",
+              "Hours",
+              "After a fixed distance"
+            ],
+            [
+              "Recovery",
+              "Only after fasciotomy",
+              "Resolves with rest"
+            ],
+            [
+              "Confirmation",
+              "Pressure measurement",
+              "Pressure before and after exercise"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Chronic exertional form follows a fixed distance of running.",
+        "It resolves with rest and is confirmed by pressure measurement.",
+        "The examination between episodes can be normal."
+      ],
+      "questions": [
+        "Why does the pain of the chronic form come on after a fixed distance?",
+        "Why can the examination between episodes be normal?"
+      ]
+    },
+    {
+      "num": 10,
+      "title": "Foot drop: localising the lesion",
+      "summary": "A foot drop is a sign, not a diagnosis.<br>The territories and the muscles that share the same nerve roots separate the three common sites.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "10.1",
+          "title": "Separate the nerve lesions",
+          "items": [
+            "A lesion of the deep fibular nerve produces a foot drop with loss of sensation in the first web space and normal eversion. Eversion is preserved because the evertors are supplied by the superficial fibular nerve.",
+            "A lesion of the common fibular nerve produces a foot drop with loss of eversion as well, because both terminal branches are affected. The sensory loss covers the first web space and the dorsum of the foot.",
+            "The two lesions differ by one territory and one movement. That is the whole of the localising value of the examination at this level, and it depends on testing both."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.2",
+          "title": "Separate the root lesion",
+          "items": [
+            "A lesion of the L5 root produces a foot drop with sensory loss on the lateral leg. It is accompanied by weakness of the gluteus medius and of hip abduction, which places the lesion above the fibula.",
+            "The hip abduction test is the discriminator. A nerve lesion at or below the fibular neck cannot weaken a muscle supplied in the buttock.",
+            "Root lesions also tend to be painful in a radicular pattern and may be accompanied by signs at the spine, though the examination of the spine is a separate matter from the anatomy of the leg."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.3",
+          "title": "Place the lesion from the pattern",
+          "items": [
+            "Start with the sensory loss. First web space only points to the deep fibular nerve. First web space plus the dorsum points to the common fibular nerve. Lateral leg points higher.",
+            "Then test eversion. Preserved eversion supports the deep fibular nerve, lost eversion supports the common fibular nerve, and the pattern with hip weakness points to the root.",
+            "Finally, look at the setting. A cast, a fibular fracture or a blow to the lateral knee suggests a nerve lesion at the neck. A disc or a spinal problem suggests a root. The setting does not replace the examination, but it usually agrees with it."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Site",
+            "Sensory loss",
+            "Motor loss"
+          ],
+          "rows": [
+            [
+              "Deep fibular nerve",
+              "First web space",
+              "Dorsiflexion and toe extension, eversion spared"
+            ],
+            [
+              "Common fibular nerve",
+              "First web space and dorsum of foot",
+              "Dorsiflexion, toe extension and eversion"
+            ],
+            [
+              "L5 root",
+              "Lateral leg",
+              "Dorsiflexion, eversion and hip abduction"
+            ],
+            [
+              "Sciatic nerve",
+              "Below the knee, wider",
+              "All of the above plus hamstrings"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Eversion separates the deep from the common fibular lesion.",
+        "Hip abduction separates a root lesion from both.",
+        "The sensory territory names the site."
+      ],
+      "questions": [
+        "Why does preserved eversion point to the deep fibular nerve rather than the common fibular nerve?",
+        "Which additional test places a foot drop above the fibula?"
+      ]
+    },
+    {
+      "num": 11,
+      "title": "What the dorsiflexors do in walking",
+      "summary": "The compartment is easier to remember when its work is described.<br>The dorsiflexors lift the foot in one phase and resist the ground in the other.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "11.1",
+          "title": "Explain the swing phase",
+          "items": [
+            "In walking, the dorsiflexors lift the foot during the swing phase so that the toes clear the ground. Without that lift the toes drag, which is why a foot drop produces a steppage gait with a high lift of the knee.",
+            "The lift is small in range but constant in timing. It is needed at every step, which is why the muscles are active even though the movement looks minor.",
+            "The swing phase is the reason the nerve is called the nerve of the swing phase. Its loss is visible in the gait before any measurement is made."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.2",
+          "title": "Explain the stance phase",
+          "items": [
+            "After the heel strike the ankle plantarflexes under the body weight. The dorsiflexors control that plantarflexion eccentrically, which means they work while lengthening.",
+            "Eccentric work is demanding, and it is the work that makes these muscles prone to fatigue and to the compartment syndrome. The same muscles that lift the foot also absorb the landing.",
+            "A patient with a painful anterior compartment often describes the pain as starting when the foot is loaded, not when it is lifted. That detail follows from which phase demands the most from the muscle."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.3",
+          "title": "Connect the gait to the examination",
+          "items": [
+            "A steppage gait, a dragging toe and a slapping foot are the visible consequences of a foot drop. The high knee lift is a compensation, not a sign of weakness of the hip flexors.",
+            "Observation of the gait therefore comes before the formal testing of power. The two should agree, and when they do not, the reason is usually that the patient is compensating.",
+            "Testing in bed removes the compensation. That is why the examination of dorsiflexion is done with the leg supported and the foot free."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: eccentric contraction",
+          "text": "A contraction in which the muscle produces force while it lengthens, as the dorsiflexors do when the ankle plantarflexes under body weight."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Phase",
+            "Action of the dorsiflexors",
+            "Consequence of loss"
+          ],
+          "rows": [
+            [
+              "Swing",
+              "Lift the foot to clear the ground",
+              "Toe drag, steppage gait"
+            ],
+            [
+              "Stance, after heel strike",
+              "Control plantarflexion eccentrically",
+              "Slapping foot, unstable landing"
+            ],
+            [
+              "Standing on the toes",
+              "Assist, not primary",
+              "Little change"
+            ],
+            [
+              "Walking on the heels",
+              "Primary dorsiflexion",
+              "Unable to perform"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The dorsiflexors lift the foot in swing and resist in stance.",
+        "Eccentric work explains the fatigue and the syndrome.",
+        "A foot drop gives a steppage gait."
+      ],
+      "questions": [
+        "Why does a foot drop produce a high knee lift?",
+        "Why are the dorsiflexors prone to fatigue?"
+      ]
+    },
+    {
+      "num": 12,
+      "title": "Surface anatomy of the compartment",
+      "summary": "The anterior compartment can be outlined on the skin from palpable landmarks.<br>The same landmarks guide where the compartment is examined and where its pressure is measured.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "12.1",
+          "title": "Outline the compartment on the skin",
+          "items": [
+            "The tibial crest is the medial border of the compartment on the surface. The tibialis anterior belly stands out just lateral to it when the foot is dorsiflexed against resistance.",
+            "The fibula is the lateral border, with the anterior intermuscular septum lying between the two bones on the lateral side. The compartment therefore occupies the front of the leg between the crest and the fibula.",
+            "Above, the compartment begins below the knee joint; below, it narrows toward the ankle where the tendons pass under the retinacula. The widest part of the muscle belly is in the upper half of the leg."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.2",
+          "title": "Use the landmarks to examine",
+          "items": [
+            "Palpating the compartment means pressing into the muscle between the crest and the fibula, not onto the bone. Tenderness in the muscle and a tense feel are the findings to record.",
+            "Dorsiflexion against resistance makes the tibialis anterior contract and confirms where the muscle lies. Passive plantarflexion stretches it and is the test for the compartment syndrome.",
+            "Sensation is tested in the first web space, which is distal to the compartment but supplied by the nerve that runs inside it. The territory is the marker, not the site."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.3",
+          "title": "Use the landmarks to measure and to release",
+          "items": [
+            "The pressure is measured by placing the needle into the muscle of the compartment, guided by the same surface landmarks. An incorrect depth measures the wrong tissue.",
+            "A fasciotomy incision is made longitudinally over the compartment, between the crest and the fibula, so that the deep fascia and the anterior septum can be divided.",
+            "The anatomical point is the same in each case. The compartment is a defined volume with a defined surface projection, and every procedure on it depends on getting into that volume."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Landmark",
+            "Palpation",
+            "Structure"
+          ],
+          "rows": [
+            [
+              "Tibial crest",
+              "Sharp anterior border of the tibia",
+              "Medial limit of the compartment"
+            ],
+            [
+              "Tibialis anterior belly",
+              "Bulge lateral to the crest on dorsiflexion",
+              "The muscle of the compartment"
+            ],
+            [
+              "Fibula",
+              "Lateral bone of the leg",
+              "Lateral limit, with the septum"
+            ],
+            [
+              "First web space",
+              "Between the first and second toes",
+              "Sensory territory of the deep fibular nerve"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The tibial crest and the fibula outline the compartment on the skin.",
+        "Tenderness belongs in the muscle, not on the bone.",
+        "The first web space is the marker at a distance."
+      ],
+      "questions": [
+        "Why is tenderness over the bone itself not a sign of the compartment syndrome?",
+        "Why is the first web space tested when the compartment is in the leg?"
+      ]
+    },
+    {
+      "num": 13,
+      "title": "Trauma, casts and tendon injuries",
+      "summary": "The compartment is involved in trauma in two ways: the injury itself, and the treatment applied to it.<br>Both are worth separating.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "13.1",
+          "title": "Watch the cast",
+          "items": [
+            "A tight cast or bandage can raise the compartment pressure from outside. A foot drop that appears under a cast is a warning that the pressure is rising, not a finding to record and leave.",
+            "The toes must be tested individually under a cast, because a foot drop can be missed when only the ankle is observed. The great toe and the lesser toes are tested separately.",
+            "The cast is split when the pressure is suspected, and the limb is reassessed. This is a decision for the treating team, and the anatomical point is that the pressure comes from outside as well as from within."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.2",
+          "title": "Handle the extensor tendons",
+          "items": [
+            "The extensor tendons on the dorsum are the structures injured in a laceration of the foot. Their repair is followed by splintage of the ankle in dorsiflexion to protect the repair.",
+            "Splinting in plantarflexion stresses the repair, because it puts the sutured tendon under tension. The position of the ankle is chosen by what the tendon needs.",
+            "The dorsal expansions connect the long and short extensors, so the effect of a divided slip depends on which one it is. A central slip and a lateral slip do not produce the same loss."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.3",
+          "title": "Read the whole picture",
+          "items": [
+            "A leg injury can produce a fracture, a compartment syndrome and a nerve injury at the same time. Each has its own findings, and one does not exclude the others.",
+            "A fibular fracture near the neck can injure the common fibular nerve directly. The same fracture can produce a compartment syndrome in the lateral or anterior compartment. Both are checked.",
+            "Recording the findings in the order of the anatomy, bones then compartments then nerves, keeps the assessment complete and makes a later comparison meaningful."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Repairing an extensor tendon and splinting the ankle in plantarflexion. The repair is then under tension from the start."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "Mechanism",
+            "What it threatens"
+          ],
+          "rows": [
+            [
+              "Tight cast",
+              "External compression",
+              "All contents of the compartment"
+            ],
+            [
+              "Laceration of the dorsum",
+              "Direct division of tendons",
+              "Extension of the affected toes"
+            ],
+            [
+              "Fibular neck fracture",
+              "Direct injury to the nerve",
+              "Common fibular nerve function"
+            ],
+            [
+              "Tibial fracture",
+              "Bleeding into the compartment",
+              "Perfusion of muscle and nerve"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A cast can raise the pressure from outside.",
+        "Test the toes individually under a cast.",
+        "Splint an extensor repair in dorsiflexion."
+      ],
+      "questions": [
+        "Why is the ankle splinted in dorsiflexion after an extensor tendon repair?",
+        "Why must the toes be tested individually under a cast?"
+      ]
+    },
+    {
+      "num": 14,
+      "title": "The other three compartments",
+      "summary": "The anterior compartment is one of four, and the comparison is what keeps the framework useful.<br>Each of the others has its own contents and its own pattern of loss.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "14.1",
+          "title": "Name the lateral compartment",
+          "items": [
+            "The lateral compartment lies between the anterior and posterior septa, lateral to the fibula. It contains the fibularis longus and brevis, supplied by the superficial fibular nerve.",
+            "Its syndrome threatens eversion and the sensation of the dorsum of the foot. Because the compartment is small and its muscles are strong, a rise in pressure there is easy to overlook.",
+            "The superficial fibular nerve is the nerve that supplies the evertors. That single fact links this compartment to the foot drop discussion: a lesion of the common fibular nerve takes out both compartments, while a deep fibular lesion spares this one."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.2",
+          "title": "Name the posterior compartments",
+          "items": [
+            "The superficial posterior compartment contains gastrocnemius, soleus and plantaris, supplied by the tibial nerve. It is the compartment that produces the calf swell and the strongest plantarflexion.",
+            "The deep posterior compartment lies against the tibia and the interosseous membrane behind them. It contains the deep flexors, the tibial nerve and the posterior tibial and fibular vessels.",
+            "A syndrome in the deep posterior compartment threatens the flexors of the toes and the sensation of the sole. The posterior tibial pulse may be lost, which is a finding the anterior compartment cannot produce."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.3",
+          "title": "Use the four-compartment frame",
+          "items": [
+            "The frame is a checklist. For any leg injury, each compartment is considered in turn with its own nerve territory and its own movements.",
+            "The anterior compartment is tested by dorsiflexion and the first web space. The lateral by eversion. The deep posterior by toe flexion and the sole. The superficial posterior by plantarflexion and the calf.",
+            "Because the territories are distinct, a complete examination of the leg records four movements and four sensory areas. That is more informative than a general note that the leg is tender."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: deep transverse fascia",
+          "text": "The fascia that separates the superficial posterior compartment from the deep posterior compartment behind the tibia."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Compartment",
+            "Muscles",
+            "Nerve and loss"
+          ],
+          "rows": [
+            [
+              "Anterior",
+              "Four dorsiflexors",
+              "Deep fibular nerve; dorsiflexion and first web space"
+            ],
+            [
+              "Lateral",
+              "Fibularis longus and brevis",
+              "Superficial fibular nerve; eversion and dorsum of foot"
+            ],
+            [
+              "Superficial posterior",
+              "Gastrocnemius, soleus, plantaris",
+              "Tibial nerve; plantarflexion"
+            ],
+            [
+              "Deep posterior",
+              "Deep flexors",
+              "Tibial nerve; toe flexion and sole sensation"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The lateral compartment holds the evertors and the superficial fibular nerve.",
+        "The deep posterior holds the tibial nerve and the posterior tibial vessels.",
+        "Four movements and four sensory areas make a complete record."
+      ],
+      "questions": [
+        "Why does a lesion of the common fibular nerve weaken eversion while a deep fibular lesion does not?",
+        "Why is the deep posterior compartment the one that can abolish the posterior tibial pulse?"
+      ]
+    },
+    {
+      "num": 15,
+      "title": "Answering questions about this region",
+      "summary": "A question about the anterior compartment or the dorsum of the foot is answered in a fixed order, and the order is the same one the lesson uses.<br>The order matters more than the length of the answer.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "15.1",
+          "title": "Use the order",
+          "items": [
+            "Begin with the fascial sleeve and the four compartments, naming the attachments of the deep fascia and the two septa. Then place the anterior compartment between the tibia, the membrane, the septum and the fascia.",
+            "List the four muscles with their origins, insertions and actions, and state that they share one nerve. Add the artery entering through the membrane and the nerve crossing it.",
+            "Finish with the continuations: the dorsalis pedis on the dorsum, the first web space for the nerve, and the two consequences that follow, the compartment syndrome and the foot drop."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "15.2",
+          "title": "Connect each fact to one consequence",
+          "items": [
+            "The closed sleeve gives the compartment syndrome. The shared nerve gives the compartment pattern of weakness. The first web space gives the sensory test. The pulse between two tendons gives the examination of the dorsalis pedis.",
+            "Each of these is one sentence that begins with a fact already stated. That is what makes an applied section read as reasoning rather than as a list.",
+            "The same sentences work in reverse in a clinical question. A finding points to a structure, and the structure's course and nerve supply narrow the possible sites."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "15.3",
+          "title": "Avoid the marking traps",
+          "items": [
+            "Do not say the deep fibular nerve supplies the evertors. It supplies peroneus tertius, which everts, but the fibularis muscles that produce most eversion are in the lateral compartment and are supplied by the superficial fibular nerve.",
+            "Do not describe the dorsalis pedis artery as a separate vessel with its own origin. It is the continuation of the anterior tibial artery after the retinaculum.",
+            "Do not forget the variations. An absent pulse and an absent artery are not the same statement, and a normal foot can lack the usual vessel."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Writing that the deep fibular nerve supplies the lateral compartment. It supplies the anterior compartment and peroneus tertius, which is the one evertor in that compartment."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Question",
+            "Include",
+            "Leave out"
+          ],
+          "rows": [
+            [
+              "Compartments of the leg",
+              "Fascia, two septa, bones, membrane",
+              "Long lists of muscles of the other compartments"
+            ],
+            [
+              "Anterior compartment contents",
+              "Four muscles, nerve, artery with relations",
+              "Procedural detail of fasciotomy"
+            ],
+            [
+              "Foot drop",
+              "The three sites and the discriminating tests",
+              "Named diseases without a mechanism"
+            ],
+            [
+              "Dorsum of the foot",
+              "Veins, tendons, brevis, artery and nerve territories",
+              "Operative approaches"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Use the sleeve, the contents and the continuations as the order.",
+        "Tie each consequence to a stated fact.",
+        "Name the variations instead of treating them as exceptions."
+      ],
+      "questions": [
+        "Why is it wrong to say the deep fibular nerve supplies the lateral compartment?",
+        "Why should the answer name the anterior tibial artery as the origin of the dorsalis pedis artery?"
+      ]
+    },
+    {
+      "num": 16,
+      "title": "Consolidate the compartment and the dorsum",
+      "summary": "This final part brings the sleeve, the muscles, the nerve, the artery and the dorsum into one account that can be recalled in order.<br>Read it as a rehearsal for answering, not as a summary to memorise.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "16.1",
+          "title": "Rebuild the compartment",
+          "items": [
+            "Start with the sleeve: deep fascia, two septa to the fibula, and the tibia, fibula and interosseous membrane completing the walls. That gives four compartments and one anterior space.",
+            "Add the four muscles, each with its origin, insertion and action, and note that all four share one nerve. Then add the artery entering through the membrane and leaving as the dorsalis pedis.",
+            "Finish with the nerve crossing the artery and reaching the first web space. The crossing is the detail that explains the changing relations in the leg."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "16.2",
+          "title": "Chain each fact to its consequence",
+          "items": [
+            "The closed sleeve explains the compartment syndrome. The shared nerve explains why the whole compartment fails together. The first web space explains the sensory test.",
+            "The artery on the membrane explains why it is the vessel compressed, and its small size explains why it can be sacrificed. The pulse between two tendons explains how it is found.",
+            "If you can state the fact, you can derive the consequence. That is the difference between memorising a list of conditions and understanding the region."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "16.3",
+          "title": "Avoid the recurring traps",
+          "items": [
+            "Do not exclude a compartment syndrome because the pulses are present. Do not diagnose a deep fibular nerve lesion without testing eversion and the first web space. Do not assume the dorsalis pedis pulse must be present.",
+            "Do not describe the dorsiflexors as a single muscle. Four muscles share the action and the nerve, and their insertions explain their individual movements.",
+            "Do not forget that the compartment can be compressed from outside. A cast is part of the differential, not a neutral detail."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Trap",
+            "Anatomical fact that corrects it"
+          ],
+          "rows": [
+            [
+              "Pulses present means no syndrome",
+              "Capillary perfusion fails long before arterial flow"
+            ],
+            [
+              "Foot drop equals common fibular lesion",
+              "Eversion and the sensory territory separate the sites"
+            ],
+            [
+              "Absent dorsalis pedis pulse means disease",
+              "The artery may be replaced by a perforating branch"
+            ],
+            [
+              "Dorsiflexion is one muscle",
+              "Four muscles share the action and the nerve"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The dorsalis pedis is a continuation, not a separate artery.",
+        "Peroneus tertius everts but is not a fibularis muscle.",
+        "Anatomy narrows the site; it does not make the diagnosis."
+      ],
+      "questions": [
+        "What single anatomical arrangement explains the anterior compartment syndrome?",
+        "How should a structure in this lesson be described to earn marks?"
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "part": 1,
+      "title": "The fascial sleeve and the four compartments",
+      "answers": [
+        "The deep fascia and the anterior intermuscular septum complete the ring, so the space is bounded on every side and cannot expand freely.",
+        "Both pass from the deep fascia to the fibula. The anterior septum separates the anterior from the lateral compartment and the posterior septum separates the lateral from the posterior compartment."
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The four muscles that lift the foot",
+      "answers": [
+        "Its tendon inserts on the medial side of the foot, at the medial cuneiform and the base of the first metatarsal, so its pull crosses to the medial border.",
+        "Extensor hallucis longus, because its tendon is the only one of the four that inserts on the distal phalanx of the great toe."
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The anterior tibial artery",
+      "answers": [
+        "Because it crosses the ankle under the extensor retinaculum and its relations change. Below that point it lies on the bones of the foot and is called the dorsalis pedis artery.",
+        "The artery may be replaced by a perforating branch of the fibular artery, so the foot is supplied without the usual vessel being present in the usual place."
+      ]
+    },
+    {
+      "part": 4,
+      "title": "The deep fibular nerve",
+      "answers": [
+        "It is the only patch of skin supplied by that nerve, so a deficit there cannot be explained by a neighbouring nerve.",
+        "The nerve enters the compartment laterally and the artery enters centrally, so their positions relative to each other change as both descend, and the nerve comes to lie medial to the artery below."
+      ]
+    },
+    {
+      "part": 5,
+      "title": "The dorsum of the foot",
+      "answers": [
+        "The deep fascia there is thin and not closed by bone and septa in the way the leg fascia is, so fluid is not held in a fixed volume.",
+        "The deep fibular nerve, through its medial branch. It is the only patch supplied by that nerve, so it localises a lesion."
+      ]
+    },
+    {
+      "part": 6,
+      "title": "The dorsalis pedis artery and its pulse",
+      "answers": [
+        "The artery runs immediately lateral to that tendon, so locating the tendon places the artery without any other reference.",
+        "Nothing directly. The two arteries follow separate routes, so each pulse must be examined and recorded on its own."
+      ]
+    },
+    {
+      "part": 7,
+      "title": "Anterior compartment syndrome: the mechanism",
+      "answers": [
+        "The pressure that stops capillary perfusion is much lower than the pressure needed to stop arterial inflow, so arterial flow continues while the tissue inside is starved.",
+        "Sensory fibres are more sensitive to ischaemia than motor fibres, so the sensory territory fails first."
+      ]
+    },
+    {
+      "part": 8,
+      "title": "Recognising the compartment syndrome",
+      "answers": [
+        "It stretches the dorsiflexors, which lie inside that compartment, so pain from the stretch is referred to the compartment rather than to the fracture.",
+        "It divides the deep fascia and the septum that close the compartment, so the space can expand and the pressure falls."
+      ]
+    },
+    {
+      "part": 9,
+      "title": "Chronic exertional compartment syndrome",
+      "answers": [
+        "Because the pressure rises with a predictable amount of muscular work inside a compartment that cannot expand, so the same workload reproduces it.",
+        "The tissue recovers when the pressure falls, so there is no residual swelling or tenderness to find at rest."
+      ]
+    },
+    {
+      "part": 10,
+      "title": "Foot drop: localising the lesion",
+      "answers": [
+        "The evertors are supplied by the superficial fibular nerve, which is the other terminal branch of the common fibular nerve, so a lesion below that division spares them.",
+        "Testing hip abduction, because gluteus medius is supplied by the superior gluteal nerve from the same root level, well above the fibula."
+      ]
+    },
+    {
+      "part": 11,
+      "title": "What the dorsiflexors do in walking",
+      "answers": [
+        "The patient lifts the knee to raise the foot clear of the ground, because the ankle can no longer do it.",
+        "They work eccentrically during every stance phase, producing force while lengthening, which is a demanding form of contraction."
+      ]
+    },
+    {
+      "part": 12,
+      "title": "Surface anatomy of the compartment",
+      "answers": [
+        "The compartment contains muscle, so the tenderness of a raised pressure is in the muscle belly, not on the subcutaneous surface of the tibia.",
+        "The nerve that runs inside the compartment supplies that skin, so its territory shows the effect of pressure at a distance."
+      ]
+    },
+    {
+      "part": 13,
+      "title": "Trauma, casts and tendon injuries",
+      "answers": [
+        "Because that position takes tension off the repaired extensor tendons while they heal.",
+        "Because a foot drop can be hidden if only the ankle is looked at, and a single toe may be the first movement to be lost."
+      ]
+    },
+    {
+      "part": 14,
+      "title": "The other three compartments",
+      "answers": [
+        "The evertors lie in the lateral compartment and are supplied by the superficial fibular nerve, which the common fibular lesion takes out and the deep fibular lesion spares.",
+        "The posterior tibial artery runs inside that compartment, so a rise in pressure there can compromise the vessel and its pulse."
+      ]
+    },
+    {
+      "part": 15,
+      "title": "Answering questions about this region",
+      "answers": [
+        "The lateral compartment is supplied by the superficial fibular nerve. The deep fibular nerve supplies the anterior compartment, including peroneus tertius, which everts but is not a fibularis muscle.",
+        "Because the dorsalis pedis is a continuation, not a separate vessel, and the statement shows that the course through the interosseous membrane and the leg is understood."
+      ]
+    },
+    {
+      "part": 16,
+      "title": "Consolidate the compartment and the dorsum",
+      "answers": [
+        "A closed sleeve of deep fascia, septa, bone and interosseous membrane around muscles that swell, so volume cannot escape and pressure rises.",
+        "Name it, give its position relative to the membrane, the bones and the neighbouring structures, then state the consequence that follows from that position."
+      ]
+    }
+  ],
+  "answer_intro": "Each group gives the anatomical explanation for the two self-test questions in its part."
+}

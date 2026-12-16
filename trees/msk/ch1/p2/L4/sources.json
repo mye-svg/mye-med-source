@@ -1,0 +1,36 @@
+[
+ {
+  "id": "GJ",
+  "url": "https://archive.org/stream/anatomyofhumanbo00grayrich/anatomyofhumanbo00grayrich_djvu.txt",
+  "title": "Full text of \"Anatomy of the human body\"",
+  "licence": "public domain: Henry Gray died in 1861, so the work is out of copyright in every life-plus-seventy jurisdiction; this is the 1918 twentieth edition, whose printing date is not itself the basis",
+  "licence_basis": "a page statement: the Internet Archive record states the publication date of this edition",
+  "retrieved": "2026-12-16",
+  "licence_src": "https://archive.org/details/anatomyofhumanbo00grayrich",
+  "licence_quote": "Publication date: 1918",
+  "covers": "the brachial fascia and its medial and lateral intermuscular septa; the anterior and posterior compartments of the arm; biceps, brachialis, coracobrachialis, triceps and anconeus with their attachments and nerve supply; pronator teres, brachioradialis and supinator; the boundaries, floor, roof and contents of the cubital fossa; the brachial artery and its profunda brachii, ulnar collateral and terminal branches; the median and radial nerve courses in the arm; the cephalic and basilic veins",
+  "fetched_bytes": 3931330,
+  "truncated": false,
+  "corpus_sha256": "dd773ef1ae6dd89e52c5cb2182ee1a1c2a33187d618a25f81bef75d5a766f547",
+  "corpus_file": "GJ.txt",
+  "corpus_verified": "title and licence line read in this lane",
+  "corpus_sha256_basis": "corpus file as held; NOT re-fetched today, so this hash proves only that the file has not changed since it was written"
+ },
+ {
+  "id": "MCV",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9205326/",
+  "title": "Median Cubital Vein Traveling Deep to the Bicipital Aponeurosis: Anatomical Description With Application to Venipuncture and Vascular Access in the Cubital Fossa",
+  "licence": "CC BY 4.0",
+  "licence_basis": "a page statement: the article's licence line names the Creative Commons Attribution licence",
+  "retrieved": "2026-12-16",
+  "licence_src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9205326/",
+  "licence_quote": "Creative Commons Attribution License, which permits unrestricted use",
+  "covers": "a published anatomical variation in which the median cubital vein passes deep to the bicipital aponeurosis",
+  "fetched_bytes": 14720,
+  "truncated": false,
+  "corpus_sha256": "06ce23acc28fda0e313e8c92c408878ece3f10d461fb97f09869772604be1261",
+  "corpus_file": "MCV.txt",
+  "corpus_verified": "title and licence line read in this lane",
+  "corpus_sha256_basis": "corpus file as held; NOT re-fetched today, so this hash proves only that the file has not changed since it was written"
+ }
+]

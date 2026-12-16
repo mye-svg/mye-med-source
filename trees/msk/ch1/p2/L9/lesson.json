@@ -1,0 +1,1068 @@
+{
+ "meta": {
+  "subject": "MSK",
+  "chapter": "Anatomy",
+  "chapter_no": 1,
+  "part": 2,
+  "part_lessons": 18,
+  "lesson": 9,
+  "title": "Forearm and Wrist Fractures",
+  "footer_left": "MYE_N  MSK ch1 p2 L9"
+ },
+ "contents": [
+  [
+   "1 Distal radial anatomy and the load-bearing surface",
+   "8 Late problems after a distal radial fracture"
+  ],
+  [
+   "2 Read a trauma image in an order you can repeat",
+   "9 Stiffness, pain and loss of hand use"
+  ],
+  [
+   "3 Colles pattern and dorsal displacement",
+   "10 Monteggia injury connects an ulnar injury to the elbow"
+  ],
+  [
+   "4 Associated injuries after a distal radius fracture",
+   "11 Galeazzi injury connects a radial fracture to the distal radioulnar joint"
+  ],
+  [
+   "5 Smith, rim and styloid patterns",
+   "12 Essex-Lopresti and longitudinal forearm stability"
+  ],
+  [
+   "6 Maintaining alignment after a clinical assessment",
+   "13 Compartment syndrome of the forearm is time-sensitive"
+  ],
+  [
+   "7 Pediatric wrist injuries and the open physis",
+   "14 Rehabilitation follows the assessed injury, not the calendar"
+  ]
+ ],
+ "intro_box": {
+  "kind": "def",
+  "label": "How to use this lesson",
+  "text": "Identify the fracture level, its alignment and its relationship to the joint above and below. Keep bone, circulation, nerve function and the soft tissues as separate observations. The clinical examples explain what tests and treatments are for, not how to reduce or manage an injury yourself."
+ },
+ "parts": [
+  {
+   "num": 1,
+   "title": "Distal radial anatomy and the load-bearing surface",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "1.1",
+     "title": "Draw the articular end in two views",
+     "items": [
+      "<b>Scaphoid and lunate surfaces.</b> The scaphoid facet is radial and the lunate facet is more ulnar. Sketch both concavities and the ridge between them before placing a fracture line. If a line enters either bearing surface, the injury has an intra-articular component. A central depression of the lunate facet is commonly called a die-punch pattern. This name concerns part of the joint surface; neither the term nor the outline specifies the state of the surrounding ligaments.",
+      "<b>Styloid and dorsal tubercle.</b> The radial styloid projects from the lateral end of the radius and is a site of ligament attachment. A fracture through it can extend into the wrist joint. Lister tubercle is a dorsal landmark that redirects the extensor pollicis longus tendon. Picture the tendon turning around the dorsal surface before heading toward the thumb. That relationship explains why delayed loss of thumb extension after a seemingly healed fracture raises a separate tendon question.",
+      "<b>Sigmoid notch and ulnar head.</b> The distal radioulnar joint is the contact of the ulnar head with the sigmoid notch. The triangular fibrocartilage complex helps stabilize this region and helps transmit load across the ulnar wrist. Distal fragmentation can affect the shape of the notch, while shortening can change the way the radius and ulna share a load. Distinguish the bony notch, the ulnar head, and the soft-tissue restraint as you build the sketch."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.2",
+     "title": "Compare height and angles precisely",
+     "items": [
+      "<b>Two angles need two views.</b> In a properly positioned frontal view, radial inclination describes the slope of the distal radial surface in relation to the shaft. In a proper lateral view, volar tilt describes the position of the articular surface relative to a reference perpendicular to the radial shaft. A change toward dorsal tilt is a sagittal finding. When a report gives an angle, identify its view before trying to compare it with another figure.",
+      "<b>Height and variance are lengths.</b> Radial height is a longitudinal measure involving the styloid and an ulnar reference on the distal radius. Ulnar variance compares the levels of the distal radius and ulna on a suitable frontal view. They do not simply substitute for each other, and rotation can influence apparent relationships. Record the method or the view before comparing measurements across examinations. In a schematic, use a double-headed line for length rather than an angle arc.",
+      "<b>Articular surface and shaft alignment.</b> Loss of radial height, a change in tilt and an articular step are separate descriptions. One fracture can show several, or mainly one. Make a small drawing of a smooth surface tipped as a unit, and another of a surface with a step but little overall tipping. The illustrations clarify why a single measurement cannot stand in for a full description of joint congruity."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "def",
+     "label": "Definition",
+     "text": "Distal radial fractures are common and follow both high and low energy trauma. The aim of treatment is to optimise functional recovery rather than to achieve particular radiological parameters, which is the standard the British Orthopaedic Association states for this injury: the film is a means, and the function of the hand is the end. (BOAST, The Management of Distal Radial Fractures)"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Feature",
+      "View or anatomical reference",
+      "Useful distinction"
+     ],
+     "rows": [
+      [
+       "Radial inclination",
+       "Frontal outline and radial shaft",
+       "Different from sagittal tilt"
+      ],
+      [
+       "Volar tilt",
+       "True lateral and radial shaft",
+       "Angle rather than length"
+      ],
+      [
+       "Height or ulnar variance",
+       "Frontal longitudinal landmarks",
+       "Specify which of the two length relationships is measured"
+      ],
+      [
+       "Lister tubercle",
+       "Dorsal distal radius",
+       "Tendon pulley rather than weight-bearing articular hollow"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Locate scaphoid and lunate surfaces on the radius.",
+    "Name view and reference before comparing a measurement.",
+    "The dorsal pulley and the distal radioulnar joint answer different questions."
+   ],
+   "questions": [
+    "What distinguishes a change in volar tilt from an articular step?",
+    "Why can a nearby distal radial fracture affect thumb extension after the fracture begins to heal?"
+   ],
+   "summary": "The distal radius receives the scaphoid and lunate and meets the ulnar head at its sigmoid notch.<br>Height, inclination and volar tilt describe different dimensions of the wrist."
+  },
+  {
+   "num": 2,
+   "title": "Read a trauma image in an order you can repeat",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "2.1",
+     "title": "Start with the projections and the bony cortex",
+     "items": [
+      "<b>Identify the image first.</b> Confirm side, level and projection. Frontal and lateral views are complementary; a lateral wrist view is useful for sagittal tilt only when the positioning is adequate for that purpose. In badly rotated views, apparent displacement can reflect projection. State when a needed view is not available rather than converting the appearance into a confident measurement.",
+      "<b>Follow each bone separately.</b> Trace the radius and ulna from a normal region into the area of concern. A break in one cortex can be less conspicuous than a large change in alignment, especially in a growing child. Observe the direction of the distal fragment relative to the proximal segment. The same fracture will sound different if the writer changes which fragment is the reference without saying so.",
+      "<b>Inspect the joint-bearing region.</b> A line that reaches the surface changes the questions about congruity, articular depression and gaps. A film can show some incongruities well and miss others. If additional imaging is clinically chosen, its purpose is to answer a particular bony or soft-tissue question. A detailed description is useful even before a named pattern is assigned."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.2",
+     "title": "Check both ends and record limits",
+     "items": [
+      "<b>Distal radioulnar alignment.</b> Compare the ulnar head and sigmoid notch on appropriate views. A distal ulnar styloid fracture can be a clue but does not prove instability. The radial shape, joint view and clinical assessment all matter. If the relationship is uncertain because the lateral is rotated, state that limitation rather than calling the head displaced from one view.",
+      "<b>Consider the elbow when appropriate.</b> A forearm shaft fracture or wrist pain associated with elbow trauma can involve a joint at the other end. Monteggia, Galeazzi and longitudinal injury patterns illustrate different combinations. When indicated, suitable images and clinical examination extend beyond the local point of maximal pain. Describe which joints were evaluated rather than applying the same label to all combined injuries.",
+      "<b>A written trauma summary.</b> Start with site and shaft or surface involvement. Add translation, angulation, shortening and other relevant geometry using named references. Then record any associated joint, nerve, perfusion or skin concern as a separate finding. This order lets the reader distinguish what the film shows from what a clinical examination or later image may be needed to establish."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "What has to be recorded at presentation, before any image is discussed: the mechanism of injury and the clinical findings, including skin integrity, circulation and sensation, with radiographic assessment as posteroanterior and lateral views centred on the wrist. If manipulation is indicated it should be done under regional anaesthesia by a suitably qualified practitioner rather than a local haematoma block, open fractures are debrided and stabilised under the open fracture standard, and the patient is referred to the fracture clinic and assessed within 72 hours. (BOAST, The Management of Distal Radial Fractures)"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Step",
+      "What to inspect",
+      "Common error"
+     ],
+     "rows": [
+      [
+       "Image quality",
+       "Side, level and adequate projections",
+       "Measuring tilt on a rotated lateral"
+      ],
+      [
+       "Fracture geometry",
+       "Cortex, fragments, length and joint extension",
+       "Substituting a nickname for the actual findings"
+      ],
+      [
+       "Associated joint",
+       "Wrist, distal radioulnar joint and elbow as indicated",
+       "Assuming the local image shows the whole forearm injury"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "State what the image actually covers.",
+    "Use a consistent fragment reference.",
+    "Read articular and adjacent joint relationships separately."
+   ],
+   "questions": [
+    "Why does a rotated lateral undermine a conclusion about dorsal tilt or ulnar head displacement?",
+    "How should a report handle elbow alignment when the available radiographs only show the wrist?"
+   ],
+   "summary": "Check the image and alignment before naming the fracture.<br>The joint surface, distal radioulnar relationship and the other end of the forearm need separate attention."
+  },
+  {
+   "num": 3,
+   "title": "Colles pattern and dorsal displacement",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "3.1",
+     "title": "Describe the classical pattern and its variants",
+     "items": [
+      "<b>Distal fragment dorsal.</b> A fall on an outstretched hand is a typical history. In the classic pattern the distal radial fragment is displaced and angled toward the back of the wrist. There can be impaction, shortening and dorsal comminution. A palpable or visible dinner-fork shape illustrates the overall contour; it cannot identify every fragment or decide if the joint surface remains intact.",
+      "<b>Keep the classical name narrow.</b> If a fracture also enters the radiocarpal surface, describe the articular extension rather than expecting the word Colles to carry it. A radiocarpal rim fracture with coupled carpal displacement is a different pattern from a classic isolated extra-articular injury. A useful report can mention a familiar term second, after the explicit bony and joint description.",
+      "<b>Shortening changes the ulnar side.</b> When the radius shortens, the relationship of the ulnar head to the distal radius and carpus can change. That helps explain ulnar-sided symptoms or distal radioulnar concerns after some distal radial injuries. The mechanism is different from a local fracture through the ulnar styloid. Document what has actually changed in the relative levels and the joint rather than treating all ulnar-sided findings as equivalent."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.2",
+     "title": "Read a spatial demonstration before applying the term",
+     "items": [
+      "<b>What the plate shows.</b> The frontal orientation view names the two forearm bones and radial articular end. The lateral view illustrates a distal radial fragment shifted dorsally relative to its shaft. The dorsal and volar labels belong to that lateral view only. It does not assign a measured angle or show an actual patient, skin contour, stability after reduction or the continuity of the distal radioulnar restraints. Read the plate as a naming aid and then go to the film for the four things it cannot show: the angle, the joint surface, the ulnar styloid and the state of the soft tissues."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/colles.png",
+     "num": "3.1",
+     "width": "836px",
+     "caption": "Distal radius and ulna with a lateral example of a dorsally displaced distal radial fragment, original teaching diagram, not to scale (section 3.2).",
+     "takeaway": "Name the distal fragment and the direction before deciding how to label the pattern. The distal radioulnar and radiocarpal relationships still need their own assessment."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Finding",
+      "Where to document it",
+      "Additional question beyond the figure"
+     ],
+     "rows": [
+      [
+       "Dorsal angulation or translation",
+       "Distal fragment compared with radial shaft",
+       "Does the fracture also enter the joint surface?"
+      ],
+      [
+       "Radial shortening",
+       "Relative lengths on an adequate view",
+       "Is distal radioulnar congruity preserved?"
+      ],
+      [
+       "Clinical deformity",
+       "External wrist silhouette",
+       "What are skin, nerve and perfusion findings?"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Dorsal is a direction, not a treatment plan.",
+    "Use separate language for articular extension.",
+    "The outside contour does not show the whole injury."
+   ],
+   "questions": [
+    "How does a classic Colles description establish direction?",
+    "Why can the same dorsal contour come with different wrist joint injuries?"
+   ],
+   "summary": "The classic Colles pattern is an extra-articular distal radius fracture with dorsal displacement or angulation of the distal fragment.<br>A familiar contour does not describe the articular, ulnar or neurovascular findings."
+  },
+  {
+   "num": 4,
+   "title": "Associated injuries after a distal radius fracture",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "4.1",
+     "title": "Check the ulnar side and carpus",
+     "items": [
+      "<b>Ulnar styloid.</b> Inspect the distal ulna in addition to the radius. A small styloid injury can coexist with acceptable radioulnar alignment; a fracture near its base may raise questions about support from the triangular fibrocartilage complex. Neither location alone determines clinical stability. Describe the bony finding and then report the joint examination or imaging that adds evidence.",
+      "<b>Carpal and ligament injury.</b> Wrist trauma can also injure the carpal bones or the ligaments linking them. Local tenderness away from the obvious fracture or unusual alignment can prompt a clinician to investigate further. A normal-looking distal radial alignment does not show every carpal relationship. Use appropriate evidence for the additional structure rather than claiming the obvious fracture explains all symptoms.",
+      "<b>Treat nerve symptoms as a separate finding.</b> The median nerve passes through the carpal tunnel. After a distal radius injury, swelling, displacement or other local changes can produce altered sensation or motor findings. A single early tingling complaint has several possible explanations, but progressive numbness, severe pain or weakness requires prompt assessment. Note the territory and trend rather than deciding the cause solely from the fracture nickname."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.2",
+     "title": "Record skin and circulatory concerns explicitly",
+     "items": [
+      "<b>Threatened skin or an open injury.</b> A wound can communicate with a fracture even if bone is not visible. Severe displacement can also place pressure on intact skin. These are clinical findings requiring timely professional assessment. A faint line on a radiograph cannot establish the condition of the skin. Do not ask a learner to probe a wound or press on a prominent fragment.",
+      "<b>Circulation can change.</b> Documented perfusion and nerve findings before and after professional treatment help identify a change. Perfusion is not reduced to whether a single pulse can be felt. Compare the appearance of the hand and findings from the appropriate examination. A worsening condition needs urgent clinical reassessment, not manipulation of the wrist by a patient or observer.",
+      "<b>Write three lines, not one global label.</b> Distinguish what was visible on the image, what was found by examination and what remains a concern because it has yet to be checked. For example, an ulnar styloid fracture is a bony observation, an abnormal distal radioulnar examination is a separate observation, and declining sensation is a separate urgency question. Keeping those findings independent helps the next reader choose the relevant evidence."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Associated structure",
+      "Example observation",
+      "Next separate question"
+     ],
+     "rows": [
+      [
+       "Ulnar styloid or fibrocartilage complex",
+       "Fracture at base or ulnar-sided symptoms",
+       "Is the distal radioulnar relationship stable?"
+      ],
+      [
+       "Median territory",
+       "New or changing sensation or weakness",
+       "Is the finding worsening and where is compression or injury suspected?"
+      ],
+      [
+       "Skin or circulation",
+       "Wound, pressure or perfusion change",
+       "How urgently does the limb need clinical reassessment?"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Look beyond the radius.",
+    "Describe nerve findings by territory and time.",
+    "An open injury does not require visible bone."
+   ],
+   "questions": [
+    "Does every ulnar styloid fracture prove distal radioulnar instability?",
+    "Why should a changing median sensory finding be documented separately from bony alignment?"
+   ],
+   "summary": "The same impact can involve the ulna, distal radioulnar restraints, carpus, nerve or skin.<br>Identify each affected tissue on its own evidence and document changes over time."
+  },
+  {
+   "num": 5,
+   "title": "Smith, rim and styloid patterns",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "5.1",
+     "title": "Sort the classic patterns by direction and surface",
+     "items": [
+      "<b>Classic Smith description.</b> The term commonly denotes a distal radius fracture with volar displacement or angulation of the distal fragment, classically without an intra-articular rim component. State the exact direction and whether the surface is involved. Flexion and extension mechanisms are useful teaching categories, but the history does not uniquely determine the geometry of a particular film.",
+      "<b>Volar or dorsal rim with carpal movement.</b> A Barton pattern involves a distal radial articular rim fracture with the carpus displaced or subluxed with the rim fragment. The rim can be volar or dorsal. Learn the coupled movement before choosing the label. A volar tilt description alone says nothing about whether the carpus remains related to the intact radial articular segment.",
+      "<b>Radial styloid and central depression.</b> A radial styloid fracture affects the outer portion of the distal radius. A die-punch pattern is a depression of a joint surface region, often the lunate facet. These patterns can be part of more complex injuries. Reporting only the nickname makes it harder to understand which bearing surface changed or where there may be associated carpal injury."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.2",
+     "title": "Separate description from questions about stability",
+     "items": [
+      "<b>Position can change under load.</b> An initially restored alignment can shift if the fragments and soft tissues cannot maintain their relationship. Comminution, quality of bone, articular involvement and other injury details contribute. A fracture name cannot guarantee that it will or will not redisplace. Describe the stability concern and how it is assessed during professional follow-up rather than promising one fixed course.",
+      "<b>A paired comparison shows why labels matter.</b> In one example, the whole distal fragment is tipped toward the palm without evidence of a rim carrying the carpus. In another, the carpus is displaced with a separate volar rim fragment. Both look volarly displaced, but the second is a different articular relationship. Start the report with what moved before applying Smith or Barton.",
+      "<b>Keep radiocarpal and distal radioulnar statements separate.</b> An articular rim injury concerns the radiocarpal joint. An abnormal relationship of the distal ulna to the radius concerns a neighboring joint. Both can change in a single fall. State each separately in an anatomy answer so the reader does not assume that the words wrist dislocation specify precisely which joint is affected."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Pattern",
+      "Defining feature in this teaching model",
+      "Separate detail to record"
+     ],
+     "rows": [
+      [
+       "Smith",
+       "Volar distal-fragment shift or tilt",
+       "Articular involvement, length and stability"
+      ],
+      [
+       "Barton",
+       "Rim injury with carried radiocarpal displacement",
+       "Volar or dorsal rim and joint alignment"
+      ],
+      [
+       "Styloid or surface depression",
+       "Regional articular or marginal injury",
+       "Which surface and which other injuries are seen"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Name direction before using the eponym.",
+    "A rim fragment carrying the carpus is a separate relationship.",
+    "Apparent alignment is not the same as stability over time."
+   ],
+   "questions": [
+    "What finding makes a volar Barton's pattern different from simple volar angulation?",
+    "Why is a post-treatment alignment image not a complete prediction of later alignment?"
+   ],
+   "summary": "Volar displacement is not simply a mirror label for every joint-involving injury.<br>Describe the distal fragment, the articular rim and whether the carpus follows a rim fragment."
+  },
+  {
+   "num": 6,
+   "title": "Maintaining alignment after a clinical assessment",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "6.1",
+     "title": "Compare the types of support without prescribing them",
+     "items": [
+      "<b>Nonoperative support.</b> Splints and casts can support a selected fracture while healing proceeds. The choice may depend on displacement, how well alignment can be maintained, swelling and clinical follow-up. The appliance supports an assessed injury; it does not diagnose stability. A new increase in pain, numbness or perfusion concerns while in a device requires clinical assessment.",
+      "<b>Internal fixation.</b> A plate or other internal device can help hold chosen fragments in relation. The aim is a combination of appropriate alignment, joint congruity and enough stability for the individual injury plan. A plate on an X-ray does not mean tendon function or bone union is complete. Hardware location relative to nearby tendons can also matter when new symptoms develop later.",
+      "<b>External fixation and other methods.</b> A frame outside the limb can support alignment through fixation to bone and may be considered in particular injury contexts, often with attention to surrounding tissues. Temporary and definitive uses differ. No method corresponds automatically to one eponym or one angle. It is more useful to explain what each support tries to achieve than to tie it to a simplified injury label."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.2",
+     "title": "Keep the treatment decision patient-specific",
+     "items": [
+      "<b>Describe decision inputs.</b> The clinician considers joint involvement, displacement, stability, age and functional demands, existing health conditions, swelling and associated injury. Patient priorities can change the balance of treatment choices. A fixed radiographic number from one guideline or study is not a universal rule across the whole population. Reporting the actual measurements is still useful because it makes the decision reviewable.",
+      "<b>Check for urgent competing questions.</b> Skin threat, an open injury, progressive neurological findings or poor perfusion can be more immediately important than assigning a familiar fracture name. In a real injury these concerns need qualified evaluation. The educational role of a drawing is to show why the surrounding structures matter without directing a reduction, a cast application or a change of load.",
+      "<b>Alignment and early motion are separate outcomes.</b> After professional treatment, the team can assess whether the bones hold a suitable position and separately guide active use of joints not needing restriction. The timing and type of activity depend on the injury and the care plan. Do not translate a visible bone bridge or absence of severe pain into permission to return to loading."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Support category",
+      "Purpose it can serve",
+      "Separate issue still to assess"
+     ],
+     "rows": [
+      [
+       "Splint or cast",
+       "Hold alignment and protect selected injury",
+       "Tolerance, swelling and stability over time"
+      ],
+      [
+       "Internal support",
+       "Maintain selected fragment relationships",
+       "Joint, nerve, tendon and wound findings"
+      ],
+      [
+       "External support",
+       "Maintain length or alignment in selected settings",
+       "Soft-tissue context and ongoing clinical care"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Describe what a support is for, not what every patient must receive.",
+    "A restored position can change later.",
+    "New symptoms under a support are worth reassessment."
+   ],
+   "questions": [
+    "What is the distinction between restoring and maintaining alignment?",
+    "What does a plate seen on a radiograph not directly demonstrate?"
+   ],
+   "summary": "Splints, casts, internal fixation and external fixation have different purposes and constraints.<br>Choice depends on the fracture, the soft tissues, the patient and the expected functional outcome."
+  },
+  {
+   "num": 7,
+   "title": "Pediatric wrist injuries and the open physis",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "7.1",
+     "title": "Read cortex, metaphysis and growth plate separately",
+     "items": [
+      "<b>A torus or buckle injury.</b> Compression can buckle part of the cortex near the metaphysis without the complete pattern of a two-cortex break. The cortex is deformed at one site while the rest of the bone can remain aligned. Different management of a confirmed torus fracture is one reason the classification matters. If there is a cortical break or concern for a different pattern, the care decision needs reassessment.",
+      "<b>Greenstick and complete injuries.</b> In a greenstick injury one side breaks while the opposite side bends; a complete injury extends through both cortices. A growing bone can also bow without a clear cortical break. Evaluate the whole forearm when the examination or history suggests it. A subtle cortical change should not distract from the relationships at the joints.",
+      "<b>Physeal injury.</b> The physis lies between epiphysis and metaphysis. Some injuries run mainly through the plate, while others extend into neighboring bone or the joint. A cartilage region may not be fully represented on a plain film, so clinical findings still matter. The open plate is normal anatomy; the relationship of a line, widening or displacement to it is the injury question."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.2",
+     "title": "Compare growth potential and follow-up questions",
+     "items": [
+      "<b>Remodeling has limits.</b> Remaining growth, the injured bone and location, the direction of deformity and joint involvement influence remodeling. Growth is not a guarantee that a pediatric fracture will correct every deformity or avoid follow-up. A specialist can assess what alignment is acceptable for the particular injury and child. A diagram of an open physis cannot predict an individual's later axis.",
+      "<b>Torus guidance is category-specific.</b> For an accurately diagnosed distal radius torus fracture, guidance such as NICE recommends against a rigid cast. That recommendation should not be applied to every fracture in a child or every vaguely subtle image. Clinical assessment and correct classification come first. The explanation is about why models of stability differ, not instructions for unsupervised treatment.",
+      "<b>What the plate shows.</b> The distal radial physis is drawn between shaft-side metaphysis and the epiphysis. The paired diagrams place a metaphyseal buckle on one side and a schematic physeal course on the other. Their shapes are visual examples, not radiographic diagnostic thresholds. Check cortex and growth plate separately before concluding whether injury involves the joint surface."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/physis.png",
+     "num": "7.1",
+     "width": "836px",
+     "caption": "Locations of a metaphyseal buckle and an injury involving an open distal radial physis, original teaching diagram, not to scale (section 7.2).",
+     "takeaway": "A buckle deforms the cortex in the metaphysis. A physeal injury involves the growth plate; its course into adjacent regions still needs separate description."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Pattern",
+      "Primary structure",
+      "Next question"
+     ],
+     "rows": [
+      [
+       "Torus",
+       "Local metaphyseal cortical buckling",
+       "Is the classification confidently supported?"
+      ],
+      [
+       "Greenstick or complete",
+       "One cortex with bending, or both cortices",
+       "What is the alignment and is the rest of the forearm involved?"
+      ],
+      [
+       "Physeal injury",
+       "Growth plate, sometimes extending beyond it",
+       "Which adjacent tissues and joint surfaces are involved?"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Read each cortex and the physis separately.",
+    "Do not generalize a torus pathway to complete or physeal fractures.",
+    "Remaining growth can help remodeling but is not a guarantee."
+   ],
+   "questions": [
+    "How does a torus injury differ anatomically from a complete fracture?",
+    "Why describe whether a line extends out of the physis?"
+   ],
+   "summary": "Growing bone can buckle, bend, break through both cortices or sustain physeal injury.<br>The correct category depends on the tissue and line, not simply the child's age."
+  },
+  {
+   "num": 8,
+   "title": "Late problems after a distal radial fracture",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "8.1",
+     "title": "Compare bone geometry and neighboring joints",
+     "items": [
+      "<b>Malunion is healing in altered position.</b> A fracture can unite with residual shortening, altered tilt or surface incongruity. Effects on wrist function depend on the geometry, remaining motion, tissue tolerance and patient needs. A number on a healed film is not itself a disability measure. Describe what changed compared with the prior image and what functional problems the patient reports.",
+      "<b>Distal radioulnar symptoms can persist.</b> Rotation can feel restricted or painful when the distal radius and ulna no longer share a suitable relationship or when their soft-tissue restraints are injured. A person can regain wrist flexion yet still have trouble with rotation. Record those tasks separately rather than summarizing all movement as wrist stiffness. The joint itself and the triangular fibrocartilage complex may need appropriate assessment.",
+      "<b>Articular changes and symptoms.</b> Incongruity within the radiocarpal joint can alter load distribution and may contribute to later joint change. Plain imaging and symptoms do not always progress together. Comparing clinical function over time makes a description more useful than stating that any radiographic change necessarily causes pain. Document what is actually limiting use."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.2",
+     "title": "Look for a new tendon or nerve finding",
+     "items": [
+      "<b>Extensor pollicis longus.</b> New difficulty extending the thumb's interphalangeal joint can raise concern about the dorsal tendon. The tendon travels near Lister tubercle and can be affected in some fracture or fixation settings. Examine it as a separate soft-tissue question instead of assuming the finding is covered by a normal fracture healing report. A nerve deficit can also alter thumb actions, depending on the pattern.",
+      "<b>Median symptoms can outlast or follow the injury.</b> Numbness or altered function in median distribution can occur around the time of fracture care or later. Sudden or progressive numbness, pain or weakness calls for appropriate clinical assessment. The cause is not necessarily the same as an earlier symptom that disappeared. Record which features are new rather than copying the initial examination forward.",
+      "<b>Preserve the timeline.</b> A day-one observation, a finding after a change in alignment and a new issue after weeks of use are not the same. State the sequence when considering a complication. For example, a late loss of one thumb action is different from a global early limitation of a painful wrist. Timing and distribution make the concern more useful to a clinician."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Late change",
+      "Main tissue question",
+      "Distinguish from"
+     ],
+     "rows": [
+      [
+       "Tilt or shortening after union",
+       "Altered geometry or malunion",
+       "Function measured separately from alignment"
+      ],
+      [
+       "Difficulty rotating forearm",
+       "Distal radioulnar joint and supporting tissues",
+       "Simple limitation of wrist flexion/extension"
+      ],
+      [
+       "Loss of isolated thumb extension",
+       "Dorsal tendon or relevant nerve pathway",
+       "Imaging proof of fracture union"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Union may not restore the original geometry.",
+    "The motion that is lost can focus the anatomy question.",
+    "New nerve or tendon symptoms should be documented with timing."
+   ],
+   "questions": [
+    "Why is a healed bone image not sufficient to explain a new loss of thumb extension?",
+    "How can radial shortening change the ulnar side of the wrist?"
+   ],
+   "summary": "Healing can leave altered alignment or cause separate problems around the tendon, nerve or distal radioulnar joint.<br>The time course and specific lost function help identify which tissue needs attention."
+  },
+  {
+   "num": 9,
+   "title": "Stiffness, pain and loss of hand use",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "9.1",
+     "title": "Distinguish regions and types of motion",
+     "items": [
+      "<b>Fingers are separate from the wrist.</b> A wrist injury can lead to hand swelling and difficulty making a fist even when the finger joints were not fractured. Loss of finger extension, wrist flexion and forearm rotation describe different movements. A useful account names the task and affected region. A global label such as stiff hand gives less guidance about what should be assessed.",
+      "<b>Active compared with passive motion.</b> Active movement depends on an intact tendon, muscle effort, available joint range and pain. Passive restriction can reflect swelling, stiffness or guarding and is measured by a qualified examiner in context. Compare movements that ask distinct anatomical questions rather than forcing the injured hand to reproduce every symptom.",
+      "<b>Attribute pain carefully.</b> Pain after fracture is common, but new worsening, disproportionate or persistent pain may prompt assessment for a complication. Soft-tissue irritation, nerve compression and regional pain conditions have different implications. Do not decide that pain is simply expected because the original film showed a fracture. The course and associated signs are important."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.2",
+     "title": "Recognize chronic and urgent concerns as different",
+     "items": [
+      "<b>A complex regional pain pattern.</b> Persistent regional pain can occur with combinations of altered sensation, color or temperature, sweating or swelling, and motor or tissue changes. These features raise a clinical question and do not establish a diagnosis from one symptom. Assessment also considers other causes. A learner should recognize when a pattern needs specialist evaluation rather than assigning it casually.",
+      "<b>Guard against a dangerous new change.</b> Severe escalating pain, new numbness or weakness, or color and perfusion change after injury deserves prompt professional reassessment. Early dangerous swelling is different from ordinary stiffness noticed weeks later. Keep urgency based on change and clinical context. Do not compare the intensity of pain to another person's injury as a way to dismiss symptoms.",
+      "<b>Restore movement according to the clinical plan.</b> Therapists and clinicians can guide motion and later loading while protecting the healing injury. The timing depends on stability, surgery, symptoms and other findings. A person can ask what joints may move, what resistance is allowed and which symptoms warrant contact. This lesson gives no exercise dosage or clearance timetable."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Reading a distal radial fracture as an adult injury with a smaller patient. NICE's guidance applies to both children under 16 and adults unless it says otherwise, and several of its recommendations turn on whether the growth plate has closed, with the age at which that happens varying between people, so skeletal maturity is a judgement made in practice and not a date on a chart. A pediatric wrist injury therefore needs the maturity question answered explicitly rather than assumed from the age. (NICE NG38, Fractures non-complex)"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Observation",
+      "First useful description",
+      "What else guides assessment"
+     ],
+     "rows": [
+      [
+       "Several joints stiff",
+       "Identify which joints and time course",
+       "Swelling, immobilization and actual joint range"
+      ],
+      [
+       "Pain with unusual sensory or skin changes",
+       "Describe combinations and progression",
+       "Consider complications and alternatives clinically"
+      ],
+      [
+       "One motion suddenly lost",
+       "Name joint and action",
+       "Separate tendon and neurological questions"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Record individual movements rather than one broad stiffness label.",
+    "Persistent regional pain and sudden progressive symptoms are different questions.",
+    "Motion and load should follow the care plan."
+   ],
+   "questions": [
+    "Why might a patient show poor wrist motion but normal motion in some finger joints?",
+    "What makes a new loss of one action different from a stable pattern of global stiffness?"
+   ],
+   "summary": "Limitation after immobilization can reflect pain, swelling, tissue stiffness or a specific complication.<br>Report the pattern before deciding which part of the limb needs more assessment."
+  },
+  {
+   "num": 10,
+   "title": "Monteggia injury connects an ulnar injury to the elbow",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "10.1",
+     "title": "Understand the two components",
+     "items": [
+      "<b>The ulna sets part of the forearm geometry.</b> An ulnar shaft fracture or plastic deformation in a child can change the relationship between the radius and ulna. The radial head can then be displaced from its normal articulation with the capitulum. Describe both elements. Writing only that there is an ulnar fracture leaves a crucial joint question unanswered.",
+      "<b>Check the elbow relationship.</b> A line through the proximal radius is commonly checked against the capitulum on suitable views. Positioning and skeletal maturity can limit reliability. If that relationship looks uncertain or abnormal, do not dismiss it based on the label of the shaft injury. Conversely, do not use a poorly drawn or projected line as the only evidence of dislocation.",
+      "<b>Direction is not constant.</b> The radial head can displace in different directions with different associated ulnar patterns. Teaching classifications organize the directions and fracture configurations. They do not replace a description of what actually moved. State the relationship between the head and capitulum and describe the visible ulnar findings separately."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.2",
+     "title": "Ask what else can change",
+     "items": [
+      "<b>Nerve relationships.</b> Structures of the radial nerve near the elbow, including its deep branch, can be affected in this region. Use documented motor findings instead of predicting a deficit in every case. Distinguish whether the question concerns the fracture, the joint or the nerve. Each can change over time or after clinical treatment.",
+      "<b>Two outcomes need confirmation.</b> Treatment aims to restore the ulnar geometry and the radial head relationship, but one should not assume that one automatically guarantees the other. Children's injury patterns and adult injury patterns may differ in clinical management. The important educational principle is to verify both components rather than teach a reduction or automatic device choice.",
+      "<b>Missed diagnosis can come from the image field.</b> If only a segment of the ulna is shown, the most obvious fracture may be described without ever evaluating the radial head. An image that does not include or adequately show the joint is not a normal joint result. In a useful case report say which joint relationship was seen and which view or examination is needed to resolve any concern."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Component",
+      "Where to inspect",
+      "Independent question"
+     ],
+     "rows": [
+      [
+       "Ulnar fracture or bowing",
+       "Ulnar shaft on adequate views",
+       "How are length and alignment affected?"
+      ],
+      [
+       "Radial head displacement",
+       "Elbow and capitulum",
+       "What direction and how reliable is the projection?"
+      ],
+      [
+       "Motor or sensory finding",
+       "Relevant nerve examination",
+       "Is there a change after initial assessment?"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Monteggia pairs ulna with radial head.",
+    "Include the elbow in the reasoning even if forearm pain dominates.",
+    "Bone alignment and nerve function are separate results."
+   ],
+   "questions": [
+    "Which joint relationship is abnormal in a Monteggia pattern?",
+    "Why is a normal-looking shaft view that does not show the elbow insufficient?"
+   ],
+   "summary": "The Monteggia pattern pairs an ulnar fracture or deformation with radial head dislocation.<br>The elbow must be looked at directly even when the obvious change is in the shaft."
+  },
+  {
+   "num": 11,
+   "title": "Galeazzi injury connects a radial fracture to the distal radioulnar joint",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "11.1",
+     "title": "Trace the radius into the distal complex",
+     "items": [
+      "<b>Radial shaft fracture.</b> The radial injury frequently lies in the distal portion of the shaft, with details that vary. Look at the visible fracture, then follow the distal radius to the ulnar notch. The disruption can change the relationship between the ulnar head and radius. Do not call every distal radius fracture with ulnar discomfort a Galeazzi injury.",
+      "<b>Distal radioulnar findings.</b> Widening, malalignment of the ulnar head, a styloid fracture or a change in relative length can raise concern. A rotated lateral can mislead. Report which evidence is present instead of merging the signs into a single interchangeable test. Stability is a clinical and imaging question, not the same as one measurement of widening.",
+      "<b>Pediatric equivalent.</b> In a child, the distal ulnar physis can be injured in a related pattern rather than simply reproducing the adult joint injury. The open plate is a different possible site of failure. Both the radius and ulnar side need careful examination. It is not sufficient to assume that every child will remodel any residual deformity or that every adult management pathway applies."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.2",
+     "title": "Read the plate, then compare the paired questions",
+     "items": [
+      "<b>What the plate shows.</b> The frontal sketch places a break in the radial shaft. The inset compares a congruent distal radioulnar relationship with a schematic example of a dorsal ulnar shift, one possible direction. The two findings belong to different anatomical levels. It does not reproduce an X-ray or identify the tissues torn in a real injury."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/galeazzi.png",
+     "num": "11.1",
+     "width": "836px",
+     "caption": "Radial shaft injury with a schematic distal radioulnar alignment comparison, original teaching diagram, not to scale (section 11.2).",
+     "takeaway": "Follow the radial shaft to the distal ulnar notch and check the joint separately. Describe the direction only when the view supports it."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Component",
+      "Correct level",
+      "Additional assessment question"
+     ],
+     "rows": [
+      [
+       "Radial shaft break",
+       "Forearm",
+       "Is radius length, rotation or alignment altered?"
+      ],
+      [
+       "Ulnar head relative to notch",
+       "Distal radioulnar joint",
+       "Is the relationship congruent and stable on appropriate assessment?"
+      ],
+      [
+       "Open physis in a child",
+       "Distal ulnar growth region",
+       "Is the physis itself a possible site of injury?"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Galeazzi pairs radius with distal radioulnar disruption.",
+    "Skeletal maturity changes the injury possibilities.",
+    "Do not declare stability from one apparently restored contour."
+   ],
+   "questions": [
+    "Which pair defines the Galeazzi pattern?",
+    "How can a child show a related injury pattern without the same distal joint displacement seen in an adult?"
+   ],
+   "summary": "The Galeazzi pattern pairs a radial shaft fracture with distal radioulnar joint disruption.<br>The named joint is at the wrist, not the radiocapitellar joint at the elbow."
+  },
+  {
+   "num": 12,
+   "title": "Essex-Lopresti and longitudinal forearm stability",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "12.1",
+     "title": "Follow the force and the connected structures",
+     "items": [
+      "<b>Interosseous membrane.</b> The membrane connects radius and ulna along the shafts, with fiber groups that help transfer load and contribute to longitudinal stability. It is not a substitute for either joint. A map of the forearm should therefore show the proximal joint, shaft connection and distal joint as three parts of a related system.",
+      "<b>Classical injury combination.</b> Essex-Lopresti classically describes a fractured radial head with disruption of the interosseous membrane and distal radioulnar injury. Definitions of acute injuries in the literature vary. For teaching, preserve the three regions of concern and describe exactly what is known in each. The shorthand is most useful when it prompts examination beyond the visible radial head fracture.",
+      "<b>Proximal radial migration.</b> With failure of longitudinal restraint, the radius can shift proximally relative to the ulna. This can change ulnar variance and load distribution at the wrist. The change is not always obvious immediately. Compare the proximal and distal relationships and recognize the limits of one normal-looking initial wrist image when there is continued clinical concern."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.2",
+     "title": "Distinguish the longitudinal pattern from other paired injuries",
+     "items": [
+      "<b>Monteggia starts from a different pairing.</b> An ulnar injury plus radial head dislocation is the hallmark comparison. The distal wrist still may need attention depending on the history, but the pattern's defining association is not membrane disruption with a radial head fracture. Specify the head's actual fracture or displacement rather than using the same phrase for both.",
+      "<b>Galeazzi focuses on a different break.</b> A radial shaft fracture can disrupt the distal radioulnar joint without the characteristic proximal head fracture and longitudinal findings of Essex-Lopresti. The shared distal region is why exact descriptions matter. A good comparison names the bone and level of the fracture before naming the neighboring joint or membrane.",
+      "<b>Clinical vigilance across the whole limb.</b> Wrist pain or tenderness after injury involving the radial head can be useful information even if the wrist image is not clearly abnormal. The treating team decides what examination or imaging is appropriate. A learner should report the clue and identify its anatomical significance rather than undertaking an instability maneuver on an injured forearm."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Pattern",
+      "Principal fracture or deformation",
+      "Associated relationship to assess"
+     ],
+     "rows": [
+      [
+       "Monteggia",
+       "Ulna",
+       "Proximal radial head alignment"
+      ],
+      [
+       "Galeazzi",
+       "Radial shaft",
+       "Distal radioulnar joint, or relevant pediatric physeal injury"
+      ],
+      [
+       "Essex-Lopresti",
+       "Radial head",
+       "Interosseous membrane plus distal radioulnar stability"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A radial head injury can extend beyond the elbow.",
+    "Loss of longitudinal restraint alters loading at the wrist.",
+    "Use a three-region comparison rather than an isolated label."
+   ],
+   "questions": [
+    "What three regions make up the classical Essex-Lopresti concern?",
+    "Why may new wrist symptoms matter when the first fracture was found at the elbow?"
+   ],
+   "summary": "The radial head, interosseous membrane and distal radioulnar restraints help preserve alignment along the forearm.<br>A radial head fracture can be part of a broader longitudinal injury extending to the wrist."
+  },
+  {
+   "num": 13,
+   "title": "Compartment syndrome of the forearm is time-sensitive",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "13.1",
+     "title": "Recognize the separate tissue problem",
+     "items": [
+      "<b>Pressure and circulation.</b> Bleeding or swelling in a relatively confined compartment can raise pressure around muscles and nerves and interfere with blood supply to those tissues. An artery may still transmit a palpable pulse. Perfusion in the compartment and pulsation in a larger vessel must be explained separately. This distinction matters even when the skin color looks reassuring at first.",
+      "<b>Clinical observations can evolve.</b> Worsening pain or pain with gentle passive stretch assessed by a clinician can raise concern. Tension, altered sensation or new weakness can add evidence, but presentations vary. Waiting for a complete cluster of late signs can delay care. A patient, caregiver or student should not provoke a painful maneuver to decide whether help is needed.",
+      "<b>Risk may change around treatment.</b> The injury, soft-tissue swelling and external constraints can change the setting over time. The treating team may need to reassess after professional intervention or during observation. A normal early assessment is not a guarantee about later conditions. A clear timeline lets the clinician tell whether symptoms are new, unchanged or worsening."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.2",
+     "title": "Separate suspicion from confirmation and action",
+     "items": [
+      "<b>An examination can be limited.</b> Pain reporting, sedation, age and associated trauma can affect what can be assessed. Clinical teams use repeat examinations and, where indicated, pressure measurements. There is no home pressure threshold or symptom count that reliably clears the condition. State what is unknown if an observation cannot be made rather than assuming the finding is normal.",
+      "<b>Tissue damage can be lasting.</b> Severe loss of tissue perfusion can injure muscles and nerves. A late ischemic contracture is a consequence of serious injury, not a sign to wait for. Effective management depends on timely clinical recognition and treatment by appropriately trained teams. The anatomy explanation concerns why time and independent tissue assessment matter.",
+      "<b>Recognize urgent change.</b> Severe escalating pain, new neurological findings or deterioration in limb appearance after trauma warrant urgent professional attention. Mention what changed and when. This is not a request to loosen or remove a device without guidance, to test sensation by causing pain, or to wait until pulse is absent. If the situation is concerning, act on the need for qualified care."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Observation",
+      "What it contributes",
+      "Important distinction"
+     ],
+     "rows": [
+      [
+       "Escalating pain or concerning clinical stretch finding",
+       "May alert clinician to worsening tissue pressure",
+       "A single negative observation cannot rule it out"
+      ],
+      [
+       "Palpable pulse",
+       "A larger artery is transmitting pulsation",
+       "Does not measure compartment perfusion"
+      ],
+      [
+       "New weakness or sensory change",
+       "Potential evolving tissue problem",
+       "Requires urgent clinical reassessment"
+      ]
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "Suspected compartment syndrome is an emergency. Seek urgent professional assessment; do not wait for a missing pulse or test an injured limb at home."
+    }
+   ],
+   "keypoints": [
+    "Tissue perfusion can fail despite a pulse.",
+    "Document changes and examination limits.",
+    "Do not wait for late signs when there is concern."
+   ],
+   "questions": [
+    "Why can a patient with compartment syndrome still have a detectable pulse?",
+    "What is the value of a second clinical assessment after an earlier normal one?"
+   ],
+   "summary": "Rising pressure in a closed fascial compartment can impair tissue perfusion.<br>A palpable pulse and an apparently acceptable fracture image do not rule it out."
+  },
+  {
+   "num": 14,
+   "title": "Rehabilitation follows the assessed injury, not the calendar",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "14.1",
+     "title": "Record the course in useful stages",
+     "items": [
+      "<b>Early review.</b> A clinician can ask whether the limb remains comfortable enough, supported and well perfused, whether symptoms are changing, and if alignment needs to be checked. A visit prompted by new symptoms is different from routine follow-up. Document the question that applies rather than using a fixed timetable for every injury.",
+      "<b>During healing.</b> A team may guide movement of permitted joints to reduce stiffness while the injured tissues remain protected. Compare finger actions, wrist motion, rotation and use of the hand separately. The relevant restriction depends on the injury and treatment. A diagram should not be read as permission to increase resistance or stop using prescribed support.",
+      "<b>Later function and return.</b> Radiographic union and readiness for a particular task are distinct decisions. Grip, range, pain, endurance and the demands of an activity can change the practical plan. Ask which tasks the person needs to return to and what the clinician has actually cleared. A useful account links measured findings to that goal without promising a universal timeline."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.2",
+     "title": "Write an evidence-based follow-up summary",
+     "items": [
+      "<b>Name the condition that changed.</b> If a previously functional movement is now lost, identify the joint or tendon action and when the change first appeared. If the primary issue is difficulty using the hand over time, note the tasks and whether passive range and swelling were assessed. These descriptions make it easier to separate a specific complication from generalized stiffness.",
+      "<b>Recheck associated anatomy as appropriate.</b> A forearm injury can affect both the elbow and distal radioulnar relationship. State what was assessed initially and what remains a concern. In the history of a radius shaft fracture, a new distal radioulnar symptom warrants its own description. Do not copy forward a normal observation without noting that it pertains to an earlier time.",
+      "<b>Work through two reports.</b> The first reports satisfactory alignment with new loss of thumb extension. The second reports improved daily use but residual loss of rotation. In the first, tendon or nerve questions remain despite reassuring bone position. In the second, motion and distal radioulnar questions may remain even if some tasks improved. A report should make those differences visible.",
+      "<b>What a good note looks like six weeks on.</b> It states the injury, the treatment given and the date of the last film, then the examination as three separate lines: what the patient can do, what still hurts and what has changed since the last visit. It names the joint above and the joint below when the injury crosses both, records the tendon actions that were tested by name rather than as a grade, and says which activity the patient is asking to return to, because the answer for a keyboard and the answer for a ladder are not the same. It ends with what would bring the patient back sooner than planned: new weakness, new numbness, a change in the shape of the limb, or pain that is worse at rest than it was at the last visit. A note written that way can be read by the next clinician in a minute and answers the question the patient actually came with."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Follow-up domain",
+      "Useful evidence",
+      "Separate issue"
+     ],
+     "rows": [
+      [
+       "Alignment",
+       "Clinical imaging when indicated",
+       "Symptoms and tissue health can change independently"
+      ],
+      [
+       "Motion and strength",
+       "Named tasks and examination over time",
+       "Does not establish fracture union by itself"
+      ],
+      [
+       "Return to specific load",
+       "Care plan and requirements of the task",
+       "No universal calendar applies"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Ask which problem the follow-up is checking.",
+    "Preserve new symptoms as new findings.",
+    "Return to load is separate from a favorable film."
+   ],
+   "questions": [
+    "Why can a patient have reasonable bone alignment and still require a tendon assessment?",
+    "What should a return-to-activity discussion establish beyond the date of injury?"
+   ],
+   "summary": "Follow-up separates alignment, tissue health and return of function.<br>Timing and allowed activity depend on the care plan and changes at each visit."
+  }
+ ],
+ "answers": [
+  {
+   "part": 1,
+   "title": "Distal radial anatomy and the load-bearing surface",
+   "answers": [
+    "Volar tilt is the orientation of the articular surface as a whole in the sagittal plane. An articular step is an uneven relationship between parts of that surface. One can occur without much change in the other. Describe both if the available images show each adequately.",
+    "Extensor pollicis longus changes direction around Lister tubercle and runs near the dorsal fracture region. Tendon injury or later rupture can alter active thumb extension independently of the state of bony union. Loss of the action can also have other causes, so the tendon question needs appropriate clinical assessment."
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Read a trauma image in an order you can repeat",
+   "answers": [
+    "Rotation changes how the contours project, so apparent shift can reflect the viewing angle. An adequate projection or other clinical evidence is needed to make a reliable comparison. A report can describe the suspicion and the limitation without calling it confirmed.",
+    "It should say that the elbow was not assessed on those images. If the history or fracture pattern raises a forearm-wide question, further clinical examination and suitable imaging may be appropriate. The wrist view is not evidence of normal elbow alignment."
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Colles pattern and dorsal displacement",
+   "answers": [
+    "It uses the distal radial fragment as the subject and relates it to the more proximal shaft. Dorsal movement is toward the back of the hand in the appropriately oriented lateral view. Translation and tilt can be described separately if both occur.",
+    "A contour summarizes the visible shape but does not show where the line runs across the radiocarpal surface or the distal radioulnar joint. Different fractures can have similar external silhouettes, so the component findings need to be established independently."
+   ]
+  },
+  {
+   "part": 4,
+   "title": "Associated injuries after a distal radius fracture",
+   "answers": [
+    "No. A styloid fracture identifies an associated bony injury and can raise a stability question, but additional joint evidence is needed. Exact location, symptoms, radial geometry and the clinical examination contribute to interpretation.",
+    "A nerve can become affected even when bony alignment looks improved. The territory and timing matter to urgent reassessment and can point to mechanisms distinct from alignment itself."
+   ]
+  },
+  {
+   "part": 5,
+   "title": "Smith, rim and styloid patterns",
+   "answers": [
+    "A volar rim fragment is part of the articular surface and the carpus is displaced with it. Simple angulation of the distal segment does not describe that coupled radiocarpal injury. The report should make the articular relationship explicit.",
+    "It shows the position at the time of that image. Fragment support, injury features, tissue conditions and the treatment all influence whether alignment is maintained. Comparison over time when clinically indicated answers a different question."
+   ]
+  },
+  {
+   "part": 6,
+   "title": "Maintaining alignment after a clinical assessment",
+   "answers": [
+    "Restoring alignment changes fragment position at a particular time. Maintaining it is the ability to hold an acceptable position during healing under the chosen management plan. These are separate clinical questions.",
+    "It shows an internal device and its position relative to visible bone. It does not establish union, active tendon function, absence of neurovascular concern, or clearance for load. Those require their own evidence and appropriate advice."
+   ]
+  },
+  {
+   "part": 7,
+   "title": "Pediatric wrist injuries and the open physis",
+   "answers": [
+    "A torus injury is a localized compression-related buckle of cortical bone. A complete fracture crosses both cortices. Those patterns typically differ in stability and should be distinguished by appropriate clinical assessment.",
+    "The extension tells you whether metaphysis, epiphysis or an articular surface is also involved. It affects the description and helps a clinician consider joint and growth consequences. The plate's presence alone does not establish the pattern."
+   ]
+  },
+  {
+   "part": 8,
+   "title": "Late problems after a distal radial fracture",
+   "answers": [
+    "Union describes bony repair, not movement of extensor pollicis longus or its nerve supply. Dorsal tendon injury can occur even when the fracture has begun to unite. The new deficit needs its own clinical assessment.",
+    "Shortening changes the relative levels of radius and ulna and can alter load at the ulnar wrist and distal radioulnar relationships. Its functional effect depends on other tissues and actual observed movement, not the measured length alone."
+   ]
+  },
+  {
+   "part": 9,
+   "title": "Stiffness, pain and loss of hand use",
+   "answers": [
+    "The joints and their restrictions differ. Wrist immobilization, swelling and fracture pain can affect the wrist more than some fingers, while separate tendon or nerve problems can affect a selected motion. A region-specific record is therefore more useful than one limb-wide label.",
+    "Sudden loss of a particular action can point to a discrete tendon, muscle or nerve issue and should be interpreted with its timing. General stiffness may involve several tissues and arise gradually. The patterns warrant different questions rather than one assumed cause."
+   ]
+  },
+  {
+   "part": 10,
+   "title": "Monteggia injury connects an ulnar injury to the elbow",
+   "answers": [
+    "The radial head is displaced from its normal radiocapitellar relationship in association with the ulnar injury. The direction varies and should be named. The label is not determined by an ulnar fracture alone.",
+    "It does not assess the relationship of the radial head to the capitulum. The most obvious local deformity can distract from a distant joint injury. Appropriate images and examination can answer that separate question."
+   ]
+  },
+  {
+   "part": 11,
+   "title": "Galeazzi injury connects a radial fracture to the distal radioulnar joint",
+   "answers": [
+    "A radial shaft fracture and a disrupted distal radioulnar relationship. Compare that with Monteggia, which involves the ulna and radial head at the elbow. Describe both elements of the pattern.",
+    "The open distal ulnar physis can be a site of failure. Its injury can accompany a radial shaft fracture in a related pediatric pattern. Assess the ulnar growth region as well as the joint itself."
+   ]
+  },
+  {
+   "part": 12,
+   "title": "Essex-Lopresti and longitudinal forearm stability",
+   "answers": [
+    "The radial head, the interosseous membrane and the distal radioulnar joint are the three regions. Different studies and cases describe varying evidence at each. The learner should identify which component is established and which needs assessment.",
+    "A longitudinal injury can alter the relationship of the radius to the ulna across the entire forearm. Wrist symptoms can be a clue to the distal component or altered loading and should not be dismissed because the primary image showed a proximal break."
+   ]
+  },
+  {
+   "part": 13,
+   "title": "Compartment syndrome of the forearm is time-sensitive",
+   "answers": [
+    "A larger artery can still carry a pulse while local pressure compromises perfusion of muscle and nerve tissue. The pulse is therefore not a clearance test. The clinical assessment addresses a different physiological question.",
+    "Pressure and symptoms may evolve after the initial injury or treatment. Repeating an appropriate assessment establishes whether the limb changed. It is especially important when the first examination had limitations or a new concern arises."
+   ]
+  },
+  {
+   "part": 14,
+   "title": "Rehabilitation follows the assessed injury, not the calendar",
+   "answers": [
+    "A tendon can be irritated, torn or otherwise unable to transmit force despite improvement of the fracture alignment. The location, timing and lost action help define the next assessment. The bony result should not be used to dismiss the change.",
+    "It should establish the condition of healing, what function and symptoms remain, the demands of the activity and the restrictions or progression set by the treating team. Time alone is not enough to clear a specific task."
+   ]
+  }
+ ],
+ "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers. The answers explain the anatomical reasoning, not just the names."
+}

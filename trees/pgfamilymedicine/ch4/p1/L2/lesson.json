@@ -1,0 +1,1310 @@
+{
+ "meta": {
+  "subject": "Family Medicine",
+  "chapter": "Common chronic diseases",
+  "chapter_no": 4,
+  "part": 1,
+  "lesson": 2,
+  "title": "Lipids and the Total-Risk Conversation",
+  "footer_left": "MYE_N  Family Medicine ch4 p1 L2"
+ },
+ "contents": [
+  [
+   "1 Risk, not numbers: why the single cholesterol figure fails",
+   "2 Building the score: what the calculator reads"
+  ],
+  [
+   "3 Reading a score out loud: the conversation with numbers",
+   "4 The threshold and the middle band"
+  ],
+  [
+   "5 Established disease: the patient who needs no score",
+   "6 The statin, honestly"
+  ],
+  [
+   "7 Muscle symptoms and the nocebo evidence",
+   "8 Who gets which dose, and the groups with their own rule"
+  ],
+  [
+   "9 Targets and escalation: what happens after the first prescription",
+   "10 The rest of the panel: triglycerides and the secondary causes"
+  ],
+  [
+   "11 Familial hypercholesterolaemia: recognising the one diagnosis that changes a family",
+   "12 The cascade: turning one diagnosis into a family's protection"
+  ],
+  [
+   "13 The lifestyle underneath, with honest numbers",
+   "14 The annual review, and the family that keeps coming back"
+  ]
+ ],
+ "parts": [
+  {
+   "num": 1,
+   "title": "Risk, not numbers: why the single cholesterol figure fails",
+   "summary": "A cholesterol result on its own says very little about what will happen to this patient.<br>The decision that matters is the ten-year risk of an event, and the lipid result is one input to it.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "1.1",
+     "title": "What the number does not say",
+     "items": [
+      "<b>Two patients, one result.</b> A total cholesterol of 6.4 mmol/L in a fit non-smoking woman of 45 and in a smoking man of 62 with a treated pressure are the same number and completely different futures, and a consultation that treats the number treats them identically.",
+      "<b>The number is a factor, not a diagnosis.</b> Cholesterol is one of several inputs that combine into the chance of an infarct or a stroke over the next decade, and its weight depends on everything else the patient carries.",
+      "<b>Age dominates the calculation.</b> Risk rises steeply with age, so an identical lipid profile carries a far higher ten-year risk at 70 than at 40, which is why the same result can justify treatment in one patient and watchful review in another."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.2",
+     "title": "The decision the risk makes possible",
+     "items": [
+      "<b>Treatment follows the total risk.</b> The score sorts the work: the high-risk patient is offered the drug with its absolute benefit stated, the low-risk patient is offered the lifestyle advice and the reassurance, and the middle band is where the conversation earns its time. [NG238]",
+      "<b>Established disease needs no score.</b> A patient who has had an infarct or a stroke is treated because of the history, not because a calculator agreed, and no risk figure is needed to justify the drug. [NG238]",
+      "<b>The patient is shown the calculation.</b> A score the patient can see, with the chance of an event and the chance after treatment side by side, turns a prescription into a decision they made, and a decision the patient made is the one that survives the first side effect."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.3",
+     "title": "Where the old habit came from",
+     "items": [
+      "<b>The number was once the target.</b> Practices were audited on cholesterol values, so the value became the aim, and a patient whose result fell was congratulated whether or not their risk had changed.",
+      "<b>The arithmetic exposed it.</b> Treating a low-risk patient's number produces a benefit too small to measure over a decade, while the same drug in a high-risk patient prevents events that would otherwise have happened, so the number-led habit spent effort where it bought least.",
+      "<b>The current approach is not softer.</b> It is harder work: the clinician has to gather the inputs, show the score, discuss the absolute benefit and record the patient's decision, and the consultation is longer than writing a repeat prescription."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Patient",
+      "Cholesterol",
+      "Ten-year risk",
+      "The decision"
+     ],
+     "rows": [
+      [
+       "Woman of 45, non-smoker, normal pressure",
+       "6.4 mmol/L",
+       "Low",
+       "Lifestyle, review the score as the inputs change"
+      ],
+      [
+       "Man of 62, smoker, treated pressure",
+       "6.4 mmol/L",
+       "Above the treatment line",
+       "Statin with the absolute benefit stated, and smoking cessation as the larger prize"
+      ],
+      [
+       "Man of 68, previous infarct",
+       "4.1 mmol/L on treatment",
+       "Established disease",
+       "High-intensity statin regardless of the current level"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Cholesterol is one input to a ten-year risk, and the same value means different things in different patients.",
+    "Treatment decisions follow the total cardiovascular risk, with the drug offered above the treatment line and lifestyle offered to everyone.",
+    "A patient with established cardiovascular disease is treated on the history, not on a score.",
+    "The score is shown to the patient with and without treatment, because the decision belongs to them.",
+    "A number-led consultation spends effort where it buys least and misses the patient who would have gained most."
+   ],
+   "questions": [
+    "A 47-year-old woman asks whether her cholesterol of 6.3 needs a tablet. Explain what you would need before answering, and why the number alone cannot answer her.",
+    "Explain in two sentences why treating a low-risk patient's cholesterol produces a benefit that is hard to demonstrate, while the same drug in a high-risk patient prevents events."
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Building the score: what the calculator reads",
+   "summary": "The risk tool is a formula fed by ordinary practice data, and knowing its inputs tells you both how to use it and where it fails.<br>It is a starting point for a conversation, not a verdict on a patient.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "2.1",
+     "title": "The inputs",
+     "items": [
+      "<b>The familiar variables.</b> Age, sex, smoking status, blood pressure and its treatment, diabetes, the lipid ratio, ethnicity, body mass index and deprivation are combined into a ten-year estimate, and most of them are already in the record.",
+      "<b>The newer variables matter.</b> Severe mental illness, regular corticosteroid use, atypical antipsychotics, a diagnosis of lupus, migraine and erectile dysfunction are carried by the current tool because the older one ignored them and underestimated risk in those groups. [NG238]",
+      "<b>Missing fields inflate the score.</b> The tool can overestimate risk when fields are left blank, so a score built on half a record is a reason to complete the record rather than to prescribe."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.2",
+     "title": "Who the tool is for",
+     "items": [
+      "<b>The age range is part of the tool.</b> The current calculator is intended for people aged 25 to 84 without established cardiovascular disease, and it is also the tool to use for people with type 2 diabetes in that age range. [NG238]",
+      "<b>Some groups are high risk without it.</b> People with type 1 diabetes, people with chronic kidney disease and people with familial hypercholesterolaemia are treated as high risk on the diagnosis, because the tool was not validated in those populations. [NG238]",
+      "<b>Above 84 the tool stops.</b> For people aged 85 and older the decision is clinical, and treatment is considered rather than calculated. [NG238]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.3",
+     "title": "Where the score is blind",
+     "items": [
+      "<b>Family history of early disease.</b> A father with an infarct at 48 raises the patient's risk in a way the score reflects only partly, which is why the history is taken and written down even when the score is comfortable.",
+      "<b>Single severe factors.</b> A markedly raised cholesterol, a very high pressure or a strong family pattern can justify treatment that a population formula would not, and the clinical judgement sits on top of the number rather than under it.",
+      "<b>Deprivation is read from the postcode.</b> The tool uses area deprivation as a proxy, which captures the average of a neighbourhood rather than the circumstances of a household, and the consultation can hear what the postcode cannot."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Situation",
+      "The tool",
+      "The decision"
+     ],
+     "rows": [
+      [
+       "Age 25 to 84, no cardiovascular disease",
+       "Ten-year risk score",
+       "Treatment above the line, lifestyle for everyone"
+      ],
+      [
+       "Type 2 diabetes, age 25 to 84",
+       "The same tool",
+       "The score informs a decision that also weighs the diabetes itself"
+      ],
+      [
+       "Type 1 diabetes, chronic kidney disease, familial hypercholesterolaemia",
+       "Not used",
+       "Treated as high risk on the diagnosis"
+      ],
+      [
+       "Age 85 and older",
+       "Not used",
+       "Consider treatment clinically, weighing frailty and preference"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The risk tool reads age, sex, smoking, pressure, diabetes, lipids, ethnicity, body mass and deprivation, plus the newer variables for mental illness, steroids and inflammatory disease.",
+    "Missing fields can inflate the estimate, so an incomplete record is completed rather than acted on.",
+    "The tool covers ages 25 to 84 without established disease, including people with type 2 diabetes.",
+    "Type 1 diabetes, chronic kidney disease and familial hypercholesterolaemia are high risk on the diagnosis and do not need a score.",
+    "Clinical judgement sits on top of the number for family history and for single severe risk factors."
+   ],
+   "questions": [
+    "A 39-year-old man with type 1 diabetes has a ten-year score of 4%. Explain why the score does not settle his treatment.",
+    "A colleague calculates a risk score with the smoking field left blank. Explain what the number now means and what you would do about it."
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Reading a score out loud: the conversation with numbers",
+   "summary": "A percentage means nothing to most patients until it becomes a count of people like them.<br>The skill is translating the score into a picture the patient can weigh, with and without treatment.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "3.1",
+     "title": "Frequencies beat percentages",
+     "items": [
+      "<b>Say it per hundred.</b> A ten-year risk of 12% becomes twelve of a hundred people like you having an infarct or a stroke in the next ten years, and the sentence is understood immediately where the percentage was not.",
+      "<b>Say what treatment does to that count.</b> The same picture with treatment shows the count falling, and the size of the fall is the benefit, which is the only number that matters to the decision.",
+      "<b>Keep the denominator honest.</b> The count describes people like the patient, not the patient, and saying so protects the patient from reading a promise into an average."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.2",
+     "title": "Showing the picture",
+     "items": [
+      "<b>Two bars, one question.</b> The bar chart of risk with and without treatment is the consultation's instrument, because it shows the decision rather than the disease, and the patient can see which bar they prefer.",
+      "<b>Relative reductions sound bigger.</b> A quarter fewer events sounds impressive and a fall from twelve to nine in a hundred sounds modest, and both describe the same trial, so the absolute form is the honest one to lead with.",
+      "<b>The benefit scales with the baseline.</b> The same relative effect produces a large absolute gain in a high-risk patient and a small one in a low-risk patient, which is why the score comes before the drug rather than after it."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.3",
+     "title": "The lifetime score for the young",
+     "items": [
+      "<b>Ten years is a short window at 35.</b> A young patient with several risk factors can score below the treatment line and still face decades of accumulated exposure, and the lifetime tool exists to show that. [NG238]",
+      "<b>Its job is motivation, not prescription.</b> The lifetime estimate is used to inform the discussion and to motivate change in people under 40 with risk factors, and it does not predict the effect of treatment. [NG238]",
+      "<b>The conversation changes shape.</b> With a young patient the subject becomes the next thirty years and the changes that alter them, and the drug is parked until the ten-year score or the clinical picture earns it."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "What is said",
+      "What the patient hears",
+      "What to add"
+     ],
+     "rows": [
+      [
+       "Your risk is 12%",
+       "A number without a referent",
+       "Twelve in a hundred people like you over ten years"
+      ],
+      [
+       "Treatment cuts your risk by a quarter",
+       "A promise, and a large one",
+       "From twelve in a hundred to about nine, so three events avoided per hundred treated"
+      ],
+      [
+       "Your risk is low",
+       "Reassurance, sometimes false comfort",
+       "Low now, and the inputs are what keep it low, so we review them"
+      ]
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.4",
+     "title": "Recording the conversation",
+     "items": [
+      "<b>Write the score and the decision.</b> The record carries the calculated risk, the treatment offered, what the patient decided and why, so the next clinician reads a decision rather than guessing at one.",
+      "<b>A refusal is a decision, not a gap.</b> A patient who declines the drug after seeing the picture has made an informed choice, and the note says so, with the offer to revisit it at the next review.",
+      "<b>The picture can be shown again.</b> The same chart at the annual review, with the patient's own numbers updated, is a stronger argument for staying on treatment than any repetition of the advice."
+     ]
+    }
+   ],
+   "keypoints": [
+    "Translate the percentage into a count of people per hundred over ten years.",
+    "Show the count with and without treatment, because the difference is the benefit.",
+    "Lead with the absolute reduction, since the relative one flatters the same evidence.",
+    "The lifetime score is for motivation in younger patients and does not predict treatment effect.",
+    "Record the score, the offer and the patient's decision, so a refusal reads as a choice rather than an omission."
+   ],
+   "questions": [
+    "A patient is told his risk is 15% and asks what that means for him personally. Write the two sentences you would say, with the treatment effect included.",
+    "Explain why a lifetime risk estimate is offered to a 36-year-old with a low ten-year score, and what it must not be used for."
+   ]
+  },
+  {
+   "num": 4,
+   "title": "The threshold and the middle band",
+   "summary": "One line decides who is offered the drug, and the work is in the patients near it.<br>Below the line the decision is still open when the patient wants treatment or the risk is plainly underestimated.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "4.1",
+     "title": "The line",
+     "items": [
+      "<b>Ten per cent over ten years.</b> A ten-year risk at or above that line is the point at which a moderate-intensity statin is offered for primary prevention, with the absolute benefit stated. [NG238]",
+      "<b>The offer is not a rule for the patient.</b> The threshold tells the clinician whom to offer treatment to, and the patient decides, which is why the conversation comes before the prescription rather than after it.",
+      "<b>Above 84 the line does not apply.</b> For people aged 85 and older treatment is considered, weighing frailty, comorbidity and what the patient wants, and the calculator is not the arbiter. [NG238]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.2",
+     "title": "Below the line, when treatment is still right",
+     "items": [
+      "<b>The informed preference.</b> A patient below the line who has seen the numbers and wants the drug is not to be ruled out on the score alone, and their preference is a legitimate basis for treatment. [NG238]",
+      "<b>The underestimated patient.</b> A family history of early disease, a risk factor the tool does not carry, or a clinical picture that reads worse than the number is a reason to treat below the line. [NG238]",
+      "<b>The very high single factor.</b> A markedly raised cholesterol in a young patient is treated on its own merits, and the score is irrelevant to a decision the lipid result has already made."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.3",
+     "title": "Working the middle band",
+     "items": [
+      "<b>Most of the work sits here.</b> Patients within a few points of the line are where the consultation changes outcomes, because the same conversation moves some of them across it and confirms others comfortably below.",
+      "<b>The revisitable decision.</b> A patient just below the line is reviewed as the inputs change, and a new diagnosis of diabetes or a rise in pressure moves them across without any new lipid result.",
+      "<b>The recorded plan.</b> The note says what would change the decision, so the next review is a check rather than a fresh start."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Band",
+      "The offer",
+      "What the note says"
+     ],
+     "rows": [
+      [
+       "Well below the line, no additional factors",
+       "Lifestyle, and the inputs reviewed",
+       "The score, the advice given and when it will be recalculated"
+      ],
+      [
+       "Near the line, or with a factor the tool misses",
+       "A discussion of treatment with the absolute benefit",
+       "The factors weighed and the patient's preference"
+      ],
+      [
+       "At or above the line",
+       "A statin offered with the benefit stated",
+       "The score, the offer and the decision"
+      ],
+      [
+       "Established disease",
+       "Treatment on the history",
+       "The event and the drug, no score needed"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A ten-year risk of 10% or more is where a statin is offered for primary prevention.",
+    "A patient below the line who wants treatment after seeing the numbers can be treated.",
+    "A family history of early disease or a factor the tool misses justifies treatment below the line.",
+    "Patients near the line are reviewed as their inputs change, because the decision moves with them.",
+    "Above 84 the decision is clinical and weighs frailty and preference, not the calculator."
+   ],
+   "questions": [
+    "A 58-year-old man has a score of 9% and a father who had an infarct at 52. Explain what you would offer and how you would justify it.",
+    "A patient at 11% says he would rather not take a tablet. What do you record, and what do you offer at the next review?"
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Established disease: the patient who needs no score",
+   "summary": "A previous infarct, a stroke or a stent settles the question before any calculator is opened.<br>The work in these patients is the dose, the adherence and the review, not the arithmetic.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "5.1",
+     "title": "What counts as established disease",
+     "items": [
+      "<b>The history is the indication.</b> A myocardial infarct, an angina diagnosis with demonstrated disease, a stroke or transient ischaemic attack, peripheral arterial disease and a coronary revascularisation all place the patient in the treated group. [NG238]",
+      "<b>The current cholesterol does not change it.</b> A patient after an infarct with a normal lipid result is still treated, because the disease is the risk and the number is a measure of how well treatment is working.",
+      "<b>The same is true of the equivalents.</b> Aortic disease and carotid disease carry the same implication, and a patient who has had one vascular event is treated for the whole vascular tree rather than for the territory that announced itself."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.2",
+     "title": "The dose that follows",
+     "items": [
+      "<b>High intensity from the start.</b> A high-intensity statin is offered to people with established cardiovascular disease whatever their cholesterol level, because the trials that produced the benefit used the higher dose. [NG238]",
+      "<b>No titration from below.</b> The primary-prevention habit of starting at a moderate dose and reviewing does not apply here, and starting low in a patient who has already had an event wastes the years when protection matters most.",
+      "<b>The exceptions are narrow.</b> Intolerance, a drug interaction, frailty and the patient's informed refusal are the reasons to use less, and each of them is recorded with its reason rather than left as a quiet omission. [NG238]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.3",
+     "title": "Where a score would mislead",
+     "items": [
+      "<b>Risk tools are for people without disease.</b> Applying a primary-prevention calculator to a patient after an infarct produces a number that understates what has already happened and invites an argument about whether treatment is needed.",
+      "<b>The question changes from whether to how well.</b> In established disease the consultation is about the dose, the adherence, the side effects and the lipid target, and the patient's own experience of the drug is the main input.",
+      "<b>The secondary prevention target is explicit.</b> Treatment aims at a low-density lipoprotein cholesterol of 2.0 mmol/L or less, or a non-high-density lipoprotein cholesterol of 2.6 mmol/L or less, and the review checks the level against that aim. [NG238]"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Question",
+      "Primary prevention",
+      "Established disease"
+     ],
+     "rows": [
+      [
+       "Is treatment needed?",
+       "Decided by the total risk",
+       "Settled by the history"
+      ],
+      [
+       "Starting dose",
+       "Moderate intensity, reviewed",
+       "High intensity from the start"
+      ],
+      [
+       "What the review checks",
+       "The inputs, the score and the decision",
+       "The lipid level against the target, adherence and side effects"
+      ],
+      [
+       "Target",
+       "A relative reduction in non-high-density lipoprotein cholesterol",
+       "An absolute low-density lipoprotein or non-high-density lipoprotein level"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A previous infarct, stroke, revascularisation or peripheral arterial disease is the indication, whatever the current cholesterol.",
+    "Established disease is treated with a high-intensity statin from the start, not titrated up from a moderate dose.",
+    "The exceptions are intolerance, interaction, frailty and informed refusal, and each is recorded with its reason.",
+    "A primary-prevention score has no place in a patient who already has disease.",
+    "Secondary prevention aims at a low-density lipoprotein cholesterol of 2.0 mmol/L or less, or non-high-density lipoprotein cholesterol of 2.6 mmol/L or less."
+   ],
+   "questions": [
+    "A patient six months after a stroke has a low-density lipoprotein cholesterol of 1.9 mmol/L on a moderate-dose statin. Explain what you would do and why the level does not settle it.",
+    "Explain why a primary-prevention risk score is the wrong instrument in a patient with a previous infarct, and what replaces it."
+   ]
+  },
+  {
+   "num": 6,
+   "title": "The statin, honestly",
+   "summary": "The benefit is real, the harms are real, and both are smaller in absolute terms than most patients expect.<br>The honest conversation is the intervention that keeps the patient on the drug.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "6.1",
+     "title": "The benefit column",
+     "items": [
+      "<b>The relative effect is roughly constant.</b> Lowering low-density lipoprotein cholesterol reduces cardiovascular events by a proportion that holds across the trials, which means the absolute benefit depends entirely on how much risk the patient started with.",
+      "<b>The absolute numbers are modest and worth saying.</b> In a patient at high risk the drug prevents several events per hundred treated over a decade; in a patient at low risk it prevents a fraction of one, and both statements are true of the same drug.",
+      "<b>Protection fades when the drug stops.</b> The benefit is maintained by continuing treatment, which makes the first prescription the start of a long arrangement rather than a course with an end."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.2",
+     "title": "The harm column",
+     "items": [
+      "<b>Muscle symptoms are common in report and rare in cause.</b> A minority of patients report aches, most settle with a pause, a lower dose or a different statin, and the serious muscle injury is rare and watched for by a blood test when symptoms demand it.",
+      "<b>The diabetes signal is small and dose related.</b> A slight rise in the chance of being diagnosed with diabetes appears at the margin of the trials, and in most patients the cardiovascular benefit outweighs it.",
+      "<b>The interactions are ordinary.</b> Some drugs, some foods including grapefruit juice and some supplements interfere with statins, and the conversation covers them before the first prescription rather than after the first problem. [NG238]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.3",
+     "title": "The conversation that keeps people on the drug",
+     "items": [
+      "<b>Name the harms first.</b> A patient told only about benefit meets the first ache with a sense of betrayal, while a patient warned that aches are possible and usually solvable meets it as a problem to be managed.",
+      "<b>Give the stopping rule.</b> The patient who knows they can stop and be reviewed is far more willing to start, and the review converts a stop into a switch rather than a permanent abandonment.",
+      "<b>Do not argue with a decision.</b> A patient who declines after an honest conversation has made an informed choice, and pressure produces a prescription that is quietly not taken."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "What the patient asks",
+      "The honest answer",
+      "The number to give"
+     ],
+     "rows": [
+      [
+       "How much does it help me?",
+       "It depends on your starting risk, which is why we calculated it",
+       "The absolute reduction for this patient's own score"
+      ],
+      [
+       "Will it give me aches?",
+       "Some people report them, most settle with a change",
+       "A minority report, and most continue on a regimen they tolerate"
+      ],
+      [
+       "Will I have to take it forever?",
+       "The protection fades if it stops, so yes, for as long as the risk remains",
+       "Reviewed annually rather than presented as irrevocable"
+      ],
+      [
+       "Can I try diet first?",
+       "Diet helps and the drug is not an alternative to it",
+       "Both, with the drug's benefit stated separately"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The relative reduction in events is roughly constant, so the absolute benefit scales with the patient's starting risk.",
+    "Muscle symptoms are commonly reported and usually solved by a pause, a lower dose or a different statin.",
+    "The small diabetes signal is dose related and usually outweighed by the cardiovascular benefit.",
+    "Name the harms before the first prescription, and give the stopping rule, because both improve adherence.",
+    "Grapefruit juice, some drugs and some supplements interact with statins and are covered in the first conversation."
+   ],
+   "questions": [
+    "A patient at 14% ten-year risk asks what the tablet will do for him. Write the answer with the absolute benefit included.",
+    "Explain why telling a patient about muscle aches before the first prescription increases rather than decreases the chance they stay on treatment."
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Muscle symptoms and the nocebo evidence",
+   "summary": "Most statin aches are not caused by the statin, and the way the ache is handled decides whether the patient stays protected.<br>The protocol is simple and the conversation around it is the treatment.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "7.1",
+     "title": "Before the first prescription",
+     "items": [
+      "<b>Ask about previous muscle symptoms.</b> A history of persistent generalised unexplained muscle pain, tenderness or weakness, whether or not it followed a previous lipid-lowering drug, is asked about before treatment starts. [NG238]",
+      "<b>Measure the enzyme when the history is positive.</b> A creatine kinase level is measured in that situation, and the result sets the starting dose rather than blocking treatment. [NG238]",
+      "<b>The thresholds are written down.</b> A level more than five times the upper limit of normal is re-measured after seven days, and if it is still that high the statin is not started; a raised level below that threshold means starting at a lower dose. [NG238]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.2",
+     "title": "When the ache arrives",
+     "items": [
+      "<b>Date the symptom.</b> When the ache started, what it feels like, what makes it worse and whether it followed a dose change are the questions that separate a statin effect from an unrelated strain.",
+      "<b>Pause, then re-challenge.</b> For a troublesome ache the drug is paused and the patient is reviewed, and the re-challenge at a lower dose, on alternate days or with a different statin rescues most patients who need treatment.",
+      "<b>Measure only when the ache is real.</b> A creatine kinase level in a patient with genuine muscle symptoms, and not in an asymptomatic patient on treatment, is the sensible use of the test, and a mild rise without symptoms does not stop the drug."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.3",
+     "title": "The nocebo evidence",
+     "items": [
+      "<b>Blinded re-challenge is the evidence.</b> When patients who reported aches on a statin are given the drug and a placebo without knowing which, most report the same symptoms on the placebo, which is what a nocebo effect looks like when it is measured.",
+      "<b>Say it kindly and without accusation.</b> The patient's ache is real whatever caused it, and the sentence that works names the finding as a reason to test rather than as a suggestion that the patient imagined it.",
+      "<b>The test is the answer.</b> A blinded trial of the drug against nothing, arranged with the patient, settles the question for that patient, and many who expected to fail the test find they tolerate treatment."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "The situation",
+      "The action",
+      "The reason"
+     ],
+     "rows": [
+      [
+       "Previous unexplained muscle symptoms",
+       "Measure creatine kinase before starting",
+       "The level decides the starting dose"
+      ],
+      [
+       "Enzyme more than five times normal",
+       "Re-measure after seven days; do not start if unchanged",
+       "The serious muscle injury is what the test is for"
+      ],
+      [
+       "Ache on treatment, enzyme normal",
+       "Pause, then re-challenge at a lower dose or another statin",
+       "Most patients are rescued rather than excluded"
+      ],
+      [
+       "Ache with a large enzyme rise",
+       "Stop and investigate",
+       "A rare but important harm"
+      ],
+      [
+       "Ache that also occurred on placebo in a blinded trial",
+       "Reassure and continue",
+       "The symptom was not caused by the drug"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Ask about previous unexplained muscle symptoms before the first prescription, and measure creatine kinase if the history is positive.",
+    "An enzyme level more than five times normal is re-measured after seven days, and treatment is not started if it persists.",
+    "A raised level below that threshold means starting at a lower dose, not avoiding treatment.",
+    "For an ache on treatment the sequence is pause, review, then re-challenge at a lower dose, alternate days or a different statin.",
+    "Blinded re-challenge shows most reported aches occur on placebo too, and saying so kindly keeps patients on the drug."
+   ],
+   "questions": [
+    "A patient on a statin reports thigh aching at six weeks with a normal creatine kinase. Set out your next three steps and what each is for.",
+    "A patient says her neighbour's muscles were destroyed by a statin. Explain how you would answer her without dismissing the concern."
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Who gets which dose, and the groups with their own rule",
+   "summary": "Two doses cover most of the work: a moderate one for prevention and a high one for disease.<br>Four groups carry their own instruction, and knowing them prevents the commonest prescription error.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "8.1",
+     "title": "The two standard doses",
+     "items": [
+      "<b>Moderate intensity for prevention.</b> A moderate-intensity statin is the starting point for primary prevention, offered at a fixed dose with the expectation that it will be reviewed rather than escalated on the day. [NG238]",
+      "<b>High intensity for disease.</b> A high-intensity statin is offered to people with established cardiovascular disease whatever their cholesterol level, and the dose is not built up from below. [NG238]",
+      "<b>The review adjusts, not the start.</b> Upward adjustment follows the lipid result and the patient's tolerance at review, so the first prescription is a decision about the patient's risk and the later ones are decisions about the response."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.2",
+     "title": "The groups with their own instruction",
+     "items": [
+      "<b>Chronic kidney disease.</b> A moderate-intensity statin is offered for prevention in people with chronic kidney disease, and the dose is increased if the target is not met while the kidney function allows it. [NG238]",
+      "<b>Type 1 diabetes.</b> A moderate-intensity statin is the starting dose for adults with type 1 diabetes, who are treated as high risk without a risk score. [NG238]",
+      "<b>Type 2 diabetes.</b> The risk score is used, and treatment follows it, so a patient with diabetes and a low score is discussed rather than automatically prescribed. [NG238]",
+      "<b>The very old.</b> For people aged 85 and older treatment is considered rather than calculated, and frailty, comorbidity and the patient's own aims decide it. [NG238]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.3",
+     "title": "The two contraindications that are asked about",
+     "items": [
+      "<b>Pregnancy.</b> A statin is not started in pregnancy and is stopped when pregnancy is possible or confirmed, because the drug can harm the developing child. [NG238]",
+      "<b>Liver results.</b> A transaminase level raised but below three times the upper limit of normal is not a reason to withhold a statin, and excluding those patients loses protection for no gain. [NG238]",
+      "<b>Interaction review.</b> The drug list is read for interacting medicines, and the patient is told about grapefruit juice and supplements in the same conversation, because an interaction discovered later looks like a side effect. [NG238]"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Group",
+      "Dose or rule",
+      "What to check"
+     ],
+     "rows": [
+      [
+       "Primary prevention above the risk line",
+       "Moderate-intensity statin",
+       "The lipid response at review and the patient's tolerance"
+      ],
+      [
+       "Established cardiovascular disease",
+       "High-intensity statin",
+       "The level against the secondary target and adherence"
+      ],
+      [
+       "Chronic kidney disease",
+       "Moderate intensity, increased if the target is unmet",
+       "Kidney function and the lipid level"
+      ],
+      [
+       "Type 1 diabetes",
+       "Moderate intensity, treated as high risk",
+       "The lipid level, since no score applies"
+      ],
+      [
+       "Type 2 diabetes",
+       "Risk score first",
+       "The score and the diabetes review together"
+      ],
+      [
+       "Age 85 and older",
+       "Considered clinically",
+       "Frailty, comorbidity and the patient's aims"
+      ],
+      [
+       "Pregnancy or possible pregnancy",
+       "Stopped",
+       "Contraception and the plan for after pregnancy"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A moderate-intensity statin starts primary prevention and a high-intensity statin is used in established disease.",
+    "Chronic kidney disease and type 1 diabetes are treated as high risk and start at a moderate dose.",
+    "Type 2 diabetes uses the risk score, so treatment follows the score rather than the diagnosis.",
+    "Above 84 the decision is clinical, weighing frailty and the patient's aims.",
+    "Statins are contraindicated in pregnancy, and a transaminase level below three times normal does not withhold treatment."
+   ],
+   "questions": [
+    "A 66-year-old with type 1 diabetes and no cardiovascular disease asks why he is on the same dose as his neighbour with a normal heart. Explain the reasoning.",
+    "A patient's alanine transaminase is 2.5 times the upper limit of normal and she has a ten-year risk of 16%. Set out your decision and your justification."
+   ]
+  },
+  {
+   "num": 9,
+   "title": "Targets and escalation: what happens after the first prescription",
+   "summary": "The prescription is the start of a sequence with defined aims and defined escalations.<br>Knowing the aims turns a repeat prescription into a treatment plan.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "9.1",
+     "title": "The aims",
+     "items": [
+      "<b>Prevention aims at a relative reduction.</b> For primary prevention the aim is a reduction of more than 40% in non-high-density lipoprotein cholesterol from the untreated level. [NG238]",
+      "<b>Disease aims at an absolute level.</b> For secondary prevention the aim is a low-density lipoprotein cholesterol of 2.0 mmol/L or less, or a non-high-density lipoprotein cholesterol of 2.6 mmol/L or less. [NG238]",
+      "<b>The aim is measured, not assumed.</b> A lipid profile after the drug has had time to work tells the clinician whether the target is met, and continuing without a check leaves the patient on a dose that may not be doing the job."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.2",
+     "title": "The escalation ladder",
+     "items": [
+      "<b>First, the tolerated dose.</b> The dose is increased towards the maximum the patient tolerates before another drug is added, because the statin carries most of the evidence and most of the benefit.",
+      "<b>Second, ezetimibe.</b> Ezetimibe is added to the maximum tolerated statin to reduce risk further, and it is considered even when the target is already met in a patient whose risk remains high. [NG238]",
+      "<b>Third, the injectable agents.</b> The injectable lipid-lowering drugs are specialist reinforcements for the highest-risk patients who do not reach target on a statin with ezetimibe, and they are not a first-line choice in general practice. [NG238]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.3",
+     "title": "When the target is not the problem",
+     "items": [
+      "<b>Adherence before escalation.</b> A patient whose level has not moved is more often not taking the drug than not responding to it, and the question about how the tablets are actually taken comes before a new prescription.",
+      "<b>Secondary causes before escalation.</b> An uncontrolled thyroid, an alcohol intake, an uncontrolled diabetes or a kidney problem can hold the lipid level up, and each is cheap to look for. [NG238]",
+      "<b>A shared decision at every step.</b> Each addition is a new tablet and a new conversation about what it buys, and the patient who understands the reason for the second drug is the patient who takes it."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Step",
+      "The action",
+      "What it is for"
+     ],
+     "rows": [
+      [
+       "After the first prescription",
+       "Lipid profile once the drug has had time to work",
+       "Whether the aim is met"
+      ],
+      [
+       "Aim not met at a tolerated dose",
+       "Increase the dose",
+       "More of the drug with most of the evidence"
+      ],
+      [
+       "Aim still not met",
+       "Add ezetimibe",
+       "A second mechanism on top of the statin"
+      ],
+      [
+       "Still not met in a very high-risk patient",
+       "Specialist referral for injectable treatment",
+       "The reinforcements for the highest-risk few"
+      ],
+      [
+       "Level unchanged from untreated",
+       "Ask about adherence and look for secondary causes",
+       "The commonest reason a target is missed"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Primary prevention aims at more than a 40% fall in non-high-density lipoprotein cholesterol from the untreated level.",
+    "Secondary prevention aims at a low-density lipoprotein cholesterol of 2.0 mmol/L or less, or non-high-density lipoprotein cholesterol of 2.6 mmol/L or less.",
+    "The sequence is the tolerated statin dose, then ezetimibe, then specialist injectable treatment.",
+    "Ezetimibe is considered even when the target is met if the patient's risk stays high.",
+    "An unchanged lipid level is a question about adherence and secondary causes before it is a question about a new drug."
+   ],
+   "questions": [
+    "A patient with established disease has a low-density lipoprotein cholesterol of 2.6 mmol/L on the maximum tolerated statin. Set out your next two steps with reasons.",
+    "Explain why the first check after starting a statin is a measurement rather than an assumption, and what an unchanged result suggests."
+   ]
+  },
+  {
+   "num": 10,
+   "title": "The rest of the panel: triglycerides and the secondary causes",
+   "summary": "Triglycerides have narrow, specific jobs and two of them are urgent.<br>Before any lipid result is called a primary problem, the ordinary secondary causes are excluded.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "10.1",
+     "title": "What triglycerides are for",
+     "items": [
+      "<b>A flag for the metabolic picture.</b> A raised triglyceride with a low high-density lipoprotein cholesterol and a large waist is the pattern of insulin resistance, and it points at the weight, the alcohol and the glycaemia rather than at a lipid drug.",
+      "<b>A pancreas risk at the extreme.</b> At very high levels the pancreas is at risk, and that is a different problem from cardiovascular prevention with a different urgency. [NG238]",
+      "<b>Not a statin decision on its own.</b> A triglyceride level alone does not justify a statin, and the decision returns to the total risk and to what is driving the triglyceride."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.2",
+     "title": "The two triglyceride thresholds",
+     "items": [
+      "<b>Above 20 mmol/L.</b> A level above that, not explained by alcohol or poor glycaemic control, calls for urgent specialist review because of the pancreatic risk. [NG238]",
+      "<b>Between 10 and 20 mmol/L.</b> The secondary causes are addressed first, and specialist advice is sought if the level stays above 10 mmol/L. [NG238]",
+      "<b>The order of work.</b> Alcohol, glycaemic control and the drug list are addressed before referral, because a triglyceride that falls with those changes needed no specialist at all. [NG238]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.3",
+     "title": "Excluding the secondary causes",
+     "items": [
+      "<b>The ordinary list.</b> Excess alcohol, uncontrolled diabetes, an underactive thyroid, liver disease and nephrotic syndrome are looked for before a lipid result is called primary, and each is common enough to be worth the test. [NG238]",
+      "<b>The drug list.</b> Steroids, some antipsychotics, thiazides, beta blockers and oestrogens all move lipids, and the list is read before the diagnosis is written.",
+      "<b>The reward for looking.</b> A corrected thyroid or a treated diabetes can normalise a lipid profile, and the patient is spared a lifelong prescription for a reversible cause."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Finding",
+      "What it suggests",
+      "The next step"
+     ],
+     "rows": [
+      [
+       "Triglyceride above 20 mmol/L, no alcohol or glycaemic explanation",
+       "Pancreatic risk",
+       "Urgent specialist review"
+      ],
+      [
+       "Triglyceride between 10 and 20 mmol/L",
+       "Pancreatic risk at the margin",
+       "Address alcohol and glycaemia, seek advice if it stays above 10"
+      ],
+      [
+       "Raised triglyceride with low high-density lipoprotein and a large waist",
+       "Insulin resistance",
+       "Weight, alcohol and glycaemic review"
+      ],
+      [
+       "Raised cholesterol with a low thyroid",
+       "A secondary cause",
+       "Treat the thyroid and repeat the profile"
+      ],
+      [
+       "Raised cholesterol with heavy alcohol use",
+       "A secondary cause",
+       "Address the alcohol before labelling the lipid"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Triglycerides matter as a marker of insulin resistance and as a pancreatic risk at very high levels.",
+    "A level above 20 mmol/L unexplained by alcohol or glycaemia needs urgent specialist review.",
+    "Between 10 and 20 mmol/L, secondary causes are addressed and advice is sought if the level stays above 10.",
+    "Excess alcohol, uncontrolled diabetes, hypothyroidism, liver disease and nephrotic syndrome are excluded before a lipid result is called primary.",
+    "The drug list is part of the secondary-cause search, because several common medicines move lipids."
+   ],
+   "questions": [
+    "A patient has a triglyceride of 14 mmol/L, a body mass index of 33 and drinks most evenings. Set out your management in order.",
+    "A raised cholesterol in a 44-year-old woman with no family history turns out to follow a thyroid result of 18 mIU/L. Explain what this teaches about the order of investigation."
+   ]
+  },
+  {
+   "num": 11,
+   "title": "Familial hypercholesterolaemia: recognising the one diagnosis that changes a family",
+   "summary": "One inherited condition, one in a few hundred people, and the practice is where it is found.<br>The recognition is a pattern of levels and history, not a single number.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "11.1",
+     "title": "Why it matters more than its numbers suggest",
+     "items": [
+      "<b>Lifelong exposure from birth.</b> An inherited raised cholesterol has been present since childhood, so the arteries have been exposed for decades by the time the patient reaches middle age, and the events come early.",
+      "<b>It is common enough to meet.</b> A condition affecting roughly one in a few hundred people appears several times in the list of any general practice, which is why the recognition belongs to primary care rather than to a specialist clinic.",
+      "<b>Treatment works best early.</b> The same drug started at 30 buys decades of protection, and the diagnosis made after an infarct at 52 has already spent the years it was meant to protect."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.2",
+     "title": "The pattern to recognise",
+     "items": [
+      "<b>The level that demands an answer.</b> A total cholesterol above 9.0 mmol/L or a non-high-density lipoprotein cholesterol above 7.5 mmol/L warrants specialist assessment even without a family history. [NG238]",
+      "<b>The family history.</b> A first-degree relative with coronary disease before 60, or a relative with a very high cholesterol, turns a borderline level into a suspicion, and the history is asked for by name rather than in passing.",
+      "<b>The signs on examination.</b> Tendon thickening at the Achilles or the knuckles, and a corneal arcus in a young patient, are the physical signs that make the diagnosis visible in the consulting room.",
+      "<b>The young patient with a family pattern.</b> A patient in their twenties or thirties with a raised cholesterol and an affected parent is the classic presentation, and it is the one most often filed as a lifestyle problem."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.3",
+     "title": "What happens after the suspicion",
+     "items": [
+      "<b>Specialist assessment.</b> The diagnosis is confirmed by clinical criteria and, where available, by genetic testing, and the referral is the general practice's contribution rather than the end of its role. [NG238]",
+      "<b>The relatives are the point.</b> A confirmed diagnosis turns the practice's family knowledge into a screening programme, and the first-degree relatives are tested by lipid profile from a young age.",
+      "<b>The label changes treatment intensity.</b> An affected patient is treated as high risk without a score, and treatment starts early and continues for life, which is the opposite of the watchful review offered to a borderline level. [NG238]"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Feature",
+      "What it suggests",
+      "What it changes"
+     ],
+     "rows": [
+      [
+       "Total cholesterol above 9.0 mmol/L",
+       "Possible inherited disease",
+       "Specialist assessment even with no family history"
+      ],
+      [
+       "Non-high-density lipoprotein above 7.5 mmol/L",
+       "Possible inherited disease",
+       "The same referral, with the relatives tested"
+      ],
+      [
+       "First-degree relative with coronary disease before 60",
+       "A family pattern",
+       "The lipid profile is taken and the suspicion recorded"
+      ],
+      [
+       "Tendon thickening or a young corneal arcus",
+       "A physical sign of long exposure",
+       "Examination findings that support the referral"
+      ],
+      [
+       "A parent already affected",
+       "A family at risk",
+       "Cascade testing of the relatives, including the children"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Familial hypercholesterolaemia affects roughly one in a few hundred people, so every practice meets it.",
+    "A total cholesterol above 9.0 mmol/L or a non-high-density lipoprotein cholesterol above 7.5 mmol/L warrants specialist assessment even with no family history.",
+    "A first-degree relative with coronary disease before 60 is part of the pattern, not background noise.",
+    "Tendon thickening and a corneal arcus in a young patient are the physical signs to look for.",
+    "A confirmed diagnosis means treatment as high risk for life, and testing of the first-degree relatives."
+   ],
+   "questions": [
+    "A 34-year-old man has a total cholesterol of 9.4 mmol/L, plays football twice a week and has a father who had a bypass at 49. Set out your next three steps.",
+    "Explain why the relatives of a patient with familial hypercholesterolaemia matter more than the patient's own next lipid result."
+   ]
+  },
+  {
+   "num": 12,
+   "title": "The cascade: turning one diagnosis into a family's protection",
+   "summary": "The patient in front of you is the index case, and the work that follows is the relatives.<br>Cascade testing is the part of this lesson that changes what happens on Monday.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "12.1",
+     "title": "Who is tested",
+     "items": [
+      "<b>First-degree relatives.</b> Parents, siblings and children of an affected patient each carry a one in two chance of the same gene, and each of them is offered a lipid profile rather than a conversation about their diet.",
+      "<b>The children are the ones that matter most.</b> A child of an affected parent is tested at an age agreed with the specialist service, because the years of exposure that matter are the ones before the first prescription is usually written.",
+      "<b>The family tree is the instrument.</b> The practice already knows the kinship, the deaths and the ages at which they happened, and a family tree drawn in the consultation converts that knowledge into a list of people to test."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.2",
+     "title": "How general practice does it",
+     "items": [
+      "<b>Ask the patient to carry the message.</b> Most relatives are reached because the index patient tells them, and the practice's job is to give the patient something to hand over: a short letter in plain language saying what was found and what the relative should ask for.",
+      "<b>Test rather than screen by conversation.</b> A relative who is told to have their cholesterol checked may not act, while a relative with a form and an appointment usually does, so the invitation is specific and dated.",
+      "<b>Keep the record linked.</b> The relatives' records carry the family link, so the next clinician reading any of them sees the pattern rather than a single high result in an unrelated patient."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.3",
+     "title": "The register and the follow-through",
+     "items": [
+      "<b>A register of affected families.</b> The practice keeps the affected patients and their tested relatives together in one place, because the follow-through depends on someone being able to see the whole family at once.",
+      "<b>The untested are chased.</b> A cascade with half the relatives tested is a cascade half done, and the register is reviewed for the people who did not come forward rather than for the ones who did.",
+      "<b>The children become adults in the system.</b> A child tested and found affected becomes an adult whose treatment continues without a break, and the register is what prevents the gap at the transition."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Relative",
+      "The chance",
+      "The action"
+     ],
+     "rows": [
+      [
+       "Parent of an affected patient",
+       "One in two",
+       "Lipid profile, and specialist referral if the pattern fits"
+      ],
+      [
+       "Sibling",
+       "One in two",
+       "Lipid profile, with the family link recorded"
+      ],
+      [
+       "Child",
+       "One in two",
+       "Lipid profile at the age the specialist service advises, then lifelong review"
+      ],
+      [
+       "Partner of an affected patient",
+       "No increased chance from the partnership",
+       "Tested only for the ordinary risk assessment, because the children's risk comes from both parents"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Parents, siblings and children of an affected patient each have a one in two chance and are offered a lipid profile.",
+    "The family tree drawn in the consultation is the screening instrument the practice already owns.",
+    "Give the index patient a plain-language letter so the relative knows what to ask for.",
+    "A specific, dated invitation works where advice to get checked does not.",
+    "A register of affected families keeps the untested in view and prevents the gap when a child becomes an adult."
+   ],
+   "questions": [
+    "A 41-year-old man is confirmed to have familial hypercholesterolaemia. He has two brothers, a sister and two children aged 8 and 11. Set out what you do in the next month.",
+    "Explain why the practice's existing family knowledge is more useful than a leaflet about inherited cholesterol."
+   ]
+  },
+  {
+   "num": 13,
+   "title": "The lifestyle underneath, with honest numbers",
+   "summary": "Every lipid conversation stands on food, movement, weight and alcohol, and the effects are modest for cholesterol and large for the whole vascular story.<br>The skill is translation into the patient's actual kitchen.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "13.1",
+     "title": "The food pattern",
+     "items": [
+      "<b>A pattern, not a prohibition.</b> A Mediterranean-style pattern, with olive oil, nuts, fish, vegetables and legumes in place of saturated fat, has the best evidence and the least dogma, and it is described as a way of eating rather than a list of banned foods.",
+      "<b>The substitutions do the work.</b> Replacing butter with a spread or oil, processed meat with fish or pulses, and white bread with whole grain changes the lipid profile without asking the patient to eat less.",
+      "<b>Plant sterols and fibre have small measurable effects.</b> They are worth mentioning for a motivated patient, and they are not a substitute for a drug in a patient whose risk is high."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.2",
+     "title": "Movement, weight and alcohol",
+     "items": [
+      "<b>Movement changes the whole picture.</b> Regular activity improves the pressure, the weight, the glycaemia and the triglycerides together, which is why it is offered to every patient rather than to the ones with a lipid problem.",
+      "<b>Weight loss moves the triglycerides most.</b> A modest loss in a patient with a large waist lowers the triglyceride and raises the high-density lipoprotein, and the change is visible on the repeat profile.",
+      "<b>Alcohol is asked about by name.</b> It is a common secondary cause of a raised triglyceride and a common source of calories that the patient does not count, and a question about the week's drinking finds it faster than a question about diet."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.3",
+     "title": "Translating it",
+     "items": [
+      "<b>The patient's kitchen, not a photocopy.</b> What is cooked at home, who cooks it, what the family eats together and what the budget allows decide whether the advice is followed, and a diet sheet ignores all four.",
+      "<b>The dietitian for the motivated and the complex.</b> A referral to a dietitian is the right move for a patient who wants to work on food in detail, and for the patient whose other conditions make the pattern complicated.",
+      "<b>Lifestyle is not an alternative.</b> Framing food as a substitute for the drug invites the patient to try it instead, and when the level does not fall enough they conclude they failed; the honest framing is that both work and they work together."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Change",
+      "Effect on cholesterol",
+      "Effect on the whole picture"
+     ],
+     "rows": [
+      [
+       "Replacing saturated fat with unsaturated oil",
+       "A measurable fall",
+       "The largest single dietary gain"
+      ],
+      [
+       "Plant sterols or stanols",
+       "A small fall",
+       "Modest, and useful for the motivated"
+      ],
+      [
+       "Soluble fibre, such as oats and pulses",
+       "A small fall",
+       "Helps the glycaemia as well"
+      ],
+      [
+       "Regular activity",
+       "Little on its own",
+       "Improves pressure, weight and triglycerides together"
+      ],
+      [
+       "Modest weight loss",
+       "Small",
+       "The largest effect on triglycerides and high-density lipoprotein"
+      ],
+      [
+       "Less alcohol",
+       "Variable",
+       "Falls the triglyceride and removes uncounted calories"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A Mediterranean-style eating pattern has the best evidence and is described as a pattern rather than a ban list.",
+    "Substituting unsaturated fats, fish and pulses for saturated fat and processed meat does the work.",
+    "Movement improves pressure, weight, glycaemia and triglycerides together.",
+    "Alcohol is asked about by name because it is a common secondary cause of a raised triglyceride.",
+    "Lifestyle is offered alongside the drug, never as an alternative that the patient is invited to try instead."
+   ],
+   "questions": [
+    "A patient with a triglyceride of 6 mmol/L asks what to change in his diet. Give three changes with the effect each is expected to have.",
+    "Explain why presenting lifestyle change as an alternative to the statin tends to end with neither being taken."
+   ]
+  },
+  {
+   "num": 14,
+   "title": "The annual review, and the family that keeps coming back",
+   "summary": "The lipid decision is revisited every year because its inputs change.<br>A practice that reviews the score, the dose and the family together turns one diagnosis into decades of protection.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "14.1",
+     "title": "What the review measures",
+     "items": [
+      "<b>The lipid level against the aim.</b> The profile is repeated, and the result is read against the target that applies to this patient rather than against the laboratory's normal range.",
+      "<b>The tolerance and the adherence.</b> The patient is asked how the tablets are going, whether any were missed and whether any symptom appeared, because both answers change the plan and neither appears in the blood test.",
+      "<b>The inputs that moved.</b> A new diagnosis of diabetes, a stopped cigarette, a pressure now treated or a new kidney result changes the score, and the score is recalculated rather than carried forward."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.2",
+     "title": "What the review changes",
+     "items": [
+      "<b>The dose, the second drug or nothing.</b> Each review ends in one of three decisions: continue, escalate, or stop for a documented reason, and the note says which.",
+      "<b>The conversation is repeated.</b> The chart shown again with the patient's own updated numbers is the most effective adherence intervention in the consultation, and it costs a minute.",
+      "<b>The patient who stopped is asked why.</b> A stopped statin is a message about the conversation that happened at the start, and the answer usually names a symptom that could have been managed."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.3",
+     "title": "The family over the years",
+     "items": [
+      "<b>The register outlives the consultation.</b> An affected family followed over a decade shows the tested children, the treated siblings and the prevented events, and it is the visible return on the work of one diagnosis.",
+      "<b>The handover is written for the next clinician.</b> The family link, the genetic result and the treatment plan live in the record so that a move, a pregnancy or a new partner does not erase the history.",
+      "<b>The lesson closes where the seed opened.</b> Treat the risk rather than the number, show the patient the picture, keep the honest conversation going, and let one diagnosis reach the family it came from. Worked example: a 61-year-old woman, smoker, treated pressure, sees her calculated risk cross the treatment line. The two bars are shown, she asks about the aches her neighbour described, the nocebo evidence is explained, and she starts a moderate dose with a review booked. At the review she reports an ache, the drug is paused and restarted at a lower dose, the ache does not return, and the falling risk is shown at the annual visit. The case is the honest conversation working: the picture, the pause allowed, the patient kept on the drug that helps her."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Review finding",
+      "The decision",
+      "What the note says"
+     ],
+     "rows": [
+      [
+       "Level at target, no symptoms",
+       "Continue",
+       "The level, the target and the review date"
+      ],
+      [
+       "Level above target at a tolerated dose",
+       "Escalate the dose or add a second drug",
+       "The level, the change and the next check"
+      ],
+      [
+       "Muscle symptoms",
+       "Pause, then re-challenge",
+       "The symptom, the enzyme result if taken and the plan"
+      ],
+      [
+       "Patient stopped the drug",
+       "Ask why, then offer a different regimen",
+       "The reason and the alternative offered"
+      ],
+      [
+       "A new risk factor appeared",
+       "Recalculate the score",
+       "The new input and the revised decision"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The lipid level is read against the target that applies to the patient, not the laboratory range.",
+    "Each review asks about tolerance and adherence as well as the blood result.",
+    "The risk score is recalculated as the inputs change rather than carried forward.",
+    "Every review ends in continue, escalate or stop with a documented reason.",
+    "The family register is what turns one diagnosis into decades of protection for the relatives."
+   ],
+   "questions": [
+    "A patient on a statin for four years has a low-density lipoprotein cholesterol of 2.4 mmol/L and no symptoms, and has had a previous infarct. Set out your review and the decision.",
+    "Explain what a stopped statin tells you about the first conversation, and what you would do differently at the next one."
+   ]
+  }
+ ],
+ "answers": [
+  {
+   "part": 1,
+   "title": "Risk, not numbers: why the single cholesterol figure fails",
+   "answers": [
+    "I would explain that a cholesterol result on its own cannot answer the question, because what matters is her chance of an event over the next ten years. Before deciding I need her age, smoking status, blood pressure and whether it is treated, whether she has diabetes, her ethnicity, her body mass index, her family history of early heart disease and her kidney function, so the score can be calculated. Then she sees the count of people like her per hundred over ten years, with and without treatment, and the decision follows that picture.",
+    "Because the benefit of the drug is a fixed proportion of the risk the patient already carries, a low-risk patient has few events to prevent, so the absolute number avoided over a decade is a fraction of one per hundred treated. In a high-risk patient the same proportional effect acts on many more events, so several are avoided per hundred treated. The drug is the same and the arithmetic is different."
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Building the score: what the calculator reads",
+   "answers": [
+    "The score is not what decides his treatment. Type 1 diabetes is treated as high risk on the diagnosis itself, because the risk tool was not validated in that population, so a calculated 4% is a number the tool should not have produced for him. He is offered a statin for prevention with the reasoning stated, and the score is left out of the discussion rather than used to reassure him.",
+    "With the smoking field blank the tool can overestimate the risk, so the number is not a true estimate of anything. I would complete the record first, including smoking status, ethnicity and family history, and recalculate, because acting on an inflated score can commit a patient to a drug they do not need."
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Reading a score out loud: the conversation with numbers",
+   "answers": [
+    "I would say: out of a hundred men like you, about fifteen will have a heart attack or a stroke in the next ten years without treatment, and with the tablet about eleven will, so four of those fifteen are avoided. Then I would add that the count describes men like him rather than him personally, and that his own decision is what we are making.",
+    "Because at 36 the ten-year window is short and a low score can hide decades of exposure. The lifetime estimate shows him the accumulation and motivates change in the inputs that are still his to change. It must not be used to justify a drug, because it does not predict the effect of treatment."
+   ]
+  },
+  {
+   "part": 4,
+   "title": "The threshold and the middle band",
+   "answers": [
+    "I would tell him the score of 9% is just below the line at which treatment is routinely offered, and that his father's infarct at 52 is a factor the tool underweights. That is a legitimate reason to offer the statin below the line, with the absolute benefit shown, and the decision is his. I would record the score, the family history, the offer and his answer.",
+    "I would record the score, the offer, the absolute benefit shown and his decision to decline, so the note reads as an informed choice. At the next review I would recalculate the score with the updated inputs and show him the two bars again, offering treatment afresh rather than repeating the advice."
+   ]
+  },
+  {
+   "part": 5,
+   "title": "Established disease: the patient who needs no score",
+   "answers": [
+    "A low-density lipoprotein cholesterol of 1.9 mmol/L on a moderate dose after a stroke is a level that happens to be at target on a dose that was never meant for established disease. I would increase to a high-intensity statin, because the evidence for protection after an event comes from the higher dose, and I would review the level and his tolerance afterwards. The level being at target does not make the dose adequate.",
+    "A primary-prevention score estimates the chance of a first event in someone who has not had one. In a patient who has already had an infarct or a stroke the question is not whether to treat but how well, so the instrument is the secondary prevention target and the review of adherence and tolerance, not a calculator."
+   ]
+  },
+  {
+   "part": 6,
+   "title": "The statin, honestly",
+   "answers": [
+    "I would say: out of a hundred men with your risk, about fourteen will have a heart attack or a stroke in the next ten years without treatment, and with the tablet about eleven will, so roughly three events are avoided for every hundred men treated for ten years. Some of those hundred will take a tablet for a decade and have nothing happen anyway, and that is what prevention looks like.",
+    "Because a patient who meets an ache expecting it has a plan, and a patient who meets it expecting none feels misled and stops. Naming the symptom, saying it is usually solvable and giving the route back to a review converts a stop into a switch, and the review is where most patients are rescued onto a regimen they tolerate."
+   ]
+  },
+  {
+   "part": 7,
+   "title": "Muscle symptoms and the nocebo evidence",
+   "answers": [
+    "First, pause the statin and see whether the ache settles, which tells us whether the drug is involved. Second, review him in a few weeks and re-challenge at a lower dose, on alternate days or with a different statin. Third, if the ache returns with every option, measure the enzyme with the symptoms present and consider the alternatives, including ezetimibe, rather than leaving him untreated.",
+    "I would say that the concern is fair and that muscle injury is a real harm, which is why we ask about symptoms, test when they occur and stop the drug if the enzyme rises sharply. I would also tell her that when patients who report aches are given the drug and a dummy without knowing which, most report the same ache on the dummy, so the symptom is real but often not caused by the drug. Then I would offer a trial with a plan for what we do if the ache comes."
+   ]
+  },
+  {
+   "part": 8,
+   "title": "Who gets which dose, and the groups with their own rule",
+   "answers": [
+    "Because the dose follows the risk category rather than the diagnosis in the way he is imagining. Type 1 diabetes is treated as high risk without a score, so he starts at a moderate intensity and is reviewed, while his neighbour with established disease starts at a high intensity whatever his cholesterol. The starting dose differs because the evidence differs, and his dose is increased if his target is not met.",
+    "A transaminase at two and a half times the upper limit of normal is below three times, and that is not a reason to withhold a statin. Her ten-year risk of 16% is above the line, so I would offer treatment, explain why the liver result does not block it, and repeat the liver test at review rather than before starting."
+   ]
+  },
+  {
+   "part": 9,
+   "title": "Targets and escalation: what happens after the first prescription",
+   "answers": [
+    "The first step is to confirm adherence and look for a secondary cause, because an unchanged or stubborn level is more often a tablet not taken or a thyroid or alcohol problem than a failure of the drug. The second step is to add ezetimibe to the maximum tolerated statin, since the target for established disease is a low-density lipoprotein cholesterol of 2.0 mmol/L or less, and specialist referral for injectable treatment follows only if that fails.",
+    "Because a prescription is a decision about the patient's risk and the level afterwards is a measurement of the response, and without it the patient stays on a dose that may not be working. An unchanged result usually means the drug is not being taken as prescribed, or that something else is holding the lipid up, and both are addressed before escalation."
+   ]
+  },
+  {
+   "part": 10,
+   "title": "The rest of the panel: triglycerides and the secondary causes",
+   "answers": [
+    "First, address the alcohol and the glycaemia, because a triglyceride of 14 with a body mass index of 33 and most evenings of drinking is largely explained by both. Second, repeat the profile after those changes, since a level that falls below 10 mmol/L needs no referral. Third, if it stays above 10 mmol/L, seek specialist advice, and treat the pancreatic risk as the reason rather than cardiovascular prevention alone.",
+    "It teaches that the order of investigation matters: a reversible secondary cause was sitting behind a lipid result that would otherwise have been labelled primary and treated for life. The thyroid was cheap to check and the correction may normalise the profile, which is why secondary causes are excluded before any lifelong prescription."
+   ]
+  },
+  {
+   "part": 11,
+   "title": "Familial hypercholesterolaemia: recognising the one diagnosis that changes a family",
+   "answers": [
+    "First, examine for tendon thickening and a corneal arcus, and take the family history properly, including the ages of his father's bypass and any relatives with very high cholesterol. Second, refer for specialist assessment of possible familial hypercholesterolaemia, since a total cholesterol above 9.0 mmol/L warrants it even without the family history, and the diagnosis is confirmed on clinical criteria and genetic testing where available. Third, start the conversation about his relatives now, because the referral will need them.",
+    "Because the diagnosis is genetic and each first-degree relative carries a one in two chance, so testing them finds people decades before their first event, when treatment buys the most. The patient's next lipid result changes one prescription; testing the family changes several lives, and the practice already knows who they are."
+   ]
+  },
+  {
+   "part": 12,
+   "title": "The cascade: turning one diagnosis into a family's protection",
+   "answers": [
+    "I would write to the two brothers, the sister and the parents with a plain-language letter saying what was found and what to ask for, and offer each of them a lipid profile with a dated appointment. I would ask the specialist service for the age at which his children should be tested and record that in their notes with the family link. Then I would enter the family on the practice register and review it for the relatives who have not come forward.",
+    "Because the practice already holds the kinship, the ages of the deaths and the patterns across records, which is exactly the information a cascade needs and a leaflet cannot supply. The family tree converts what is already known into a list of people to test, and the register keeps the untested in view."
+   ]
+  },
+  {
+   "part": 13,
+   "title": "The lifestyle underneath, with honest numbers",
+   "answers": [
+    "Replace saturated fat with olive oil, nuts and fish, which gives the largest single dietary fall in cholesterol. Cut the alcohol, which is likely part of why the triglyceride is 6 mmol/L. And lose some weight around the waist, which lowers the triglyceride and raises the high-density lipoprotein more than any single food change. I would add that the drug decision still follows his total risk.",
+    "Because the patient hears an alternative and tries it instead, and when the level does not fall enough they conclude the effort failed and often take neither the diet nor the drug forward. The honest framing is that the food changes are worth having on their own and the drug works alongside them, so both are offered together and the drug's benefit is stated separately."
+   ]
+  },
+  {
+   "part": 14,
+   "title": "The annual review, and the family that keeps coming back",
+   "answers": [
+    "I would repeat the lipid profile and read 2.4 mmol/L against the secondary target of 2.0 mmol/L or less, not against the laboratory range, so the target is not met. I would ask about adherence and symptoms, check for secondary causes, and increase the statin dose if tolerated or add ezetimibe, then recheck. The note records the level, the change and the next check.",
+    "A stopped statin says the first conversation did not give the patient a reason to continue or a route back when a symptom appeared. At the next conversation I would show the two bars with her own numbers, name the aches before she meets them, give the stopping rule and book the review at the start, so a symptom becomes a message to me rather than a silent stop."
+   ]
+  }
+ ],
+ "answer_intro": "Every part restarts its questions at Q1, so each answer here is labelled with the part it belongs to.<br>Answer the questions before reading these, and treat a wrong answer as a signpost to the section that answers it.",
+ "plates_spec": {
+  "none": true,
+  "reason": "The subject is a conversation and a decision path; the figures that matter to a patient are shown to the patient from the risk tool, not drawn into a lesson page, and every part carries its comparison table instead."
+ }
+}

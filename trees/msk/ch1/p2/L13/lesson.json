@@ -1,0 +1,1373 @@
+{
+ "meta": {
+  "subject": "MSK",
+  "chapter": "Anatomy",
+  "chapter_no": 1,
+  "part": 2,
+  "part_lessons": 18,
+  "lesson": 13,
+  "title": "Structure of the Brachial Plexus",
+  "footer_left": "MYE_N  MSK ch1 p2 L13"
+ },
+ "contents": [
+  [
+   "1 The scheme in five words",
+   "8 The posterior cord and the extensors"
+  ],
+  [
+   "2 The roots and the trunks",
+   "9 The lateral cord"
+  ],
+  [
+   "3 The divisions behind the clavicle",
+   "10 The medial cord"
+  ],
+  [
+   "4 The cords and the axillary artery",
+   "11 The roots each nerve carries"
+  ],
+  [
+   "5 The five terminal nerves",
+   "12 The interscalene triangle"
+  ],
+  [
+   "6 Branches from the roots",
+   "13 The thoracic outlet syndromes"
+  ],
+  [
+   "7 Branches from the upper trunk",
+   "14 From findings to level"
+  ]
+ ],
+ "intro_box": {
+  "kind": "def",
+  "label": "How to use this lesson",
+  "text": "Read the plexus as a route rather than a list. Five roots enter the neck, three trunks cross the posterior triangle, six divisions sort the fibres behind the clavicle, three cords arrange them around the axillary artery, and five terminal nerves leave for the limb. Every part of this lesson asks the same question in a different place: what can be examined here, and what would its loss look like."
+ },
+ "parts": [
+  {
+   "num": 1,
+   "title": "The scheme in five words",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "1.1",
+     "title": "The five stages in order",
+     "items": [
+      "<b>Roots.</b> Five ventral rami leave the vertebral canal through the intervertebral foramina between C5 and T1 and pass between the scalene muscles. They are the only part of the plexus that sits at the foramina rather than in the neck or the limb, and they are the part a root lesion damages.",
+      "<b>Trunks and divisions.</b> The five roots gather into three trunks in the posterior triangle of the neck. Each trunk then splits into an anterior and a posterior division behind the clavicle, giving six divisions in a short stretch that nothing else shares.",
+      "<b>Cords and terminal nerves.</b> The six divisions regroup into three cords that take their names from the axillary artery they surround. The cords end as five terminal nerves, and the limb's muscles and skin are supplied from there.",
+      "<b>What the plate shows.</b> The plate draws the route as a ladder: five roots at the top, then three trunks, six divisions, three cords and five terminal nerves, with the count printed at each stage. It shows the shape of the scheme and where each stage gives a named branch. It does not show the segmental fibres that run through every stage, because those are read from the table in part 11."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/scheme.png",
+     "num": "1.1",
+     "width": "836px",
+     "caption": "The five stages of the brachial plexus with the count at each stage and the named branches marked, original teaching drawing, not to scale (section 1.1).",
+     "takeaway": "Walk the ladder from the root to the nerve before naming a single branch."
+    },
+    {
+     "type": "section",
+     "n": "1.2",
+     "title": "Why the order does not vary",
+     "items": [
+      "<b>It follows the body's own junctions.</b> Each stage is a real meeting of fibres, not a teaching device. The trunks are where roots physically join, the divisions are where each trunk actually splits, and the cords are where the split fibres rejoin around a named artery. A scheme that invented its own stages would not predict where a lesion sits.",
+      "<b>It is checked in the same order.</b> A radiologist reads a chest film in a fixed sequence so that nothing is skipped. The plexus is read the same way, from the spinal segment outward, because each step adds a fact that the next step needs. Knowing that the suprascapular nerve leaves above the cords is what turns a weak shoulder into a level rather than a guess.",
+      "<b>It is read backwards in the clinic.</b> In practice the examination starts with the weak muscle and works inward. A wasted deltoid with a weak biceps and a strong hand is worked back from the branches to the upper trunk, and the answer is a lesion at the top of the plexus. The scheme works in both directions because it is a route, not a list."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.3",
+     "title": "What the student should be able to do",
+     "items": [
+      "<b>Name the stage from the branches.</b> Every stage gives off named branches except the divisions, and those branches are the handles for the examination. If you can say which branch leaves where, you can say which level is spared when that branch still works.",
+      "<b>Keep the count.</b> Five roots, three trunks, six divisions, three cords, five terminal nerves. The counts are not trivia: they tell you how many structures to expect at each level and therefore what a complete lesion at that level would take.",
+      "<b>Place the plexus in the body.</b> The roots are in the neck, the trunks in the posterior triangle, the divisions behind the clavicle, and the cords in the axilla. A wound, a tumour or a stretch is localised by which of those regions it crossed, which is why the surface anatomy is examined with the same care as the branches."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "def",
+     "label": "Definition",
+     "text": "The brachial plexus is the network that carries motor and sensory innervation to the shoulder, arm and hand, and it is built in five stages from proximal to distal. The roots are the ventral rami of C5 to T1; they form three trunks, superior from C5 and C6, middle from C7 and inferior from C8 and T1; the trunks divide into six divisions, anterior and posterior; the divisions merge into three cords, lateral, posterior and medial, named for their relation to the axillary artery; and the cords give the five terminal branches, musculocutaneous, axillary, radial, median and ulnar. (StatPearls, Brachial Plexus)"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Stage",
+      "How many",
+      "Where it lies",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Roots",
+       "Five, C5 to T1",
+       "Between the scalene muscles",
+       "Give the dorsal scapular and long thoracic nerves"
+      ],
+      [
+       "Trunks",
+       "Three",
+       "Posterior triangle of the neck",
+       "Give the suprascapular nerve and the nerve to subclavius"
+      ],
+      [
+       "Divisions",
+       "Six",
+       "Behind the clavicle",
+       "Sort fibres, give no branches"
+      ],
+      [
+       "Cords",
+       "Three",
+       "Around the axillary artery",
+       "Give the pectoral, subscapular and cutaneous branches"
+      ],
+      [
+       "Terminal nerves",
+       "Five",
+       "Axilla and arm",
+       "Supply the muscles and skin of the limb"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "State the five stages and their counts before naming a branch.",
+    "The divisions give no branches, which is why a lesion there must be inferred.",
+    "Read the scheme from the muscle back to the level as well as forward from the root."
+   ],
+   "questions": [
+    "Why does the scheme have no branches at the level of the divisions?",
+    "What does the fixed order let a clinician work out from a weak muscle?"
+   ],
+   "summary": "Five roots give three trunks, six divisions, three cords and five terminal nerves.<br>The order is fixed by where each stage lies, so it can be walked with a finger or read backwards from a weak muscle."
+  },
+  {
+   "num": 2,
+   "title": "The roots and the trunks",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "2.1",
+     "title": "The roots",
+     "items": [
+      "<b>Five rami, not five nerves.</b> The roots are the anterior rami of the fifth cervical to the first thoracic spinal nerves. They carry both motor fibres for the limb's muscles and sensory fibres from its skin, and they are mixed from the moment they leave the intervertebral foramen.",
+      "<b>Between the scalenes.</b> Each root passes between the scalenus anterior and scalenus medius. That narrow passage is where the plexus is closest to bone and where the roots are stretched when the neck is forced sideways, which is why root injuries follow falls on the shoulder and violent traction on the head.",
+      "<b>What lies beside them.</b> The phrenic nerve runs down the front of scalenus anterior and is not a branch of the plexus, but it is close enough to be damaged in the same wound. The vertebral artery lies behind the scalenes and passes through the foramina of the cervical transverse processes, so a root lesion from a penetrating wound may come with a vascular one."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.2",
+     "title": "The trunks",
+     "items": [
+      "<b>Upper, from C5 and C6.</b> The two upper roots join at the lateral border of the sternocleidomastoid muscle, at a point called Erb's point. The upper trunk gives the suprascapular nerve and the nerve to subclavius before it divides, so it has branches that can be tested.",
+      "<b>Middle, from C7 alone.</b> The middle trunk is the only one made from a single root. It crosses the posterior triangle with no branches, which makes it the quietest of the three and the hardest to injure on its own.",
+      "<b>Lower, from C8 and T1.</b> The lowest root is the first thoracic ramus, which has to climb over the first rib to reach the plexus. The lower trunk therefore lies against the rib and against the apex of the lung, which is why it is the trunk pressed by a cervical rib and the trunk stretched by a shoulder forced upwards."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.3",
+     "title": "What the arrangement explains",
+     "items": [
+      "<b>Why the upper trunk is injured most.</b> It is the highest and most lateral part of the plexus in the posterior triangle, and it is the part that is stretched when the shoulder is driven down while the head is pushed the other way. The result is the familiar pattern of a weak shoulder with a hand that still works.",
+      "<b>Why the lower trunk is injured differently.</b> The lower trunk sits on the first rib and carries C8 and T1. A lesion there takes the small muscles of the hand and the flexors of the wrist and fingers. The pupil and eyelid are a separate matter: the sympathetic fibres leave the T1 ramus through the white ramus communicans before the ramus joins the plexus, so a lesion of the trunk leaves the eye alone, and a small pupil with a drooping lid points to the T1 root torn at the foramen. The shoulder is spared because its fibres are higher.",
+      "<b>Why a trunk lesion is not a root lesion.</b> A root lesion takes the ramus before it joins anything, so it damages the fibres of one segment and the muscles supplied by that segment alone. A trunk lesion takes fibres from more than one root together, and it also takes the branches that leave the trunk. The pattern of the named branches is what separates the two."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Root or trunk",
+      "Made from",
+      "Where it is",
+      "What it is known for"
+     ],
+     "rows": [
+      [
+       "Upper trunk",
+       "C5 and C6",
+       "Posterior triangle at Erb's point",
+       "Weak shoulder with a working hand"
+      ],
+      [
+       "Middle trunk",
+       "C7",
+       "Posterior triangle, no branches",
+       "Rarely injured alone"
+      ],
+      [
+       "Lower trunk",
+       "C8 and T1",
+       "On the first rib",
+       "Weak hand; a small pupil and a drooping lid mean the T1 root, not the trunk"
+      ],
+      [
+       "C5 root",
+       "C5 alone",
+       "Between the scalenes",
+       "Shoulder abduction and external rotation"
+      ],
+      [
+       "T1 root",
+       "T1 alone",
+       "Over the first rib",
+       "Small muscles of the hand and the sympathetic fibres"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The roots lie between the scalene muscles and the trunks in the posterior triangle.",
+    "The upper trunk is injured most often and the lower trunk sits on the first rib.",
+    "A trunk lesion takes named branches; a root lesion takes one segment."
+   ],
+   "questions": [
+    "Why does a lower trunk injury affect the hand and the eye on the same side?",
+    "What separates a lesion of the C5 root from a lesion of the upper trunk?"
+   ],
+   "summary": "Five ventral rami from C5 to T1 pass between the scalene muscles and gather into three trunks.<br>The upper trunk is the one injured most often, and its position in the posterior triangle explains why."
+  },
+  {
+   "num": 3,
+   "title": "The divisions behind the clavicle",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "3.1",
+     "title": "What splits",
+     "items": [
+      "<b>Six divisions from three trunks.</b> Every trunk divides, so the three become six in a short stretch behind the clavicle. The divisions are the narrowest part of the plexus and the part with the least room around them, which is why they are injured in fractures of the clavicle and in wounds of the supraclavicular fossa.",
+      "<b>Anterior and posterior.</b> Each trunk gives an anterior division and a posterior division. The names describe position in the limb rather than function, but the sorting they perform turns out to follow function closely: the anterior divisions carry the fibres for the muscles in front of the limb, and the posterior divisions carry the fibres for the muscles behind it.",
+      "<b>Nothing leaves at this level.</b> No named branch arises from a division. Every other stage of the plexus gives something that can be examined, so an injury confined to the divisions leaves no direct sign and has to be read from the pattern of weakness that results."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.2",
+     "title": "How the halves are sorted",
+     "items": [
+      "<b>The posterior divisions join.</b> All three posterior divisions unite into a single posterior cord, which then supplies the muscles that extend the shoulder, the elbow, the wrist and the fingers. That one cord carrying every extensor is the clearest example of the plexus sorting by function rather than by segment.",
+      "<b>The anterior divisions stay in two groups.</b> The anterior divisions of the upper and middle trunks join to form the lateral cord, and the anterior division of the lower trunk continues alone as the medial cord. The two cords then share the muscles that flex the limb between them, and their fibres meet again in the median nerve.",
+      "<b>The sorting is not perfect.</b> Some muscles cross the boundary: the pectoral nerves and the subscapular branches do not fit the simple front and back rule, and the median nerve takes fibres from both anterior cords. Treat the rule as a strong tendency that explains most of the pattern, not as a law."
+     ]
+    },
+    {
+     "type": "pagebreak"
+    },
+    {
+     "type": "section",
+     "n": "3.3",
+     "title": "Reading the plate",
+     "items": [
+      "<b>What the plate shows.</b> The plate puts the three trunks on the left, each drawn as its anterior and its posterior division, and the three cords on the right. The lines show the anterior divisions of the upper and middle trunks joining as the lateral cord, the anterior division of the lower trunk continuing alone as the medial cord, and all three posterior divisions meeting in the posterior cord. It shows why six divisions become three cords and which divisions meet. It does not show the fibres inside each division, because the sorting of segments is read from part 11."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/sort.png",
+     "num": "3.1",
+     "width": "836px",
+     "caption": "The three trunks splitting into six divisions and regrouping into three cords, original teaching drawing, not to scale (section 3.3).",
+     "takeaway": "Follow the posterior divisions: all three of them meet in one cord, and that cord carries every extensor.",
+     "free": true
+    },
+    {
+     "type": "section",
+     "n": "3.4",
+     "title": "What it means for injury",
+     "items": [
+      "<b>A mixture that fits neither.</b> Because each division carries fibres from more than one root, an injury at the divisions produces weakness that crosses segmental boundaries. The pattern often looks like a combination of two lesions, which is exactly what a lesion at a sorting point produces.",
+      "<b>The level cannot be proved alone.</b> With no branch to test, the divisions are confirmed by what is spared above and below them. A weak deltoid with a strong hand places the lesion above the cords; a weak hand with a strong shoulder places it below the trunks.",
+      "<b>Why the clavicle matters.</b> The divisions lie immediately behind the clavicle. A fracture of that bone, or a wound that crosses it, can damage the plexus at the level where the fibres are most tightly packed, and the resulting deficit is often described as a mixed one for that reason."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Division",
+      "From which trunk",
+      "Joins with",
+      "Becomes"
+     ],
+     "rows": [
+      [
+       "Upper anterior",
+       "Upper trunk",
+       "Anterior division of the middle trunk",
+       "Lateral cord"
+      ],
+      [
+       "Upper posterior",
+       "Upper trunk",
+       "The other two posterior divisions",
+       "Posterior cord"
+      ],
+      [
+       "Middle anterior",
+       "Middle trunk",
+       "Anterior division of the upper trunk",
+       "Lateral cord"
+      ],
+      [
+       "Middle posterior",
+       "Middle trunk",
+       "The other two posterior divisions",
+       "Posterior cord"
+      ],
+      [
+       "Lower anterior",
+       "Lower trunk",
+       "Nothing, it continues alone",
+       "Medial cord"
+      ],
+      [
+       "Lower posterior",
+       "Lower trunk",
+       "The other two posterior divisions",
+       "Posterior cord"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Every trunk divides, so three trunks give six divisions.",
+    "All three posterior divisions join into one posterior cord.",
+    "No branch leaves at the divisions, so the level is read from the pattern."
+   ],
+   "questions": [
+    "Why do the three posterior divisions all join into a single cord?",
+    "Why is a lesion of the divisions described as a mixed pattern?"
+   ],
+   "summary": "Each trunk splits into an anterior and a posterior division behind the clavicle.<br>The sorting is the only thing the divisions do, and it decides which fibres end up in front of the limb and which behind it."
+  },
+  {
+   "num": 4,
+   "title": "The cords and the axillary artery",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "4.1",
+     "title": "The three cords",
+     "items": [
+      "<b>The lateral cord.</b> Lies on the lateral side of the artery, in front of it. It is made from the anterior divisions of the upper and middle trunks, so it carries fibres from C5, C6 and C7. It gives the lateral pectoral nerve, the musculocutaneous nerve and the lateral root of the median nerve.",
+      "<b>The posterior cord.</b> Lies behind the artery. It is made from all three posterior divisions, so it carries fibres from every root. It gives the upper and lower subscapular nerves and the thoracodorsal nerve before ending as the axillary and radial nerves.",
+      "<b>The medial cord.</b> Lies on the medial side of the artery. It is the continuation of the anterior division of the lower trunk, so it carries C8 and T1. It gives the medial pectoral nerve, the medial cutaneous nerves of the arm and forearm, the ulnar nerve and the medial root of the median nerve."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.2",
+     "title": "The relations that matter",
+     "items": [
+      "<b>Pectoralis minor divides the artery.</b> The axillary artery is described in three parts by the muscle that crosses it. The cords are named around the second part, which lies behind pectoralis minor. That is why the cords are found deep in the axilla and why an injury there can involve the artery and the nerves in the same wound.",
+      "<b>Beyond the muscle.</b> At the lower border of teres major the artery becomes the brachial artery and the nerves that left the cords travel with it into the arm. A wound of the axilla is therefore a wound at the level where the artery and the nerves are closest together.",
+      "<b>Why the artery is the reference.</b> The artery is the structure a surgeon sees first and it is in the same place in every patient. A name based on position can be checked during an operation by looking at where a cord lies, while a name based on function would have to be worked out from what the muscles do."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.3",
+     "title": "What each cord gives",
+     "items": [
+      "<b>The branches before the ends.</b> Each cord gives named branches before its terminal nerves. Those branches are the practical test of the level: a working thoracodorsal nerve means the posterior cord is at least partly intact, and a working medial cutaneous nerve of the arm means the medial cord is conducting.",
+      "<b>The sharing of the median nerve.</b> The median nerve is built from two roots, one from each anterior cord. The lateral root carries the fibres for the muscles supplied from C5 to C7 and the medial root carries the fibres for the rest, and the two join in front of the artery.",
+      "<b>What a cord lesion looks like.</b> A lesion of a cord takes the muscles of several terminal nerves together, which is why a cord lesion is broader than a lesion of any single nerve. The limb keeps the muscles supplied by the other two cords, so the deficit is a whole functional group rather than a scattered weakness."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Cord",
+      "Made from",
+      "Position",
+      "Main branches"
+     ],
+     "rows": [
+      [
+       "Lateral",
+       "Anterior divisions of the upper and middle trunks",
+       "Lateral to the artery",
+       "Lateral pectoral, musculocutaneous, lateral root of the median"
+      ],
+      [
+       "Posterior",
+       "All three posterior divisions",
+       "Behind the artery",
+       "Upper and lower subscapular, thoracodorsal, axillary, radial"
+      ],
+      [
+       "Medial",
+       "Anterior division of the lower trunk",
+       "Medial to the artery",
+       "Medial pectoral, medial cutaneous nerves, ulnar, medial root of the median"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The cords are named by position around the second part of the axillary artery.",
+    "The posterior cord carries fibres from every root and supplies every extensor.",
+    "A cord lesion takes several terminal nerves together."
+   ],
+   "questions": [
+    "Why are the cords named by position rather than by the muscles they supply?",
+    "What happens to the axillary artery beyond pectoralis minor?"
+   ],
+   "summary": "The three cords are named by where they lie around the second part of the axillary artery.<br>The names are positions, not descriptions of function, and that is what makes them reliable."
+  },
+  {
+   "num": 5,
+   "title": "The five terminal nerves",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "5.1",
+     "title": "The five and where each comes from",
+     "items": [
+      "<b>From the lateral cord.</b> The musculocutaneous nerve leaves the lateral cord and passes into the front of the arm, where it supplies the muscles that flex the elbow. It ends as the lateral cutaneous nerve of the forearm.",
+      "<b>From the posterior cord.</b> The axillary nerve and the radial nerve are the two ends of the posterior cord. The axillary nerve turns through the quadrangular space to the deltoid and teres minor, and the radial nerve passes through the triangular interval into the back of the arm.",
+      "<b>From the medial cord.</b> The ulnar nerve leaves the medial cord and runs down the medial side of the arm to the hand. The medial cord also gives the medial root of the median nerve, which joins the lateral root in front of the artery."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.2",
+     "title": "The V and the routes",
+     "items": [
+      "<b>Where the two roots meet.</b> The lateral and medial roots of the median nerve join in front of the axillary artery, making a V that can be identified with confidence. It is the point where the two anterior cords combine, and it is the landmark that tells a surgeon the cords have been fully displayed.",
+      "<b>The quadrangular space.</b> The axillary nerve leaves through a space bounded by the muscles around the shoulder, which is why it is injured by a dislocation of the joint or a fracture of the surgical neck of the humerus. The nerve wraps round the bone at that level, so the bone and the nerve fail together.",
+      "<b>The triangular interval.</b> The radial nerve leaves the axilla through a different opening and enters the spiral groove of the humerus. A fracture of the shaft of the bone injures the nerve in that groove, which is why a radial palsy follows a mid-shaft fracture and an axillary palsy follows a neck fracture."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.3",
+     "title": "What each nerve takes when it fails",
+     "items": [
+      "<b>Shoulder and elbow.</b> The axillary nerve takes abduction at the shoulder and the musculocutaneous nerve takes flexion at the elbow. Both are short nerves that leave the plexus early, so they fail in injuries close to the joint.",
+      "<b>Wrist and fingers.</b> The radial nerve takes extension of the elbow, the wrist and the fingers; the median nerve takes flexion of the wrist and fingers on the radial side, together with the muscles of the thumb; the ulnar nerve takes the small muscles of the hand and the ulnar half of the flexors.",
+      "<b>The pattern of the hand.</b> A hand that cannot extend the wrist is a radial pattern, a hand that cannot oppose the thumb is median, and a hand with wasting between the fingers is ulnar. The three are told apart at the bedside before any nerve is tested with a machine."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Reading a cord's name as a statement about the fibres it carries. What the nerve does follows the division, not the cord: fibres from the anterior divisions travel in the musculocutaneous, median and ulnar nerves and supply the anterior muscles of the arm, forearm and the intrinsic muscles, which is mainly flexion, while fibres from the posterior divisions travel in the axillary and radial nerves and supply the posterior muscles that extend the elbow, wrist and fingers. (StatPearls, Brachial Plexus)"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Nerve",
+      "Cord of origin",
+      "Route",
+      "Chief territory"
+     ],
+     "rows": [
+      [
+       "Musculocutaneous",
+       "Lateral",
+       "Through the front of the arm",
+       "Elbow flexors and the lateral forearm skin"
+      ],
+      [
+       "Axillary",
+       "Posterior",
+       "Quadrangular space",
+       "Deltoid, teres minor and the skin over the shoulder"
+      ],
+      [
+       "Radial",
+       "Posterior",
+       "Triangular interval into the spiral groove",
+       "Extensors of elbow, wrist and fingers"
+      ],
+      [
+       "Median",
+       "Lateral and medial roots",
+       "In front of the artery, down the arm",
+       "Radial flexors of the wrist and fingers, thumb muscles"
+      ],
+      [
+       "Ulnar",
+       "Medial",
+       "Down the medial arm",
+       "Small muscles of the hand and the ulnar border skin"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The median nerve is built from two cords, and its V is the landmark of the axilla.",
+    "The axillary and radial nerves leave through different openings, so they fail with different fractures.",
+    "The pattern of the hand separates the median, ulnar and radial territories."
+   ],
+   "questions": [
+    "Why must the median nerve be built from two cords rather than one?",
+    "Why are the axillary and radial nerves injured by different fractures?"
+   ],
+   "summary": "The musculocutaneous, axillary, radial, median and ulnar nerves leave the cords.<br>The median nerve is the only one built from two cords, and the V it makes is the most reliable landmark in the axilla."
+  },
+  {
+   "num": 6,
+   "title": "Branches from the roots",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "6.1",
+     "title": "The dorsal scapular nerve",
+     "items": [
+      "<b>From C5.</b> The nerve leaves the fifth root and passes through the middle scalene muscle to reach the back of the shoulder. It supplies the rhomboids and, in most people, part of the levator scapulae.",
+      "<b>What its loss looks like.</b> The rhomboids pull the medial border of the scapula toward the spine. When they fail, that border drifts away from the chest wall and the shoulder sits slightly forward. The sign is subtle beside the winging of a long thoracic lesion, so it is found by asking the patient to pull the shoulders back against resistance.",
+      "<b>Why it matters for the level.</b> Because it leaves at the root, a lesion of the upper trunk spares it. A patient with weak rhomboids therefore has a lesion at the root or in the nerve itself, not at the trunk."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.2",
+     "title": "The long thoracic nerve",
+     "items": [
+      "<b>From C5, C6 and C7.</b> The nerve is built from three roots and runs down the lateral wall of the chest to the serratus anterior. Its long course on the surface of the chest makes it vulnerable to injury in the axilla and to stretch when the arm is held above the head for a long time.",
+      "<b>Winging of the scapula.</b> Serratus anterior holds the scapula against the chest wall, and its loss produces the classic winging that appears when the patient pushes forward against a wall. At rest the scapula may look almost normal, especially in a thin patient, which is why the test is an active one.",
+      "<b>Other causes of winging.</b> Not every winged scapula is a long thoracic lesion. Weakness of the trapezius from an accessory nerve injury, a structural deformity of the chest, and a painful shoulder that the patient is guarding can all produce a similar appearance, so the sign is interpreted with the rest of the examination."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.3",
+     "title": "Why these two are worth knowing",
+     "items": [
+      "<b>They separate root from trunk.</b> Both nerves leave above the trunks, so both are spared by a lesion of the upper trunk and taken by a lesion of the roots. That single fact converts a difficult question about the level into a simple one about two muscles.",
+      "<b>They are tested without instruments.</b> Rhomboid strength is tested by asking the patient to pull the shoulders back against resistance, and serratus anterior by asking for a forward push against a wall. Both are visible, both are cheap, and both are missed when the shoulder is not examined.",
+      "<b>They carry the lesson's rule.</b> Every stage of the plexus can be tested if you know which branch leaves there. The roots give these two nerves, and the rule that a lesion takes what leaves at its level and spares what leaves below it is the whole method of localisation."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Nerve",
+      "Roots",
+      "Route",
+      "What it supplies"
+     ],
+     "rows": [
+      [
+       "Dorsal scapular",
+       "C5",
+       "Through the middle scalene to the back",
+       "Rhomboids and part of levator scapulae"
+      ],
+      [
+       "Long thoracic",
+       "C5, C6 and C7",
+       "Down the lateral chest wall",
+       "Serratus anterior"
+      ],
+      [
+       "Phrenic, for comparison",
+       "C3, C4 and C5",
+       "Down the front of scalenus anterior",
+       "Diaphragm, and not a branch of the plexus"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The dorsal scapular and long thoracic nerves leave at the roots, above the trunks.",
+    "Winging is found by asking the patient to push forward against a wall.",
+    "A spared root branch places the lesion below the roots."
+   ],
+   "questions": [
+    "Why does winging of the scapula point to a lesion above the cords?",
+    "Why is a winged scapula sometimes missed when the patient is examined at rest?"
+   ],
+   "summary": "Two named nerves leave the plexus at the level of the roots, above the trunks.<br>They supply muscles that hold the scapula, and they are the reason a winged scapula points to a lesion high in the neck."
+  },
+  {
+   "num": 7,
+   "title": "Branches from the upper trunk",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "7.1",
+     "title": "The suprascapular nerve",
+     "items": [
+      "<b>From C5 and C6.</b> The nerve leaves the upper trunk and passes through the suprascapular notch beneath the transverse scapular ligament. It supplies the supraspinatus and then crosses the spine of the scapula to supply the infraspinatus.",
+      "<b>What its loss takes.</b> Supraspinatus begins abduction at the shoulder and infraspinatus rotates the arm outward. A lesion therefore weakens the first part of raising the arm and weakens external rotation, while the deltoid and the hand are unaffected.",
+      "<b>Where it can be pressed.</b> The notch is a small opening under a ligament, and a nerve passing through a small opening can be compressed there. The result mimics a lesion of the upper trunk, but the site is in the shoulder rather than the neck, and it may be brought on by repeated overhead work."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.2",
+     "title": "The nerve to subclavius",
+     "items": [
+      "<b>A small branch with a clear origin.</b> The nerve leaves the upper trunk and runs down to the subclavius muscle beneath the clavicle. It is small and its loss is not examined in practice, but its origin is worth knowing because it confirms that the upper trunk has branches before it divides.",
+      "<b>Why a branch with no test still matters.</b> The plexus is taught through the branches that can be examined, and the ones that cannot be tested still mark the level. Knowing that the upper trunk gives two branches before the divisions is what makes the suprascapular nerve a reliable marker rather than an isolated fact."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.3",
+     "title": "What the upper trunk's branches explain",
+     "items": [
+      "<b>A weak shoulder with a normal hand.</b> The suprascapular nerve reaches muscles that move the shoulder and never reaches the hand. A patient with a wasted supraspinatus and a strong grip therefore has a lesion high in the plexus, and the neck is examined before the shoulder is treated.",
+      "<b>External rotation as the early loss.</b> Of the two muscles, infraspinatus is the one whose loss is noticed first in function, because external rotation is used in almost every reach. Testing external rotation with the elbow at the side is the quickest way to bring the nerve into the examination.",
+      "<b>The trap at the shoulder.</b> Compression at the notch produces the same weakness as a lesion of the trunk, so the site is decided by where the tenderness is and by what else is affected. If the deltoid and the biceps are normal, the lesion is more likely at the notch than in the neck."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Branch",
+      "From",
+      "Route",
+      "Supplies"
+     ],
+     "rows": [
+      [
+       "Suprascapular",
+       "Upper trunk",
+       "Through the suprascapular notch under the transverse scapular ligament",
+       "Supraspinatus and infraspinatus"
+      ],
+      [
+       "Nerve to subclavius",
+       "Upper trunk",
+       "Down to the muscle under the clavicle",
+       "Subclavius"
+      ],
+      [
+       "Musculocutaneous, for comparison",
+       "Lateral cord",
+       "Through the front of the arm",
+       "Elbow flexors"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The suprascapular nerve leaves the upper trunk and passes under the transverse scapular ligament.",
+    "Its loss weakens abduction and external rotation and leaves the hand intact.",
+    "Compression at the notch can mimic a lesion of the trunk."
+   ],
+   "questions": [
+    "Why can a wasted supraspinatus come from a lesion in the neck?",
+    "Why is external rotation tested early when a suprascapular lesion is suspected?"
+   ],
+   "summary": "The upper trunk gives the suprascapular nerve and the nerve to subclavius.<br>Both leave above the cords, and the suprascapular nerve is the one that explains a weak shoulder with a normal hand."
+  },
+  {
+   "num": 8,
+   "title": "The posterior cord and the extensors",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "8.1",
+     "title": "The branches before the end",
+     "items": [
+      "<b>The subscapular nerves.</b> The upper subscapular nerve leaves the cord and supplies the subscapularis, which rotates the arm inward. The lower subscapular nerve supplies the lower part of the same muscle and the teres major, which also rotates the arm inward and pulls it backward.",
+      "<b>The thoracodorsal nerve.</b> The nerve runs down the back of the axilla to latissimus dorsi. Its fibres come from C6, C7 and C8, and it is the branch that is tested by asking the patient to push the arm down against resistance with the elbow straight.",
+      "<b>Why these branches are useful.</b> Each one gives a movement the patient can be asked to do, so the posterior cord can be examined before its terminal nerves are considered. A working thoracodorsal nerve with a weak triceps places the lesion distal to the branch and therefore in the radial nerve itself."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.2",
+     "title": "The two terminal nerves",
+     "items": [
+      "<b>The axillary nerve.</b> It turns backward through the quadrangular space with the posterior circumflex humeral artery and supplies the deltoid and teres minor, with skin over the lower part of the deltoid. It is short, and it wraps round the surgical neck of the humerus.",
+      "<b>The radial nerve.</b> It passes through the triangular interval into the spiral groove of the humerus and then down the back of the arm, supplying the triceps before it reaches the forearm. In the forearm it supplies every extensor, including the long extensors of the wrist and fingers and the supinator.",
+      "<b>What the radial nerve takes.</b> A lesion above the elbow takes extension of the elbow, the wrist and the fingers, and it weakens supination, because the supinator is radial while the biceps, which does most of the work, is not. A lesion at the spiral groove spares the elbow, because the branches to the triceps leave above that point, and this difference in the pattern is how the level along the nerve is read."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.3",
+     "title": "What a lesion of the cord looks like",
+     "items": [
+      "<b>A broad extensor deficit.</b> The deltoid, the triceps, the wrist extensors and the finger extensors fail together. The arm cannot be lifted, straightened or held out, and the wrist drops when the forearm is pronated. The flexors, supplied from the anterior cords, are spared, so the hand can still grip.",
+      "<b>What is spared.</b> Sensation on the front of the arm and the medial forearm is carried by the medial cord and is preserved. The thenar and hypothenar muscles are supplied from the anterior cords and keep working, which is why a posterior cord lesion leaves a hand that can hold but cannot be positioned.",
+      "<b>Why a single nerve lesion is narrower.</b> A radial nerve lesion in the spiral groove spares the deltoid, because the axillary nerve has already left. A cord lesion takes both. The difference between a shoulder that cannot abduct and a shoulder that can is the difference between the cord and the nerve."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Branch",
+      "Supplies",
+      "Tested by"
+     ],
+     "rows": [
+      [
+       "Upper subscapular",
+       "Subscapularis",
+       "Internal rotation of the arm"
+      ],
+      [
+       "Lower subscapular",
+       "Lower subscapularis and teres major",
+       "Internal rotation with the arm extended"
+      ],
+      [
+       "Thoracodorsal",
+       "Latissimus dorsi",
+       "Pushing the arm down against resistance"
+      ],
+      [
+       "Axillary",
+       "Deltoid and teres minor",
+       "Abduction at the shoulder"
+      ],
+      [
+       "Radial",
+       "Triceps and every forearm extensor",
+       "Extension of the elbow, wrist and fingers"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The posterior cord carries fibres from every root and supplies every extensor.",
+    "The thoracodorsal nerve lets the cord be examined before its terminal nerves.",
+    "A radial lesion in the spiral groove spares the deltoid; a cord lesion does not."
+   ],
+   "questions": [
+    "Why does a posterior cord lesion leave the hand able to grip but unable to position itself?",
+    "Why does the level of a radial nerve lesion change whether the elbow extends?"
+   ],
+   "summary": "The posterior cord gives three named branches and then ends as the axillary and radial nerves.<br>It supplies every extensor in the limb, so its loss takes the arm from the shoulder to the fingers at once."
+  },
+  {
+   "num": 9,
+   "title": "The lateral cord",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "9.1",
+     "title": "What it gives",
+     "items": [
+      "<b>The lateral pectoral nerve.</b> The nerve leaves the lateral cord and passes to pectoralis major, sharing its work with a branch from the medial cord. It is small, and its loss is not examined directly, but its origin marks the level.",
+      "<b>The musculocutaneous nerve.</b> The nerve leaves the lateral cord, pierces coracobrachialis, and supplies that muscle, the biceps and the brachialis. It ends as the lateral cutaneous nerve of the forearm, which carries sensation from the outer side of the forearm.",
+      "<b>The lateral root of the median nerve.</b> The cord ends by giving this root, which joins the medial root in front of the axillary artery. The fibres it carries supply the muscles of the forearm and hand that come from the upper and middle trunks."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.2",
+     "title": "What the musculocutaneous nerve does",
+     "items": [
+      "<b>Elbow flexion and supination.</b> The biceps flexes the elbow and supinates the forearm, and the brachialis flexes the elbow whatever the position of the forearm. Together they are the main flexors, so their loss is obvious when the patient is asked to bend the arm against resistance.",
+      "<b>Sensation on the lateral forearm.</b> The lateral cutaneous nerve of the forearm supplies the outer forearm. A patch of numbness there with a weak biceps is a musculocutaneous pattern, and the two findings together are enough to place the lesion.",
+      "<b>Why it is easy to miss.</b> The brachioradialis, supplied by the radial nerve, can flex the elbow, so a patient with a musculocutaneous lesion can still bend the arm. The weakness shows when the forearm is supinated, because that is the position in which the biceps is the only effective flexor."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.3",
+     "title": "Why the lateral cord is easy to confuse",
+     "items": [
+      "<b>It shares the upper trunk's roots.</b> Both the lateral cord and the upper trunk carry C5 and C6, so both weaken elbow flexion. The difference is that the upper trunk also gives the suprascapular nerve, so shoulder abduction and external rotation are weak with a trunk lesion and normal with a lateral cord lesion.",
+      "<b>It shares the median nerve with the medial cord.</b> A lateral cord lesion weakens the hand, but less than a median nerve lesion, because the medial root still carries fibres. The deficit is partial, which is why the pattern has to be compared with the other side rather than judged on its own.",
+      "<b>The examination that separates them.</b> Test the shoulder first, then the elbow, then the hand. Weak shoulder and elbow with a strong hand is an upper trunk lesion; normal shoulder with a weak elbow and a partly weak hand is a lateral cord lesion."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Branch",
+      "Supplies",
+      "Effect of a lesion"
+     ],
+     "rows": [
+      [
+       "Lateral pectoral",
+       "Pectoralis major",
+       "Not examined directly"
+      ],
+      [
+       "Musculocutaneous",
+       "Coracobrachialis, biceps, brachialis, lateral forearm skin",
+       "Weak elbow flexion, especially in supination, with numbness on the outer forearm"
+      ],
+      [
+       "Lateral root of the median",
+       "Fibres for the median nerve",
+       "Partial weakness of the muscles the median nerve supplies, added to the above"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The lateral cord carries C5, C6 and C7 and ends by giving the lateral root of the median nerve.",
+    "Weak shoulder and elbow together points to the upper trunk, not the cord.",
+    "The hand is weakened only partly, because the medial root still carries fibres."
+   ],
+   "questions": [
+    "How is a lateral cord lesion told apart from an upper trunk lesion?",
+    "Why does a lateral cord lesion weaken the hand less than a median nerve lesion?"
+   ],
+   "summary": "The lateral cord gives the lateral pectoral nerve, the musculocutaneous nerve and the lateral root of the median nerve.<br>It ends by giving half of the median nerve, which is why its lesion is felt in the hand as well as the arm."
+  },
+  {
+   "num": 10,
+   "title": "The medial cord",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "10.1",
+     "title": "What it gives",
+     "items": [
+      "<b>The medial pectoral nerve.</b> The nerve leaves the cord and supplies pectoralis major and minor, sharing the major with the lateral pectoral nerve. It is small and its loss is not examined, but it marks the cord.",
+      "<b>The medial cutaneous nerves.</b> The medial cutaneous nerve of the arm supplies the skin of the medial arm, and the medial cutaneous nerve of the forearm supplies the medial forearm. The second runs with the basilic vein and lies just under the skin at the wrist.",
+      "<b>The ulnar nerve and the medial root.</b> The cord ends as the ulnar nerve and gives the medial root of the median nerve. Both carry C8 and T1, which is why a lesion of the cord looks like a combination of an ulnar deficit and part of a median one."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.2",
+     "title": "What the ulnar nerve carries",
+     "items": [
+      "<b>The small muscles of the hand.</b> Most of the intrinsic muscles are ulnar, including the interossei, the third and fourth lumbricals, the hypothenar muscles and adductor pollicis. Their loss produces wasting between the fingers and a clawed posture of the ring and little fingers.",
+      "<b>Sensation on the ulnar border.</b> The nerve carries sensation from the little finger and the ulnar half of the ring finger, on both the palmar and the dorsal surfaces. The patch is the easiest part of an ulnar lesion to demonstrate.",
+      "<b>The forearm flexors.</b> The ulnar nerve supplies the ulnar half of flexor digitorum profundus and flexor carpi ulnaris. A lesion at the wrist spares them, and a lesion at the elbow takes them, which is how the level along the nerve is read."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.3",
+     "title": "What a medial cord lesion looks like",
+     "items": [
+      "<b>A combined deficit.</b> The hand is weak in the ulnar distribution and partly weak in the median distribution, and the medial forearm is numb. The shoulder and elbow are normal, because their fibres are higher.",
+      "<b>The eye is spared.</b> The sympathetic fibres that produce a small pupil and a drooping eyelid leave the T1 ramus through the white ramus communicans before the plexus is formed. They are not in the medial cord, and they are not in the lower trunk either, so neither a cord lesion nor a trunk lesion can take the eye. A small pupil with a drooping eyelid means the T1 root was torn at the foramen, which is a root injury and not a lesion of the trunk.",
+      "<b>The wrist wound.</b> A small wound on the medial side of the wrist can cut the medial cutaneous nerve of the forearm alone, producing numbness with no weakness at all. The injury is easy to dismiss because the hand still works, and it has to be recognised as a nerve injury from the pattern of the numbness."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Branch",
+      "Supplies",
+      "Effect of a lesion"
+     ],
+     "rows": [
+      [
+       "Medial pectoral",
+       "Pectoralis major and minor",
+       "Not examined directly"
+      ],
+      [
+       "Medial cutaneous nerve of the arm",
+       "Skin of the medial arm",
+       "Numbness on the inner arm"
+      ],
+      [
+       "Medial cutaneous nerve of the forearm",
+       "Skin of the medial forearm",
+       "Numbness on the inner forearm, which can occur alone after a wrist wound"
+      ],
+      [
+       "Ulnar",
+       "Small muscles of the hand, ulnar border skin, ulnar half of the forearm flexors",
+       "Wasting between the fingers, clawing of the ring and little fingers, numbness on the ulnar border"
+      ],
+      [
+       "Medial root of the median",
+       "Fibres for the median nerve",
+       "Partial weakness of the muscles the median nerve supplies, added to the above"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The medial cord carries C8 and T1 and gives the ulnar nerve and the medial root of the median nerve.",
+    "The sympathetic fibres leave the T1 ramus before the plexus forms, so no cord lesion and no trunk lesion takes the eye.",
+    "The medial cutaneous nerve of the forearm can be cut alone at the wrist."
+   ],
+   "questions": [
+    "Why does a small pupil with a drooping eyelid point to the T1 root rather than to the lower trunk?",
+    "Why can a small wound at the wrist produce numbness with no weakness?"
+   ],
+   "summary": "The medial cord carries C8 and T1 and gives the ulnar nerve together with the medial root of the median nerve.<br>It also gives the medial cutaneous nerves, and one of them is injured by small wounds at the wrist."
+  },
+  {
+   "num": 11,
+   "title": "The roots each nerve carries",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "11.1",
+     "title": "The roots of the terminal nerves",
+     "items": [
+      "<b>The upper nerves.</b> The musculocutaneous nerve carries C5 and C6 with a contribution from C7, the axillary nerve carries C5 and C6, and the radial nerve carries C5 to T1 with most of its fibres from C5 to C8.",
+      "<b>The lower nerves.</b> The median nerve carries C6 to T1, with the fibres from the upper roots supplying the forearm muscles and those from the lower roots supplying the hand. The ulnar nerve carries C8 and T1.",
+      "<b>What the plate shows.</b> The plate sets the five roots in a row and draws each nerve as a line across the roots it draws on, with a dot at every root it takes fibres from, so the sharing is visible: the small muscles of the hand come from the bottom two roots, and the shoulder from the top two. It shows how many roots each nerve draws on, and which roots two nerves share. It does not show the relative number of fibres each root contributes, which varies between people.",
+      "<b>Why the pattern is not tidy.</b> A nerve that crosses several segments serves muscles that developed from different segments and that work together. The radial nerve extends the elbow, the wrist and the fingers, which are movements involving muscles from several levels, so the nerve has to carry fibres from several roots."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/roots.png",
+     "num": "11.1",
+     "width": "836px",
+     "caption": "The five roots with each nerve drawn across the roots it draws on, original teaching drawing, not to scale (section 11.1).",
+     "takeaway": "Find the root that supplies the muscle that failed, then ask whether the rest of that root is working."
+    },
+    {
+     "type": "section",
+     "n": "11.2",
+     "title": "The roots of the named branches",
+     "items": [
+      "<b>Above the trunks.</b> The dorsal scapular nerve carries C5, and the long thoracic nerve carries C5, C6 and C7. Both are single-root or few-root nerves, so a lesion of one root can take one of them on its own.",
+      "<b>From the trunks and cords.</b> The suprascapular nerve carries C5 and C6, the thoracodorsal nerve carries C6, C7 and C8, and the medial pectoral nerve carries C8 and T1. The pattern of these roots is what allows a lesion to be placed at a trunk rather than at a cord.",
+      "<b>Why the branches matter more than the nerves.</b> A terminal nerve carries several roots, so its weakness cannot place a lesion at a segment. A branch carries one or two roots, so its weakness can. That is why the examination of the plexus is built on the branches."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.3",
+     "title": "What the roots explain",
+     "items": [
+      "<b>Why a root lesion is partial.</b> A root lesion takes the fibres of one segment, and every terminal nerve carries fibres from more than one root. The result is weakness that crosses several nerve territories in a pattern that follows the segment rather than the nerve.",
+      "<b>Why the hand survives a C5 lesion.</b> The hand is supplied by C8 and T1, through the ulnar nerve and the lower part of the median nerve. A lesion at C5 takes the shoulder and the elbow and leaves the hand working, which is the pattern that identifies a lesion at the top of the plexus.",
+      "<b>How to use the roots at the bedside.</b> Test one movement for each segment: abduction at the shoulder for C5, flexion of the elbow for C5 and C6, extension of the elbow for C7, flexion of the fingers for C8, and the small muscles of the hand for T1. The segment that fails first is the segment where the lesion lies."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Nerve",
+      "Roots",
+      "What its loss takes first"
+     ],
+     "rows": [
+      [
+       "Axillary",
+       "C5, C6",
+       "Abduction at the shoulder"
+      ],
+      [
+       "Musculocutaneous",
+       "C5, C6, C7",
+       "Flexion of the elbow"
+      ],
+      [
+       "Radial",
+       "C5 to T1, mostly C5 to C8",
+       "Extension of the wrist and fingers"
+      ],
+      [
+       "Median",
+       "C6 to T1",
+       "Opposition of the thumb and flexion of the radial fingers"
+      ],
+      [
+       "Ulnar",
+       "C8, T1",
+       "The small muscles of the hand"
+      ],
+      [
+       "Long thoracic",
+       "C5, C6, C7",
+       "Holding the scapula against the chest wall"
+      ],
+      [
+       "Suprascapular",
+       "C5, C6",
+       "External rotation at the shoulder"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Every terminal nerve carries more than one root, which is why a root lesion is partial.",
+    "The C8 and T1 fibres supply the hand, so a C5 lesion spares it.",
+    "The named branches carry one or two roots and are the handles for placing a lesion."
+   ],
+   "questions": [
+    "Why does one nerve carry fibres from several roots?",
+    "Why does a lesion of C5 leave the hand working?"
+   ],
+   "summary": "Every terminal nerve carries fibres from more than one root, and the pattern of the roots is what makes a root lesion partial.<br>Learning the roots turns the examination into a way of placing a lesion at a segment rather than at a nerve."
+  },
+  {
+   "num": 12,
+   "title": "The interscalene triangle",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "12.1",
+     "title": "The boundaries",
+     "items": [
+      "<b>In front, scalenus anterior.</b> The muscle runs from the cervical vertebrae down to the first rib, and the phrenic nerve lies on its front surface. Its posterior border forms the front wall of the triangle.",
+      "<b>Behind, scalenus medius.</b> The muscle runs from the cervical vertebrae to the first rib behind the plexus. Its anterior border forms the back wall, and the roots and trunks lie between the two muscles.",
+      "<b>Below, the first rib.</b> The rib closes the triangle from below and forms its floor. The subclavian artery lies on the rib at the base of the triangle. The upper and middle trunks lie above it, and the lower trunk lies behind it, resting on the rib. The two structures closest to the bone are therefore the artery and the lower trunk.",
+      "<b>What the plate shows.</b> The plate draws the triangle from the front with the two scalene muscles as its walls and the first rib as its floor, and it places the artery at the base with the upper and middle trunks above it and the lower trunk behind it, because a front view sees the artery before the trunks that lie behind it. It shows why the lower trunk and the artery are the structures a narrow space presses. It does not show the vein, which lies in front of scalenus anterior and outside the triangle."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/triangle.png",
+     "num": "12.1",
+     "width": "836px",
+     "caption": "The interscalene triangle bounded by scalenus anterior, scalenus medius and the first rib, with the subclavian artery at the base, the upper and middle trunks above it and the lower trunk behind it, original teaching drawing, not to scale (section 12.1).",
+     "takeaway": "Read the floor first: whatever narrows the triangle presses the artery and the lower trunk together."
+    },
+    {
+     "type": "section",
+     "n": "12.2",
+     "title": "What can narrow it",
+     "items": [
+      "<b>A cervical rib.</b> An extra rib arising from the seventh cervical vertebra passes through or beside the triangle and reduces the space available. It presses the lower trunk, which carries C8 and T1, so the first symptom is often wasting of the small muscles of the hand rather than pain in the shoulder.",
+      "<b>A fibrous band.</b> A band running from a long transverse process to the first rib can narrow the space without any bone appearing on a radiograph. Its existence is why a normal film does not exclude the diagnosis, because the band is found at operation or on imaging of the soft tissues.",
+      "<b>Posture and muscle bulk.</b> Holding the arm above the head for a long time, carrying a heavy load on the shoulder, and an increase in the bulk of the scalene muscles all reduce the space. These are the reasons the symptoms are often positional rather than constant.",
+      "<b>The muscle itself.</b> An inconstant slip of muscle running from a lower cervical transverse process to the first rib can cross the space and leave less room for the trunks. The variation is anatomical rather than pathological, which is one reason the same posture produces symptoms in one person and not in another, and it is found on imaging of the soft tissues rather than on a radiograph.",
+      "<b>Why the band is easy to miss.</b> A fibrous band has no calcium and casts no shadow on a plain film, and the symptoms it produces are the same as those of a rib. The diagnosis is therefore made from the combination of a lower trunk deficit, a normal radiograph and imaging that shows the band, and a patient can carry the diagnosis for years under another name."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.3",
+     "title": "Why the artery is in the same space",
+     "items": [
+      "<b>What follows from sharing the space.</b> Because the artery is pressed in the same place as the lower trunk, a narrowing that the nerve tolerates can still damage the vessel wall. The wall can dilate beyond the narrowing, and a dilated segment is where a clot forms. A patient whose only complaint is a tired arm is therefore still asked about colour change and coldness in the hand, and the vascular form is looked for whenever the neurogenic one is diagnosed.",
+      "<b>One space, two systems.</b> The subclavian artery passes through the triangle between the scalene muscles, and the upper and middle trunks lie above it and the lower trunk behind it, in the same space. A structure that narrows the triangle therefore threatens the nerve and the artery together, which is why vascular and neurological symptoms appear in the same patient.",
+      "<b>The vein is elsewhere.</b> The subclavian vein passes in front of scalenus anterior, between the muscle and the clavicle, so it is not in the triangle. A thrombosis of that vein is a different condition from a compression of the artery, and the two are not explained by the same anatomy.",
+      "<b>Why the lower trunk suffers first.</b> The lower trunk lies closest to the rib and the artery at the base of the triangle. The upper trunk is higher and further from the bone, so it is spared in compression and injured in traction, which is the opposite of the pattern at the top of the plexus."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Boundary",
+      "Structure",
+      "What lies against it"
+     ],
+     "rows": [
+      [
+       "Front",
+       "Scalenus anterior",
+       "Phrenic nerve on its surface"
+      ],
+      [
+       "Back",
+       "Scalenus medius",
+       "The roots and trunks between the muscles"
+      ],
+      [
+       "Floor",
+       "First rib",
+       "Subclavian artery on the rib, the upper and middle trunks above it, the lower trunk behind it"
+      ],
+      [
+       "Narrowing",
+       "Cervical rib or fibrous band",
+       "Lower trunk and artery pressed together"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The triangle is bounded by the two scalene muscles and the first rib.",
+    "The trunks and the subclavian artery share the space, so compression affects both.",
+    "The lower trunk is closest to the rib and is pressed first."
+   ],
+   "questions": [
+    "Why does a cervical rib cause wasting of the hand muscles before shoulder pain?",
+    "How can a thoracic outlet syndrome exist with a normal radiograph?"
+   ],
+   "summary": "The triangle is bounded by scalenus anterior, scalenus medius and the first rib.<br>The trunks and the subclavian artery pass through it, which is why a narrow space affects the nerves and the circulation together."
+  },
+  {
+   "num": 13,
+   "title": "The thoracic outlet syndromes",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "13.1",
+     "title": "The neurogenic form",
+     "items": [
+      "<b>What it takes.</b> The lower trunk is the structure most often affected, so the deficit is in the C8 and T1 distribution: wasting of the thenar muscles and of the first dorsal interosseous, weakness of the small muscles of the hand, and sensory loss along the ulnar border of the forearm and hand.",
+      "<b>When it is worse.</b> The symptoms are brought on by positions that narrow the space, especially holding the arm above the head or carrying a weight on the shoulder. A patient may describe heaviness or aching in the whole arm rather than a sharp pain, and the symptoms may be worse at the end of the day.",
+      "<b>Why it is hard to prove.</b> There is no single test that establishes the diagnosis, and the provocative manoeuvres reproduce symptoms in many people without the condition. The diagnosis is made from the whole picture, with other causes excluded, and it is a diagnosis of pattern rather than of one positive sign.",
+      "<b>What the examination looks for.</b> The wasting is looked for in the thenar eminence and in the first dorsal interosseous, the muscle between the thumb and the index finger that stands out when the hand is thin. Sensation is tested along the ulnar border of the forearm and hand, and the small muscles are tested one by one, because the long flexors of the fingers are supplied higher and are spared.",
+      "<b>Why the pattern is easy to misread.</b> The same wasting appears in a lesion of the ulnar nerve at the elbow and in a lesion of the lower trunk. The difference is that an ulnar lesion at the elbow takes the ulnar half of the deep flexor and produces a clawed hand, while a lower trunk lesion leaves the flexors working and adds sensory loss above the wrist. The level of the sensory loss is what separates them."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.2",
+     "title": "The vascular form",
+     "items": [
+      "<b>The arterial form.</b> The subclavian artery can be narrowed at the triangle, and the narrowing can produce a post-stenotic dilatation or a clot. The clot can travel down the arm and block the circulation to the fingers, which is an emergency rather than a nuisance.",
+      "<b>The venous form.</b> The subclavian vein can thrombose after sustained effort of the arm, a condition described in young athletes and in people who work with the arm overhead. The arm swells, becomes heavy and may take on a dusky colour, and the diagnosis is made by imaging the vein.",
+      "<b>Why the vascular forms are treated differently.</b> A nerve that is pressed gives a weak hand, which is disabling but not an emergency. An artery that throws a clot can cost the fingers, so colour change and coldness in a young arm are treated seriously and investigated at once."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.3",
+     "title": "What the tests can and cannot do",
+     "items": [
+      "<b>The manoeuvres.</b> Adson's test, the costoclavicular manoeuvre and the elevated arm stress test all narrow the space and all change the pulse or reproduce symptoms in some healthy people. A positive result supports the diagnosis; a negative one does not exclude it.",
+      "<b>The imaging.</b> A radiograph shows a cervical rib or a long transverse process. Imaging of the soft tissues and of the vessels shows a band, a narrowing or a clot. The imaging is what turns a clinical suspicion into a diagnosis, and it is also what excludes the other causes.",
+      "<b>The differential.</b> Cervical spondylosis with a root lesion, a carpal tunnel syndrome, an ulnar neuropathy at the elbow and a shoulder problem can all produce pain and weakness in the arm. The pattern of the deficit, and not the site of the pain, is what separates them."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Form",
+      "Structure affected",
+      "What it produces"
+     ],
+     "rows": [
+      [
+       "Neurogenic",
+       "Lower trunk, C8 and T1",
+       "Wasting of the small muscles of the hand, ulnar border sensory loss, symptoms on elevation"
+      ],
+      [
+       "Arterial",
+       "Subclavian artery",
+       "Narrowing, dilatation or a clot, with ischemia of the fingers"
+      ],
+      [
+       "Venous",
+       "Subclavian vein",
+       "Swelling, heaviness and dusky colour after effort"
+      ],
+      [
+       "Provocative tests",
+       "The space itself",
+       "Reproduce symptoms in healthy people, so they support but do not prove"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The neurogenic form affects the lower trunk and shows in the C8 and T1 distribution.",
+    "The arterial form can throw a clot, which is an emergency.",
+    "The provocative tests are supportive and never diagnostic on their own."
+   ],
+   "questions": [
+    "Why do the provocative manoeuvres not make the diagnosis on their own?",
+    "Why is an arterial thoracic outlet syndrome more urgent than a neurogenic one?"
+   ],
+   "summary": "Compression at the outlet produces a neurogenic form, an arterial form and a venous form.<br>The neurogenic form is the most common and the hardest to prove, and the provocative tests do not make the diagnosis on their own."
+  },
+  {
+   "num": 14,
+   "title": "From findings to level",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "14.1",
+     "title": "The patterns that place a lesion",
+     "items": [
+      "<b>Weak shoulder and elbow, strong hand.</b> This is a lesion of the upper trunk or of C5 and C6. The suprascapular nerve and the musculocutaneous nerve are both affected, and the hand is spared because its fibres come from C8 and T1. The rhomboids separate the two levels: the dorsal scapular nerve leaves at the C5 root, so a trunk lesion spares them and a root lesion takes them.",
+      "<b>Weak hand, strong shoulder.</b> This is a lesion of the lower trunk or of C8 and T1, or a compression at the thoracic outlet. The small muscles of the hand are wasted and the ulnar border is numb, while abduction at the shoulder and flexion of the elbow are normal.",
+      "<b>Weak extension with a working grip.</b> This is a lesion of the posterior cord or of the radial nerve above the elbow. The deltoid separates the two, because the axillary nerve leaves the cord before the radial nerve does."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.2",
+     "title": "Why sensation confirms rather than locates",
+     "items": [
+      "<b>The territories overlap.</b> The sensory territories overlap between adjacent nerves and vary between people, so a patch of numbness can be produced by a lesion at more than one level. Sensation supports a level that the muscles have already suggested.",
+      "<b>The muscles are more informative.</b> The muscles are supplied in a pattern that follows the cords and trunks closely, and each named branch supplies a muscle that can be tested on its own. That is why the examination of the plexus is a series of movements rather than a map of numbness.",
+      "<b>When the two disagree.</b> If the sensation suggests one level and the muscles suggest another, the muscles are trusted and the sensory finding is explained by overlap or by a second lesion. The disagreement is a reason to examine again, not a reason to average the two."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.3",
+     "title": "The route as a surgical map",
+     "items": [
+      "<b>The order of structures.</b> The roots are found between the scalene muscles, the trunks in the posterior triangle, the divisions behind the clavicle and the cords around the artery in the axilla. The order is the same in every patient, and it tells the surgeon where to look and what to expect at each step.",
+      "<b>Why the student needs it.</b> The same order that guides the operation guides the reading of an examination. A lesion that affects the muscles of one trunk and spares the branches of the roots is placed between the two, and the surgeon knows which part of the route to explore.",
+      "<b>The limit of the scheme.</b> The scheme places most lesions and fails at the divisions, where no branch can be tested, and in mixed injuries, where more than one level is damaged. Recognising those limits is part of using it well, because a pattern that does not fit any single level is telling you that the injury is not at a single level."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "Where a plexus is injured is not evenly distributed. The levels are arranged as roots, trunks, divisions, cords and branches, and the roots and trunks are injured more commonly than the divisions, cords and branches. The plexus also receives contributions from C4 and T2 in some people, so a level named from a textbook diagram is a usual pattern rather than a fixed one, and a lesion that does not fit the diagram is a reason to check the level rather than to doubt the finding. (StatPearls, Brachial Plexus Injuries)"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Pattern",
+      "Level it suggests",
+      "What confirms it"
+     ],
+     "rows": [
+      [
+       "Weak shoulder and elbow, strong hand",
+       "Upper trunk, C5 and C6",
+       "Weak suprascapular and musculocutaneous territories"
+      ],
+      [
+       "Weak hand, strong shoulder",
+       "Lower trunk, C8 and T1",
+       "Wasting of the small muscles, ulnar border numbness"
+      ],
+      [
+       "Weak extension, working grip",
+       "Posterior cord or radial nerve",
+       "The deltoid, spared with a radial lesion"
+      ],
+      [
+       "Winging with a strong limb",
+       "Long thoracic nerve or the roots",
+       "The scapula against a wall"
+      ],
+      [
+       "Weak hand with a small pupil and drooping lid",
+       "T1 root avulsion at the foramen",
+       "The eye on the same side as the weak hand, which a trunk lesion would spare"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The muscles place the lesion; sensation confirms it.",
+    "The deltoid separates a posterior cord lesion from a radial nerve lesion.",
+    "A pattern that fits no single level means more than one level is injured."
+   ],
+   "questions": [
+    "Why are the muscles more useful than sensation for placing a lesion?",
+    "Why does the order of the structures matter to a surgeon as well as to a student?"
+   ],
+   "summary": "The examination places the lesion by which muscles are weak and which are spared.<br>The pattern of the deficit, read against the branches that leave at each stage, is what turns a weak hand into a level."
+  }
+ ],
+ "answers": [
+  {
+   "part": 1,
+   "title": "The scheme in five words",
+   "answers": [
+    "The six divisions lie behind the clavicle in a short stretch, and each is a pure sorting of fibres with no destination of its own. Every other stage sends something out that can be examined, so an injury confined to the divisions leaves a pattern that has to be read from which muscles are weak rather than confirmed by a named nerve.",
+    "It lets the weakness be traced inward to a level. Because each stage supplies a known set of muscles and skin, the pattern of what is weak and what is spared identifies the stage, and the stage tells the surgeon where to look along the route from the neck to the arm."
+   ]
+  },
+  {
+   "part": 2,
+   "title": "The roots and the trunks",
+   "answers": [
+    "The sympathetic fibres leave the first thoracic ramus through the white ramus communicans, before the ramus joins the plexus, and they travel to the sympathetic chain. A lesion of the lower trunk therefore takes the C8 and T1 motor fibres of the hand and leaves those fibres alone, so the eye stays normal. A small pupil with a drooping eyelid means the damage is at the T1 root, at or before the foramen, where the ramus and its white ramus are torn together. That is what separates a root avulsion from a trunk lesion.",
+    "The branches. The upper trunk gives the suprascapular nerve and the nerve to subclavius, and it is made of two roots, so its lesion weakens muscles supplied from both C5 and C6 and takes those branches with it. A C5 root lesion leaves the C6 contribution to the trunk intact, so some of the shoulder's external rotation survives and the pattern is narrower."
+   ]
+  },
+  {
+   "part": 3,
+   "title": "The divisions behind the clavicle",
+   "answers": [
+    "Because they carry the same kind of fibre for the same part of the limb. The muscles that extend the shoulder, the elbow, the wrist and the fingers lie behind the limb and behind the bones, and their fibres all travelled in posterior divisions. Joining them into one cord gathers the whole extensor group into a single bundle that follows the posterior side of the arm.",
+    "Because each division holds fibres from more than one root, and the muscles it serves are not a single segment's muscles. A lesion there weakens a set of muscles that no single root and no single named nerve would explain, so the deficit reads as two patterns added together rather than one."
+   ]
+  },
+  {
+   "part": 4,
+   "title": "The cords and the axillary artery",
+   "answers": [
+    "Because a name based on position can be checked directly. The artery is the same in every patient and it is the first structure a surgeon identifies in the axilla, so a cord's name tells the operator where to look. A name based on function would be unreliable, because each cord supplies several muscles that do different things.",
+    "It passes behind the muscle, which divides it into three parts, and the cords are named around the second of those parts. At the lower border of teres major the vessel becomes the brachial artery and the nerves that left the cords travel with it into the arm. That is why an injury to the axilla can damage the artery and the plexus in the same wound."
+   ]
+  },
+  {
+   "part": 5,
+   "title": "The five terminal nerves",
+   "answers": [
+    "Because its fibres come from all five roots, and no single cord carries all of them. The lateral cord brings the fibres from the upper and middle trunks and the medial cord brings those from the lower trunk, so the nerve has to be assembled from both. The two roots meet in front of the axillary artery and the V they form is the most reliable landmark in the axilla.",
+    "Because they leave the axilla through different openings and then run against different parts of the bone. The axillary nerve passes through the quadrangular space and wraps round the surgical neck of the humerus, so a fracture or a dislocation at the shoulder injures it. The radial nerve passes through the triangular interval into the spiral groove, where the shaft of the humerus lies against it, so a mid-shaft fracture injures that nerve instead."
+   ]
+  },
+  {
+   "part": 6,
+   "title": "Branches from the roots",
+   "answers": [
+    "Because the long thoracic nerve leaves the plexus before the trunks are formed. A lesion in the axilla, at the cords, cannot affect it, so a patient with winging has a lesion at the level of the roots or in the nerve itself. The same logic applies to the dorsal scapular nerve, which also leaves above the trunks.",
+    "Because the scapula is held against the chest wall by serratus anterior, and that muscle works hardest when the arm is pushed forward against something. At rest the medial border may sit almost normally, especially in a thin patient, and the weakness is missed. Asking the patient to press both hands against a wall and watching the medial border is the test that finds it."
+   ]
+  },
+  {
+   "part": 7,
+   "title": "Branches from the upper trunk",
+   "answers": [
+    "Because the suprascapular nerve leaves the plexus high in the neck, above the clavicle, and then travels down to muscles that move the shoulder. Its fibres never reach the arm, so the weakness appears in the shoulder rather than in the hand, and a patient with a wasted supraspinatus may have a lesion at the trunk rather than at the joint.",
+    "Because infraspinatus is supplied by the same nerve and its action is easy to isolate with the elbow at the side. Abduction can be helped by other muscles and by momentum, but external rotation against resistance is difficult to fake. Weakness there with a normal deltoid places the lesion on the suprascapular nerve rather than in the axilla."
+   ]
+  },
+  {
+   "part": 8,
+   "title": "The posterior cord and the extensors",
+   "answers": [
+    "Because the flexors of the fingers are supplied from the anterior cords and are untouched. The grip is produced by the long flexors and the small muscles of the hand, both of which are outside the posterior cord's territory. What is lost is the ability to extend the wrist and fingers, so the hand cannot be brought into a position where the grip is useful.",
+    "Because the branches to the triceps leave the radial nerve high in the arm, before it reaches the spiral groove. A lesion at the groove therefore spares the elbow and takes the wrist and fingers, while a lesion higher in the axilla, or of the cord itself, takes the triceps as well. The elbow extension is the test that separates the two levels."
+   ]
+  },
+  {
+   "part": 9,
+   "title": "The lateral cord",
+   "answers": [
+    "By the shoulder. Both lesions weaken elbow flexion, because the musculocutaneous nerve comes from the lateral cord and the upper trunk is its source of fibres. The upper trunk also gives the suprascapular nerve, so abduction and external rotation at the shoulder are weak with a trunk lesion and normal with a lateral cord lesion. Adding the shoulder to the examination separates the two.",
+    "Because the cord gives only the lateral root of the median nerve, and the medial root still carries the fibres from the lower trunk. The median nerve is therefore partly intact, and the muscles it supplies are weakened rather than paralysed. A lesion of the nerve itself, below the point where the two roots have joined, takes all of them."
+   ]
+  },
+  {
+   "part": 10,
+   "title": "The medial cord",
+   "answers": [
+    "Because those fibres leave the T1 ramus through the white ramus communicans before the ramus joins the plexus. A lesion of the lower trunk, or of the medial cord, is distal to that point, so it can take the hand and leave the eye normal. Only a lesion at or before the foramen tears the ramus and its white ramus together, and that is a root avulsion. The eye is therefore a test of the root, not of the trunk.",
+    "Because the medial cutaneous nerve of the forearm lies just under the skin on the medial side of the wrist, where it is easily cut. It carries sensation only, so the hand still works and the injury looks trivial. The numbness in a patch on the inner forearm is the only sign, and it has to be recognised as a nerve injury rather than dismissed as a cut."
+   ]
+  },
+  {
+   "part": 11,
+   "title": "The roots each nerve carries",
+   "answers": [
+    "Because the muscles it supplies developed from several segments and work together across the limb. The radial nerve extends the elbow, the wrist and the fingers, and those movements involve muscles that come from different segmental levels. A nerve built from several roots is not put out of action by a lesion of one root, which is why root lesions produce partial patterns rather than complete paralyses.",
+    "Because the hand is supplied by C8 and T1, through the ulnar nerve and the lower part of the median nerve. A lesion at C5 takes the shoulder and the elbow, which are the higher segments, and leaves the hand working. A weak shoulder with a strong hand is therefore a lesion at the top of the plexus, and it can be recognised at the bedside before any imaging is arranged."
+   ]
+  },
+  {
+   "part": 12,
+   "title": "The interscalene triangle",
+   "answers": [
+    "Because the rib presses the lower trunk, which carries C8 and T1, and those roots supply the small muscles of the hand. The upper trunk lies higher in the triangle, away from the rib, so the shoulder is spared. That is why the first symptom is often wasting between the thumb and the index finger rather than pain at the shoulder.",
+    "Because a fibrous band can narrow the space without any bone to show it. A patient can have the symptoms and signs of compression with a normal film, and the band is found at operation or on imaging of the soft tissues. The absence of a cervical rib on a radiograph therefore does not exclude the diagnosis."
+   ]
+  },
+  {
+   "part": 13,
+   "title": "The thoracic outlet syndromes",
+   "answers": [
+    "Because they narrow the space in everyone, and in many healthy people they produce a pulse change or a tingling hand. A test that is positive in people without the condition cannot establish it. The diagnosis is made from the symptoms, the wasting, the sensory loss and the imaging, with the manoeuvres as supporting evidence.",
+    "Because the artery can form a clot at the point where it is narrowed, and the clot can travel down the arm and block the circulation to the fingers. A nerve that is pressed gives a weak hand, which is disabling but not an emergency. An artery that throws a clot can cost the fingers, which is why colour change and coldness in a young arm are investigated at once."
+   ]
+  },
+  {
+   "part": 14,
+   "title": "From findings to level",
+   "answers": [
+    "Because the sensory territories overlap between adjacent nerves and vary between people, while the muscles are supplied in a pattern that follows the cords and trunks closely. A patch of numbness can be produced by a lesion at several levels, but a weak deltoid with a weak biceps and a strong hand can only come from the top of the plexus. The muscles give the level and the sensation confirms the nerve.",
+    "Because the surgeon meets the structures in that order on the way from the neck to the arm. The roots lie between the scalene muscles, the trunks in the posterior triangle, the divisions behind the clavicle and the cords around the artery in the axilla. Knowing the order tells the surgeon where to look for a lesion and what to expect at each step, which is the same knowledge the student uses to read an examination."
+   ]
+  }
+ ],
+ "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers. The answers explain the anatomical reasoning, not just the names.",
+ "plates_spec": {
+  "none": true,
+  "reason": "the plates are governed by the builder keep-with-section unit, by the check that a figure page carries 120 words of explanation besides its caption, and by the width and dpi line the builder prints for each figure; there is no separate spec file"
+ }
+}

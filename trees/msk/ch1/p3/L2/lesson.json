@@ -1,0 +1,1302 @@
+{
+ "meta": {
+  "subject": "MSK",
+  "chapter": "Anatomy",
+  "chapter_no": 1,
+  "part": 3,
+  "part_lessons": 18,
+  "lesson": 2,
+  "title": "Hip Joint and Ligaments",
+  "footer_left": "MYE_N  MSK ch1 p3 L2"
+ },
+ "contents": [
+  [
+   "1 The joint and what kind of joint it is",
+   "7 Stability and the positions of instability"
+  ],
+  [
+   "2 The capsule",
+   "8 The hip in childhood"
+  ],
+  [
+   "3 The three ligaments",
+   "9 Reading the films"
+  ],
+  [
+   "4 The labrum and the acetabular notch",
+   "10 Dislocation and its consequences"
+  ],
+  [
+   "5 Blood supply of the head and neck",
+   "11 The arthritic hip"
+  ],
+  [
+   "6 Movement and range",
+   "12 Examining the hip"
+  ]
+ ],
+ "intro_box": {
+  "kind": "def",
+  "label": "How to use this lesson",
+  "text": "This lesson takes hip joint and ligaments in 12 parts. Each part ends with two questions, and the answers are grouped at the end."
+ },
+ "parts": [
+  {
+   "num": 1,
+   "title": "The joint and what kind of joint it is",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "1.1",
+     "title": "A ball in a socket",
+     "items": [
+      "The hip joint is the articulation of the femoral head with the acetabulum, and it connects the axial skeleton to the lower limb [OS9].",
+      "It is a synovial ball-and-socket joint with three axes of movement, which is why the limb can be placed in space in any direction from it [OS9].",
+      "The articular surface on both sides is hyaline cartilage, thickest where the load is greatest, over the dome of the socket and the superior part of the head [OS9].",
+      "<b>It carries the body's weight in standing and in walking.</b> The load crosses the head into the socket in every position, and the joint is built to spread that load across cartilage rather than through a point [OS9].",
+      "<b>Three axes, one resting position.</b> The joint moves in flexion and extension, abduction and adduction, and rotation, and it holds the most fluid in slight flexion, abduction and lateral rotation [OS9].",
+      "<b>The capsule is not equally strong all round.</b> It is thickest anterosuperiorly, where the load and the ligaments are, and thinnest posteroinferiorly, which is the way the head leaves in a posterior dislocation [OS9].",
+      "<b>Four things hold it.</b> The depth of the socket, the labrum, the capsule with its ligaments, and the seal of fluid and atmospheric pressure inside the joint [OS9]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/coronalsection.png",
+     "num": "1.1",
+     "width": "836px",
+     "caption": "The hip joint in coronal section, with the socket as a cup lined by cartilage, the femoral head sitting in its mouth with its own cartilage, the labrum at the rim and the capsule running from the rim to the neck, original teaching diagram, not to scale (section 1.1).",
+     "takeaway": "The socket covers more than half the head, and the capsule is a sleeve from rim to neck."
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The joint is deep and stable, so a hip that dislocates has usually been subjected to a large force, and the force is worth asking about."
+    },
+    {
+     "type": "section",
+     "n": "1.2",
+     "title": "Congruence and the surfaces",
+     "items": [
+      "The head is rather more than half a sphere and the socket covers rather more than half of it, and that overlap is the first reason the joint does not dislocate [OS9].",
+      "The cartilage is not uniform: it is thick over the weight-bearing dome and thin at the fovea, where the ligament of the head attaches [OS9].",
+      "The socket's floor is not articular, so the head never touches bone [OS9]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Describing the hip as a hinge. It has three degrees of freedom, and a hinge description loses the rotation that the examination depends on."
+    },
+    {
+     "type": "section",
+     "n": "1.3",
+     "title": "Why the shape matters clinically",
+     "items": [
+      "Because the socket covers more than half the head, a dislocation must tear the capsule and the ligaments before the head can leave, which is why the capsule is examined in every dislocation [OS9].",
+      "The depth of the socket means that a small change in its shape, as in developmental dysplasia, changes the load on the cartilage across the whole joint [OS9]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A shallow socket in an adult is a reason for early arthritis, and the films show it as a short centre-edge angle rather than as a fracture."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Feature",
+      "Detail",
+      "Consequence"
+     ],
+     "rows": [
+      [
+       "Type",
+       "synovial ball and socket",
+       "three axes of movement"
+      ],
+      [
+       "Coverage",
+       "more than half the head",
+       "dislocation needs a large force"
+      ],
+      [
+       "Cartilage",
+       "thickest at the dome",
+       "wear follows load"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The hip is a synovial ball-and-socket joint whose depth is its first defence against dislocation.",
+    "The cartilage is thickest where the load is greatest and the socket's floor is not articular.",
+    "A shallow socket changes the load across the whole joint and leads to early arthritis."
+   ],
+   "questions": [
+    "Why does a normal hip need a large force before it dislocates?",
+    "Why is a shallow socket a problem for the whole joint rather than for one part of it?"
+   ],
+   "summary": "The hip is a synovial ball-and-socket joint between the femoral head and the acetabulum.<br>Its depth, its labrum and its ligaments trade range for stability, which is why it dislocates far less often than the shoulder."
+  },
+  {
+   "num": 2,
+   "title": "The capsule",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "2.1",
+     "title": "Where it attaches",
+     "items": [
+      "The capsule attaches around the rim of the acetabulum, outside the labrum, and in front to the intertrochanteric line and behind to the femoral neck, well short of the trochanteric crest [SP1].",
+      "Because the posterior attachment is further from the head, the posterior capsule is the part that is torn first in a posterior dislocation [SP1].",
+      "The capsule is thickest above and thinnest below and behind, where it is only reinforced by the zona orbicularis [SP1]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The posterior capsule's attachment leaves the neck inside the joint, which is why a femoral neck fracture can be intracapsular and why blood in the joint is a sign of it."
+    },
+    {
+     "type": "section",
+     "n": "2.2",
+     "title": "What the capsule does",
+     "items": [
+      "The capsule and its ligaments limit extension before any muscle does, and that limit is what makes standing upright economical [SP1].",
+      "It carries the retinacular vessels along the neck, so it is a vascular structure as well as a mechanical one [SP1].",
+      "The zona orbicularis is a circular band of fibres in the capsule that grips the neck like a collar and resists longitudinal distraction [SP1]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Thinking of the capsule as a bag that only holds synovial fluid. It is a ligamentous sleeve that sets the range of extension and carries the blood supply to the head."
+    },
+    {
+     "type": "section",
+     "n": "2.3",
+     "title": "The capsule in disease and in surgery",
+     "items": [
+      "In rheumatoid disease the capsule stretches and the joint subluxates slowly, which is why the presentation is a shortening leg rather than a painful injury [SP1].",
+      "In a total hip replacement the capsule is released to dislocate the joint, and it is repaired afterwards because it contributes to stability [SP1]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A hip that has been replaced and then dislocates usually does so in the direction the surgical approach weakened, which is why the approach is part of the reading of the film."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Part of the capsule",
+      "Attachment",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Anterior",
+       "intertrochanteric line",
+       "limits extension with the iliofemoral ligament"
+      ],
+      [
+       "Posterior",
+       "further along the neck",
+       "tears first in a posterior dislocation"
+      ],
+      [
+       "Zona orbicularis",
+       "circular fibres round the neck",
+       "resists distraction"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The capsule attaches to the intertrochanteric line in front and further back on the neck behind.",
+    "The capsule and its ligaments limit extension before any muscle does.",
+    "The retinacular vessels run in the capsule to reach the head."
+   ],
+   "questions": [
+    "Why is a femoral neck fracture often intracapsular, and what follows from that?",
+    "What does the capsule carry besides synovial fluid?"
+   ],
+   "summary": "The capsule is a ligamentous sleeve that sets extension and carries the blood supply.<br>Its posterior part is thinner and is the part torn in a posterior dislocation."
+  },
+  {
+   "num": 3,
+   "title": "The three ligaments",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "3.1",
+     "title": "Iliofemoral, the Y of Bigelow",
+     "items": [
+      "The iliofemoral ligament runs from the anterior inferior iliac spine to the intertrochanteric line in two bands, and its shape gives it the name of the Y ligament [SP1].",
+      "It is the strongest ligament in the body and it resists extension and lateral rotation, which is why it is taut when standing [SP1].",
+      "<b>It is a thickening of the capsule, not a separate cord.</b> The ligament is the anterior part of the fibrous capsule, which is why it is taut in extension and slack in flexion [SP1].",
+      "<b>Its two bands converge on the intertrochanteric line.</b> The upper band is the longer and the lower band the shorter, and together they make the inverted Y that gives the ligament its name [SP1].",
+      "<b>It resists extension, lateral rotation and adduction.</b> Standing with the hips extended screws the head into the socket, and the ligament takes the extension moment off the extensor muscles, so standing at ease costs little muscle work [SP1].",
+      "<b>A tear is an anterior injury.</b> The ligament is injured with the capsule in an anterior dislocation, and a repair that leaves it lax leaves the joint with residual anterior translation [SP1]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/ligaments.png",
+     "num": "3.1",
+     "width": "836px",
+     "caption": "A section across the femoral neck seen from above, with the iliofemoral ligament in front, the pubofemoral in front and below and the ischiofemoral behind, each lying in its own sector, original teaching diagram, not to scale (section 3.1).",
+     "takeaway": "Each ligament has its own sector, and that is why each resists a different movement."
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "It is the structure that limits hyperextension in a normal hip, and a patient who can hyperextend symmetrically has a lax capsule rather than strong ligaments."
+    },
+    {
+     "type": "section",
+     "n": "3.2",
+     "title": "Pubofemoral and ischiofemoral",
+     "items": [
+      "The pubofemoral ligament runs from the pubis to the lower part of the neck and resists abduction and extension [SP1].",
+      "The ischiofemoral ligament runs from the ischium, spirals round the back of the neck and resists medial rotation, tightening as the hip extends [SP1].",
+      "Together the three are wound round the neck in a spiral, so the more the hip extends the tighter they become [SP1]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "That spiral is why an extended hip is the stable position and a flexed, adducted and medially rotated hip is the position a posterior dislocation takes."
+    },
+    {
+     "type": "section",
+     "n": "3.3",
+     "title": "The ligaments as a system",
+     "items": [
+      "Each ligament is taut in one direction of movement and slack in the other, so the joint is stabilised in every position by at least one of them [SP1].",
+      "In extension all three are tight; in flexion all three are slack and the joint depends on muscle and on shape [SP1].",
+      "<b>The ligaments are felt, not seen.</b> The iliofemoral band is the structure that stops the thigh from dropping into hyperextension when a patient lies supine with the legs straight, and the resistance met at the end of that movement is the ligament rather than the muscle [SP1].",
+      "<b>They tighten in the order the hip moves.</b> Extension tightens the iliofemoral first, abduction tightens the pubofemoral, and medial rotation tightens the ischiofemoral, so every end of range has a named ligament behind it [SP1].",
+      "<b>Each ligament is slack in the position that would injure it.</b> The iliofemoral is slack in flexion, the pubofemoral in adduction and the ischiofemoral in lateral rotation, so the joint is least protected where it is most free [SP1]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Testing stability only with the hip flexed. The ligaments that matter are tight in extension, and a flexed examination can miss laxity that is obvious when standing."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Ligament",
+      "Runs from and to",
+      "Resists"
+     ],
+     "rows": [
+      [
+       "Iliofemoral",
+       "anterior inferior iliac spine to the intertrochanteric line",
+       "extension, lateral rotation"
+      ],
+      [
+       "Pubofemoral",
+       "pubis to the lower neck",
+       "abduction, extension"
+      ],
+      [
+       "Ischiofemoral",
+       "ischium, spiralling behind the neck",
+       "medial rotation"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The iliofemoral ligament is the strongest in the body and resists extension and lateral rotation.",
+    "The pubofemoral ligament resists abduction and extension.",
+    "The ischiofemoral ligament resists medial rotation."
+   ],
+   "questions": [
+    "Why is the extended hip the stable position?",
+    "Which ligament is tested by medial rotation, and why?"
+   ],
+   "summary": "Three ligaments spiral round the neck and tighten as the hip extends.<br>Their arrangement explains both the stable position and the dislocating one."
+  },
+  {
+   "num": 4,
+   "title": "The labrum and the acetabular notch",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "4.1",
+     "title": "The labrum",
+     "items": [
+      "The labrum is a fibrocartilaginous ring on the rim of the socket that deepens it and seals it against the head [SP1].",
+      "The seal holds a thin film of fluid under negative pressure, which is part of what keeps the joint congruent under load [SP1].",
+      "The labrum is continuous with the transverse acetabular ligament across the notch [SP1]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A labral tear presents as groin pain with a click, and it is provoked by flexion, adduction and internal rotation rather than by any single movement."
+    },
+    {
+     "type": "section",
+     "n": "4.2",
+     "title": "The notch and the transverse ligament",
+     "items": [
+      "The acetabular notch is the gap in the rim below and behind, and the transverse ligament bridges it so that the socket becomes a complete ring [SP1].",
+      "The ligament of the head passes under the transverse ligament to reach the fovea [SP1]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The notch is the part of the socket that cannot be seen on a plain film, which is why a fracture near it needs a CT."
+    },
+    {
+     "type": "section",
+     "n": "4.3",
+     "title": "What the labrum does not do",
+     "items": [
+      "It does not carry load across the joint in the way the cartilage does; it shares load at the rim and it seals [SP1].",
+      "It does not heal reliably, because it has a poor blood supply except at its base [SP1].",
+      "<b>The seal is what the imaging cannot show.</b> An MRI shows the labrum and the cartilage, but the negative pressure that keeps the joint congruent is a property of a sealed, fluid-filled space, and it is lost when the capsule or the labrum is torn [SP1]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Calling every labral tear a cause of pain. Many are found on MRI in people with no hip symptoms, so the tear is read with the examination rather than on its own."
+    },
+    {
+     "type": "section",
+     "n": "4.4",
+     "title": "The labrum in the athlete",
+     "items": [
+      "<b>A tear is found by the examination first.</b> Groin pain that is worse in flexion and internal rotation, with a click the patient can reproduce, is the pattern, and the plain film is normal [SP1].",
+      "<b>A plain MRI reported as normal does not exclude one.</b> The labrum is a thin structure against the cartilage, and it is seen best on an arthrogram or a dedicated hip protocol [SP1].",
+      "<b>Not every tear needs an operation.</b> A tear found in a patient over fifty is usually part of the joint's degeneration, and the treatment follows the cartilage rather than the labrum [SP1].",
+      "<b>Repair works by restoring the seal.</b> The labrum holds a film of fluid against the cartilage, and a repair, or a rim resection that removes the torn part, is what takes the pain away when the cartilage is still sound [SP1]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Structure",
+      "Where",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Labrum",
+       "rim of the socket",
+       "deepens and seals"
+      ],
+      [
+       "Transverse ligament",
+       "across the notch",
+       "completes the ring"
+      ],
+      [
+       "Ligament of the head",
+       "fovea to the notch",
+       "carries a small artery"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The labrum deepens the socket and holds a fluid seal.",
+    "The transverse ligament bridges the notch and completes the ring.",
+    "The ligament of the head passes under the transverse ligament."
+   ],
+   "questions": [
+    "What does the labrum do that the cartilage does not?",
+    "Why is a labral tear not automatically the cause of hip pain?"
+   ],
+   "summary": "The labrum deepens and seals the socket, and the transverse ligament completes its ring.<br>Neither heals well, and a tear is read with the examination."
+  },
+  {
+   "num": 5,
+   "title": "Blood supply of the head and neck",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "5.1",
+     "title": "The main vessel",
+     "items": [
+      "The medial femoral circumflex artery is the main supply to the head, and it reaches the neck as retinacular vessels running under the capsule [SP2].",
+      "The lateral femoral circumflex supplies the trochanters and the neck through the anastomosis at the base [SP2].",
+      "The artery of the ligament of the head is a small branch of the obturator artery and supplies only the fovea [SP2]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "An intracapsular fracture tears the retinacular vessels, and that is why the head can die after a fracture that looks minor on the film."
+    },
+    {
+     "type": "section",
+     "n": "5.2",
+     "title": "The childhood supply",
+     "items": [
+      "In a child the vessels cross the growth plate, so the whole capital epiphysis depends on a supply that runs through the neck [SP2].",
+      "That anatomy is the reason Perthes disease affects the head rather than the socket [SP2]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Assuming the adult pattern of supply applies in a child. Before the physis closes the head's supply is more precarious, not less."
+    },
+    {
+     "type": "section",
+     "n": "5.3",
+     "title": "The clinical consequence",
+     "items": [
+      "Avascular necrosis after a fracture or a dislocation shows as sclerosis and then collapse, and it takes months to appear [SP2].",
+      "The blood supply is also the reason a displaced fracture in an older patient is replaced rather than fixed [SP2]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A patient whose hip pain worsens after a dislocation and whose film is normal at two weeks needs further imaging rather than reassurance."
+    },
+    {
+     "type": "section",
+     "n": "5.4",
+     "title": "The anastomosis and why it is not a safety net",
+     "items": [
+      "<b>The two circumflex arteries meet at the base of the neck.</b> The anastomosis is real, but it is small, and it does not replace the retinacular vessels that run up the neck [SP2].",
+      "<b>That is why the fracture's position decides the risk.</b> A fracture at the base of the neck leaves the retinacular vessels in continuity with the anastomosis, while one through the neck does not [SP2].",
+      "<b>Timing matters as well as position.</b> The head tolerates a short interruption better than a long one, which is a reason the operation is planned rather than delayed [SP2]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Vessel",
+      "Supplies",
+      "Clinical point"
+     ],
+     "rows": [
+      [
+       "Medial femoral circumflex",
+       "most of the head",
+       "torn in an intracapsular fracture"
+      ],
+      [
+       "Lateral femoral circumflex",
+       "trochanters and neck base",
+       "anastomosis at the base"
+      ],
+      [
+       "Artery of the ligament of the head",
+       "the fovea only",
+       "not enough to keep the head alive"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Retinacular vessels run under the capsule to the head.",
+    "The artery of the ligament of the head supplies only the fovea.",
+    "In a child the supply crosses the growth plate."
+   ],
+   "questions": [
+    "Why does an intracapsular fracture risk avascular necrosis?",
+    "How does the blood supply in a child differ from that in an adult?"
+   ],
+   "summary": "The head is supplied mainly by the medial femoral circumflex through retinacular vessels.<br>That supply is why an intracapsular fracture can kill the head."
+  },
+  {
+   "num": 6,
+   "title": "Movement and range",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "6.1",
+     "title": "The ranges",
+     "items": [
+      "Flexion reaches about 120 degrees with the knee flexed, and extension about 20 degrees beyond neutral [SP3].",
+      "Abduction reaches about 45 degrees and adduction about 30, and rotation is about 45 degrees each way [SP3].",
+      "The ranges are measured against the other side, because the number that matters is the difference [SP3]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/ranges.png",
+     "num": "6.1",
+     "width": "836px",
+     "caption": "The ranges of movement at the hip drawn as arcs against a horizontal reference, with extension of about 20 degrees, flexion of about 120 and abduction of about 45, original teaching diagram, not to scale (section 6.1).",
+     "takeaway": "The ranges are quoted as arcs, and the number that matters is the difference from the other side."
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "Loss of internal rotation is the earliest sign of hip arthritis, and it is found before the film shows anything."
+    },
+    {
+     "type": "section",
+     "n": "6.2",
+     "title": "The muscles that produce the movement",
+     "items": [
+      "Flexion is iliopsoas, rectus femoris and sartorius; extension is gluteus maximus and the hamstrings [SP3].",
+      "Abduction is gluteus medius and minimus; adduction is the adductor group; rotation comes from the short muscles around the trochanters [SP3]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A patient who cannot abduct against resistance has a lesion of the superior gluteal nerve or of the abductors themselves, and the gait shows it before the test does."
+    },
+    {
+     "type": "section",
+     "n": "6.3",
+     "title": "What limits movement",
+     "items": [
+      "Each direction is limited by a named structure: extension by the iliofemoral ligament, abduction by the pubofemoral ligament, medial rotation by the ischiofemoral ligament [SP3].",
+      "Flexion is limited by the soft tissue of the thigh against the abdomen rather than by the joint [SP3].",
+      "<b>Rotation is measured with the knee flexed.</b> With the knee at ninety degrees the tibia becomes a pointer, and internal and external rotation are read from its swing, which is more reproducible than watching the foot move [SP3]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Recording a range without saying what limited it. A range that stops with a hard end feels different from one that stops with pain, and the difference changes the diagnosis."
+    },
+    {
+     "type": "section",
+     "n": "6.4",
+     "title": "Measuring and recording the range",
+     "items": [
+      "<b>Range is recorded from the neutral position, not from zero.</b> Each movement is written as the degrees travelled from the anatomical position, so flexion of 120 degrees is written 0 to 120, and a fixed deformity is written as the starting number [SP3].",
+      "<b>Range is compared with the other side, not with a table.</b> A hip that flexes 100 degrees may be normal for that patient, and the numbers that matter are the difference between the two sides and the change since the last visit [SP3].",
+      "<b>Loss of medial rotation comes first.</b> In a hip that is becoming arthritic, medial rotation is lost before the pain is constant and before the film shows narrowing, which is why it is the measurement to repeat at each visit [SP3].",
+      "<b>Log rolling tests the joint rather than the muscles.</b> Rolling the relaxed leg from side to side carries the femoral head in the socket, and pain on that movement points at the joint and not at the muscles around it [SP3]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Movement",
+      "Range",
+      "Limited by"
+     ],
+     "rows": [
+      [
+       "Flexion",
+       "about 120 degrees",
+       "soft tissue of the thigh"
+      ],
+      [
+       "Extension",
+       "about 20 degrees",
+       "iliofemoral ligament"
+      ],
+      [
+       "Abduction",
+       "about 45 degrees",
+       "pubofemoral ligament"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Flexion reaches about 120 degrees, extension about 20.",
+    "Abduction reaches about 45 degrees and adduction about 30.",
+    "Extension is limited by the iliofemoral ligament, abduction by the pubofemoral."
+   ],
+   "questions": [
+    "Which movement is lost first in hip arthritis, and why does it matter?",
+    "Why must a range be recorded with what limited it?"
+   ],
+   "summary": "Each direction of movement has a named limit.<br>Loss of internal rotation is the earliest sign of joint disease."
+  },
+  {
+   "num": 7,
+   "title": "Stability and the positions of instability",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "7.1",
+     "title": "The four contributors",
+     "items": [
+      "Stability comes from the shape of the joint, the capsule and ligaments, the labrum and the muscles, and each fails in a different way [SP3].",
+      "Shape fails in dysplasia, the ligaments fail in trauma, the labrum fails in sport and the muscles fail in a nerve lesion [SP3]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A hip that dislocates with a modest force is examined for all four, because one of them is abnormal by definition."
+    },
+    {
+     "type": "section",
+     "n": "7.2",
+     "title": "The position of dislocation",
+     "items": [
+      "A posterior dislocation happens with the hip flexed, adducted and medially rotated, which is the position of a knee against a dashboard [SP3].",
+      "An anterior dislocation happens with the hip extended, abducted and laterally rotated, and it is rarer [SP3]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The position of the leg on the trolley tells you the direction before the film does: shortened and internally rotated is posterior, lengthened and externally rotated is anterior."
+    },
+    {
+     "type": "section",
+     "n": "7.3",
+     "title": "Why the direction matters",
+     "items": [
+      "A posterior dislocation risks the sciatic nerve and the posterior wall of the socket; an anterior one risks the femoral vessels and the femoral head's blood supply [SP3].",
+      "<b>Stability is a range, not a state.</b> A hip is stable in some positions and not in others, so the examination tests the positions that matter to the patient rather than asking whether the joint is stable in general [SP3]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Reducing a dislocated hip without examining the nerve first. The nerve examination before and after reduction is the record that decides whether an injury was caused by the accident or the treatment."
+    },
+    {
+     "type": "section",
+     "n": "7.4",
+     "title": "Stability in the positions that matter",
+     "items": [
+      "<b>The squat.</b> Deep flexion with abduction and lateral rotation is the position in which a native hip is most vulnerable to an anterior dislocation, and it is the position a patient adopts to pick something up [SP3].",
+      "<b>Rising from a chair.</b> The hip extends while loaded, which tightens all three ligaments; a patient who cannot rise without using the arms is describing weakness of the extensors as much as pain in the joint [SP3].",
+      "<b>Standing on one leg.</b> The abductors hold the pelvis level and the joint takes about two and a half times body weight, which is why abductor weakness shows first as a limp rather than as pain [SP3]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Direction",
+      "Leg position",
+      "Structures at risk"
+     ],
+     "rows": [
+      [
+       "Posterior",
+       "shortened, adducted, internally rotated",
+       "sciatic nerve, posterior wall"
+      ],
+      [
+       "Anterior",
+       "lengthened, abducted, externally rotated",
+       "femoral vessels, head supply"
+      ],
+      [
+       "Central",
+       "variable, with a fracture",
+       "the socket and the head"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Shape fails in dysplasia, ligaments in trauma, labrum in sport, muscle in nerve lesions.",
+    "A posterior dislocation leaves the leg shortened and internally rotated.",
+    "An anterior dislocation leaves it lengthened and externally rotated."
+   ],
+   "questions": [
+    "What does the position of the leg tell you before the film is seen?",
+    "Why is the nerve examined before and after reduction?"
+   ],
+   "summary": "Stability comes from shape, capsule, labrum and muscle, and each fails differently.<br>The position of the leg tells the direction of a dislocation."
+  },
+  {
+   "num": 8,
+   "title": "The hip in childhood",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "8.1",
+     "title": "Growth and the joint",
+     "items": [
+      "The head's epiphysis and the trochanteric apophysis grow in different directions, and the neck lengthens between them [SP2].",
+      "The joint is almost entirely cartilaginous at birth, so the radiograph of a newborn hip shows very little of it [SP2]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "That is why a newborn's hip is examined by hand and by ultrasound rather than by plain film."
+    },
+    {
+     "type": "section",
+     "n": "8.2",
+     "title": "Perthes and the slipped epiphysis",
+     "items": [
+      "Perthes disease is avascular necrosis of the capital epiphysis in a child, and it presents as a limp with restricted rotation [SP2].",
+      "A slipped capital femoral epiphysis presents in an older child or adolescent with groin or knee pain and a hip that cannot rotate internally [SP2]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Treating knee pain in a child as a knee problem without examining the hip. The obturator nerve refers pain from the hip to the knee."
+    },
+    {
+     "type": "section",
+     "n": "8.3",
+     "title": "Dysplasia",
+     "items": [
+      "Developmental dysplasia is a shallow socket that fails to cover the head, and it is the commonest cause of early arthritis of the hip [SP2].",
+      "It is screened for by examination and ultrasound in infancy, and it can present in adult life as a painless limp that becomes painful [SP2]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The adult presentation is a young woman with groin pain and a film that shows a shallow socket; the diagnosis was present at birth and was not made."
+    },
+    {
+     "type": "section",
+     "n": "8.4",
+     "title": "Screening, and when to image",
+     "items": [
+      "<b>Screening in infancy.</b> The hips are examined at birth and at the six week check, and an ultrasound is done when the examination is abnormal or when risk factors are present [SP2].",
+      "<b>Risk factors.</b> Breech presentation, a family history, a first-born female and oligohydramnios all raise the chance, and each is recorded rather than assumed [SP2].",
+      "<b>When to image later.</b> A child who limps, or who has restricted abduction on one side, is imaged; a child with knee pain and a normal knee is examined at the hip before any imaging is arranged [SP2]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Condition",
+      "Age",
+      "Presentation"
+     ],
+     "rows": [
+      [
+       "Developmental dysplasia",
+       "infancy",
+       "shallow socket, screened by ultrasound"
+      ],
+      [
+       "Perthes",
+       "childhood",
+       "limp with restricted rotation"
+      ],
+      [
+       "Slipped epiphysis",
+       "adolescence",
+       "groin or knee pain, no internal rotation"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The newborn hip is examined by hand and ultrasound, not by plain film.",
+    "Perthes is avascular necrosis of the capital epiphysis.",
+    "A slipped epiphysis presents with a hip that cannot rotate internally."
+   ],
+   "questions": [
+    "Why does hip disease in a child present as knee pain?",
+    "Why is a plain film unhelpful in a newborn's hip?"
+   ],
+   "summary": "In a child the joint is mostly cartilage and the head's supply crosses the growth plate.<br>Hip disease in a child often presents as knee pain."
+  },
+  {
+   "num": 9,
+   "title": "Reading the films",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "9.1",
+     "title": "The two standard views",
+     "items": [
+      "The AP pelvis shows both hips on one film, and the lateral shows the neck in profile [SP2].",
+      "On the AP film the joint space is uniform in a normal hip, and the teardrop marks the floor of the socket [SP2]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "Both hips on one film is what allows the comparison that makes a subtle change visible."
+    },
+    {
+     "type": "section",
+     "n": "9.2",
+     "title": "The lines",
+     "items": [
+      "Shenton's line runs along the inferior border of the superior pubic ramus and the medial border of the femoral neck, and it is broken in a displaced fracture or a dislocation [SP2].",
+      "The centre-edge angle measures how much of the head the socket covers [SP2]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A broken Shenton line with a normal-looking neck is a sign of a posterior dislocation that has been reduced, or of a fracture not seen on that view."
+    },
+    {
+     "type": "section",
+     "n": "9.3",
+     "title": "When the film is normal",
+     "items": [
+      "An occult fracture, early avascular necrosis and a labral tear are all invisible on a normal AP film [SP2].",
+      "MRI is the investigation that answers all three [SP2]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Discharging a patient who cannot weight-bear because the film is normal. The film excludes what it can see, and nothing more."
+    },
+    {
+     "type": "section",
+     "n": "9.4",
+     "title": "What each view adds",
+     "items": [
+      "<b>The AP pelvis answers the comparison question.</b> Both hips on one film show asymmetry in the joint space, in the height of the head and in the position of the teardrop [SP2].",
+      "<b>The lateral answers the neck question.</b> A neck that looks intact in front can be displaced in profile, and the lateral is the view that shows it [SP2].",
+      "<b>What no plain film answers.</b> The cartilage, the labrum and the early changes of avascular necrosis are invisible on both views, which is why a normal pair of films is a starting point rather than a conclusion [SP2]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Line or sign",
+      "What it marks",
+      "When it is abnormal"
+     ],
+     "rows": [
+      [
+       "Shenton's line",
+       "inferior ramus to medial neck",
+       "displacement or dislocation"
+      ],
+      [
+       "Centre-edge angle",
+       "coverage of the head",
+       "dysplasia when small"
+      ],
+      [
+       "Teardrop",
+       "floor of the socket",
+       "altered by fracture"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Shenton's line is broken by displacement of the neck or the head.",
+    "The centre-edge angle measures how much of the head the socket covers.",
+    "An occult fracture and early avascular necrosis need MRI."
+   ],
+   "questions": [
+    "What does a broken Shenton line tell you?",
+    "What do you do for a patient who cannot weight-bear with a normal film?"
+   ],
+   "summary": "Two views, one of both hips, and a handful of lines.<br>A normal film excludes only what it can see."
+  },
+  {
+   "num": 10,
+   "title": "Dislocation and its consequences",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "10.1",
+     "title": "The injury",
+     "items": [
+      "A posterior dislocation is the common pattern in a road traffic collision, and it is often associated with a fracture of the posterior wall of the socket [SP1].",
+      "The leg is shortened, adducted and internally rotated, and the movement is resisted in every direction [SP1]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The dislocation is reduced as soon as it is recognised, because the longer the head is out the greater the risk to its blood supply."
+    },
+    {
+     "type": "section",
+     "n": "10.2",
+     "title": "What is injured with it",
+     "items": [
+      "The sciatic nerve is stretched or contused in about one in ten posterior dislocations, and the peroneal division is affected more often than the tibial [SP1].",
+      "The femoral head can fracture, and a fragment left in the joint blocks reduction [SP1]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A hip that will not reduce concentrically needs a CT before another attempt, because a fragment or a buttonholed capsule is the reason."
+    },
+    {
+     "type": "section",
+     "n": "10.3",
+     "title": "Late consequences",
+     "items": [
+      "Avascular necrosis, post-traumatic arthritis and heterotopic ossification are the three late problems, and all three are followed for years [SP1]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Stopping follow-up when the patient is comfortable. The head can collapse two years after an injury that healed radiographically."
+    },
+    {
+     "type": "section",
+     "n": "10.4",
+     "title": "Reduction, and the record it needs",
+     "items": [
+      "<b>Reduce early and gently.</b> The aim is concentric reduction with the least force, because every extra attempt adds to the risk to the cartilage and to the blood supply [SP1].",
+      "<b>Record before and after.</b> The nerve examination, the position of the leg, the range after reduction and the film after reduction are all recorded, because each answers a different question later [SP1].",
+      "<b>Image after reduction.</b> A CT is done when the joint space is not congruent on the post-reduction film, since a fragment or an interposed capsule is the usual reason [SP1]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Problem",
+      "When it appears",
+      "How it is found"
+     ],
+     "rows": [
+      [
+       "Avascular necrosis",
+       "months",
+       "sclerosis then collapse on film or MRI"
+      ],
+      [
+       "Post-traumatic arthritis",
+       "years",
+       "joint space narrowing"
+      ],
+      [
+       "Heterotopic ossification",
+       "weeks to months",
+       "bone forming in the soft tissue"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The sciatic nerve is injured in about one in ten posterior dislocations.",
+    "A hip that will not reduce concentrically needs a CT.",
+    "Follow-up continues for years, not weeks."
+   ],
+   "questions": [
+    "Why is a dislocated hip reduced urgently?",
+    "Why does a hip that will not reduce need a CT before another attempt?"
+   ],
+   "summary": "A dislocated hip is reduced as soon as it is recognised.<br>The late problems are avascular necrosis, arthritis and heterotopic bone."
+  },
+  {
+   "num": 11,
+   "title": "The arthritic hip",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "11.1",
+     "title": "What osteoarthritis does to the joint",
+     "items": [
+      "The cartilage thins, the joint space narrows and the bone at the margin forms osteophytes [SP2].",
+      "The capsule thickens and contracts, which is why the first clinical sign is loss of rotation rather than pain at rest [SP2]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The pattern of loss is characteristic: internal rotation goes first, then extension, then abduction."
+    },
+    {
+     "type": "section",
+     "n": "11.2",
+     "title": "What the operation does",
+     "items": [
+      "A total replacement removes both articular surfaces and depends on the capsule and the muscles for stability afterwards [SP2].",
+      "The approach decides which structures are divided and therefore which direction the hip can dislocate in afterwards [SP2]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A replaced hip that dislocates in the first weeks is usually a positioning or a soft-tissue problem rather than a failure of the implant."
+    },
+    {
+     "type": "section",
+     "n": "11.3",
+     "title": "What is not arthritis",
+     "items": [
+      "Trochanteric bursitis, a labral tear, a stress fracture of the neck and referred pain from the spine all mimic it [SP2]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Calling groin pain in an older patient arthritis on the strength of a film. The film shows the joint; the examination shows which structure is painful."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Condition",
+      "What it does",
+      "How it differs from arthritis"
+     ],
+     "rows": [
+      [
+       "Osteoarthritis",
+       "narrows the joint, osteophytes",
+       "loss of rotation, pain on loading"
+      ],
+      [
+       "Trochanteric bursitis",
+       "tenderness over the trochanter",
+       "pain on lying on that side"
+      ],
+      [
+       "Stress fracture of the neck",
+       "pain on weight-bearing",
+       "tenderness, normal early film"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Internal rotation is lost first, then extension, then abduction.",
+    "A replacement depends on the capsule and muscles for stability.",
+    "Not all groin pain in an older patient is arthritis."
+   ],
+   "questions": [
+    "Why is loss of rotation an early sign of hip arthritis?",
+    "Why can a replaced hip dislocate in the first weeks?"
+   ],
+   "summary": "Arthritis narrows the joint space and contracts the capsule.<br>The loss of rotation comes before the pain at rest."
+  },
+  {
+   "num": 12,
+   "title": "Examining the hip",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "12.1",
+     "title": "Look, then move",
+     "items": [
+      "Inspection looks at stance, leg length and the position of the leg at rest; palpation finds the joint line, the trochanter and the iliac crest [SP3].",
+      "Range is measured in every direction and compared with the other side [SP3]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The position at rest is a finding in itself, and it is recorded before the patient is asked to move."
+    },
+    {
+     "type": "section",
+     "n": "12.2",
+     "title": "The named tests",
+     "items": [
+      "Thomas's test detects a fixed flexion deformity by flattening the lumbar lordosis as the other hip is flexed [SP3].",
+      "Trendelenburg's test assesses the abductors by asking the patient to stand on one leg [SP3].",
+      "FADIR and FABER provoke the labrum and the joint respectively [SP3]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Recording a test as positive without saying what it provoked. The value of each test is the structure it points at."
+    },
+    {
+     "type": "section",
+     "n": "12.3",
+     "title": "What the examination decides",
+     "items": [
+      "It decides whether the problem is in the joint, in the trochanter, in the muscle or referred from the spine [SP3].",
+      "It decides whether the film needs to be a pelvis or a hip, and whether the next test is a CT or an MRI [SP3]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A hip that is irritable in every direction is a joint problem; one that hurts in a single direction is more often a soft tissue problem around it."
+    },
+    {
+     "type": "section",
+     "n": "12.4",
+     "title": "The gait, which is an examination in itself",
+     "items": [
+      "<b>Antalgic gait.</b> The stance phase on the painful side is shortened, and the patient lurches onto the other leg rather than pushing off [SP3].",
+      "<b>Trendelenburg gait.</b> The trunk leans over the affected side because the abductors cannot hold the pelvis, and the lean is the compensation rather than the weakness [SP3].",
+      "<b>Short-leg gait.</b> A fixed shortening shows as a rise and fall of the pelvis with each step, and it is measured rather than estimated [SP3]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Test",
+      "What it does",
+      "What a positive means"
+     ],
+     "rows": [
+      [
+       "Thomas",
+       "flattens the lordosis as the other hip flexes",
+       "fixed flexion deformity"
+      ],
+      [
+       "Trendelenburg",
+       "stand on one leg",
+       "abductor weakness"
+      ],
+      [
+       "FADIR",
+       "flexion, adduction, internal rotation",
+       "labral or joint pain"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Thomas's test finds a fixed flexion deformity.",
+    "Trendelenburg's test assesses the abductors.",
+    "A hip irritable in every direction is a joint problem."
+   ],
+   "questions": [
+    "What does Thomas's test measure?",
+    "What does it mean when the hip hurts in every direction?"
+   ],
+   "summary": "The examination decides which structure is painful and which film is needed.<br>Every named test points at one structure."
+  }
+ ],
+ "answers": [
+  {
+   "part": 1,
+   "title": "The joint and what kind of joint it is",
+   "answers": [
+    "Because the socket covers more than half of the femoral head, so the head cannot leave without the capsule and ligaments tearing first.",
+    "Because the socket's shape sets how the load is spread over the cartilage; a shallow socket concentrates load at the rim and the cartilage fails there."
+   ]
+  },
+  {
+   "part": 2,
+   "title": "The capsule",
+   "answers": [
+    "Because the capsule attaches behind, well short of the trochanteric crest, so the neck lies inside the joint; blood in the joint and a risk to the head's supply follow.",
+    "The retinacular vessels that supply the femoral head, which is why a capsular injury can devascularise a head that is not fractured."
+   ]
+  },
+  {
+   "part": 3,
+   "title": "The three ligaments",
+   "answers": [
+    "Because all three ligaments spiral round the neck and become tight in extension, so the joint is held by its own ligaments rather than by muscle.",
+    "The ischiofemoral ligament, because it winds round the back of the neck and tightens as the femur rotates medially."
+   ]
+  },
+  {
+   "part": 4,
+   "title": "The labrum and the acetabular notch",
+   "answers": [
+    "It deepens the socket and holds a fluid seal under negative pressure, which helps keep the joint congruent under load.",
+    "Because labral tears are found on MRI in people without hip symptoms, so the tear is only a diagnosis when the examination reproduces the pain it causes."
+   ]
+  },
+  {
+   "part": 5,
+   "title": "Blood supply of the head and neck",
+   "answers": [
+    "Because the retinacular vessels run in the capsule along the neck, and a fracture inside the capsule tears them.",
+    "In a child the vessels cross the growth plate, so the whole epiphysis depends on a supply that passes through the neck, which is why Perthes affects the head."
+   ]
+  },
+  {
+   "part": 6,
+   "title": "Movement and range",
+   "answers": [
+    "Internal rotation, because the capsule thickens and contracts early; it matters because it is found before the film changes.",
+    "Because a hard end and a painful end mean different things: one is a structural limit, the other an irritable joint, and the diagnosis differs."
+   ]
+  },
+  {
+   "part": 7,
+   "title": "Stability and the positions of instability",
+   "answers": [
+    "The direction of the dislocation: shortened and internally rotated means posterior, lengthened and externally rotated means anterior.",
+    "Because the record of the nerve before and after decides whether an injury was caused by the accident or by the reduction."
+   ]
+  },
+  {
+   "part": 8,
+   "title": "The hip in childhood",
+   "answers": [
+    "Because the obturator nerve refers pain from the hip to the knee, so the hip must be examined in any child with knee pain.",
+    "Because most of the joint is cartilage at that age and cartilage is not seen on a plain film, so ultrasound and examination are used instead."
+   ]
+  },
+  {
+   "part": 9,
+   "title": "Reading the films",
+   "answers": [
+    "That the neck or head is displaced, which means a fracture or a dislocation, even if the fracture line is not visible.",
+    "Image further, with MRI if the films stay normal, because an occult fracture or early avascular necrosis is present until excluded."
+   ]
+  },
+  {
+   "part": 10,
+   "title": "Dislocation and its consequences",
+   "answers": [
+    "Because the longer the head is out of the socket the greater the risk to its blood supply, and the supply is already stretched by the injury.",
+    "Because a fracture fragment or a buttonholed capsule is the usual reason, and another attempt without knowing which can make the injury worse."
+   ]
+  },
+  {
+   "part": 11,
+   "title": "The arthritic hip",
+   "answers": [
+    "Because the capsule thickens and contracts long before the cartilage is lost enough to show on a film, so the stiffness and the fixed deformity come first and the narrowing follows.",
+    "Because the operation divides the capsule and the muscles that stabilise the joint, so the position the leg is kept in and the way the soft tissues heal decide stability in the early weeks, not the implant alone."
+   ]
+  },
+  {
+   "part": 12,
+   "title": "Examining the hip",
+   "answers": [
+    "A fixed flexion deformity: as the opposite hip is flexed the lumbar lordosis flattens, and the thigh that cannot then lie flat on the couch is the deformed one.",
+    "That the problem is in the joint itself rather than in the soft tissue around it, which is why the next investigation is of the joint and why the examination comes before the film."
+   ]
+  }
+ ],
+ "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers. The answers explain the anatomical reasoning, not just the names."
+}

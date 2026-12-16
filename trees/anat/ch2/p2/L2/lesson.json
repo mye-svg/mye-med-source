@@ -1,0 +1,1190 @@
+{
+  "meta": {
+    "subject": "Anatomy",
+    "chapter": "Lower Limb",
+    "chapter_no": 2,
+    "part": 2,
+    "lesson": 2,
+    "part_lessons": 16,
+    "title": "The bones of the foot and the ankle mortise",
+    "footer_left": "MYE_N  Anatomy ch2 p2 L2"
+  },
+  "intro_box": {
+    "kind": "def",
+    "label": "How to study this lesson",
+    "text": "Trace the bones from the leg to the toes and mark each joint line before attaching it to an injury pattern. Check the midfoot separately from the ankle and compare articular landmarks with tendon grooves. The clinical examples are for anatomy study, not a substitute for patient assessment."
+  },
+  "contents": [
+    [
+      "1 Read the foot by rows",
+      "8 Talocalcaneal movement below the hinge"
+    ],
+    [
+      "2 The talar body, neck and head",
+      "9 The midfoot joints"
+    ],
+    [
+      "3 Talar perfusion and fracture anatomy",
+      "10 Lisfranc alignment and injury"
+    ],
+    [
+      "4 The calcaneus and its neighbouring tendons",
+      "11 Forefoot bones, joints and toe-off"
+    ],
+    [
+      "5 Calcaneal shape on images",
+      "12 Fractures of the lateral forefoot"
+    ],
+    [
+      "6 Construct the ankle mortise",
+      "13 Localise symptoms using the force path"
+    ]
+  ],
+  "parts": [
+    {
+      "num": 1,
+      "title": "Read the foot by rows",
+      "summary": "The standard foot has 26 bones arranged into hindfoot, midfoot and forefoot.<br>The two usual sesamoids beneath the first metatarsal head are additional to that standard total.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "1.1",
+          "title": "Count bones without counting twice",
+          "items": [
+            "The seven tarsals are talus, calcaneus, navicular, cuboid and three cuneiforms. The five metatarsals are numbered from the great-toe side, not from the outside of the foot. Each of the four lesser toes has three phalanges, while the hallux has two, making fourteen phalanges. Seven plus five plus fourteen gives the conventionally quoted 26.",
+            "Two sesamoids commonly lie under the first metatarsal head within the short flexor apparatus. They appear on imaging but are not included in the standard count. Developmental variants, including a divided sesamoid or an accessory ossicle, are a reason to describe what an image shows rather than to assume that an additional bone fragment must be acute.",
+            "The skeleton is also divided into regions defined by joints. The talus and calcaneus make up the hindfoot. The navicular, cuboid and cuneiforms make up the midfoot. The metatarsals and phalanges make up the forefoot. A tarsal is not always a hindfoot bone and a painful forefoot is not necessarily a painful toe."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.2",
+          "title": "Trace the medial and lateral columns",
+          "items": [
+            "Along the medial side, locate the talar head and then the navicular in front of it. Follow the navicular to the cuneiforms and continue toward the medial metatarsal bases. This is a sequence of changing joint surfaces, not a single long articular tunnel from the ankle to the great toe.",
+            "On the lateral side, trace the calcaneus to the cuboid, then the cuboid to the fourth and fifth metatarsal bases. The fibularis longus tendon reaches the cuboid from the lateral side and turns across the plantar region. Its path toward the medial forefoot does not make the cuboid a medial bone.",
+            "Start a side assignment with the hallux and its two phalanges. Confirm it with a second cue such as the navicular tuberosity or the fifth metatarsal tuberosity. A single projected overlap can deceive, especially if the image is rotated and the entire lower leg is not visible."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.3",
+          "title": "Mark joint boundaries before naming injury",
+          "items": [
+            "Between hindfoot and midfoot, the talonavicular and calcaneocuboid articulations form the transverse tarsal line. Between midfoot and forefoot, the tarsometatarsal line separates the midfoot tarsals from the metatarsal bases. The talocrural joint lies higher than both and includes tibia, fibula and talus.",
+            "A patient can have a swollen midfoot and a normal ankle mortise. That is not a contradiction because an ankle projection does not answer the key question about tarsometatarsal alignment. Ask where the force and tenderness lie before choosing a joint line to assess.",
+            "Regional terms help communicate accurately. Dorsal and plantar identify top and sole; proximal and distal identify where you are along a ray. A statement such as dorsal pain over the base of the second metatarsal is more useful than foot pain near the ankle."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: ray",
+          "text": "A metatarsal and the phalanges that continue forward from it form a ray in the usual forefoot description. Ray number identifies a track through the forefoot, not a row across all five metatarsals."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Region",
+            "Bones",
+            "Distal landmark line"
+          ],
+          "rows": [
+            [
+              "Hindfoot",
+              "Talus and calcaneus",
+              "Transverse tarsal joint"
+            ],
+            [
+              "Midfoot",
+              "Navicular, cuboid and three cuneiforms",
+              "Tarsometatarsal joint"
+            ],
+            [
+              "Forefoot",
+              "Metatarsals and phalanges",
+              "Interphalangeal joints within the toes"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Count seven tarsals, five metatarsals and fourteen phalanges, excluding the usual two sesamoids.",
+        "Separate hindfoot, midfoot and forefoot by the relevant joint lines.",
+        "An ankle image does not settle midfoot alignment."
+      ],
+      "questions": [
+        "Why does the standard count remain 26 even when two plantar sesamoids are visible?",
+        "Which boundary should you examine for a displacement at the bases of the metatarsals?"
+      ]
+    },
+    {
+      "num": 2,
+      "title": "The talar body, neck and head",
+      "summary": "The talus passes load from the leg to foot and articulates on several surfaces without any muscular attachments.<br>Its body, neck and head must be identified before interpreting a fracture.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "2.1",
+          "title": "Identify the main surfaces",
+          "items": [
+            "The talar body carries the trochlear dome, which articulates superiorly with the tibial plafond. The malleolar facets contact the medial and lateral walls of the ankle. The underside participates in the talocalcaneal relationships. Listing the tibia alone leaves out the very surfaces that help constrain movement.",
+            "The neck connects body and head and carries less joint cartilage than the body. It lies in front of the ankle articulation, so pain around the front of the ankle alone cannot distinguish a neck injury from injury to a nearby soft-tissue structure. A useful description places the fracture line relative to the body and head.",
+            "The talar head faces the navicular and is also supported inferiorly by the calcaneal facets and plantar support beneath it. On a medial view find the navicular in front of the head. On a lateral view use the talar dome to avoid mistaking the head for part of the calcaneus."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.2",
+          "title": "Explain the posterior process",
+          "items": [
+            "The posterior talar process has two tubercles separated by a groove for flexor hallucis longus. This is a passage for the tendon, not a muscle attachment to the talus. Distinguish the course of the tendon from the joint contacts when drawing the posterior ankle.",
+            "The lateral part of the posterior process can persist as a separate os trigonum. A well-corticated ossicle in its usual location may be a normal variant; acute fracture and symptomatic impingement require the image and symptoms to be considered together.",
+            "Repetitive end-range plantarflexion can bring posterior structures into contact. Dancers are a useful example, but the mechanism is more important than the occupation. Posterior pain should not be attributed to an incidental ossicle merely because the ossicle is present on a film."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.3",
+          "title": "Relate shape to mechanical function",
+          "items": [
+            "The talar dome is broader anteriorly than posteriorly. Dorsiflexion brings the wider region into the mortise; plantarflexion brings a narrower region into it. This changes bony fit and the demands on restraints, without making any ankle position immune to injury.",
+            "Because the talus lacks direct muscular attachments, the force from a muscle reaches it indirectly through motion of adjacent bones, tendons passing alongside it and contact at its joint surfaces. The absence of an attachment says nothing about whether ligaments or articular cartilage attach or cover part of the same bone.",
+            "A single shape description does not explain all ankle instability. The fit of the dome matters, but the distal tibiofibular ligaments, collateral restraints and the alignment of the fibula matter too. Record which of these changes in the mechanism you are describing."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Talar region",
+            "Neighbour",
+            "How to recognise it"
+          ],
+          "rows": [
+            [
+              "Body and dome",
+              "Tibial plafond and malleoli",
+              "Superior ankle contact"
+            ],
+            [
+              "Neck",
+              "Between body and head",
+              "Constriction anterior to main dome"
+            ],
+            [
+              "Head",
+              "Navicular and underlying support",
+              "Rounded anterior articulation"
+            ],
+            [
+              "Posterior process",
+              "Flexor hallucis longus passes in groove",
+              "Behind talar body"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The body carries the talar dome, and the navicular meets the talar head.",
+        "Flexor hallucis longus passes behind the talus without inserting on it.",
+        "The wider anterior dome changes fit during dorsiflexion."
+      ],
+      "questions": [
+        "Which part is directly beneath the tibial plafond and how is it different from the talar head?",
+        "Is the tendon in the posterior groove a muscle attaching to the talus?"
+      ]
+    },
+    {
+      "num": 3,
+      "title": "Talar perfusion and fracture anatomy",
+      "summary": "The talus depends on vessels entering through limited nonarticular surfaces.<br>A displaced neck injury with dislocation can compromise the supply to the body, but the individual risk is not a fixed number.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "3.1",
+          "title": "Trace the contributors",
+          "items": [
+            "Branches of the posterior tibial, anterior tibial or dorsalis pedis, and fibular systems contribute to talar circulation. The artery of the tarsal canal is a key posterior tibial contribution, and vessels around the sinus tarsi and neck connect with the other paths.",
+            "The broad articular coverage limits where vessels enter. Vessels reaching the body through the neck and adjacent soft tissues are vulnerable when bone and joints displace. The exact map includes more than one route, so the convenient phrase retrograde supply should not be mistaken for a single artery that always decides survival.",
+            "The region of a line and the displacement of its fragments should be described separately. A suspected fracture of the neck crosses the bridge between head and body; a fracture of the dome can instead separate articular fragments within the body. The same general bone label does not establish the same vascular risk."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.2",
+          "title": "Distinguish fracture from dislocation",
+          "items": [
+            "A neck fracture can occur with the subtalar and ankle joints still aligned, or with one or more adjacent joints displaced. Those associated dislocations change the soft-tissue relationships and risk, so name each joint that has lost congruence rather than writing displaced talus without explaining the views.",
+            "The skin over a displaced talus may be threatened. This and the vascular concern are different consequences: one involves local pressure or an open injury; the other involves disruption of blood supply to the bone. Both belong in an anatomical explanation without assigning a treatment plan in a study note.",
+            "Disruption of circulation can lead to osteonecrosis after injury. It is not an appearance that must be present on the initial radiograph and cannot be excluded by the early alignment picture alone. A late collapse or change in density is a separate observation from the original fracture line."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.3",
+          "title": "Make sense of the evidence",
+          "items": [
+            "More severe fracture-dislocation patterns are generally associated with higher osteonecrosis risk. Report the pattern rather than applying a single percentage to every displaced fracture; outcome estimates vary with definition, population, stage and follow-up.",
+            "An anatomical diagram of neck vessels is a teaching device, not a perfusion test. Use it to explain why an injury crosses a vulnerable region. Use appropriate clinical follow-up and imaging interpretation for an actual patient rather than inferring current circulation from a generic drawing.",
+            "Keep the clinical words distinct. A fracture is a loss of bony continuity; a dislocation is loss of the normal articular relationship; osteonecrosis is death of bone from compromised blood supply. One may lead to another, but they are not labels for the same x-ray finding."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical: describe both parts of the pattern",
+          "text": "For a talar neck fracture on a teaching film, state the bony line and then review the ankle, subtalar and talonavicular relationships. The injury description is incomplete until the adjacent articular alignment has been considered."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Observation",
+            "What it reflects",
+            "What it does not settle"
+          ],
+          "rows": [
+            [
+              "Neck fracture line",
+              "Disruption of the head-body bridge",
+              "Exact current body perfusion"
+            ],
+            [
+              "Subtalar dislocation",
+              "Loss of talocalcaneal alignment",
+              "Alignment of all other joints"
+            ],
+            [
+              "Skin tenting",
+              "Local pressure on soft tissue",
+              "Whether osteonecrosis will occur"
+            ],
+            [
+              "Late osteonecrosis",
+              "Failure of bone viability",
+              "Exact original displacement without prior images"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Several arterial routes contribute to the talus and enter at limited sites.",
+        "Neck fracture displacement and associated dislocations raise concern for the blood supply.",
+        "Osteonecrosis risk is not an observation made from the fracture line alone."
+      ],
+      "questions": [
+        "Why does a talar-neck fracture put the body at risk even though the line is anterior to much of the body?",
+        "Why should associated dislocations be recorded separately from the fracture?"
+      ]
+    },
+    {
+      "num": 4,
+      "title": "The calcaneus and its neighbouring tendons",
+      "summary": "The calcaneus supports the talus above and contacts the ground beneath the heel.<br>Its superior facets, medial shelf and lateral tendon corridor are different structures and should not be drawn as a single projection.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "4.1",
+          "title": "Orient the calcaneal body",
+          "items": [
+            "The calcaneus forms the heel and its posterior tuberosity is the main bony prominence felt there. The calcaneal tendon attaches posteriorly, while the plantar aponeurosis begins on the plantar region of the tuberosity. Their pulls act at different surfaces and should not be described as one attachment.",
+            "The anterior calcaneus articulates with the cuboid. This joint links the hindfoot to the lateral column, separate from the joint with the talus above. An anterior process injury can therefore sit nearer the midfoot junction than pain directly beneath the talar body suggests.",
+            "The broad posterior facet is on the superior calcaneal body. The sustentaculum tali projects medially and bears the middle talar facet; it is not the location of the broad posterior facet. Locate the shelf by seeking the medial projection under the talus."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.2",
+          "title": "Trace medial and lateral passages",
+          "items": [
+            "Flexor hallucis longus runs in a groove beneath the sustentaculum. A medial ankle image may show the shelf and its groove even when it does not show the tendon clearly. Name the course and the supporting bony structure separately.",
+            "On the lateral calcaneus, the fibular trochlea can act as a divider between the courses of fibularis brevis and longus. The tendons share the bend behind the lateral malleolus more proximally, but then follow different paths. The longus eventually turns beneath the cuboid; the brevis reaches the fifth metatarsal tuberosity.",
+            "The sinus tarsi is the lateral opening of a space between talus and calcaneus that narrows medially toward the tarsal canal. Ligaments, fat and vessels occupy that interval. The space is not a smooth articular facet and should not be coloured as one in a joint diagram."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.3",
+          "title": "Connect load to injury surfaces",
+          "items": [
+            "An axial force through the heel can drive the talus down against the calcaneus, disrupting the posterior facet and reducing heel height. Look for change in joint contour as well as a fracture line. If the hindfoot broadens, that alteration can affect lateral tendon space too.",
+            "An avulsion of the posterior tuberosity has a different mechanical story from depression of the posterior facet. In the avulsion pattern, tendon pull can displace bone proximally and threaten the posterior skin. The changes are concentrated at the heel attachment rather than at one universal site named calcaneal fracture.",
+            "Subtalar pain or stiffness after a healed intra-articular injury can reflect residual incongruity or later arthrosis. The state of the soft tissue around the heel also matters at the time of injury. A study answer should not turn the anatomy into a universal rule about whether or when to operate."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "Position",
+            "Attachment or contact"
+          ],
+          "rows": [
+            [
+              "Calcaneal tuberosity",
+              "Posterior and plantar heel",
+              "Calcaneal tendon posteriorly, aponeurosis plantarly"
+            ],
+            [
+              "Posterior facet",
+              "Superior body",
+              "Main posterior talocalcaneal articulation"
+            ],
+            [
+              "Sustentaculum tali",
+              "Medial shelf",
+              "Middle facet and flexor hallucis longus groove below"
+            ],
+            [
+              "Fibular trochlea",
+              "Lateral wall",
+              "Separates courses of fibular tendons"
+            ],
+            [
+              "Sinus tarsi",
+              "Lateral talocalcaneal interval",
+              "Nonarticular space with ligament, fat and vessels"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The posterior calcaneal facet is on the body and the middle facet is on the medial sustentaculum.",
+        "The long great-toe flexor passes beneath the sustentaculum.",
+        "Follow the lateral fibular tendons toward different plantar or distal attachments."
+      ],
+      "questions": [
+        "Which surface supports the middle talar facet and which one bears the broad posterior facet?",
+        "Where do you look for flexor hallucis longus and where do you trace fibularis longus?"
+      ]
+    },
+    {
+      "num": 5,
+      "title": "Calcaneal shape on images",
+      "summary": "A lateral view can show a disrupted calcaneal contour, but a single angle does not describe every fracture.<br>Separate the posterior facet, articular alignment and local soft-tissue findings.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "5.1",
+          "title": "Construct the calcaneal angle",
+          "items": [
+            "Bohler angle is constructed on the lateral calcaneal radiograph using three superior landmarks: the anterior process, the posterior articular facet and the tuberosity. One line joins the anterior process to the high point of the posterior facet, and a second joins that point to the upper tuberosity.",
+            "A normal reference range is about 20 to 40 degrees in the cited description. A depressed posterior facet and loss of height can reduce the angle. Position and anatomical variation matter; a number read off a rotated image should not be treated as the only basis for interpretation.",
+            "An apparently preserved angle does not prove that every calcaneal surface is intact. An avulsion at a different attachment, a small anterior process injury or a fracture with a different displacement direction may not produce the collapse that chiefly changes the angle."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.2",
+          "title": "Read the fracture in more than one plane",
+          "items": [
+            "A lateral view is suited to height and some articular landmarks. Other views or cross-sectional imaging can assess the width of the heel and the pattern around the facet. The separate roles of these views explain why one cannot substitute a single angular measurement for the complete injury description.",
+            "A fracture described as intra-articular reaches a cartilage-bearing joint surface; in the calcaneus this often means the posterior talocalcaneal facet. Extra-articular does not mean insignificant: an Achilles-related displacement or a fracture affecting tendon space may still have important consequences.",
+            "The posterior calcaneal surface lies close to the skin under the tuberosity. Examine the overlying soft tissue in an injury pattern that puts a bony fragment in tension. Mention skin risk separately from the degree of articular depression, because it can arise even if the posterior facet is intact."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.3",
+          "title": "Explain the effect on function",
+          "items": [
+            "Heel height and width affect how the hindfoot fits underneath the leg. If the posterior facet no longer matches the talus, motion required to adapt to uneven ground can become painful or limited. This is movement at the hindfoot below the ankle, not automatically a failure of dorsiflexion at the talocrural joint.",
+            "An impaction mechanism may affect more than the heel. The clinical evaluation of an actual fall depends on the rest of the injury pattern and the overall patient, not a rule that every fracture requires the same pathway. The anatomy note explains the transmission of force, not a prescription.",
+            "When reading a model answer, check whether it states a measured finding or a prognosis. A loss of height is a finding. Possible later joint pain is a consequence, not a diagnosis proven by a single initial film. Maintaining that distinction prevents a diagram from becoming stronger evidence than it is."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error: one normal measurement is not a normal foot",
+          "text": "Bohler angle reflects a particular calcaneal contour. A normal value cannot exclude all fracture sites, nor does a low value by itself identify every articular fragment."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Finding",
+            "View or region",
+            "Anatomical implication"
+          ],
+          "rows": [
+            [
+              "Reduced Bohler angle",
+              "Lateral view",
+              "Possible loss of height or facet depression"
+            ],
+            [
+              "Broadened heel",
+              "Axial or cross-sectional assessment",
+              "Potential change in lateral tendon space"
+            ],
+            [
+              "Posterior skin tenting",
+              "Over the tuberosity",
+              "Urgent local soft-tissue concern"
+            ],
+            [
+              "Subtalar stiffness later",
+              "Hindfoot movement",
+              "Possible articular consequence, not ankle hinge failure by default"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Bohler angle uses the anterior process, posterior facet and tuberosity.",
+        "Loss of height or a depressed facet can reduce the angle.",
+        "A preserved angle does not exclude a calcaneal fracture."
+      ],
+      "questions": [
+        "Which three landmarks form the lines of Bohler angle and which one commonly loses height?",
+        "Why are a normal angle and intact skin not enough to call a painful calcaneus uninjured?"
+      ]
+    },
+    {
+      "num": 6,
+      "title": "Construct the ankle mortise",
+      "summary": "The ankle mortise brackets the talar dome between the tibial plafond and the two malleoli.<br>The lateral wall is bone, and the syndesmosis keeps that wall in its relationship with the tibia.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "6.1",
+          "title": "Build the three main surfaces",
+          "items": [
+            "The dome of the talus sits under the tibial plafond, making the dominant superior contact of the talocrural joint. The medial malleolus contacts the talus medially. The lateral malleolus is the distal end of the fibula and supplies the lateral bony wall.",
+            "The two malleoli do not lie at the same height and anteroposterior position. The lateral one extends further distally and sits more posteriorly. A drawing that puts them directly opposite for convenience should not be mistaken for a measured cross section of an individual ankle.",
+            "The inferior transverse tibiofibular ligament adds posterior depth. The syndesmotic ligaments hold tibia and distal fibula together; they do not substitute for a missing lateral malleolus in the normal anatomical description. Separate the floor and walls from the straps that keep them aligned.",
+            "Compare the two views in the plate. The foot view keeps the midfoot joint lines separate from the ankle; the ankle view shows a bony wall on either side of the talus and the syndesmosis above the lateral wall."
+          ]
+        },
+        {
+          "type": "figure",
+          "num": "6.1",
+          "src": "figs/mortise.png",
+          "caption": "Dorsal foot and frontal ankle views (section 6.1). Schematics, not to scale.",
+          "takeaway": "The tibial plafond is above the talus and the malleoli form both side walls. The syndesmosis retains the fibular wall; it does not replace it."
+        },
+        {
+          "type": "section",
+          "n": "6.2",
+          "title": "Account for movement and restraint",
+          "items": [
+            "Dorsiflexion brings the broader anterior dome into the mortise. The distal fibula can undergo small coupled changes, and the syndesmosis resists excessive separation. Compare this with plantarflexion, in which the narrower posterior dome is engaged and ligament balance becomes especially important.",
+            "Collateral ligaments connect leg bones to bones of the foot and resist motion away from the joint's normal range. Syndesmotic ligaments link the two leg bones to each other. Both support the mortise, but a description of instability should say which set of connections was stressed.",
+            "A lateral shift of the talus can change how the two loaded articular surfaces contact. The fact that small shifts can matter is more useful than memorising a fixed fraction of contact lost for every millimetre, because experimental conditions and actual joint position affect that relationship."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.3",
+          "title": "Choose the view that answers the question",
+          "items": [
+            "A mortise view reduces overlap of the distal fibula by internally rotating the limb from a standard AP position. Compare articular width medially and laterally, and inspect the tibiofibular relationship separately. A technically poor view can mimic or conceal an apparent gap.",
+            "A lateral view helps determine which structures moved forward or backward and shows posterior bony relationships that can be superimposed in the frontal plane. A complete description treats the views as complementary, not as alternative names for the same projection.",
+            "The phrase ankle mortise remains anatomical even in a case of suspected syndesmotic injury. First state the normal bracket and then the change, such as widening of the tibiofibular relationship or lateral translation of the talus. This order makes the proposed mechanism testable against the image."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: talocrural joint",
+          "text": "The talocrural articulation is the talus within the distal tibial and fibular bracket. The adjacent distal tibiofibular syndesmosis supports it but is not the same joint."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Element",
+            "Where it sits",
+            "Primary anatomical contribution"
+          ],
+          "rows": [
+            [
+              "Tibial plafond",
+              "Superior to talus",
+              "Articular roof"
+            ],
+            [
+              "Medial malleolus",
+              "Distal tibial projection",
+              "Medial bony side"
+            ],
+            [
+              "Lateral malleolus",
+              "Distal fibula",
+              "Lateral bony side"
+            ],
+            [
+              "Tibiofibular ligaments",
+              "Between leg bones",
+              "Retain the relationship of the side to the roof"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The plafond and malleoli are the bony bracket around the talar dome.",
+        "The syndesmosis keeps the lateral bony wall in its relation to the tibia.",
+        "Assess the mortise and tibiofibular space separately on appropriate projections."
+      ],
+      "questions": [
+        "Does a normal ankle mortise have a ligament in place of its lateral bony wall?",
+        "Why can a rotated frontal image give a misleading impression of mortise width?"
+      ]
+    },
+    {
+      "num": 7,
+      "title": "Distinguish the ligaments around the ankle",
+      "summary": "Syndesmotic and collateral ligaments can both be injured around the ankle, but their names encode different endpoints.<br>Use those endpoints to explain a mechanism rather than assuming every lateral injury follows the same sequence.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "7.1",
+          "title": "The lateral collateral complex",
+          "items": [
+            "The anterior talofibular ligament runs from the lateral malleolus to the talus anteriorly. Its orientation makes it a common site of injury during an inversion injury with the ankle plantarflexed. This common pattern does not make it the only source of pain over the front of the lateral malleolus.",
+            "The calcaneofibular ligament goes from fibula to calcaneus and spans the vicinity of both talocrural and subtalar movement. A drawing that connects it to the talar neck loses the distinguishing feature in the name and misrepresents its relation to the hindfoot.",
+            "The posterior talofibular ligament goes from the posterior region of the lateral malleolus to the talus. It is less often injured in an isolated mild inversion sprain. Its greater involvement in severe injury should not be read as a rigid timetable of ligament failure."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.2",
+          "title": "The medial collateral complex",
+          "items": [
+            "The deltoid complex spreads from the medial malleolus toward the talus, navicular and calcaneal region through several components. Teaching diagrams may group them into superficial and deep layers. The main point for the mortise is that the medial restraint ties the foot to the tibial wall.",
+            "An eversion or external rotation injury can stress the medial structures. Since force can also be transmitted across the mortise or up the fibula, a medial sign should not stop the rest of the ankle being reviewed. The pain site identifies something to examine rather than every structure that failed.",
+            "A medial clear-space change reflects the talus in relation to the medial side of the mortise. Correlate it with the other signs of ankle alignment rather than interpreting it as a direct picture of the individual fibres of the deltoid ligament."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.3",
+          "title": "Separate both from the syndesmosis",
+          "items": [
+            "The syndesmotic restraints hold the distal tibia and fibula together. Pain and instability related to that interval may be perceived above the joint. Contrast this with a talofibular ligament, which reaches the talus directly and has no attachment on the tibia.",
+            "The load path explains why an ankle injury can involve bone and ligament together. Distal fibular fracture can affect alignment of the lateral wall while disruption of nearby restraints makes the mortise unstable. A single named fracture does not certify that all the ligaments are intact.",
+            "During a specimen demonstration, point to each endpoint before naming the structure. Fibula to talus anteriorly is different from tibia to fibula anteriorly. Showing the endpoints solves a vocabulary problem that memorising abbreviations alone cannot solve."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Ligament or group",
+            "Endpoints",
+            "Mechanical context"
+          ],
+          "rows": [
+            [
+              "Anterior talofibular",
+              "Fibula to talus anteriorly",
+              "Common lateral inversion injury"
+            ],
+            [
+              "Calcaneofibular",
+              "Fibula to calcaneus",
+              "Lateral restraint near hindfoot"
+            ],
+            [
+              "Deltoid complex",
+              "Medial malleolus to medial foot bones",
+              "Medial collateral restraint"
+            ],
+            [
+              "Distal syndesmosis",
+              "Tibia to fibula",
+              "Maintains bracket alignment"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The lateral collateral complex links fibula to talus or calcaneus.",
+        "The deltoid complex runs from medial malleolus to the medial foot.",
+        "Syndesmotic ligaments join the two leg bones, not a malleolus to a foot bone."
+      ],
+      "questions": [
+        "Which lateral collateral ligament directly links a leg bone to the calcaneus?",
+        "Why is a syndesmotic injury not simply another name for a lateral collateral sprain?"
+      ]
+    },
+    {
+      "num": 8,
+      "title": "Talocalcaneal movement below the hinge",
+      "summary": "The posterior talocalcaneal articulation is the subtalar joint in the narrow anatomical use of the term.<br>Broader functional descriptions include adjacent anterior and middle talocalcaneal relationships and movement through the midfoot.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "8.1",
+          "title": "Partition the facets correctly",
+          "items": [
+            "The large posterior facet is separated from the more anterior facets by the tarsal canal and sinus. The posterior facet bears on the calcaneal body. Do not place that entire posterior articulation on the small medial sustentaculum tali.",
+            "The middle facet sits on the sustentaculum and the anterior facet lies towards the anterior calcaneus. They take part in the anterior talocalcaneal articulations associated with the talocalcaneonavicular unit. This unit also includes the talar head and its navicular relationship.",
+            "Subtalar can mean the posterior joint specifically or the combined heel motion in clinical discussion. State which meaning is in use when writing about a joint cavity. A simple functional label is not enough to show whether two facets share a compartment."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.2",
+          "title": "Describe inversion and eversion",
+          "items": [
+            "Inversion turns the plantar surface toward the midline; eversion turns it away. These terms refer to the sole, not simply to whether the tip of the great toe points in or out on a frontal image. Motion reflects combined use of hindfoot and midfoot articulations.",
+            "The ankle hinge principally provides dorsiflexion and plantarflexion. The subtalar and transverse tarsal relationships let the foot adapt to slope and rotation. A person may therefore have a stiff hindfoot despite being able to move the ankle through much of its sagittal range.",
+            "Pronation and supination are composite motions. In a usual open-chain teaching description pronation combines eversion, abduction and dorsiflexion, while supination combines inversion, adduction and plantarflexion. In weight bearing, the moving segments and their reference frames should be specified instead of copying an open-chain arrow onto the tibia."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.3",
+          "title": "Put axis and surface in context",
+          "items": [
+            "The movement axis is oblique relative to the cardinal planes, so actual movement need not appear as a pure tilt. Start by naming the observed change in the sole or hindfoot, then separate smaller coupled motions. This is more reliable than using one frontal projection to label everything.",
+            "The interosseous talocalcaneal ligament lies across the channel between talar and calcaneal surfaces and contributes to stability. It is not the distal tibiofibular interosseous ligament. The names distinguish the joint level and the bones affected by displacement.",
+            "Subtalar joint compromise after an intra-articular calcaneal fracture can be painful on uneven surfaces. This clinical example depends on the contact below the talus, so the anatomy answer should explain the calcaneal facet rather than referring only to the tibial plafond."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error: movement at the sole is not always ankle-hinge movement",
+          "text": "Describe whether the sole turns, the ankle flexes, or the forefoot twists against the hindfoot. A motion around the ankle region can come from joints lying below the talocrural hinge."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Term",
+            "Principal area or components",
+            "Contrast"
+          ],
+          "rows": [
+            [
+              "Posterior subtalar joint",
+              "Posterior talocalcaneal facets",
+              "Not the superior talar dome"
+            ],
+            [
+              "Anterior unit",
+              "Talocalcaneonavicular relationships",
+              "Contains more than the posterior facet"
+            ],
+            [
+              "Inversion or eversion",
+              "Sole turns toward or away from midline",
+              "Not a name for ankle flexion"
+            ],
+            [
+              "Pronation or supination",
+              "Coupled movement in multiple planes",
+              "State the reference frame"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The posterior subtalar joint is distinct from the anterior talocalcaneonavicular relationships.",
+        "Hindfoot and midfoot joints participate in inversion and eversion.",
+        "Composite motions need a reference frame, particularly when the foot is weight bearing."
+      ],
+      "questions": [
+        "A patient moves the ankle hinge adequately but struggles to adapt to uneven ground. What nearby articulations should remain in the anatomy differential?",
+        "Why is using the name subtalar for all three facets ambiguous?"
+      ]
+    },
+    {
+      "num": 9,
+      "title": "The midfoot joints",
+      "summary": "The Chopart line joins hindfoot to midfoot; the Lisfranc line joins midfoot to forefoot.<br>Either can be disrupted while the ankle mortise is aligned, so tell the reader which bones lost contact.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "9.1",
+          "title": "Trace the transverse tarsal line",
+          "items": [
+            "Medially, the head of the talus meets the navicular. Laterally, the anterior calcaneus meets the cuboid. Put those articulations together across the foot and the result is the transverse tarsal or Chopart line, not an articulation between the two tarsal rows of the same shape on each side.",
+            "The talar head and navicular relationship also depends on support under the head. The plantar calcaneonavicular ligament helps support it from below. Do not make that ligament the same structure as the talonavicular articular cartilage just because both influence the position of the head.",
+            "The calcaneocuboid joint helps transmit loads along the lateral column. For a break across the transverse tarsal line, examine the relationship medially and laterally; displacement at one half may accompany a fracture or subtler alignment change at the other half."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.2",
+          "title": "Locate the midfoot landmarks themselves",
+          "items": [
+            "The navicular is medial, between talar head and cuneiforms. Its medial tuberosity receives a major portion of tibialis posterior insertion. A prominent tuberosity is near the tendon route, but that is not an origin of the tendon from the talus.",
+            "The cuboid lies in front of the calcaneus and lateral to the navicular and cuneiform region. Its plantar groove redirects fibularis longus toward the medial forefoot. The tendon does not end in the groove, which is why following it distally matters for identifying the course.",
+            "The medial, intermediate and lateral cuneiforms stand immediately in front of the navicular. Their shapes and joint relationships differ. The intermediate cuneiform and recessed second metatarsal base help identify the central portion of the more distal tarsometatarsal line."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.3",
+          "title": "Define what the injury name says",
+          "items": [
+            "A Chopart injury describes disturbance across the talonavicular and calcaneocuboid region. An associated fracture may make one side of the line easier to see. Name the disrupted articular surfaces rather than assuming a visibly fractured cuboid has settled the rest of the midfoot alignment.",
+            "A mechanism that twists a planted forefoot can also injure the tarsometatarsal region further forward. That distinction is determined anatomically, not by whether a patient uses the word ankle or foot when describing the event.",
+            "When marking both lines on a picture, draw each in its actual local orientation instead of converting them into horizontal bars. The same medial and lateral ends do not line up perfectly on a flat diagram. The names remain reliable because they are anchored to participating bones."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Site",
+            "Medial element",
+            "Lateral element or relation"
+          ],
+          "rows": [
+            [
+              "Chopart line",
+              "Talonavicular",
+              "Calcaneocuboid"
+            ],
+            [
+              "Distal midfoot",
+              "Cuneiforms",
+              "Cuboid"
+            ],
+            [
+              "Navicular landmark",
+              "Tuberosity for tibialis posterior",
+              "Lies medial to cuboid"
+            ],
+            [
+              "Cuboid landmark",
+              "Turns tendon toward medial foot",
+              "Plantar groove for fibularis longus"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Chopart pairs the talonavicular and calcaneocuboid relationships.",
+        "Tibialis posterior inserts in part at the navicular tuberosity.",
+        "Fibularis longus runs through the plantar cuboid groove rather than ending there."
+      ],
+      "questions": [
+        "How would you identify the Chopart line on a drawing if no joint names were written?",
+        "What makes a plantar tendon groove a different kind of landmark from a joint line?"
+      ]
+    },
+    {
+      "num": 10,
+      "title": "Lisfranc alignment and injury",
+      "summary": "The base of the second metatarsal is recessed between neighbouring cuneiforms and contributes to tarsometatarsal stability.<br>The Lisfranc ligament connects the medial cuneiform to this base, so displacement can disturb both the joint line and the medial arch.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "10.1",
+          "title": "Find the recessed base",
+          "items": [
+            "The first metatarsal articulates with the medial cuneiform. The second metatarsal articulates principally with the intermediate cuneiform, with its proximal base seated between adjacent cuneiforms. It projects proximally farther than the first and third bases, producing a stabilising arrangement rather than a straight transverse row.",
+            "The third metatarsal aligns mainly with the lateral cuneiform, and the fourth and fifth rays articulate farther laterally with the cuboid. The joint line is easy to misread when the midfoot is treated as a simple plank drawn straight across the whole foot.",
+            "The medial cuneiform to second metatarsal ligament bridges neighbouring columns. Do not draw it from first to second metatarsal as if it were only an intermetatarsal ligament. A small avulsion near the attachment can mark injury to the supporting complex, but the presence or absence of a tiny fragment does not fully describe the stability."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.2",
+          "title": "Connect alignment to symptoms",
+          "items": [
+            "Direct crushing load and indirect twisting or axial load on a plantarflexed foot can injure the tarsometatarsal region. The patient may describe a seemingly simple fall or an athletic event. The anatomical clue is local midfoot pain or swelling, especially when loading the foot, rather than the dramatic quality of the history.",
+            "Plantar bruising raises concern in the context of midfoot injury, whereas dorsal swelling alone does not tell you which articulation is affected. Compare the tenderness region with projected tarsometatarsal alignment. A normal-looking ankle joint cannot rule out a midfoot lesion.",
+            "When support is lost the metatarsal bases can displace relative to the cuneiforms or cuboid. Arch shape and loading can change over time if a significant injury is missed. This consequence follows from the loss of stable column alignment, not from a fracture line necessarily being present."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.3",
+          "title": "Read what the images can show",
+          "items": [
+            "Properly positioned foot views help assess whether the metatarsal and cuneiform edges line up. For example, the medial edge of the second metatarsal base should relate appropriately to the medial edge of the intermediate cuneiform on an AP projection. The named lines differ across views.",
+            "Weight-bearing imaging, when appropriate and tolerated in a clinical assessment, may reveal displacement that is less apparent without load. Other imaging can answer different questions: CT can show small fractures and bony displacement, and MRI can assess ligament and marrow injury.",
+            "An occult injury is not the same as no injury. If the clinical region and the early view disagree, describe the uncertainty and which relationship still needs evaluation. This is a general imaging principle stated here for the tarsometatarsal joint rather than an individual recommendation."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical: name the level before calling a study reassuring",
+          "text": "An aligned ankle mortise tells you about tibia, fibula and talus. It does not establish the relationship of the second metatarsal base to its cuneiforms. Keep those findings in different lines of a clinical note."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Landmark",
+            "Normal relationship",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "First metatarsal base",
+              "Medial cuneiform",
+              "Medial column alignment"
+            ],
+            [
+              "Second metatarsal base",
+              "Intermediate cuneiform and recessed between neighbours",
+              "Central joint alignment"
+            ],
+            [
+              "Lisfranc ligament",
+              "Medial cuneiform to second metatarsal base",
+              "Cross-column restraint"
+            ],
+            [
+              "Fourth and fifth rays",
+              "Cuboid region",
+              "Lateral tarsometatarsal alignment"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The second metatarsal base is recessed and articulates principally with the intermediate cuneiform.",
+        "The Lisfranc ligament links that base to the medial cuneiform.",
+        "An ankle image cannot address a subtle midfoot injury."
+      ],
+      "questions": [
+        "Which bones does the Lisfranc ligament join and why is that not the same as naming the main partner of the second metatarsal?",
+        "Why can an unstressed image with little displacement fail to rule out Lisfranc injury?"
+      ]
+    },
+    {
+      "num": 11,
+      "title": "Forefoot bones, joints and toe-off",
+      "summary": "Metatarsal heads meet the proximal phalanges, and the interphalangeal hinges lie farther distally.<br>The first ray is shaped for loading and toe-off, with paired sesamoids that participate in the plantar joint apparatus.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "11.1",
+          "title": "Place the five metatarsals",
+          "items": [
+            "Each metatarsal has a base proximally, shaft and head distally. The bases articulate with the midfoot and the heads with proximal phalanges. To distinguish a head injury from a base injury, locate it along a ray rather than assign it by tenderness anywhere on the forefoot.",
+            "The first metatarsal is relatively short and robust. Beneath its head two plantar sesamoids usually lie in the short flexor apparatus on either side of the long flexor tendon. They help guide movement and bear load under the first metatarsophalangeal region during push-off.",
+            "The fifth metatarsal has a palpable lateral tuberosity at its base. It is an attachment site rather than the same location as the shaft transition just beyond it. These two adjacent regions can both hurt after injury but belong to different fracture patterns."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.2",
+          "title": "Compare the movement permitted by toe joints",
+          "items": [
+            "The metatarsophalangeal joints permit flexion and extension and some abduction and adduction. Extension of the great toe is particularly relevant to rolling forward over the forefoot in late stance. Interpret the movement in relation to joint location rather than attributing everything to the short flexor.",
+            "The interphalangeal joints are hinge joints suited mainly to flexion and extension. The hallux has a single interphalangeal joint because it has two phalanges. Lesser toes generally have proximal and distal interphalangeal joints because they have three phalanges each.",
+            "A change in alignment at the first metatarsophalangeal joint is not the same as loss of motion there. Hallux valgus concerns angular alignment, while hallux rigidus describes painful stiffness related to the first metatarsophalangeal joint. The definitions should not be used interchangeably simply because both involve the great toe."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.3",
+          "title": "Interpret plantar forefoot symptoms",
+          "items": [
+            "Focal pain under the head of the first metatarsal can arise from the sesamoid complex. Loading during toe-off can reproduce the demand at the site, but the location and loading relationship do not identify one specific injury without further assessment.",
+            "A sesamoid may be multipartite as a variant. Smooth corticated components and comparison with previous or opposite-side imaging may be helpful, whereas an irregular line can raise concern for fracture. The distinction still relies on the full context and is not proof from one feature alone.",
+            "Metatarsalgia is a symptom description for forefoot pain under the metatarsal region. It is not a synonym for a fracture or inflammation of the sesamoids. Name the focal site, loading history and which adjacent joint or bone needs assessment."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Surface or joint",
+            "What it joins or contains",
+            "Useful clue"
+          ],
+          "rows": [
+            [
+              "Metatarsal base",
+              "Midfoot tarsals",
+              "Tarsometatarsal region"
+            ],
+            [
+              "Metatarsal head",
+              "Proximal phalanx",
+              "Metatarsophalangeal region"
+            ],
+            [
+              "Hallux sesamoids",
+              "Plantar first metatarsal head apparatus",
+              "Focal plantar first-ray symptoms"
+            ],
+            [
+              "Interphalangeal joints",
+              "Adjacent phalanges",
+              "Mainly hinge movement"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Metatarsal bases meet the tarsals; the heads meet the proximal phalanges.",
+        "The first ray has paired usual sesamoids below the metatarsal head.",
+        "Toe hinges are distal to the joints between toe and metatarsal."
+      ],
+      "questions": [
+        "How does the plantar position of the hallux sesamoids explain symptoms during push-off?",
+        "Why does calling great toe pain hallux rigidus require more than an observation that the toe points laterally?"
+      ]
+    },
+    {
+      "num": 12,
+      "title": "Fractures of the lateral forefoot",
+      "summary": "The fifth metatarsal tuberosity avulsion and Jones fracture differ by location and healing risk.<br>Use the fracture's relationship to the adjoining articulations rather than imposing an exact distance from the tip.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "12.1",
+          "title": "Draw the proximal fifth metatarsal zones",
+          "items": [
+            "A proximal tuberosity avulsion lies near the styloid at the extreme base. Tendon and fascial attachments can exert traction with a rolling injury. Its location proximal to the shaft transition is a better discriminator than the presence of lateral swelling.",
+            "The Jones pattern is at the metaphyseal-diaphyseal junction and typically relates to the articulation between the fourth and fifth metatarsals. A more distal proximal diaphyseal injury should be described separately, particularly if the history suggests repeated loading rather than a single acute episode.",
+            "A frontal view alone may not show which articular relationship the fracture reaches. An oblique projection can help show the base and its relationship to the adjacent ray. Use the shortest precise description that identifies the correct level and orientation."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.2",
+          "title": "Explain why the distinction matters",
+          "items": [
+            "A tuberosity avulsion and a Jones fracture do not have identical healing behaviour. The Jones region lies in a relative vascular watershed and has recognised delayed union or nonunion risk. That biological distinction adds to the mechanical differences around the base, even though both are proximal fifth metatarsal injuries.",
+            "Treatment choices depend on the actual fracture, displacement, activity demands and clinical assessment. A teaching note should explain why the location alters the issue rather than making one instruction apply to all people with tenderness over the fifth metatarsal.",
+            "A normal initial film in a patient with repeated loading and focal forefoot pain does not settle the question of a stress injury. The second and third metatarsals commonly bear repetitive stresses, and a marrow-sensitive examination, selected when appropriate, can show changes before an obvious fracture appears on a plain film."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.3",
+          "title": "Avoid common image traps",
+          "items": [
+            "An apophysis near the fifth metatarsal base in a young person can resemble a separate piece of bone. Its usual longitudinal orientation contrasts with many acute transverse or oblique fracture lines. Position, age and the appearance of the edges still need to be considered together.",
+            "A sharp pain after an inversion event may occur at the lateral malleolus or the fifth metatarsal base. Palpate the actual site in a teaching examination, then assign region and bone. An ankle film concentrating on the malleoli may not depict the foot base in enough detail.",
+            "Forefoot symptoms during training can have several anatomical causes. Identify a point of maximum bony tenderness and the phase of loading that provokes it, but avoid claiming that this alone tells you the exact extent or grade of a bone stress injury."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error: every fifth metatarsal base fracture is a Jones fracture",
+          "text": "Reserve the Jones label for the appropriate junctional site. A tuberosity avulsion and a more distal stress pattern are different, even if they present with lateral swelling in the same general region."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pattern",
+            "Typical level",
+            "Why distinguish it"
+          ],
+          "rows": [
+            [
+              "Tuberosity avulsion",
+              "Most proximal lateral attachment",
+              "Traction pattern at the tuberosity"
+            ],
+            [
+              "Jones fracture",
+              "Metaphyseal-diaphyseal junction",
+              "Higher delayed union risk"
+            ],
+            [
+              "Proximal diaphyseal stress injury",
+              "Farther distally than Jones pattern",
+              "Repeated-load history may be relevant"
+            ],
+            [
+              "Normal apophysis",
+              "Age-dependent base feature",
+              "Orientation and context help interpretation"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The tuberosity site is different from the junctional site of a Jones fracture.",
+        "The Jones region has greater delayed union risk.",
+        "A normal early plain film does not exclude bone stress injury."
+      ],
+      "questions": [
+        "What feature makes a Jones fracture different from a tuberosity avulsion?",
+        "How does an axial load history help interpret focal metatarsal pain with a negative plain film early on?"
+      ]
+    },
+    {
+      "num": 13,
+      "title": "Localise symptoms using the force path",
+      "summary": "Start with the level of the injury and then ask which neighbouring articulations share the load.<br>A useful clinical anatomy account keeps mechanism, image and likely consequence in separate sentences.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "13.1",
+          "title": "Compare inversion and compression",
+          "items": [
+            "After an inversion event, the lateral malleolus and the base of the fifth metatarsal are distinct bony landmarks. Injuries at either may produce swelling along the lateral side. Trace the fibula distally to find the malleolus and track the fifth ray proximally to find its tuberosity.",
+            "After axial load through the heel, ask whether the calcaneal height, width and posterior facet have changed. An impact involving the talar neck raises a different question: which adjacent articular surfaces have been displaced and what does that imply for the circulation to the talar body?",
+            "The terms hindfoot, midfoot and forefoot help prevent symptom descriptions from walking away from the original site. Bone under the heel belongs to the hindfoot; the tuck between cuneiforms and metatarsal bases lies nearer the midfoot; the head of a metatarsal is still further distal."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.2",
+          "title": "Explain two common teaching cases",
+          "items": [
+            "A swollen midfoot after a fall with a reassuring ankle joint view still has an open anatomical question. Check the metatarsal-to-tarsal alignment at the symptomatic level. A clear label for that site is worth more than saying the entire limb is radiographically normal.",
+            "In another case an athlete doing repeated plantarflexion develops posterior ankle symptoms. The posterior talar process and flexor hallucis longus share that region. An os trigonum may be relevant, but its presence alone says less than a location and movement pattern that fit the anatomy.",
+            "A runner with focal pain under the first metatarsal head and pain during push-off is loading the sesamoid region. Keeping that site distinct from the proximal first metatarsal avoids chasing the tarsometatarsal joint for symptoms that clearly localise at the opposite end of the ray."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.3",
+          "title": "Summarise without overclaiming",
+          "items": [
+            "Choose a landmark, name its partners and then state what was observed. An apparently wide medial ankle space is a projection finding. An injured deltoid complex may explain it, but the latter remains a separate claim requiring the rest of the clinical and imaging context.",
+            "Compare sources at the level of one question. OpenStax describes the skeletal map and major landmarks; StatPearls chapters on talus and calcaneal injury expand their local joints, circulation and imaging findings. AAOS explains why midfoot symptoms are not proof of an ankle-only injury.",
+            "The clinical management details of a fracture cannot be obtained from the joint shape alone. Describe how loss of alignment, local tissue injury and circulation change the anatomy; use current clinical references and a qualified assessment for decisions in a real case."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Teaching case",
+            "Site to identify first",
+            "Question to leave open until assessed"
+          ],
+          "rows": [
+            [
+              "Swollen foot after twisting",
+              "Tarsometatarsal relationships",
+              "Is the Lisfranc complex stable under appropriate assessment?"
+            ],
+            [
+              "Lateral foot pain after rolling ankle",
+              "Fifth metatarsal base and ankle are separate landmarks",
+              "Which level is injured, or are both involved?"
+            ],
+            [
+              "Posterior pain on terminal plantarflexion",
+              "Posterior talar process and tendon passage",
+              "Does the ossicle, if present, explain the symptoms?"
+            ],
+            [
+              "Focal plantar pain during push-off",
+              "First metatarsal head and sesamoids",
+              "Is this a bony, tendon or other plantar injury?"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Compare the named site with the actual force path.",
+        "Symptoms at one level can coexist with injury elsewhere.",
+        "Separate observed alignment, possible tissue injury and unresolved diagnostic questions."
+      ],
+      "questions": [
+        "What would you say about a normal ankle mortise image after a patient falls and develops midfoot swelling?",
+        "Compare the priority anatomical questions after a displaced talar-neck injury and a depressed calcaneal facet."
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "part": 1,
+      "title": "Read the foot by rows",
+      "answers": [
+        "The count totals seven tarsals, five metatarsals and fourteen phalanges. The usual paired sesamoids are additional and are described separately.",
+        "The tarsometatarsal boundary between the metatarsal bases and the cuneiforms or cuboid. The ankle and Chopart lines are more proximal and are distinct sites."
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The talar body, neck and head",
+      "answers": [
+        "The talar dome is on the body and meets the tibial plafond. The head is anterior and articulates with the navicular; the neck links them.",
+        "No. Flexor hallucis longus passes through the groove on its way to the great toe. Passage in a groove is not the same as an origin or insertion on that bone."
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Talar perfusion and fracture anatomy",
+      "answers": [
+        "Some vessels reach the body through or around the neck; displacement and associated dislocations can also tear surrounding vessels. Broad articular coverage leaves relatively few alternate points of entry.",
+        "They show which articular surfaces lost alignment and how much surrounding tissue may have been disrupted. The fracture label alone does not tell you whether the ankle, subtalar or talonavicular joint is dislocated."
+      ]
+    },
+    {
+      "part": 4,
+      "title": "The calcaneus and its neighbouring tendons",
+      "answers": [
+        "The middle facet is supported on the sustentaculum tali, the medial shelf. The posterior facet is on the superior body of the calcaneus.",
+        "Find flexor hallucis longus in the groove under the sustentaculum. Follow fibularis longus along the lateral calcaneus and toward its turn beneath the cuboid."
+      ]
+    },
+    {
+      "part": 5,
+      "title": "Calcaneal shape on images",
+      "answers": [
+        "The anterior process, posterior facet and tuberosity define the two lines; depression of the posterior facet can reduce the angle.",
+        "Fractures not causing classic superior contour collapse can preserve the angle, and skin can look intact over an internal injury. Other views, soft-tissue findings and the injury mechanism still matter."
+      ]
+    },
+    {
+      "part": 6,
+      "title": "Construct the ankle mortise",
+      "answers": [
+        "No. The lateral malleolus provides a bony wall. Syndesmotic ligaments hold the distal fibula in relation to the tibia and therefore help maintain the wall's position.",
+        "Projection changes apparent overlap and clear spaces. A properly positioned mortise view and complementary views are needed before treating apparent widening as true displacement."
+      ]
+    },
+    {
+      "part": 7,
+      "title": "Distinguish the ligaments around the ankle",
+      "answers": [
+        "The calcaneofibular ligament. The anterior and posterior talofibular ligaments link the fibula to the talus instead.",
+        "The syndesmosis connects tibia and fibula; the lateral collateral restraints connect fibula to talus or calcaneus. They occupy neighbouring but different relationships and are stressed by different combinations of force."
+      ]
+    },
+    {
+      "part": 8,
+      "title": "Talocalcaneal movement below the hinge",
+      "answers": [
+        "The subtalar and transverse tarsal articulations participate in adapting the sole. Their role is separate from dorsiflexion and plantarflexion at the talocrural hinge.",
+        "The posterior joint is a separate articulation in the narrow anatomical usage. The anterior and middle talocalcaneal relationships participate in the anterior unit including the talonavicular relationship. Functional usage can be broader."
+      ]
+    },
+    {
+      "part": 9,
+      "title": "The midfoot joints",
+      "answers": [
+        "Find the talar head meeting the navicular on the medial side and the calcaneus meeting the cuboid laterally. Connect those two relationships, rather than extending the line to the metatarsal bases.",
+        "A groove redirects a tendon as it passes the bone. A joint line lies between articulating surfaces of different bones. The plantar cuboid groove and the calcaneocuboid articular boundary belong to different relationships."
+      ]
+    },
+    {
+      "part": 10,
+      "title": "Lisfranc alignment and injury",
+      "answers": [
+        "It joins the medial cuneiform and the base of the second metatarsal. The second base articulates mainly with the intermediate cuneiform, so the ligament crosses to a neighbouring medial tarsal.",
+        "Supporting ligaments may be injured before clear malalignment appears without load. The region, symptoms and properly chosen imaging all need to be considered rather than assuming one early view establishes stability."
+      ]
+    },
+    {
+      "part": 11,
+      "title": "Forefoot bones, joints and toe-off",
+      "answers": [
+        "They lie under the first metatarsal head in the short flexor apparatus and take load as the foot rolls forward. Stresses in that phase can provoke local plantar pain.",
+        "Hallux rigidus concerns painful restricted motion of the first metatarsophalangeal joint. Lateral deviation is an alignment finding more characteristic of hallux valgus and does not by itself establish the motion deficit."
+      ]
+    },
+    {
+      "part": 12,
+      "title": "Fractures of the lateral forefoot",
+      "answers": [
+        "It is farther distal, at the metaphyseal-diaphyseal junction, with a different relation to the adjacent articulation and a greater concern about delayed healing. An avulsion arises at the tuberosity itself.",
+        "A repetitive loading history can support suspicion of stress injury even without an early visible fracture line. It helps select the anatomical question for clinical follow-up rather than proving a fracture by itself."
+      ]
+    },
+    {
+      "part": 13,
+      "title": "Localise symptoms using the force path",
+      "answers": [
+        "It describes ankle alignment but says little about the Lisfranc or transverse tarsal relationships. State the symptomatic site and the anatomical relationship that still needs assessment.",
+        "With the talus ask about loss of alignment in adjacent joints and possible injury to the vessels supplying the body. With the calcaneus ask whether the posterior subtalar facet and heel proportions are altered and whether the soft-tissue envelope is compromised."
+      ]
+    }
+  ],
+  "answer_intro": "Each group gives the anatomical explanation for the two self-test questions in its part."
+}

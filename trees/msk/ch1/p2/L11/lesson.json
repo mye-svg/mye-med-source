@@ -1,0 +1,1066 @@
+{
+ "meta": {
+  "subject": "MSK",
+  "chapter": "Anatomy",
+  "chapter_no": 1,
+  "part": 2,
+  "part_lessons": 18,
+  "lesson": 11,
+  "title": "Hand Deformities and Tendon Injuries",
+  "footer_left": "MYE_N  MSK ch1 p2 L11"
+ },
+ "contents": [
+  [
+   "1 How a nerve lesion shapes a hand",
+   "8 Boutonniere deformity"
+  ],
+  [
+   "2 Ulnar claw hand",
+   "9 Swan neck deformity"
+  ],
+  [
+   "3 The ulnar paradox",
+   "10 Trigger finger"
+  ],
+  [
+   "4 The hand of benediction",
+   "11 Dupuytren contracture"
+  ],
+  [
+   "5 The ape hand",
+   "12 Flexor tendon injuries and the zones"
+  ],
+  [
+   "6 The extensor expansion",
+   "13 Jersey finger and other avulsions"
+  ],
+  [
+   "7 Mallet finger",
+   "14 Reading a hand: what a deformity proves"
+  ]
+ ],
+ "intro_box": {
+  "kind": "def",
+  "label": "How to use this lesson",
+  "text": "Read the hand in positions, actions and tissues. Separate resting shape from a motion attempted on command. A tendon can fail in a single digit while the nerve that activates it still works. These examples teach anatomy and clinical reasoning, not how to manipulate or splint an injury yourself."
+ },
+ "parts": [
+  {
+   "num": 1,
+   "title": "How a nerve lesion shapes a hand",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "1.1",
+     "title": "Start with a posture and then ask for an action",
+     "items": [
+      "<b>The resting shape.</b> Look at the knuckle angle and both interphalangeal joints in each digit. Locate the thumb metacarpal separately from the thumb tip. Record which fingers differ and whether the hand changes shape with gentle movement. Claw at rest and incomplete flexion during a fist are different observations even if the same two fingers look prominent in a picture. A useful description allows a second examiner to reproduce the comparison without relying on an eponym.",
+      "<b>The active task.</b> Ask what was being attempted before interpreting a silhouette: full finger extension, flexion into a fist, opposition or a pinch. Long extrinsic muscles act through tendons that cross multiple joints. Intrinsic muscles change posture through closer connections to the knuckle and extensor apparatus. A visible change on command can reflect a missing motor, a disconnected tendon, a joint limit or protective effort because the movement hurts.",
+      "<b>What can still act.</b> Weakness changes the balance of motors rather than turning the entire hand off. A tendon supplied by a different nerve may continue to pull and reveal the missing contribution. In other cases several lost motors make the expected shape less obvious. The resting angle expresses the combined residual force and passive constraints, not a scale of nerve damage."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.2",
+     "title": "Separate neural from mechanical patterns",
+     "items": [
+      "<b>Sensation and an independent muscle.</b> Sample another target that shares the suspected nerve but is not the tendon or joint under examination. Compare relevant cutaneous regions separately. Normal skin sensation cannot clear an isolated motor injury. A deficit across several unrelated tendon actions may make a shared nerve pathway worth assessing, but a cut or crush can injure more than one structure without a single nerve explanation.",
+      "<b>Passive availability.</b> Active movement may fail even when a joint can move passively. In some chronic deformities contracture can later limit the original correction. A fixed joint cannot be interpreted as if its hinge were free, and a flexible shape does not prove the tendon is continuous. Acute injury, swelling and pain can make a careful clinical assessment more appropriate than forceful comparison."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Finding",
+      "What it establishes",
+      "Additional question"
+     ],
+     "rows": [
+      [
+       "Resting silhouette",
+       "Where the joints sit without a requested action",
+       "Does the shape change with active movement?"
+      ],
+      [
+       "Limited active movement",
+       "A requested action was incomplete",
+       "What is the passive range and what other motors work?"
+      ],
+      [
+       "Several muscles weak",
+       "Pattern may share a pathway",
+       "Do tissue injury or cutaneous findings change the hypothesis?"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Identify the task before naming the posture.",
+    "Follow both the missing and remaining motor forces.",
+    "One nerve diagram does not account for every tendon and joint."
+   ],
+   "questions": [
+    "Why could two patients with injury to the same nerve show different resting shapes?",
+    "What distinguishes active and passive observations in a finger that will not straighten?"
+   ],
+   "summary": "Loss of one motor group changes the balance of forces across several joints.<br>Describe the motion, remaining muscles and joint mobility before naming a lesion."
+  },
+  {
+   "num": 2,
+   "title": "Ulnar claw hand",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "2.1",
+     "title": "Trace the imbalance joint by joint",
+     "items": [
+      "<b>At the knuckle.</b> Interossei and lumbricals normally help flex the metacarpophalangeal joint. When that support is lost, long extensor pull and passive tension can leave the knuckle hyperextended. Extensor digitorum still pulls, so a claw is not primarily evidence that all finger extensors have switched off. Observe which level reaches extension as the patient tries to straighten.",
+      "<b>Farther along the finger.</b> The missing intrinsic contribution to the expansion reduces interphalangeal extension, while long flexor force can remain. This helps maintain flexion at the proximal and distal interphalangeal joints during the claw. The varying contributions of these muscles explain why the apparent deformity changes with the requested task and with joint position.",
+      "<b>Why the ulnar digits often show it.</b> Both ulnar lumbricals and interossei receive ulnar input, whereas the radial two lumbricals usually receive median input. The ring and little fingers commonly sit in a more obvious claw after ulnar loss. That distribution does not mean the radial-side interossei are spared; index abduction can still be weak. Thumb adduction may also be weak despite an entirely different thumb silhouette."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.2",
+     "title": "Use the drawing and then add another test",
+     "items": [
+      "<b>What the plate shows.</b> In side view the knuckle of a schematic ring finger is hyperextended while both interphalangeal joints are flexed. It compares that alignment with a neutral finger and does not identify the lesion level or predict how easily the posture can correct."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/claw.png",
+     "num": "2.1",
+     "width": "836px",
+     "caption": "Side-view reference for the opposing knuckle and interphalangeal angles in a claw pattern, original drawing, not to scale (section 2.2).",
+     "takeaway": "Write the three joint positions separately; an abbreviated posture name cannot tell you why the force balance changed."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Comparison",
+      "Where to look",
+      "What it can add"
+     ],
+     "rows": [
+      [
+       "Claw at rest",
+       "Ring and little rays",
+       "Position at three joint levels"
+      ],
+      [
+       "Index abduction",
+       "First dorsal interosseous",
+       "Another deep ulnar target even if index does not claw"
+      ],
+      [
+       "Thumb adduction",
+       "Adductor pollicis with pinch observation",
+       "Additional deep ulnar action; check tip compensation"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Claw describes joint angles, not which tendon has ruptured.",
+    "Radial digit posture does not clear all interossei.",
+    "Add an independent motor and a passive movement comparison."
+   ],
+   "questions": [
+    "Why can index abduction be weak when the index finger does not look clawed?",
+    "Which forces can bend the interphalangeal joints while the knuckle extends?"
+   ],
+   "summary": "Ulnar intrinsic loss can allow ring and little knuckles to hyperextend while their interphalangeal joints flex.<br>Compare with the other digits and check how readily the posture corrects."
+  },
+  {
+   "num": 3,
+   "title": "The ulnar paradox",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "3.1",
+     "title": "Compare the lesion with the branch sequence",
+     "items": [
+      "<b>A distal motor loss.</b> A wrist or palmar lesion can interrupt deep intrinsic branches after the nerve has already supplied forearm muscles. Ulnar deep finger flexors still contribute to interphalangeal flexion in the ring and little fingers. In that setting the preserved force is one reason the posture may look more clawed, although both level and individual anatomy matter.",
+      "<b>A more proximal lesion.</b> A lesion proximal to the relevant forearm motor branches can weaken the ulnar component of flexor digitorum profundus as well as intrinsic muscles. Less distal flexion force can yield a less dramatic claw. A broader patient deficit can therefore produce a subtler still picture. Compare digit-specific flexor action, not the phrase “grip still works.” The median component and variation at the ring finger complicate exact prediction.",
+      "<b>What sensation adds.</b> Palmar and dorsal ulnar cutaneous routes branch differently from the motor targets. Preserved dorsal ulnar skin sensation can fit a distal motor finding, but does not prove injury at the wrist. A sensory symptom can reflect an added problem, and a motor-only injury can spare skin sensation. Record what was actually tested before using it to refine a level."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.2",
+     "title": "Don't let severity replace localization",
+     "items": [
+      "<b>Record the actions.</b> Inspect clawing and then compare active distal interphalangeal flexion under conditions that limit gross substitution. Check whether passive distal flexion is available. Sample another intrinsic task and record the sensory comparison. A painful or mechanically restricted digit can hide force that the anatomy would otherwise predict.",
+      "<b>Explain the paradox in words.</b> A lesion with fewer remaining motors can look less deformed because it also weakened a motor that would have drawn one joint into the claw. Put this reasoning into an exam answer before stating “distal is worse.” Distal may look more clawed; clinical consequences depend on many remaining motor and sensory abilities."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Comparison item",
+      "Wrist-side lesion can spare",
+      "Higher lesion can also affect"
+     ],
+     "rows": [
+      [
+       "Ulnar intrinsic targets",
+       "Often not spared when deep branch injured",
+       "Interossei and ulnar lumbricals"
+      ],
+      [
+       "Ulnar deep digital flexor function",
+       "May remain available",
+       "May be impaired if relevant motor branches are downstream"
+      ],
+      [
+       "Dorsal ulnar skin",
+       "Can remain normal",
+       "Can be altered depending on level and fibers involved"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The paradox concerns posture, not overall severity.",
+    "Test forearm and intrinsic targets independently.",
+    "Do not assign a level from claw size."
+   ],
+   "questions": [
+    "Why can loss of an additional flexor make the claw less obvious?",
+    "Which observation provides more information about a proximal lesion than claw size?"
+   ],
+   "summary": "A more distal ulnar lesion can leave a more obvious claw because it spares forearm deep flexor force.<br>The degree of visible clawing is not a measure of how much nerve is injured."
+  },
+  {
+   "num": 4,
+   "title": "The hand of benediction",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "4.1",
+     "title": "Read the missing movement in the attempted task",
+     "items": [
+      "<b>This is not a resting diagnosis.</b> The traditional teaching silhouette appears when the patient is asked to make a fist. Focus on the attempted movement rather than on whether the hand looks like an old drawing. By contrast, clawing is often described at rest or during extension. An examiner can use the wrong name for both simply by forgetting the task that elicited the finding.",
+      "<b>Median targets proximal to the wrist.</b> A sufficiently high median lesion can affect superficial digital flexion and, through its anterior interosseous branch, flexor pollicis longus and the radial portion of flexor digitorum profundus. Examine the thumb interphalangeal, index distal interphalangeal and proximal interphalangeal actions separately. The middle finger can retain flexion because innervation and tendon force transmission vary. Do not force all patients into one index-and-middle silhouette.",
+      "<b>Other actuators remain.</b> Ulnar deep flexor function may support ring and little flexion. A patient can also make useful contact through remaining muscle groups without demonstrating normal independent flexor action at each joint. Tendon interconnections, variable nerve contributions and position affect apparent completeness of a fist. If flexion is absent in only one distal joint after a direct injury, consider a tendon problem before assuming the entire nerve failed."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.2",
+     "title": "Use the named shape only as a memory cue",
+     "items": [
+      "<b>Pair forearm and thenar findings.</b> Check thumb palmar abduction and first metacarpal opposition, alongside forearm median motor targets and cutaneous regions. A high lesion can involve both thenar and forearm functions, while a local recurrent branch lesion should not remove long thumb and digit flexion. Write the separate findings because the same pad contact can be achieved by substitutions.",
+      "<b>Distinguish the sign from the resting claw.</b> The two named postures are elicited by different tasks. The benediction shape appears when the patient is asked to close the fist, while clawing is described at rest or during attempted extension. Record the task and the joint that failed rather than the name of the hand, because a name invites the examiner to see the drawing instead of the movement. When both shapes seem present, describe each one separately and say which task produced it.",
+      "<b>Separate the anterior interosseous branch from the trunk.</b> The flexor pollicis longus and the radial half of the deep flexor are supplied through the anterior interosseous branch, which leaves the median nerve in the forearm. The thenar muscles are supplied from the palm, and the skin of the radial digits by the main trunk. A patient who cannot flex the thumb interphalangeal joint but has full thenar bulk and normal sensation therefore has a lesion of that branch rather than of the nerve at the elbow, unless the tendon is the problem: a divided or worn flexor pollicis longus tendon gives the same loss of one joint with normal nerve findings, so the tendon is checked before the nerve is blamed. Test all three together, because the pattern, not any single finding, locates the lesion.",
+      "<b>State what the exam does not prove.</b> Published clinical cases have questioned the classic posture's value as a diagnostic sign. A hand may not show the expected configuration even in a high median lesion. The term is a historical teaching cue to test active flexion. Attribute the working localization to the set of findings, not the presence or absence of the illustration."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Asked action",
+      "Useful structure to evaluate",
+      "Main caveat"
+     ],
+     "rows": [
+      [
+       "Flex thumb tip",
+       "Flexor pollicis longus",
+       "Tendon continuity and pain can limit action"
+      ],
+      [
+       "Flex index tip",
+       "Radial deep flexor component",
+       "A single-digit failure need not be a nerve lesion"
+      ],
+      [
+       "Turn thumb pad",
+       "Thenar opposition",
+       "Pad contact can be substituted"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "State that the posture is elicited during attempted flexion.",
+    "Test specific thumb and finger joints.",
+    "An absent classical shape does not rule out a high median lesion."
+   ],
+   "questions": [
+    "How does the clinical task distinguish the classical benediction sign from an obvious resting claw?",
+    "Why should the middle finger not be used as a rigid yes-or-no criterion for high median injury?"
+   ],
+   "summary": "In the classical teaching description, attempted fist closure reveals impaired thumb and radial digit flexion after high median injury.<br>The named shape is inconsistent in actual patients and cannot prove or exclude that lesion."
+  },
+  {
+   "num": 5,
+   "title": "The ape hand",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "5.1",
+     "title": "Observe the first metacarpal rather than a still photograph",
+     "items": [
+      "<b>A flatter thenar outline.</b> With loss of functioning thenar bulk, the radial palm can flatten, and the thumb may rest closer to the plane of the palm in a more adducted or externally rotated position. The direction and joint angles vary. The postural label does not establish whether there is active denervation right now or how long any weakness has been present.",
+      "<b>Lost opposition.</b> True opposition brings the thumb around with a change in first-metacarpal position and rotation. A patient can sometimes touch a finger with the thumb tip by flexing the distal joint or letting the other finger reach across. Watch the first metacarpal and orientation of the thumb pulp. The comparison should describe which component failed rather than only counting how many digits were touched.",
+      "<b>A different thumb muscle remains.</b> Adductor pollicis has deep ulnar innervation and can preserve useful lateral thumb pressure even with impaired median thenar action. Flexor pollicis brevis has variable contributions. An intact long thumb flexor can still bend the interphalangeal joint. The thumb may therefore be strong in one action and weak in another."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.2",
+     "title": "Compare the motor and joint explanations",
+     "items": [
+      "<b>Distal versus proximal.</b> An isolated recurrent branch problem can reduce thenar strength without digital cutaneous signs or long flexor weakness. A more proximal median lesion can affect those functions. Both can produce thenar weakness. In a patient with altered skin sensation, map its distribution and assess the forearm rather than deducing the site from thumb posture alone.",
+      "<b>A stiff basilar joint.</b> Pain, deformity and limited passive motion at the first carpometacarpal joint can also interfere with opposition. Compare available range and consider whether a patient is limiting effort to avoid pain. A normal nerve is not sufficient to produce motion across a mechanically restricted joint. A new motor deficit after a wound or injury warrants clinical assessment even if a named resting posture has not developed."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Action",
+      "What to watch",
+      "Alternative explanation"
+     ],
+     "rows": [
+      [
+       "Thumb palmar abduction",
+       "First ray leaves the palm plane",
+       "Motion along the plane mistaken for lift"
+      ],
+      [
+       "Opposition",
+       "Metacarpal rotation and pad orientation",
+       "Other finger reaches to make contact"
+      ],
+      [
+       "Thumb tip flexion",
+       "Interphalangeal joint",
+       "Strong long flexor despite weak thenar motors"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Watch the first metacarpal, not contact alone.",
+    "Adduction and opposition do not share one motor supply.",
+    "Examine passive motion and independent nerve functions."
+   ],
+   "questions": [
+    "Why can a patient press a card against the index even when opposition is weak?",
+    "How can the clinician distinguish stiffness from weak opposition as an initial step?"
+   ],
+   "summary": "Loss of thenar force can weaken palmar abduction and rotation of the first metacarpal.<br>The named appearance is a description of a thumb posture, not proof of a particular lesion level."
+  },
+  {
+   "num": 6,
+   "title": "The extensor expansion",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "6.1",
+     "title": "Follow the dorsal mechanism along a digit",
+     "items": [
+      "<b>Dorsal base and proximal branches.</b> Tendon from extensor digitorum reaches the knuckle and blends with the expansion on the back of the digit. Sagittal bands help center it over the metacarpal head. The apparatus then divides into a central slip and slips that continue on either side with intrinsic contributions. Do not draw it as one uniform cord from forearm all the way to the fingertip.",
+      "<b>The central slip.</b> The central slip inserts at the dorsal base of the middle phalanx and helps extend the proximal interphalangeal joint. An injury at this level changes force at that joint; early presentation can be incomplete, because other parts of the hood may still transmit force. Look where the deficit is rather than calling every dropped angle a terminal tendon problem.",
+      "<b>Lateral bands and terminal insertion.</b> The lateral bands course along the sides of the proximal interphalangeal area and join distally to form the terminal tendon at the dorsal distal phalangeal base. Interossei and lumbricals deliver force to parts of the apparatus; their pull depends on position and intact tissue links. Distal tip extension and middle joint extension can therefore be affected separately or together."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.2",
+     "title": "Inspect the anatomical map before looking at a deformity",
+     "items": [
+      "<b>What the plate shows.</b> A dorsal view separates the central slip insertion from the two lateral bands and distal terminal insertion. It locates attachments but does not show tension during a motion or every supporting ligament."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/expansion.png",
+     "num": "6.1",
+     "width": "836px",
+     "caption": "Dorsal finger with central slip, paired lateral bands and terminal insertion, original teaching drawing, not to scale (section 6.2).",
+     "takeaway": "Compare each attachment with its joint before explaining why the same word “extensor” can refer to two different clinical findings."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Component",
+      "Main level in this drawing",
+      "Consequence of disruption to consider"
+     ],
+     "rows": [
+      [
+       "Sagittal bands",
+       "Metacarpophalangeal",
+       "Extensor course may become unstable at knuckle"
+      ],
+      [
+       "Central slip",
+       "Dorsal base of middle phalanx",
+       "Proximal interphalangeal extension may weaken"
+      ],
+      [
+       "Terminal tendon",
+       "Dorsal base of distal phalanx",
+       "Distal interphalangeal extension may lag"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Locate the insertion before naming the lost joint action.",
+    "Central and lateral routes are in one apparatus but are not interchangeable.",
+    "A drawing cannot tell if an individual tendon is intact."
+   ],
+   "questions": [
+    "Why can central slip injury affect a different joint from a terminal tendon injury?",
+    "Which structure stabilizes the extensor tendon over the knuckle in this map?"
+   ],
+   "summary": "The digital extensor apparatus sends force to the middle and distal phalanges through separate routes.<br>The central slip and the terminal tendon fail at different levels and produce different active deficits."
+  },
+  {
+   "num": 7,
+   "title": "Mallet finger",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "7.1",
+     "title": "Locate the failure at the fingertip joint",
+     "items": [
+      "<b>An extension lag at the distal joint.</b> The distal interphalangeal joint falls into flexion or cannot reach its previous extension under voluntary effort. A sudden forced bend while the finger is extended is one common history. The proximal joint does not need to mimic that angle. Passive movement may be better initially if the joint is still congruent, but pain, swelling or a fragment can complicate the picture.",
+      "<b>Tendinous and bony injuries.</b> The terminal tendon can fail without a bony fragment, or it can pull away a portion of the dorsal base of the distal phalanx. A radiograph can help look for a fracture and whether the distal joint is aligned. A normal view for bone does not establish that a soft-tissue tendon is intact. The overall droop does not measure articular involvement or show whether the injury is open.",
+      "<b>What the plate shows.</b> The side view contrasts normal active distal extension with a distal tip lag at the terminal tendon level. It does not show whether the tissue has torn alone or with a bony fragment."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/mallet.png",
+     "num": "7.1",
+     "width": "836px",
+     "caption": "Side view of distal extensor attachment and isolated distal droop, original anatomical drawing replacing the legacy image, not to scale (section 7.1).",
+     "takeaway": "Name the distal joint and extension deficit before asking about fracture, alignment or a wound."
+    },
+    {
+     "type": "section",
+     "n": "7.2",
+     "title": "Distinguish nearby deficits and recognize limits",
+     "items": [
+      "<b>Mallet versus jersey.</b> A mallet pattern points to reduced active extension at the distal joint. Jersey finger points to reduced active flexion at that same joint. Both may become swollen and painful. The proposed tendon is determined by the missing active direction and assessment, not by the fact that the tip looks different in a resting photograph.",
+      "<b>Clinical context changes the plan.</b> A wound, displaced joint, unusual pain or a bony fragment changes the assessment. Many closed, stable injuries are treated with supervised splinting, but alignment, skin, timing and clinical findings matter. Neither a single splint position pictured in a study note nor a fixed duration applies to every case. New loss of active fingertip motion needs timely professional assessment."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Observation",
+      "Primary question",
+      "What remains separate"
+     ],
+     "rows": [
+      [
+       "Distal extension lag",
+       "Is the terminal extensor route functioning?",
+       "Fracture, alignment and skin integrity"
+      ],
+      [
+       "Distal flexion lag",
+       "Is deep flexor continuity impaired?",
+       "Retraction and exact injury level"
+      ],
+      [
+       "Proximal extension lag",
+       "Is the central slip or another proximal structure affected?",
+       "Evolution of resting deformity"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Mallet concerns active distal extension.",
+    "A bony fragment is not visible from the resting outline.",
+    "Wounds and loss of alignment are separate clinical findings."
+   ],
+   "questions": [
+    "What is the key movement difference between mallet and jersey finger?",
+    "Why can a bone radiograph without a visible fracture coexist with mallet finger?"
+   ],
+   "summary": "A terminal extensor injury can leave the distal interphalangeal joint unable to straighten actively.<br>Determine whether tendon alone or bone and joint alignment may be involved rather than grading from the droop."
+  },
+  {
+   "num": 8,
+   "title": "Boutonniere deformity",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "8.1",
+     "title": "Follow how the extensor route changes",
+     "items": [
+      "<b>The initial loss.</b> The central slip usually inserts on the middle phalanx. Injury can follow forced proximal interphalangeal flexion or a wound, producing pain or failed active extension at that level. In some early injuries lateral components still provide enough extension to obscure the loss. A normal-looking resting finger shortly after trauma does not settle the central slip question.",
+      "<b>Displaced lateral route.</b> Over time the lateral bands can shift toward the volar side of the proximal joint axis. In that position the force no longer assists proximal extension normally and can contribute to an imbalance with distal hyperextension. The proximal joint sits flexed while the distal joint extends. This describes a developed relationship, not the first visible stage of every injured tendon.",
+      "<b>A superficially similar flexion contracture.</b> A volar plate injury may produce proximal flexion contracture sometimes called pseudo-boutonniere. The terminal pattern and injured structures differ. Gentle passive comparison, the mechanism and focused assessment are important. Do not infer a torn central slip solely because the proximal joint will not straighten."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.2",
+     "title": "Compare initial tests with later posture",
+     "items": [
+      "<b>Clinical assessment changes with timing.</b> Local dorsal tenderness, extension lag and the mechanism guide suspicion. A clinician may use a focused maneuver such as the Elson test in an appropriate setting to compare force transmission. Pain, open injury and injuries to multiple extensor components can change interpretation. A maneuver is not a way for an injured patient to rule damage out at home.",
+      "<b>Compare the opposite configuration.</b> An established boutonniere shape puts the proximal joint into flexion and the distal joint into hyperextension. A swan-neck shape places those joints in the opposite positions. Classify the observed angles first, then investigate the tissue cause. An incomplete motion soon after injury deserves attention even before either complete joint configuration becomes obvious."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Observation",
+      "Supports a question about",
+      "Does not establish"
+     ],
+     "rows": [
+      [
+       "Early proximal extension lag",
+       "Central slip and nearby dorsal structures",
+       "Whether the later shape will develop"
+      ],
+      [
+       "Proximal flexion plus distal hyperextension",
+       "Developed boutonniere pattern",
+       "Exact original mechanism"
+      ],
+      [
+       "Proximal flexion contracture alone",
+       "Mechanical loss of passive extension",
+       "Central slip failure on its own"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Central slip insertion is on the middle phalanx.",
+    "A late posture is not needed to suspect an early injury.",
+    "Different tissues can create proximal flexion."
+   ],
+   "questions": [
+    "Why might an early central slip injury lack the completed boutonniere appearance?",
+    "Which joint directions distinguish the completed shape from swan neck?"
+   ],
+   "summary": "Central slip disruption can be followed by proximal interphalangeal flexion with distal hyperextension.<br>The established shape may be absent early, when a proximal extensor injury still matters."
+  },
+  {
+   "num": 9,
+   "title": "Swan neck deformity",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "9.1",
+     "title": "Track the balance at both interphalangeal joints",
+     "items": [
+      "<b>Proximal joint hyperextension.</b> Normally the volar plate and other tissues help check extension at the proximal joint. Injury or laxity can permit excessive extension. Different patterns of intrinsic tightness or extensor tension can also contribute to a similar silhouette. First decide whether the measured motion is true proximal hyperextension or simply an apparent curve from a neighboring joint.",
+      "<b>Distal joint flexion.</b> An established swan-neck outline includes flexion at the distal joint. A chronic terminal extensor failure can in some cases redistribute force and contribute to proximal hyperextension. This is a possible development, not the course of every mallet injury. Inflammatory disease and joint instability can also shift the balance. Name the apparent position and the suspected driver separately.",
+      "<b>Compare with the opposite pattern.</b> Boutonniere puts the proximal joint into flexion and the distal joint into hyperextension. Ulnar claw involves a hyperextended knuckle with flexion of both interphalangeal joints rather than the opposite directions at those two joints. Look for the point where the angle first changes and name it before assigning a posture term."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.2",
+     "title": "Explain why passive correction matters",
+     "items": [
+      "<b>A mobile configuration.</b> If a clinician can gently bring the proximal joint toward neutral and the rest of the finger moves differently, the posture is partly flexible. Observe how the distal joint changes when the proximal relationship changes. That comparison tells about available motion and coordination, not directly whether a volar plate, tendon or joint surface is the original cause.",
+      "<b>A fixed or painful configuration.</b> Over time stiffness can restrict passive motion. Active exercise alone does not mechanically prove a correction is possible, and no prescribed maneuver should be inferred from a posture name. With recent trauma, assessment may include bone alignment and the condition of soft tissue. In a longstanding problem, the history and possibility of several linked causes still matter."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Configuration",
+      "Proximal interphalangeal joint",
+      "Distal interphalangeal joint"
+     ],
+     "rows": [
+      [
+       "Swan neck",
+       "Hyperextended",
+       "Flexed"
+      ],
+      [
+       "Boutonniere",
+       "Flexed",
+       "Hyperextended"
+      ],
+      [
+       "Ulnar claw, with knuckle hyperextension",
+       "Flexed",
+       "Flexed"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "State both interphalangeal angles.",
+    "The posture is shared by different clinical mechanisms.",
+    "Describe passive flexibility before predicting how it will move."
+   ],
+   "questions": [
+    "Can a chronic mallet injury contribute to a swan-neck configuration?",
+    "What does improved alignment during gentle passive movement establish?"
+   ],
+   "summary": "Swan neck means proximal interphalangeal hyperextension and distal interphalangeal flexion.<br>The same joint configuration can result from several different tissue problems."
+  },
+  {
+   "num": 10,
+   "title": "Trigger finger",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "10.1",
+     "title": "Follow the moving tendon under a pulley",
+     "items": [
+      "<b>The pulley holds a moving tendon close.</b> The A1 pulley lies at the metacarpophalangeal region. As the tendon glides through a restricted area, the patient may feel clicking, tenderness, catching or locking. The sensation may be felt nearer the tip even when the restriction is nearer the base. Describe the motion during which it catches and palpate where appropriate in an examination instead of deducing the pulley from the fingertip position alone.",
+      "<b>What the tissue does.</b> A mismatch between the tendon and the available opening in its sheath can impede smooth excursion. At one point the tendon passes with a sudden release; another patient may not be able to release the digit actively. A short episode captured on exam helps establish a mechanical observation but does not tell whether another tendon or joint condition is also present.",
+      "<b>Symptoms can vary.</b> Pain and stiffness may be worse at some times or after repeated use. Some digits catch only intermittently. Others remain visibly bent until the mechanical problem is relieved or more mobility returns. Lack of a pop during one visit does not resolve a persuasive history, but an actively locked digit after acute injury should not simply be named trigger finger and dismissed."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.2",
+     "title": "Compare with nearby causes of locking or flexion",
+     "items": [
+      "<b>Inspect the fascia.</b> A palpable palmar fascial cord suggests a Dupuytren process rather than a tendon catching under the A1 pulley. Either may coexist, and a contracture can affect more than one joint. Follow the place of tenderness or tether and describe whether the digit moved freely before it caught. Persistent passive limitation weighs differently from a reproducible click during active motion.",
+      "<b>Consider the joint and injury context.</b> Joint disease, fracture or other tissue injury can mimic stiffness. A clinician can compare available passive movement, grip history and the location of pain. Management depends on duration, severity, needs and exam findings. This lesson does not give a forceful self-release technique or assume an injection or a procedure is appropriate for everyone."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "Trigger finger, also called stenosing tenosynovitis, comes from a size mismatch between the flexor tendon and the A1 pulley: the tendon thickens or develops a nodule, the pulley thickens and narrows, and the tendon can no longer glide through, so the digit catches, locks or triggers, often painfully. It affects about two per cent of the general population, is most common in the ring finger and the thumb, and when the thumb is involved it is called trigger thumb. (OrthoInfo, Trigger Finger)"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Finding",
+      "More consistent with",
+      "Check separately"
+     ],
+     "rows": [
+      [
+       "Reproducible catching during tendon excursion",
+       "Flexor tendon sheath and pulley problem",
+       "Tenderness and which level catches"
+      ],
+      [
+       "Persistent flexion with a palmar cord",
+       "Fascial contracture",
+       "Passive range of each joint"
+      ],
+      [
+       "Loss of one action after trauma",
+       "Tendon or joint injury",
+       "Wound, bone and exact active deficit"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A1 lies near the base of the digit.",
+    "Catching during movement differs from fixed tethering.",
+    "Lack of a click at one visit does not settle the cause of stiffness."
+   ],
+   "questions": [
+    "Why might the patient's sense of catching in a fingertip not locate the problem there?",
+    "How is the movement pattern of trigger finger often different from a palmar fascial contracture?"
+   ],
+   "summary": "A flexor tendon can catch where it passes through its sheath, commonly at the A1 pulley.<br>Catching on motion is a different clue from a fixed contracture caused by a palmar fascial cord."
+  },
+  {
+   "num": 11,
+   "title": "Dupuytren contracture",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "11.1",
+     "title": "Distinguish fascia, skin and tendon",
+     "items": [
+      "<b>From nodule to cord.</b> Dupuytren disease can produce a palmar nodule or a firm cord. Skin pits may be visible where tissue tethers, and ring and little ray involvement is frequent. A nodule is not itself proof of a severe joint deficit or inevitable progression. A finding can be painless yet matter when it blocks extension or the ability to place a hand around an object.",
+      "<b>Which joint is tethered.</b> Contracture can be more evident at the metacarpophalangeal joint or at an interphalangeal joint. Record active and passive range at each rather than giving the whole digit one degree measurement. Resting posture or a tabletop observation can indicate functional loss, but does not show every structure or predict the results of treatment.",
+      "<b>What the plate shows.</b> In the palmar drawing a fascial cord travels toward the ring ray and the skin is tethered along its route; a side inset places the flexion at the involved knuckle. It is a map of superficial tissue and cannot show a person's degree of contracture or course over time."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/fascia.png",
+     "num": "11.1",
+     "width": "836px",
+     "caption": "Superficial palmar fascial cord with a separate joint-view inset, original anatomical teaching drawing, not to scale (section 11.1).",
+     "takeaway": "Treat the fascial line and the joint angle as related but separate observations."
+    },
+    {
+     "type": "section",
+     "n": "11.2",
+     "title": "Ask a function question as well as a tissue question",
+     "items": [
+      "<b>Why the passively restricted digit differs.</b> A cord and secondary joint stiffness can prevent full extension even if extensor muscle and tendon can transmit force. This differs from an acute active lag caused by loss of extensor force in an otherwise movable joint. Compare the maximum position the patient actively reaches with the range available under gentle assessment.",
+      "<b>Treatment is individualized.</b> Some people with limited symptoms do not need treatment for a nodule. When function is limited, a clinician evaluates the specific pattern, the involved joints and the person’s priorities. A procedure can change the contracture without eliminating the underlying tendency to recur. Do not describe every palpable cord as a surgical indication."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Reading the cords of Dupuytren disease as tendons. The disease affects the palmar fascia, the fibrous layer under the skin and above the tendons, nerves, vessels and bones; the fascia thickens and shortens, nodules form first, pitting of the skin follows, and bands of fascia then become thick cords that tether a finger or the thumb in a bent position. The cords may look like tendons, but the tendons are not involved in Dupuytren disease, and most cases progress slowly over years and may never need treatment. (OrthoInfo, Dupuytren's Disease)"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Finding",
+      "Tissue or function to describe",
+      "What it does not prove"
+     ],
+     "rows": [
+      [
+       "Palmar nodule or pitting",
+       "Superficial change",
+       "How fast it will progress"
+      ],
+      [
+       "Taut cord with extension loss",
+       "Fascial tether and actual joint angle",
+       "Tendon discontinuity"
+      ],
+      [
+       "Cannot place hand flat",
+       "Task limitation",
+       "Which one treatment is appropriate"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Palmar fascia and the flexor tendon are different tissue planes.",
+    "Measure the affected joints individually.",
+    "A nodule is not a time forecast."
+   ],
+   "questions": [
+    "Why can an intact extensor system fail to straighten a digit with Dupuytren contracture?",
+    "Why does a palmar nodule not by itself tell how much function is lost?"
+   ],
+   "summary": "A thickened palmar fascial cord can tether a digit and progressively reduce passive extension.<br>The involved structure is the palmar fascia, not a shortened flexor tendon."
+  },
+  {
+   "num": 12,
+   "title": "Flexor tendon injuries and the zones",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "12.1",
+     "title": "Draw where the two long tendons separate",
+     "items": [
+      "<b>Superficial tendon split.</b> Flexor digitorum superficialis reaches the middle phalanx after splitting around the deeper tendon. That location allows a major contribution to proximal interphalangeal flexion. The deep tendon continues between the slips toward the distal phalanx. A patient may curl the middle joint while losing independent active distal flexion, because one insertion can still receive force.",
+      "<b>Zone I contains deep tendon only.</b> In the ordinary finger scheme, zone I lies distal to the superficial flexor insertion. It leaves the deep tendon as the long flexor at risk there. Zone II extends between the superficial insertion and proximal pulley-sheath boundary, commonly referenced at the A1 pulley. Both tendons share a narrow gliding space before the superficial tendon inserts. Identify whether the discussion concerns a finger or the thumb, which has a separate zone convention.",
+      "<b>More proximal zones.</b> Zone III covers the palm between the proximal digital sheath and the carpal tunnel. Zone IV concerns tendons through the carpal tunnel; zone V extends proximal to the tunnel into the distal forearm. In a wound, the neighboring motor or sensory structures matter in addition to the tendon named by the zone. Record which digit, tissue and actual joint action are affected."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.2",
+     "title": "Read the tendon map and distinguish continuity from motion",
+     "items": [
+      "<b>Check partial injury and competing explanations.</b> Some motion can persist after a partial tendon injury, and pain may be the more apparent clue. A patient with a laceration may have more than one tissue injured. Motion alone has limits: examine separate joint actions, skin, sensation, circulation and the mechanism. New movement loss after a laceration needs prompt professional assessment.",
+      "<b>What the plate shows.</b> The cutaway shows two tendon routes and their middle and distal phalangeal insertions, with A1 as an orientation landmark. It illustrates why only the deep tendon reaches the terminal phalanx and does not show an individual wound or safe treatment technique."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/flexors.png",
+     "num": "12.1",
+     "width": "836px",
+     "caption": "Finger flexor tendon routes, insertions and distal zone landmarks, original anatomical drawing, not to scale (section 12.2).",
+     "takeaway": "Follow the endpoint before connecting a missing active action with a candidate tendon."
+    },
+    {
+     "type": "box",
+     "kind": "def",
+     "label": "Definition",
+     "text": "The flexor tendons are cord-like structures that connect forearm muscles to the bones of the fingers and thumb, and each tendon passes through a series of tunnels called pulleys that hold it close to the bone, in the way a fishing line passes through the guides of a rod. The A1 pulley sits in the palm at the base of each finger and is the one most often involved in trigger finger; the tendon sheath attaches to the bones and keeps the tendon in place as the digit flexes. (OrthoInfo, Trigger Finger)"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Portion",
+      "Structures at stake",
+      "Practical distinction"
+     ],
+     "rows": [
+      [
+       "Zone I",
+       "Deep flexor distal to the superficial insertion",
+       "Active distal flexion failure can be isolated"
+      ],
+      [
+       "Zone II",
+       "Both flexors share the digital sheath before the superficial insertion",
+       "Each tendon has a separate endpoint"
+      ],
+      [
+       "Zones III to V",
+       "More proximal palm, tunnel or forearm",
+       "Other nearby tissues and multiple tendons can matter"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Superficial and deep tendons end on different phalanges.",
+    "The thumb has a different zone convention.",
+    "Motion can persist with partial tendon injury."
+   ],
+   "questions": [
+    "Why can a patient bend the proximal interphalangeal joint but not the distal joint after a local injury?",
+    "What does a zone designation communicate, and what does it not communicate?"
+   ],
+   "summary": "A superficial and a deep flexor run together in part of each finger and attach at different phalanges.<br>Flexor injury zones communicate anatomy; they do not determine a repair or rehabilitation plan on their own."
+  },
+  {
+   "num": 13,
+   "title": "Jersey finger and other avulsions",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "13.1",
+     "title": "Match the pulling injury to the missing action",
+     "items": [
+      "<b>Forced extension during active flexion.</b> The classic mechanism is a flexed digit suddenly straightened while resisting, such as a fingertip caught in a jersey. It commonly involves the ring finger but can occur in other digits and activities. The history suggests one force path. The relevant action is active distal interphalangeal flexion, and a single history feature does not establish the diagnosis.",
+      "<b>Tendon with or without bone.</b> The tendon can detach without a fragment or carry a piece from the volar distal phalangeal base. It can retract by different amounts depending on tissue attachments and injury type. A plain image can look normal in a tendon-only injury. It is useful for looking for associated bone changes, but continued inability to flex the tip needs a tendon assessment.",
+      "<b>Separate different avulsions.</b> A dorsal terminal tendon avulsion affects active distal extension. A volar plate avulsion at the proximal interphalangeal joint raises an alignment and hyperextension-restraint question at another level. The word avulsion describes detachment at an attachment region, not one mechanism or motion. Always name tissue and joint before applying the general label."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.2",
+     "title": "Explain why examination and timing matter",
+     "items": [
+      "<b>Isolated distal testing.</b> A clinician can observe the fingertip's active flexion while reducing substitution from neighboring joints. Compare with comfort and passive motion and note whether there was a wound. Severe pain or stiffness can obscure the result, and a partial tear may still allow some motion. Do not tell a patient to keep trying the injured digit under resistance to settle the matter.",
+      "<b>Avoid a universal deadline or repair plan.</b> Retracted tendon, associated bone injury, skin and time since injury affect what a hand team considers. Earlier assessment can clarify those questions while options remain open. Treatment and rehabilitation should be decided from the clinical findings. This chapter cannot translate a drawing or a count of days into clearance for loading the digit."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Avulsed structure",
+      "Typically relevant action or restraint",
+      "Joint level"
+     ],
+     "rows": [
+      [
+       "Deep flexor attachment",
+       "Active flexion",
+       "Distal interphalangeal"
+      ],
+      [
+       "Terminal extensor attachment",
+       "Active extension",
+       "Distal interphalangeal"
+      ],
+      [
+       "Volar plate attachment",
+       "Restraint to excessive extension",
+       "Often proximal interphalangeal in these examples"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Jersey finger primarily impairs active distal flexion.",
+    "A normal bone view does not exclude tendon avulsion.",
+    "Name tissue and joint before interpreting the injury."
+   ],
+   "questions": [
+    "Why does a normal bone radiograph not clear a possible jersey injury?",
+    "How would you contrast jersey finger and mallet at the same anatomical joint?"
+   ],
+   "summary": "Jersey finger is an avulsion injury of the deep flexor at or near its distal attachment.<br>Loss of active distal flexion after a forced extension injury warrants timely assessment even if bone images look normal."
+  },
+  {
+   "num": 14,
+   "title": "Reading a hand: what a deformity proves",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "14.1",
+     "title": "Make a short case description another student can use",
+     "items": [
+      "<b>Start with which level.</b> Name the knuckle, proximal interphalangeal joint and distal interphalangeal joint. State whether each is flexed, extended or hyperextended and whether the position appears at rest or on command. Then identify the missing active direction. The same distal flexion angle can be seen in several configurations, and the angles at other levels change what the combination is called.",
+      "<b>Ask about the force path.</b> Name a tendon or branch that could explain the missing action. Test another structure that shares the suspected nerve but not the same local tendon, and note whether passive movement is available. If the theory needs five extra assumptions to account for the other fingers, consider a different or combined injury. Do not infer intact tendons from the presence of one useful overall grasp.",
+      "<b>State the immediate limit.</b> Open injury, disrupted circulation, major swelling or new movement loss after trauma can change what needs assessment first. Do not assume that a late posture must appear before a serious injury is possible. Separate urgency and clinical evaluation from the educational comparison of force paths."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.2",
+     "title": "Work through two short examples",
+     "items": [
+      "<b>An isolated endpoint.</b> After a sudden load, a ring fingertip cannot actively flex. Proximal flexion is present and other digits move. The local deep flexor question precedes a broad ulnar diagnosis. The history and findings do not establish whether there is a fragment, how far tissue has retracted or what treatment is required.",
+      "<b>A distributed motor pattern.</b> A hand at rest has ring and little clawing. Index abduction and thumb adduction are also weaker, and maximum passive range is still reasonably available. That group fits an intrinsic motor deficit more strongly than a single finger tendon rupture. Compare forearm deep flexors and sensory branches to refine level, while allowing that joint and tissue issues can coexist."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Pattern",
+      "Best first observation",
+      "Avoid concluding"
+     ],
+     "rows": [
+      [
+       "One active tip action lost after trauma",
+       "Name flexion or extension and compare passive availability",
+       "A named nerve accounts for it by default"
+      ],
+      [
+       "Multiple intrinsic actions weak",
+       "Compare separate muscles and posture",
+       "Claw prominence measures severity"
+      ],
+      [
+       "Fixed or tethered digit",
+       "Describe passive limits and tissue clues",
+       "An isolated absent motor caused all the restriction"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Distinguish resting posture from attempted task.",
+    "Compare an independent anatomical finding.",
+    "State what remains unproven."
+   ],
+   "questions": [
+    "What feature argues against interpreting a single distal flexion loss as generalized ulnar dysfunction?",
+    "How should a concise answer distinguish a suspected cause from an observation?"
+   ],
+   "summary": "A deformity shows a relationship among joints under specific conditions, not a tissue diagnosis by itself.<br>Check the missing action and an independent sign before localizing."
+  }
+ ],
+ "answers": [
+  {
+   "part": 1,
+   "title": "How a nerve lesion shapes a hand",
+   "answers": [
+    "The lesion may affect different branches, other muscles may retain different amounts of force, and pain or stiffness may differ. Shape is the result of those forces and the movement available through each joint. Describe muscles and motions before grading a lesion from its outline.",
+    "Active extension tests whether force reaches and moves the joint during an attempt. Passive motion tests whether the joint can occupy that position without its usual motor. A difference between the two gives a useful next question but does not independently identify a nerve or tendon lesion."
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Ulnar claw hand",
+   "answers": [
+    "First dorsal interosseous has ulnar innervation, but an intact median lumbrical and other forces can help maintain the resting index silhouette. Motion across the central ray tests a different action from the angles of a claw.",
+    "Long finger flexors can still flex the distal joints while the long extensor draws the knuckle into extension and the intrinsic balancing contribution is reduced. The exact shape depends on which force is spared and how mobile the joints are."
+   ]
+  },
+  {
+   "part": 3,
+   "title": "The ulnar paradox",
+   "answers": [
+    "The additional loss removes some interphalangeal flexion pull. That can lessen the visual contrast between extended knuckle and flexed distal joints even though more muscles are weak. The comparison assumes the relevant joints remain movable and other influences are similar.",
+    "Compare ulnar-sided deep finger flexion and other forearm motor and proximal cutaneous findings. If a forearm function is truly abnormal, a lesion confined to the terminal palm branch cannot explain all the signs. Confirm passive mechanics and account for possible combined injury."
+   ]
+  },
+  {
+   "part": 4,
+   "title": "The hand of benediction",
+   "answers": [
+    "The classical median description concerns attempted fist closure and incomplete active flexion. Claw describes hyperextension at the knuckles and flexion at interphalangeal joints, prominent at rest or as the hand attempts to extend. Write the requested motion and where it failed before comparing the two patterns.",
+    "Its flexion can be partly maintained by varying innervation or by mechanical contributions from connected tendon systems. The familiar illustration is not a reliable case definition. Directly assess thumb and individual finger movements along with independent median and ulnar findings."
+   ]
+  },
+  {
+   "part": 5,
+   "title": "The ape hand",
+   "answers": [
+    "Lateral thumb pressure can use adductor pollicis, with deep ulnar supply. Other muscles can add force without reproducing normal rotation of the first metacarpal. Compare the direction and the pad rather than assuming all pinch is opposition.",
+    "Compare the joint's gently available passive position with voluntary movement and note pain. A mechanical limit can affect both. Preserved passive motion with poor active positioning shifts the motor or tendon question forward without proving its cause."
+   ]
+  },
+  {
+   "part": 6,
+   "title": "The extensor expansion",
+   "answers": [
+    "The central slip reaches the base of the middle phalanx and acts across the proximal interphalangeal joint. The terminal tendon reaches the distal phalanx and acts across the distal interphalangeal joint. Which route fails changes where active lag is expected.",
+    "The sagittal bands help center the extensor tendon over the metacarpal head. Their disruption can alter the tendon course there, which is a different question from either interphalangeal insertion."
+   ]
+  },
+  {
+   "part": 7,
+   "title": "Mallet finger",
+   "answers": [
+    "Mallet primarily impairs active distal extension. Jersey primarily impairs active distal flexion. They concern competing tendons at the same joint, so test the direction that failed rather than relying on a droop alone.",
+    "The terminal extensor tendon may fail without detaching a bone fragment. An image remains useful for alignment and bone questions, but the tendon mechanism requires clinical interpretation and sometimes further evaluation."
+   ]
+  },
+  {
+   "part": 8,
+   "title": "Boutonniere deformity",
+   "answers": [
+    "Lateral structures may still transfer enough force for some extension, and the later displacement and imbalance may not have developed. Assess the injury and specific active movement rather than ruling it out from a still shape.",
+    "Boutonniere puts the proximal interphalangeal joint in flexion and the distal one in hyperextension. Swan neck has proximal hyperextension and distal flexion. The angles name the configuration and do not necessarily establish the cause."
+   ]
+  },
+  {
+   "part": 9,
+   "title": "Swan neck deformity",
+   "answers": [
+    "It can in some cases. Persistent distal extensor imbalance can contribute to redistribution of force and proximal hyperextension. The term swan neck still describes both joint angles, not the original tissue diagnosis or an inevitable consequence of every mallet injury.",
+    "It shows some correction is mechanically available in the conditions examined. It does not identify whether volar plate laxity, extensor changes or another factor started the deformity. Test active motion separately and consider the clinical setting."
+   ]
+  },
+  {
+   "part": 10,
+   "title": "Trigger finger",
+   "answers": [
+    "A long flexor tendon extends from the forearm through several regions to the finger. Restriction near A1 affects the movement transmitted to the digit, even if the person experiences the catch farther away. The history and an assessment of the actual tissue location are separate evidence.",
+    "Trigger finger often catches during tendon travel and may release suddenly. A palmar fascial cord can pull a joint into a more persistent flexion contracture with a limit to passive extension. Longstanding locking can obscure a simple contrast, and the problems may coexist."
+   ]
+  },
+  {
+   "part": 11,
+   "title": "Dupuytren contracture",
+   "answers": [
+    "The cord can tether the digit and a joint can become stiff, preventing the available passive range needed for full extension. Motor force may be present but face a structural limit. Compare passive range and actual tissue findings instead of assuming an extensor tear.",
+    "Nodules differ in position and may occur without measurable contracture. Assess which joints can straighten, what the hand can do and whether the findings change. The surface appearance alone cannot answer these questions."
+   ]
+  },
+  {
+   "part": 12,
+   "title": "Flexor tendon injuries and the zones",
+   "answers": [
+    "The superficial flexor can continue to pull on the middle phalanx, while a disrupted deep tendon no longer reaches the distal phalanx with normal force. Other deficits and tissue injuries should still be assessed rather than assumed absent.",
+    "It standardizes the location and helps identify the relevant anatomy and gliding surfaces. It does not tell whether the tendon is partially or completely injured or prescribe the repair or rehabilitation course. Clinicians use the actual wound, structures and examination as well."
+   ]
+  },
+  {
+   "part": 13,
+   "title": "Jersey finger and other avulsions",
+   "answers": [
+    "The deep flexor tendon may fail without avulsing visible bone. Loss of active distal flexion following forced extension remains an important finding. Clinical assessment determines what imaging or other evaluation is needed.",
+    "Both can concern the distal interphalangeal joint, but jersey affects active flexion through the deep flexor and mallet affects active extension through the dorsal terminal tendon. A specific active deficit is more useful than a generic description of a deformed tip."
+   ]
+  },
+  {
+   "part": 14,
+   "title": "Reading a hand: what a deformity proves",
+   "answers": [
+    "A localized injury and preserved actions at other ulnar targets make a local deep tendon failure important to consider. The isolated missing action points to an endpoint, not automatically to its motor nerve. Assess the tendon and joint, and check other findings before making a broader localization.",
+    "Start with the visible joint positions and the active task that failed; then name the structure that could explain those findings. Include a separate observation that supports or tests that theory and say what is not yet known. A descriptive label is not a substitute for the tissue question. For example, a flexed distal joint at rest with preserved passive extension does not locate the fault until the student checks active extension and the other joints. An isolated active extension lag raises a terminal extensor question. A second digit with a weak action in another plane could require a more proximal or additional explanation. Record both without making one finding prove the other."
+   ]
+  }
+ ],
+ "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers. The answers explain the anatomical reasoning, not just the names.",
+ "plates_spec": {
+  "none": true,
+  "reason": "the plates are governed by the builder keep-with-section unit, by the check that a figure page carries 120 words of explanation besides its caption, and by the width and dpi line the builder prints for each figure; there is no separate spec file"
+ }
+}

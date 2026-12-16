@@ -1,0 +1,12 @@
+# References
+- NCBI Bookshelf, Anatomy, Shoulder and Upper Limb, Clavicle: https://www.ncbi.nlm.nih.gov/books/NBK525990/ | title: Anatomy, Shoulder and Upper Limb, Clavicle - StatPearls - NCBI Bookshelf
+- NCBI Bookshelf, Anatomy, Shoulder and Upper Limb, Humerus: https://ncbi.nlm.nih.gov/books/NBK534821/ | title: Anatomy, Shoulder and Upper Limb, Humerus
+- NCBI Bookshelf, Humeral Shaft Fractures: https://www.ncbi.nlm.nih.gov/books/NBK448074/ | title: Humeral Shaft Fractures - StatPearls - NCBI Bookshelf
+- GeneReviews, Cleidocranial Dysplasia Spectrum Disorder: https://ncbi.nlm.nih.gov/books/NBK1513/ | title: Cleidocranial Dysplasia Spectrum Disorder - GeneReviews® - NCBI Bookshelf
+- Proximal humerus fracture review: https://pmc.ncbi.nlm.nih.gov/articles/PMC11620479/ | title: Proximal Humerus Fractures: A Review of Anatomy, Classification, Management Strategies, and Complications
+- Clavicle fracture review: https://pmc.ncbi.nlm.nih.gov/articles/PMC3805981/ | title: Fractures of the Clavicle: An Overview
+- Thoracic outlet anatomy: https://pmc.ncbi.nlm.nih.gov/articles/PMC8057296/ | title: Anatomy and Embryology of the Thoracic Outlet
+- European peripheral nerve surgery consensus and systematic review: https://pmc.ncbi.nlm.nih.gov/articles/PMC9514726/ | title: Thoracic Outlet Syndrome Part I: Systematic Review of the Literature and Consensus on Anatomy, Diagnosis, and Classification of Thoracic Outlet Syndrome by the European Association of Neurosurgical Societies' Section of Peripheral Nerve Surgery - PMC
+- British Orthopaedic Association, Supracondylar Fractures of the Humerus in Children: https://www.boa.ac.uk/resource/boast-11-pdf.html | title: BOASt - Supracondylar Fractures of the Humerus in Children
+- Sternoclavicular instability review: https://pmc.ncbi.nlm.nih.gov/articles/PMC7395708/ | title: Sternoclavicular Joint Instability: Symptoms, Diagnosis And Management
+- Pediatric medial clavicle physeal injury case series and review: https://pmc.ncbi.nlm.nih.gov/articles/PMC6180938/ | title: Epiphysiolysis Type Salter I of the Medial Clavicle with Posterior Displacement: A Case Series and Review of the Literature

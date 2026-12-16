@@ -1,0 +1,1537 @@
+{
+  "meta": {
+    "subject": "Anatomy",
+    "chapter": "Lower Limb",
+    "chapter_no": 2,
+    "part": 2,
+    "lesson": 7,
+    "part_lessons": 16,
+    "title": "The lateral compartment of the leg",
+    "footer_left": "MYE_N  Anatomy ch2 p2 L7"
+  },
+  "intro_box": {
+    "kind": "def",
+    "label": "How to study this lesson",
+    "text": "Read the compartment walls first, then the two muscles with their tendons, because the tendons carry the clinical story. Follow the nerve to its sensory territory, then follow both tendons round the malleolus. The clinical examples are for anatomy study, not a substitute for patient assessment."
+  },
+  "contents": [
+    [
+      "1 The walls of the lateral compartment",
+      "10 The inversion injury"
+    ],
+    [
+      "2 The two evertors",
+      "11 The arches and the evertors"
+    ],
+    [
+      "3 Peroneus longus and the sling",
+      "12 Lateral compartment syndrome"
+    ],
+    [
+      "4 Peroneus brevis and the fifth metatarsal",
+      "13 Eversion in gait"
+    ],
+    [
+      "5 The superficial fibular nerve",
+      "14 Testing eversion and surface anatomy"
+    ],
+    [
+      "6 The malleolar tunnel",
+      "15 Foot drop and the evertors"
+    ],
+    [
+      "7 Below the tubercle: sheaths and the os peroneum",
+      "16 Answering questions about the lateral compartment"
+    ],
+    [
+      "8 Peroneal tendonitis",
+      "17 Consolidate the lateral compartment"
+    ]
+  ],
+  "parts": [
+    {
+      "num": 1,
+      "title": "The walls of the lateral compartment",
+      "summary": "The lateral compartment is the smallest of the four.<br>Its walls are two septa and the deep fascia, and its floor is the lateral surface of the fibula.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "1.1",
+          "title": "Place the compartment",
+          "items": [
+            "The lateral compartment lies on the lateral side of the fibula, between the anterior and the posterior intermuscular septa. It is bounded medially by the lateral surface of the fibula.",
+            "Its anterior wall is the anterior septum, which separates it from the anterior compartment. Its posterior wall is the posterior septum, which separates it from the posterior compartment, and its lateral wall is the deep fascia.",
+            "The compartment is narrow above and wider below. Below, it opens into the space behind the lateral malleolus, where the tendons become superficial."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.2",
+          "title": "Follow the opening below",
+          "items": [
+            "That opening is the reason the tendons can be felt behind the ankle. It is also the reason this compartment is the site of the tendon injuries, because a tendon that becomes superficial has left the protection of the muscle belly.",
+            "The continuity is a change of depth, not a change of compartment. The tendons remain in the same fascial plane until they pass under the retinacula, and the retinacula are what hold them against the bone.",
+            "A compartment that opens below is still closed above. Pressure can therefore rise in the upper part while the lower part decompresses, which is part of why the lateral syndrome is described less often than the anterior one."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.3",
+          "title": "Note the contents and the blood supply",
+          "items": [
+            "The compartment contains two muscles, the peroneus longus and the peroneus brevis. The superficial fibular nerve passes through it for part of its course.",
+            "The nerve does not supply the muscles from a single point inside the compartment. It enters, gives branches as it passes, and leaves.",
+            "The blood supply comes from branches of the anterior tibial artery through perforating vessels and from the fibular artery. The compartment has fewer large vessels than the others, which is one reason its syndrome is less common."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: lateral compartment",
+          "text": "The compartment on the lateral side of the fibula, bounded by the two intermuscular septa and the deep fascia, containing the two evertors and the superficial fibular nerve."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Wall",
+            "Structure",
+            "Separates it from"
+          ],
+          "rows": [
+            [
+              "Medial",
+              "Lateral surface of the fibula",
+              "Nothing, it is the floor"
+            ],
+            [
+              "Anterior",
+              "Anterior intermuscular septum",
+              "Anterior compartment"
+            ],
+            [
+              "Posterior",
+              "Posterior intermuscular septum",
+              "Posterior compartment"
+            ],
+            [
+              "Lateral",
+              "Deep fascia of the leg",
+              "The surface"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Two septa and the deep fascia close the compartment against the fibula.",
+        "It opens below into the malleolar region.",
+        "That opening is why the tendons are palpable."
+      ],
+      "questions": [
+        "Why can the peroneal tendons be felt behind the lateral malleolus?",
+        "Why does the lateral compartment have fewer large vessels than the others?"
+      ]
+    },
+    {
+      "num": 2,
+      "title": "The two evertors",
+      "summary": "Both muscles evert and plantarflex, and both are supplied by the superficial fibular nerve.<br>Their insertions are what separate them.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "2.1",
+          "title": "Compare the attachments",
+          "items": [
+            "Peroneus longus arises from the head and the upper lateral surface of the fibula and from the deep fascia. Its tendon crosses the sole and inserts on the base of the first metatarsal and the medial cuneiform.",
+            "Peroneus brevis arises from the lower lateral surface of the fibula and from the anterior intermuscular septum. Its tendon inserts on the tuberosity of the base of the fifth metatarsal and does not cross the sole.",
+            "The longus is the longer and more superficial muscle. The brevis lies deep to it, and its tendon lies deep to the longus tendon in the same groove."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.2",
+          "title": "Compare the actions",
+          "items": [
+            "Both evert and plantarflex the foot. The longus is the stronger evertor, and it has a second action as a sling across the sole.",
+            "The brevis works with the longus in eversion. Its insertion on the lateral border means its pull is directed at the lateral side of the foot rather than across it.",
+            "Neither muscle dorsiflexes. That single negative is what separates this compartment from the anterior one in a foot drop, where eversion is the discriminating movement."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.3",
+          "title": "Test them in the right position",
+          "items": [
+            "Both are tested by asking the patient to evert the foot against resistance with the foot plantarflexed. The plantarflexed position matters because it brings the tendons forward behind the malleolus where they can be felt.",
+            "The longus tendon is felt above, the brevis lowest behind the malleolus. In practice the two are felt together, and the examination is of the movement more than of an individual tendon.",
+            "A weakness of eversion with preserved dorsiflexion points to this compartment or to the nerve that supplies it. A weakness of both points higher, at the common fibular nerve."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Muscle",
+            "Origin",
+            "Insertion and action"
+          ],
+          "rows": [
+            [
+              "Peroneus longus",
+              "Head and upper lateral fibula, deep fascia",
+              "Base of first metatarsal and medial cuneiform, across the sole; eversion, plantarflexion, arch support"
+            ],
+            [
+              "Peroneus brevis",
+              "Lower lateral fibula, anterior septum",
+              "Tuberosity of the base of the fifth metatarsal; eversion, plantarflexion"
+            ],
+            [
+              "Tibialis anterior",
+              "Lateral tibia and interosseous membrane",
+              "Medial cuneiform and first metatarsal; the antagonist of the evertors"
+            ],
+            [
+              "Tibialis posterior",
+              "Posterior tibia and interosseous membrane",
+              "Navicular and midfoot; the other main invertor"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Both muscles evert and plantarflex and both are superficial fibular.",
+        "The longus crosses the sole, the brevis stops at the fifth metatarsal.",
+        "Their insertions separate their injuries."
+      ],
+      "questions": [
+        "Why is eversion tested with the foot plantarflexed?",
+        "Which two muscles oppose the evertors, and where are they?"
+      ]
+    },
+    {
+      "num": 3,
+      "title": "Peroneus longus and the sling",
+      "summary": "The longus is the only muscle whose tendon crosses the sole from the lateral side to the medial side.<br>That single fact explains its second action.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "3.1",
+          "title": "Follow the tendon",
+          "items": [
+            "The tendon runs down behind the lateral malleolus in the groove, held by the superior peroneal retinaculum. It then turns forwards under the inferior peroneal retinaculum above the peroneal tubercle of the calcaneus.",
+            "It crosses the lateral side of the foot and enters the sole through the groove on the under surface of the cuboid. It inserts on the lateral side of the base of the first metatarsal and on the medial cuneiform.",
+            "The turn behind the malleolus is nearly a right angle. A tendon that changes direction that sharply concentrates friction on one surface, which is why this tendon is the site of tendonitis and of longitudinal tears."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.2",
+          "title": "Explain the sling",
+          "items": [
+            "As the tendon crosses the sole it holds the cuboid and the first metatarsal together. That is the peroneal sling, and it supports the lateral and the transverse arches.",
+            "The sling action is a second function that no other muscle of the leg performs. It is the reason the longus matters in a flat foot and the reason its tendon is examined in a foot with a collapsing arch.",
+            "The insertion on the medial side of the foot means the tendon's pull is directed across the sole. A rupture therefore affects the arch as well as eversion."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.3",
+          "title": "Explain the injuries",
+          "items": [
+            "The longus tendon is injured most often in athletes who run on cambered surfaces, because the foot is held in inversion on one side for long periods. The same tendon is the site of the longitudinal tears that accompany chronic ankle instability.",
+            "A tear produces pain along the tendon and a weakness of eversion that is easy to miss when the brevis is intact. The arch may also change, because the sling is part of what holds it.",
+            "The tendon can also be injured where it crosses the cuboid, where the os peroneum may lie. That small bone is present in a minority of feet, and its fracture produces a lateral foot pain that is easily mistaken for a sprain."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: peroneal sling",
+          "text": "The action of the peroneus longus tendon as it crosses the sole, holding the cuboid and the first metatarsal together and supporting the arches."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Peroneus longus",
+            "Peroneus brevis"
+          ],
+          "rows": [
+            [
+              "Insertion",
+              "Base of first metatarsal and medial cuneiform",
+              "Tuberosity of base of fifth metatarsal"
+            ],
+            [
+              "Crosses the sole",
+              "Yes, through the cuboid groove",
+              "No"
+            ],
+            [
+              "Arch support",
+              "Yes, the sling",
+              "Minimal"
+            ],
+            [
+              "Usual injury",
+              "Tendonitis, longitudinal tear",
+              "Longitudinal tear, avulsion of the tuberosity"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The longus tendon turns behind the malleolus and crosses the sole.",
+        "It holds the cuboid and the first metatarsal as the sling.",
+        "It supports the lateral and transverse arches."
+      ],
+      "questions": [
+        "Why is the peroneus longus tendon at risk where it turns behind the malleolus?",
+        "What does a rupture of the peroneus longus tendon change besides eversion?"
+      ]
+    },
+    {
+      "num": 4,
+      "title": "Peroneus brevis and the fifth metatarsal",
+      "summary": "The brevis is the shorter muscle with the more distal insertion.<br>Its tendon and its insertion are the site of two common injuries.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "4.1",
+          "title": "Follow the tendon",
+          "items": [
+            "The brevis tendon passes behind the lateral malleolus deep to the tendon of the longus, in the same groove and under the same retinaculum. It then passes above the peroneal tubercle to the tuberosity of the base of the fifth metatarsal.",
+            "It does not cross the sole. Its course ends at the lateral border of the foot, which is why its pull is directed at the lateral side.",
+            "Its tendon is the one felt lowest behind the lateral malleolus. That is a useful surface detail: the longus is above, the brevis below."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.2",
+          "title": "Explain the tear",
+          "items": [
+            "The brevis tendon is the one most often torn longitudinally in chronic ankle instability. The tear is a split along the tendon rather than a complete rupture, and it produces a painful click on the lateral side with weakness of eversion.",
+            "The association with chronic instability is mechanical. An ankle that keeps rolling stretches the tendon and its retinaculum, and the tendon then splits against the bone.",
+            "The tear is diagnosed with magnetic resonance imaging. The anatomy explains the site and the mechanism; the imaging establishes the extent."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.3",
+          "title": "Explain the avulsion",
+          "items": [
+            "The tuberosity of the fifth metatarsal is the insertion of the brevis, and a sudden inversion injury can pull a fragment off it. That is an avulsion fracture, and it is distinguished from a Jones fracture by its site at the tuberosity and by its transverse orientation.",
+            "The avulsion heals well because the tuberosity is well vascularised. The Jones fracture lies further distal in a zone with a poorer blood supply, which is why the two are not treated the same way.",
+            "Naming the insertion is what makes the distinction possible. A fracture at the insertion is pulled off by the tendon; a fracture beyond it is not."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "Relation",
+            "Consequence"
+          ],
+          "rows": [
+            [
+              "Peroneus brevis tendon",
+              "Deep to the longus in the groove",
+              "Tears longitudinally in instability"
+            ],
+            [
+              "Tuberosity of the fifth metatarsal",
+              "Insertion of the brevis",
+              "Avulsed by a sudden inversion"
+            ],
+            [
+              "Jones fracture site",
+              "Distal to the tuberosity",
+              "Poorer blood supply, different behaviour"
+            ],
+            [
+              "Peroneal tubercle",
+              "Separates the two sheaths",
+              "Site of tenosynovitis"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The brevis inserts on the tuberosity of the fifth metatarsal.",
+        "Its tear splits the tendon in chronic instability.",
+        "Its pull avulses the tuberosity in an inversion injury."
+      ],
+      "questions": [
+        "Why does the avulsion fracture of the fifth metatarsal base heal better than a Jones fracture?",
+        "Why is the brevis tendon felt lowest behind the malleolus?"
+      ]
+    },
+    {
+      "num": 5,
+      "title": "The superficial fibular nerve",
+      "summary": "The nerve of this compartment is one of the two terminal branches of the common fibular nerve.<br>Its territory explains what a lesion does and does not produce.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "5.1",
+          "title": "Follow its course",
+          "items": [
+            "The superficial fibular nerve begins in the lateral compartment after the common fibular nerve has wound round the fibular neck. It runs downwards between the two peroneal muscles and then in the groove between them and the extensor digitorum longus.",
+            "In the lower third of the leg it pierces the deep fascia and becomes subcutaneous. It divides into a medial and an intermediate dorsal cutaneous nerve.",
+            "The piercing point is a landmark. It is where the nerve becomes palpable, and it is where the nerve can be compressed against the fascia."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.2",
+          "title": "Name its branches",
+          "items": [
+            "The muscular branches supply the peroneus longus and the peroneus brevis. That is its whole motor supply.",
+            "The medial dorsal cutaneous nerve supplies the medial side of the dorsum and the adjacent sides of the first and second toes. The intermediate branch supplies the rest of the dorsum and the sides of the toes up to the fourth web space.",
+            "Because it has no other motor supply, a lesion produces a loss of eversion with sensory loss on the dorsum, and no foot drop. The dorsiflexors belong to the deep fibular nerve."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.3",
+          "title": "Explain the entrapment",
+          "items": [
+            "The nerve may be compressed where it pierces the deep fascia. The result is pain in the lower lateral leg radiating to the dorsum of the foot, worse with activity, with tenderness at the piercing point.",
+            "The nerve may also be injured by a fibular fracture, by a direct blow on the lateral leg, and by chronic stretching in severe ankle instability. It is the nerve at risk in the lateral approach to the fibula.",
+            "A lesion here is a partial foot drop at most. It removes eversion, and the foot still dorsiflexes."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Calling a loss of eversion a deep fibular nerve lesion. Eversion belongs to the superficial fibular nerve, and the deep fibular nerve supplies only peroneus tertius among the evertors."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Branch",
+            "Supply",
+            "Loss if divided"
+          ],
+          "rows": [
+            [
+              "Muscular branches",
+              "Peroneus longus and brevis",
+              "Eversion"
+            ],
+            [
+              "Medial dorsal cutaneous",
+              "Medial dorsum, first web space adjacent sides",
+              "Sensation medially"
+            ],
+            [
+              "Intermediate dorsal cutaneous",
+              "Rest of the dorsum to the fourth web space",
+              "Sensation laterally"
+            ],
+            [
+              "No other motor branch",
+              "None",
+              "No foot drop"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The superficial fibular nerve supplies both evertors.",
+        "It supplies the dorsum of the foot through two cutaneous branches.",
+        "Its lesion does not cause a foot drop."
+      ],
+      "questions": [
+        "Why does a superficial fibular nerve lesion not cause a foot drop?",
+        "Where can the superficial fibular nerve be compressed in the leg?"
+      ]
+    },
+    {
+      "num": 6,
+      "title": "The malleolar tunnel",
+      "summary": "Behind the lateral malleolus the two tendons lie in a fibro-osseous tunnel.<br>The tunnel is the structure that explains both the normal function and the common injuries.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "6.1",
+          "title": "Describe the tunnel",
+          "items": [
+            "The tunnel is formed by the groove on the posterior surface of the lateral malleolus and by the superior peroneal retinaculum. The groove is the bony floor and the retinaculum is the roof.",
+            "The retinaculum runs from the lateral malleolus to the calcaneus. It holds the tendons in the groove against the pull of the muscles, which would otherwise displace them forwards.",
+            "The two tendons share one synovial sheath inside the tunnel. They are held together and against the bone, and they slide within the sheath rather than against the bone itself.",
+            "Read the tunnel as three layers: bone behind, the two tendons in their common sheath, and the retinaculum in front. The order is what explains why the retinaculum fails before the tendons do."
+          ]
+        },
+        {
+          "type": "figure",
+          "num": "6.1",
+          "src": "figs/peroneal-tendons.png",
+          "caption": "The malleolar tunnel (section 6.1). Cross section through the groove behind the lateral malleolus.",
+          "takeaway": "The two tendons share one synovial sheath in the groove, and the superior peroneal retinaculum crosses in front of them. Bone lies behind, so the tendons can only escape forwards."
+        },
+        {
+          "type": "section",
+          "n": "6.2",
+          "title": "Name the retinacula",
+          "items": [
+            "The superior peroneal retinaculum is the band at the malleolus. It is the structure that fails in peroneal subluxation.",
+            "The inferior peroneal retinaculum lies lower, above the peroneal tubercle. It separates the two tendons and holds them against the calcaneus.",
+            "The peroneal tubercle itself separates the sheath of the longus above from the sheath of the brevis below. That split is the site of the tenosynovitis that follows an ankle sprain."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.3",
+          "title": "Explain the failures",
+          "items": [
+            "When the foot is forcibly dorsiflexed and everted, the superior retinaculum can tear. The tendons then snap forwards over the lateral malleolus, and the patient feels a painful snap on the outside of the ankle that is worse on movement.",
+            "The subluxation is easily missed after a sprain because the swelling hides the snap. The anatomy explains why the snap is at the malleolus: that is where the tendons change direction and where the restraining band is thinnest.",
+            "The same corner concentrates friction on the tendon surface, which is why tendonitis and longitudinal tears occur at the same place. One structure, two failure modes: the band can fail, or the tendon can fail."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: fibro-osseous tunnel",
+          "text": "A passage bounded partly by bone and partly by a fibrous band, through which a tendon runs. The malleolar tunnel is one."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "Relation",
+            "What fails"
+          ],
+          "rows": [
+            [
+              "Groove of the lateral malleolus",
+              "Bony floor of the tunnel",
+              "Nothing, it is the fixed surface"
+            ],
+            [
+              "Superior peroneal retinaculum",
+              "Roof at the malleolus",
+              "Tears in subluxation"
+            ],
+            [
+              "Inferior peroneal retinaculum",
+              "Above the peroneal tubercle",
+              "Separates the two sheaths"
+            ],
+            [
+              "Peroneal tubercle",
+              "Lateral calcaneus",
+              "Site of tenosynovitis"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The tunnel is a groove with a retinaculum for a roof.",
+        "The two tendons share one sheath inside it.",
+        "Bone behind, band in front, so they can only escape forwards."
+      ],
+      "questions": [
+        "Why do the tendons dislocate forwards rather than backwards?",
+        "Why is the superior peroneal retinaculum the structure that fails first?"
+      ]
+    },
+    {
+      "num": 7,
+      "title": "Below the tubercle: sheaths and the os peroneum",
+      "summary": "Below the retinacula the two tendons separate, and one of them contains a small bone.<br>Both details explain pain on the lateral side of the foot.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "7.1",
+          "title": "Follow the split",
+          "items": [
+            "The peroneal tubercle on the lateral surface of the calcaneus separates the sheath of the longus above from the sheath of the brevis below. Above the tubercle the two tendons share one sheath; below it they have one each.",
+            "That split is a mechanical boundary. Fluid that collects in one sheath stays in it, and inflammation on one side of the tubercle does not automatically spread to the other.",
+            "The tenosynovitis that follows an ankle sprain is described at this split. The tendon that is most often affected is the one whose sheath is closest to the injury, and the tenderness is found just below the malleolus."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.2",
+          "title": "Place the os peroneum",
+          "items": [
+            "The os peroneum is a small sesamoid bone in the tendon of the peroneus longus at the level of the cuboid. It is present in a minority of feet, so its absence is normal.",
+            "It can fracture, and a fracture produces a lateral foot pain that is easily mistaken for a sprain. The pain is on the lateral side of the foot rather than at the malleolus, which is the clue to its site.",
+            "A sesamoid in a tendon changes the local mechanics. It also gives a small bone that can be seen on a radiograph, which is why it is worth knowing that it exists."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.3",
+          "title": "Use the region in the examination",
+          "items": [
+            "Palpation follows the tendons from the malleolus forwards. The tubercle is a small bony resistance on the lateral calcaneus, and the cuboid is further forward and lower.",
+            "Tenderness at the malleolus suggests the tunnel; tenderness at the tubercle suggests the sheaths; tenderness over the cuboid with pain on the lateral foot raises the os peroneum.",
+            "The anatomy gives three sites along one line. The examination distinguishes them by where the tenderness is, not by the movement that hurts, because all three hurt on the same movements."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Site",
+            "Structure",
+            "Usual problem"
+          ],
+          "rows": [
+            [
+              "Behind the malleolus",
+              "Tunnel and superior retinaculum",
+              "Subluxation, tendonitis"
+            ],
+            [
+              "At the peroneal tubercle",
+              "Split of the two sheaths",
+              "Tenosynovitis"
+            ],
+            [
+              "At the cuboid",
+              "Os peroneum in the longus tendon",
+              "Fracture of the sesamoid"
+            ],
+            [
+              "At the fifth metatarsal base",
+              "Insertion of the brevis",
+              "Avulsion fracture"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The peroneal tubercle splits the sheaths below.",
+        "The os peroneum lies in the longus tendon at the cuboid.",
+        "Tenderness along the line marks the site."
+      ],
+      "questions": [
+        "Why does inflammation of one sheath below the tubercle not spread to the other?",
+        "Where is the pain of a fractured os peroneum felt, and why?"
+      ]
+    },
+    {
+      "num": 8,
+      "title": "Peroneal tendonitis",
+      "summary": "Tendonitis is the commonest problem of this compartment.<br>It follows from the corner the tendons turn and from the load they carry.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "8.1",
+          "title": "Recognise the picture",
+          "items": [
+            "The patient describes pain behind the lateral malleolus that is worse on activity. There is tenderness over the tendons and swelling along their course.",
+            "The pain is on the lateral side and it is reproduced by eversion against resistance. Passive inversion stretches the tendons and can also reproduce it.",
+            "The history often includes a change of training surface, a cambered road, or an increase in distance. The tendon is being asked to work at a corner under a load it is not used to."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.2",
+          "title": "Explain the mechanism",
+          "items": [
+            "The tendons turn nearly a right angle behind the malleolus. The friction at that corner is concentrated on a small area of tendon surface.",
+            "The vascular supply to that zone comes from the fibular and anterior tibial arteries, and in some specimens the zone behind the malleolus is a watershed. A tendon with a poor local blood supply heals slowly.",
+            "Repeated load on a poorly supplied corner produces the degeneration that is called tendonitis. The name suggests inflammation, but the underlying change is usually degenerative."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.3",
+          "title": "Plan the reasoning",
+          "items": [
+            "The diagnosis is supported by ultrasound, which shows fluid in the sheath and thickening of the tendon. The anatomy predicts both findings: the sheath is the cavity, and the tendon is the structure that thickens.",
+            "Treatment is rest, an orthosis and rehabilitation. The anatomical reason for the orthosis is to reduce the load at the corner by controlling the position of the hindfoot.",
+            "Rehabilitation of the evertors is part of the treatment because the muscles are the dynamic support of the lateral ankle. A tendon that has been painful works less, and a muscle that works less supports less."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: tenosynovitis and tendonitis",
+          "text": "Tenosynovitis is inflammation of the synovial sheath around a tendon. Tendonitis is change in the tendon itself, often degenerative rather than inflammatory."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Finding",
+            "What it shows",
+            "Anatomical basis"
+          ],
+          "rows": [
+            [
+              "Pain behind the malleolus",
+              "Tunnel or tendon",
+              "The corner where the tendons turn"
+            ],
+            [
+              "Swelling along the tendons",
+              "Fluid in the sheath",
+              "The common sheath above the tubercle"
+            ],
+            [
+              "Pain on eversion against resistance",
+              "The muscle-tendon unit is loaded",
+              "The evertors cross that corner"
+            ],
+            [
+              "Pain on passive inversion",
+              "The tendons are stretched",
+              "Inversion lengthens their path"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The corner behind the malleolus concentrates friction.",
+        "That zone is a watershed in some people.",
+        "Tendonitis and tears occur at that corner."
+      ],
+      "questions": [
+        "Why does the zone behind the malleolus heal poorly?",
+        "Why is an orthosis part of the treatment in anatomical terms?"
+      ]
+    },
+    {
+      "num": 9,
+      "title": "Longitudinal tears and chronic instability",
+      "summary": "A tear of the peroneus brevis is a split rather than a rupture.<br>Its association with instability is mechanical, and it is worth separating from tendonitis.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "9.1",
+          "title": "Recognise the tear",
+          "items": [
+            "The patient describes a painful click on the lateral side of the ankle and a weakness of eversion. The click is the split tendon slipping over the malleolus or over itself.",
+            "The tear is associated with chronic instability and with a varus hindfoot. Both put repeated stress on the tendon at the same corner.",
+            "The diagnosis is made with magnetic resonance imaging. The clinical picture suggests the site; the imaging shows the split."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.2",
+          "title": "Explain the mechanism",
+          "items": [
+            "An ankle that keeps rolling stretches the tendon and its retinaculum. The tendon then splits longitudinally against the bone, and the split propagates along the fibres.",
+            "A varus hindfoot increases the load on the lateral side. The tendon is asked to resist inversion from a position that already favours it.",
+            "The result is a tendon that is continuous but incompetent. That is why the eversion is weak rather than absent, and why the click is more prominent than the weakness."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.3",
+          "title": "Separate it from the other causes",
+          "items": [
+            "Tendonitis is pain along the tendon with swelling. A tear is a click with weakness. Subluxation is a snap at the malleolus with the tendon moving out of its groove.",
+            "Each of the three has a different mechanism: friction, splitting, and failure of the retaining band. All three occur at the same corner, which is why they are examined together.",
+            "A chronic instability that does not settle after rehabilitation raises the possibility of a tear. The evertors cannot support an ankle if their tendon is split."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "Main symptom",
+            "Mechanism"
+          ],
+          "rows": [
+            [
+              "Tendonitis",
+              "Pain and swelling along the tendon",
+              "Friction at the corner"
+            ],
+            [
+              "Longitudinal tear",
+              "Click and weak eversion",
+              "Splitting against the bone"
+            ],
+            [
+              "Subluxation",
+              "Snap at the malleolus",
+              "Failure of the superior retinaculum"
+            ],
+            [
+              "Avulsion of the tuberosity",
+              "Pain at the fifth metatarsal base",
+              "Sudden pull of the brevis"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A longitudinal tear is a split, not a division.",
+        "Eversion is weak rather than absent.",
+        "It accompanies chronic instability and varus hindfoot."
+      ],
+      "questions": [
+        "Why is eversion weak rather than absent in a longitudinal tear?",
+        "Why do three different problems occur at the same corner behind the malleolus?"
+      ]
+    },
+    {
+      "num": 10,
+      "title": "The inversion injury",
+      "summary": "The inversion injury is the commonest injury in sport.<br>The order in which structures fail is anatomical, and the evertors are the second line of defence.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "10.1",
+          "title": "Follow the order of failure",
+          "items": [
+            "The lateral ligaments fail before the peroneal tendons. The anterior talofibular ligament is the first, and the calcaneofibular ligament follows in a more severe injury.",
+            "The peroneal tendons are the second line of defence. They resist inversion by pulling the foot back towards eversion, and they contract at the moment of the heel strike.",
+            "After the injury the evertors are weak, partly from pain and partly from the stretch. That weakness is one reason the ankle remains unstable."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.2",
+          "title": "Explain the rehabilitation",
+          "items": [
+            "Rehabilitation of the evertors is part of the treatment because the muscles are the dynamic support of the lateral ankle. A stronger evertor resists the next inversion.",
+            "The tendons are not the only structure involved, but they are the one the patient can train. That is why the anatomy of the compartment matters in the clinic.",
+            "The retinaculum does not strengthen with exercise. A torn retinaculum leaves the tendons free to move out of the groove, which is why subluxation does not respond to rehabilitation in the way a weak muscle does."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.3",
+          "title": "Place the fifth metatarsal",
+          "items": [
+            "The avulsion of the tuberosity is produced by the pull of the peroneus brevis in the same injury. It is distinguished from a Jones fracture by its site at the tuberosity and by its transverse orientation.",
+            "The avulsion heals well because the tuberosity is well vascularised. The Jones fracture, further distal, does not have the same blood supply.",
+            "Both are fractures of the same bone and both follow an inversion injury. The insertion of the brevis is what makes the difference in site and in behaviour."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "Order of failure",
+            "Consequence"
+          ],
+          "rows": [
+            [
+              "Anterior talofibular ligament",
+              "First",
+              "Anterior laxity"
+            ],
+            [
+              "Calcaneofibular ligament",
+              "Second",
+              "Lateral laxity"
+            ],
+            [
+              "Peroneal tendons",
+              "Second line of defence",
+              "Weak eversion, instability"
+            ],
+            [
+              "Superior peroneal retinaculum",
+              "In forced dorsiflexion and eversion",
+              "Subluxation of the tendons"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The lateral ligaments fail before the peroneal tendons.",
+        "The evertors are the second line of defence.",
+        "A torn retinaculum does not strengthen with exercise."
+      ],
+      "questions": [
+        "Why does a torn peroneal retinaculum not improve with exercise in the way a weak muscle does?",
+        "Why does the avulsion of the fifth metatarsal tuberosity heal better than a Jones fracture?"
+      ]
+    },
+    {
+      "num": 11,
+      "title": "The arches and the evertors",
+      "summary": "The evertors are not only movers of the foot.<br>Two of them are part of the support of the arches, and that is why their failure changes the shape of the foot.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "11.1",
+          "title": "Name the arches",
+          "items": [
+            "The lateral longitudinal arch runs from the calcaneus to the lateral border of the foot. The transverse arch runs across the midfoot, and the medial longitudinal arch runs from the calcaneus to the medial border.",
+            "The peroneus longus crosses the sole and holds the cuboid and the first metatarsal together. That is the sling, and it acts on the transverse and the lateral arches.",
+            "The tibialis posterior is the main dynamic support of the medial arch. It lies in the deep posterior compartment, so the two ends of the arch system belong to different compartments."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.2",
+          "title": "Explain the flat foot",
+          "items": [
+            "In a chronic flat foot with hindfoot valgus, the peroneal tendons are asked to work from a position that already favours eversion. The load on the tendons rises and the tendons degenerate.",
+            "The tendons are the structure that gives way in the older patient with a chronic flat foot and a hindfoot valgus. The deformity and the tendon failure feed each other.",
+            "That is why the examination of a flat foot includes the evertors. A tendon that cannot resist is part of why the deformity progresses."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.3",
+          "title": "Explain the varus foot",
+          "items": [
+            "A varus hindfoot loads the lateral side and puts the peroneal tendons under repeated stress. The tendons are asked to resist inversion from a position that favours it.",
+            "The result is the longitudinal tear described earlier. The deformity and the tear are linked by the same mechanical fact.",
+            "Neither deformity is caused by the tendon alone. The anatomy explains the load, and the load explains the tendon."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Arch",
+            "Main support",
+            "Relation to this compartment"
+          ],
+          "rows": [
+            [
+              "Lateral longitudinal",
+              "Calcaneus to lateral border",
+              "Longus sling"
+            ],
+            [
+              "Transverse",
+              "Across the midfoot",
+              "Longus sling"
+            ],
+            [
+              "Medial longitudinal",
+              "Calcaneus to medial border",
+              "Tibialis posterior, another compartment"
+            ],
+            [
+              "Hindfoot position",
+              "Valgus or varus",
+              "Changes the load on the evertors"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The longus sling acts on the transverse and lateral arches.",
+        "Hindfoot valgus loads the tendons, and the tendons fail in a flat foot.",
+        "Deformity and tendon failure feed each other."
+      ],
+      "questions": [
+        "Why does a hindfoot valgus increase the load on the peroneal tendons?",
+        "Which muscle supports the medial arch, and why does that matter here?"
+      ]
+    },
+    {
+      "num": 12,
+      "title": "Lateral compartment syndrome",
+      "summary": "The lateral compartment can raise its pressure like the others, though it does so less often.<br>The pattern of loss is the pattern of its contents.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "12.1",
+          "title": "Explain the mechanism",
+          "items": [
+            "A fracture of the fibula or a prolonged exercise can raise the pressure inside the compartment. The walls are the two septa and the deep fascia, so the space is closed.",
+            "The contents are the two evertors and the nerve. A rise in pressure therefore threatens eversion and the sensation of the dorsum of the foot.",
+            "The compartment is small and its muscles are strong, so the pressure can rise quickly with a modest amount of swelling. It is also easy to overlook, because the anterior compartment gets the attention in a leg injury."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.2",
+          "title": "Recognise the findings",
+          "items": [
+            "The patient has pain over the lateral leg and a weakness of eversion. Tenderness is over the compartment rather than over the bone.",
+            "Sensation on the dorsum of the foot may be reduced, because the superficial fibular nerve runs through the compartment. There is no foot drop, because the dorsiflexors are in the next compartment.",
+            "The findings are the mirror of the anterior syndrome with one difference: the movement that fails is eversion, and the sensory loss is on the dorsum rather than in the first web space."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.3",
+          "title": "Explain the treatment in anatomical terms",
+          "items": [
+            "The treatment is the same fasciotomy as in the anterior compartment. The aim is to open the closed space so that the pressure falls.",
+            "The incision is placed over the lateral compartment, between the fibula and the anterior septum, and the deep fascia is divided.",
+            "The reasoning is identical to the anterior syndrome. Only the compartment, and therefore the findings, are different.",
+            "The lateral compartment is the smallest of the four, so a modest volume of blood or oedema raises its pressure more than the same volume would elsewhere. That is one reason the syndrome is described after injuries that look minor on the radiograph.",
+            "The fibula is the wall the compartment shares with the bone, so a fracture of the fibula both creates the bleeding and removes part of the wall. Both effects push the pressure in the same direction."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Anterior syndrome",
+            "Lateral syndrome"
+          ],
+          "rows": [
+            [
+              "Movement lost",
+              "Dorsiflexion",
+              "Eversion"
+            ],
+            [
+              "Sensory loss",
+              "First web space",
+              "Dorsum of the foot"
+            ],
+            [
+              "Nerve",
+              "Deep fibular",
+              "Superficial fibular"
+            ],
+            [
+              "Treatment principle",
+              "Open the closed space",
+              "Open the closed space"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The lateral syndrome threatens eversion and the dorsum of the foot.",
+        "There is no foot drop because the dorsiflexors are elsewhere.",
+        "The principle of treatment is the same fasciotomy."
+      ],
+      "questions": [
+        "Why is there no foot drop in a lateral compartment syndrome?",
+        "Why is the lateral syndrome easy to overlook?"
+      ]
+    },
+    {
+      "num": 13,
+      "title": "Eversion in gait",
+      "summary": "Eversion is a small movement with a large role.<br>The evertors act at the moment the foot lands and whenever the ground tilts.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "13.1",
+          "title": "Explain the landing",
+          "items": [
+            "The evertors contract at the moment of the heel strike. They resist the inversion that the landing would otherwise produce.",
+            "The contraction begins just before the foot touches the ground, so the muscle is already working when the load arrives. A muscle that starts late has to catch the roll after it has begun.",
+            "The foot lands on the lateral border and rolls medially. The evertors control that roll, and a weak evertor allows the ankle to keep rolling.",
+            "That is why a weakness of eversion is a risk factor for recurrent sprain. The muscle that should stop the roll is not doing its work."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.2",
+          "title": "Explain the uneven ground",
+          "items": [
+            "On uneven ground the foot tilts without warning. The evertors respond to keep the sole flat, and they do so before the ligaments are stretched.",
+            "This is a feed-forward action rather than a reaction to pain. The ankle is protected by a muscle that acts before the joint reaches its limit.",
+            "A patient who cannot run on uneven ground after a sprain is describing a failure of that action, whether from pain, weakness or a torn retinaculum."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.3",
+          "title": "Connect the gait to the examination",
+          "items": [
+            "Observation of walking on a tilt, or of standing on one leg, tests the evertors under load. Formal testing of eversion against resistance tests the muscle-tendon unit.",
+            "The two are not the same test. One shows whether the ankle is protected; the other shows whether the muscle works.",
+            "Recording both makes the note useful. A patient can have full power on the couch and still fail to control the ankle on uneven ground."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: feed-forward action",
+          "text": "A muscle action that happens in anticipation of a load rather than in reaction to it. The evertors act this way at the heel strike."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Situation",
+            "What the evertors do",
+            "What happens if they fail"
+          ],
+          "rows": [
+            [
+              "Heel strike",
+              "Resist the inversion of landing",
+              "The ankle keeps rolling"
+            ],
+            [
+              "Uneven ground",
+              "Keep the sole flat",
+              "Repeated sprains"
+            ],
+            [
+              "Standing on one leg",
+              "Control the hindfoot",
+              "Instability under load"
+            ],
+            [
+              "Running on a camber",
+              "Resist a constant tilt",
+              "Tendon overload"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The evertors act at the heel strike and on uneven ground.",
+        "They work before the ligaments are stretched.",
+        "Weakness is a risk factor for sprain."
+      ],
+      "questions": [
+        "Why is a weak evertor a risk factor for sprain rather than a result of it?",
+        "Why can power be normal on the couch and the ankle still unstable?"
+      ]
+    },
+    {
+      "num": 14,
+      "title": "Testing eversion and surface anatomy",
+      "summary": "The compartment can be examined from the surface.<br>A few landmarks are enough to find the tendons, the nerve and the bones.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "14.1",
+          "title": "Place the landmarks",
+          "items": [
+            "The head of the fibula is palpable at the top of the lateral leg and is the landmark for the common fibular nerve. The shaft of the fibula is felt below it.",
+            "The lateral malleolus is the bony point at the ankle, and the peroneal tendons pass behind it. The peroneal tubercle is a small resistance on the lateral calcaneus, and the base of the fifth metatarsal is the bony point on the lateral border of the foot.",
+            "Each landmark corresponds to one of the structures in this lesson. The head of the fibula to the nerve, the malleolus to the tunnel, the tubercle to the sheath split, the fifth metatarsal to the insertion."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.2",
+          "title": "Test the movement",
+          "items": [
+            "Eversion is tested with the foot plantarflexed and the patient pushing the lateral border of the foot against resistance. The examiner's hand is placed on the lateral border.",
+            "The tendon can be felt behind the malleolus during the effort. If the tendon is not felt, either the muscle is not working or the tendon is not in its groove.",
+            "Resisted eversion also stretches the tendon, so it is both a power test and a provocation test. That is why it is used for both weakness and pain."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.3",
+          "title": "Test the sensation",
+          "items": [
+            "The dorsum of the foot is the territory of the superficial fibular nerve, and the first web space belongs to the deep fibular nerve. Testing both separates the two nerves.",
+            "The lateral border of the foot belongs to the sural nerve, so a sensory loss confined to the lateral border is not a fibular lesion.",
+            "Mapping the three territories takes a few seconds and makes the difference between a localised note and a vague one."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Landmark",
+            "Palpation",
+            "Structure"
+          ],
+          "rows": [
+            [
+              "Head of the fibula",
+              "Top of the lateral leg",
+              "Common fibular nerve"
+            ],
+            [
+              "Lateral malleolus",
+              "Bony point at the ankle",
+              "Peroneal tendons in the tunnel"
+            ],
+            [
+              "Peroneal tubercle",
+              "Small resistance on the lateral calcaneus",
+              "Split of the two sheaths"
+            ],
+            [
+              "Base of the fifth metatarsal",
+              "Bony point on the lateral border",
+              "Insertion of the peroneus brevis"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Eversion is tested plantarflexed against resistance.",
+        "The dorsum and the first web space belong to two nerves.",
+        "Landmarks run from the fibular head to the fifth metatarsal."
+      ],
+      "questions": [
+        "Why is eversion tested with the foot plantarflexed?",
+        "Why test both the dorsum and the first web space?"
+      ]
+    },
+    {
+      "num": 15,
+      "title": "Foot drop and the evertors",
+      "summary": "The evertors are the discriminator in a foot drop.<br>One movement separates three sites that all present with a foot that cannot be lifted.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "15.1",
+          "title": "Separate the three sites",
+          "items": [
+            "A deep fibular nerve lesion gives a foot drop with loss of the first web space sensation and normal eversion. The evertors are supplied by the superficial fibular nerve, which is spared.",
+            "A common fibular nerve lesion gives a foot drop with loss of eversion as well, because both terminal branches are affected. The sensory loss covers the first web space and the dorsum.",
+            "An L5 root lesion gives a foot drop with sensory loss on the lateral leg and weakness of hip abduction. The gluteus medius is supplied from the same root, well above the fibula."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "15.2",
+          "title": "Use the evertors as the test",
+          "items": [
+            "Eversion is the movement that separates the first two. If it is preserved, the lesion is below the division of the common fibular nerve.",
+            "Hip abduction separates the root lesion from both. If it is weak, the lesion is above the fibula.",
+            "The two tests together place the lesion in one of three sites. Neither test needs imaging, and both follow directly from the nerve supply."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "15.3",
+          "title": "Avoid the traps",
+          "items": [
+            "Do not attribute a foot drop to the deep fibular nerve when eversion is also lost. That is the common error in this lesson.",
+            "Do not test eversion in the neutral position only. Plantarflex the foot so the tendons are palpable and the movement is isolated.",
+            "Do not forget the lateral compartment in a leg injury. A weakness of eversion after a fibular fracture may be a compartment syndrome rather than a nerve injury."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Testing only dorsiflexion and calling it a deep fibular nerve lesion. Eversion and hip abduction are what place the lesion."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Site",
+            "Eversion",
+            "Hip abduction",
+            "Sensory loss"
+          ],
+          "rows": [
+            [
+              "Deep fibular nerve",
+              "Preserved",
+              "Normal",
+              "First web space"
+            ],
+            [
+              "Common fibular nerve",
+              "Lost",
+              "Normal",
+              "First web space and dorsum"
+            ],
+            [
+              "L5 root",
+              "Lost",
+              "Weak",
+              "Lateral leg"
+            ],
+            [
+              "Lateral compartment syndrome",
+              "Weak with pain",
+              "Normal",
+              "Dorsum, with a tense compartment"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Eversion separates a deep from a common fibular lesion.",
+        "Hip abduction separates a root lesion from both.",
+        "A lateral syndrome also weakens eversion, with pain."
+      ],
+      "questions": [
+        "Why does preserved eversion place the lesion below the common fibular nerve?",
+        "Which single test places a foot drop above the fibula?"
+      ]
+    },
+    {
+      "num": 16,
+      "title": "Answering questions about the lateral compartment",
+      "summary": "A question about this compartment is answered in the order the region is built, with the tendons carrying the applied part.<br>The order is walls, muscles, nerve, tunnel, then the applied points.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "16.1",
+          "title": "Use the order",
+          "items": [
+            "Begin with the walls: the two septa, the deep fascia and the lateral surface of the fibula. State that the compartment opens below into the malleolar region.",
+            "Then the two muscles with their origins, insertions and actions, and the fact that both are supplied by the superficial fibular nerve. Name the sling of the longus and the insertion of the brevis.",
+            "Finish with the tunnel: the groove, the retinacula, the sheaths, the tubercle. Then the applied points, each tied to one of those structures."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "16.2",
+          "title": "Connect each fact to one consequence",
+          "items": [
+            "The corner behind the malleolus gives tendonitis. The shared sheath above the tubercle and the split below it give the pattern of tenosynovitis. The retaining band gives subluxation. The insertion of the brevis gives the avulsion.",
+            "The nerve supply gives the loss of eversion without a foot drop, and the sensory territory gives the examination.",
+            "Each sentence starts from a fact already stated. That is what keeps the applied section from becoming a list."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "16.3",
+          "title": "Avoid the marking traps",
+          "items": [
+            "Do not say the deep fibular nerve supplies the evertors. It supplies peroneus tertius, which everts, but the evertors as a group are superficial fibular.",
+            "Do not confuse the two retinacula. The superior one is at the malleolus and fails in subluxation; the inferior one lies lower and separates the sheaths.",
+            "Do not describe the peroneus brevis as crossing the sole. Only the longus crosses it, through the groove on the cuboid."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Question",
+            "Include",
+            "Leave out"
+          ],
+          "rows": [
+            [
+              "Walls and contents",
+              "Two septa, fascia, fibula, two muscles, nerve",
+              "Long lists of the other compartments"
+            ],
+            [
+              "Tendon course",
+              "Groove, retinacula, tubercle, insertions",
+              "Operative technique"
+            ],
+            [
+              "Applied anatomy",
+              "One structure per consequence",
+              "Named diseases with no mechanism"
+            ],
+            [
+              "Nerve lesion",
+              "Eversion and the sensory territories",
+              "Nerve conduction detail"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Use walls, muscles, nerve, tunnel as the order.",
+        "Tie each consequence to a structure.",
+        "Name the two retinacula separately."
+      ],
+      "questions": [
+        "Why must the two retinacula be named separately in an answer?",
+        "Why is the peroneus longus the only muscle described as crossing the sole?"
+      ]
+    },
+    {
+      "num": 17,
+      "title": "Consolidate the lateral compartment",
+      "summary": "This final part brings the walls, the two muscles, the nerve and the tunnel into one account that can be recalled in order.<br>Read it as a rehearsal for answering, not as a summary to memorise.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "17.1",
+          "title": "Rebuild the compartment",
+          "items": [
+            "Start with the walls: the fibula medially, the anterior septum in front, the posterior septum behind, the deep fascia laterally. Note that it opens below into the malleolar region.",
+            "Add the two muscles with their insertions, and the nerve that supplies both and then supplies the skin of the dorsum.",
+            "Then follow the tendons round the corner: the groove, the superior retinaculum, the common sheath, the tubercle, the split sheaths, the insertions."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "17.2",
+          "title": "Chain each fact to its consequence",
+          "items": [
+            "The corner explains the friction, and the friction explains tendonitis and tears. The band explains subluxation. The split sheath explains where tenosynovitis is felt.",
+            "The nerve supply explains the loss of eversion with no foot drop. The insertions explain the avulsion at the fifth metatarsal and the sling across the sole.",
+            "Read the list as a chain rather than as five separate facts. Each consequence is the previous fact applied."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "17.3",
+          "title": "Keep the exam in view",
+          "items": [
+            "The three common tests in this region are eversion against resistance with the foot plantarflexed, palpation of the tendons behind the malleolus, and testing of the sensory territories on the dorsum.",
+            "Each corresponds to a structure in the lesson: the muscle-tendon unit, the tunnel, and the nerve.",
+            "If you can name the structure behind each test, you can also say what a positive result means, which is what an applied question asks for."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Trap",
+            "Anatomical fact that corrects it"
+          ],
+          "rows": [
+            [
+              "Deep fibular nerve supplies the evertors",
+              "Peroneus tertius everts, but the evertors as a group are superficial fibular"
+            ],
+            [
+              "Brevis crosses the sole",
+              "Only the longus crosses, through the cuboid groove"
+            ],
+            [
+              "One retinaculum holds both tendons at every level",
+              "Superior at the malleolus, inferior above the tubercle"
+            ],
+            [
+              "Foot drop means common fibular lesion",
+              "Eversion and hip abduction separate three sites"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The corner behind the malleolus explains most of the clinical problems.",
+        "The insertions explain the two fractures.",
+        "Anatomy narrows the site; it does not make the diagnosis."
+      ],
+      "questions": [
+        "Which single structure explains most of the clinical problems in this compartment?",
+        "How should the tendons be described to earn marks?"
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "part": 1,
+      "title": "The walls of the lateral compartment",
+      "answers": [
+        "The compartment opens below into the malleolar region, so the tendons become superficial there instead of staying deep to a muscle belly.",
+        "Its supply comes through smaller perforating branches from the anterior tibial and fibular arteries, not through a named artery running inside the compartment."
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The two evertors",
+      "answers": [
+        "Plantarflexion brings the tendons forward behind the lateral malleolus, where they can be seen and felt while the muscles act.",
+        "Tibialis anterior in the anterior compartment and tibialis posterior in the deep posterior compartment. Both invert the foot."
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Peroneus longus and the sling",
+      "answers": [
+        "The turn is nearly a right angle, so the tendon surface at that point takes concentrated friction against the bone and the retinaculum.",
+        "It removes the sling across the sole, so the support of the lateral and transverse arches is reduced as well."
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Peroneus brevis and the fifth metatarsal",
+      "answers": [
+        "The tuberosity is well vascularised, while the Jones zone further distal has a poorer blood supply.",
+        "Its tendon lies deep to the longus but its course is more distal, so the lowest part of the palpable pair is the brevis."
+      ]
+    },
+    {
+      "part": 5,
+      "title": "The superficial fibular nerve",
+      "answers": [
+        "The dorsiflexors are supplied by the deep fibular nerve, so the ankle can still be lifted while eversion is lost.",
+        "Where it pierces the deep fascia in the lower third of the leg, and against the fibula after a fracture or a direct blow."
+      ]
+    },
+    {
+      "part": 6,
+      "title": "The malleolar tunnel",
+      "answers": [
+        "The bone lies behind them and the retinaculum lies in front, so the only direction available is forwards over the malleolus.",
+        "It is the restraining band across the corner where the tendons change direction, so it takes the force of the sudden dorsiflexion and eversion."
+      ]
+    },
+    {
+      "part": 7,
+      "title": "Below the tubercle: sheaths and the os peroneum",
+      "answers": [
+        "The tubercle separates the two sheaths, so each tendon has its own cavity below that point.",
+        "On the lateral side of the foot at the cuboid, because that is where the sesamoid lies within the longus tendon."
+      ]
+    },
+    {
+      "part": 8,
+      "title": "Peroneal tendonitis",
+      "answers": [
+        "The blood supply there comes from small branches and is a watershed in some people, so the tendon has less capacity to repair.",
+        "It controls the position of the hindfoot and so reduces the load and the friction at the corner behind the malleolus."
+      ]
+    },
+    {
+      "part": 9,
+      "title": "Longitudinal tears and chronic instability",
+      "answers": [
+        "The tendon is split but not divided, so it still transmits some force.",
+        "That is where the tendons change direction under a retaining band, so the same place concentrates friction, bending and the force that can fail the band."
+      ]
+    },
+    {
+      "part": 10,
+      "title": "The inversion injury",
+      "answers": [
+        "The retinaculum is a passive band, so training the muscles cannot restore its restraint on the tendons.",
+        "The tuberosity has a good blood supply, while the Jones zone further distal is a watershed."
+      ]
+    },
+    {
+      "part": 11,
+      "title": "The arches and the evertors",
+      "answers": [
+        "The foot is already everted, so the tendons work from a position that favours their action and they must resist more to control the foot.",
+        "Tibialis posterior, in the deep posterior compartment. It shows that arch support is shared across compartments."
+      ]
+    },
+    {
+      "part": 12,
+      "title": "Lateral compartment syndrome",
+      "answers": [
+        "The dorsiflexors lie in the anterior compartment, which is a separate closed space.",
+        "The compartment is small and the anterior compartment draws attention in a leg injury, so the lateral findings are not sought."
+      ]
+    },
+    {
+      "part": 13,
+      "title": "Eversion in gait",
+      "answers": [
+        "It fails to control the roll at landing, so the ankle reaches its ligament limit more often; the weakness comes first.",
+        "Power tests the muscle in isolation, while stability depends on the muscle acting at the right moment under load."
+      ]
+    },
+    {
+      "part": 14,
+      "title": "Testing eversion and surface anatomy",
+      "answers": [
+        "That position brings the tendons forward behind the malleolus, where they can be felt while the muscle works.",
+        "They belong to two different nerves, so testing both separates a superficial fibular lesion from a deep fibular one."
+      ]
+    },
+    {
+      "part": 15,
+      "title": "Foot drop and the evertors",
+      "answers": [
+        "The evertors are supplied by the superficial fibular nerve, which leaves the common fibular nerve at the fibular neck, so sparing it places the lesion distal to that point.",
+        "Hip abduction, because gluteus medius is supplied from the same root level but well above the fibula."
+      ]
+    },
+    {
+      "part": 16,
+      "title": "Answering questions about the lateral compartment",
+      "answers": [
+        "They lie at different levels and do different things: the superior one holds the tendons at the malleolus, the inferior one lies above the tubercle and separates the sheaths.",
+        "Its tendon passes through the groove on the cuboid to insert on the medial side of the foot; the brevis stops at the lateral border."
+      ]
+    },
+    {
+      "part": 17,
+      "title": "Consolidate the lateral compartment",
+      "answers": [
+        "The corner behind the lateral malleolus, where the tendons change direction under a retaining band inside a bony groove. Friction at that corner produces tendonitis and longitudinal tears, because the same surface is loaded every time the tendons slide. The retaining band at that corner is what fails in subluxation, so the tendons escape forwards over the bone. The shared sheath above the tubercle and the two separate sheaths below it explain where fluid collects and where the tenderness is found. One corner, four consequences, all of them derived from the same three facts: a bony groove, a fibrous roof and a tendon that has to change direction.",
+        "Name the groove, the retinaculum, the sheath, the tubercle and the insertion, in that order, and attach one consequence to each. The groove is the bony floor that keeps the tendons against the malleolus. The retinaculum is the roof that stops them lifting out. The sheath is the cavity that allows them to slide and the space that fills in tenosynovitis. The tubercle is the point where one sheath becomes two. The insertions are what separate the two muscles: one crosses the sole and supports the arches, the other stops at the fifth metatarsal and can avulse its tuberosity. Written that way the description is also the applied anatomy, which is what the question is testing."
+      ]
+    }
+  ],
+  "answer_intro": "Each group gives the anatomical explanation for the two self-test questions in its part."
+}

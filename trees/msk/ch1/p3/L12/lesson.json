@@ -1,0 +1,1057 @@
+{
+ "meta": {
+  "subject": "MSK",
+  "chapter": "Anatomy",
+  "chapter_no": 1,
+  "part": 3,
+  "part_lessons": 18,
+  "lesson": 12,
+  "title": "Foot Muscles and the Sole",
+  "footer_left": "MYE_N  MSK ch1 p3 L12"
+ },
+ "contents": [
+  [
+   "1 Count the muscles before naming them",
+   "8 The two nerves that share the sole"
+  ],
+  [
+   "2 The compartments of the foot",
+   "9 The arteries that reach the sole and the dorsum"
+  ],
+  [
+   "3 The dorsal muscles",
+   "10 What the intrinsic muscles do at the metatarsophalangeal joint"
+  ],
+  [
+   "4 The first layer of the sole",
+   "11 When the muscles of the foot fail"
+  ],
+  [
+   "5 The second layer of the sole",
+   "12 Plantar heel pain: the presentation"
+  ],
+  [
+   "6 The third layer of the sole",
+   "13 What else causes the same heel pain"
+  ],
+  [
+   "7 The fourth layer of the sole",
+   ""
+  ]
+ ],
+ "intro_box": {
+  "kind": "def",
+  "label": "How to use this lesson",
+  "text": "This lesson takes the muscles of the foot and the sole in 13 parts. Each part ends with two questions, and the answers are grouped at the end. Every bullet carries a source tag in square brackets, and the sources are listed at the end of the lesson."
+ },
+ "parts": [
+  {
+   "num": 1,
+   "title": "Count the muscles before naming them",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "1.1",
+     "title": "Split the twenty nine into two groups",
+     "items": [
+      "<b>The total.</b> Twenty nine muscles are associated with the human foot. Ten of them originate proximally and cross the ankle to act on the foot, and the other nineteen lie entirely within the foot [FM].",
+      "<b>What the split means.</b> An extrinsic muscle has its belly in the leg and its tendon in the foot, so its nerve is a leg nerve and its failure shows as a whole foot movement. An intrinsic muscle has both ends inside the foot, so its nerve is a foot nerve and its failure shows in the toes and the arch [FM].",
+      "<b>Why the count matters clinically.</b> The nineteen intrinsic muscles are the ones a foot examination reaches through the sole, and their wasting is a sign that a plantar nerve has been failing for some time [FM]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/groups.png",
+     "num": "1.1",
+     "width": "820px",
+     "caption": "The twenty nine muscles of the foot divided into ten extrinsic and nineteen intrinsic, with the intrinsic group divided into a dorsal group and four plantar layers, original teaching diagram, not to scale (section 1.1).",
+     "takeaway": "Ten muscles come from the leg and nineteen live in the foot."
+    },
+    {
+     "type": "section",
+     "n": "1.2",
+     "title": "Then split the intrinsic group again",
+     "items": [
+      "<b>Dorsal and plantar.</b> The intrinsic muscles are divided into a dorsal group on the top of the foot and a plantar group in the sole [FM].",
+      "<b>Layers in the sole.</b> The plantar group is arranged in four distinct layers by depth, which is how the sole is dissected and how its muscles are remembered [FM].",
+      "<b>Use the layers as a map.</b> A structure described by its layer tells the reader what has to be moved aside to reach it, so the layer is a surgical fact as well as an anatomical one [FM]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Group",
+      "Where the belly is",
+      "Number",
+      "Nerve that serves it"
+     ],
+     "rows": [
+      [
+       "Extrinsic",
+       "in the leg, crossing the ankle",
+       "10",
+       "leg nerves, including the tibial, deep and superficial fibular"
+      ],
+      [
+       "Intrinsic, dorsal",
+       "on the dorsum of the foot",
+       "3 named muscles and the dorsal interossei",
+       "deep fibular and lateral plantar nerves"
+      ],
+      [
+       "Intrinsic, plantar",
+       "in the sole, in four layers",
+       "the rest of the 19",
+       "medial and lateral plantar nerves"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The foot has 29 associated muscles, 10 extrinsic and 19 intrinsic.",
+    "Extrinsic muscles have their bellies in the leg and intrinsic ones lie wholly in the foot.",
+    "The intrinsic group divides into a dorsal group and a plantar group.",
+    "The plantar muscles are arranged in four layers, which is the map used to dissect the sole."
+   ],
+   "questions": [
+    "Why does the nerve of an extrinsic foot muscle come from the leg?",
+    "What does the layer of a plantar muscle tell a surgeon?"
+   ],
+   "summary": "Twenty nine muscles act on the foot, ten from the leg and nineteen from within the foot itself.<br>The nineteen are divided into a dorsal group and four plantar layers."
+  },
+  {
+   "num": 2,
+   "title": "The compartments of the foot",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "2.1",
+     "title": "Name the five soft tissue compartments",
+     "items": [
+      "<b>Medial and lateral.</b> The medial compartment holds abductor hallucis, flexor hallucis brevis and the tendon of flexor hallucis longus. The lateral compartment holds abductor digiti minimi and flexor digiti minimi [FM].",
+      "<b>The two central compartments.</b> The superficial central compartment holds flexor digitorum brevis, the four lumbricals and the tendons of flexor digitorum longus. The deep central, or calcaneal, compartment holds quadratus plantae and the posterior tibial neurovascular bundle, and it communicates with the deep posterior compartment of the leg [FM].",
+      "<b>The adductor compartment.</b> Adductor hallucis has a compartment of its own, which is why the count reaches five before the interosseous spaces are added [FM]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.2",
+     "title": "Add the four interosseous compartments",
+     "items": [
+      "<b>Between the metatarsals.</b> Four interosseous compartments lie between the five metatarsals, and together with the five soft tissue compartments they make nine [FM].",
+      "<b>What each one holds.</b> The first interosseous compartment holds the first dorsal interosseous, and the second, third and fourth hold both dorsal and plantar interosseous muscles [FM].",
+      "<b>Why the number is not settled.</b> Studies of the exact borders of the foot compartments have varied, so a compartment is a working description rather than a fixed boundary, and that is worth saying when a compartment syndrome is being considered [FM]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Compartment",
+      "Contents"
+     ],
+     "rows": [
+      [
+       "Medial",
+       "abductor hallucis, flexor hallucis brevis, the flexor hallucis longus tendon"
+      ],
+      [
+       "Lateral",
+       "abductor digiti minimi, flexor digiti minimi brevis"
+      ],
+      [
+       "Superficial central",
+       "flexor digitorum brevis, the four lumbricals, the flexor digitorum longus tendons"
+      ],
+      [
+       "Deep central",
+       "quadratus plantae, the posterior tibial neurovascular bundle"
+      ],
+      [
+       "Adductor",
+       "adductor hallucis"
+      ],
+      [
+       "Interosseous, four",
+       "the dorsal and plantar interosseous muscles between the metatarsals"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The foot muscles are organised into nine compartments enclosed by fascia.",
+    "The deep central compartment communicates with the deep posterior compartment of the leg.",
+    "Adductor hallucis has its own compartment.",
+    "The exact borders of the compartments have been described differently in different studies."
+   ],
+   "questions": [
+    "Which compartment of the foot communicates with the leg, and why does that matter?",
+    "How does the foot reach nine compartments when there are only five named soft tissue ones?"
+   ],
+   "summary": "Five soft tissue compartments and four interosseous spaces make the nine compartments of the foot.<br>The deep central one is continuous with the deep posterior compartment of the leg."
+  },
+  {
+   "num": 3,
+   "title": "The dorsal muscles",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "3.1",
+     "title": "Learn the two short extensors",
+     "items": [
+      "<b>Extensor digitorum brevis.</b> It arises from the dorsolateral calcaneus, the inferior extensor retinaculum and the talocalcaneal interosseous ligament, and its tendon joins the extensor expansions of the long extensor tendons for toes two to four, so it extends the lateral three digits. The deep fibular nerve supplies it [FM].",
+      "<b>Extensor hallucis brevis.</b> It arises from the dorsum of the calcaneus, superolateral to the origin of extensor digitorum brevis, and inserts on the base of the proximal phalanx of the great toe. It extends the great toe and is also supplied by the deep fibular nerve [FM].",
+      "<b>Why the two are worth separating.</b> They share a nerve and a neighbourhood, so weakness of one with sparing of the other is not a useful localising sign, but their tendons are separate structures that a wound on the dorsum can divide one at a time [FM]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.2",
+     "title": "Then the muscles between the metatarsals",
+     "items": [
+      "<b>The four dorsal interossei.</b> They arise from the adjacent sides of metatarsals one to five and insert on the bases of the proximal phalanges and the extensor expansions of toes two to four, and they abduct those toes at the metatarsophalangeal joints [FM].",
+      "<b>Their nerve is not the dorsal one.</b> The dorsal interossei are supplied by the lateral plantar nerve, not by the deep fibular nerve that supplies the two short extensors on the same surface of the foot [FM].",
+      "<b>Their blood supply.</b> The dorsalis pedis, plantar metatarsal and lateral plantar arteries all reach them, which is why a list of their supply names three vessels rather than one [FM]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Dorsal muscle",
+      "Origin",
+      "Insertion",
+      "Nerve"
+     ],
+     "rows": [
+      [
+       "Extensor digitorum brevis",
+       "dorsolateral calcaneus and retinaculum",
+       "extensor expansions of toes 2 to 4",
+       "deep fibular"
+      ],
+      [
+       "Extensor hallucis brevis",
+       "dorsum of the calcaneus",
+       "base of the proximal phalanx of the great toe",
+       "deep fibular"
+      ],
+      [
+       "Dorsal interossei, four",
+       "adjacent sides of metatarsals 1 to 5",
+       "proximal phalanges and extensor expansions of toes 2 to 4",
+       "lateral plantar"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Extensor digitorum brevis and extensor hallucis brevis both arise from the calcaneus and are supplied by the deep fibular nerve.",
+    "The four dorsal interossei abduct toes two to four.",
+    "The dorsal interossei are supplied by the lateral plantar nerve, not the deep fibular nerve.",
+    "The dorsal interossei are supplied by three named arteries."
+   ],
+   "questions": [
+    "Which nerve supplies the dorsal interossei, and why is that surprising on the dorsum of the foot?",
+    "What movement do the dorsal interossei produce at the metatarsophalangeal joints?"
+   ],
+   "summary": "Two short extensors arise from the calcaneus on the deep fibular nerve, and four dorsal interossei lie between the metatarsals on the lateral plantar nerve.<br>The two groups share a surface but not a nerve."
+  },
+  {
+   "num": 4,
+   "title": "The first layer of the sole",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "4.1",
+     "title": "Name the three muscles under the fascia",
+     "items": [
+      "<b>Abductor hallucis.</b> It arises from the calcaneal tuberosity, the flexor retinaculum and the plantar aponeurosis, and inserts on the base and proximal phalanx of the great toe to abduct it. The medial plantar nerve supplies it [FM].",
+      "<b>Flexor digitorum brevis.</b> It arises from the calcaneal tuberosity, the plantar aponeurosis and the intermuscular septa, and inserts on the middle phalanges of toes two to five to flex them. The medial plantar nerve supplies it [FM].",
+      "<b>Abductor digiti minimi.</b> It arises from the same calcaneal region and inserts on the base of the fifth metatarsal to abduct the fifth toe, and the lateral plantar nerve supplies it [FM]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/layers.png",
+     "num": "4.1",
+     "width": "820px",
+     "caption": "The four layers of plantar intrinsic muscles, each with the muscles it contains, from the first layer under the plantar aponeurosis to the interossei, original teaching diagram, not to scale (section 4.1).",
+     "takeaway": "Four depths, and the first one is what the fascia covers."
+    },
+    {
+     "type": "section",
+     "n": "4.2",
+     "title": "Understand what the layer sits on",
+     "items": [
+      "<b>It is the layer the fascia covers.</b> The first layer lies immediately deep to the plantar aponeurosis, so a cut through the sole meets the fascia and then these three muscles before anything else [FM].",
+      "<b>Its two nerves.</b> The medial plantar nerve takes the medial two muscles and the lateral plantar nerve takes the lateral one, which is the pattern the whole sole follows [FM].",
+      "<b>Its vessels.</b> The medial plantar artery supplies abductor hallucis and flexor digitorum brevis, and the lateral plantar artery supplies abductor digiti minimi [FM]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "First layer muscle",
+      "Inserts on",
+      "Action",
+      "Nerve"
+     ],
+     "rows": [
+      [
+       "Abductor hallucis",
+       "base and proximal phalanx of the great toe",
+       "abduction of the great toe",
+       "medial plantar"
+      ],
+      [
+       "Flexor digitorum brevis",
+       "middle phalanges of toes 2 to 5",
+       "flexion of those toes",
+       "medial plantar"
+      ],
+      [
+       "Abductor digiti minimi",
+       "base of the fifth metatarsal",
+       "abduction of the fifth toe",
+       "lateral plantar"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The first layer is abductor hallucis, flexor digitorum brevis and abductor digiti minimi.",
+    "All three arise from the calcaneal region.",
+    "The medial plantar nerve takes the two medial muscles and the lateral plantar nerve the lateral one.",
+    "The first layer lies immediately under the plantar aponeurosis."
+   ],
+   "questions": [
+    "Which muscles make up the first layer of the sole, and which nerve takes each?",
+    "What does the position of the first layer tell you about the order of structures a deep sole wound passes through?"
+   ],
+   "summary": "The first layer is the three muscles directly under the plantar aponeurosis.<br>Two are medial plantar and one is lateral plantar, which sets the pattern for the rest of the sole."
+  },
+  {
+   "num": 5,
+   "title": "The second layer of the sole",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "5.1",
+     "title": "Meet the muscle that corrects the long flexor",
+     "items": [
+      "<b>Quadratus plantae.</b> It arises from the plantar surface of the calcaneus and inserts into the tendon of flexor digitorum longus, so it pulls on a tendon rather than on a bone [FM].",
+      "<b>What it corrects.</b> The long flexor tendon approaches the toes obliquely, and quadratus plantae straightens the line of pull so that the toes flex in line with the foot rather than across it [FM].",
+      "<b>Its nerve.</b> It is supplied by the lateral plantar nerve, which is the first sign that the second layer is not divided the same way as the first [FM]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.2",
+     "title": "Then the four lumbricals",
+     "items": [
+      "<b>Where they arise.</b> The four lumbricals arise from the tendons of flexor digitorum longus, which makes them muscles of a tendon rather than of a bone [FM].",
+      "<b>What they do.</b> They flex the metatarsophalangeal joints and extend the interphalangeal joints, which is the combination that keeps the toes flat on the ground during standing [FM].",
+      "<b>Their nerve supply is split.</b> The first lumbrical is supplied by the medial plantar nerve and the other three by the lateral plantar nerve, so a lesion of one plantar nerve does not take all four [FM]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Second layer muscle",
+      "Arises from",
+      "Action",
+      "Nerve"
+     ],
+     "rows": [
+      [
+       "Quadratus plantae",
+       "plantar surface of the calcaneus",
+       "straightens the pull of the long flexor",
+       "lateral plantar"
+      ],
+      [
+       "First lumbrical",
+       "the flexor digitorum longus tendon",
+       "flexes the metatarsophalangeal joint, extends the interphalangeal joints",
+       "medial plantar"
+      ],
+      [
+       "Second to fourth lumbricals",
+       "the flexor digitorum longus tendons",
+       "the same action for their toes",
+       "lateral plantar"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Quadratus plantae inserts into a tendon, not a bone.",
+    "It straightens the oblique pull of flexor digitorum longus.",
+    "The lumbricals flex the metatarsophalangeal joints and extend the interphalangeal joints.",
+    "The first lumbrical is medial plantar and the other three are lateral plantar."
+   ],
+   "questions": [
+    "Why does the foot need a muscle that pulls on a tendon?",
+    "Which lumbrical is supplied by the medial plantar nerve?"
+   ],
+   "summary": "The second layer is quadratus plantae and the four lumbricals, and all of them work on the long flexor tendons.<br>The nerve supply splits inside the layer, with the first lumbrical on the medial plantar nerve."
+  },
+  {
+   "num": 6,
+   "title": "The third layer of the sole",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "6.1",
+     "title": "The muscles of the great toe and the little toe",
+     "items": [
+      "<b>Flexor hallucis brevis.</b> It arises from the cuboid and the lateral cuneiform and inserts by two tendons on the proximal phalanx of the great toe to flex it. The medial plantar nerve supplies it [FM].",
+      "<b>Adductor hallucis.</b> It has an oblique head from the bases of metatarsals two to four and a transverse head from the metatarsophalangeal ligaments of toes three to five, and both insert on the proximal phalanx of the great toe to adduct it. The deep branch of the lateral plantar nerve supplies it [FM].",
+      "<b>Flexor digiti minimi brevis.</b> It arises from the base of the fifth metatarsal and inserts on the proximal phalanx of the fifth toe to flex it, and the lateral plantar nerve supplies it [FM]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.2",
+     "title": "See why the third layer is the surgical layer",
+     "items": [
+      "<b>It is the layer of the sesamoids.</b> The two tendons of flexor hallucis brevis run on either side of the great toe, which is where the sesamoid bones sit under the first metatarsal head [FM].",
+      "<b>It is the layer of the transverse arch.</b> The transverse head of adductor hallucis runs across the metatarsal heads and acts as a tie for the transverse arch, so it is a muscle of the arch as well as of the toe [FM].",
+      "<b>It is the layer a flap is taken from.</b> The flexor hallucis brevis muscle flap is used to cover soft tissue defects of the forefoot, which is a use that depends on knowing which layer the muscle sits in [FM]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Third layer muscle",
+      "Arises from",
+      "Action",
+      "Nerve"
+     ],
+     "rows": [
+      [
+       "Flexor hallucis brevis",
+       "cuboid and lateral cuneiform",
+       "flexion of the great toe",
+       "medial plantar"
+      ],
+      [
+       "Adductor hallucis",
+       "bases of metatarsals 2 to 4, and the metatarsophalangeal ligaments of toes 3 to 5",
+       "adduction of the great toe",
+       "deep branch of the lateral plantar"
+      ],
+      [
+       "Flexor digiti minimi brevis",
+       "base of the fifth metatarsal",
+       "flexion of the fifth toe",
+       "lateral plantar"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The third layer is flexor hallucis brevis, adductor hallucis and flexor digiti minimi brevis.",
+    "Flexor hallucis brevis has two tendons, and the sesamoids lie between them under the first metatarsal head.",
+    "The transverse head of adductor hallucis ties the transverse arch.",
+    "The deep branch of the lateral plantar nerve supplies adductor hallucis."
+   ],
+   "questions": [
+    "Which muscle of the third layer acts on an arch rather than on a toe, and how?",
+    "Why is the third layer the one described in forefoot flap surgery?"
+   ],
+   "summary": "The third layer works the great toe and the fifth toe, and one of its muscles ties the transverse arch.<br>Its two tendons of flexor hallucis brevis are the ones the sesamoids sit between."
+  },
+  {
+   "num": 7,
+   "title": "The fourth layer of the sole",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "7.1",
+     "title": "The plantar interossei",
+     "items": [
+      "<b>Where they arise.</b> The three plantar interossei arise from the medial sides of metatarsals three, four and five and insert on the proximal phalanges of the corresponding digits [FM].",
+      "<b>What they do.</b> They adduct and flex toes three to five and assist the lumbricals in extending the interphalangeal joints, so their action is a combination rather than a single movement [FM].",
+      "<b>Their supply.</b> The lateral plantar nerve supplies them and the plantar metatarsal artery perfuses them [FM]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.2",
+     "title": "Put the interossei together",
+     "items": [
+      "<b>Three plantar and four dorsal.</b> The plantar interossei are three and the dorsal are four, and the pair is remembered by what each does at the metatarsophalangeal joint: plantar adduct, dorsal abduct [FM].",
+      "<b>Why the numbers differ.</b> There is no plantar interosseous for the first space, because the great toe has no neighbour on its medial side to be adducted from, so the count follows the spaces that exist [FM].",
+      "<b>What they share.</b> Both groups are supplied by the lateral plantar nerve and both reach the extensor expansions, which is why they are described with the lumbricals rather than separately [FM]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Muscle",
+      "Number",
+      "Arises from",
+      "Action"
+     ],
+     "rows": [
+      [
+       "Plantar interossei",
+       "3",
+       "medial sides of metatarsals 3 to 5",
+       "adduct and flex toes 3 to 5"
+      ],
+      [
+       "Dorsal interossei",
+       "4",
+       "adjacent sides of metatarsals 1 to 5",
+       "abduct toes 2 to 4"
+      ],
+      [
+       "Lumbricals",
+       "4",
+       "the flexor digitorum longus tendons",
+       "flex the metatarsophalangeal joints and extend the interphalangeal joints"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "There are three plantar interossei and four dorsal ones.",
+    "The plantar interossei adduct toes three to five and the dorsal ones abduct toes two to four.",
+    "Both groups are supplied by the lateral plantar nerve.",
+    "There is no plantar interosseous in the first space."
+   ],
+   "questions": [
+    "Why are there three plantar interossei and four dorsal ones?",
+    "Which nerve supplies all the interossei of the foot?"
+   ],
+   "summary": "The fourth layer holds the three plantar interossei, which adduct toes three to five.<br>With the four dorsal interossei they form a pair, and all of them are lateral plantar nerve muscles."
+  },
+  {
+   "num": 8,
+   "title": "The two nerves that share the sole",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "8.1",
+     "title": "Draw the boundary down the middle",
+     "items": [
+      "<b>Medial plantar nerve.</b> It supplies the medial two muscles of the first layer, the first lumbrical, flexor hallucis brevis, and the skin of the medial sole, which puts it on the medial half of the foot and the first three toes [FM].",
+      "<b>Lateral plantar nerve.</b> It supplies abductor digiti minimi, quadratus plantae, the second to fourth lumbricals, adductor hallucis, flexor digiti minimi brevis and all the interossei, so the lateral nerve takes the deeper and more lateral work [FM].",
+      "<b>The line between them.</b> The boundary runs down the middle of the sole and between the third and fourth toes, which is why a lesion of one nerve produces a pattern rather than a general numbness [TT]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/sole-nerves.png",
+     "num": "8.1",
+     "width": "820px",
+     "caption": "The medial and lateral plantar nerves drawn as the half of the sole each one supplies, with the muscles each takes, original teaching diagram, not to scale (section 8.1).",
+     "takeaway": "Two nerves, one line down the middle of the sole."
+    },
+    {
+     "type": "section",
+     "n": "8.2",
+     "title": "Read a lesion from the pattern",
+     "items": [
+      "<b>Start with the skin.</b> The side of the sole that is numb tells you which nerve is affected before any muscle is tested, and the toe that is numb refines the level [TT].",
+      "<b>Then the muscles that nerve owns.</b> A weak abductor hallucis points to the medial plantar nerve and a weak abductor digiti minimi points to the lateral one, and each of those is a muscle that can be tested on its own [FM].",
+      "<b>Remember the calcaneal branch.</b> The medial calcaneal nerve leaves the tibial nerve before the tunnel and supplies the posteromedial heel, so heel numbness belongs to a different level from sole numbness [TT]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Nerve",
+      "Skin",
+      "Muscles"
+     ],
+     "rows": [
+      [
+       "Medial plantar",
+       "medial sole and the first three and a half toes",
+       "abductor hallucis, flexor digitorum brevis, flexor hallucis brevis, first lumbrical"
+      ],
+      [
+       "Lateral plantar",
+       "lateral sole and the lateral one and a half toes",
+       "abductor digiti minimi, quadratus plantae, adductor hallucis, flexor digiti minimi brevis, second to fourth lumbricals, interossei"
+      ],
+      [
+       "Medial calcaneal",
+       "posteromedial heel",
+       "none"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The medial plantar nerve takes the medial half of the sole and the lateral one takes the lateral half.",
+    "The boundary between them runs between the third and fourth toes.",
+    "Abductor hallucis tests the medial nerve and abductor digiti minimi the lateral one.",
+    "The medial calcaneal nerve supplies the heel and leaves before the tunnel."
+   ],
+   "questions": [
+    "A patient has numbness of the lateral sole with weak toe adduction. Which nerve, and at what level?",
+    "Why does heel numbness not fit a lesion inside the tarsal tunnel?"
+   ],
+   "summary": "Two plantar nerves divide the sole, the medial one taking the medial half and the lateral one the deeper and lateral muscles.<br>Skin and muscle findings together place the lesion on one side of that line."
+  },
+  {
+   "num": 9,
+   "title": "The arteries that reach the sole and the dorsum",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "9.1",
+     "title": "Follow the two main lines",
+     "items": [
+      "<b>From the front.</b> The anterior tibial artery passes beneath the extensor retinaculum and continues as the dorsalis pedis artery, which is the vessel felt for the pedal pulse and which supplies the dorsum [FM].",
+      "<b>From behind.</b> The posterior tibial artery divides at the nerve bifurcation into the medial and lateral plantar arteries, and the larger lateral plantar artery completes the deep plantar arch with the deep plantar branch of dorsalis pedis [AJ].",
+      "<b>Why the arch matters.</b> The deep plantar arch is an anastomosis on the sole, so blood can reach the toes from either direction, which is why a single vessel can be tied with the foot still perfused [AJ]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.2",
+     "title": "Use the supply to explain the muscle lists",
+     "items": [
+      "<b>Dorsal muscles get dorsal vessels.</b> The two short extensors are supplied by the dorsalis pedis with the fibular and anterior tibial arteries, which matches their position on the dorsum [FM].",
+      "<b>Plantar muscles get plantar vessels.</b> The medial plantar artery supplies the medial muscles and the lateral plantar artery the lateral ones, and the plantar metatarsal arteries reach the interossei [FM].",
+      "<b>An anomaly is a surgical fact.</b> Variations in the origin, course and branching of the dorsalis pedis artery are common enough to be listed among the risks of surgery on the foot, so the vessel is not assumed to be standard [FM]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Artery",
+      "Where it runs",
+      "What it supplies"
+     ],
+     "rows": [
+      [
+       "Dorsalis pedis",
+       "dorsum, after the extensor retinaculum",
+       "the dorsum of the foot and the short extensors"
+      ],
+      [
+       "Medial plantar",
+       "medial sole",
+       "abductor hallucis, flexor digitorum brevis, flexor hallucis brevis"
+      ],
+      [
+       "Lateral plantar",
+       "lateral sole",
+       "abductor digiti minimi, the interossei, the deep arch"
+      ],
+      [
+       "Deep plantar arch",
+       "sole, joining the two systems",
+       "the toes, from either direction"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The dorsalis pedis supplies the dorsum and the plantar arteries supply the sole.",
+    "The lateral plantar artery completes the deep plantar arch with a branch of dorsalis pedis.",
+    "The arch lets blood reach the toes from two directions.",
+    "Anomalies of the dorsalis pedis are common and are a surgical consideration."
+   ],
+   "questions": [
+    "What does the deep plantar arch make possible after one artery is tied?",
+    "Which arteries supply the muscles of the first layer of the sole?"
+   ],
+   "summary": "Two systems meet in the sole: the dorsalis pedis from the front and the plantar arteries from behind.<br>The deep plantar arch joins them, so the toes can be supplied from either direction."
+  },
+  {
+   "num": 10,
+   "title": "What the intrinsic muscles do at the metatarsophalangeal joint",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "10.1",
+     "title": "Understand the two-part action",
+     "items": [
+      "<b>Flex here and extend there.</b> The lumbricals and interossei flex the metatarsophalangeal joints and extend the interphalangeal joints, and doing both at once is what keeps the toe flat rather than curled [FM].",
+      "<b>Why the toes need it.</b> In standing the toes lie on the ground, and a toe that cannot hold that position has its joints pushed the other way by the long flexors [FM].",
+      "<b>Abduction and adduction belong here too.</b> The interossei move the toes sideways at the same joint, so the metatarsophalangeal joint is where the intrinsics do almost all of their work [FM]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/toe-action.png",
+     "num": "10.1",
+     "width": "820px",
+     "caption": "The two parts of the intrinsic action at the toe, flexion at the metatarsophalangeal joint and extension at the interphalangeal joints, and what follows when both are lost, original teaching diagram, not to scale (section 10.1).",
+     "takeaway": "The toe stays flat because one joint flexes while the other extends."
+    },
+    {
+     "type": "section",
+     "n": "10.2",
+     "title": "Use it to explain the claw and the hammer toe",
+     "items": [
+      "<b>What happens without the intrinsics.</b> When the intrinsic muscles stop working, the long flexors and extensors act unopposed at the metatarsophalangeal joint, and the toe takes up a fixed posture instead of lying flat [FM].",
+      "<b>The named deformities.</b> Hammer toe and claw toe are among the disorders associated with the muscles of the foot, and both are described by the position the toe takes rather than by which muscle failed [FM].",
+      "<b>Why the deformity is a sign and not a diagnosis.</b> The same toe posture can follow a nerve lesion, a tendon imbalance or a long standing shoe problem, so the posture points at the intrinsic muscles without naming the cause [FM]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Structure",
+      "Action at the metatarsophalangeal joint",
+      "Action at the interphalangeal joints"
+     ],
+     "rows": [
+      [
+       "Lumbricals",
+       "flex",
+       "extend"
+      ],
+      [
+       "Dorsal interossei",
+       "flex and abduct",
+       "extend"
+      ],
+      [
+       "Plantar interossei",
+       "flex and adduct",
+       "extend"
+      ],
+      [
+       "Long flexors, unopposed",
+       "extend the metatarsophalangeal joint indirectly by pulling the toe up",
+       "flex, which curls the toe"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The intrinsics flex the metatarsophalangeal joints and extend the interphalangeal joints.",
+    "That combination keeps the toe flat on the ground.",
+    "Without the intrinsics the long flexors and extensors act unopposed.",
+    "Hammer toe and claw toe describe the posture, not the cause."
+   ],
+   "questions": [
+    "Why does losing the intrinsic muscles produce a curled toe rather than a straight one?",
+    "What does a claw toe tell you, and what does it not tell you?"
+   ],
+   "summary": "The intrinsic muscles hold the toe flat by flexing one joint and extending the other.<br>Losing them lets the long tendons act alone, and the toe takes up a fixed clawed posture."
+  },
+  {
+   "num": 11,
+   "title": "When the muscles of the foot fail",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "11.1",
+     "title": "Separate the intrinsic failure from the extrinsic one",
+     "items": [
+      "<b>Intrinsic failure.</b> Wasting of the muscles in the sole produces weakness of toe flexion and extension, and over time claw toe deformity and collapse of the arch, which is the picture a long standing nerve compression produces [TT].",
+      "<b>Extrinsic failure.</b> Foot drop is weakness or paralysis of the ankle dorsiflexors, often from injury to the deep fibular nerve, and it produces a steppage gait rather than a toe deformity [FM].",
+      "<b>Why the two are confused.</b> Both make the foot behave badly in walking, but one is a toe problem and the other is an ankle problem, and the examination separates them at the ankle joint [FM]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.2",
+     "title": "Look for the cause before the label",
+     "items": [
+      "<b>The nerve is the usual answer.</b> Injury to the deep fibular nerve or its branches during surgery on the foot or ankle is a recognised cause of foot drop, which is why the nerve is identified before it is divided [FM].",
+      "<b>The muscle can be moved.</b> Tendon transfers are used to restore motor function after nerve injury, and the choice of tendon depends on which muscles still work [FM].",
+      "<b>What the examination adds.</b> Testing one muscle from each nerve territory turns a general impression of weakness into a level, and the level is what a plan can be built on [FM]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Finding",
+      "Intrinsic lesion",
+      "Extrinsic lesion"
+     ],
+     "rows": [
+      [
+       "Site of weakness",
+       "the toes",
+       "the ankle"
+      ],
+      [
+       "Gait",
+       "a toe that does not lie flat, an arch that gives way",
+       "a steppage gait with the foot dropping"
+      ],
+      [
+       "Late sign",
+       "claw toe, intrinsic wasting",
+       "no toe deformity from the ankle weakness alone"
+      ],
+      [
+       "Usual cause",
+       "a plantar nerve lesion, often chronic",
+       "a deep fibular nerve injury, sometimes surgical"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Intrinsic failure shows in the toes and the arch, and extrinsic failure shows at the ankle.",
+    "Foot drop is an extrinsic problem, usually of the deep fibular nerve.",
+    "Surgical injury to the deep fibular nerve is a recognised cause of foot drop.",
+    "Testing one muscle per nerve territory turns weakness into a level."
+   ],
+   "questions": [
+    "How would you tell an intrinsic muscle problem from an extrinsic one at the bedside?",
+    "Why does foot drop not produce a claw toe?"
+   ],
+   "summary": "Two different failures look similar in walking: one at the toes and one at the ankle.<br>The ankle joint is where the examination separates them."
+  },
+  {
+   "num": 12,
+   "title": "Plantar heel pain: the presentation",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "12.1",
+     "title": "Recognise the story and the site",
+     "items": [
+      "<b>Where it starts.</b> Plantar fasciitis is a degenerative irritation at the origin of the plantar fascia on the medial calcaneal tuberosity and the tissue around it, and despite the name the condition shows no inflammatory cells [PF].",
+      "<b>What the patient says.</b> Pain at the inferior and medial heel, sharp, and worse with the first few steps out of bed in the morning, then easing with walking and increasing again as the day goes on [PF].",
+      "<b>What brings it on.</b> It is usually an overuse injury from repetitive strain and micro tearing, and pes planus, pes cavus, limited ankle dorsiflexion and prolonged standing or jumping are all listed as predisposing factors [PF]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.2",
+     "title": "Find it with the hand",
+     "items": [
+      "<b>The tender point.</b> Pain is reproduced by palpating the plantar medial calcaneal tubercle at the site of the fascial insertion [PF].",
+      "<b>The two movements that reproduce it.</b> Passive dorsiflexion of the foot and of the toes can reproduce the pain, and the windlass or Jack test reproduces it by passively dorsiflexing the first metatarsophalangeal joint [PF].",
+      "<b>What else to look for.</b> A tight Achilles cord, pes planus or pes cavus may be present, and the gait is watched for the biomechanical factors that predispose to it [PF]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Feature",
+      "Plantar fasciitis"
+     ],
+     "rows": [
+      [
+       "Site",
+       "medial calcaneal tuberosity at the fascial origin"
+      ],
+      [
+       "Timing",
+       "worst with the first steps in the morning"
+      ],
+      [
+       "Reproduced by",
+       "palpation of the tubercle, passive toe and foot dorsiflexion, the Jack test"
+      ],
+      [
+       "Associated findings",
+       "tight Achilles, pes planus or pes cavus"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Plantar fasciitis is a degenerative irritation at the fascial origin, not an inflammatory condition.",
+    "The pain is worst with the first steps in the morning.",
+    "Palpation of the medial calcaneal tubercle reproduces it.",
+    "The Jack test reproduces it by passively dorsiflexing the first metatarsophalangeal joint."
+   ],
+   "questions": [
+    "Why is the name plantar fasciitis misleading?",
+    "What does the Jack test do, and what does a positive result mean here?"
+   ],
+   "summary": "Heel pain at the fascial origin, worst on the first steps, is the classic story.<br>Palpation and passive dorsiflexion of the toe reproduce it, and the name says inflammation where there is none."
+  },
+  {
+   "num": 13,
+   "title": "What else causes the same heel pain",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "13.1",
+     "title": "Keep the list short and usable",
+     "items": [
+      "<b>The structures next door.</b> Fat pad contusion or atrophy, a stress fracture and nerve entrapment such as tarsal tunnel syndrome are the alternatives to consider when heel pain is diagnosed [PF].",
+      "<b>The two that are most often confused.</b> Tarsal tunnel syndrome gives burning and tingling in the territory of the tibial nerve, often worse at night, while plantar fasciitis gives a sharp local pain at the tubercle with the first steps [TT][PF].",
+      "<b>What separates them at the bedside.</b> A positive Tinel over the tunnel points one way and a positive Jack test points the other, and the two tests ask about different structures rather than about severity [TT][PF]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.2",
+     "title": "Say what the examination has established",
+     "items": [
+      "<b>Localise first.</b> A tender point at the tubercle and a painful Jack test place the problem at the fascial origin, and a Tinel at the tunnel places it at the nerve [PF][TT].",
+      "<b>Then say what is not established.</b> Neither test measures the tissue, so a diagnosis made this way is a clinical one, and imaging is used to look for another cause rather than to confirm this one [PF].",
+      "<b>Record the predisposing findings.</b> A tight Achilles, a flat or high arch and a gait that pronates are the findings that decide what is done next, so they belong in the same note as the tender point [PF]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.3",
+     "title": "Put the note in the order a reader needs it",
+     "items": [
+      "<b>The finding first.</b> The note opens with where the pain is and which structure the examination placed it on, because that is what the next clinician will re-test [PF][TT].",
+      "<b>Then the test that placed it.</b> A Jack test and a Tinel are recorded with the result rather than as a list of tests performed, so the reader can see which one carried the diagnosis [PF][TT].",
+      "<b>Then the predisposing findings.</b> The arch shape and the Achilles tightness are recorded beside the tender point, because they decide whether the plan is a stretch, an orthosis or a referral [PF].",
+      "<b>Then what was excluded.</b> A stress fracture, a fat pad problem and a nerve entrapment are named as considered or excluded, so the note shows the width of the assessment and not only its conclusion [PF][TT]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Test or finding",
+      "Structure it asks about",
+      "What a positive result means"
+     ],
+     "rows": [
+      [
+       "Tender medial calcaneal tubercle",
+       "the plantar fascia origin",
+       "pain is arising at the fascial insertion"
+      ],
+      [
+       "Jack test",
+       "the plantar fascia under tension",
+       "the fascia is the painful structure"
+      ],
+      [
+       "Tinel over the tarsal tunnel",
+       "the tibial nerve",
+       "the nerve is irritable at the tunnel"
+      ],
+      [
+       "Passive toe extension",
+       "the fascia and the windlass",
+       "the mechanism reproduces the pain"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Fat pad problems, stress fracture and nerve entrapment are the alternatives to exclude.",
+    "Tarsal tunnel syndrome and plantar fasciitis are the two most often confused.",
+    "A Tinel test points at the nerve and a Jack test at the fascia.",
+    "Neither test measures the tissue, so the diagnosis remains clinical."
+   ],
+   "questions": [
+    "Which two bedside tests separate plantar fasciitis from tarsal tunnel syndrome, and what does each ask about?",
+    "Why does the note need the arch shape and the Achilles tightness as well as the tender point?"
+   ],
+   "summary": "The same heel pain has several owners, and two bedside tests sort the commonest pair.<br>A Tinel asks about the nerve and a Jack test about the fascia, and the note records both with the arch and the cord."
+  }
+ ],
+ "answers": [
+  {
+   "part": 1,
+   "title": "Count the muscles before naming them",
+   "answers": [
+    "Because the belly of an extrinsic muscle lies in the leg, so the nerve that reaches it is a leg nerve and it acts on the foot across the ankle [FM].",
+    "Which structures have to be moved aside to reach it. The layer is a depth, so it is both an anatomical and a surgical fact [FM]."
+   ]
+  },
+  {
+   "part": 2,
+   "title": "The compartments of the foot",
+   "answers": [
+    "The deep central, or calcaneal, compartment communicates with the deep posterior compartment of the leg, so an increase in pressure in one can pass to the other [FM].",
+    "By adding four interosseous compartments between the five metatarsals to the five soft tissue compartments [FM]."
+   ]
+  },
+  {
+   "part": 3,
+   "title": "The dorsal muscles",
+   "answers": [
+    "The lateral plantar nerve supplies them, which is surprising because the deep fibular nerve supplies the two short extensors on the same dorsal surface [FM].",
+    "They abduct toes two to four at the metatarsophalangeal joints, and they assist in flexion and extension at the same joint [FM]."
+   ]
+  },
+  {
+   "part": 4,
+   "title": "The first layer of the sole",
+   "answers": [
+    "Abductor hallucis, flexor digitorum brevis and abductor digiti minimi. The first two are supplied by the medial plantar nerve and the third by the lateral plantar nerve [FM].",
+    "That they lie immediately under the plantar aponeurosis, so a deep wound meets the fascia first and these muscles next [FM]."
+   ]
+  },
+  {
+   "part": 5,
+   "title": "The second layer of the sole",
+   "answers": [
+    "Because the long flexor tendon reaches the toes obliquely, and a muscle pulling on the tendon straightens the line of pull so the toes flex in line with the foot [FM].",
+    "The first lumbrical, and the other three are supplied by the lateral plantar nerve [FM]."
+   ]
+  },
+  {
+   "part": 6,
+   "title": "The third layer of the sole",
+   "answers": [
+    "The transverse head of adductor hallucis, which runs across the metatarsal heads and ties the transverse arch [FM].",
+    "Because the flexor hallucis brevis muscle flap is used to cover soft tissue defects of the forefoot, and that depends on knowing which layer it sits in [FM]."
+   ]
+  },
+  {
+   "part": 7,
+   "title": "The fourth layer of the sole",
+   "answers": [
+    "Because there is no plantar interosseous in the first space: the great toe has no neighbour on its medial side to be adducted from [FM].",
+    "The lateral plantar nerve supplies all of them, both the three plantar and the four dorsal interossei [FM]."
+   ]
+  },
+  {
+   "part": 8,
+   "title": "The two nerves that share the sole",
+   "answers": [
+    "The lateral plantar nerve, at the level of the sole rather than at the heel, because the skin of the lateral sole and the interossei both belong to it [TT][FM].",
+    "Because the medial calcaneal nerve leaves the tibial nerve before the tunnel, so heel numbness is a lesion at a level proximal to the tunnel [TT]."
+   ]
+  },
+  {
+   "part": 9,
+   "title": "The arteries that reach the sole and the dorsum",
+   "answers": [
+    "That blood can reach the toes from the dorsalis pedis as well as from the plantar arteries, so one vessel can be tied with the foot still perfused [AJ].",
+    "The medial plantar artery supplies abductor hallucis and flexor digitorum brevis, and the lateral plantar artery supplies abductor digiti minimi [FM]."
+   ]
+  },
+  {
+   "part": 10,
+   "title": "What the intrinsic muscles do at the metatarsophalangeal joint",
+   "answers": [
+    "Because the long flexors and extensors then act unopposed at the metatarsophalangeal joint, and the toe takes up a fixed posture instead of lying flat on the ground [FM].",
+    "It tells you the intrinsic muscles are not holding the toe, and it does not tell you whether a nerve, a tendon or a shoe is the reason [FM]."
+   ]
+  },
+  {
+   "part": 11,
+   "title": "When the muscles of the foot fail",
+   "answers": [
+    "By testing at the ankle as well as at the toes. Foot drop is weakness of dorsiflexion at the ankle, and intrinsic failure shows as weakness and wasting in the toes and the arch [FM][TT].",
+    "Because foot drop is a weakness of the ankle dorsiflexors, which leaves the toe joints themselves under the control of the intrinsic muscles [FM]."
+   ]
+  },
+  {
+   "part": 12,
+   "title": "Plantar heel pain: the presentation",
+   "answers": [
+    "Because the condition shows no inflammatory cells despite the -itis suffix, so the name describes where the pain is rather than what the tissue is doing [PF].",
+    "It passively dorsiflexes the first metatarsophalangeal joint, which winds the plantar fascia, and it is positive when that reproduces the pain [PF]."
+   ]
+  },
+  {
+   "part": 13,
+   "title": "What else causes the same heel pain",
+   "answers": [
+    "A Tinel over the tarsal tunnel asks about the tibial nerve, and the Jack test asks about the plantar fascia under tension [TT][PF].",
+    "Because they decide what is done next. The tender point says where the pain is, and the arch shape and the tight cord say why the fascia is being loaded that way [PF]."
+   ]
+  }
+ ],
+ "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers. The answers give the anatomical reasoning and name the source tag where the fact comes from."
+}

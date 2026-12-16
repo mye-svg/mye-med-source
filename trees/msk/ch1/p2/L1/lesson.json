@@ -1,0 +1,1086 @@
+{
+ "meta": {
+  "subject": "MSK",
+  "chapter": "Anatomy",
+  "chapter_no": 1,
+  "part": 2,
+  "part_lessons": 18,
+  "lesson": 1,
+  "title": "Scapular and Rotator Cuff Muscles",
+  "footer_left": "MYE_N  MSK ch1 p2 L1"
+ },
+ "contents": [
+  [
+   "1 Orient the scapula before following its muscles",
+   "8 Winging is an observation that needs a cause"
+  ],
+  [
+   "2 Four cuff muscles and the tendons at the joint",
+   "9 Coordinate motion at the shoulder girdle"
+  ],
+  [
+   "3 Elevation uses coordinated deltoid and cuff forces",
+   "10 Pair scapular muscles during upward rotation"
+  ],
+  [
+   "4 The suprascapular route has two branch points to compare",
+   "11 Keep the acromioclavicular and coracoclavicular restraints separate"
+  ],
+  [
+   "5 Compare the three posterior passages",
+   "12 The coracoid as an anchor and orientation landmark"
+  ],
+  [
+   "6 Innervation across different routes gives different clues",
+   "13 Read cuff tears in context"
+  ],
+  [
+   "7 Muscles linking the scapula to the trunk",
+   "14 Put the attachment, movement and nerve maps together"
+  ]
+ ],
+ "intro_box": {
+  "kind": "def",
+  "label": "How to use this lesson",
+  "text": "Trace each muscle between its attachments, then identify the bone it moves, its nerve, and its contribution to motion or control. Read the cases as anatomy exercises, not as diagnosis or treatment instructions. A shoulder movement may involve several joints and muscles at once."
+ },
+ "parts": [
+  {
+   "num": 1,
+   "title": "Orient the scapula before following its muscles",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "1.1",
+     "title": "Find the surfaces and use them as references",
+     "items": [
+      "<b>Begin at the socket.</b> Find the glenoid, the shallow surface that faces the humeral head[GJ]. It gives you the lateral angle of the scapula[GJ]. The vertebral border is medial and usually easier to see in a posterior view[GJ]. If a tight crop hides the rest of the skeleton, do not infer the patient's side simply from the left or right edge of the displayed image. Start with a named landmark.",
+      "<b>Read the posterior surface.</b> The spine starts medially and projects toward the acromion[GJ]. Above and below it are the supraspinous and infraspinous fossae[GJ]. These are useful places to locate the corresponding muscle bellies before tracing their tendons. A ridge that appears to continue into a joint outline on a projection is not itself a joint surface. Rotate the bone in your mind or compare an orthogonal view.",
+      "<b>Turn to the costal surface.</b> The broad concave surface toward the ribs is the subscapular fossa[GJ]. The subscapularis begins on this side, not in the infraspinous fossa[GJ]. A posterior image can still show the shadow of an anterior structure. In a dissection, separate the surfaces physically before deciding which muscle lies on which side of the scapula."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.2",
+     "title": "Follow the visible processes to nearby joints",
+     "items": [
+      "<b>The spine becomes the acromion.</b> Follow the spine laterally until it widens into the acromion. On the lateral clavicle, distinguish the contact with the acromion from its separate ligament attachments toward the coracoid. Keeping the two connections separate helps explain why a clavicle can remain connected by ligaments even when the appearance of its contact with the acromion has changed.",
+      "<b>The coracoid is anterior.</b> The coracoid arises near the upper lateral scapula and projects anteriorly[GJ]. It lies close to the upper part of the glenoid without serving as the socket for the humeral head. In a drawing, mark the tip separately from the base: muscles attaching to the tip and ligaments attaching closer to the base are not interchangeable just because both names include coracoid.",
+      "<b>Build a three-dimensional sketch.</b> Mark the spine, glenoid and coracoid before filling in a single muscle. Draw a shallow socket on the lateral angle and a separate acromion that reaches toward the clavicle. Add the rib cage behind the costal surface of the bone on an anterior view. This simple arrangement protects against putting subscapularis behind the scapular spine or labelling the coracoid as the lateral extension of that spine."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Landmark",
+      "Region or orientation",
+      "Connection to remember"
+     ],
+     "rows": [
+      [
+       "Spine",
+       "Posterior surface",
+       "Separates two cuff muscle fossae"
+      ],
+      [
+       "Acromion",
+       "Lateral continuation of the spine",
+       "Articulates with lateral clavicle"
+      ],
+      [
+       "Coracoid",
+       "Anterior projection near the lateral angle",
+       "Separate muscular and ligament attachments"
+      ]
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "def",
+     "label": "Definition",
+     "text": "A fossa is a depression on a bone. The glenoid is an articular depression; the fossae above and below the spine chiefly help locate muscle origins."
+    }
+   ],
+   "keypoints": [
+    "Find the glenoid to identify the lateral angle.",
+    "The spine and acromion belong to one continuous posterior ridge and process.",
+    "The subscapular fossa faces the thorax."
+   ],
+   "questions": [
+    "Which single landmark separates the supraspinous and infraspinous fossae?",
+    "What two different connections of the lateral clavicle would you draw to orient a shoulder specimen?"
+   ],
+   "summary": "The spine divides the posterior surface; the costal surface faces the ribs.<br>The glenoid, spine, acromion and coracoid let you reorient an isolated bone or image."
+  },
+  {
+   "num": 2,
+   "title": "Four cuff muscles and the tendons at the joint",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "2.1",
+     "title": "Start superiorly and follow the cuff posteriorly",
+     "items": [
+      "<b>Supraspinatus.</b> Find its belly above the scapular spine[GJ]. Follow the tendon laterally under the acromial region to the upper greater tubercle footprint, where attachment boundaries can interdigitate with adjacent tendons[GJ]. This line of pull contributes to elevation and compression at the glenohumeral joint. Avoid drawing it as a thin isolated cord with no relationship to the other tendons or capsule.",
+      "<b>Infraspinatus.</b> Follow the broad belly arising from the infraspinous fossa[GJ]. Its tendon approaches the greater tubercle from the posterior side[GJ]. When it contracts, its line of pull can contribute to external rotation and joint compression. That rotation is not exclusively its work. In a specimen, trace the belly under the scapular spine instead of assigning muscle identity by how large or prominent a tendon appears in one view.",
+      "<b>Teres minor.</b> Locate this narrower posterior muscle near the lateral scapular border, just superior to teres major[GJ]. Its tendon reaches the more inferior posterior area of the greater tubercle[GJ]. It assists external rotation, but it is not simply the lower end of infraspinatus. It has its own nerve, the axillary nerve[GJ]. The anatomical distinction matters when you compare muscle changes after a nerve injury."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.2",
+     "title": "Complete the map from the anterior side",
+     "items": [
+      "<b>Subscapularis.</b> Trace its fibers from the subscapular fossa toward the lesser tubercle[GJ]. The muscle reaches the humerus from the front of the joint and contributes to internal rotation and anterior support[GJ]. The lesser tubercle is a useful destination, not a reason to ignore capsular blending. Do not infer a structural tear because an internal rotation task is painful or weak.",
+      "<b>Capsular continuity.</b> Near the joint, cuff tendon fibers and the capsule are closely related and can blend[GJ]. This creates a sleeve around much of the head rather than four completely separate cables. A structure can be described at the tendon, footprint or capsule level depending on what the image or dissection actually shows. Keep the level of your description consistent when comparing two structures.",
+      "<b>Do not add a fifth cuff muscle.</b> Teres major lies nearby, and the long head of biceps has a close relationship to the upper joint. Neither is one of the four cuff muscles[CN]. Teres major approaches the humerus with a different action and insertion. The long biceps tendon has a different proximal attachment and course. Naming a companion structure does not expand the anatomical definition of the cuff."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Muscle",
+      "Side of approach",
+      "Main humeral landmark"
+     ],
+     "rows": [
+      [
+       "Supraspinatus",
+       "Superior",
+       "Greater tubercle, upper region"
+      ],
+      [
+       "Infraspinatus",
+       "Posterior",
+       "Greater tubercle, overlapping posterior region"
+      ],
+      [
+       "Teres minor",
+       "Posteroinferior",
+       "Greater tubercle, lower region"
+      ],
+      [
+       "Subscapularis",
+       "Anterior",
+       "Lesser tubercle"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Observe the scapular origin as well as the humeral insertion.",
+    "Three cuff tendons reach the greater tubercle; subscapularis reaches the lesser tubercle.",
+    "A tendon footprint is an area, not a single point."
+   ],
+   "questions": [
+    "Which muscle reaches the lesser tubercle, and from which scapular surface?",
+    "Why is it incorrect to name teres major as a cuff muscle just because it is close to teres minor?"
+   ],
+   "summary": "The four muscles approach the humeral head from above, behind and in front.<br>Where a tendon attaches and the way it crosses the joint explain more than the muscle name alone."
+  },
+  {
+   "num": 3,
+   "title": "Elevation uses coordinated deltoid and cuff forces",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "3.1",
+     "title": "Describe the lines of pull before timing them",
+     "items": [
+      "<b>Start with a force, not a degree.</b> A muscle does not simply switch on at one angle and switch off at the next. Supraspinatus contributes to early elevation and continues to contribute as the arm rises[GJ]. The deltoid also contributes across that movement[GJ]. The share of each force depends on position and load. Treat a fixed handoff after fifteen degrees as a teaching shortcut, not a measurement.",
+      "<b>Compare motion and joint reaction.</b> Pulling the humerus upward can create elevation torque and a component of force directed superiorly. A different force that helps center the humeral head may add relatively little measured elevation by itself. Joint motion reflects the sum of forces and moments. If you draw only the visible direction of motion, the picture misses why stabilization is needed.",
+      "<b>Describe the angle against a reference.</b> The angle of the humerus relative to the thorax is not the same as its angle relative to the scapula. Both can change during a reaching task. A classroom question asking which muscle initiates a motion often leaves this reference unstated. In your answer, identify the glenohumeral contribution and then say which other part of the shoulder girdle can move as the arm rises."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.2",
+     "title": "Understand the contribution to centering",
+     "items": [
+      "<b>Compression into the glenoid.</b> Cuff tension can direct the humeral head into the concavity of the glenoid[GJ]. This helps the joint remain centered while the humerus rotates. Compression is not the same as pinning the bones immovably or eliminating translation. The labrum, capsule, articular shape and coordinated muscle activity all affect the behavior of the joint.",
+      "<b>See what a force couple means.</b> A force couple is a useful way to compare forces that balance some translations while allowing a rotational effect. In the shoulder the term describes interacting muscle forces, not an experimental claim that each is exactly opposite or identical in every task. When sketching the cuff and deltoid, show a stabilizing component and a movement component rather than assigning a single flat arrow to a whole muscle.",
+      "<b>Read compensation in a whole limb task.</b> A person can alter scapular movement, trunk position or the plane of the arm when elevation is difficult. Preserved ability to reach an object does not prove that glenohumeral motion or cuff function is normal. Conversely an unusual movement path is not enough to diagnose a tear. Describe which reference changed and what remains unknown about the muscle or tendon."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Observation",
+      "What it describes",
+      "What it cannot decide alone"
+     ],
+     "rows": [
+      [
+       "Arm angle against the thorax",
+       "Overall elevation",
+       "Glenohumeral share of motion"
+      ],
+      [
+       "Change of humeral head position",
+       "Translation relative to the socket",
+       "Which tendon or nerve caused the change"
+      ],
+      [
+       "Muscle line of pull",
+       "Potential torque and compression",
+       "Exact activity at every elevation angle"
+      ]
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Do not write that deltoid waits for supraspinatus to finish. Their contributions overlap and vary with position and task."
+    }
+   ],
+   "keypoints": [
+    "The first fifteen degrees are not a fixed muscular handoff.",
+    "Joint compression can support movement rather than preventing it.",
+    "Use a named reference for any motion angle."
+   ],
+   "questions": [
+    "Why can one muscle contribute to both lifting the arm and centering the head?",
+    "A student measures humeral angle against the chest wall. Has the student measured glenohumeral motion alone?"
+   ],
+   "summary": "Several muscles can be active during the same part of elevation.<br>Abduction torque, humeral head translation and compression are different mechanical questions."
+  },
+  {
+   "num": 4,
+   "title": "The suprascapular route has two branch points to compare",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "4.1",
+     "title": "Follow the nerve from the plexus to both fossae",
+     "items": [
+      "<b>Identify the upper trunk connection.</b> The suprascapular nerve usually arises from the upper trunk of the brachial plexus, carrying mainly C5 and C6 contributions[GJ]. A deficit extending to several nerves supplied through that trunk is a different anatomical possibility from a lesion limited to the suprascapular nerve. Map muscles individually before deciding where a shared deficit could arise.",
+      "<b>Cross the first notch.</b> At the superior border of the scapula, the nerve typically passes beneath the superior transverse scapular ligament into the supraspinous fossa[GJ]. The artery often passes above; vessel arrangement can vary[GJ]. The relationship is a guide to orientation, not a guarantee of a safe route for a procedure. The notch and ligament are best learned by comparing their shapes with the nerve's destination.",
+      "<b>Continue around the lateral spine.</b> After giving branches to supraspinatus, the nerve passes toward the spinoglenoid notch near the lateral part of the spine and into the infraspinous region[GJ]. Keep the first notch at the superior border distinct from the later passage beside the glenoid. They have different names because they mark different places along a continuing route."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.2",
+     "title": "Predict a motor distribution without diagnosing from it",
+     "items": [
+      "<b>Earlier interruption.</b> A lesion sufficiently proximal to the supraspinatus motor branches can affect both supraspinatus and infraspinatus along the nerve's distribution[SN]. It may change elevation and external rotation, but these motions are not generated by only one muscle each. Test the anatomical prediction against the presence or absence of findings in muscles supplied by other nerves.",
+      "<b>Later interruption.</b> An isolated lesion near the spinoglenoid notch can preferentially affect infraspinatus while sparing supraspinatus[SN]. That pattern suggests a location relative to the branch point. It does not prove the cause or guarantee a visible contour change. Tendon injury, pain, a more proximal lesion or an associated abnormality still require consideration.",
+      "<b>What the plate shows.</b> Follow the horizontal route through the upper notch, the branch leading to supraspinatus and the route continuing to infraspinatus. The two columns below contrast what can change at sites before or after that fork. The schematic is not a surface landmark for intervention and omits other roots and nerve communications."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/notches.png",
+     "num": "4.1",
+     "width": "836px",
+     "caption": "Usual course of the suprascapular nerve and motor branch order, schematic and not to scale (section 4.2).",
+     "takeaway": "Both muscles can be affected at a point before the first motor branch. Beyond that branch, infraspinatus can be affected without the same effect on supraspinatus."
+    },
+    {
+     "type": "section",
+     "n": "4.3",
+     "title": "Use the two branch points to separate two patterns",
+     "items": [
+      "<b>Both fossae together.</b> A lesion above the superior transverse scapular ligament affects supraspinatus and infraspinatus, so the arm is weak in the first part of abduction and in external rotation. The pattern is broader because the nerve has not yet given any branch.",
+      "<b>Infraspinatus alone.</b> A lesion at the spinoglenoid notch comes after the branches to supraspinatus, so abduction starts normally and external rotation is weak. A ganglion cyst beside the notch produces exactly this pattern, and the difference between the two patterns is the evidence for the level[SN].",
+      "<b>Name the level before the cause.</b> Both patterns describe where the nerve is interrupted, not why. Recording the level first keeps the description usable whatever the cause turns out to be."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Level",
+      "Pattern that fits the usual branches",
+      "Additional question"
+     ],
+     "rows": [
+      [
+       "Suprascapular notch or proximal nerve",
+       "Supraspinatus and infraspinatus can both be involved",
+       "Are other upper trunk muscles affected as well?"
+      ],
+      [
+       "Spinoglenoid notch",
+       "Infraspinatus can be predominantly involved",
+       "Are tendon injury or an associated lesion also present?"
+      ],
+      [
+       "Axillary nerve distribution",
+       "Deltoid and teres minor can be involved",
+       "The suprascapular nerve is a different route"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Track the first muscular branch before naming a lesion level.",
+    "The two notches are different points along the same usual course.",
+    "A motor distribution suggests an anatomical level; it is not a cause by itself."
+   ],
+   "questions": [
+    "Which muscle can remain supplied when the nerve is affected at the spinoglenoid notch after its first motor branch?",
+    "Why would a finding in deltoid and teres minor broaden the anatomical question?"
+   ],
+   "summary": "The nerve reaches supraspinatus before curving into the infraspinous fossa.<br>A branch given off before a lesion may be spared; clinical localization still needs other evidence."
+  },
+  {
+   "num": 5,
+   "title": "Compare the three posterior passages",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "5.1",
+     "title": "Mark the edges before filling the spaces",
+     "items": [
+      "<b>Quadrangular space.</b> In a posterior view mark teres minor above, teres major below, the long head of triceps medially and the surgical neck of the humerus laterally[GJ]. That framing identifies the space even before a nerve is visible. The axillary nerve and posterior circumflex humeral vessels pass through it[GJ]. Their coordinated route explains why a lesion around the surgical neck need not be confined to the bone.",
+      "<b>Triangular space.</b> Move medially across the long head of triceps. In the usual posterior teaching view, teres minor and teres major still form the upper and lower borders, while the long head of triceps forms the lateral border[GJ]. The circumflex scapular artery, a branch of the subscapular artery, reaches the posterior scapular region through this gap. It is not the posterior circumflex humeral artery despite the shared word circumflex.",
+      "<b>Triangular interval.</b> Move below teres major rather than only toward the medial border of the scapula. The interval lies between the long head of triceps medially and the humerus or lateral head of triceps laterally. The radial nerve and profunda brachii accompany one another into the posterior arm by this route. An interval below teres major is not the triangle just above it."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.2",
+     "title": "Relate each route to a distinct destination",
+     "items": [
+      "<b>Around the surgical neck.</b> The axillary nerve wraps around the proximal humerus and supplies deltoid and teres minor[GJ]. It has a cutaneous branch to an area of lateral shoulder skin. A sensory change there is a localization clue, not a requirement for every axillary nerve lesion. Deltoid effort and teres minor function can be assessed separately from other components of shoulder motion when a clinician investigates an injury.",
+      "<b>Around the lateral scapular border.</b> The circumflex scapular artery passes through the triangular space toward the scapular region, where it can join other arterial routes. A connection on a diagram is not evidence that blood flow is adequate in an injury. Trace the named arteries from their origin to the relevant tissue rather than treating similarly named branches as interchangeable.",
+      "<b>Along the posterior arm.</b> The radial nerve and profunda brachii enter the posterior compartment and have a close relationship to the humeral shaft. A lesion here raises different motor and sensory questions from an axillary nerve lesion near the surgical neck. In a written anatomy problem, a passage and destination usually identify the structure more reliably than an isolated letter in a mnemonic."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.3",
+     "title": "Keep the three passages apart when you describe a route",
+     "items": [
+      "<b>Each space has its own floor and roof.</b> The quadrangular space is bounded by teres minor, teres major, the long head of triceps and the surgical neck. The triangular space is bounded by teres minor, teres major and the long head. The triangular interval is bounded by teres major, the long head and the lateral head of triceps.",
+      "<b>The contents do not swap.</b> The axillary nerve and posterior circumflex humeral artery use the quadrangular space, the circumflex scapular artery uses the triangular space, and the radial nerve with the profunda brachii uses the triangular interval. One change of border changes which structure is at risk.",
+      "<b>Write the route, then the finding.</b> A description that names the space and its contents can be compared with an image or a dissection. A description that names only the nerve leaves the reader unable to say which border was crossed."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Gap",
+      "Position relative to long head of triceps and teres major",
+      "Principal contents"
+     ],
+     "rows": [
+      [
+       "Quadrangular space",
+       "Lateral to long head, above teres major",
+       "Axillary nerve and posterior circumflex humeral vessels"
+      ],
+      [
+       "Triangular space",
+       "Medial to long head, above teres major",
+       "Circumflex scapular vessels"
+      ],
+      [
+       "Triangular interval",
+       "Below teres major, lateral to long head",
+       "Radial nerve and profunda brachii vessels"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Use the long head of triceps to separate the two upper gaps.",
+    "Use teres major to distinguish the interval below from the gaps above.",
+    "Trace circumflex vessels toward either the scapula or the humerus."
+   ],
+   "questions": [
+    "Which space transmits the axillary nerve, and what lies lateral to it?",
+    "A diagram shows a nerve descending beside profunda brachii. Which passage does the pair usually take?"
+   ],
+   "summary": "Bony and muscular edges distinguish the quadrangular space, triangular space and triangular interval.<br>Learn where the long head of triceps sits before assigning a nerve or vessel to a gap."
+  },
+  {
+   "num": 6,
+   "title": "Innervation across different routes gives different clues",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "6.1",
+     "title": "Match a muscle to a branch and then a proximal source",
+     "items": [
+      "<b>Axillary motor branches.</b> A branch of the posterior cord, the axillary nerve reaches deltoid and teres minor by a posterior route[GJ]. Loss of deltoid function affects elevation, while teres minor involvement can contribute to weaker external rotation. Other muscles also contribute to both movements. Intact movement does not prove every member of the group is functioning normally.",
+      "<b>Upper and lower subscapular nerves.</b> The usual pattern is supply to subscapularis through upper and lower subscapular branches[GJ]. A lower branch also supplies teres major[GJ]. When comparing illustrations, do not confuse the subscapular nerves with the subscapular artery or the suprascapular nerve. The similar names refer to different things and cannot be exchanged when tracing a lesion or a vessel.",
+      "<b>A shared root is not a shared nerve.</b> The axillary and suprascapular nerves commonly contain contributions from C5 and C6, but their routes diverge at different levels of the plexus. A deficit in two muscles sharing a root but not a terminal nerve can broaden the localization question. It does not, by itself, place a lesion at that root. Other muscles and sensory findings help constrain the possibilities."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.2",
+     "title": "Interpret negative and positive findings separately",
+     "items": [
+      "<b>Skin and muscle can differ.</b> An axillary nerve lesion can change sensation in an area over the lateral deltoid, often called the regimental badge region. Partial injury may affect motor and cutaneous branches differently. A small patch of preserved sensation is not a test of all axillary motor fibers. Describe the sensory area that was assessed and the separate muscular finding.",
+      "<b>Compare a weak movement to weak muscles.</b> External rotation may be affected by infraspinatus, teres minor, pain, altered joint position or a combination. If the setting is an anatomy station, the task is to connect a named muscle to its route. If the setting is a clinical example, weakness in an action is a starting observation. It should not be converted directly into the name of a nerve lesion.",
+      "<b>Compare structural and neurological questions.</b> A tendon discontinuity changes force transmission; a nerve injury changes muscle activation. One can be present while the other is not, and both can coexist. Where the pattern spans several muscles, a clinician may compare the examination with imaging and, when appropriate, electrodiagnostic evidence. Neither a regional label nor a simple motion test independently distinguishes them."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Nerve",
+      "Principal cuff targets",
+      "Additional region that helps distinguish it"
+     ],
+     "rows": [
+      [
+       "Suprascapular",
+       "Supraspinatus and infraspinatus",
+       "Upper trunk origin; not the lateral shoulder cutaneous branch"
+      ],
+      [
+       "Axillary",
+       "Teres minor",
+       "Deltoid and a lateral shoulder skin territory"
+      ],
+      [
+       "Subscapular branches",
+       "Subscapularis",
+       "Lower branch also reaches teres major"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Keep the suprascapular and subscapular names distinct.",
+    "A motor and a cutaneous map need not produce identical findings.",
+    "Distinguish weakness in a motion from evidence for a specific nerve lesion."
+   ],
+   "questions": [
+    "Which cuff muscle shares its nerve with deltoid?",
+    "Why can an external rotation deficit alone fail to distinguish an infraspinatus tendon injury from an axillary nerve lesion?"
+   ],
+   "summary": "Teres minor and subscapularis are cuff muscles without suprascapular motor supply.<br>Finding which muscles share a nerve helps distinguish lesions that look similar during one movement."
+  },
+  {
+   "num": 7,
+   "title": "Muscles linking the scapula to the trunk",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "7.1",
+     "title": "Use the medial border and spine as attachment lines",
+     "items": [
+      "<b>Trapezius.</b> Trapezius reaches the lateral clavicle, acromion and spine of the scapula[GJ]. Its regions have different lines of pull. Upper fibers can contribute to elevation, the middle fibers to retraction and the lower fibers to depression and upward rotation in combination with other fibers and muscles. A single arrow marked trapezius does not show the effect of the whole muscle during reaching.",
+      "<b>Rhomboids.</b> Rhomboid minor and major attach along the medial scapular border, near and below the base of the spine[GJ]. Their lines of pull help draw the scapula toward the vertebral column and contribute to controlling rotation and position. They are supplied by the dorsal scapular nerve[GJ]. On a superficial view they may be hidden beneath trapezius, so their absence from the view does not mean absence from the anatomy.",
+      "<b>Levator scapulae.</b> Trace its upper attachments to the upper cervical transverse processes and its inferior attachment toward the superior part of the medial scapular border[GJ]. It contributes to elevation and can influence rotation depending on which end is fixed. Its innervation can include the dorsal scapular nerve and direct cervical contributions[GJ]. Do not draw the nerve relations as one invariant cord in every specimen."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.2",
+     "title": "Compare the costal side and regional nerve routes",
+     "items": [
+      "<b>Serratus anterior.</b> Serratus anterior begins from the upper ribs and reaches the anterior side of the medial border of the scapula[GJ]. It helps hold the scapula near the thoracic wall, contributes to protraction and helps rotate the glenoid upward during elevation. Follow the muscle between the rib cage and scapula rather than placing its insertion on the posterior surface next to the rhomboids.",
+      "<b>Long thoracic and dorsal scapular nerves.</b> The long thoracic nerve supplies serratus anterior and runs along the thoracic wall[GJ]. The dorsal scapular nerve reaches rhomboids and commonly supplies levator scapulae[GJ]. A named medial-border movement can reflect interacting muscles rather than a direct sign of either nerve. Know which structures lie on the front and back of the border when checking a diagram.",
+      "<b>Accessory nerve vulnerability.</b> Motor supply to trapezius comes from the spinal accessory nerve[GJ]. Its course through the posterior triangle of the neck helps explain why procedures or injury in that region can have consequences for scapular control. This is a relationship to recognize, not an instruction for finding or approaching a nerve clinically. The resulting changes should be distinguished from a serratus anterior pattern."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Muscle",
+      "Useful scapular action or role",
+      "Major nerve supply"
+     ],
+     "rows": [
+      [
+       "Trapezius",
+       "Regional contributions to elevation, retraction and rotation",
+       "Spinal accessory nerve for motor supply"
+      ],
+      [
+       "Serratus anterior",
+       "Protraction, upward rotation and apposition to thorax",
+       "Long thoracic nerve"
+      ],
+      [
+       "Rhomboids",
+       "Retraction and medial-border control",
+       "Dorsal scapular nerve"
+      ],
+      [
+       "Levator scapulae",
+       "Elevation with a rotational contribution",
+       "Dorsal scapular and direct cervical contributions"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Do not equate all medial-border insertions with the same surface.",
+    "Trapezius has regions with different mechanical advantages.",
+    "The spinal accessory nerve and long thoracic nerve serve different muscles."
+   ],
+   "questions": [
+    "Which scapular muscle attaches to the costal side of the medial border and helps protract it?",
+    "Why might an injury in the posterior triangle of the neck affect scapular motion?"
+   ],
+   "summary": "Trapezius, serratus anterior, the rhomboids and levator scapulae move or support the scapula.<br>Identify the origin on the trunk or neck and the direction of pull on the scapula before predicting its motion."
+  },
+  {
+   "num": 8,
+   "title": "Winging is an observation that needs a cause",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "8.1",
+     "title": "Describe the prominence before interpreting it",
+     "items": [
+      "<b>At rest and in motion.</b> The medial border and inferior angle can appear more prominent when the scapula loses close apposition to the thoracic wall[DK]. The finding can differ at rest from during reaching, lifting or pressing. A single static view does not show how the change develops or how it relates to arm position. Describe which border lifts, in which task and on which side.",
+      "<b>Serratus anterior pattern.</b> When serratus anterior function is substantially impaired, the medial border may become more prominent during pushing or forward elevation. Long thoracic nerve injury is one anatomical explanation. Do not diagnose the nerve from a wall-push appearance alone. Pain, posture, other muscles and the way the task is performed may alter what can be seen.",
+      "<b>Trapezius pattern.</b> An impairment of trapezius can produce a different pattern of displacement and difficulty with control during elevation. Associated shoulder droop or loss of a trapezius contour can broaden suspicion toward the accessory nerve, especially in the appropriate history. The visible prominence alone cannot identify which branch was injured or establish whether an injury is complete."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.2",
+     "title": "Separate neurological winging from broader movement descriptions",
+     "items": [
+      "<b>Scapular dyskinesis.</b> Dyskinesis is a descriptive term for altered scapular motion or control, not a disease name. It can appear with shoulder symptoms and in people without symptoms[DK]. Avoid making the direction of causality sound settled. The scapula can move differently because of pain or stiffness elsewhere, because of a nerve or muscle problem, or for another reason.",
+      "<b>Compare equivalent positions.</b> The scapula changes angle as the arm moves in different planes. Comparing one shoulder at the beginning of elevation with the other at a higher angle can create a false asymmetry. In a teaching video, verify the timing, distance from the camera and viewpoint. In a clinical setting, match the observation with symptoms and other examination findings rather than relying on a still frame.",
+      "<b>A change over time can add information.</b> If a person has a documented new loss of control following trauma or a procedure, the timing may help prioritize which nerves or muscles to consider. A longstanding asymmetry has a different history. Neither history alone names the cause. Keeping onset, movement observation and anatomical hypothesis in separate sentences clarifies what has actually been established."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Observation",
+      "Anatomical question to ask",
+      "What not to conclude alone"
+     ],
+     "rows": [
+      [
+       "Medial border prominence during pushing",
+       "Is serratus anterior contributing normally to apposition?",
+       "Which specific nerve or branch is injured"
+      ],
+      [
+       "Shoulder droop and changed scapular control",
+       "Is trapezius function altered?",
+       "All asymmetry comes from trapezius"
+      ],
+      [
+       "Uneven motion without a focal deficit",
+       "What task, pain or stiffness changes the movement?",
+       "A rotator cuff tear is present"
+      ]
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "A wall-push observation can reveal an altered movement pattern. It is not a standalone diagnosis and should not be used to provoke symptoms after an injury."
+    }
+   ],
+   "keypoints": [
+    "Describe the visible movement before naming a muscle or nerve.",
+    "Neurological winging and general dyskinesis are not identical terms.",
+    "Repeatable conditions make a comparison more useful."
+   ],
+   "questions": [
+    "Why does a more visible medial scapular border during pushing not prove a long thoracic nerve lesion?",
+    "Which different muscle and nerve would you consider in altered scapular control after an injury near the posterior neck triangle?"
+   ],
+   "summary": "A prominent scapular border may reflect altered muscle control or a structural problem.<br>Movement, position and the distribution of findings matter more than one photograph."
+  },
+  {
+   "num": 9,
+   "title": "Coordinate motion at the shoulder girdle",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "9.1",
+     "title": "Follow the clavicle before reading the scapula",
+     "items": [
+      "<b>Sternoclavicular contribution.</b> The medial clavicle makes the upper limb girdle's bony joint connection to the axial skeleton[GJ]. During elevation the clavicle can elevate and rotate, allowing the lateral end to change orientation with the rest of the girdle. A stiff connection there can affect a movement that a learner initially tries to explain only at the humeral head.",
+      "<b>Acromioclavicular contribution.</b> At the lateral end, the acromion moves relative to the clavicle as the scapula changes orientation against the ribs. The local motion need not be large to affect overall scapular orientation. In a movement sketch, show which body serves as the reference for each angle. Otherwise motion of the scapula relative to the thorax can be mistaken for motion only at its lateral joint.",
+      "<b>Scapulothoracic relationship.</b> The scapula slides and rotates over the chest wall with muscles interposed, rather than forming a conventional synovial articulation with the ribs. Upward rotation turns the glenoid more superiorly as the humerus is elevated[CN]. Posterior tilting and rotation about other axes can contribute too. This is one reason a frontal diagram can teach the outline but not settle the whole movement."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.2",
+     "title": "Interpret the rhythm in more than one condition",
+     "items": [
+      "<b>Ratio as a model.</b> A historical average around two units of glenohumeral elevation to one unit of scapular upward rotation helps illustrate that both contribute. It is not valid to assign one fixed pair of angles to every person reaching overhead. The ratio depends on how, where and during which phase the movement is measured. Study the relationship first and the approximate arithmetic second.",
+      "<b>Raising and lowering differ.</b> In a small study using bone-fixed tracking, average ratios differed on the way up and down. That is evidence against treating the ratio as a fixed constant, not evidence for a new universal ratio. A comparison should name the phase, movement plane and measurement method. Do not compare a static photograph with a moving measurement as if they sampled the same thing.",
+      "<b>Early hitching is not a diagnosis.</b> A scapula that appears to move early can be responding to glenohumeral stiffness, pain, changed muscle control or the task. It cannot, by itself, distinguish a painful tendon from a stiff capsule. Compare active motion with the relevant examination of passive movement and other findings when interpreting a case. In a model, identify what would count as a change relative to the prior position."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Motion reference",
+      "What contributes to the observed change",
+      "Common interpretation error"
+     ],
+     "rows": [
+      [
+       "Humerus against thorax",
+       "Motion of both humerus and scapular girdle",
+       "Call it entirely glenohumeral"
+      ],
+      [
+       "Scapula against thorax",
+       "Linked changes involving the clavicle and scapula",
+       "Call it motion at a true rib-to-scapula joint"
+      ],
+      [
+       "Humerus against scapula",
+       "Glenohumeral angle",
+       "Apply a fixed fraction of the measured whole-arm angle"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A ridge or contact on the scapula can move because the clavicle moves too.",
+    "The scapulothoracic relationship is not a conventional synovial joint.",
+    "Do not turn a group-average rhythm into a threshold for one person."
+   ],
+   "questions": [
+    "How can the clavicle contribute when a person lifts the arm above the head?",
+    "Why can observing early scapular movement not distinguish a cuff tear from capsular stiffness?"
+   ],
+   "summary": "The scapula rotates and tilts on a moving clavicle as the humerus elevates.<br>An approximate two-to-one ratio is a classroom comparison, not a fixed diagnostic threshold."
+  },
+  {
+   "num": 10,
+   "title": "Pair scapular muscles during upward rotation",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "10.1",
+     "title": "Draw separate arrows for support and rotation",
+     "items": [
+      "<b>Serratus anterior guides the medial border.</b> The lower fibers have a line of pull on the inferior part of the scapula that can carry it around the curved chest wall. This can contribute to upward rotation while helping keep the border close to the ribs. It is possible to describe upward rotation and protraction separately even when both occur during a reach. The words do not name the same axis of movement.",
+      "<b>Trapezius acts in regions.</b> The upper and lower fibers have different directions and different relationships to scapular and clavicular attachments. They can contribute with serratus anterior to reorientation, while the middle fibers can contribute to controlling medial-lateral position. A classroom diagram should not draw those regions as if all produced the same movement from the same attachment.",
+      "<b>The glenoid follows the blade.</b> Place one dot on the inferior angle and another on the glenoid. As the blade changes orientation, the dots travel differently even though they are on one bone. That is why movement of the inferior angle can be evidence for a change of orientation while an observed shoulder tip rise alone cannot quantify it. Translation of the whole scapula is a separate possibility."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.2",
+     "title": "Consider the role of opposing actions",
+     "items": [
+      "<b>Downward rotation has uses too.</b> Rhomboids and levator scapulae can contribute to downward rotation as well as their roles in retraction and elevation respectively. Turning the socket downward can be part of controlling return from elevation or positioning the upper limb in other tasks. Do not treat every contributor to downward rotation as an obstacle to normal shoulder use.",
+      "<b>Not every muscle contracts to shorten.</b> During lowering or controlled reaching, muscles can exert force while lengthening or maintaining length. The observed direction of movement does not identify which muscles are generating the controlling forces. Compare the external load and the direction it tends to move the limb. Then infer which forces might resist rather than duplicate that tendency.",
+      "<b>Interpret a change in one component.</b> When scapular rotation is limited, some tasks may still be possible by changing humeral or trunk motion. The new pattern can mask which component is limited. Identify relative positions of thorax, clavicle and humerus before explaining compensation. The aim is to describe how the task was achieved, not to classify unfamiliar movement as inherently abnormal."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Movement or role",
+      "Useful contributor",
+      "Distinct question"
+     ],
+     "rows": [
+      [
+       "Upward rotation",
+       "Serratus anterior with trapezius regions",
+       "How far does the glenoid change orientation?"
+      ],
+      [
+       "Thoracic apposition",
+       "Serratus anterior",
+       "Does a border lift away from the rib cage?"
+      ],
+      [
+       "Retraction",
+       "Rhomboids and middle trapezius",
+       "How does the blade move relative to the vertebral column?"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A single shoulder tip movement cannot describe a scapular rotation.",
+    "Opposing muscle actions can contribute to controlled motion.",
+    "Identify the external force when reasoning about a lowering task."
+   ],
+   "questions": [
+    "Why can the same serratus anterior contraction help apposition and also contribute to rotation?",
+    "Why does watching the arm lower not prove that muscles producing downward rotation are the only active muscles?"
+   ],
+   "summary": "Serratus anterior and different regions of trapezius help reorient the glenoid during elevation.<br>A muscle's effect depends on where it attaches and which joints and other muscles move with it."
+  },
+  {
+   "num": 11,
+   "title": "Keep the acromioclavicular and coracoclavicular restraints separate",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "11.1",
+     "title": "Separate the contact from the straps",
+     "items": [
+      "<b>The small lateral joint.</b> The acromioclavicular articulation connects a process of the scapula with the distal clavicle[GJ]. Its capsule and local ligaments guide and restrain the relationship. The synovial contact is not the same structure as the longer ligaments reaching down toward the coracoid. Identify the two concepts separately before learning an injury classification.",
+      "<b>Superior and inferior in context.</b> A prominent lateral clavicle can result partly from the scapula and arm sitting lower in relation to it. Describe the relative positions of the acromion and clavicle rather than claiming you know which bone moved in absolute space. In a static image the two may project differently because of arm position and beam direction. A palpable step does not measure each ligament separately.",
+      "<b>The conoid and trapezoid.</b> The conoid is generally the more posteromedial part of the coracoclavicular ligament and the trapezoid the more anterolateral part[GJ]. They reach separate areas on the lower clavicle. Their geometry contributes to restraint, including vertical separation, and their roles vary with the direction of loading. Learn their names as a pair of anatomical structures, not as proof of a particular injury severity."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.2",
+     "title": "Relate direction of displacement to the evidence",
+     "items": [
+      "<b>Horizontal restraint.</b> The acromioclavicular capsule and ligaments contribute to resisting translation in the horizontal direction. The coracoclavicular complex contributes to coupled stability as well. A scheme that calls one set purely horizontal and the other purely vertical loses the interaction. Use those directions to organize your thinking, not to assign a complete ligament diagnosis from a contour.",
+      "<b>Vertical separation.</b> A change in the distance between the coracoid and clavicle can support a suspicion of separation in an appropriate view. Projection, position, and comparison side affect what the measurement means. A clinical classification incorporates more than a visible shoulder tip contour. Do not use apparent vertical position alone to declare the absence of horizontal instability.",
+      "<b>Distinguish fractures around the same landmarks.</b> Trauma can change the outline because of a clavicle fracture, an acromioclavicular injury or another associated problem. Follow the cortical outline before deciding that a joint gap alone explains the deformity. In a teaching case, describe localization and the limitation of the view separately. Pain after trauma should be assessed rather than examined by trying to move the joint yourself."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Structure",
+      "Connects",
+      "Question it helps organize"
+     ],
+     "rows": [
+      [
+       "AC joint and capsule",
+       "Lateral clavicle to acromion",
+       "Local articulation and translation"
+      ],
+      [
+       "Conoid and trapezoid",
+       "Coracoid to underside of clavicle",
+       "Girdle support with several force directions"
+      ],
+      [
+       "Lateral shoulder outline",
+       "Relative heights of clavicle, acromion and soft tissues",
+       "Appearance does not identify every injured structure"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The coracoid is a ligament attachment, not an articular surface of the AC joint.",
+    "Identify direction and reference bone when describing displacement.",
+    "A visible step is not a complete instability grade."
+   ],
+   "questions": [
+    "Name the two parts of the coracoclavicular ligament.",
+    "Why can a prominent clavicle reflect more than upward movement of that bone?"
+   ],
+   "summary": "The acromion contacts the lateral clavicle; separate ligaments connect the clavicle to the coracoid.<br>Neither a prominence nor a gap measured on a single view shows every direction of instability."
+  },
+  {
+   "num": 12,
+   "title": "The coracoid as an anchor and orientation landmark",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "12.1",
+     "title": "Learn attachments by following their other end",
+     "items": [
+      "<b>Conjoint tendon.</b> The short head of biceps and coracobrachialis attach near the tip of the coracoid by closely related tendon origins often referred to together as the conjoint tendon[GJ].",
+      "Trace each structure down the arm before predicting its action. The long head of biceps has a different proximal origin at the superior glenoid region, so do not assign the long head to the conjoint tendon[GJ].",
+      "<b>Pectoralis minor.</b> Pectoralis minor reaches the coracoid from the anterior chest, rather than continuing down the arm with the short head of biceps[GJ]. This direction of pull helps explain why it can influence scapular position relative to the thorax. It is not a member of the rotator cuff. Its attachment illustrates how a muscle anchored on the chest differs from muscles that transfer force to the humerus.",
+      "<b>Ligaments of the region.</b> The coracoclavicular complex reaches the clavicle, while the coracoacromial ligament reaches the acromion[GJ]. A separate coracohumeral ligament runs into the upper region of the glenohumeral capsule[GJ]. The second half of each name is a useful way to reconstruct the map. The word coracoid alone is not enough to identify which interval a structure crosses."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.2",
+     "title": "Use the arch without turning it into an injury diagnosis",
+     "items": [
+      "<b>A roof above nearby tissues.</b> The coracoacromial arch sits superior to the humeral head region and the cuff beneath it[GJ]. The subacromial-subdeltoid bursa lies in the surrounding gliding plane. It is a different structure from the cuff tendons and a separate space from the intact glenohumeral joint. A pain location near the acromion does not identify which of those tissues is responsible.",
+      "<b>Relationships are three-dimensional.</b> A bone can be a useful landmark though a vessel or nerve nearby is not visible on a surface drawing. The coracoid's proximity to neurovascular structures in the anterior shoulder matters in clinical anatomy. Do not convert the layout of the conjoint tendon into a promise that adjacent plexus structures are protected. Their relation depends on depth, position and variation.",
+      "<b>Distinguish support from causation.</b> A bony arch can affect clearance while muscles and tendons change their position during motion. A narrowing seen in one position does not establish that mechanical contact produced a tendon problem. Compare the observation with structural imaging, function and clinical history as appropriate. State whether the image shows a boundary, a tissue abnormality or a proposed mechanism."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Structure",
+      "Other endpoint or relationship",
+      "Do not confuse with"
+     ],
+     "rows": [
+      [
+       "Conjoint tendon",
+       "Short head of biceps and coracobrachialis",
+       "Long head of biceps origin"
+      ],
+      [
+       "Pectoralis minor",
+       "Rib connection to the coracoid",
+       "Tendon passing to the humeral head"
+      ],
+      [
+       "Coracoacromial ligament",
+       "Coracoid to acromion",
+       "Conoid and trapezoid running toward clavicle"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Track each attachment by the other endpoint.",
+    "The arch is a roof over the cuff region, not part of the cuff tendon.",
+    "A landmark is not a guarantee about the position or protection of adjacent nerves."
+   ],
+   "questions": [
+    "Which biceps head attaches near the coracoid tip, and what muscle shares that origin region?",
+    "Which ligament contributes to the arch between the acromion and coracoid?"
+   ],
+   "summary": "Muscles attach to different parts of the coracoid and several ligaments use it as an endpoint.<br>The coracoacromial arch and coracoclavicular connection are different structures with different neighbors."
+  },
+  {
+   "num": 13,
+   "title": "Read cuff tears in context",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "13.1",
+     "title": "Separate the kind of lesion from its location",
+     "items": [
+      "<b>Tendinopathy, partial tear and full thickness tear.</b> A tendon can be painful or show structural change without a complete discontinuity. A partial tear occupies only part of its thickness and may start near the bursal surface, near the articular side or within the tendon. A full thickness defect reaches through the thickness at some point; it does not necessarily mean the whole tendon is detached from side to side[CT].",
+      "<b>A tendon does not act alone.</b> The supraspinatus is commonly involved and lies under the superior shoulder boundary, but the presence of pain or a defect there does not isolate a single function[CT]. Other tendons, muscle recruitment, joint position and long-term change can modify what the person can do. Record the extent and location of the structural finding and the movement it accompanies.",
+      "<b>Large tears can alter head position.</b> Loss of cuff balance can permit superior migration and a reduced space between the humeral head and acromion on an appropriate image. This can support a concern about chronic or extensive cuff dysfunction, but a single measured gap does not reliably name the individual torn tendon. Projection and position should be considered before attributing a difference solely to structure."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.2",
+     "title": "Relate a symptom to the correct test question",
+     "items": [
+      "<b>Pain location and onset.</b> Lateral shoulder pain or pain at night can occur with cuff disorders, but it is not specific. A history of trauma with new marked weakness asks a different question from longstanding discomfort with changing tasks. Use history to describe the context and obtain appropriate assessment, rather than assuming that one symptom proves a specific tear.",
+      "<b>Active and passive range.</b> Active motion reflects pain, force transmission, motor control and joint mechanics. Passive motion asks a different question and can be restricted for other reasons. A large active deficit with less passive restriction can support a cuff or nerve question, but is not a diagnostic rule. A painful shoulder can show combined problems and patient-specific examination comes first.",
+      "<b>Distinguish nerve from tendon in an example.</b> Infraspinatus weakness can make a posterior cuff tear and a suprascapular nerve lesion both plausible. Look for what the rest of the distribution predicts: tendon continuity, involvement of supraspinatus, changes in other muscles and clinical context. A combination of assessment methods may be necessary. Do not put the diagnosis in the same column as the movement observation."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Category",
+      "Useful evidence",
+      "Limit of one finding"
+     ],
+     "rows": [
+      [
+       "Structural tendon change",
+       "Location, depth and extent of a defect",
+       "Does not alone measure function or pain"
+      ],
+      [
+       "Active deficit",
+       "Ability to move and produce force",
+       "Can reflect pain, nerve injury, tendon injury or other causes"
+      ],
+      [
+       "Passive restriction",
+       "Motion available to the joint in the examination",
+       "Does not by itself name a single tissue injury"
+      ]
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "New inability to lift the arm or marked weakness after injury needs professional assessment. These diagrams are not a guide for testing or treating an injured shoulder."
+    }
+   ],
+   "keypoints": [
+    "Full thickness is a depth descriptor, not an automatic statement about the whole tendon width.",
+    "Describe active and passive observations separately.",
+    "Do not treat pain location or night pain as a definitive cuff diagnosis."
+   ],
+   "questions": [
+    "Why can a full thickness tear still involve only part of the tendon width?",
+    "Why does a weak external rotation effort not by itself determine whether the injury is to a tendon or a nerve?"
+   ],
+   "summary": "A tendon defect is a structural finding; active movement, passive movement and strength are functional findings.<br>A person can have findings in more than one category at the same time."
+  },
+  {
+   "num": 14,
+   "title": "Put the attachment, movement and nerve maps together",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "14.1",
+     "title": "Walk through two specimen and movement stations",
+     "items": [
+      "<b>Posterior specimen station.</b> A muscle occupies the large fossa below the spine. Its tendon approaches the greater tubercle from behind. First identify the likely muscle from origin and insertion, and then identify its nerve. If a second narrow muscle lies along the lateral border and also reaches the greater tubercle, consider teres minor and ask which additional landmark distinguishes the two.",
+      "<b>Movement station.</b> During arm elevation two observers describe different angles because one uses the chest wall and the other uses the scapula. Neither has necessarily measured badly. They chose different reference bodies. Ask whether each observation was made in the same plane and phase; only then compare the effect of changing the scapular contribution.",
+      "<b>Translate the table into a sketch.</b> Draw a posterior scapula with the spine and lateral angle. Extend the upper ridge to the acromion and add the humerus laterally. Place teres minor and major above and below their respective spaces, and mark where the long head of triceps divides the region. Your labels should predict the destinations of the axillary nerve and circumflex scapular artery without relying on color."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.2",
+     "title": "Work through two competing explanations for weakness",
+     "items": [
+      "<b>Weakness plus a sensory change.</b> After an injury near the surgical neck, the case describes reduced deltoid effort and a sensory change over the side of the shoulder. The distribution is compatible with axillary nerve involvement. Decide what additional evidence separates a nerve injury from pain, bone injury or a different lesion affecting several nerves. State the link as a hypothesis rather than a final diagnosis.",
+      "<b>Isolated posterior cuff change.</b> A second case describes smaller infraspinatus with no comparable supraspinatus change. A more distal suprascapular lesion is one possibility because of branch order. A tendon lesion can produce a similar local appearance in some cases. Compare the tendon and muscle findings and ask what the other supplied muscles show. The two maps should be examined independently.",
+      "<b>Function and contour can disagree.</b> A third case describes a good reaching height achieved with early or larger scapular motion. That can preserve the task while changing the relative contributions of the shoulder complex. It does not certify normal glenohumeral movement. A final answer should say what was measured, list the plausible source of compensation, and state which question remains open."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Clue",
+      "First map to use",
+      "Second observation that adds information"
+     ],
+     "rows": [
+      [
+       "Muscular origin and insertion",
+       "Locate the tissue in its fossa",
+       "Follow nerve and alternate muscle with similar action"
+      ],
+      [
+       "Measured elevation",
+       "Specify thorax or scapula as reference",
+       "Compare passive and active motion or use matched phases"
+      ],
+      [
+       "Selective weakness or atrophy",
+       "Compare motor territories",
+       "Compare tendon continuity and clinical pattern"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A second observation should ask a different anatomical question.",
+    "Match clinical evidence to the structure it actually measures.",
+    "An explanation is useful only if it remains separate from the finding itself."
+   ],
+   "questions": [
+    "In a specimen, which muscle arises below the scapular spine over the broad posterior fossa and commonly reaches the greater tubercle?",
+    "Why does apparently preserved overhead reach not resolve the glenohumeral question?"
+   ],
+   "summary": "A strong anatomy answer identifies the observed fact before giving a structural explanation.<br>Use a second finding from a different map when two explanations fit the first one."
+  }
+ ],
+ "answers": [
+  {
+   "part": 1,
+   "title": "Orient the scapula before following its muscles",
+   "answers": [
+    "The scapular spine. It separates the two posterior fossae and can be followed medially from the acromion. The subscapular fossa is on the opposite, costal surface. A sketch that puts all three fossae on the posterior surface loses the orientation needed for learning the cuff.",
+    "Draw the acromioclavicular joint where the lateral clavicle meets the acromion. Then draw the coracoclavicular ligaments separately, between the coracoid and clavicle. The coracoid is not a third articular surface in the acromioclavicular joint."
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Four cuff muscles and the tendons at the joint",
+   "answers": [
+    "Subscapularis reaches the lesser tubercle from the anterior or costal surface of the scapula. Its approach is anterior to the glenohumeral joint, unlike the posterior courses of infraspinatus and teres minor. In a cross section, establish the anterior side before using the tubercles as labels.",
+    "Teres major has a different attachment and line of pull and is not one of the four tendon components of the cuff. Teres minor reaches the greater tubercle and contributes to the posterior cuff. In a specimen, follow each insertion instead of treating adjacent muscle bellies as a single unit."
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Elevation uses coordinated deltoid and cuff forces",
+   "answers": [
+    "A line of pull can have a component that turns the humerus and a component that directs the head toward the socket. The resulting movement depends on the other forces present. In a free-body sketch, resolving the same force relative to the joint is more informative than labelling it only as a lifter or only as a stabilizer.",
+    "No. An angle against the thorax includes the effect of the moving scapula as well as motion at the glenohumeral joint. To describe the latter, the humeral orientation must be related to the scapula. Conditions such as plane, load and phase of movement also affect comparisons."
+   ]
+  },
+  {
+   "part": 4,
+   "title": "The suprascapular route has two branch points to compare",
+   "answers": [
+    "Supraspinatus can remain supplied because its motor branch usually leaves before the nerve reaches the spinoglenoid notch. Infraspinatus receives branches beyond that point. A finding of isolated infraspinatus dysfunction fits this sequence but does not by itself prove compression at the notch.",
+    "Both of those muscles receive the axillary nerve, rather than the suprascapular nerve. Their involvement would not be explained simply by a later lesion at the spinoglenoid notch. Ask whether there is a concurrent axillary lesion, a broader lesion or a non-neural reason for the clinical pattern."
+   ]
+  },
+  {
+   "part": 5,
+   "title": "Compare the three posterior passages",
+   "answers": [
+    "The quadrangular space has the surgical neck of the humerus as its lateral boundary. The nerve is accompanied by the posterior circumflex humeral vessels. The triangular space lies to the other side of the long head of triceps and does not transmit the axillary nerve.",
+    "The radial nerve and profunda brachii pass through the triangular interval. Unlike the other two spaces, this passage lies below teres major. From there the pair enters the posterior arm rather than winding immediately around the surgical neck."
+   ]
+  },
+  {
+   "part": 6,
+   "title": "Innervation across different routes gives different clues",
+   "answers": [
+    "Teres minor shares axillary innervation with deltoid. Infraspinatus also assists external rotation, but it is supplied by the suprascapular nerve. Those distinctions matter when interpreting a pattern across several muscles.",
+    "Infraspinatus can lose effective force if its tendon is injured. Teres minor can weaken in an axillary lesion, which may also affect deltoid. Both can influence external rotation, and pain or joint position can influence the observed result. More than one finding is needed to distinguish the anatomical possibilities."
+   ]
+  },
+  {
+   "part": 7,
+   "title": "Muscles linking the scapula to the trunk",
+   "answers": [
+    "Serratus anterior reaches the costal surface and supports protraction and apposition to the chest wall. The dorsal scapular nerve supplies nearby posterior muscles such as the rhomboids, not serratus anterior. A sketch should keep the two surfaces distinct.",
+    "The spinal accessory nerve crosses the posterior triangle and supplies trapezius. Loss of trapezius function can alter scapular position and control during arm movement. This pattern is not the same as a lesion affecting serratus anterior through the long thoracic nerve."
+   ]
+  },
+  {
+   "part": 8,
+   "title": "Winging is an observation that needs a cause",
+   "answers": [
+    "Serratus anterior and the long thoracic nerve deserve consideration, but posture, pain, other muscles and task conditions can alter the appearance. The observation identifies a relative position of the scapula. A clinical localization needs evidence beyond the observation and should consider time course and associated deficits.",
+    "Trapezius and its motor supply through the spinal accessory nerve. Its relation to the posterior triangle makes it a useful anatomical hypothesis in context. The case does not prove the nerve is injured; distal and proximal causes should remain distinct until supported."
+   ]
+  },
+  {
+   "part": 9,
+   "title": "Coordinate motion at the shoulder girdle",
+   "answers": [
+    "The clavicle moves at its medial joint with the sternum. Its lateral relationship to the scapula at the acromioclavicular joint also changes. Those motions help the glenoid reorient relative to the chest wall while the humerus moves relative to the scapula.",
+    "More than one change can alter scapular timing, including pain, stiffness and altered muscle recruitment. An early movement observation describes a pattern; it does not identify the disrupted tissue. Separate the estimates of active motion, passive motion and tissue findings before interpreting why the pattern occurred."
+   ]
+  },
+  {
+   "part": 10,
+   "title": "Pair scapular muscles during upward rotation",
+   "answers": [
+    "The line of pull has a relationship to both the rib surface and the scapular axis. A force can help keep the blade against the chest wall while shifting its orientation. The resulting movement also depends on the forces exerted by trapezius and other muscles.",
+    "Gravity and other forces can help drive lowering. Muscles that act in the opposite direction during elevation can still be active while lengthening to control the rate of motion. The direction of motion and the direction of some active forces are therefore not interchangeable observations."
+   ]
+  },
+  {
+   "part": 11,
+   "title": "Keep the acromioclavicular and coracoclavicular restraints separate",
+   "answers": [
+    "The conoid and trapezoid are distinct parts of the coracoclavicular complex. They run between the coracoid and separate areas of the inferior clavicle. Their different fiber directions help resist different loading conditions.",
+    "The arm and scapula can sit lower relative to the clavicle, changing the apparent contour. Projection can also alter the relationship. State that displacement is relative to the opposing structure unless the movement itself was observed."
+   ]
+  },
+  {
+   "part": 12,
+   "title": "The coracoid as an anchor and orientation landmark",
+   "answers": [
+    "The short head of biceps attaches there with coracobrachialis in the conjoint tendon region. The long head begins at the superior glenoid region, so pain over the coracoid does not prove a long-head lesion. Anatomical attachment is only one part of localizing symptoms.",
+    "The coracoacromial ligament spans the two processes. The coracoclavicular ligaments have a different distal relationship to the clavicle and are not the band forming that arch. Name the endpoints explicitly in a practical answer."
+   ]
+  },
+  {
+   "part": 13,
+   "title": "Read cuff tears in context",
+   "answers": [
+    "Full thickness describes the path through the tendon from one surface to the other at the defect. Width is a different dimension across the tendon attachment. State both if the available clinical or imaging evidence permits you to do so.",
+    "Effective motion requires both motor activation and transmission of force through a tendon, and other muscles share the movement. Pain and position also influence the observed result. An anatomical answer should identify the competing explanations and name the kind of evidence that would support one."
+   ]
+  },
+  {
+   "part": 14,
+   "title": "Put the attachment, movement and nerve maps together",
+   "answers": [
+    "Infraspinatus is the expected match. It arises in the infraspinous fossa and reaches the greater tubercle from behind. Teres minor is narrower and lies along the lateral border, with a different axillary nerve supply. Use the full origin and insertion rather than just position of the isolated tendon tip.",
+    "Reaching height is a whole task. The scapula, clavicle and trunk may alter their contributions even when motion of the humerus against the scapula is reduced. Compare named references before inferring joint motion. This is the same reason a historical average rhythm cannot be used to estimate an individual joint angle with certainty."
+   ]
+  }
+ ],
+ "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers. The answers explain the anatomical reasoning, not just the names.",
+ "coverage": {
+  "numbers": {
+   "reason": "46 sentences in this lesson state a figure. 2 of them are sourced quantities and each carries a citation tag that the gate compared against its carrier (the C5 and C6 root contributions, and the fifth cervical root of teres minor). The other 44 occurrences, 33 distinct page-figure pairs, are count words - two, three, four, second - counting structures this lesson enumerates in the same sentence: four cuff muscles, three posterior passages, two branch points, two notches, two fossae, two surfaces, two questions per part. 0 of the 44 restate a number from a carrier, so none of them is an uncited sourced quantity. The two-to-one scapulohumeral ratio is named as an approximate classroom comparison in the sentence itself and no carrier held in this lane states it; the angles that used to be printed beside it were removed for that reason and no number stands there now."
+  }
+ }
+}

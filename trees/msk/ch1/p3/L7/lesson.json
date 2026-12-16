@@ -1,0 +1,1295 @@
+{
+  "meta": {
+    "subject": "MSK",
+    "chapter": "Anatomy",
+    "chapter_no": 1,
+    "part": 3,
+    "part_lessons": 18,
+    "lesson": 7,
+    "title": "Knee Joint",
+    "footer_left": "MYE_N  MSK ch1 p3 L7"
+  },
+  "contents": [
+    [
+      "1 The joint and its surfaces",
+      "7 The extensor mechanism"
+    ],
+    [
+      "2 The capsule and the cavity",
+      "8 The bursae and the back of the knee"
+    ],
+    [
+      "3 The menisci",
+      "9 Stability and the directions of injury"
+    ],
+    [
+      "4 The collateral ligaments",
+      "10 The knee in childhood and in sport"
+    ],
+    [
+      "5 The cruciate ligaments",
+      "11 Examining the knee"
+    ],
+    [
+      "6 Locking and the screw-home",
+      "12 Imaging and aspiration"
+    ]
+  ],
+  "intro_box": {
+    "kind": "def",
+    "label": "How to use this lesson",
+    "text": "This lesson takes knee joint in 12 parts. Each part ends with two questions, and the answers are grouped at the end."
+  },
+  "parts": [
+    {
+      "num": 1,
+      "title": "The joint and its surfaces",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "1.1",
+          "title": "What kind of joint it is",
+          "items": [
+            "The knee is a synovial joint between the femur and the tibia, and a second joint between the patella and the femur, and the two share one cavity.",
+            "It is a modified hinge: it flexes and extends, and it rotates a little when it is flexed, which is what allows the foot to turn while the knee is bent.",
+            "It is the largest joint in the body and it carries the whole weight of the body, which is why its surfaces are the thickest cartilage in the body."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figs/surfaces.png",
+          "num": "1.1",
+          "width": "836px",
+          "caption": "The knee opened from the front, with the femoral condyles, the tibial plateaus and the patella labelled, and the medial condyle shown reaching further distally than the lateral, original teaching diagram, not to scale (section 1.1).",
+          "takeaway": "Two rounded condyles on two flat plateaus, and the fit is made by soft tissue."
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The two joints in one cavity explain why a patellar problem can produce an effusion that looks like a tibiofemoral one, and why the patella is examined in every knee that is swollen."
+        },
+        {
+          "type": "section",
+          "n": "1.2",
+          "title": "The surfaces",
+          "items": [
+            "The femoral condyles are rounded and the tibial plateaus are flat, so the two do not fit each other; the menisci and the capsule make up the difference.",
+            "The medial condyle is larger and its articular surface extends further distally, which is why the knee is slightly valgus in a standing adult.",
+            "The tibial plateaus slope backwards by about ten degrees, and the slope is what the cruciate ligaments work against."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Describing the knee as a hinge with a stable fit. The fit is poor by design and stability comes from soft tissue, which is why a knee can dislocate without a fracture."
+        },
+        {
+          "type": "section",
+          "n": "1.3",
+          "title": "Why the shape matters",
+          "items": [
+            "Because the surfaces are incongruent, the contact area moves as the knee bends, and the cartilage is loaded in a different place at each angle.",
+            "Because the plateaus slope, the femur tends to slide backwards as weight is taken, and the anterior cruciate ligament is what stops it.",
+            "Because the joint carries weight through a small area, a small loss of cartilage raises the load on what remains."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The moving contact area is why a meniscal tear and a cartilage defect produce pain at different angles, and why the examination records the angle at which pain appears."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Surface",
+            "Shape",
+            "What follows from it"
+          ],
+          "rows": [
+            [
+              "Femoral condyles",
+              "rounded and convex",
+              "the contact area moves as the knee bends"
+            ],
+            [
+              "Tibial plateaus",
+              "flat and sloping backwards",
+              "the femur tends to slide back, and the cruciate stops it"
+            ],
+            [
+              "Patella",
+              "sesamoid in the quadriceps tendon",
+              "it increases the lever arm of the extensor mechanism"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The knee is a modified hinge with a little rotation when it is flexed.",
+        "The medial condyle reaches further distally, which is why the knee is slightly valgus.",
+        "The tibial plateaus slope backwards by about ten degrees.",
+        "The fit is poor by design, so a knee can dislocate without a fracture."
+      ],
+      "questions": [
+        "Why is the knee described as a joint whose surfaces do not fit?",
+        "What does the backward slope of the tibial plateau have to do with the cruciate ligaments?"
+      ],
+      "summary": "The knee is two joints in one cavity, and its surfaces do not fit each other.<br>Stability comes from the menisci, the ligaments and the capsule, not from the shape of the bone."
+    },
+    {
+      "num": 2,
+      "title": "The capsule and the cavity",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "2.1",
+          "title": "The capsule",
+          "items": [
+            "The capsule is attached above the condyles and below to the tibia, and it is thin where it passes under the extensor mechanism.",
+            "It is deficient behind, where the tendon of popliteus passes through it, and that gap is the route by which a cyst or an effusion can reach the back of the knee.",
+            "It is reinforced by the collateral ligaments on the sides and by the oblique and arcuate popliteal ligaments behind."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The posterior deficiency is why a knee effusion can present as a swelling in the calf, and why a ruptured Baker cyst looks like a deep vein thrombosis."
+        },
+        {
+          "type": "section",
+          "n": "2.2",
+          "title": "The synovial cavity",
+          "items": [
+            "The synovium lines the capsule and covers everything inside the joint that is not cartilage, including the cruciate ligaments.",
+            "The cavity is the largest in the body and it communicates with the suprapatellar bursa above the patella.",
+            "It does not communicate with the proximal tibiofibular joint, which has its own cavity."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The suprapatellar pouch is the space a needle enters when the knee is aspirated, and it is why an effusion is best felt above the patella rather than beside it."
+        },
+        {
+          "type": "section",
+          "n": "2.3",
+          "title": "What the cavity contains",
+          "items": [
+            "A small volume of fluid lubricates the surfaces, and the volume rises within hours of an injury.",
+            "The fluid is produced by the synovium, and its character is diagnostic: clear and straw-coloured in a simple effusion, bloodstained after an injury, turbid in infection.",
+            "Fat droplets in the fluid mean marrow has entered the joint, which means a fracture.",
+            "<b>The cavity is one space, not three.</b> The suprapatellar pouch, the joint itself and the space behind the patella are continuous, which is why fluid injected at one end of the knee can be aspirated at the other."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "An aspiration is worth more than an image in a hot swollen knee, because the fluid answers the question the image cannot."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Fluid",
+            "What it means",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Clear and straw-coloured",
+              "simple effusion",
+              "treat the cause"
+            ],
+            [
+              "Bloodstained",
+              "acute injury or a bleeding disorder",
+              "image and record"
+            ],
+            [
+              "Turbid or purulent",
+              "infection",
+              "aspirate before antibiotics"
+            ],
+            [
+              "Fat droplets",
+              "an intra-articular fracture",
+              "image the bone"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The capsule is reinforced by the collateral and popliteal ligaments.",
+        "The synovium covers the cruciate ligaments because they are inside the joint.",
+        "The suprapatellar bursa communicates with the joint and is where a needle goes.",
+        "Fat droplets in the fluid mean marrow has entered the joint."
+      ],
+      "questions": [
+        "Why is an effusion best felt above the patella?",
+        "Why is the fluid more useful than an image in a hot swollen knee?"
+      ],
+      "summary": "The capsule is thin in front and deficient behind, where popliteus passes through it.<br>The cavity is the largest in the body and it holds the fluid that makes an aspiration diagnostic."
+    },
+    {
+      "num": 3,
+      "title": "The menisci",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "3.1",
+          "title": "Shape and attachment",
+          "items": [
+            "The medial meniscus is C-shaped and the lateral meniscus is more nearly a circle, and both are wedges in section with the thin edge towards the middle of the joint.",
+            "Both are attached at their horns to the intercondylar area of the tibia, and their outer margins are attached to the capsule.",
+            "The medial meniscus is attached to the deep fibres of the medial collateral ligament, and the lateral meniscus is not attached to the lateral ligament."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figs/menisci.png",
+          "num": "3.1",
+          "width": "836px",
+          "caption": "The two menisci seen from above, the medial C-shaped and attached to the capsule and the medial collateral ligament, the lateral more nearly circular and separated from the lateral ligament by popliteus, original teaching diagram, not to scale (section 3.1).",
+          "takeaway": "The medial meniscus is the one that is torn, because it is the one that is tethered."
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The medial attachment is why the medial meniscus is torn far more often than the lateral, and why a medial collateral ligament injury is often a meniscal one as well."
+        },
+        {
+          "type": "section",
+          "n": "3.2",
+          "title": "What they do",
+          "items": [
+            "They deepen the shallow tibial surface and spread the load over a larger area, and they take part of the load off the cartilage at the edge.",
+            "They absorb shock and they help lubricate the joint by spreading fluid over the surfaces.",
+            "They move with the knee: they follow the condyles backwards in flexion, which is why a tear produces a click at a particular angle."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "Removing a meniscus removes the load-sharing, and the cartilage wears faster afterwards, which is why repair is preferred to removal in a young patient."
+        },
+        {
+          "type": "section",
+          "n": "3.3",
+          "title": "Blood supply and healing",
+          "items": [
+            "Only the outer third of each meniscus has a blood supply, from the capsule, and the inner two thirds are nourished by diffusion.",
+            "A tear in the vascular rim can heal after repair; a tear in the inner part cannot.",
+            "The pattern of the tear decides the treatment as much as its position does."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A bucket-handle tear that locks the knee is an emergency for the cartilage, because the displaced fragment damages the surface while it is displaced."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Meniscus",
+            "Shape",
+            "Attachments",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "Medial",
+              "C-shaped",
+              "capsule and the deep medial collateral ligament",
+              "torn most often, and repaired least often"
+            ],
+            [
+              "Lateral",
+              "nearly circular",
+              "capsule, separated from the lateral ligament by popliteus",
+              "more mobile, torn less often"
+            ],
+            [
+              "Both",
+              "wedge in section",
+              "horns to the intercondylar area",
+              "load sharing and lubrication"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The medial meniscus is C-shaped and the lateral one is nearly circular.",
+        "Only the outer third is vascular, so only a tear there can heal.",
+        "The medial meniscus is attached to the deep medial collateral ligament.",
+        "A bucket-handle tear locks the knee and damages cartilage while it is displaced."
+      ],
+      "questions": [
+        "Why is the medial meniscus torn more often than the lateral?",
+        "Why is a repair preferred to a removal in a young patient?"
+      ],
+      "summary": "The menisci deepen a shallow surface and share the load, and only their outer third has a blood supply.<br>The medial one is torn most because it is tethered to the capsule and the medial ligament."
+    },
+    {
+      "num": 4,
+      "title": "The collateral ligaments",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "4.1",
+          "title": "The medial collateral ligament",
+          "items": [
+            "The medial collateral ligament runs from the medial epicondyle of the femur to the medial surface of the tibia, about five centimetres below the joint line.",
+            "It has a superficial and a deep part, and the deep part is attached to the medial meniscus.",
+            "It resists valgus force, and it is the ligament most often injured in sport."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A valgus force with the foot planted tears the medial ligament first, and the same force can then tear the meniscus and the anterior cruciate, which is the unhappy triad."
+        },
+        {
+          "type": "section",
+          "n": "4.2",
+          "title": "The lateral collateral ligament",
+          "items": [
+            "The lateral collateral ligament is a cord from the lateral epicondyle to the head of the fibula, and it is separated from the lateral meniscus by the tendon of popliteus.",
+            "It resists varus force, and it is injured far less often than the medial ligament because the other leg protects it from a blow.",
+            "It is the structure that keeps the knee from opening on the lateral side in a varus strain."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A lateral ligament injury is often part of a more complex injury, and a knee that is unstable in varus is imaged before it is examined again."
+        },
+        {
+          "type": "section",
+          "n": "4.3",
+          "title": "Testing them",
+          "items": [
+            "Valgus stress with the knee at thirty degrees of flexion tests the medial ligament, and varus stress in the same position tests the lateral.",
+            "Testing at full extension adds the cruciate ligaments, because they are taut in extension and slacken as the knee bends.",
+            "The other knee is tested first, so that the examiner knows what normal feels like in that patient.",
+            "The tests are repeated with the patient prone when the leg is thick, because the hamstrings can hold a posterior sag reduced and hide a posterior cruciate injury."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A knee that is unstable in valgus at full extension has a cruciate injury as well, and the finding changes the plan from a brace to a reconstruction."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Test",
+            "Position",
+            "What it tests"
+          ],
+          "rows": [
+            [
+              "Valgus stress at 30 degrees",
+              "flexed 30 degrees",
+              "the medial collateral ligament"
+            ],
+            [
+              "Varus stress at 30 degrees",
+              "flexed 30 degrees",
+              "the lateral collateral ligament"
+            ],
+            [
+              "Valgus stress in full extension",
+              "straight",
+              "the medial ligament and the cruciates"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The medial ligament runs from the epicondyle to the tibia, five centimetres below the joint.",
+        "Its deep part is attached to the medial meniscus.",
+        "The lateral ligament is separated from the lateral meniscus by popliteus.",
+        "Instability in valgus at full extension means a cruciate injury as well."
+      ],
+      "questions": [
+        "What is the unhappy triad, and why do the three structures fail together?",
+        "Why is a knee unstable in valgus at full extension a different problem from one unstable at thirty degrees?"
+      ],
+      "summary": "The medial collateral ligament resists valgus and is injured most often in sport.<br>The lateral ligament is a cord to the fibula, and a knee unstable in varus is imaged before it is examined again."
+    },
+    {
+      "num": 5,
+      "title": "The cruciate ligaments",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "5.1",
+          "title": "The anterior cruciate ligament",
+          "items": [
+            "The anterior cruciate ligament runs from the anterior intercondylar area of the tibia backwards and laterally to the medial surface of the lateral femoral condyle.",
+            "It stops the tibia sliding forwards under the femur, and it resists rotation and hyperextension.",
+            "It is taut in extension and slack in flexion, which is why the knee is tested at thirty degrees when it is examined."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figs/cruciate.png",
+          "num": "5.1",
+          "width": "836px",
+          "caption": "The two cruciate ligaments crossing inside the joint, the anterior running from the front of the tibia backwards and laterally and the posterior from the back of the tibia forwards and medially, original teaching diagram, not to scale (section 5.1).",
+          "takeaway": "They cross because they control the forwards and backwards glide of the tibia, and each is named for where it attaches on the tibia."
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "Most tears happen without contact, on a planted foot with a change of direction, and the patient often hears a pop and cannot say what happened next."
+        },
+        {
+          "type": "section",
+          "n": "5.2",
+          "title": "The posterior cruciate ligament",
+          "items": [
+            "The posterior cruciate ligament runs from the posterior intercondylar area of the tibia forwards and medially to the lateral surface of the medial femoral condyle.",
+            "It stops the tibia sliding backwards, and it is the strongest ligament of the knee.",
+            "It is injured by a blow on the front of the bent knee, as in a dashboard injury."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A posterior cruciate injury is missed more often than an anterior one, because the knee looks stable and the patient can walk."
+        },
+        {
+          "type": "section",
+          "n": "5.3",
+          "title": "What the pair does",
+          "items": [
+            "The two ligaments cross and together they control the forwards and backwards glide of the tibia and the rotation of the knee.",
+            "They work with the menisci and the capsule rather than alone, which is why a single ligament tear does not make the knee dislocate.",
+            "They are inside the joint but outside the synovial cavity, which is why they can be seen on an MRI without contrast."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Testing an anterior cruciate tear with the knee straight. The ligament is taut there and the test is falsely reassuring; the test is done at about thirty degrees."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Ligament",
+            "Attachments",
+            "What it stops",
+            "How it is tested"
+          ],
+          "rows": [
+            [
+              "Anterior cruciate",
+              "front of the tibia to the lateral condyle",
+              "the tibia sliding forwards",
+              "Lachman at 30 degrees"
+            ],
+            [
+              "Posterior cruciate",
+              "back of the tibia to the medial condyle",
+              "the tibia sliding backwards",
+              "posterior drawer at 90 degrees"
+            ],
+            [
+              "Both",
+              "inside the joint, outside the synovium",
+              "rotation and hyperextension",
+              "the two drawer tests together"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The anterior cruciate is taut in extension and slack in flexion.",
+        "Most anterior tears happen without contact, on a planted foot.",
+        "The posterior cruciate is the strongest ligament of the knee.",
+        "A posterior cruciate injury is missed more often because the knee looks stable."
+      ],
+      "questions": [
+        "Why is the anterior cruciate tested with the knee at thirty degrees rather than straight?",
+        "Why is a posterior cruciate tear missed more often than an anterior one?"
+      ],
+      "summary": "The anterior cruciate stops the tibia sliding forwards and the posterior stops it sliding back.<br>Each is named for where it attaches on the tibia, and the anterior is tested at thirty degrees."
+    },
+    {
+      "num": 6,
+      "title": "Locking and the screw-home",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "6.1",
+          "title": "The mechanism",
+          "items": [
+            "As the knee reaches full extension the tibia rotates laterally by about ten degrees on the femur, and the joint is said to lock.",
+            "The rotation happens because the medial condyle is longer and reaches the end of its travel after the lateral one.",
+            "The joint is unlocked by the popliteus muscle, which rotates the tibia medially to start flexion."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A knee that cannot unlock is a knee that cannot flex, and the patient describes it as giving way or as sticking rather than as a block."
+        },
+        {
+          "type": "section",
+          "n": "6.2",
+          "title": "Why it matters",
+          "items": [
+            "The locking position is the most stable position of the knee, and it is the position in which a person can stand without muscle work.",
+            "It is also the position in which the ligaments are most taut, and the position in which a hyperextension injury tears them.",
+            "The mechanism explains why a torn meniscus produces a click at a particular angle rather than pain everywhere."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "Standing with the knee locked costs no quadriceps work, which is why a patient with a weak quadriceps stands with the knee straight and walks with a stiff leg."
+        },
+        {
+          "type": "section",
+          "n": "6.3",
+          "title": "The patella in the mechanism",
+          "items": [
+            "The patella is a sesamoid bone in the tendon of the quadriceps, and it increases the lever arm of the muscle.",
+            "It moves in a groove on the front of the femur, and its movement is controlled by the retinacula on either side.",
+            "The joint between the patella and the femur is loaded most heavily in a deep squat and least in standing."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The load on the patellofemoral joint rises steeply with the angle of knee flexion, which is why stairs and squats are the activities a patient with anterior knee pain avoids."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Position",
+            "What happens",
+            "Consequence"
+          ],
+          "rows": [
+            [
+              "Terminal extension",
+              "the tibia rotates laterally",
+              "the knee locks and stands without muscle work"
+            ],
+            [
+              "Start of flexion",
+              "popliteus rotates the tibia medially",
+              "the knee unlocks"
+            ],
+            [
+              "Deep flexion",
+              "the patella is loaded most",
+              "anterior knee pain appears on stairs and squats"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The medial condyle reaches the end of its travel after the lateral one.",
+        "The locked position is the most stable position and needs no muscle work.",
+        "The patella increases the lever arm of the quadriceps.",
+        "The load on the patellofemoral joint rises steeply with flexion."
+      ],
+      "questions": [
+        "What unlocks the knee, and why does it matter clinically?",
+        "Why does the load on the patellofemoral joint rise as the knee bends?"
+      ],
+      "summary": "The knee locks in extension by a lateral rotation of the tibia of about ten degrees.<br>Popliteus unlocks it, and a knee that cannot unlock cannot flex."
+    },
+    {
+      "num": 7,
+      "title": "The extensor mechanism",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "7.1",
+          "title": "The parts",
+          "items": [
+            "The quadriceps tendon attaches to the upper pole of the patella, and the patellar ligament runs from the lower pole to the tibial tuberosity.",
+            "The medial and lateral retinacula run from the patella to the femur and the tibia and keep it in its groove.",
+            "The mechanism extends the knee, and it works as a chain, so a failure anywhere in it stops extension."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A patient who cannot extend the knee against gravity, with a high patella on the film, has a ruptured quadriceps tendon, while a low patella means a ruptured patellar ligament."
+        },
+        {
+          "type": "section",
+          "n": "7.2",
+          "title": "What fails and where",
+          "items": [
+            "A rupture of the quadriceps tendon happens in an older patient, and a rupture of the patellar ligament in a younger one.",
+            "A patellar fracture is a failure of the same chain, and it is treated by restoring the chain rather than the bone for its own sake.",
+            "An avulsion of the tibial tuberosity happens in an adolescent, in whom the tuberosity is still cartilage."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The history of a stumble with a sudden inability to extend the knee is the history of a ruptured extensor mechanism until it is excluded."
+        },
+        {
+          "type": "section",
+          "n": "7.3",
+          "title": "The patella as a source of pain",
+          "items": [
+            "Pain at the front of the knee can come from the joint surface of the patella, from the retinacula or from the fat pad behind the ligament.",
+            "The examination is by loading the joint in different angles of flexion rather than by feeling for a point of tenderness.",
+            "The treatment is exercise of the quadriceps and the hip abductors, because the patella is controlled from above and from the side."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "Anterior knee pain with a normal film is a problem of loading rather than of structure, and it is treated with a programme rather than with an operation."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Injury",
+            "Who",
+            "Sign"
+          ],
+          "rows": [
+            [
+              "Quadriceps tendon rupture",
+              "older patient",
+              "high patella, no active extension"
+            ],
+            [
+              "Patellar ligament rupture",
+              "younger patient",
+              "low patella, no active extension"
+            ],
+            [
+              "Tibial tuberosity avulsion",
+              "adolescent",
+              "painful lump, extension preserved"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The quadriceps tendon attaches above the patella and the patellar ligament below it.",
+        "A high patella means a quadriceps rupture, a low one a patellar ligament rupture.",
+        "An adolescent avulses the tibial tuberosity rather than tearing the tendon.",
+        "Anterior knee pain is treated with a programme rather than an operation."
+      ],
+      "questions": [
+        "How does the height of the patella tell you which part of the extensor mechanism has failed?",
+        "Why is anterior knee pain treated with exercise rather than with an operation?"
+      ],
+      "summary": "The extensor mechanism is a chain from the quadriceps to the tibial tuberosity.<br>A failure anywhere in it stops extension, and the height of the patella says where the failure is."
+    },
+    {
+      "num": 8,
+      "title": "The bursae and the back of the knee",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "8.1",
+          "title": "The named bursae",
+          "items": [
+            "The suprapatellar bursa lies between the femur and the quadriceps tendon, and it communicates with the joint.",
+            "The prepatellar bursa lies in front of the patella and does not communicate with the joint, and it is the one that swells in a person who kneels for work.",
+            "The superficial and deep infrapatellar bursae lie below the patella, and the pes anserine bursa lies on the medial side of the tibia."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A swelling in front of the patella that does not move when the knee is flexed is a prepatellar bursitis, and a swelling that moves is an effusion."
+        },
+        {
+          "type": "section",
+          "n": "8.2",
+          "title": "The back of the knee",
+          "items": [
+            "The popliteal fossa is bounded above by the hamstrings and below by the heads of gastrocnemius, and it contains the popliteal vessels and the tibial and common peroneal nerves.",
+            "The gastrocnemio-semimembranosus bursa lies between the medial head of gastrocnemius and the semimembranosus tendon, and it communicates with the joint in many people.",
+            "That communication is what allows fluid from the joint to fill the bursa and produce a swelling in the calf."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A ruptured Baker cyst produces a calf that is swollen, painful and tender, and it is the commonest mimic of a deep vein thrombosis."
+        },
+        {
+          "type": "section",
+          "n": "8.3",
+          "title": "What a swelling behind the knee can be",
+          "items": [
+            "A Baker cyst, an aneurysm of the popliteal artery, a nerve sheath tumour and a lymph node all produce a swelling in the same place.",
+            "The pulse and the position of the swelling separate them, and an ultrasound settles it.",
+            "A pulsatile swelling is imaged before anything is aspirated."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A popliteal aneurysm that is mistaken for a cyst and aspirated is a disaster, which is why the pulse is felt before the needle."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Swelling",
+            "Relation to the joint",
+            "How to tell it"
+          ],
+          "rows": [
+            [
+              "Prepatellar bursitis",
+              "separate",
+              "it stays in front of the patella when the knee flexes"
+            ],
+            [
+              "Effusion",
+              "in the joint",
+              "it moves and fills the suprapatellar pouch"
+            ],
+            [
+              "Baker cyst",
+              "communicates",
+              "it is behind the knee and in the calf"
+            ],
+            [
+              "Popliteal aneurysm",
+              "separate",
+              "it pulsates, and it is imaged before any needle"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A prepatellar swelling that does not move with the knee is a bursitis.",
+        "The gastrocnemio-semimembranosus bursa communicates with the joint in many people.",
+        "A ruptured Baker cyst mimics a deep vein thrombosis.",
+        "A pulsatile swelling is imaged before it is aspirated."
+      ],
+      "questions": [
+        "How do you tell a prepatellar bursitis from an effusion?",
+        "Why is a Baker cyst dangerous to mistake for a deep vein thrombosis?"
+      ],
+      "summary": "The bursae in front of the patella do not communicate with the joint, and the suprapatellar one does.<br>A swelling in the calf after a knee effusion is a Baker cyst until proven otherwise."
+    },
+    {
+      "num": 9,
+      "title": "Stability and the directions of injury",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "9.1",
+          "title": "The four directions",
+          "items": [
+            "A valgus force injures the medial side, a varus force the lateral side, a force from the front the posterior cruciate and a twisting force the menisci and the anterior cruciate.",
+            "The direction of the force and the position of the foot at the moment of injury predict the structures that are damaged.",
+            "Most injuries combine two directions, which is why a single ligament tear is less common than a pattern."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The history of the injury is worth as much as the examination, and it is taken before the knee is touched."
+        },
+        {
+          "type": "section",
+          "n": "9.2",
+          "title": "The patterns",
+          "items": [
+            "A blow to the outside of the knee tears the medial structures, and if it continues it tears the anterior cruciate and the medial meniscus.",
+            "A twist on a planted foot tears the meniscus or the anterior cruciate, depending on whether the foot is fixed and the body turns or the other way round.",
+            "A fall onto the front of the bent knee drives the tibia backwards and tears the posterior cruciate."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The pattern is what the operation is planned for, and the examination is recorded in the terms the surgeon will use: which structure, which grade, which direction."
+        },
+        {
+          "type": "section",
+          "n": "9.3",
+          "title": "Dislocation",
+          "items": [
+            "A knee dislocation is a dislocation of the tibiofemoral joint, and it injures several ligaments at once.",
+            "The popliteal artery runs directly behind the joint and is tethered at both ends, so it is torn in a proportion of dislocations.",
+            "The common peroneal nerve is injured in about a fifth of them."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A dislocated knee is reduced and the pulses are checked and rechecked, because an arterial injury can present hours later with a knee that looks well."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Force",
+            "Structures injured",
+            "The test that shows it"
+          ],
+          "rows": [
+            [
+              "Valgus",
+              "medial collateral ligament, medial meniscus, anterior cruciate",
+              "valgus stress at 30 degrees"
+            ],
+            [
+              "Varus",
+              "lateral collateral ligament, lateral capsule",
+              "varus stress at 30 degrees"
+            ],
+            [
+              "Blow on the front of the bent knee",
+              "posterior cruciate",
+              "posterior drawer at 90 degrees"
+            ],
+            [
+              "Twist on a planted foot",
+              "meniscus or anterior cruciate",
+              "McMurray and Lachman"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Valgus injures the medial side, varus the lateral, a frontal blow the posterior cruciate.",
+        "Most injuries combine two directions and produce a pattern.",
+        "The popliteal artery is tethered and is torn in a proportion of dislocations.",
+        "The common peroneal nerve is injured in about a fifth of dislocations."
+      ],
+      "questions": [
+        "Why is the history of the injury worth as much as the examination?",
+        "Why is a dislocated knee an emergency even when the pulses are present?"
+      ],
+      "summary": "The direction of the force and the position of the foot predict the structures that are injured.<br>A dislocated knee threatens the popliteal artery, and the pulses are checked and rechecked."
+    },
+    {
+      "num": 10,
+      "title": "The knee in childhood and in sport",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "10.1",
+          "title": "The growing knee",
+          "items": [
+            "The distal femoral and proximal tibial growth plates are open until the late teens, and they are the weakest part of the knee in that period.",
+            "A twisting injury in a child tears the growth plate or avulses a tuberosity rather than tearing a ligament.",
+            "Osgood-Schlatter disease is traction on the tibial tuberosity apophysis, and it settles as the apophysis closes."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A child with a swollen knee and no history of injury is imaged for a growth plate injury before anything else is considered."
+        },
+        {
+          "type": "section",
+          "n": "10.2",
+          "title": "The sporting knee",
+          "items": [
+            "Most sporting injuries are non-contact, and they happen at the moment of a change of direction or a landing.",
+            "The anterior cruciate is torn most often in sports that involve pivoting, and more often in women than in men for reasons that are partly anatomical and partly hormonal.",
+            "Prevention programmes that train landing and cutting reduce the rate, which makes them worth teaching."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The patient's sport decides the treatment as much as the examination does, because a torn anterior cruciate in a pivoting athlete is not the same problem as in a cyclist."
+        },
+        {
+          "type": "section",
+          "n": "10.3",
+          "title": "The older knee",
+          "items": [
+            "Degeneration of the knee begins in the cartilage and shows first as narrowing of the joint space on a weight-bearing film.",
+            "The menisci degenerate with age, so a tear in an older knee is often part of the degeneration rather than the cause of the pain.",
+            "The treatment of a degenerate knee is exercise and weight management before it is an operation."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A degenerate meniscal tear in an older patient is treated with a programme first, because removing the meniscus from an arthritic knee makes the arthritis worse."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Patient",
+            "What fails first",
+            "What the plan is"
+          ],
+          "rows": [
+            [
+              "Child",
+              "the growth plate or the apophysis",
+              "protect and observe"
+            ],
+            [
+              "Young athlete",
+              "the anterior cruciate or the meniscus",
+              "reconstruction or repair if unstable"
+            ],
+            [
+              "Older patient",
+              "the cartilage, and the meniscus with it",
+              "exercise and weight before operation"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The growth plates are the weakest part of the knee until the late teens.",
+        "Osgood-Schlatter disease is traction on the tibial tuberosity apophysis.",
+        "Most sporting tears are non-contact and happen on a change of direction.",
+        "A degenerate meniscal tear is treated with a programme before an operation."
+      ],
+      "questions": [
+        "Why does a child tear a growth plate rather than a ligament?",
+        "Why is a degenerate meniscal tear in an older patient not treated by removing the meniscus?"
+      ],
+      "summary": "In a child the growth plate fails before the ligament does.<br>In an adult the sport decides the treatment, and in an older knee degeneration comes first."
+    },
+    {
+      "num": 11,
+      "title": "Examining the knee",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "11.1",
+          "title": "Look and feel",
+          "items": [
+            "Look at the alignment, the swelling, the scars and the way the patient stands and walks.",
+            "Feel for warmth, for an effusion with a patellar tap, and for tenderness along the joint line.",
+            "Measure the quadriceps, because wasting is visible within weeks of an injury and it is part of the record."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The joint line is felt with the knee flexed to ninety degrees, because that is the position in which the menisci come to the front where they can be reached."
+        },
+        {
+          "type": "section",
+          "n": "11.2",
+          "title": "Move and test",
+          "items": [
+            "Measure flexion and extension, and record any loss of extension as a number, because it is the finding that limits function.",
+            "Test the collateral ligaments in valgus and varus at thirty degrees, and the cruciates with the Lachman test and the posterior drawer.",
+            "Test the menisci by rotating the flexed knee with the foot fixed, and record whether the click is felt or heard."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The Lachman test is done at thirty degrees and it is the most sensitive test of the anterior cruciate, so it is done first and its result is written down."
+        },
+        {
+          "type": "section",
+          "n": "11.3",
+          "title": "What is recorded",
+          "items": [
+            "The range, the ligaments tested and their grade, the effusion and the site of tenderness.",
+            "The findings are dated and signed, because a knee is examined more than once and the change is the evidence.",
+            "The patient's sport and their expectation are recorded with the findings, because the plan depends on both."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A record that says \"knee unstable\" and nothing else cannot be used by the next examiner, and the patient is asked to describe the giving way in their own words instead."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Test",
+            "What it examines",
+            "How it is done"
+          ],
+          "rows": [
+            [
+              "Patellar tap",
+              "effusion",
+              "fluid is milked from the pouch and the patella is tapped"
+            ],
+            [
+              "Lachman",
+              "anterior cruciate",
+              "the tibia is drawn forwards at 30 degrees"
+            ],
+            [
+              "Posterior drawer",
+              "posterior cruciate",
+              "the tibia is pushed backwards at 90 degrees"
+            ],
+            [
+              "McMurray",
+              "meniscus",
+              "the flexed knee is rotated with the foot fixed"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The joint line is felt with the knee flexed to ninety degrees.",
+        "Loss of extension is recorded as a number because it limits function.",
+        "The Lachman test is done at thirty degrees.",
+        "The findings are dated and signed, because the change is the evidence."
+      ],
+      "questions": [
+        "Why is the joint line felt with the knee flexed rather than straight?",
+        "Why is loss of extension recorded as a number?"
+      ],
+      "summary": "The knee is examined by looking, feeling, moving and stressing, in that order.<br>The Lachman test is done first because it is the most sensitive test of the anterior cruciate."
+    },
+    {
+      "num": 12,
+      "title": "Imaging and aspiration",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "12.1",
+          "title": "The plain film",
+          "items": [
+            "The film is taken weight-bearing, because a joint space that looks normal lying down may be narrowed when the knee carries weight.",
+            "The views are an anteroposterior, a lateral and a skyline of the patella, and each answers a different question.",
+            "A film is taken before an MRI in every knee, because it may show the cause and it always shows the bone the surgeon will work on."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A knee that cannot be examined because of pain is imaged first, and the film is repeated after the effusion has been aspirated."
+        },
+        {
+          "type": "section",
+          "n": "12.2",
+          "title": "The MRI",
+          "items": [
+            "The MRI shows the ligaments, the menisci, the cartilage and the bone marrow, and it is the test that answers the soft tissue question.",
+            "It is read with the examination in mind, because an abnormal meniscus on an MRI in an older knee may not be the cause of the pain.",
+            "A normal MRI in a knee that is clinically unstable does not overrule the examination."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "An MRI is not a substitute for the Lachman test, and a report that reads \"anterior cruciate intact\" in a knee that translates is a reason to examine again rather than to reassure."
+        },
+        {
+          "type": "section",
+          "n": "12.3",
+          "title": "Aspiration",
+          "items": [
+            "The needle enters the suprapatellar pouch from the lateral side, with the knee extended and the skin prepared.",
+            "The fluid is sent for culture when the knee is hot, and for crystal analysis when the diagnosis is gout.",
+            "Blood in the fluid means an acute injury or a bleeding disorder, and fat droplets mean a fracture."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A hot swollen knee is aspirated before antibiotics are given, because the fluid is the only evidence of the organism and it is lost once treatment starts."
+        },
+        {
+          "type": "section",
+          "n": "12.4",
+          "title": "What each test is for",
+          "items": [
+            "<b>The film answers the bone question.</b> It shows the fracture, the loose body and the joint space, and it is taken in every knee before anything else.",
+            "<b>The MRI answers the soft tissue question.</b> It is ordered when the examination has already found a ligament or a meniscus to explain, not as a search for something to blame.",
+            "<b>The aspiration answers the fluid question.</b> It is done when the knee is hot, when the diagnosis is gout, or when the swelling followed an injury with a fracture on the film.",
+            "<b>None of them answers the question the patient asks.</b> That is answered by the examination and by what the patient wants to go back to doing, and the tests are there to support the plan rather than to make it."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Test",
+            "What it shows",
+            "When it is done"
+          ],
+          "rows": [
+            [
+              "Weight-bearing film",
+              "joint space, alignment, bone",
+              "first, in every knee"
+            ],
+            [
+              "MRI",
+              "ligaments, menisci, cartilage, marrow",
+              "when the soft tissue question remains"
+            ],
+            [
+              "Aspiration",
+              "blood, fat, crystals, organisms",
+              "when the knee is hot or acutely swollen"
+            ]
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A knee that has been aspirated is examined again the next day: the relief of pressure tells you the effusion was the cause of the pain, and a knee that is still tight means the fluid has re-formed or the diagnosis is wrong."
+        }
+      ],
+      "keypoints": [
+        "Anteroposterior, lateral and skyline views answer different questions.",
+        "A film is taken before an MRI in every knee.",
+        "A normal MRI does not overrule an unstable examination.",
+        "Blood means injury, fat droplets mean fracture, turbidity means infection."
+      ],
+      "questions": [
+        "Why is the plain film taken weight-bearing?",
+        "Why is a hot knee aspirated before antibiotics are given?"
+      ],
+      "summary": "The plain film is taken weight-bearing, and the MRI answers the soft tissue question.<br>The hot knee is aspirated before antibiotics, because the fluid is the evidence."
+    }
+  ],
+  "answers": [
+    {
+      "part": 1,
+      "title": "The joint and its surfaces",
+      "answers": [
+        "Because the femoral condyles are rounded and the tibial plateaus are flat, so the two touch over a small area that moves as the knee bends, and the menisci and the capsule make up the difference rather than the bone.",
+        "The slope makes the femur slide backwards on the tibia as weight is taken, and the anterior cruciate ligament is the structure that stops it, which is why the ligament is loaded in every step."
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The capsule and the cavity",
+      "answers": [
+        "Because the suprapatellar bursa communicates with the joint and is the part of the cavity that distends first, so the fluid collects there before it can be seen at the sides of the patella.",
+        "Because the fluid identifies the organism and the crystals, and the image cannot, and the evidence is lost once antibiotics are started, so the needle comes first."
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The menisci",
+      "answers": [
+        "Because it is tethered to the capsule and to the deep fibres of the medial collateral ligament, so it cannot move out of the way of a force that the lateral meniscus escapes by moving.",
+        "Because the meniscus shares the load across the joint, and a knee without one wears its cartilage faster, so the tissue is worth keeping if the tear is in the vascular rim where it can heal."
+      ]
+    },
+    {
+      "part": 4,
+      "title": "The collateral ligaments",
+      "answers": [
+        "A valgus force on a planted foot tears the medial collateral ligament, the medial meniscus and the anterior cruciate, because the three are tethered to each other and to the same side of the joint.",
+        "Because at full extension the cruciate ligaments are taut and add their restraint, so instability there means they are torn as well, which changes the plan from a brace to a reconstruction."
+      ]
+    },
+    {
+      "part": 5,
+      "title": "The cruciate ligaments",
+      "answers": [
+        "Because the ligament is taut in full extension, so a knee tested straight feels stable even when the ligament is torn, while at thirty degrees it is slack and the tibia can be drawn forwards.",
+        "Because the knee looks stable, the patient can walk, and the tibia sits back only slightly, so the finding is a small step rather than a frank instability unless the drawer test is done deliberately."
+      ]
+    },
+    {
+      "part": 6,
+      "title": "Locking and the screw-home",
+      "answers": [
+        "The popliteus muscle, which rotates the tibia medially out of the locked position, and it matters because a knee that cannot unlock cannot flex, which the patient describes as sticking or giving way rather than as a block.",
+        "Because the quadriceps pulls the patella into the groove with a force that rises as the angle increases, so the joint surface is compressed hardest in a squat and least in standing."
+      ]
+    },
+    {
+      "part": 7,
+      "title": "The extensor mechanism",
+      "answers": [
+        "Because the patella is pulled upwards by the quadriceps and downwards by the patellar ligament, so losing the pull from above lets it sit high, and losing the tether below lets it sit low.",
+        "Because the pain comes from the way the joint is loaded rather than from a structure that can be removed, and training the quadriceps and the hip abductors changes the load, which an operation cannot do."
+      ]
+    },
+    {
+      "part": 8,
+      "title": "The bursae and the back of the knee",
+      "answers": [
+        "By flexing the knee: a prepatellar swelling stays in front of the patella and does not move, while an effusion moves into the suprapatellar pouch and the patella floats.",
+        "Because the two look the same and are treated in opposite ways: a thrombosis is anticoagulated and a cyst is not, and the anticoagulation of a ruptured cyst produces a calf haematoma, so an ultrasound is done before treatment."
+      ]
+    },
+    {
+      "part": 9,
+      "title": "Stability and the directions of injury",
+      "answers": [
+        "Because the direction of the force and the position of the foot at the moment of injury predict which structures were loaded, and the examination then confirms a pattern the examiner already expects.",
+        "Because the popliteal artery is tethered above and below the joint and can be injured without losing its pulse at first, so the pulses are checked repeatedly and the limb is watched rather than examined once."
+      ]
+    },
+    {
+      "part": 10,
+      "title": "The knee in childhood and in sport",
+      "answers": [
+        "Because the cartilage of the growth plate is weaker than the ligament and the bone on either side of it, so a force that would tear a ligament in an adult separates the plate in a child.",
+        "Because the meniscus is already part of a degenerate joint, and removing it removes the load-sharing that is left, which makes the arthritis progress faster rather than relieving it."
+      ]
+    },
+    {
+      "part": 11,
+      "title": "Examining the knee",
+      "answers": [
+        "Because flexion brings the anterior horns of the menisci to the front of the joint where they can be reached, while in extension they are drawn back under the condyles.",
+        "Because it is the finding that limits walking, standing and climbing, and a number shows whether it is improving, while \"stiff\" does not."
+      ]
+    },
+    {
+      "part": 12,
+      "title": "Imaging and aspiration",
+      "answers": [
+        "Because a joint space that looks normal with the leg lying on a couch may be narrowed when the knee carries the weight of the body, and the narrowing is the sign of cartilage loss; the film taken lying down can therefore look normal in a knee that is already arthritic. A single view is not enough either, because the medial and lateral compartments narrow at different rates.",
+        "Because the fluid is the only evidence of the organism, and once antibiotics are in the blood the culture is sterile and the diagnosis is lost, so the needle comes first and the drug follows it, and the fluid also shows the crystals that make the diagnosis of gout. A knee that is hot and already treated with antibiotics cannot be diagnosed from the fluid afterwards, and the patient carries an unproven diagnosis."
+      ]
+    }
+  ],
+  "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers. The answers explain the anatomical reasoning, not just the names."
+}

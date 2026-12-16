@@ -1,0 +1,1243 @@
+{
+ "meta": {
+  "subject": "MSK",
+  "chapter": "Anatomy",
+  "chapter_no": 1,
+  "part": 3,
+  "part_lessons": 18,
+  "lesson": 1,
+  "title": "Pelvis and Hip Bones",
+  "footer_left": "MYE_N  MSK ch1 p3 L1"
+ },
+ "contents": [
+  [
+   "1 One hip bone made of three",
+   "7 How the male and female pelvis differ"
+  ],
+  [
+   "2 The ilium and the lines on it",
+   "8 Brim, inlet, outlet and the diameters"
+  ],
+  [
+   "3 The ischium and the two notches",
+   "9 The landmarks you can feel"
+  ],
+  [
+   "4 The pubis and the symphysis",
+   "10 Injuries of the pelvic ring"
+  ],
+  [
+   "5 The acetabulum and its two columns",
+   "11 A hip fracture is not a pelvic fracture"
+  ],
+  [
+   "6 The ring and its joints",
+   "12 Development, ossification and the growing pelvis"
+  ]
+ ],
+ "intro_box": {
+  "kind": "def",
+  "label": "How to use this lesson",
+  "text": "This lesson takes pelvis and hip bones in 12 parts. Each part ends with two questions, and the answers are grouped at the end."
+ },
+ "parts": [
+  {
+   "num": 1,
+   "title": "One hip bone made of three",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "1.1",
+     "title": "The three parts and the socket they make",
+     "items": [
+      "The hip bone is the ilium above, the ischium behind and below, and the pubis in front, and the three fuse at the acetabulum, which is the socket the femoral head sits in [OS4].",
+      "The acetabulum is a bony ring formed by the fusion of those three bones, so the socket is not a separate bone and cannot be described apart from them [OS4].",
+      "Until the triradiate cartilage closes, the three parts meet in cartilage at the socket's floor, and the seam is the shape of a three-pointed star on an AP film [OS4].",
+      "<b>Each part has a body and a process.</b> The ilium has a body and a wide wing, the ischium a body and a ramus, and the pubis a body with a superior and an inferior ramus; the names follow the shapes [OS4].",
+      "<b>Three openings are framed by the bone and its ligaments.</b> The obturator foramen is closed in life by the obturator membrane, and the greater and lesser sciatic notches become foramina only when the sacrotuberous and sacrospinous ligaments cross them [OS4].",
+      "<b>The bone has a right way up.</b> The anterior superior iliac spine, the pubic tubercle, the ischial tuberosity and the rim of the acetabulum are the four points that tell you which way the bone faces when it is on the table [OS4].",
+      "<b>The socket faces out, forward and down.</b> The acetabulum looks laterally, anteriorly and inferiorly, and the bone rests on its three points of support only when the socket faces that way [OS4]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/hipbone.png",
+     "num": "1.1",
+     "width": "836px",
+     "caption": "The hip bone from the lateral side, with the ilium above, the ischium below and behind and the pubis in front, all three meeting at the acetabulum, original teaching diagram, not to scale (section 1.1).",
+     "takeaway": "One bone with three parts, and the socket at the meeting point."
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A fracture that crosses the triradiate cartilage in a child is an injury of the whole socket, not a simple pelvic fracture, and it needs the same respect as an acetabular fracture in an adult."
+    },
+    {
+     "type": "section",
+     "n": "1.2",
+     "title": "What each part gives",
+     "items": [
+      "The ilium gives the crest, the two fossae, the gluteal lines and the auricular surface that meets the sacrum [OS4].",
+      "The ischium gives the tuberosity that carries the body when sitting and the spine that separates the two sciatic notches [OS4].",
+      "The pubis gives the body, the symphysis, the pubic crest and tubercle, and the anterior border of the obturator foramen [OS4]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The ischial tuberosity is the origin of the hamstrings, so a sudden pull there in a sprinter is an injury at a muscle origin and not a hip joint problem."
+    },
+    {
+     "type": "section",
+     "n": "1.3",
+     "title": "Why the arrangement matters",
+     "items": [
+      "Load passes from the spine through the sacroiliac joints into the ilium and then through the socket into the femur, and the anterior part of the ring holds the two sides together [OS4].",
+      "The bone is thin in the iliac blade and thick at the socket and the ischial tuberosity, and fractures follow the thin parts [OS4]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Calling the hip bone the pelvis. The pelvis is the ring made of both hip bones, the sacrum and the coccyx, and a fracture of one hip bone is a fracture of the ring."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Part of the hip bone",
+      "What it gives",
+      "Where it fails"
+     ],
+     "rows": [
+      [
+       "Ilium",
+       "crest, fossae, gluteal lines, auricular surface",
+       "the thin blade, and avulsion at the anterior spines"
+      ],
+      [
+       "Ischium",
+       "tuberosity, spine, the two notches",
+       "avulsion at the tuberosity, and the ramus in the elderly"
+      ],
+      [
+       "Pubis",
+       "body, crest, tubercle, symphysis, obturator foramen",
+       "the rami, and diastasis at the symphysis"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The hip bone is the ilium, ischium and pubis fused at the acetabulum, and the socket is made of all three.",
+    "Each part gives named landmarks that predict where it fractures.",
+    "The pelvis is the ring of both hip bones, the sacrum and the coccyx, not one bone."
+   ],
+   "questions": [
+    "Why is the acetabulum described as a ring of three bones rather than as a socket in the ilium?",
+    "What does the triradiate cartilage tell you about an acetabular fracture in a child?"
+   ],
+   "summary": "The hip bone is the ilium above, the ischium behind and below, and the pubis in front, fused at the socket.<br>Each part keeps its own name because each carries its own surface and its own attachments."
+  },
+  {
+   "num": 2,
+   "title": "The ilium and the lines on it",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "2.1",
+     "title": "Crest and spines",
+     "items": [
+      "The iliac crest runs from the anterior superior spine to the posterior superior spine, and its highest point lies at the level of the fourth lumbar vertebra [OS4].",
+      "The anterior superior iliac spine is palpable and gives attachment to the inguinal ligament and to sartorius; the anterior inferior spine gives origin to the straight head of rectus femoris [OS4].",
+      "The posterior superior iliac spine lies under the skin dimples and marks the level of the sacroiliac joint [OS4]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The anterior superior spine is the lateral end of the inguinal ligament and the surface landmark for the L4-L5 interspace, which is why it is used before a lumbar puncture."
+    },
+    {
+     "type": "section",
+     "n": "2.2",
+     "title": "The fossae and the gluteal lines",
+     "items": [
+      "The iliac fossa is the smooth inner surface where iliacus arises, and it is continuous below with the iliac part of the arcuate line [OS4].",
+      "The outer surface carries the anterior, posterior and inferior gluteal lines, which mark the attachments of gluteus minimus and medius [OS4].",
+      "The arcuate line runs from the auricular surface down and forward to the pubis and divides the false pelvis above from the true pelvis below [OS4]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Reading the arcuate line as a fracture on a plain film. It is a ridge with a constant course, and it is on every normal film."
+    },
+    {
+     "type": "section",
+     "n": "2.3",
+     "title": "The auricular surface and what it carries",
+     "items": [
+      "The auricular surface is the ear-shaped articular area for the sacrum, covered in life by cartilage and held by a joint that is part synovial and part fibrous [OS4].",
+      "Behind it the iliac tuberosity gives attachment to the interosseous sacroiliac ligaments, which are the real source of the joint's strength [OS4]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The sacroiliac joint is where the earliest radiographic change of ankylosing spondylitis appears, and it is a common site of pain in pregnancy when the ligaments soften."
+    },
+    {
+     "type": "section",
+     "n": "2.4",
+     "title": "The blade as a graft and the crest as a donor site",
+     "items": [
+      "<b>The iliac crest is the standard source of bone graft.</b> Cancellous bone is taken from between the two tables of the blade behind the anterior superior spine, because the site is superficial, the volume is large and the bone is mostly trabecular [OS4].",
+      "<b>The harvest has consequences that are taught with it.</b> The lateral femoral cutaneous nerve runs across the blade to the skin of the thigh, and an injury there leaves numbness that the patient notices long after the graft has taken [OS4].",
+      "<b>The posterior crest is used when more bone is needed.</b> The same blade, approached from behind, gives a larger volume with less pain on walking, which is why the site is chosen before the operation rather than during it [OS4]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Landmark",
+      "Level or attachment",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Iliac crest",
+       "highest point at L4",
+       "landmark for the lumbar interspace"
+      ],
+      [
+       "Anterior superior spine",
+       "inguinal ligament and sartorius",
+       "lateral end of the ligament"
+      ],
+      [
+       "Posterior superior spine",
+       "dimples, sacroiliac level",
+       "marks S2"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The crest's highest point is at L4 and the anterior superior spine is the lateral end of the inguinal ligament.",
+    "The gluteal lines mark the attachments of gluteus minimus and medius.",
+    "The arcuate line divides the false from the true pelvis and is normal, not a fracture."
+   ],
+   "questions": [
+    "Why is the arcuate line a trap on a plain film?",
+    "What attaches to the anterior inferior iliac spine, and what does that explain?"
+   ],
+   "summary": "The ilium gives the crest, the fossae and the auricular surface for the sacrum.<br>Its lines are constant, and one of them is mistaken for a fracture."
+  },
+  {
+   "num": 3,
+   "title": "The ischium and the two notches",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "3.1",
+     "title": "Body, tuberosity and ramus",
+     "items": [
+      "The ischial tuberosity is the bone felt when sitting, and the hamstrings arise from its upper part while adductor magnus arises from its lower part [OS4].",
+      "The ischial spine projects back and medially between the greater and lesser sciatic notches and gives attachment to the sacrospinous ligament [OS4].",
+      "The ramus of the ischium runs forward and joins the inferior ramus of the pubis, and the two together close the obturator foramen [OS4]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The pudendal nerve crosses the ischial spine and then turns back through the lesser sciatic foramen, and that turn is the target of a pudendal block."
+    },
+    {
+     "type": "section",
+     "n": "3.2",
+     "title": "The notches become foramina",
+     "items": [
+      "The greater sciatic notch is closed above by the sacrospinous ligament and behind by the sacrotuberous ligament to become the greater sciatic foramen [OS4].",
+      "The lesser sciatic foramen lies below the sacrospinous ligament and transmits the tendon of obturator internus and the pudendal nerve [OS4]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Calling the notches foramina in the bone. They are gaps in the bone that ligaments close, and the difference explains why a ligament injury changes what passes through."
+    },
+    {
+     "type": "section",
+     "n": "3.3",
+     "title": "What fails here",
+     "items": [
+      "An avulsion of the ischial tuberosity happens at the apophysis in an adolescent during a sprint start, and the hamstrings pull the fragment down [OS4].",
+      "An ischiopubic ramus fracture in an older patient is a low-energy ring injury and is often the only finding after a fall [OS4]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "In an older patient with groin pain after a fall and a normal hip film, look at the rami again on the film you already have."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Structure",
+      "What it carries or attaches",
+      "Clinical consequence"
+     ],
+     "rows": [
+      [
+       "Ischial tuberosity",
+       "hamstrings, adductor magnus",
+       "avulsion in a sprint start"
+      ],
+      [
+       "Ischial spine",
+       "sacrospinous ligament",
+       "pudendal nerve crosses it"
+      ],
+      [
+       "Ischiopubic ramus",
+       "nothing, it is a strut",
+       "low-energy fracture in the elderly"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The ischial tuberosity is the origin of the hamstrings and the site of an adolescent avulsion.",
+    "The ischial spine gives attachment to the sacrospinous ligament and is the landmark for a pudendal block.",
+    "The greater and lesser sciatic foramina are made by ligaments, not by bone."
+   ],
+   "questions": [
+    "Why does a pudendal block aim at the ischial spine?",
+    "What makes an ischial tuberosity avulsion a bone injury rather than a muscle strain?"
+   ],
+   "summary": "The ischium carries the sitting surface and the spine between the two notches.<br>The notches are gaps closed by ligaments, and what passes through them depends on those ligaments."
+  },
+  {
+   "num": 4,
+   "title": "The pubis and the symphysis",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "4.1",
+     "title": "Body and rami",
+     "items": [
+      "The body of the pubis bears the pubic crest and the pubic tubercle, and the tubercle is the medial attachment of the inguinal ligament [OS4].",
+      "The superior ramus runs up and back to the acetabulum and carries the obturator groove on its under surface, along which the obturator vessels and nerve run [OS4].",
+      "The inferior ramus runs down and back to join the ischium, and the two enclose the obturator foramen [OS4]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The pubic tubercle is the surface landmark for the medial end of the inguinal ligament and for the deep ring of an indirect hernia."
+    },
+    {
+     "type": "section",
+     "n": "4.2",
+     "title": "The symphysis",
+     "items": [
+      "The symphysis is a secondary cartilaginous joint with a fibrocartilaginous disc, and it allows a small amount of movement [OS4].",
+      "It widens in pregnancy under hormonal softening, and widening beyond about ten millimetres, or a vertical step between the two pubic bones, is a diastasis [OS4]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A diastasis after delivery presents as anterior pelvic pain and a waddling gait, and it is treated with support and time rather than with an operation."
+    },
+    {
+     "type": "section",
+     "n": "4.3",
+     "title": "The obturator foramen",
+     "items": [
+      "The foramen is closed by the obturator membrane except at its upper part, where the obturator canal lets the obturator nerve and vessels leave the pelvis [OS4].",
+      "Its shape differs between the sexes, being oval in the female and triangular in the male, and it is one of the features used when a pelvis is examined [OS4]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Saying the obturator nerve passes through the middle of the foramen. It leaves through the canal at the top, and that is why the membrane can be used to repair a hernia."
+    },
+    {
+     "type": "section",
+     "n": "4.4",
+     "title": "The pubis as a strut and the hernias that use it",
+     "items": [
+      "<b>The superior ramus is a strut between the symphysis and the socket.</b> It carries load across the front of the pelvis, and when it fractures in two places the front of the ring loses its strut, which is why a segmental ramus fracture behaves differently from a single crack [OS4].",
+      "<b>The femoral canal runs behind it.</b> A femoral hernia passes under the inguinal ligament and beside the pubic tubercle, so the tubercle is the landmark that separates a femoral hernia from an inguinal one on examination [OS4].",
+      "<b>The obturator canal is the other opening.</b> A hernia through it is rare, it presents as a medial thigh swelling, and it is looked for when a patient has bowel obstruction and no abdominal scar [OS4]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Structure",
+      "Detail",
+      "Clinical point"
+     ],
+     "rows": [
+      [
+       "Pubic crest and tubercle",
+       "inguinal ligament attachment",
+       "hernia landmarks"
+      ],
+      [
+       "Symphysis",
+       "secondary cartilaginous joint",
+       "diastasis in pregnancy and after delivery"
+      ],
+      [
+       "Obturator foramen",
+       "closed by membrane except the canal",
+       "oval in the female, triangular in the male"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The pubic tubercle is the medial end of the inguinal ligament.",
+    "Diastasis is widening beyond about ten millimetres or a vertical step at the symphysis.",
+    "The obturator nerve leaves through the canal at the top of the foramen."
+   ],
+   "questions": [
+    "What is a pubic diastasis and how is it treated after delivery?",
+    "Where does the obturator nerve leave the pelvis, and why does it matter?"
+   ],
+   "summary": "The pubis carries the symphysis and the anterior border of the obturator foramen.<br>The symphysis softens in pregnancy, and the foramen is closed except at its canal."
+  },
+  {
+   "num": 5,
+   "title": "The acetabulum and its two columns",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "5.1",
+     "title": "The socket's parts",
+     "items": [
+      "The articular surface is the horseshoe-shaped lunate surface, and the centre of the socket is the non-articular acetabular fossa [OS9].",
+      "The margin is deficient below and behind at the acetabular notch, which is bridged by the transverse acetabular ligament [OS9].",
+      "The labrum runs round the margin, deepens the socket and seals it against the head [OS9]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/acetabulum.png",
+     "num": "5.1",
+     "width": "836px",
+     "caption": "The acetabulum from below, showing the horseshoe lunate surface, the non-articular fossa in the centre, the notch closed by the transverse ligament and the two columns that carry the socket, original teaching diagram, not to scale (section 5.1).",
+     "takeaway": "The horseshoe carries the load and the columns decide whether the joint survives."
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The notch is where the ligament of the head and its artery enter, and it is the part of the socket that the labrum tears against when the hip is twisted in flexion."
+    },
+    {
+     "type": "section",
+     "n": "5.2",
+     "title": "The columns",
+     "items": [
+      "The anterior column runs from the iliac crest through the anterior wall of the socket into the pubis, and the posterior column runs from the greater sciatic notch through the posterior wall into the ischium [OS9].",
+      "Those two columns are what the surgeon reconstructs, and the classification of acetabular fractures is built on them [OS9]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A posterior dislocation with a posterior wall fracture is the injury of a knee against a dashboard, and the sciatic nerve is at risk with it."
+    },
+    {
+     "type": "section",
+     "n": "5.3",
+     "title": "The dome and coverage",
+     "items": [
+      "The weight-bearing dome is the upper part of the lunate surface, and how much of the head it covers is what decides whether the joint survives [OS9].",
+      "Coverage is measured as the centre-edge angle on an AP film, and a small angle means the head is not held [OS9]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Judging an acetabular fracture by counting fragments rather than by asking whether the dome and the columns are intact."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Part of the socket",
+      "What it is",
+      "Why it matters"
+     ],
+     "rows": [
+      [
+       "Lunate surface",
+       "horseshoe articular area",
+       "carries the load"
+      ],
+      [
+       "Fossa",
+       "non-articular centre",
+       "holds the ligament of the head"
+      ],
+      [
+       "Notch and transverse ligament",
+       "gap in the margin",
+       "entry for vessels, site of labral tear"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The lunate surface is the articular part and the fossa is not.",
+    "The anterior and posterior columns are what an acetabular classification and a reconstruction are built on.",
+    "The weight-bearing dome and its coverage decide the outcome."
+   ],
+   "questions": [
+    "What is the difference between the lunate surface and the acetabular fossa?",
+    "Why does a posterior wall fracture threaten the sciatic nerve?"
+   ],
+   "summary": "The socket's articular surface is a horseshoe, and its centre is not articular.<br>Its two columns and its dome decide whether the joint survives a fracture."
+  },
+  {
+   "num": 6,
+   "title": "The ring and its joints",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "6.1",
+     "title": "The sacroiliac joint",
+     "items": [
+      "The sacroiliac joint is part synovial and part fibrous, and its strength comes from the interosseous ligaments behind it rather than from its cartilage [SP3].",
+      "Movement at it is small and rotational, and the joint is loaded when standing and unloaded when sitting [SP3]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "Sacroiliac pain is provoked by distraction and compression tests, and imaging is often normal, so the examination carries the diagnosis."
+    },
+    {
+     "type": "section",
+     "n": "6.2",
+     "title": "The ligaments that close the ring",
+     "items": [
+      "The sacrospinous and sacrotuberous ligaments close the sciatic notches and resist nutation of the sacrum between the iliac bones [SP3].",
+      "The iliolumbar ligaments tie the fifth lumbar vertebra to the ilium, which is why a sacroiliac injury can present as low back pain [SP3]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "In pregnancy the ring softens, so a fall produces a ring injury at a lower force than in the same patient a year later."
+    },
+    {
+     "type": "section",
+     "n": "6.3",
+     "title": "How the ring behaves",
+     "items": [
+      "The ring does not break in one place: a break in front is accompanied by a break or a ligament injury behind, and the posterior injury is the one that decides stability [SP3].",
+      "That is why a pubic ramus fracture is never read on its own, and why the posterior ring is examined on every film [SP3].",
+      "<b>The joint is built for load, not for movement.</b> Its surfaces are large and rough and its movement is measured in millimetres and degrees, which is why a radiograph of a painful sacroiliac joint is usually reported as normal and the diagnosis is made on examination [SP3].",
+      "<b>Both sides move together.</b> Because the sacrum sits between the two iliac bones, movement on one side changes the load on the other, and that is why a unilateral injury often presents with pain on the opposite side [SP3]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Clearing a pelvis on a single AP film. The ring needs an inlet and an outlet view, or a CT, before it is called intact."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Joint or ligament",
+      "Type",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Sacroiliac joint",
+       "part synovial, part fibrous",
+       "transmits load from spine to ilium"
+      ],
+      [
+       "Symphysis",
+       "secondary cartilaginous",
+       "holds the front of the ring, allows micromotion"
+      ],
+      [
+       "Sacrospinous and sacrotuberous",
+       "ligaments",
+       "close the notches, resist nutation"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Sacroiliac strength comes from the interosseous ligaments behind the joint.",
+    "The sacrospinous and sacrotuberous ligaments close the sciatic notches.",
+    "A ring injury in front implies an injury behind."
+   ],
+   "questions": [
+    "Why is a single pubic ramus fracture never the whole diagnosis?",
+    "Which structures hold the sacroiliac joint together?"
+   ],
+   "summary": "The ring is held by two sacroiliac joints, a symphysis and ligaments.<br>It cannot break in one place, so the posterior injury is always looked for."
+  },
+  {
+   "num": 7,
+   "title": "How the male and female pelvis differ",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "7.1",
+     "title": "The differences that are taught",
+     "items": [
+      "The female inlet is wider and more circular, the subpubic angle is wider, the sacrum is shorter and flatter, and the ischial spines are less prominent [OS3].",
+      "The obturator foramen is oval in the female and triangular in the male, and the greater sciatic notch is wider in the female [OS3].",
+      "The differences are tendencies in a population, not rules that hold for every pelvis [OS3]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Sexing a pelvis on the subpubic angle alone. Each feature overlaps between the sexes, and the assessment is made on the set."
+    },
+    {
+     "type": "section",
+     "n": "7.2",
+     "title": "Why the differences matter",
+     "items": [
+      "The diameters of the inlet and the mid-plane decide whether a fetal head can pass, and they are the reason the female pelvis is described in obstetric terms at all [OS3].",
+      "The wider subpubic arch gives room for the head at the outlet, and the shorter sacrum increases the anteroposterior diameter [OS3]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A narrow subpubic angle and prominent ischial spines narrow the mid-plane, and that is the plane where labour obstructs most often."
+    },
+    {
+     "type": "section",
+     "n": "7.3",
+     "title": "What the differences do not tell you",
+     "items": [
+      "They do not predict an individual birth, because soft tissue, fetal size and position matter as much as bone [OS3].",
+      "They do not change the management of a pelvic fracture, which depends on stability rather than on sex [OS3]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Feature",
+      "Female",
+      "Male"
+     ],
+     "rows": [
+      [
+       "Subpubic angle",
+       "wide",
+       "narrow"
+      ],
+      [
+       "Pelvic inlet",
+       "wider, more circular",
+       "narrower, heart-shaped"
+      ],
+      [
+       "Ischial spines",
+       "less prominent",
+       "more prominent"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The subpubic angle and the inlet shape are the widest differences.",
+    "The obturator foramen is oval in the female and triangular in the male.",
+    "No single feature sexes a pelvis on its own."
+   ],
+   "questions": [
+    "Which pelvic feature narrows the mid-plane, and why does it matter in labour?",
+    "Why can a pelvis not be sexed on one feature?"
+   ],
+   "summary": "The female pelvis is wider at the inlet, the arch and the notch.<br>The features overlap between the sexes, so they are read as a set."
+  },
+  {
+   "num": 8,
+   "title": "Brim, inlet, outlet and the diameters",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "8.1",
+     "title": "The three planes",
+     "items": [
+      "The pelvic brim, marked by the linea terminalis, divides the greater pelvis above from the lesser pelvis below [OS3].",
+      "The inlet is bounded by the sacral promontory, the alae of the sacrum, the arcuate line, the pubic crest and the upper border of the symphysis [OS3].",
+      "The outlet is bounded by the coccyx, the sacrotuberous ligaments, the ischial tuberosities and the pubic arch [OS3].",
+      "<b>Three planes are described, and only one of them limits labour.</b> The inlet at the brim, the mid-plane at the level of the ischial spines, and the outlet between the symphysis and the ischial tuberosities [OS3].",
+      "<b>The head meets each plane in a different diameter.</b> It engages with its sagittal suture lying across the inlet, rotates as it reaches the level of the ischial spines, and delivers with that suture front to back, which is why the planes are described one after another [OS3].",
+      "<b>The mid-plane is where progress is judged.</b> It lies at the level of the ischial spines, and nothing below it is narrower once the coccyx moves back, so the head that has passed it has passed the tightest part of the pelvis [OS3].",
+      "<b>The outlet is a diamond, not a circle.</b> It is bounded in front by the subpubic angle and behind by the coccyx, and its front-to-back diameter lengthens as the coccyx is pushed back in labour [OS3]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/inlet.png",
+     "num": "8.1",
+     "width": "836px",
+     "caption": "The pelvic inlet with the obstetric conjugate measured to the inner surface of the symphysis, the longer diagonal conjugate measured to its lower border, and the transverse diameter at the widest part, original teaching diagram, not to scale (section 8.1).",
+     "takeaway": "The diameters describe the inlet, and the mid-plane below is narrower than any of them."
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The inlet is not the narrowest plane. In most pelves the plane of least dimension is the mid-plane at the ischial spines."
+    },
+    {
+     "type": "section",
+     "n": "8.2",
+     "title": "The diameters",
+     "items": [
+      "The obstetric conjugate runs from the promontory to the inner surface of the symphysis, and it is the diameter that matters, not the true conjugate measured to the upper border [OS3].",
+      "The diagonal conjugate is measured on vaginal examination from the promontory to the lower border of the symphysis, and the obstetric conjugate is estimated from it [OS3].",
+      "The transverse diameter is widest at the inlet, and the interspinous diameter, about ten centimetres, is the narrowest fixed diameter of the pelvis [OS3]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Quoting the inlet's transverse diameter as the limiting measurement. The mid-plane is narrower and is the one that obstructs."
+    },
+    {
+     "type": "section",
+     "n": "8.3",
+     "title": "Reading a pelvis in practice",
+     "items": [
+      "A prominent sacral promontory or prominent ischial spines are felt on examination and change the estimate of the mid-plane [OS3].",
+      "Imaging measures bone, and bone is only part of the question, which is why a pelvimetry report is read with the clinical picture [OS3].",
+      "<b>The inlet is not the narrowest plane.</b> In most pelves the plane of least dimension lies lower, at the ischial spines, which is why a pelvis with a generous inlet can still obstruct in the second stage [OS3]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Diameter",
+      "From and to",
+      "Why it is quoted"
+     ],
+     "rows": [
+      [
+       "Obstetric conjugate",
+       "promontory to inner symphysis",
+       "the true limiting anteroposterior diameter at the inlet"
+      ],
+      [
+       "Diagonal conjugate",
+       "promontory to lower symphysis",
+       "the one that can be measured"
+      ],
+      [
+       "Interspinous",
+       "between the ischial spines",
+       "the narrowest fixed diameter, at the mid-plane"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The obstetric conjugate runs from the promontory to the inner symphysis.",
+    "The diagonal conjugate is measured clinically and the obstetric conjugate is estimated from it.",
+    "The interspinous diameter, about ten centimetres, is the narrowest fixed diameter."
+   ],
+   "questions": [
+    "Why is the obstetric conjugate used rather than the true conjugate?",
+    "Which plane of the pelvis is narrowest, and what marks it?"
+   ],
+   "summary": "The brim divides the greater from the lesser pelvis, and the inlet is not the narrowest plane.<br>The mid-plane at the spines is the one that limits labour."
+  },
+  {
+   "num": 9,
+   "title": "The landmarks you can feel",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "9.1",
+     "title": "Front and back",
+     "items": [
+      "In front: the symphysis, the pubic crest and tubercle, the anterior superior iliac spine and the anterior inferior spine.",
+      "Behind: the posterior superior iliac spine under the dimples, the sacral cornua, the coccyx and the ischial tuberosity.",
+      "The iliac crest is felt along its whole length and its highest point is at L4."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The posterior superior iliac spine marks the level of the second sacral segment, which is where a sacral puncture or an anchor for pelvic fixation is placed."
+    },
+    {
+     "type": "section",
+     "n": "9.2",
+     "title": "Levels worth memorising",
+     "items": [
+      "The intercristal line crosses at L4, and the line joining the two posterior superior spines crosses at S2.",
+      "The greater trochanter lies at the level of the pubic symphysis in a standing adult, and that relationship is lost when the hip is dislocated or the neck is fractured."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A shortened, externally rotated leg with the trochanter above the opposite side is a fractured neck of femur until the film says otherwise."
+    },
+    {
+     "type": "section",
+     "n": "9.3",
+     "title": "Where palpation misleads",
+     "items": [
+      "The ischial tuberosity feels like a mass in a thin patient, and the anterior inferior spine can be mistaken for a swelling in a muscular one.",
+      "<b>Landmarks are checked against each other.</b> A crest that sits higher than the other, a spine that is tender on one side and not the other, or a tuberosity that cannot be felt on one side are findings only because the other side is examined in the same position.",
+      "<b>Surface anatomy decides the film, not the diagnosis.</b> The tender landmark tells the radiographer where to centre the beam, and the film then confirms or refutes what the hand already suggested."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Reporting an ischial tuberosity as a mass. Palpate it with the hip flexed, when the hamstrings move it, and it declares itself."
+    },
+    {
+     "type": "section",
+     "n": "9.4",
+     "title": "Two examinations the landmarks make possible",
+     "items": [
+      "<b>Pelvic compression and distraction.</b> With the patient supine, pressure on the two anterior superior spines tests the front of the ring and pressure on the iliac crests tests the back, and pain on either is a positive finding that the film may not explain.",
+      "<b>Leg length.</b> With the patient supine, the distance from the anterior superior spine to the medial malleolus is measured on both sides, and a difference of more than a centimetre is recorded rather than estimated.",
+      "<b>Trendelenburg's sign.</b> Standing on one leg tests the abductors that arise from the ilium and insert on the trochanter, and a pelvis that drops on the unsupported side places the lesion at the hip rather than at the spine."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Landmark",
+      "Level or relation",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Iliac crest",
+       "L4",
+       "lumbar interspace"
+      ],
+      [
+       "Posterior superior iliac spine",
+       "S2",
+       "sacral level, fixation anchor"
+      ],
+      [
+       "Greater trochanter",
+       "level with the symphysis",
+       "lost in fracture and dislocation"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The highest point of the crest is at L4 and the posterior superior spines mark S2.",
+    "The greater trochanter lies at the level of the symphysis in a standing adult.",
+    "The ischial tuberosity is palpated with the hip flexed."
+   ],
+   "questions": [
+    "What does a raised greater trochanter on the injured side suggest?",
+    "Why is the ischial tuberosity felt with the hip flexed?"
+   ],
+   "summary": "The ring can be mapped on the surface with a handful of landmarks.<br>Two levels, L4 and S2, do most of the work."
+  },
+  {
+   "num": 10,
+   "title": "Injuries of the pelvic ring",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "10.1",
+     "title": "The three mechanisms",
+     "items": [
+      "Lateral compression drives one half of the ring inwards, and it is the commonest pattern in a road traffic collision.",
+      "Anteroposterior compression opens the ring like a book, and it tears the anterior ligaments and then the posterior ones, which is where the bleeding comes from.",
+      "Vertical shear displaces one half upwards, and it injures the posterior ring and the ligaments of the pelvic floor."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "Stability is decided by the posterior ring, not by the number of anterior fractures, and that is what the classification describes."
+    },
+    {
+     "type": "section",
+     "n": "10.2",
+     "title": "What to look for before the film",
+     "items": [
+      "Blood at the urethral meatus, perineal bruising and a high-riding prostate mean a urethral injury, and a catheter is not passed blindly.",
+      "A pelvic binder is applied at the level of the greater trochanters, because that closes the ring, while a binder over the iliac crests does not."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "Bleeding in an open book injury comes mainly from the venous plexus behind the ring, which is why closing the ring reduces it."
+    },
+    {
+     "type": "section",
+     "n": "10.3",
+     "title": "Where the diagnosis is missed",
+     "items": [
+      "A single pubic ramus fracture on a film of an older patient is often read as the whole diagnosis, and the posterior injury is not looked for.",
+      "<b>The film is a map of forces.</b> A ramus fracture on the side that was struck, with a widening of the opposite sacroiliac joint, tells you the ring was compressed and sprung back, and that is what the classification describes rather than the number of lines seen.",
+      "<b>Document the examination with the film.</b> The presence or absence of blood at the meatus, the symmetry of the legs and the state of the perineum are recorded in the same note as the film, because they are what decides the order of treatment."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Clearing the pelvis because the patient is stable. Stability at the moment of the film does not exclude a posterior ring injury."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Pattern",
+      "What moves",
+      "Where the danger is"
+     ],
+     "rows": [
+      [
+       "Lateral compression",
+       "one half driven inwards",
+       "anterior fractures, bladder injury"
+      ],
+      [
+       "Anteroposterior compression",
+       "ring opens like a book",
+       "posterior venous plexus bleeding"
+      ],
+      [
+       "Vertical shear",
+       "one half displaces upwards",
+       "posterior ring and pelvic floor"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Lateral compression, anteroposterior compression and vertical shear are the three patterns.",
+    "Blood at the meatus means no blind catheter.",
+    "A binder goes at the trochanters, not the crests."
+   ],
+   "questions": [
+    "Why does a pelvic binder go at the level of the greater trochanters?",
+    "What findings suggest a urethral injury, and what do they change?"
+   ],
+   "summary": "Three mechanisms describe most ring injuries, and stability depends on the back of the ring.<br>The examination before the film finds the injuries the film does not show."
+  },
+  {
+   "num": 11,
+   "title": "A hip fracture is not a pelvic fracture",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "11.1",
+     "title": "The neck and its blood supply",
+     "items": [
+      "The medial femoral circumflex artery supplies most of the femoral head, running up the neck beneath the retinaculum [OS9].",
+      "An intracapsular fracture interrupts that supply and risks avascular necrosis of the head, while an extracapsular fracture leaves it intact but bleeds more [OS9]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The difference decides the operation: a displaced intracapsular fracture in an older patient is replaced, and an extracapsular one is fixed."
+    },
+    {
+     "type": "section",
+     "n": "11.2",
+     "title": "What each injury needs",
+     "items": [
+      "A ramus fracture in an older patient with a stable ring is treated with analgesia and walking, and the patient is mobilised early [OS9].",
+      "An unstable ring injury needs reduction and fixation, and it needs the bleeding addressed at the same time [OS9]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Treating an undisplaced intracapsular fracture as a soft tissue injury because the patient can still weight-bear. Weight-bearing does not exclude it."
+    },
+    {
+     "type": "section",
+     "n": "11.3",
+     "title": "The film that decides",
+     "items": [
+      "An AP pelvis and a lateral of the hip are the two films, and a negative AP pelvis in a patient who cannot weight-bear is repeated or imaged further [OS9].",
+      "<b>Time to surgery is part of the treatment.</b> An older patient kept in bed while a fracture is investigated loses mobility and independence faster than the fracture itself would cause, which is why the operation is planned early rather than after every test [OS9].",
+      "<b>The other side is examined too.</b> A second, undisplaced fracture of the opposite neck or ramus changes the plan, and it is found by looking rather than by assuming one injury [OS9]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "An occult neck fracture is looked for with MRI when the films are normal and the patient cannot walk, and it is found within days rather than weeks."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Injury",
+      "Blood supply",
+      "Usual treatment"
+     ],
+     "rows": [
+      [
+       "Displaced intracapsular",
+       "interrupted",
+       "replacement in an older patient"
+      ],
+      [
+       "Extracapsular",
+       "intact, more bleeding",
+       "fixation"
+      ],
+      [
+       "Stable ramus fracture",
+       "not involved",
+       "analgesia and early walking"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The medial femoral circumflex artery supplies most of the head.",
+    "Intracapsular fractures risk avascular necrosis, extracapsular ones bleed more.",
+    "Weight-bearing does not exclude an undisplaced neck fracture."
+   ],
+   "questions": [
+    "Why is a displaced intracapsular fracture replaced rather than fixed in an older patient?",
+    "What do you do with a patient who cannot weight-bear and has a normal AP pelvis?"
+   ],
+   "summary": "A hip fracture and a pelvic fracture are different injuries with different operations.<br>The blood supply of the head decides the difference."
+  },
+  {
+   "num": 12,
+   "title": "Development, ossification and the growing pelvis",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "12.1",
+     "title": "The timetable",
+     "items": [
+      "The ilium, ischium and pubis each have a primary centre that appears in utero, and they meet at the triradiate cartilage, which closes between about fourteen and sixteen years.",
+      "The iliac crest apophysis appears at about fourteen years and fuses in the early twenties, and the ischial apophysis appears at about sixteen."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "An open apophysis is a normal film in a teenager, and calling it a fracture is the commonest error made on a young pelvis."
+    },
+    {
+     "type": "section",
+     "n": "12.2",
+     "title": "What the timetable is used for",
+     "items": [
+      "It estimates age in an adolescent and it decides whether a fragment in an athlete is an avulsion of an apophysis or a fracture of bone."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Reading a widened symphysis in a child as a diastasis. The cartilage is wide before it ossifies, and the width is expected."
+    },
+    {
+     "type": "section",
+     "n": "12.3",
+     "title": "Growth and the socket",
+     "items": [
+      "The socket deepens through childhood by growth of the three parts at the triradiate cartilage, and an injury there can leave a shallow socket and later dysplasia.",
+      "<b>Age is estimated, not read off.</b> The timetable gives a range of years for each centre, and a film from an adolescent is read against the range rather than against a single date."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A child with a limp after a fall and a normal hip film is followed, because a triradiate injury may show only as a change on a later film."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Centre or cartilage",
+      "Appears",
+      "Fuses"
+     ],
+     "rows": [
+      [
+       "Primary centres of ilium, ischium, pubis",
+       "in utero",
+       "meet at the triradiate"
+      ],
+      [
+       "Triradiate cartilage",
+       "present at birth",
+       "14 to 16 years"
+      ],
+      [
+       "Iliac crest apophysis",
+       "about 14 years",
+       "early twenties"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The triradiate cartilage closes between about fourteen and sixteen years.",
+    "The iliac crest apophysis fuses in the early twenties.",
+    "An open apophysis in a teenager is normal."
+   ],
+   "questions": [
+    "Why is an open apophysis in a teenager not a fracture?",
+    "Why does an injury to the triradiate cartilage matter years later?"
+   ],
+   "summary": "The three parts ossify in utero and meet at the triradiate cartilage.<br>The timetable separates a normal apophysis from a fracture."
+  }
+ ],
+ "answers": [
+  {
+   "part": 1,
+   "title": "One hip bone made of three",
+   "answers": [
+    "Because the ilium, ischium and pubis each contribute to it and fuse at it, so its floor is a seam of three parts.",
+    "That the injury crosses growing cartilage and involves the whole socket, so it is a growth-plate injury with the risk of a shallow socket later, not a simple fracture."
+   ]
+  },
+  {
+   "part": 2,
+   "title": "The ilium and the lines on it",
+   "answers": [
+    "Because it is a constant bony ridge that runs across the ilium and looks like a fracture line to a reader who does not know its course.",
+    "The straight head of rectus femoris, which is why a sudden extension of the hip in a young athlete can avulse it."
+   ]
+  },
+  {
+   "part": 3,
+   "title": "The ischium and the two notches",
+   "answers": [
+    "Because the pudendal nerve crosses the spine before turning back through the lesser sciatic foramen, so the spine is the surface point nearest the nerve.",
+    "The apophysis is bone, so the hamstring pull takes a fragment of bone with it; that fragment is what is seen on the film and what needs the diagnosis."
+   ]
+  },
+  {
+   "part": 4,
+   "title": "The pubis and the symphysis",
+   "answers": [
+    "Widening of the symphysis beyond about ten millimetres, or a vertical step between the pubic bones; it is treated with support and time, not with surgery.",
+    "Through the obturator canal at the top of the foramen, which is why the membrane below it can be used for repair without injuring the nerve."
+   ]
+  },
+  {
+   "part": 5,
+   "title": "The acetabulum and its two columns",
+   "answers": [
+    "The lunate surface is the horseshoe-shaped articular area that carries load, and the fossa is the non-articular depression in the centre.",
+    "Because the posterior wall lies immediately in front of the nerve, so a fragment displaced backwards, or a posterior dislocation, presses on or stretches it."
+   ]
+  },
+  {
+   "part": 6,
+   "title": "The ring and its joints",
+   "answers": [
+    "Because the ring is a closed loop: a break in front needs a break or a ligament tear behind, and that posterior injury is what decides stability.",
+    "The interosseous sacroiliac ligaments behind the joint, with the posterior and anterior ligament complexes; the cartilage alone does not hold it."
+   ]
+  },
+  {
+   "part": 7,
+   "title": "How the male and female pelvis differ",
+   "answers": [
+    "Prominent ischial spines narrow the interspinous diameter, which is the narrowest fixed diameter and the plane where labour most often obstructs.",
+    "Because every described feature overlaps between male and female pelves; the assessment uses the combination, and even then it is a probability."
+   ]
+  },
+  {
+   "part": 8,
+   "title": "Brim, inlet, outlet and the diameters",
+   "answers": [
+    "Because the true conjugate is measured to the upper border of the symphysis, which is not the bony limit the head meets; the obstetric conjugate runs to the inner surface and is the real limit.",
+    "The mid-plane, marked by the ischial spines and measured as the interspinous diameter."
+   ]
+  },
+  {
+   "part": 9,
+   "title": "The landmarks you can feel",
+   "answers": [
+    "A shortened, externally rotated leg with the trochanter above the other side suggests a displaced fracture of the femoral neck or a dislocation.",
+    "Because flexing the hip moves the hamstrings and the tuberosity clear of the gluteal fold, so the bony point can be distinguished from soft tissue."
+   ]
+  },
+  {
+   "part": 10,
+   "title": "Injuries of the pelvic ring",
+   "answers": [
+    "Because at that level it closes the ring and reduces the volume, while over the iliac crests it does not compress the ring at all.",
+    "Blood at the meatus, perineal bruising and a high-riding prostate; they mean no catheter is passed until the urethra is assessed."
+   ]
+  },
+  {
+   "part": 11,
+   "title": "A hip fracture is not a pelvic fracture",
+   "answers": [
+    "Because the blood supply to the head runs inside the neck and is torn by the fracture itself, so fixation risks avascular necrosis and non-union, while a replacement takes away the head that would have died and lets the patient walk on it within days instead of after months of protected weight bearing.",
+    "Repeat the films, and if they stay normal image further with MRI or a bone scan, because an undisplaced fracture of the neck is present until it is excluded, and a missed one displaces under the same load the patient has already been putting on it."
+   ]
+  },
+  {
+   "part": 12,
+   "title": "Development, ossification and the growing pelvis",
+   "answers": [
+    "Because it is the normal growth plate of the iliac crest, and it appears and fuses on a timetable that is the same on both sides; a fracture line is irregular, it crosses the bone rather than following the crest, and it neither appears nor closes on that timetable. The direction of the load matters as much as its size, which is why the same joint carries different loads in different positions. That is why the same joint is described differently in flexion and in extension.",
+    "Because the socket deepens by growth at the triradiate cartilage and at the rim, so an injury that damages that growth leaves a shallow socket, and a shallow socket is the anatomical basis of developmental dysplasia and of the osteoarthritis that follows it years later. The capsule and the ligaments are the structures that take that load when the muscles are not acting."
+   ]
+  }
+ ],
+ "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers. The answers explain the anatomical reasoning, not just the names."
+}

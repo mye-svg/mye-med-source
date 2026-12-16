@@ -1,0 +1,1274 @@
+{
+  "meta": {
+    "subject": "Anatomy",
+    "chapter": "Lower Limb",
+    "chapter_no": 2,
+    "part": 2,
+    "lesson": 1,
+    "part_lessons": 16,
+    "title": "The tibia, fibula and the interosseous membrane",
+    "footer_left": "MYE_N  Anatomy ch2 p2 L1"
+  },
+  "intro_box": {
+    "kind": "def",
+    "label": "How to study this lesson",
+    "text": "Follow bones and attachments before memorising injury patterns. Aim to explain the tibial and fibular landmarks, both tibiofibular joints, the interosseous membrane, and the relationship of the common fibular nerve to the fibular neck. The clinical examples are for anatomy study, not a substitute for patient assessment."
+  },
+  "contents": [
+    [
+      "1 Two bones and two loads",
+      "8 The proximal tibiofibular joint"
+    ],
+    [
+      "2 The proximal tibia",
+      "9 The distal syndesmosis"
+    ],
+    [
+      "3 The tibial shaft",
+      "10 Muscle attachments by compartment"
+    ],
+    [
+      "4 Distal tibial landmarks",
+      "11 Development and blood supply"
+    ],
+    [
+      "5 Fibular head, shaft and malleolus",
+      "12 Apply the map to injury and imaging"
+    ],
+    [
+      "6 The common fibular nerve",
+      "13 Reconstruct the anatomy from a specimen"
+    ],
+    [
+      "7 The interosseous membrane",
+      "14 Check claims and apply the evidence"
+    ]
+  ],
+  "parts": [
+    {
+      "num": 1,
+      "title": "Two bones and two loads",
+      "summary": "The tibia carries the main load from the knee to the ankle, while the fibula closes the lateral side of the ankle mortise.<br>The route a force takes is different from the route through which it may injure the limb.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "1.1",
+          "title": "Orient the bones",
+          "items": [
+            "Leg is the anatomical name for the segment between knee and ankle. Start with the superior articular surfaces of the tibia at the knee and trace the shaft to the ankle. Place the fibula lateral to it, rather than treating the two bones as mirror images.",
+            "On an isolated tibia, the tuberosity faces anteriorly and the malleolus projects medially. Use both landmarks before assigning right or left: a rotated specimen can make an isolated ridge look medial when it is actually anterior.",
+            "The fibular head sits close to the lateral tibial condyle, but the fibula has no articular contact with the femur. At the other end the lateral malleolus really does meet the talus, so the two fibular ends participate in different joints."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.2",
+          "title": "Follow force from knee to ankle",
+          "items": [
+            "The femoral condyles load the tibial plateaus, with the menisci interposed between portions of their articular surfaces. The tibial shaft then transmits the load to its distal articular surface and through the talar dome into the foot.",
+            "The fibula accepts some load at the ankle and provides a lateral boundary against which the talus can bear. Its functional importance is greater than its share of axial load suggests, because small changes in lateral support can change how the talus sits under the tibia.",
+            "A bone can carry compression, act as an attachment site and protect the course of adjacent structures at the same time. The broad proximal tibia and the narrow fibular neck make sense only after the purpose and neighbours of each region are identified separately."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.3",
+          "title": "Link anatomy to the two presenting signs",
+          "items": [
+            "A direct blow over the shin and a direct blow over the fibular neck produce different local hazards. At the shin, thin soft-tissue cover leaves the bone and skin close together. At the fibular neck, a superficial nerve has little protection from pressure against bone.",
+            "Dorsiflexion weakness after a lateral knee injury is a neurological clue even though the movement is tested at the ankle. Trace the muscles backward through their deep fibular branch and consider the common trunk before assuming the lesion is at the site of weakness.",
+            "A line on a radiograph must be assigned to a bone and a level before it is assigned significance. A shaft injury, a plateau injury and an ankle injury can all involve the same tibia, but only the two end regions immediately implicate articular congruence."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: leg",
+          "text": "The leg is the knee-to-ankle segment. Use thigh, leg and foot as distinct regions when describing nerve routes, fractures or cross sections."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Level",
+            "Tibia",
+            "Fibula"
+          ],
+          "rows": [
+            [
+              "Knee region",
+              "Articulates with femur",
+              "Head articulates with tibia, not femur"
+            ],
+            [
+              "Shaft",
+              "Main path of axial load",
+              "Lateral attachment strut"
+            ],
+            [
+              "Ankle region",
+              "Plafond and medial malleolus",
+              "Lateral malleolar wall"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The tibia receives the main load from the femur and transfers it to the talus.",
+        "The fibula contributes to the ankle's lateral wall without articulating with the femur.",
+        "A deficit tested at the ankle may localise to the fibular neck."
+      ],
+      "questions": [
+        "Which bone transmits load directly from the femur and where does that load leave it?",
+        "Why can a blow at the knee weaken a movement at the ankle?"
+      ]
+    },
+    {
+      "num": 2,
+      "title": "The proximal tibia",
+      "summary": "The plateaus receive joint load; the intercondylar region takes restraints rather than acting as a third plateau.<br>The anterior tuberosity and anterolateral Gerdy tubercle tell you which tension line you are looking at.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "2.1",
+          "title": "Compare the plateaus",
+          "items": [
+            "The superior surfaces of the medial and lateral tibial condyles are the plateaus. The medial plateau is broader and generally more concave; the lateral plateau has a different contour, so the two sides should not be described as interchangeable copies.",
+            "The tibial plateaus are not fitted directly to every part of the curved femoral condyles. The menisci increase the congruence and distribute contact; distinguish the bone's own contour from the complete loaded osteochondral and meniscal surface.",
+            "Axial compression combined with coronal-plane force can split or depress a plateau. A description needs to separate depression of the joint surface from displacement of a fracture line, because a line alone does not tell you whether local congruence has been lost."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.2",
+          "title": "Read the intercondylar region",
+          "items": [
+            "The medial and lateral intercondylar tubercles form the tibial eminence. Use it to find the middle of the joint; it rises above surrounding articular surfaces but is not itself an additional island of load-bearing cartilage for the femoral condyles.",
+            "The cruciate ligaments attach to distinct regions of the intercondylar area. The anterior cruciate ligament attaches anteriorly on the tibial side; the posterior cruciate attaches posteriorly, so a single label over the spine should not replace identification of their separate footprints.",
+            "The anterior and posterior horns of the menisci also anchor at the tibial intercondylar region. They use separate footprints from the cruciates. An exam answer that says all the structures attach directly to the tip of the spine throws away the clinically useful distinction between the spine and the wider area."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.3",
+          "title": "Separate the two anterior landmarks",
+          "items": [
+            "The patellar ligament inserts on the tibial tuberosity as the final link of the extensor mechanism. Follow the quadriceps tendon to the patella and the patellar ligament from there to the tuberosity instead of memorising two unrelated attachments.",
+            "Gerdy tubercle is lateral to the tibial tuberosity on the anterolateral tibia. The iliotibial tract inserts there, so its line of pull differs from the central, anterior pull of the patellar ligament.",
+            "The head of the fibula is another lateral landmark, but it belongs to the other bone and lies further posterior than Gerdy tubercle. When the lateral knee is tender, ask which one is actually being palpated before using attachment anatomy to interpret the finding."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error: the spine is not the whole area",
+          "text": "Use intercondylar area for the spaces that house the attachment footprints. Use tibial spine or eminence for the raised bony landmark."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Landmark",
+            "What to locate",
+            "What acts there"
+          ],
+          "rows": [
+            [
+              "Tibial plateau",
+              "Superior articular surface",
+              "Load sharing with femoral condyle and meniscus"
+            ],
+            [
+              "Intercondylar area",
+              "Between the articular surfaces",
+              "Cruciate and meniscal root attachments"
+            ],
+            [
+              "Tibial tuberosity",
+              "Central anterior prominence",
+              "Patellar ligament"
+            ],
+            [
+              "Gerdy tubercle",
+              "Anterolateral prominence",
+              "Iliotibial tract"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The tibial plateau is articular; the wider intercondylar area anchors cruciates and meniscal horns.",
+        "The tibial tuberosity is the anterior attachment of the patellar ligament.",
+        "Gerdy tubercle is the lateral tibial attachment of the iliotibial tract."
+      ],
+      "questions": [
+        "Where do you trace a pulled patellar ligament and where do you trace a pulled iliotibial tract?",
+        "Why should a plateau fracture be described as an articular injury rather than simply a break in the proximal tibia?"
+      ]
+    },
+    {
+      "num": 3,
+      "title": "The tibial shaft",
+      "summary": "The shaft has a triangular cross section with distinguishable anterior, medial and interosseous borders.<br>That geometry explains both the palpable shin and the muscle-covered posterior surface.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "3.1",
+          "title": "Construct the cross section",
+          "items": [
+            "In a midshaft cross section draw the anterior border first. It separates the medial surface from the lateral surface. The medial border then separates medial from posterior, and the interosseous border lies where the lateral and posterior surfaces approach the fibula.",
+            "The anterior border runs from the tibial tuberosity toward the medial malleolus and is subcutaneous over much of its length. In everyday language this is the shin. In an anatomy answer, locate the border and the neighbouring subcutaneous medial face instead of using shin for the entire shaft.",
+            "The interosseous border is a ridge facing the fibula and anchors the membrane. Compare its deep position with the superficial anterior border: both are palpable landmarks on a dry bone, but only the anterior margin is readily followed on an intact person."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.2",
+          "title": "Put the posterior attachments in order",
+          "items": [
+            "The soleal line runs obliquely over the posterior tibia. Popliteus inserts above it; soleus takes origin along it and from adjacent posterior tibia. The position of the line is more useful than a list memorised without a map.",
+            "Below that level, deep muscles use the posterior shaft. Flexor digitorum longus is more medial, while tibialis posterior takes origin from deep surfaces of the tibia and fibula and the membrane between them. Models that show only one bone can hide the latter's connection to both.",
+            "Tibialis anterior, by contrast, arises on the lateral surface of the tibia and the adjoining membrane. Its name describes its compartment and tendon route, not an origin from the subcutaneous anterior edge of the shin."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.3",
+          "title": "Explain the soft-tissue consequences",
+          "items": [
+            "The subcutaneous border has no thick muscle layer to shield a displaced fragment. In a shaft fracture, the skin may be injured from outside or tented from inside; visible skin change is important even when the external cut looks small.",
+            "Posteriorly, muscle and fascial layers create a different problem. Swelling can expand within tightly bounded compartments, and a closed injury can therefore have serious soft-tissue consequences despite the absence of a visible wound.",
+            "Rotate an axial image to identify the two bones before assigning a compartment. The tibia is the larger, medial bone; the fibula marks the lateral side. Draw the membrane between their opposing ridges, then ask which tissues lie in front of it and which lie behind."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Between or on",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "Anterior border",
+              "Medial and lateral surfaces",
+              "A superficial bony edge"
+            ],
+            [
+              "Interosseous border",
+              "Lateral and posterior surfaces",
+              "Membrane attachment"
+            ],
+            [
+              "Soleal line",
+              "Posterior surface",
+              "Orients posterior muscle attachments"
+            ],
+            [
+              "Medial surface",
+              "Under relatively thin soft tissue",
+              "Skin is vulnerable in displaced shaft injuries"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Find the palpable anterior border and the relatively superficial medial face.",
+        "The interosseous border faces the fibula and anchors the membrane.",
+        "Use the soleal line to orient the posterior muscle attachments."
+      ],
+      "questions": [
+        "The bone is viewed from behind. Where would you draw popliteus and soleus relative to the soleal line?",
+        "Why should the interosseous border not be labelled the shin?"
+      ]
+    },
+    {
+      "num": 4,
+      "title": "Distal tibial landmarks",
+      "summary": "The distal tibia supplies the ceiling and medial wall of the ankle mortise.<br>The fibular notch is a lateral joint relationship, not the roof contact with the talar dome.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "4.1",
+          "title": "Describe the plafond and notch",
+          "items": [
+            "The plafond is the inferior articular face of the tibia above the dome of the talus. Its joint line must be recovered when describing an injury that extends from the metaphysis into the ankle, because the distinction is whether the loaded articular surface has been damaged.",
+            "The fibular notch is on the lateral side of the distal tibia. It receives the distal fibula and is bounded by the region where the distal tibiofibular restraints attach, so it should be described separately from the articular plafond.",
+            "A view making the mortise symmetric can clarify the lateral relationship. The fibula, the talar dome and the distal tibia can overlap in a rotated projection, so position seen on a single unqualified image is not proof of a torn syndesmosis."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.2",
+          "title": "Distinguish the medial malleolus",
+          "items": [
+            "The medial malleolus is the downward projection of the distal tibia. Its lateral articular surface faces the medial aspect of the talus, whereas the tip and nearby bone provide attachment for medial ankle restraints.",
+            "The deltoid ligament complex anchors on the medial malleolus and spreads to bones on the medial side of the hindfoot and midfoot. A simplified diagram should show the tibial anchor and the fan of restraints rather than drawing the entire structure as a tendon.",
+            "The tendon of tibialis posterior takes a turn behind the medial malleolus. Its groove is posterior, not on the talar joint face. This difference is useful when distinguishing pain over a tendon course from pain at the bony tip."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.3",
+          "title": "Use the medial and lateral walls together",
+          "items": [
+            "The lateral malleolus lies further distal and more posterior than the medial malleolus. Do not explain it as an extra fragment of tibia; it is the lower end of the fibula, and its relationship to the tibial notch is maintained by the syndesmosis.",
+            "The distal tibial plafond and both malleoli form a bracket around the talar dome. This is why a fracture confined to one wall may still change the seating of the talus if the restraining ligaments or the opposite wall are compromised.",
+            "It is useful to separate articular contact, ligament attachment and tendon passage on a bare-bone sketch. The plafond and the talar-facing sides are articular; the named ligaments attach around the margins; tendons change direction behind the malleoli in grooves distinct from the cartilage."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "Bone or surface",
+            "Relation"
+          ],
+          "rows": [
+            [
+              "Plafond",
+              "Inferior articular tibia",
+              "Roof over talar dome"
+            ],
+            [
+              "Medial malleolus",
+              "Distal tibial projection",
+              "Medial talar contact and deltoid attachment"
+            ],
+            [
+              "Tibialis posterior groove",
+              "Behind medial malleolus",
+              "Tendon turns toward medial foot"
+            ],
+            [
+              "Fibular notch",
+              "Lateral distal tibia",
+              "Distal fibula and syndesmosis"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The plafond contacts the talar dome from above.",
+        "The medial malleolus supplies the medial wall, and the distal fibula supplies the lateral wall.",
+        "The tibialis posterior tendon and the talar articular surface are on different sides of the medial malleolus."
+      ],
+      "questions": [
+        "A fracture extends into the tibial plafond. Which contact has been interrupted?",
+        "Where should tibialis posterior be relative to the medial malleolus, and why is that not the medial joint surface?"
+      ]
+    },
+    {
+      "num": 5,
+      "title": "Fibular head, shaft and malleolus",
+      "summary": "The fibula is a muscle-bearing lateral strut with a joint at each end.<br>Its distinctive attachments help tell a head injury from a malleolar injury even before considering the intervening shaft.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "5.1",
+          "title": "Proximal fibula",
+          "items": [
+            "The proximal end has an articular facet that faces the lateral tibial condyle. The rounded head can be palpated below the joint line of the knee. It is not a movable part of the femoral condyle and does not carry a meniscus against the femur.",
+            "The tip of the head receives the fibular collateral ligament, and the biceps femoris tendon inserts around this region. The two landmarks may be close together on a specimen but the ligament resides in a femur-to-fibula restraint, while the tendon transmits force from a muscle.",
+            "Fibular-neck injuries are especially important because swelling and even relatively modest displacement can affect the common fibular nerve. A normal contour at the ankle tells you little about what occurred to the nerve at its proximal turn."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.2",
+          "title": "Fibular shaft",
+          "items": [
+            "The shaft is slender and has an interosseous border along the side facing the tibia. Its shape permits considerable attachment area without making it a second tibia. The membrane anchors along this border and links the bone to the tibial shaft.",
+            "Fibularis longus uses the head and proximal lateral fibula, while fibularis brevis originates further down the lateral side. The soleus uses part of the upper posterior fibula and the flexor hallucis longus much of the deeper, more distal posterior fibula.",
+            "The extensor muscles toward the front use the fibula and membrane as well. Compartment membership is decided by muscle position, action and innervation, not merely by whether its origin is on the fibula. A single bone can face several separate muscle groups."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.3",
+          "title": "Distal fibula",
+          "items": [
+            "The distal fibula has a medial facet for the talus and a lateral mass palpable under the skin. It forms the lateral malleolus, a different element from the fibular notch that lies in the adjacent tibia.",
+            "The lateral malleolus extends more distally than the medial malleolus. The asymmetry is normal, so equal vertical levels in a teaching sketch are a convenience, not the anatomy a student should infer from a carefully positioned ankle film.",
+            "The fossa behind the articular facet takes posterior ankle ligament attachment, particularly the posterior talofibular ligament. Do not interchange that footprint with the tibiofibular ligament attachment, which connects across the distal tibia and fibula rather than extending to the talus."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error: follow the name of the ligament",
+          "text": "Talofibular joins fibula to talus. Tibiofibular joins tibia to fibula. The words identify the second bone and prevent a mix-up near the lateral malleolus."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Region",
+            "Neighbour or attachment",
+            "Practical landmark"
+          ],
+          "rows": [
+            [
+              "Apex of head",
+              "Collateral ligament and biceps femoris nearby",
+              "Lateral knee"
+            ],
+            [
+              "Neck",
+              "Common fibular nerve",
+              "Just below the head"
+            ],
+            [
+              "Interosseous border",
+              "Leg interosseous membrane",
+              "Faces tibia"
+            ],
+            [
+              "Lateral malleolus",
+              "Talar facet and ankle restraints",
+              "Outer ankle wall"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The fibular head articulates with the tibia and bears tendon and ligament attachments.",
+        "The common fibular nerve passes below the head and around the neck.",
+        "The distal fibula articulates with the talus and supports the lateral ankle."
+      ],
+      "questions": [
+        "In what sense is the fibular head near the knee but not a weight-bearing surface for the femur?",
+        "Which two possible ligament names must be distinguished at the fibula and how?"
+      ]
+    },
+    {
+      "num": 6,
+      "title": "The common fibular nerve",
+      "summary": "The common fibular nerve turns around the fibular neck before its major branches reach the anterior and lateral compartments.<br>A lesion there may affect movement and sensation across both branches.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "6.1",
+          "title": "Trace the trunk before its division",
+          "items": [
+            "The common fibular nerve is the lateral terminal division of the sciatic nerve, with the tibial nerve as its other main division. In the lateral part of the popliteal region it runs close to the biceps femoris tendon toward the fibular head and neck.",
+            "It winds round the lateral aspect of the fibular neck to approach the upper fibularis longus region. At the turn it is close to bone and relatively superficial. That position explains why the trunk is vulnerable to pressure without a penetrating wound.",
+            "The superficial fibular and deep fibular branches are distinct after the division. A lesion above their separation can affect both patterns, whereas a selective branch lesion may leave some functions of the common trunk intact."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.2",
+          "title": "Compare motor and sensory territories",
+          "items": [
+            "The deep fibular nerve serves the anterior compartment. Dorsiflexion and toe extension use muscles of this compartment. Its small dorsal skin territory between the first and second toes is a much more focused sensory clue than the entire dorsum of the foot.",
+            "The superficial fibular nerve serves the lateral compartment, particularly the two long evertors. It gives cutaneous supply to much of the dorsum after emerging from the fascia, with the first web space and some margins supplied by other nerves.",
+            "A proximal common fibular lesion can weaken dorsiflexion and eversion together. Inversion may be relatively preserved through tibialis posterior, which is tibial-nerve supplied. Retained inversion is therefore a way of asking whether the problem is more limited than a proximal root or sciatic lesion."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.3",
+          "title": "Localise foot drop in context",
+          "items": [
+            "Foot drop describes the movement deficit, not a diagnosis. It may appear as toe drag or exaggerated knee lift during swing. The distribution of accompanying weakness, sensory change and prior pressure or trauma determines which lesion level is most plausible.",
+            "Direct trauma, fibular-neck fracture and prolonged external pressure can all affect the common trunk at the same bend. A leg immobilizer or cast crosses vulnerable landmarks as well as the injured area; new symptoms after application are not automatically caused by the original injury.",
+            "Symmetrical ankle testing alone can miss a new deficit if only plantarflexion is checked. For anatomy localisation, compare ankle dorsiflexion, extension of the great toe, eversion and inversion, then map any sensory deficit instead of reducing the exam to one movement."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical: movement and sensation agree",
+          "text": "When dorsiflexion and eversion are both weak after pressure near the fibular head, and dorsal-foot sensation has changed, the common trunk is a stronger candidate than either terminal branch alone."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Lesion candidate",
+            "Motor pattern to look for",
+            "Sensory clue"
+          ],
+          "rows": [
+            [
+              "Common fibular at neck",
+              "Weak dorsiflexion and eversion",
+              "Deep and superficial territories may both change"
+            ],
+            [
+              "Deep fibular branch",
+              "Dorsiflexion or toe extension weakness, depending on level",
+              "First dorsal web space"
+            ],
+            [
+              "Superficial fibular branch",
+              "Eversion weakness if motor supply involved",
+              "Much of dorsum excluding first web space"
+            ],
+            [
+              "More proximal lesion",
+              "May add inversion weakness or other deficits",
+              "Pattern may extend beyond fibular distribution"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Deep fibular motor supply includes the dorsiflexors; the first dorsal web space is its key sensory landmark.",
+        "Superficial fibular supply includes the lateral compartment and much of the dorsal skin.",
+        "Test inversion as well as dorsiflexion and eversion when localising foot drop."
+      ],
+      "questions": [
+        "Why does pressure behind the lateral knee affect sensing in the first web space?",
+        "Why is weakness of inversion useful in a localisation answer?"
+      ]
+    },
+    {
+      "num": 7,
+      "title": "The interosseous membrane",
+      "summary": "The leg interosseous membrane tethers the opposing shafts and provides surfaces for muscle attachment.<br>Openings interrupt it, so it separates compartments without acting as an impermeable wall.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "7.1",
+          "title": "Connect one interosseous border to the other",
+          "items": [
+            "In a cross section, the membrane is a connective tissue sheet between the lateral ridge of the tibia and the medial ridge of the fibula. It should not be drawn reaching the anterior subcutaneous tibial border. This distinction puts the anterior muscles on the correct side of the sheet.",
+            "Most fibres are described as descending toward the fibula from the tibia. A description of this line depends on which bone you start from, and describing fibre slope is not the same as describing the direction a resultant load travels. Read a diagram in a defined orientation before concluding sources disagree about the mechanical role.",
+            "The tissue sheet limits relative displacement between the shafts but is not a rigid bone bridge. The same limb needs enough constraint to hold its relation under load and enough compliance to let the proximal and distal ends accommodate small physiological movement."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.2",
+          "title": "Identify the routes through it",
+          "items": [
+            "Near the upper end, a passage allows the anterior tibial vessels to reach the anterior compartment from the posterior side. The artery is named for the compartment it supplies, not the side on which it begins before it reaches that opening.",
+            "A smaller, distal passage transmits the perforating branch of the fibular artery toward the front of the ankle. Do not reverse the two passages when sketching them: the proximal crossing belongs to the anterior tibial vessels; the distal crossing is associated with a fibular artery branch.",
+            "The sheet is part of the boundary between anterior and deep posterior territories. The lateral compartment needs additional fascial boundaries. Do not label all muscles behind the membrane as belonging to one undivided posterior space or treat the lateral group as part of the anterior compartment."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.3",
+          "title": "Use the membrane as an attachment plane",
+          "items": [
+            "The anterior side contributes to attachments of tibialis anterior and long toe extensors. Different muscles use discrete areas of the neighbouring bone and membrane rather than spreading symmetrically across all of the sheet.",
+            "The deep posterior side helps provide origins for tibialis posterior and for muscles whose origins are partly on neighbouring bones. In a diagram of tibialis posterior, representing both bone and membrane is more faithful than showing a narrow strip of origin on the tibia alone.",
+            "When joint or shaft injury disrupts the membrane, its importance depends on the level and any associated failure of the distal ligament complex. Avoid inferring a complete rupture from the fact that a fracture occurs in a bone next to the sheet."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Anatomical role",
+            "Distinction"
+          ],
+          "rows": [
+            [
+              "Shaft membrane",
+              "Tethers opposite borders",
+              "Not an articular surface"
+            ],
+            [
+              "Upper opening",
+              "Anterior tibial vessels cross",
+              "Proximal route into anterior compartment"
+            ],
+            [
+              "Lower perforation",
+              "Fibular artery branch reaches front",
+              "Distinct from upper passage"
+            ],
+            [
+              "Membrane faces",
+              "Muscle attachment",
+              "Anterior and deep posterior surfaces differ"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The shaft membrane connects the opposing interosseous borders.",
+        "The upper aperture transmits anterior tibial vessels; the distal aperture transmits a fibular artery branch.",
+        "The sheet forms a muscle attachment plane and is continuous with distal interosseous restraint."
+      ],
+      "questions": [
+        "A vessel arises behind the knee then reaches the anterior compartment high in the leg. Which route should you identify?",
+        "How can a membrane both divide compartments and provide a route between them?"
+      ]
+    },
+    {
+      "num": 8,
+      "title": "The proximal tibiofibular joint",
+      "summary": "The fibular head meets the lateral tibial condyle at a small synovial joint.<br>The capsule and surrounding soft tissues stabilise it, while its surface permits small movements linked to motion elsewhere in the leg.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "8.1",
+          "title": "Find the articular partners",
+          "items": [
+            "Identify the facet on the fibular head and the opposing facet on the lateral condylar region of the tibia. The joint is next to the knee, not the tibiofemoral joint itself. Its articular pair contains neither femur nor patella.",
+            "As a plane synovial joint it has articular cartilage, a joint space and a capsule. These features distinguish it from the fibrous shaft union and distal tibiofibular syndesmosis, even though all three pair the same two bones.",
+            "The plane of the proximal facets varies among people, so a diagram is principally a guide to location. A textbook projection cannot establish whether an individual fibular head is displaced without examining the actual contour in properly positioned images."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.2",
+          "title": "Describe its restraints and motion",
+          "items": [
+            "Anterior and posterior proximal tibiofibular ligaments reinforce the capsule. The biceps femoris tendon and fibular collateral ligament occupy the same neighbourhood but are not synonyms for the capsular ligaments; say which bones or tissue each structure connects.",
+            "The joint can permit small glide and rotation as the distal fibula adjusts to the ankle. The proximal fibula does not have to be a fixed point just because most attention falls on the distal syndesmosis when the ankle moves.",
+            "Movements of the knee also change tension in neighbouring structures. A motion-dependent complaint over the fibular head should therefore be anatomically localised before it is attributed to the lateral meniscus or to the superior tibiofibular joint alone."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.3",
+          "title": "Interpret a displaced head",
+          "items": [
+            "Dislocation may follow twisting or trauma with the knee flexed and can present as lateral knee pain and a prominent fibular head. Swelling can hide a usually palpable landmark; lack of an obvious bump does not prove that the articulation has normal congruence.",
+            "The common fibular nerve wraps below the head, so inspect the anatomy surrounding the joint as well as its articular alignment. Weak dorsiflexion or altered dorsal foot sensation points to an associated nerve problem rather than being required for displacement.",
+            "A comparison with the opposite side can help orient the palpable head, but anatomy varies and comparative palpation alone is not a definitive view of joint alignment. Keep separate what the examiner feels, what the image shows and what a nerve examination localises."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Proximal tibiofibular joint",
+            "Typical point of confusion"
+          ],
+          "rows": [
+            [
+              "Partners",
+              "Fibular head and lateral tibial condyle",
+              "Does not include femur"
+            ],
+            [
+              "Structure",
+              "Plane synovial with capsule",
+              "Not the distal syndesmosis"
+            ],
+            [
+              "Motion",
+              "Small glide and rotation",
+              "Not a hinge for flexion and extension"
+            ],
+            [
+              "Clinical neighbour",
+              "Common fibular nerve on the neck",
+              "Nerve is near but is not inside the joint"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The fibular head and lateral tibial condyle form a small plane synovial joint.",
+        "The capsule has anterior and posterior local restraints distinct from neighbouring structures.",
+        "Consider the common fibular nerve when the head is injured or displaced."
+      ],
+      "questions": [
+        "What features make this a synovial joint rather than a syndesmosis?",
+        "Why might a displaced fibular head make the toes drag even when the ankle joint looks normal?"
+      ]
+    },
+    {
+      "num": 9,
+      "title": "The distal syndesmosis",
+      "summary": "The distal fibula fits into the tibial notch and is held there by a fibrous complex.<br>Its restraints limit excessive separation without requiring complete rigidity between the bones.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "9.1",
+          "title": "Identify the components",
+          "items": [
+            "The anterior inferior tibiofibular ligament crosses the front of the distal tibiofibular interval. Name the relationship rather than calling it simply an anterior ankle ligament: that description could also refer to a talofibular ligament with a different endpoint.",
+            "The posterior inferior tibiofibular ligament crosses behind the interval. The inferior transverse component deepens the back of the mortise. Some references describe this deep transverse component as part of the posterior ligament, but both names point to a posterior restraint rather than to anterior support.",
+            "Interosseous ligament fills the interval closer to the ankle and is continuous proximally with the membrane. Use ligament for the thickened distal connector and membrane for the larger sheet along the shaft, while recognising their continuity."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.2",
+          "title": "Explain movement without overstating it",
+          "items": [
+            "The anterior talar dome is broader than its posterior portion. As the ankle dorsiflexes, that broader portion enters the mortise and the distal fibula can move a small amount to accommodate it. Plantarflexion brings a narrower region into the bracket.",
+            "The combination of limited lateral displacement and rotation helps maintain congruence through movement. Report direction and conditions instead of memorising a universal width change: limb position and measurement technique influence how a motion is quantified.",
+            "The proximal tibiofibular joint accommodates small coupled movements. This makes the distal problem a good example of linked structures: the talus may initiate the positional change, but the effect is carried by bone, ligament and joints higher in the leg."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.3",
+          "title": "Interpret external rotation injury",
+          "items": [
+            "Excessive external rotation of the talus relative to the tibia can push the fibula away from its notch and injure the anterior syndesmotic restraint. More force may affect multiple structures. The location and mechanism predict where to look, not a uniform tear pattern in every injury.",
+            "A widened tibiofibular clear space on a well-positioned image raises concern for separation. Apparent widening changes with rotation, and an image with no obvious widening does not exclude ligament injury. Compare the relationship of the fibula to the notch and the seating of the talus instead of relying on one number in isolation.",
+            "Pain felt above the ankle joint can fit a syndesmotic injury, whereas pain in front of or below the lateral malleolus can accompany lateral ankle ligament injuries. The regions overlap; it is the partner bones and the force direction that distinguish the anatomy, not a rigid rule about where pain must lie."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: syndesmosis",
+          "text": "A syndesmosis is a joint held by fibrous connective tissue between bones. The distal tibiofibular union is distinct from both the proximal synovial joint and the nearby talocrural articulation."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Component",
+            "Region",
+            "Mechanism"
+          ],
+          "rows": [
+            [
+              "Anterior inferior ligament",
+              "Anterior margin",
+              "Resists excessive separation and rotation"
+            ],
+            [
+              "Posterior inferior ligament",
+              "Posterior margin",
+              "Posterior restraint"
+            ],
+            [
+              "Inferior transverse component",
+              "Deep and posterior",
+              "Helps deepen the mortise"
+            ],
+            [
+              "Interosseous ligament",
+              "Distal interval",
+              "Fibrous connection continuous with membrane"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The distal tibiofibular joint is a fibrous syndesmosis.",
+        "Dorsiflexion requires small coupled motion as the wider anterior talar dome enters the mortise.",
+        "A normal resting clear space does not by itself exclude syndesmotic injury."
+      ],
+      "questions": [
+        "Why must the distal tibiofibular union allow some movement even though it is fibrous?",
+        "What feature on a film raises suspicion of separation and why is it not definitive alone?"
+      ]
+    },
+    {
+      "num": 10,
+      "title": "Muscle attachments by compartment",
+      "summary": "The shafts offer muscle attachment on different surfaces without making every muscle a member of the same compartment.<br>Use the course and action of the muscle to check whether an attachment is in the right place.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "10.1",
+          "title": "Read the anterior attachments",
+          "items": [
+            "Tibialis anterior uses the lateral tibial shaft and adjacent membrane. Its tendon passes in front of the ankle before reaching the medial foot. Starting on the lateral aspect of the tibia does not make it a lateral-compartment evertor.",
+            "Extensor digitorum longus uses the proximal lateral tibial region and the anterior fibula and membrane. Extensor hallucis longus arises on the anterior fibular region with membrane contribution. Each can then be followed toward the toes to distinguish it from tibialis anterior.",
+            "Fibularis tertius, when present, lies in the anterior compartment despite its fibularis name. It is anatomically related to the long digital extensor and takes a route across the front of the ankle. The long and short fibularis tendons instead approach behind the lateral malleolus."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.2",
+          "title": "Differentiate the lateral and superficial posterior groups",
+          "items": [
+            "Fibularis longus and brevis arise from different vertical regions of the lateral fibula. Their shared turn behind the lateral malleolus is a useful landmark, but their distal courses diverge, so the common groove is not the end of the tracing exercise.",
+            "Soleus draws origin from both proximal fibula and posterior tibia and contributes to the calcaneal tendon. It is in the superficial posterior group despite a broad attachment on two bones. The fibula is therefore an origin for lateral and posterior muscles, not a compartment label by itself.",
+            "Gastrocnemius originates above the knee from the femur, rather than using the fibula as its proximal attachment. Its union with soleus distally does not imply a shared origin or an identical relationship to knee position."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.3",
+          "title": "Map the deeper posterior muscles",
+          "items": [
+            "Flexor digitorum longus arises from the posterior tibia, while flexor hallucis longus arises principally from the posterior fibula. Do not swap their bony sides because each tendon ultimately targets toes that may look closer to the other shaft in a simplified drawing.",
+            "Tibialis posterior uses both bones and the membrane and passes behind the medial malleolus. It is located deep between the long flexors at its leg origin, helping distinguish the robust central tendon from neighbouring vessels and the other tendons as they converge distally.",
+            "Popliteus relates to the posterior proximal tibia rather than the distal deep flexor origins. Its tibial insertion above the soleal line gives an independent check on the vertical level of a dissection before tracing tendons down the shaft."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Group",
+            "Representative origins",
+            "Tendon clue"
+          ],
+          "rows": [
+            [
+              "Anterior",
+              "Lateral tibia, anterior fibula and membrane",
+              "Passes in front of ankle"
+            ],
+            [
+              "Lateral",
+              "Lateral fibular shaft",
+              "Long and short fibularis pass behind lateral malleolus"
+            ],
+            [
+              "Superficial posterior",
+              "Both leg bones for soleus; femur for gastrocnemius",
+              "Calcaneal tendon"
+            ],
+            [
+              "Deep posterior",
+              "Behind the membrane and both bones, depending on muscle",
+              "Long flexors and tibialis posterior turn behind medial malleolus"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The anterior group reaches the front of the ankle, and the long lateral tendons pass behind the lateral malleolus.",
+        "Soleus uses both the tibia and fibula, unlike the femoral origins of gastrocnemius.",
+        "Long flexors and tibialis posterior can be distinguished by bony origins and distal courses."
+      ],
+      "questions": [
+        "A muscle begins on the fibula and crosses the front of the ankle to extend toes. Why is a lateral-compartment label suspect?",
+        "Which deep long flexor has a chiefly fibular origin and which has a chiefly tibial origin?"
+      ]
+    },
+    {
+      "num": 11,
+      "title": "Development and blood supply",
+      "summary": "A shaft, its ends and the growth plates do not develop at the same time.<br>The vascular anatomy of a fracture is also regional, but no simple statement that a whole distal third has only one blood source is reliable.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "11.1",
+          "title": "Separate the ossification centres from the physes",
+          "items": [
+            "A primary ossification centre develops in the shaft of each bone before birth. Secondary centres form at the ends and contribute to the developing epiphyses, with different timetables for their appearance and union.",
+            "An open physis is cartilage between an epiphysis and the metaphysis. It permits length growth and may look like a line on a radiograph. The image and the patient's developmental stage determine whether a line is normal or represents an injury.",
+            "The proximal tibial physis contributes importantly to longitudinal growth. Fusion times vary by individual and sex and should not be treated as a single age that classifies all radiographs. The distal fibular secondary centre is another age-dependent lateral ankle feature."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.2",
+          "title": "Locate the vascular entry routes",
+          "items": [
+            "A tibial nutrient artery commonly arises from the posterior tibial artery and enters the posterior shaft below the soleal line. It supplies the medullary circulation and contributes to cortical supply from within; this distinguishes its route from surface branches.",
+            "Periosteal vessels contribute to the outer cortex and communicate with other sources of blood. Fracture, soft-tissue destruction and local stripping can compromise more than one source. The distal tibia has vulnerable soft-tissue coverage, but it is misleading to say its distal third has no nutrient supply or only periosteal vessels.",
+            "The fibular artery contributes to the diaphyseal and periosteal supply of the fibula. The proximal head also receives other branches. A vascularised fibular graft carries an intact blood supply with the transferred bone; it is not simply a loose length of shaft that survives because all fibulae are richly vascularised."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.3",
+          "title": "Use vascular anatomy to explain healing risk",
+          "items": [
+            "A fracture interrupting both local vessels and the surrounding soft tissue can impair perfusion through multiple routes. Exposure, contamination, displacement and poor fixation stability are separate concerns, so risk of delayed union cannot be inferred from the level alone.",
+            "A lower tibial shaft injury can combine scant tissue cover with a compromised vascular bed. This explains why preserving existing tissue around the bone matters. It does not establish that every distal fracture heals more slowly than every proximal fracture.",
+            "In a written answer, separate the medullary artery, the periosteal contribution and the effect of injury on each. A neat memory rule that assigns the distal third to a single source loses the clinically important information that the blood supply can be disrupted in different ways."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error: a regional risk is not a universal rule",
+          "text": "Do not say that all distal third fractures are slow to unite because the tibial nutrient supply ends above them. Describe vulnerability in terms of fracture level, blood supply, soft-tissue injury and stability."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "Where to find it",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Primary centre",
+              "Developing shaft",
+              "Begins shaft ossification"
+            ],
+            [
+              "Physis",
+              "Between epiphysis and metaphysis",
+              "Longitudinal growth until fusion"
+            ],
+            [
+              "Tibial nutrient artery",
+              "Enters posterior shaft",
+              "Feeds medullary circulation and inner cortex"
+            ],
+            [
+              "Periosteal network",
+              "On bone surface",
+              "Contributes to cortical perfusion"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The primary ossification centre is in the shaft and the physis lies between epiphysis and metaphysis.",
+        "The tibial nutrient artery enters posteriorly below the soleal line.",
+        "Distal injury risk reflects regional blood supply, soft-tissue damage and stability, not an absent distal blood supply."
+      ],
+      "questions": [
+        "How can you explain delayed healing at a distal tibial fracture without saying the distal tibia has no medullary supply?",
+        "Why is a growth plate not automatically a fracture line on an ankle film?"
+      ]
+    },
+    {
+      "num": 12,
+      "title": "Apply the map to injury and imaging",
+      "summary": "Tibial injury is not a single category: a plateau fracture changes a joint surface, a shaft injury threatens surrounding tissues, and repeated loading can cause a stress injury.<br>The fibula and both tibiofibular joints must still be accounted for.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "12.1",
+          "title": "Recognise the fracture level",
+          "items": [
+            "Plateau injuries can follow axial loading combined with valgus or varus force. Splitting and depression have different effects on the articular contour, and lateral plateau injury is a recognised pattern. Associated meniscal or ligament damage can matter even where the bony abnormality is easier to see.",
+            "A direct blow to the shaft may produce a fracture with overlying tissue injury; rotational loading can instead produce a spiral pattern. Describe the fracture location, alignment and relationship to the skin. The shape of a fracture alone does not establish an open communication.",
+            "An injury of the distal tibia can remain extra-articular or extend into the plafond. The first question is whether the relationship with the dome has been interrupted, then which local ligaments or malleoli are involved. This is more useful than using ankle fracture as the whole description."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.2",
+          "title": "Make sense of a stress injury",
+          "items": [
+            "With repeated loading, fatigue-related bone damage can accumulate faster than remodelling. The history often differs from a fracture caused by one blow, even though the location may be similar. Focal bony tenderness is a more specific anatomical clue than the general label shin pain.",
+            "An early radiograph may not show a stress injury. When a clinical explanation depends on excluding the injury, a normal early image cannot by itself settle it. MRI can reveal changes consistent with a bone stress injury before a clear fracture line appears on plain radiographs.",
+            "Pain spread along a broader posteromedial tibial region and very focal tenderness do not mean the same thing. Use the distribution and activity history to frame the differential, rather than presenting either as a diagnosis from tenderness alone."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.3",
+          "title": "Do not stop at the first abnormality",
+          "items": [
+            "A distal syndesmotic injury can coexist with injury higher in the fibula after a rotational mechanism. Local ankle symptoms do not rule out a more proximal fracture. Check for an injury pattern joining a proximal fibular lesion to distal malalignment before treating the two regions as unrelated.",
+            "The tibial shaft is close to skin anteriorly and medially, and the fibular neck is close to a nerve laterally. A complete anatomy answer separates skin risk at one site from motor and sensory localisation at another. Neither should disappear from the explanation once a fracture line is found.",
+            "Symptoms that worsen after injury can also reflect swelling in a fascial compartment. A compartment problem concerns the surrounding muscles and nerves, not whether the tibial or fibular fracture was categorised first. Do not use a normal-looking skin surface as proof that tissues deep to the fascia are safe."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical: scan the whole force path",
+          "text": "In an external rotation injury with an ankle complaint and proximal fibular tenderness, explain the ankle relationship and the proximal fibula in one account. Do not assume a short ankle view shows everything injured by the force."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pattern",
+            "Key site",
+            "Question that changes the interpretation"
+          ],
+          "rows": [
+            [
+              "Plateau split or depression",
+              "Proximal tibial articular surface",
+              "Did the loaded joint contour change?"
+            ],
+            [
+              "Tibial shaft fracture",
+              "Diaphysis and skin envelope",
+              "Is the soft-tissue injury open or threatened?"
+            ],
+            [
+              "Bone stress injury",
+              "Cortex subject to repetitive loading",
+              "Could the initial plain film be negative?"
+            ],
+            [
+              "Distal syndesmotic injury",
+              "Fibular position at tibial notch",
+              "Is there a related proximal injury?"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Distinguish a plateau injury from a shaft injury and an injury of the distal articular surface.",
+        "Focal stress injury can be occult on early radiographs.",
+        "Symptoms at the ankle and an injury high in the fibula can be parts of one force path."
+      ],
+      "questions": [
+        "What cannot be concluded from a normal early radiograph in a runner with focal tibial pain?",
+        "An ankle injury also produces findings near the fibular head. Explain two different mechanisms connecting the regions."
+      ]
+    },
+    {
+      "num": 13,
+      "title": "Reconstruct the anatomy from a specimen",
+      "summary": "Work from surfaces and neighbouring structures to mechanism.<br>The same examination map can be used on a bone model, a diagram or a radiograph without treating them as interchangeable evidence.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "13.1",
+          "title": "Start at the knee end",
+          "items": [
+            "Put the two condyles superiorly and the tibial tuberosity anteriorly. Locate the distinct medial and lateral margins of the plateau before pointing to the central intercondylar region. If the tuberosity appears posterior, reorient the specimen rather than rotating the answer to fit the label.",
+            "On the lateral side, place Gerdy tubercle on the tibia before placing the fibular head beyond it. The iliotibial tract, collateral ligament and biceps femoris tendon approach different attachment points. A single dot labelled lateral knee attachment cannot show which structure is being tested.",
+            "On the posterior proximal tibia, show the soleal line and place popliteus above it. This gives a view-specific landmark distinct from the anterior patellar ligament attachment. It is useful when a posterior photograph does not show the intercondylar region clearly."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.2",
+          "title": "Cross the shaft interval",
+          "items": [
+            "On an anterior schematic mark the medial tibia and the lateral fibula before drawing a connecting sheet. Then mark the fibular head, the neck just beneath it and the course of the common fibular nerve. Because the nerve wraps around rather than passing straight through the bone, depict the vulnerable turn on its lateral side.",
+            "In cross section, map the surface ridges and the medial skin surface first. Next place the membrane between the deep interosseous borders. The image then tells you which part is a palpable border and which part is a deep partition, even before naming the muscles.",
+            "Use a paper arrow to trace relative motion at the two ends of the fibula. The proximal tip can move slightly; the distal tip is coupled to talar motion through the restraint of the syndesmosis. This is a better model than anchoring one end to the page and bending the other as if the fibula were flexible wire.",
+            "In the drawing, follow the space between the shaft outlines and then look above the membrane for the nerve hook at the fibular neck. The hook stays on the fibular side of the diagram rather than crossing the entire interosseous interval."
+          ]
+        },
+        {
+          "type": "figure",
+          "num": "13.1",
+          "src": "figs/leg-anterior.png",
+          "caption": "Anterior view of the tibia, fibula and interosseous membrane (section 13.2). Schematic, not to scale.",
+          "takeaway": "The nerve turns near the lateral surface of the fibular neck. The membrane attaches deeper, along the facing shaft borders.",
+          "width": "76%"
+        },
+        {
+          "type": "section",
+          "n": "13.3",
+          "title": "End at the mortise",
+          "items": [
+            "Point first to the tibial plafond and then to each malleolus. Now locate the tibiofibular interval separately from the articular space between the tibia and talus. The two spaces are adjacent and respond differently to rupture or altered ankle position.",
+            "Describe what cannot be decided from the chosen view. An anterior view can relate the malleoli and approximate projected alignment, but it cannot put every posterior ligament and tendon in a single plane. A model is a guide to anatomy and not evidence that a given ligament is intact.",
+            "In a short written response, give the normal relationship before the injury consequence. For example, the fibular neck carries a superficial nerve around its lateral side; loss of dorsiflexion after a blow then follows from interruption of that nerve's supply to the anterior compartment."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Find this first",
+            "Then look for",
+            "What that establishes"
+          ],
+          "rows": [
+            [
+              "Tibial tuberosity",
+              "Patellar ligament line",
+              "Anterior orientation"
+            ],
+            [
+              "Gerdy tubercle",
+              "Fibular head beyond it",
+              "Separate proximal lateral landmarks"
+            ],
+            [
+              "Fibular neck",
+              "Nerve curving near bone",
+              "Local cause of distal weakness"
+            ],
+            [
+              "Plafond",
+              "Talar dome and both malleoli",
+              "Mortise orientation"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Use the tuberosity and medial malleolus to orient the tibia before labelling sides.",
+        "In an anterior view, map the common fibular nerve at the neck before interpreting the drawing.",
+        "Distinguish the talar articular space from the distal tibiofibular interval."
+      ],
+      "questions": [
+        "How would you demonstrate the difference between an articular contact and a fibrous union at the ankle?",
+        "A tagged structure passes behind the lateral malleolus. Why is tibialis posterior an unlikely identification?"
+      ]
+    },
+    {
+      "num": 14,
+      "title": "Check claims and apply the evidence",
+      "summary": "Clinical examples are useful only when the anatomical claim is narrower than the evidence supporting it.<br>Use the following comparisons to avoid memorising an absolute rule from a schematic or isolated observation.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "14.1",
+          "title": "Separate common anatomy from constant anatomy",
+          "items": [
+            "Most tibiae share the same major landmarks, but the exact outline of a plateau, size of a tubercle and orientation of the proximal tibiofibular facet can differ. A valid description identifies the connection and its position. It need not assign a measurement the view cannot support.",
+            "Distances between bones are measurements in a defined image, not universal constants. The clear space of the ankle depends on rotation and technique. Recounting an approximate change during dorsiflexion never makes that number a diagnostic cutoff for a different imaging position.",
+            "The time at which a physis fuses varies. Ask first which centre you are seeing and whether the shape is consistent with an open physis. The location and appearance of the line matter more than a rounded age quoted without a population or method."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.2",
+          "title": "Verify the load and vascular stories",
+          "items": [
+            "Describe major force passing through the tibia, then name fibular contributions to the lateral mortise and load sharing near the ankle. If asked which connection transmits load between shafts, identify the interosseous membrane and explain its position. Do not infer that the fibula bears no load at any level.",
+            "The nutrient artery has a defined entry route and the periosteal network has a surface contribution. Regions of vulnerable distal supply are not regions with zero medullary circulation by definition. The useful clinical connection is that fracture and soft-tissue injury can reduce the blood available to a vulnerable region.",
+            "The depth and location of a nerve are relevant to pressure injury. They do not support ranking it as the single most exposed nerve in the limb. Naming the fibular neck, the neighbouring cortex and the involved motor territories is a more defensible exam answer."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.3",
+          "title": "Read the references beside the right question",
+          "items": [
+            "Start by matching a surface and a relation in OpenStax <i>Anatomy and Physiology 2e</i>, sections 8.4 and 11.6, or StatPearls <i>Tibia</i> and <i>Fibula</i>. For the tuberosity, first locate the anterior proximal prominence and then verify the line of pull back to the patella. For the soleal line, rotate to the posterior surface and locate the neighbouring muscle attachments.",
+            "For the small joints, check TeachMeAnatomy <i>Tibiofibular Joints</i> beside StatPearls <i>Distal Tibiofibular Joint</i> and <i>Ankle Joint</i>. These distinguish the proximal plane joint, the distal fibrous restraint and the talocrural contact that takes load below the tibia.",
+            "For localisation, read StatPearls <i>Common Fibular Nerve</i> and trace the motor and sensory territories before reviewing an injury example. For shaft trauma, AAOS OrthoInfo <i>Tibial Shaft Fractures</i> distinguishes the structure of the bones from the injury pattern and the relevance of the surrounding tissues."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Claim type",
+            "Useful wording",
+            "Avoid"
+          ],
+          "rows": [
+            [
+              "Joint role",
+              "Main tibial path, lateral fibular support",
+              "Fibula never carries load"
+            ],
+            [
+              "Distal circulation",
+              "Vulnerable soft tissue and regional vascular injury",
+              "Distal shaft can only receive periosteal blood"
+            ],
+            [
+              "Nerve localisation",
+              "Superficial turn at fibular neck",
+              "Unmeasured ranking of exposed nerves"
+            ],
+            [
+              "Plain radiographs",
+              "One part of an anatomical and clinical assessment",
+              "Normal early image excludes bone stress injury"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Express anatomical variation without converting proportions or ages into fixed rules.",
+        "Describe the fibula's load contribution and the tibia's dominant load path separately.",
+        "Match each claim to a relevant source and avoid unsupported superlatives."
+      ],
+      "questions": [
+        "Explain why there is no contradiction between the tibia being the main weight-bearing bone and the fibula being essential to the ankle.",
+        "A model answer says the distal tibia has no nutrient arterial supply. What should replace that sentence?"
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "part": 1,
+      "title": "Two bones and two loads",
+      "answers": [
+        "The tibia receives force through the tibial plateaus and transmits it to the talus across the ankle, mainly through the plafond. The fibula still helps constrain the talus laterally.",
+        "The common fibular nerve lies superficially at the fibular neck. Injury there may interrupt downstream innervation of the anterior leg compartment, including the dorsiflexors, even if the ankle joint itself is intact."
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The proximal tibia",
+      "answers": [
+        "The patellar ligament ends at the tibial tuberosity. The iliotibial tract reaches Gerdy tubercle, lateral to it. The two landmarks should both be on the proximal tibia, not on the fibular head.",
+        "The fracture can alter the level or alignment of the surface receiving femoral load. Meniscal and ligament injury may accompany it, so one must account for the joint as well as the bony split or depression."
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The tibial shaft",
+      "answers": [
+        "Place the tibial insertion of popliteus above the line. Mark the tibial origin of soleus along the line. Then leave the lower posterior area for the deeper attachments rather than extending popliteus down the entire shaft.",
+        "It faces the fibula and anchors the interosseous membrane. The shin is the anterior palpable border, where little intervening soft tissue lies between the ridge and the skin."
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Distal tibial landmarks",
+      "answers": [
+        "The fracture reaches the inferior tibial articular surface that bears against the talar dome. The syndesmosis and malleoli may also be injured, but articular involvement follows from the plafond finding itself.",
+        "It passes behind the malleolus in a tendon groove. The talus meets the articular surface facing toward the ankle joint, whereas the groove redirects a tendon outside that contact."
+      ]
+    },
+    {
+      "part": 5,
+      "title": "Fibular head, shaft and malleolus",
+      "answers": [
+        "The head articulates with the proximal tibia in a separate synovial joint. Neither femoral condyle bears on the fibular head. The nearby ligament and tendon attachments do not change its articular partner.",
+        "The posterior talofibular ligament links the malleolus to the talus. The posterior inferior tibiofibular ligament binds distal fibula to distal tibia. Their target bones distinguish their roles even when the structures appear close on an image."
+      ]
+    },
+    {
+      "part": 6,
+      "title": "The common fibular nerve",
+      "answers": [
+        "Pressure near the fibular neck can damage the common trunk before the deep fibular branch leaves it. The axons serving the skin of the first dorsal web space run in that deep branch downstream.",
+        "Tibialis posterior inverts the foot and is supplied by the tibial nerve. A considerable deficit of inversion therefore cannot be explained by the common fibular trunk alone and should prompt examination of other levels or structures."
+      ]
+    },
+    {
+      "part": 7,
+      "title": "The interosseous membrane",
+      "answers": [
+        "The anterior tibial artery and accompanying veins pass through an upper opening in the interosseous membrane. Do not describe this as the lower opening for the perforating branch of the fibular artery.",
+        "Most of it forms an attachment plane and boundary between anterior and deep posterior structures. Local apertures allow particular vessels to pass through without making the whole membrane an open pathway."
+      ]
+    },
+    {
+      "part": 8,
+      "title": "The proximal tibiofibular joint",
+      "answers": [
+        "The fibular head has a cartilage-covered facet, a small joint space and a capsule opposite its tibial partner. The distal pair, in contrast, are held by a fibrous ligament complex rather than sharing that synovial architecture.",
+        "The common fibular nerve immediately below the head may be stretched or compressed. Injury to motor axons travelling to the anterior compartment can cause foot drop without requiring a fracture of the ankle bones."
+      ]
+    },
+    {
+      "part": 9,
+      "title": "The distal syndesmosis",
+      "answers": [
+        "The wider anterior talar dome enters the mortise during dorsiflexion. Small coupled fibular motion lets it fit while the syndesmotic restraints prevent excessive separation.",
+        "A widened tibiofibular clear space can signal abnormal separation, but projection and rotation affect the apparent width and some injuries do not widen a resting film. The rest of the alignment and clinical findings still matter."
+      ]
+    },
+    {
+      "part": 10,
+      "title": "Muscle attachments by compartment",
+      "answers": [
+        "The course and action fit the anterior group, even if part of the origin is on the fibula. Fibularis longus and brevis are the lateral group and their tendons pass behind, rather than in front of, the lateral malleolus.",
+        "Flexor hallucis longus arises mainly from the posterior fibula; flexor digitorum longus originates from the posterior tibia. Tibialis posterior between them uses surfaces of both bones and the membrane."
+      ]
+    },
+    {
+      "part": 11,
+      "title": "Development and blood supply",
+      "answers": [
+        "Describe injury to local circulation and the thin, potentially damaged soft-tissue envelope, then account for stability and injury severity. Nutrient, periosteal and other regional sources cannot be replaced by an absolute single-vessel rule.",
+        "A normal physis is a cartilaginous growth site in a predictable region before fusion. Its appearance must be interpreted in context; displacement or irregularity in the setting of trauma requires a separate assessment."
+      ]
+    },
+    {
+      "part": 12,
+      "title": "Apply the map to injury and imaging",
+      "answers": [
+        "It does not exclude a bone stress injury. The clinical pattern and, when indicated, further imaging must be considered before dismissing the focal bony symptoms.",
+        "Rotational load may disrupt the ankle syndesmosis and extend along the interosseous structures to a more proximal fibular fracture. Independently, direct trauma or displacement near the fibular neck can affect the common fibular nerve, causing a distal motor or sensory deficit."
+      ]
+    },
+    {
+      "part": 13,
+      "title": "Reconstruct the anatomy from a specimen",
+      "answers": [
+        "Show the talar dome beneath the tibial plafond as an articular contact. Then move laterally to the fibula in the tibial notch, linked to the tibia by the fibrous syndesmotic restraints.",
+        "Tibialis posterior turns behind the medial malleolus. At the lateral malleolus the long and short fibularis tendons share a retromalleolar route, whose side is a stronger clue than the fact that all are tendons crossing the ankle."
+      ]
+    },
+    {
+      "part": 14,
+      "title": "Check claims and apply the evidence",
+      "answers": [
+        "The tibia carries the dominant vertical load to the talar dome. The distal fibula supplies a lateral articular boundary and contributes to stability and load sharing. The size of its load share is not the same question as whether the lateral wall matters.",
+        "The blood supply is regional and includes nutrient, periosteal and other local contributions. Distal tibial injuries can heal poorly when tissue cover and vascular supply are disrupted; the risk does not prove an absolute absence of medullary supply."
+      ]
+    }
+  ],
+  "answer_intro": "Each group gives the anatomical explanation for the two self-test questions in its part."
+}

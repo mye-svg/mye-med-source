@@ -1,0 +1,1229 @@
+{
+ "meta": {
+  "subject": "MSK",
+  "chapter": "Anatomy",
+  "chapter_no": 1,
+  "part": 3,
+  "part_lessons": 18,
+  "lesson": 18,
+  "title": "Development and Gait",
+  "footer_left": "MYE_N  MSK ch1 p3 L18"
+ },
+ "contents": [
+  [
+   "1 How the limb is built",
+   "8 Foot drop and the high step"
+  ],
+  [
+   "2 Milestones of walking",
+   "9 Spastic gaits"
+  ],
+  [
+   "3 The gait cycle",
+   "10 The ataxic gait"
+  ],
+  [
+   "4 The antalgic gait",
+   "11 Examining the gait properly"
+  ],
+  [
+   "5 Vaulting and the short leg",
+   "12 What each pattern points to"
+  ],
+  [
+   "6 The Trendelenburg gait",
+   "13 Gait as the output of the whole system"
+  ],
+  [
+   "7 Weakness in the hip and the knee",
+   ""
+  ]
+ ],
+ "intro_box": {
+  "kind": "def",
+  "label": "How to use this lesson",
+  "text": "This lesson takes the development of the limb, the milestones of walking and the named gait patterns across 13 parts, and ends on how a gait is examined and what each pattern points to. Each part ends with two questions, and the answers are grouped at the end. Every bullet carries a source tag in square brackets, and the sources are listed at the end of the lesson."
+ },
+ "parts": [
+  {
+   "num": 1,
+   "title": "How the limb is built",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "1.1",
+     "title": "Know the two organising centres",
+     "items": [
+      "<b>Two signalling centres.</b> Two key signalling centres drive limb development, the apical ectodermal ridge and the zone of polarising activity [LD].",
+      "<b>The ridge.</b> Experimental work on the chick limb bud defined the apical ectodermal ridge as essential for outgrowth of the limb from shoulder to digits, which is the proximal to distal axis [LD].",
+      "<b>The zone.</b> The zone of polarising activity is the source of a morphogen that patterns the anterior to posterior axis, from thumb to little finger [LD].",
+      "<b>Why the two are separated.</b> Because outgrowth and pattern are different problems, and the limb solves them with two centres rather than one [LD]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.2",
+     "title": "Read the adult arrangement back to the embryo",
+     "items": [
+      "<b>The map is the same everywhere.</b> A dermatome is the area of skin supplied by one spinal nerve, and the limb dermatomes are arranged in bands that follow the segmental plan the limb was built on [DT].",
+      "<b>What the adult limb shows.</b> The sensory bands of the lower limb run in an order that follows the order of the roots, which is why a strip of skin on the foot can be traced to a lumbar or sacral segment [DT].",
+      "<b>Why that is useful clinically.</b> Because a lesion that follows a band is a lesion of a segment, and the map is the only place where the developmental order is still visible in the adult [DT]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.3",
+     "title": "Be honest about what the timing can support",
+     "items": [
+      "<b>The mechanism is well described.</b> The ridge and the zone of polarising activity, the axes they set and the dependence of outgrowth on the ridge are established from experimental embryology [LD].",
+      "<b>The dates are not in these sources.</b> The week by week timetable of the limb bud and its rotation is not stated in the sources used for this lesson, so the lesson gives the mechanism rather than the calendar [LD].",
+      "<b>Why that matters to a student.</b> A date learned without a source is a date that cannot be checked, while a mechanism can be reasoned from, which is why the mechanism is what is taught here [LD].",
+      "<b>What the clinician still needs.</b> The order of events, outgrowth then pattern, is what explains why a defect of the whole limb and a defect of one ray can appear in the same limb bud [LD]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.4",
+     "title": "Keep the mechanism and the clinic apart",
+     "items": [
+      "<b>What the embryology explains.</b> It explains why the limb has one outgrowth axis and one pattern axis, and therefore why a defect can affect the whole limb or one ray of it [LD].",
+      "<b>What it does not explain.</b> It does not by itself predict which clinical deformity will appear, and the sources used here do not give the timetable that would let it [LD].",
+      "<b>What the student should be able to say.</b> Two centres, two axes, and the adult dermatome map as the surviving evidence of the segmental plan [LD] [DT].",
+      "<b>Why that is enough.</b> Because the examination of a limb is regional and segmental, and those two facts are what the segmental plan and the axes actually supply [DT]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Structure",
+      "Axis or role",
+      "What it explains"
+     ],
+     "rows": [
+      [
+       "Apical ectodermal ridge",
+       "proximal to distal",
+       "outgrowth from shoulder to digits"
+      ],
+      [
+       "Zone of polarising activity",
+       "anterior to posterior",
+       "thumb to little finger patterning"
+      ],
+      [
+       "Segmental sensory bands",
+       "the adult dermatome map",
+       "why a skin strip traces to one root"
+      ],
+      [
+       "Timing of the limb bud",
+       "not covered by these sources",
+       "left out rather than guessed"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Two centres drive limb development: the apical ectodermal ridge and the zone of polarising activity.",
+    "The ridge is needed for proximal to distal outgrowth and the zone patterns anterior to posterior.",
+    "The adult dermatome map preserves the segmental order the limb was built on.",
+    "The week by week timetable is not in the sources used and is not given here."
+   ],
+   "questions": [
+    "Which two signalling centres organise the limb, and which axis does each set?",
+    "Why does the lesson not give the week by week timetable of limb development?"
+   ],
+   "summary": "A limb is grown out and patterned by two centres, and the adult skin map still shows the order.<br>The mechanism is what these sources support, and the mechanism is what is taught."
+  },
+  {
+   "num": 2,
+   "title": "Milestones of walking",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "2.1",
+     "title": "Know the order and the screening points",
+     "items": [
+      "<b>The order in the first year.</b> A baby learns to hold the head, grasp, crawl, sit, stand and walk in the first year, and these are the gross motor steps that come before walking [CD].",
+      "<b>What comes just after.</b> Development from one to two years includes running, more words, combining words and playing with another child [CD].",
+      "<b>The screening ages.</b> Developmental screening is recommended at 9, 18 and 30 months, with autism specific screening at 18 and 24 months, and corrected age is used for premature infants [DM].",
+      "<b>Why the ages matter.</b> Because walking is one domain of five, and the screen is arranged so that a delay is looked for in all of them rather than only in the one the parents noticed [DM]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.2",
+     "title": "Use the 18 month milestone",
+     "items": [
+      "<b>The milestone itself.</b> Walking without holding on to anyone or anything is a movement milestone that most children reach by 18 months [CDC].",
+      "<b>What that gives the clinician.</b> Because the milestone is defined as something most children do by that age, a child who is not walking independently at 18 months is the child who is assessed rather than observed [CDC].",
+      "<b>What else is expected beside it.</b> Climbing on and off a couch or chair without help belongs to the same movement set at that age [CDC].",
+      "<b>The other domains at the same age.</b> The same milestone set includes scribbling, drinking from a cup without a lid and feeding with the fingers, so the motor question is asked beside the fine motor one [CDC]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.3",
+     "title": "Interpret a delay correctly",
+     "items": [
+      "<b>Normal development is predictable.</b> Milestones are observable and age linked, but individuals vary, so a delay in one milestone may not mean a delay [CD].",
+      "<b>When the risk rises.</b> The risk rises when a delay is present in several milestones rather than in one [CD].",
+      "<b>What the parents contribute.</b> Parental concern is the most reliable method of early detection and should never be dismissed [CD].",
+      "<b>What to look for at the bedside.</b> The primitive reflexes are part of the same assessment: the stepping reflex is present in the first weeks and gone by two months, the palmar grasp goes by six months and the plantar grasp by fifteen [CD]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.4",
+     "title": "Put the milestone in its domain",
+     "items": [
+      "<b>Five domains.</b> Milestones are grouped into gross motor, fine motor, language, cognitive, and social and emotional behaviour, and walking is one item in one of them [DM].",
+      "<b>Why the grouping matters.</b> Because a child who is late in walking and late in language is a different problem from a child who is late in walking alone [CD].",
+      "<b>What the screening tools do.</b> Surveillance and standardised screening are the structured ways of looking across the domains, and screening is recommended at set ages rather than at every visit [DM].",
+      "<b>What the clinician adds.</b> The examination, the primitive reflexes and the parents' account, which is the most reliable method of early detection [CD]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Age or point",
+      "What is expected",
+      "Why it is used"
+     ],
+     "rows": [
+      [
+       "First year",
+       "head control, grasp, crawl, sit, stand, walk",
+       "the gross motor sequence"
+      ],
+      [
+       "9, 18 and 30 months",
+       "developmental screening",
+       "the recommended screening ages"
+      ],
+      [
+       "By 18 months",
+       "walks without holding on",
+       "the milestone that triggers assessment"
+      ],
+      [
+       "One to two years",
+       "runs, more words, plays with another child",
+       "the next stage of the same domains"
+      ],
+      [
+       "Two months, six, fifteen",
+       "stepping, palmar, plantar reflexes disappear",
+       "a reflex that persists is a finding"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The gross motor sequence of the first year runs from head control to walking.",
+    "Screening is recommended at 9, 18 and 30 months with autism screening at 18 and 24.",
+    "Walking without holding on is expected by 18 months for most children.",
+    "A delay in several milestones raises the risk, and parental concern is the most reliable early sign."
+   ],
+   "questions": [
+    "At what age is independent walking expected, and what does that make of a child who is not walking then?",
+    "Why does a delay in several milestones matter more than a delay in one?"
+   ],
+   "summary": "Walking is the last step of the first year's gross motor sequence and a milestone of 18 months.<br>What matters is the whole set of domains, not the single step."
+  },
+  {
+   "num": 3,
+   "title": "The gait cycle",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "3.1",
+     "title": "Divide the cycle into two phases",
+     "items": [
+      "<b>The cycle.</b> Normal gait is described as a gait cycle with a stance phase and a swing phase, and when one limb swings the other is in stance [GD].",
+      "<b>What the phases do.</b> Stance carries the body over the foot and swing advances the limb to the next contact [GD].",
+      "<b>Why the division is the first thing to learn.</b> Because almost every abnormal gait is described as a change in the duration or the quality of one of the two phases, so the vocabulary is the examination [GD].",
+      "<b>What sets the timing.</b> The duration of each phase varies with the speed of walking and can be altered in different gait disturbances [GD]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/cycle.png",
+     "num": "3.1",
+     "width": "820px",
+     "caption": "The gait cycle drawn as stance and swing with the body's weight carried over one foot while the other advances, original teaching diagram, not to scale (section 3.1).",
+     "takeaway": "Two phases, one supporting, one advancing."
+    },
+    {
+     "type": "section",
+     "n": "3.2",
+     "title": "Know what the body needs for a normal gait",
+     "items": [
+      "<b>Two systems.</b> Normal gait combines control from the central nervous system with feedback from the peripheral nervous system [GD].",
+      "<b>The postural part.</b> In the upright position at rest people rely on sensory feedback to maintain the centre of gravity, and postural control is an essential component of gait [GD].",
+      "<b>Where the control sits.</b> The cortex, the motor and premotor areas and the cerebellum together produce a normal gait, and cerebellar ataxia produces postural deficits even in a quiet stance before a limb moves [GD].",
+      "<b>Why that matters for the examination.</b> Because the pattern of the gait tells you which of those levels has failed, which is why watching the patient walk comes first [GD]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Phase",
+      "What happens",
+      "What can change it"
+     ],
+     "rows": [
+      [
+       "Stance",
+       "the body is carried over the foot",
+       "pain, weakness, deformity"
+      ],
+      [
+       "Swing",
+       "the limb advances to the next contact",
+       "foot drop, stiffness, spasticity"
+      ],
+      [
+       "Double support",
+       "both feet on the ground briefly",
+       "speed of walking"
+      ],
+      [
+       "Whole cycle",
+       "central control with peripheral feedback",
+       "any lesion of either system"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The gait cycle has a stance phase and a swing phase, and the two limbs are in opposite phases.",
+    "The duration of each phase varies with walking speed and with the disturbance.",
+    "Normal gait needs central control and peripheral feedback together.",
+    "Cerebellar ataxia disturbs posture even before a limb moves."
+   ],
+   "questions": [
+    "What are the two phases of the gait cycle, and what does each one do?",
+    "Why does watching the patient walk come before the local examination?"
+   ],
+   "summary": "A cycle of stance and swing, driven by central control and peripheral feedback.<br>The phase that is disturbed names the system that failed."
+  },
+  {
+   "num": 4,
+   "title": "The antalgic gait",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "4.1",
+     "title": "Recognise pain in the pattern",
+     "items": [
+      "<b>The definition.</b> Antalgic gait is an abnormal walking pattern secondary to pain that causes a limp, and in this pattern the stance phase is shortened relative to the swing phase [GD].",
+      "<b>What the patient is doing.</b> The patient spends less time on the painful limb, which shortens the time the painful part has to carry the body [GD].",
+      "<b>Where the cause sits.</b> The underlying cause is pain, and the treatment is aimed at the source of that pain rather than at the gait [GD].",
+      "<b>Why the pattern is reliable.</b> Because the shortening is a direct response to load, so the side of the short stance is the side of the pain [GD]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.2",
+     "title": "Find the source by examining the chain",
+     "items": [
+      "<b>The order of examination.</b> The back, the hips, the knees, the feet, the vessels and the nerves are examined, and the gait pattern narrows where to look first [GD].",
+      "<b>What each region contributes.</b> A painful hip refers to the thigh and the knee, a painful knee shows on loading, and a painful foot shows at contact, so the phase in which the patient winces names the joint [GD].",
+      "<b>What to watch for.</b> Stride length, base of support, arm swing and the stance times on each side are noted while the patient walks [GD].",
+      "<b>The test that comes next.</b> The Timed Up and Go test is a simple bedside measure of gait that can be repeated as the pain is treated [GD]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.3",
+     "title": "Know what the antalgic pattern cannot tell you",
+     "items": [
+      "<b>The site is not in the pattern.</b> The shortening of stance says that the limb hurts, not where, so the site is found by examining hip, knee, ankle and foot in turn [GD].",
+      "<b>The cause is not in the pattern.</b> Pain can come from a joint, a bone, a muscle or a nerve, and the gait does not separate them [GD].",
+      "<b>What the pattern does give.</b> It gives the side, the phase in which the pain is provoked and a way of measuring change, which is what makes it worth recording in the notes [GD].",
+      "<b>Why the examination follows the same order every time.</b> Because the pattern is a guide and not an answer, so the examination is complete even when the pattern seems to point at one joint [GD]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Feature",
+      "What it shows",
+      "What to do next"
+     ],
+     "rows": [
+      [
+       "Short stance on one side",
+       "pain in that limb",
+       "examine that limb from hip to foot"
+      ],
+      [
+       "Short step on the other side",
+       "compensation",
+       "compare both sides"
+      ],
+      [
+       "Pain on loading",
+       "a joint that carries weight",
+       "examine the knee and hip"
+      ],
+      [
+       "Pain at contact",
+       "the foot or the ankle",
+       "examine the heel and the sole"
+      ],
+      [
+       "Normal gait when distracted",
+       "pain that is intermittent",
+       "reproduce it deliberately"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Antalgic gait shortens the stance phase on the painful side.",
+    "The cause is pain and the treatment is aimed at the source.",
+    "The phase in which the patient flinches narrows the joint to examine.",
+    "Stride length, base and stance times are recorded on both sides."
+   ],
+   "questions": [
+    "Which phase of the gait cycle is shortened in an antalgic gait, and why?",
+    "How does the timing of the pain within the cycle narrow the examination?"
+   ],
+   "summary": "A limp built out of pain, with the painful limb carrying the body for less time.<br>The phase that hurts names the structure to examine."
+  },
+  {
+   "num": 5,
+   "title": "Vaulting and the short leg",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "5.1",
+     "title": "Know the compensations",
+     "items": [
+      "<b>Vaulting.</b> Vaulting gait is a compensatory mechanism, real or apparent, that is common in children with a limb length discrepancy [GD].",
+      "<b>What the body does.</b> The patient rises on the toes of the sound side, or increases plantar flexion, to clear the longer limb, which is why the underlying mechanics are pelvic droop, decreased hip and knee flexion and ankle plantar flexion [GD].",
+      "<b>Why it is called real or apparent.</b> Because the limb may genuinely be shorter or may only behave as if it were, for example through a fixed deformity, and the two need separating [GD]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.2",
+     "title": "Decide whether it needs treatment",
+     "items": [
+      "<b>The threshold.</b> Treatment is a shoe lift or surgery if the limb length difference exceeds two centimetres, and otherwise specific treatment is usually not necessary [GD].",
+      "<b>What that means in practice.</b> A small discrepancy is measured, recorded and left alone, while a large one is corrected, so the measurement decides the plan [GD].",
+      "<b>What else looks like a short leg.</b> A pelvic droop from weak abductors produces the same apparent shortening, which is why the hip abductor test belongs to the same examination [GD]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.3",
+     "title": "Measure before you treat",
+     "items": [
+      "<b>The measurement.</b> The discrepancy is measured, because the treatment threshold is a number and not an impression [GD].",
+      "<b>What is measured against what.</b> The apparent and the real difference are separated by examining the pelvis and the hip as well as the limbs, since a droop mimics a short leg [GD].",
+      "<b>What happens under two centimetres.</b> Nothing specific is usually needed, which is a decision as much as a treatment is [GD].",
+      "<b>What happens over two centimetres.</b> A shoe lift or surgery, with the choice depending on the cause and the size of the difference [GD]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Pattern",
+      "What the body does",
+      "What it suggests"
+     ],
+     "rows": [
+      [
+       "Vaulting",
+       "rises on the sound side to clear the longer limb",
+       "a limb length discrepancy"
+      ],
+      [
+       "Apparent discrepancy",
+       "the pelvis is tilted rather than the bone short",
+       "weak abductors or a fixed deformity"
+      ],
+      [
+       "Under two centimetres",
+       "a shoe lift is not needed",
+       "measure and record"
+      ],
+      [
+       "Over two centimetres",
+       "a shoe lift or surgery",
+       "correct the difference"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Vaulting is a compensation seen in limb length discrepancy and is real or apparent.",
+    "The mechanics are pelvic droop, reduced hip and knee flexion and ankle plantar flexion.",
+    "A discrepancy over two centimetres is treated with a lift or surgery.",
+    "A pelvic droop from weak abductors can mimic a short leg."
+   ],
+   "questions": [
+    "What is the treatment threshold for a limb length discrepancy?",
+    "Why must an apparent discrepancy be separated from a real one?"
+   ],
+   "summary": "A short leg is cleared by rising on the toes, and a small difference is left alone.<br>The measurement, not the look of the gait, decides the plan."
+  },
+  {
+   "num": 6,
+   "title": "The Trendelenburg gait",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "6.1",
+     "title": "Know the muscle and the nerve",
+     "items": [
+      "<b>The mechanism.</b> Trendelenburg gait is an abnormal gait resulting from a defective hip abductor mechanism, and the primary muscles are gluteus medius and minimus [TG].",
+      "<b>What happens.</b> Weakness of those muscles causes the pelvis to droop to the contralateral side while walking [TG].",
+      "<b>The nerve.</b> The same pattern follows damage to the superior gluteal nerve, which is the nerve of that muscle group, and L5 radiculopathy is another listed cause [TG].",
+      "<b>The other causes.</b> Any local hip pathology that impairs abduction produces the same droop, so the sign is not specific to the nerve [TG]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/trendelenburg.png",
+     "num": "6.1",
+     "width": "820px",
+     "caption": "The pelvis in single leg stance drawn with the abductors holding it level on one side and dropping on the other, and the trunk lurch that compensates, original teaching diagram, not to scale (section 6.1).",
+     "takeaway": "The pelvis drops on the unsupported side, and the trunk lurches to hide it."
+    },
+    {
+     "type": "section",
+     "n": "6.2",
+     "title": "Test it standing on one leg",
+     "items": [
+      "<b>Why the pelvis drops at all.</b> The centre of gravity passes midway through the pubic symphysis, so when one foot lifts the pelvis tends to drop to the unsupported side unless the abductors on the supporting side hold it [TG].",
+      "<b>The test.</b> The patient stands on one leg, and a pelvis that sags on the unsupported side names the abductors on the side being stood on [TG].",
+      "<b>What the test was for.</b> Trendelenburg first reported the test in 1895, and it was described to uncover hip abductor weakness or pathology in developmental dysplasia of the hip [TG].",
+      "<b>Why the sign is worth doing standing.</b> Because in walking the trunk lurch can hide the drop, while standing removes the compensation and shows it [TG]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.3",
+     "title": "Read the compensation",
+     "items": [
+      "<b>What the patient does.</b> To compensate for the drop the patient lurches the trunk over the weak side, which keeps the centre of gravity over the supporting foot [TG].",
+      "<b>What bilateral weakness looks like.</b> When both sides are weak the trunk lurches from side to side, which is the waddling gait [GD].",
+      "<b>What the waddle is described as.</b> The waddling gait involves toe walking with a posterior lurch and bilateral Trendelenburg, and its underlying cause is weakness of the proximal muscles [GD].",
+      "<b>The lesson from the pattern.</b> A unilateral lurch points at one hip or one nerve, and a bilateral lurch points at a proximal muscle disease [TG] [GD]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Finding",
+      "What it means",
+      "Where the lesion is"
+     ],
+     "rows": [
+      [
+       "Pelvis drops on the unsupported side",
+       "weak abductors on the standing side",
+       "gluteus medius and minimus"
+      ],
+      [
+       "Trunk lurches over the weak side",
+       "compensation",
+       "the same side"
+      ],
+      [
+       "Bilateral drop",
+       "proximal weakness",
+       "muscle disease rather than one nerve"
+      ],
+      [
+       "Pain on standing on one leg",
+       "hip pathology",
+       "the joint rather than the nerve"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Trendelenburg gait comes from a defective hip abductor mechanism, mainly gluteus medius and minimus.",
+    "The pelvis drops to the contralateral side during stance on the affected leg.",
+    "The sign is tested by standing on one leg, and a sag on the unsupported side is positive.",
+    "Bilateral weakness produces the waddling gait of proximal muscle disease."
+   ],
+   "questions": [
+    "Why does the pelvis drop on the unsupported side rather than the supported one?",
+    "What does a bilateral Trendelenburg sign suggest that a unilateral one does not?"
+   ],
+   "summary": "The abductors hold the pelvis level over the standing foot, and when they fail the trunk lurches to compensate.<br>One side points at a hip or a nerve, both sides at the muscles."
+  },
+  {
+   "num": 7,
+   "title": "Weakness in the hip and the knee",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "7.1",
+     "title": "Know what proximal weakness looks like",
+     "items": [
+      "<b>The pattern.</b> Waddling gait with toe walking, a posterior lurch and bilateral Trendelenburg points at weakness of the proximal muscles [GD].",
+      "<b>The treatment that follows.</b> The management of proximal weakness is low resistance strength training and aerobic exercise, which is the opposite of the splinting used for a distal weakness [GD].",
+      "<b>Why the distinction is worth making.</b> Because a proximal problem is treated with strength and a distal one with support, so the level of the weakness decides the prescription [GD]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.2",
+     "title": "Know the knee extensor pattern",
+     "items": [
+      "<b>The sign.</b> Weakness of the knee extensors produces a gait in which the patient thrusts the knee into extension during forward trunk motion to keep it from buckling [GD].",
+      "<b>What it is called.</b> This is the extensor thrust pattern, and its treatment is a solid or hinged ankle foot orthosis with quadriceps strengthening [GD].",
+      "<b>The ankle counterpart.</b> Weak plantar flexors produce the calcaneal gait, with knee flexion and excess tibial motion over the ankle in mid to late stance, treated with a hinged or solid orthosis to prevent knee buckling [GD].",
+      "<b>Why these two are taught together.</b> Because both are treated by controlling the knee with an orthosis, and both are missed if only the hip is examined [GD]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Weak muscle group",
+      "Gait pattern",
+      "Treatment direction"
+     ],
+     "rows": [
+      [
+       "Hip abductors, bilateral",
+       "waddling with toe walking and posterior lurch",
+       "strength training and aerobic exercise"
+      ],
+      [
+       "Knee extensors",
+       "extensor thrust to prevent buckling",
+       "orthosis with quadriceps strengthening"
+      ],
+      [
+       "Ankle plantar flexors",
+       "calcaneal gait with excess tibial motion",
+       "orthosis to prevent knee buckling"
+      ],
+      [
+       "Ankle dorsiflexors",
+       "foot drop and steppage",
+       "splint, stimulation or surgery"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Bilateral proximal weakness gives a waddling gait with toe walking and a posterior lurch.",
+    "Weak knee extensors give an extensor thrust during forward trunk motion.",
+    "Weak plantar flexors give a calcaneal gait with excess tibial motion.",
+    "Proximal weakness is treated with strength training and distal weakness with support."
+   ],
+   "questions": [
+    "Which gait pattern comes from weak knee extensors, and how is it treated?",
+    "Why is proximal weakness treated differently from distal weakness?"
+   ],
+   "summary": "Each weak group produces its own signature, and the signature decides whether the treatment is strength or support.<br>The level of the weakness is the first question."
+  },
+  {
+   "num": 8,
+   "title": "Foot drop and the high step",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "8.1",
+     "title": "Know what has failed",
+     "items": [
+      "<b>The definition.</b> Foot drop is the inability to dorsiflex the forefoot because of weakness of the dorsiflexor muscles, and it produces an unsteady compensatory gait and a higher risk of falls [FD].",
+      "<b>Where the lesion can be.</b> A lesion of the L5 nerve root, the lumbar plexus, the sciatic nerve, the common peroneal nerve or the deep peroneal nerve can all cause it, because all of them supply the anterior compartment [FD].",
+      "<b>What the patient notices.</b> Reduced walking compared with their previous level, and weakness of dorsiflexion which may or may not be painful [FD].",
+      "<b>What the observer sees.</b> The foot cannot dorsiflex at heel strike so it lands flat, and toe drag and difficulty clearing the foot increase the risk of falling [FD]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/footdrop.png",
+     "num": "8.1",
+     "width": "820px",
+     "caption": "The foot in swing drawn with and without dorsiflexion, showing the toe drag and the high step the patient uses to clear it, original teaching diagram, not to scale (section 8.1).",
+     "takeaway": "The knee lifts because the foot cannot."
+    },
+    {
+     "type": "section",
+     "n": "8.2",
+     "title": "Recognise the steppage pattern",
+     "items": [
+      "<b>The pattern.</b> Steppage gait is the inability to heel strike, so initial contact is with the toes, and it comes from weakness of ankle dorsiflexion [GD].",
+      "<b>Why the knee lifts so high.</b> The patient lifts the knee to clear the toes that cannot be lifted, which is the high step the pattern is named for [GD].",
+      "<b>The treatment.</b> A hinged or posterior leaf spring ankle foot orthosis, or an electrical stimulator, is used for the drop [GD].",
+      "<b>Why the pattern is easy to miss.</b> Because the compensation is what the observer notices, and the foot itself has to be watched at the moment of contact [FD]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.3",
+     "title": "Localise it with the examination",
+     "items": [
+      "<b>The functional tests.</b> Toe standing, heel standing and deep knee bending are observed, which puts the dorsiflexors and the plantar flexors under load in front of the examiner [FD].",
+      "<b>The strength scale.</b> Strength is graded 0 to 5 on the Medical Research Council scale for ankle plantarflexion, dorsiflexion, inversion and eversion as well as the knee and hip [FD].",
+      "<b>The sensory part.</b> Pinprick testing is part of the examination, because a sensory loss in the same territory points at a root or a nerve rather than at a muscle [FD].",
+      "<b>What confirms the site.</b> Electrodiagnostic study can confirm the clinical diagnosis, localise the lesion and define its severity, and nerve conduction studies assess the viability of myelin [FD]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Level of lesion",
+      "What is affected",
+      "How to tell"
+     ],
+     "rows": [
+      [
+       "L5 root",
+       "dorsiflexion with radicular pain",
+       "pain in a root distribution"
+      ],
+      [
+       "Common peroneal nerve",
+       "dorsiflexion and eversion",
+       "no back pain, pressure at the fibular head"
+      ],
+      [
+       "Deep peroneal nerve",
+       "dorsiflexion alone",
+       "eversion spared"
+      ],
+      [
+       "Anterior compartment muscle",
+       "dorsiflexion",
+       "a muscle problem, not a nerve"
+      ],
+      [
+       "Any of the above",
+       "heel strike lost, toe drag",
+       "steppage gait on observation"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Foot drop is weakness of dorsiflexion and can arise at the root, the plexus or the peroneal nerves.",
+    "The foot cannot dorsiflex at heel strike, so it lands flat and drags.",
+    "Steppage gait lifts the knee to clear the toes, and is treated with an orthosis or stimulation.",
+    "Electrodiagnostics confirm the site and the severity."
+   ],
+   "questions": [
+    "Which nerves and roots can produce a foot drop, and why can all of them?",
+    "Why is steppage gait a compensation rather than the primary problem?"
+   ],
+   "summary": "A foot that cannot be lifted is dragged, and the knee is lifted to clear it.<br>The site is found by the sensory loss and the electrodiagnostic study."
+  },
+  {
+   "num": 9,
+   "title": "Spastic gaits",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "9.1",
+     "title": "Recognise the scissor pattern",
+     "items": [
+      "<b>The pattern.</b> Scissor gait, also called crouched gait, is seen in people with cerebral palsy, and its underlying cause is prolonged neonatal hypoxia and brain injury during birth [GD].",
+      "<b>What it looks like.</b> The legs cross in front of each other as the adductors pull the thighs together, which is why the pattern is described as scissoring [GD].",
+      "<b>What the treatment is.</b> Supportive care, with the aim of maintaining function rather than correcting the pattern [GD].",
+      "<b>Why it belongs with the upper motor neurone picture.</b> Because the pattern comes from the loss of the descending control that normally balances the adductors against the abductors [GD]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.2",
+     "title": "Place it among the other patterns",
+     "items": [
+      "<b>What the other patterns teach.</b> Each named gait in the list is defined by the phase it alters and the muscle group that fails, which is what makes the list usable at the bedside [GD].",
+      "<b>The episodic group.</b> Gait disturbances are classified as episodic or chronic, and episodic disturbances occur suddenly in a patient who has not adapted to them, which is why they cause unexpected falls [GD].",
+      "<b>The chronic group.</b> Chronic progressive disturbances, such as the spastic gait of multiple sclerosis, are adapted to and change more slowly [GD].",
+      "<b>Why the split is useful.</b> Because a sudden change of gait is a different question from a slow one, and the history answers which it is before the examination starts [GD]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Pattern",
+      "What is seen",
+      "Underlying problem"
+     ],
+     "rows": [
+      [
+       "Scissor or crouched",
+       "the legs cross in front of each other",
+       "cerebral palsy from neonatal hypoxia"
+      ],
+      [
+       "Episodic disturbance",
+       "a sudden change the patient has not adapted to",
+       "a new lesion or a new decompensation"
+      ],
+      [
+       "Chronic progressive",
+       "a pattern the patient has adapted to",
+       "a progressive disease"
+      ],
+      [
+       "Any spastic pattern",
+       "stiffness with reduced swing",
+       "loss of descending control"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Scissor or crouched gait is seen in cerebral palsy after neonatal hypoxia and brain injury.",
+    "The legs cross because the adductors pull the thighs together.",
+    "Gait disturbances are classified as episodic or chronic.",
+    "An episodic change is a new question and a chronic one is an old question."
+   ],
+   "questions": [
+    "What causes the scissoring pattern, and in which condition is it seen?",
+    "Why does the episodic or chronic distinction change how a gait is assessed?"
+   ],
+   "summary": "Spastic patterns are stiff, crossed and slow, and they come from lost descending control.<br>Whether the change is sudden or slow decides what is being asked."
+  },
+  {
+   "num": 10,
+   "title": "The ataxic gait",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "10.1",
+     "title": "Recognise cerebellar ataxia",
+     "items": [
+      "<b>What the gait looks like.</b> Ataxic gait is a broad based, unsteady walking pattern, and its underlying cause is typically cerebellar dysfunction [GD].",
+      "<b>The causes.</b> Alcohol use, phenytoin toxicity, stroke, tumours, degenerative disorders and inflammatory conditions are the listed causes [GD].",
+      "<b>What else the cerebellum does.</b> Cerebellar dysfunction causes balance problems, gait disorders and difficulties in coordination, with ataxia, dysmetria, dysarthria, nystagmus and vertigo [CB].",
+      "<b>The treatment.</b> Management is supportive, with rehabilitation, gait training and measures to prevent falls [CB]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.2",
+     "title": "Separate it from a sensory ataxia",
+     "items": [
+      "<b>The problem the examiner faces.</b> A patient with cerebellar dysfunction may have an ataxic gait, but sensory ataxias must be excluded first [CB].",
+      "<b>What points at the sensory pathway.</b> A positive Romberg test, pseudoathetosis, impaired joint position sense and a distal weakness with a peripheral neuropathy all point at a sensory pathway rather than at the cerebellum [CB].",
+      "<b>The cerebellar finding.</b> Truncal ataxia from cerebellar impairment is demonstrable in sitting or standing, which is a different finding from a gait that fails only when the eyes are closed [CB].",
+      "<b>Why the separation matters.</b> Because the two ataxias look similar while walking and are examined differently, and the eyes are the discriminator [CB]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.3",
+     "title": "Know what the ataxias have in common",
+     "items": [
+      "<b>The shared feature.</b> Both ataxias give a wide based and unsteady walk, which is why the pattern alone does not separate them [GD] [CB].",
+      "<b>The shared risk.</b> Both increase the risk of falling, so the assessment of either includes the risk of the next fall and not only the diagnosis [CB].",
+      "<b>The shared management.</b> Rehabilitation, gait training and measures to prevent falls are the supportive treatment, whatever the site of the lesion [CB].",
+      "<b>The difference that matters.</b> The sensory ataxia is corrected by vision and the cerebellar one is not, which is the observation the whole separation rests on [CB]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Feature",
+      "Cerebellar",
+      "Sensory"
+     ],
+     "rows": [
+      [
+       "Base of support",
+       "wide",
+       "wide"
+      ],
+      [
+       "Romberg",
+       "negative for the sensory reason",
+       "positive"
+      ],
+      [
+       "Eyes closed",
+       "does not correct it",
+       "worse"
+      ],
+      [
+       "Joint position sense",
+       "normal",
+       "impaired"
+      ],
+      [
+       "Truncal ataxia",
+       "demonstrable sitting or standing",
+       "not the main finding"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Ataxic gait is broad based and unsteady, typically from cerebellar dysfunction.",
+    "Alcohol, phenytoin, stroke, tumour and degeneration are the listed causes.",
+    "Sensory ataxia must be excluded, and a positive Romberg points at the sensory pathway.",
+    "Cerebellar truncal ataxia shows in sitting or standing."
+   ],
+   "questions": [
+    "Which bedside test separates a cerebellar ataxia from a sensory one?",
+    "What does a broad based gait with a positive Romberg tell you?"
+   ],
+   "summary": "A wide, unsteady gait has two common causes, and the eyes separate them.<br>One is in the cerebellum and the other is in the sensory pathway."
+  },
+  {
+   "num": 11,
+   "title": "Examining the gait properly",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "11.1",
+     "title": "Run the sequence",
+     "items": [
+      "<b>The first observation.</b> The examination includes standing, posture, stance width, the initiation of gait, walking, step length, speed and arm swing [GD].",
+      "<b>The harder tasks.</b> Turning, tandem gait, fast turning, backward walking, heel walking, toe walking and running if able are added, together with freezing [GD].",
+      "<b>The sensory tasks.</b> The Romberg test and blind walking belong to the same examination, because they test the sensory contribution to the same gait [GD].",
+      "<b>Why the sequence is written down.</b> Because a gait that looks normal in a straight line can fail on turning or on tandem walking, and the failure is the finding [GD]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.2",
+     "title": "Measure it, then examine the chain",
+     "items": [
+      "<b>The timed test.</b> The Timed Up and Go test is a relatively simple bedside test for gait assessment [GD].",
+      "<b>The regional examination.</b> The back, the hips, the knees, the feet, the vessels and the nerves are examined after the gait has been watched [GD].",
+      "<b>What the vessels add.</b> Pulses are part of the same examination, because a vascular cause of leg pain changes the walk in a way the joints do not [GD].",
+      "<b>What the nerves add.</b> Sensation and reflexes place the lesion in the nervous system rather than in the joint, which is what the pattern suggested in the first place [GD]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.3",
+     "title": "Put the pattern and the examination together",
+     "items": [
+      "<b>The intersection.</b> The diagnosis usually stands at the intersection of the gait pattern and the local examination, so neither alone is the answer [GD].",
+      "<b>Worked examples.</b> A short stance with a tender heel, a lurch with a weak abductor and a high step with a numb dorsum are three intersections that each name a diagnosis [GD].",
+      "<b>Why gait is examined first.</b> Because gait is the integrated output of the whole locomotor and nervous system, so it narrows the examination before any of it is done [GD].",
+      "<b>What to do when the pattern fits nothing.</b> Then the examination is done in full rather than in the order the pattern suggested, because a pattern that fits nothing is itself information [GD]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Step",
+      "What is done",
+      "What it decides"
+     ],
+     "rows": [
+      [
+       "Watch",
+       "stance width, step length, speed, arm swing",
+       "which phase and which side"
+      ],
+      [
+       "Load",
+       "heel walking, toe walking, tandem, turning",
+       "what fails under demand"
+      ],
+      [
+       "Measure",
+       "the Timed Up and Go test",
+       "a number to compare later"
+      ],
+      [
+       "Examine",
+       "back, hips, knees, feet, vessels, nerves",
+       "where the lesion is"
+      ],
+      [
+       "Combine",
+       "pattern plus local findings",
+       "the diagnosis"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The gait examination runs from standing and walking to tandem, turning, heel and toe walking, and running.",
+    "The Romberg test and blind walking test the sensory contribution to the same gait.",
+    "The Timed Up and Go test gives a number that can be repeated.",
+    "The diagnosis stands where the pattern meets the local examination."
+   ],
+   "questions": [
+    "Which tasks in the gait examination test what a straight walk does not?",
+    "Why does the diagnosis need both the pattern and the local examination?"
+   ],
+   "summary": "Watch, load, measure, examine, then combine.<br>The pattern says where to look and the examination says what is there."
+  },
+  {
+   "num": 12,
+   "title": "What each pattern points to",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "12.1",
+     "title": "Match the pattern to the failing system",
+     "items": [
+      "<b>Pain.</b> A shortened stance on one side points at a painful limb, and the source is found by examining that limb from hip to foot [GD].",
+      "<b>Abductor weakness.</b> A pelvis that drops on the unsupported side points at gluteus medius and minimus, or the superior gluteal nerve, or the hip itself [TG].",
+      "<b>Dorsiflexor weakness.</b> A high step with toe drag points at the L5 root, the plexus or the peroneal nerves [FD].",
+      "<b>Proprioceptive loss.</b> A stamping, unsteady walk that worsens with the eyes closed points at the dorsal columns or a severe neuropathy [CB]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.2",
+     "title": "Know what a normal gait does not exclude",
+     "items": [
+      "<b>The episodic gap.</b> A gait that is normal in the clinic can fail suddenly, which is what the episodic classification exists for [GD].",
+      "<b>The subtle signs.</b> Gait disturbances can be subtle or subclinical, so the whole clinical context is considered rather than the walk alone [GD].",
+      "<b>The history.</b> The duration of symptoms and whether the onset was sudden or insidious narrow the cause before the examination begins [GD].",
+      "<b>What follows.</b> A patient with a normal walk but a convincing history is examined further rather than reassured [GD]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.3",
+     "title": "Keep the list short enough to use",
+     "items": [
+      "<b>The four common patterns.</b> Pain, abductor weakness, dorsiflexor weakness and ataxia cover most of the abnormal gaits a student will be asked to name [GD] [TG] [FD] [CB].",
+      "<b>The two additions.</b> Proximal weakness and spasticity are added when the pattern is bilateral or stiff, and both are described in the same list [GD].",
+      "<b>What to say at the bedside.</b> Name the phase, name the side, name the pattern and then name the structure you are about to examine, in that order [GD].",
+      "<b>What not to do.</b> Do not name a diagnosis from the walk alone, because the pattern is a signpost and the local examination is what confirms it [GD]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Pattern",
+      "System that failed",
+      "Where to look"
+     ],
+     "rows": [
+      [
+       "Short stance, limp",
+       "pain",
+       "the limb, joint by joint"
+      ],
+      [
+       "Pelvic drop, lurch",
+       "hip abductors",
+       "gluteus medius, superior gluteal nerve, the hip"
+      ],
+      [
+       "High step, toe drag",
+       "dorsiflexors",
+       "L5, plexus, peroneal nerves"
+      ],
+      [
+       "Wide base, worse with eyes closed",
+       "proprioception",
+       "dorsal columns or peripheral nerve"
+      ],
+      [
+       "Wide base, unchanged with eyes closed",
+       "cerebellum",
+       "cerebellar examination"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Each named gait pattern points at one system, and the system decides the examination.",
+    "Pain, abductor weakness, dorsiflexor weakness and proprioceptive loss cover most of the common patterns.",
+    "A normal walk in the clinic does not exclude an episodic disturbance.",
+    "A convincing history with a normal walk is investigated rather than dismissed."
+   ],
+   "questions": [
+    "Which pattern points at the dorsal columns, and which at the cerebellum?",
+    "Why can a normal gait in the clinic not be used to exclude a gait disorder?"
+   ],
+   "summary": "The pattern is a signpost, not a diagnosis, and each signpost points at one system.<br>A normal walk with a good history still needs the examination behind it."
+  },
+  {
+   "num": 13,
+   "title": "Gait as the output of the whole system",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "13.1",
+     "title": "See why the walk comes first",
+     "items": [
+      "<b>The integration.</b> Gait is the integrated output of the whole locomotor and nervous system, which is why it is examined first [GD].",
+      "<b>What it costs to watch.</b> It takes a few seconds of walking and gives information about the joints, the muscles, the nerves and the balance at the same time [GD].",
+      "<b>What it cannot say.</b> It cannot say which structure within a system failed, which is why the local examination follows it [GD].",
+      "<b>Why that order is efficient.</b> Because the pattern narrows the examination to a few structures instead of all of them [GD]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.2",
+     "title": "Keep the child and the adult apart",
+     "items": [
+      "<b>The child.</b> In children the milestones and the screening ages are the frame, with independent walking expected by 18 months and a delay in several domains raising the risk [CDC] [CD].",
+      "<b>The adult.</b> In adults the question is usually acquired, so the classification into episodic and chronic and the history of onset carry the assessment [GD].",
+      "<b>The overlap.</b> Cerebral palsy and proximal muscle disease appear in both, and the pattern rather than the age identifies them [GD].",
+      "<b>What to carry from the lesson.</b> A named gait pattern, the structure it implies, and the examination that confirms it, in that order [GD]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Question",
+      "Where the answer is",
+      "Why"
+     ],
+     "rows": [
+      [
+       "Which phase is altered?",
+       "watching the walk",
+       "it names the failing system"
+      ],
+      [
+       "Which side?",
+       "the stance times",
+       "it names the limb"
+      ],
+      [
+       "Is it episodic or chronic?",
+       "the history of onset",
+       "it names the urgency"
+      ],
+      [
+       "Which structure?",
+       "the local examination",
+       "it names the lesion"
+      ],
+      [
+       "Is the milestone late?",
+       "the age and the domains",
+       "it names the child's problem"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Gait is the integrated output of the locomotor and nervous systems, which is why it is examined first.",
+    "Watching the walk narrows the examination but does not name the structure.",
+    "In children the milestones frame the assessment and in adults the history of onset does.",
+    "Pattern, side, tempo, structure, milestone: five questions, five answers."
+   ],
+   "questions": [
+    "Why does watching a patient walk come before examining the joints?",
+    "What are the five questions this lesson's approach asks of a gait?"
+   ],
+   "summary": "The walk is the summary of the whole system in a few seconds.<br>Five questions turn that summary into an examination and then into a diagnosis."
+  }
+ ],
+ "answers": [
+  {
+   "part": 1,
+   "title": "How the limb is built",
+   "answers": [
+    "The apical ectodermal ridge, which is needed for proximal to distal outgrowth of the limb, and the zone of polarising activity, which patterns the anterior to posterior axis [LD].",
+    "Because the week by week timetable of the limb bud and its rotation is not stated in the sources used for this lesson, and a date that cannot be sourced cannot be checked, so the lesson gives the mechanism instead [LD]."
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Milestones of walking",
+   "answers": [
+    "By 18 months, because walking without holding on to anyone or anything is a movement milestone that most children reach by that age, so a child not walking independently then is assessed [CDC].",
+    "Because normal development varies between individuals, so one late milestone may mean nothing, while a delay across several milestones raises the risk of a real delay [CD]."
+   ]
+  },
+  {
+   "part": 3,
+   "title": "The gait cycle",
+   "answers": [
+    "A stance phase, in which the body is carried over the foot, and a swing phase, in which the limb advances to the next contact, and the two limbs are in opposite phases [GD].",
+    "Because the pattern of the walk narrows the examination to a few structures, showing which system has failed before any joint or nerve is tested [GD]."
+   ]
+  },
+  {
+   "part": 4,
+   "title": "The antalgic gait",
+   "answers": [
+    "The stance phase on the painful side, because the patient spends less time loading the painful limb, which is what defines the antalgic pattern [GD].",
+    "Because the phase in which the pain appears names the structure: pain at contact points at the foot, pain on loading at the knee or hip, so the timing within the cycle guides the examination [GD]."
+   ]
+  },
+  {
+   "part": 5,
+   "title": "Vaulting and the short leg",
+   "answers": [
+    "A difference of more than two centimetres, which is treated with a shoe lift or surgery, while a smaller difference usually needs no specific treatment [GD].",
+    "Because a pelvic droop from weak abductors makes the limb behave as if it were short without the bone being short, and the two are treated differently [GD]."
+   ]
+  },
+  {
+   "part": 6,
+   "title": "The Trendelenburg gait",
+   "answers": [
+    "Because the centre of gravity passes through the pubic symphysis, so once the foot on that side leaves the ground the pelvis has nothing holding it up on that side unless the abductors on the supporting side hold it, and when they are weak it drops [TG].",
+    "Bilateral weakness, which produces the waddling gait with toe walking and a posterior lurch, and points at a proximal muscle disease rather than at one nerve or one hip [TG] [GD]."
+   ]
+  },
+  {
+   "part": 7,
+   "title": "Weakness in the hip and the knee",
+   "answers": [
+    "Weakness of the knee extensors produces an extensor thrust, in which the patient drives the knee into extension during forward trunk motion to stop it buckling, and it is treated with a solid or hinged ankle foot orthosis plus quadriceps strengthening [GD].",
+    "Because proximal weakness is treated with low resistance strength training and aerobic exercise while distal weakness is treated with support such as a splint or an orthosis, so the level decides the prescription [GD]."
+   ]
+  },
+  {
+   "part": 8,
+   "title": "Foot drop and the high step",
+   "answers": [
+    "The L5 root, the lumbar plexus, the sciatic nerve, the common peroneal nerve and the deep peroneal nerve, because all of them supply the anterior compartment muscles that dorsiflex the foot [FD].",
+    "Because the primary problem is the inability to dorsiflex, and the high step is what the patient does to clear a foot that cannot be lifted, so the compensation is what the observer sees [GD]."
+   ]
+  },
+  {
+   "part": 9,
+   "title": "Spastic gaits",
+   "answers": [
+    "Loss of descending control, which leaves the adductors unopposed so the thighs are pulled together and the legs cross, and it is seen in cerebral palsy after prolonged neonatal hypoxia and brain injury at birth [GD].",
+    "Because a sudden disturbance in a patient who has not adapted to it is a new lesion or a new decompensation, while a chronic progressive one is an old and adapting problem, so the tempo sets the question [GD]."
+   ]
+  },
+  {
+   "part": 10,
+   "title": "The ataxic gait",
+   "answers": [
+    "The Romberg test with the eyes closed: a sensory ataxia becomes worse and the test is positive, while a cerebellar ataxia does not correct with vision and truncal ataxia can be shown sitting or standing [CB].",
+    "That the proprioceptive pathway is impaired rather than the cerebellum, because a positive Romberg with impaired joint position sense points at the dorsal columns or a peripheral neuropathy [CB]."
+   ]
+  },
+  {
+   "part": 11,
+   "title": "Examining the gait properly",
+   "answers": [
+    "Turning, tandem gait, fast turning, backward walking, heel walking, toe walking and running, together with the Romberg test and blind walking, because a gait that is normal in a straight line can fail under any of them [GD].",
+    "Because the pattern narrows the examination to a few structures but cannot say which one failed, and the local examination is what names the lesion, so the diagnosis stands where the two meet [GD]."
+   ]
+  },
+  {
+   "part": 12,
+   "title": "What each pattern points to",
+   "answers": [
+    "A stamping, unsteady walk that worsens with the eyes closed points at the dorsal columns or a severe peripheral neuropathy, while a wide based gait that does not change with the eyes closed points at the cerebellum [CB].",
+    "Because a gait disturbance can be subtle or episodic, so a normal walk in the clinic does not exclude one, and the history of onset and duration is what decides whether more examination is needed [GD]."
+   ]
+  },
+  {
+   "part": 13,
+   "title": "Gait as the output of the whole system",
+   "answers": [
+    "Because the walk is the integrated output of the whole locomotor and nervous system, so a few seconds of watching narrows the examination to the structures that could produce that pattern [GD].",
+    "Which phase is altered, which side, whether it is episodic or chronic, which structure the local examination finds, and whether a child's milestone is late [GD] [CDC]."
+   ]
+  }
+ ],
+ "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers. The answers give the reasoning and name the source tag where the fact comes from."
+}

@@ -1,0 +1,13 @@
+# References
+- NCBI Bookshelf, Brachial Artery: https://www.ncbi.nlm.nih.gov/books/NBK537145/ | title: Anatomy, Shoulder and Upper Limb, Brachial Artery - StatPearls - NCBI Bookshelf
+- NCBI Bookshelf, Forearm Arteries: https://www.ncbi.nlm.nih.gov/books/NBK545155/ | title: Anatomy, Shoulder and Upper Limb, Forearm Arteries
+- UAMS, Arteries of the Upper Limb: https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/artery-tables/arteries-of-the-upper-limb/ | title: Arteries of the Upper Limb | UAMS Department of Neuroscience
+- Dartmouth, The Arm and Elbow: https://humananatomy.host.dartmouth.edu/BHA/public%5Fhtml/part_2/chapter_9.html | title: Chapter 9: THE ARM AND ELBOW
+- British Orthopaedic Association, pediatric supracondylar fractures: https://www.boa.ac.uk/resource/boast-11-pdf.html | title: BOASt - Supracondylar Fractures of the Humerus in Children
+- American Venous Forum guideline on upper-extremity deep venous thrombosis: https://pmc.ncbi.nlm.nih.gov/articles/PMC13141763/ | title: The American Venous Forum clinical practice guideline on the care of patients with upper extremity deep venous thrombosis
+- Upper-extremity deep venous thrombosis review: https://pmc.ncbi.nlm.nih.gov/articles/PMC9767760/ | title: Upper Extremity Deep Venous Thrombosis: Etiologies, Diagnosis, and Updates in Therapeutic Strategies - PMC
+- Thoracic outlet anatomy and venous relationships: https://pmc.ncbi.nlm.nih.gov/articles/PMC8057296/ | title: Anatomy and Embryology of the Thoracic Outlet
+- Dialysis vascular access: https://pmc.ncbi.nlm.nih.gov/articles/PMC5332074/ | title: Arteriovenous Vascular Access Selection and Evaluation
+- NCBI Bookshelf, Axillary Lymph Nodes: https://www.ncbi.nlm.nih.gov/books/NBK559188/ | title: Anatomy, Shoulder and Upper Limb, Axillary Lymph Nodes - StatPearls - NCBI Bookshelf
+- NCBI Bookshelf, Deep Tendon Reflexes: https://www.ncbi.nlm.nih.gov/books/NBK531502/ | title: Deep Tendon Reflexes
+- NCBI Bookshelf, Elbow Joint: https://ncbi.nlm.nih.gov/books/NBK532948/ | title: Anatomy, Shoulder and Upper Limb, Elbow Joint

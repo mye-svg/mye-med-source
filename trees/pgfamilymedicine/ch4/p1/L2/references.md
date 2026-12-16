@@ -1,0 +1,3 @@
+Basis: The uncoded prose states standard family practice. Each bracketed code in the text points at the entry below as the source of that fact. No wording from any source is used in this lesson; the codes mark facts, not text.
+
+- [NG238] NICE guideline NG238, Cardiovascular disease: risk assessment and reduction, including lipid modification, recommendations: https://www.nice.org.uk/guidance/ng238/chapter/Recommendations | title: Cardiovascular disease: risk assessment and reduction, including lipid modification | licence: NICE UK Open Content Licence (United Kingdom only; facts cited only, no NICE wording used in this lesson)

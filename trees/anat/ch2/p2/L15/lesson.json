@@ -1,0 +1,1821 @@
+{
+  "meta": {
+    "subject": "Anatomy",
+    "chapter": "Lower Limb",
+    "chapter_no": 2,
+    "part": 2,
+    "lesson": 15,
+    "part_lessons": 16,
+    "title": "Fractures of the leg and ankle",
+    "footer_left": "MYE_N  Anatomy ch2 p2 L15"
+  },
+  "intro_box": {
+    "kind": "def",
+    "label": "How to study this lesson",
+    "text": "Read every fracture here as a soft tissue injury with a broken bone inside it, and learn the ankle as a ring whose mortise has to be restored. The clinical examples are for anatomy study, not a substitute for patient assessment."
+  },
+  "contents": [
+    [
+      "1 The tibial shaft fracture",
+      "11 The pilon fracture"
+    ],
+    [
+      "2 The displacement and the deforming forces",
+      "12 The ankle as a ring"
+    ],
+    [
+      "3 The soft tissue envelope of the tibia",
+      "13 The Weber classification"
+    ],
+    [
+      "4 The closed tibial fracture and the nail",
+      "14 The Lauge-Hansen classification"
+    ],
+    [
+      "5 The healing of the tibia",
+      "15 The mortise and the stress views"
+    ],
+    [
+      "6 The open tibial fracture and its grading",
+      "16 The treatment of the ankle fracture"
+    ],
+    [
+      "7 Debridement, fixation and cover",
+      "17 The posterior malleolus and the syndesmosis"
+    ],
+    [
+      "8 The infected non-union",
+      "18 The Maisonneuve fracture"
+    ],
+    [
+      "9 The tibial plateau and the Schatzker classification",
+      "19 The complications of the fractures of the leg and the ankle"
+    ]
+  ],
+  "parts": [
+    {
+      "num": 1,
+      "title": "The tibial shaft fracture",
+      "summary": "The tibia is the long bone that breaks most often in the body.<br>The pattern of the break records the force that produced it.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "1.1",
+          "title": "Why the tibia breaks so often",
+          "items": [
+            "The tibia carries the whole body weight and it has no muscle on its medial surface, so it takes the force of an impact directly.",
+            "A direct blow, a bending force, a twisting force and a fall from a height are the four mechanisms that produce nearly every fracture.",
+            "The bone is triangular in section and it is thinnest in its distal third, which is why that part breaks most and heals worst."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.2",
+          "title": "The patterns and their mechanisms",
+          "items": [
+            "A direct blow produces a transverse fracture, and at high energy a comminuted one, with severe damage to the soft tissue over the bone.",
+            "A bending force produces a transverse fracture with a butterfly fragment on the side of the tension.",
+            "A twisting force produces a spiral fracture with a moderate soft tissue injury, and a repetitive load produces a stress fracture with no injury at all."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.3",
+          "title": "The fibula as a splint",
+          "items": [
+            "An intact fibula holds the length and the alignment of the tibia, so a tibial fracture with an intact fibula tends to fall into varus.",
+            "A fracture of both bones loses that splint, and the tibia shortens and angulates freely.",
+            "That is why the state of the fibula is recorded with every tibial shaft fracture and why it changes the plan."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: a tibial shaft fracture",
+          "text": "A fracture of the diaphysis of the tibia, with or without the fibula, whose pattern records the mechanism and whose soft tissue envelope decides the treatment."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pattern",
+            "Mechanism",
+            "Soft tissue"
+          ],
+          "rows": [
+            [
+              "Transverse",
+              "A direct blow or a bending force",
+              "Severe over the subcutaneous surface, often open"
+            ],
+            [
+              "Spiral",
+              "A twisting force",
+              "Moderate, often closed"
+            ],
+            [
+              "Comminuted",
+              "High energy",
+              "Severe, at risk of a compartment syndrome"
+            ],
+            [
+              "Segmental",
+              "Very high energy",
+              "Severe, and slow to heal"
+            ],
+            [
+              "Stress fracture",
+              "Repetitive loading",
+              "None, and the radiograph is normal at first"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The tibia is the long bone that breaks most often, and the pattern records the mechanism.",
+        "A direct blow gives a transverse or comminuted fracture with a severe soft tissue injury, and a twisting force gives a spiral one.",
+        "An intact fibula holds the length and pushes the tibia into varus."
+      ],
+      "questions": [
+        "Why does an intact fibula push a tibial fracture into varus?",
+        "Why does the distal third of the tibia break most often and heal most slowly?"
+      ]
+    },
+    {
+      "num": 2,
+      "title": "The displacement and the deforming forces",
+      "summary": "A fractured tibia does not stay where it is put.<br>Three groups of muscles pull the two fragments in different directions.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "2.1",
+          "title": "The proximal fragment",
+          "items": [
+            "The quadriceps pulls the proximal fragment into extension, and the hamstrings pull it into flexion when the fracture is high.",
+            "The pull of the quadriceps is the reason the fracture angulates with its apex anterior in most cases.",
+            "The proximal fragment also tends to rotate laterally, because the muscles that insert on the tibial tuberosity pull it that way."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.2",
+          "title": "The distal fragment",
+          "items": [
+            "The calf muscles pull the distal fragment into plantarflexion and into a posterior displacement.",
+            "The gastrocnemius and the soleus shorten the leg by overlapping the fragments, and the amount of shortening is measured on the radiograph.",
+            "The foot follows the distal fragment, so the whole foot points down and out when the fracture is left unreduced."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.3",
+          "title": "What the surgeon has to restore",
+          "items": [
+            "Length, alignment in two planes, rotation and the contact between the fragments are the four things that must be restored.",
+            "Rotation is the one that is most easily missed on the radiograph and the one that is worst tolerated in walking.",
+            "The aim of the reduction is a leg that stands and walks, and not only a bone that looks straight on a single film."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the apex anterior angulation",
+          "text": "The angulation of a tibial shaft fracture in which the apex of the angle points forwards, produced by the pull of the quadriceps on the proximal fragment and the calf on the distal one."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Fragment",
+            "Muscle that pulls it",
+            "Direction of the pull"
+          ],
+          "rows": [
+            [
+              "Proximal",
+              "Quadriceps",
+              "Into extension, giving an apex anterior angulation"
+            ],
+            [
+              "Proximal",
+              "Hamstrings, when the fracture is high",
+              "Into flexion"
+            ],
+            [
+              "Distal",
+              "Gastrocnemius and soleus",
+              "Into plantarflexion and posterior displacement"
+            ],
+            [
+              "Both",
+              "The calf group",
+              "Shortening by overlap"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The quadriceps pulls the proximal fragment into extension and the calf pulls the distal one into plantarflexion.",
+        "The fracture angulates with the apex anterior and shortens by overlap.",
+        "Length, alignment, rotation and contact are the four things to restore, and rotation is the easiest to miss."
+      ],
+      "questions": [
+        "Why does a tibial shaft fracture angulate with the apex anterior?",
+        "Why is a rotational malunion worse tolerated than a small angulation?"
+      ]
+    },
+    {
+      "num": 3,
+      "title": "The soft tissue envelope of the tibia",
+      "summary": "The tibia has less soft tissue around it than any other long bone.<br>That is why its fractures are open so often and why its skin is at risk even when they are closed.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "3.1",
+          "title": "The subcutaneous surfaces",
+          "items": [
+            "The medial surface and the anterior crest of the tibia lie directly under the skin, with no muscle between the bone and the air.",
+            "A fracture that displaces in those directions tears the skin from inside, which is an open fracture produced by the bone itself.",
+            "The skin over the distal tibia is thin and poorly supplied, so a wound there heals slowly and a plate there is close to the surface."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.2",
+          "title": "The muscle that is there",
+          "items": [
+            "The muscles of the anterior, lateral and posterior compartments cover the other three surfaces of the bone.",
+            "They give the bone its blood supply through the periosteal vessels, and they are the structures that a fracture of the shaft damages.",
+            "A fracture that strips the periosteum removes the blood supply of the bone at the same time as it tears the muscle."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.3",
+          "title": "Recording the envelope",
+          "items": [
+            "The blisters, the bruising, the swelling, the tenting of the skin and the tension of the compartments are recorded before any treatment.",
+            "A fracture with a blister or a severe swelling is treated as a soft tissue injury with a broken bone inside it, and the timing of the operation follows the skin.",
+            "The state of the envelope, and not the pattern of the bone, is what decides between a nail, a plate and an external fixator."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: a closed fracture with a severe soft tissue injury",
+          "text": "A fracture whose skin is intact but whose soft tissue envelope is badly damaged, so that the treatment is decided by the swelling and the skin rather than by the bone."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "Relation to the tibia",
+            "What happens when it is damaged"
+          ],
+          "rows": [
+            [
+              "Skin over the medial surface",
+              "Directly on the bone",
+              "An open fracture from inside, and a wound that heals slowly"
+            ],
+            [
+              "Periosteum",
+              "A thin layer on the bone",
+              "The blood supply of the cortex, lost when the fracture strips it"
+            ],
+            [
+              "Anterior compartment muscles",
+              "On the lateral and anterior surfaces",
+              "A compartment syndrome, and a loss of dorsiflexion"
+            ],
+            [
+              "The thin skin of the distal third",
+              "Over the bone, with little fat",
+              "Wound breakdown after a plate, and a poor cover for a fracture"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The medial surface and the anterior crest of the tibia lie directly under the skin.",
+        "That is why the tibia is the commonest site of an open fracture.",
+        "The distal third has a periosteal blood supply and thin skin, so it breaks often and heals slowly."
+      ],
+      "questions": [
+        "Why is the tibia the commonest site of an open fracture in the body?",
+        "Why is a plate on the distal tibia at risk of wound breakdown?"
+      ]
+    },
+    {
+      "num": 4,
+      "title": "The closed tibial fracture and the nail",
+      "summary": "Most closed fractures of the tibial shaft are treated with an intramedullary nail.<br>The nail holds the alignment inside the bone and leaves the soft tissue outside it alone.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "4.1",
+          "title": "The nail",
+          "items": [
+            "The nail is inserted through the proximal tibia, passes down the medullary canal and is locked with screws at both ends.",
+            "It restores the length and the alignment and it allows the knee and the ankle to move from the first days.",
+            "The reamed nail puts a graft of bone dust around the fracture, and the unreamed nail leaves the medullary blood supply less disturbed."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.2",
+          "title": "The alternatives",
+          "items": [
+            "A plate is used for a fracture near the knee or the ankle, where the canal is wide and the nail cannot hold the fragment.",
+            "An external fixator is used when the soft tissue is too damaged for an incision, and it is kept until the skin has recovered.",
+            "A cast is used for an undisplaced fracture and for most fractures in children, whose bone heals quickly and remodels."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.3",
+          "title": "What the treatment is trying to achieve",
+          "items": [
+            "The aim is a leg of the right length that stands, walks and moves at the knee and the ankle.",
+            "The nail is chosen because it achieves that with the smallest insult to the soft tissue envelope, which is the tissue that decides the outcome.",
+            "The bone heals in the end in most patients, but the soft tissue that was damaged at the moment of the injury may never recover."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: an intramedullary nail",
+          "text": "A metal rod passed down the medullary canal of the tibia and locked with screws at both ends, which holds the length and the alignment of a shaft fracture while leaving the soft tissue envelope undisturbed."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Treatment",
+            "When it is used",
+            "Its advantage and its problem"
+          ],
+          "rows": [
+            [
+              "Intramedullary nail",
+              "Most closed shaft fractures",
+              "Holds the alignment with little soft tissue injury, but it cannot hold a fracture at the very ends of the bone"
+            ],
+            [
+              "Plate",
+              "A fracture near the knee or the ankle",
+              "Holds the joint surface and the short fragment, but it needs an incision through damaged skin"
+            ],
+            [
+              "External fixator",
+              "A severe soft tissue injury or an open fracture",
+              "Keeps the metal away from the wound, but the pins can infect and the frame is cumbersome"
+            ],
+            [
+              "Cast",
+              "An undisplaced fracture, and children",
+              "No operation and no metal, but the position can slip and the joint stiffens"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The closed tibial shaft fracture is usually treated with an intramedullary nail.",
+        "The nail holds the alignment without opening the soft tissue envelope.",
+        "A plate is used near the knee or the ankle, an external fixator for a severe soft tissue injury and a cast for children."
+      ],
+      "questions": [
+        "Why is the nail preferred for a closed tibial shaft fracture?",
+        "When is a plate chosen instead of a nail?"
+      ]
+    },
+    {
+      "num": 5,
+      "title": "The healing of the tibia",
+      "summary": "A tibial fracture heals by the same process as any other bone, but the tibia does it slowly, and the distal third does it slowest of all.<br>The reason is the blood supply of the bone rather than the size of the break.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "5.1",
+          "title": "Primary and secondary healing",
+          "items": [
+            "Primary healing happens when the fragments are held exactly together, and it proceeds by the direct growth of bone across the gap without callus.",
+            "Secondary healing happens when there is a small gap and some movement, and it proceeds through a haematoma, a soft callus and then a hard callus.",
+            "Most fractures treated with a nail heal by secondary healing, and the callus is the visible sign of it on the radiograph."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.2",
+          "title": "Judging union",
+          "items": [
+            "Union is judged by the absence of tenderness on weight bearing, by the absence of pain on stressing the fracture and by bridging callus on the radiograph.",
+            "The radiograph is read for callus across the fracture in at least three of the four cortices on two views.",
+            "The clinical and the radiological signs are read together, because a fracture can look bridged and still be painful."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.3",
+          "title": "Delayed union and non-union",
+          "items": [
+            "A delayed union is a fracture that is healing more slowly than expected but is still healing, and it is common in the distal third.",
+            "A non-union is a fracture that has stopped healing, and it is called at about nine months with no progress over three months.",
+            "The hypertrophic non-union has abundant callus and a mechanical cause, and the atrophic non-union has no callus and a biological one."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: a non-union",
+          "text": "A fracture that has shown no sign of healing for three months and is not expected to heal without an operation, usually called at about nine months after the injury."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Hypertrophic non-union",
+            "Atrophic non-union"
+          ],
+          "rows": [
+            [
+              "Callus",
+              "Abundant",
+              "Absent"
+            ],
+            [
+              "Cause",
+              "Movement at the fracture, so a mechanical fault",
+              "A poor blood supply, so a biological fault"
+            ],
+            [
+              "The bone ends",
+              "Sclerotic and wide",
+              "Thin and rounded"
+            ],
+            [
+              "Treatment",
+              "Stability, usually a nail or a plate",
+              "A bone graft and a better blood supply"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The distal third of the tibia heals most slowly because its blood supply is periosteal.",
+        "Union is judged by the absence of tenderness and by bridging callus in three cortices on two views.",
+        "A hypertrophic non-union has callus and a mechanical cause, an atrophic one has no callus and a biological cause."
+      ],
+      "questions": [
+        "Why does the distal third of the tibia heal most slowly?",
+        "What separates a hypertrophic from an atrophic non-union?"
+      ]
+    },
+    {
+      "num": 6,
+      "title": "The open tibial fracture and its grading",
+      "summary": "An open fracture is a fracture with a wound that communicates with the fracture haematoma.<br>The tibia is its commonest site, and the grade of the wound decides the treatment.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "6.1",
+          "title": "What an open fracture is",
+          "items": [
+            "The wound may be produced from inside by a bone end, or from outside by the object that broke the bone.",
+            "The fracture haematoma is exposed to the environment, so the fracture is contaminated from the first moment.",
+            "The grade of the soft tissue injury, and not the size of the bone injury, is what predicts the infection and the outcome."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.2",
+          "title": "The Gustilo and Anderson grading",
+          "items": [
+            "A type one is a wound of less than one centimetre, clean, with a simple fracture pattern.",
+            "A type two is a wound of more than one centimetre without extensive soft tissue damage or a flap.",
+            "A type three has extensive soft tissue damage, and it is divided into three A with adequate cover, three B needing a flap and three C with an arterial injury that needs repair."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.3",
+          "title": "What the grading is for",
+          "items": [
+            "The grade predicts the risk of infection, the need for a flap and the time to union.",
+            "It is assigned at the first operation, after the debridement, because the true extent of the injury is not known before it.",
+            "A closed fracture with a severe soft tissue injury is graded by the Tscherne system, which describes the skin and the muscle damage in the same way."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: an open fracture",
+          "text": "A fracture with a wound that communicates with the fracture and its haematoma, so that the fracture is contaminated and the soft tissue injury, rather than the bone, decides the treatment."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Grade",
+            "The wound",
+            "The soft tissue",
+            "The plan"
+          ],
+          "rows": [
+            [
+              "One",
+              "Under one centimetre, clean",
+              "Minimal",
+              "Debridement and fixation"
+            ],
+            [
+              "Two",
+              "Over one centimetre",
+              "Moderate, no flap needed",
+              "Debridement and fixation"
+            ],
+            [
+              "Three A",
+              "Any size, heavily contaminated",
+              "Adequate cover after debridement",
+              "Debridement, fixation and closure"
+            ],
+            [
+              "Three B",
+              "Any size",
+              "A flap is needed",
+              "Debridement, fixation and a flap"
+            ],
+            [
+              "Three C",
+              "Any size",
+              "An arterial injury",
+              "Repair of the artery and the cover"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "An open fracture is one whose wound communicates with the fracture haematoma.",
+        "The Gustilo and Anderson grading runs from a type one wound under one centimetre to a type three C with an arterial injury.",
+        "The grade is assigned at the first operation, after the debridement."
+      ],
+      "questions": [
+        "Why is the soft tissue grade more important than the bone pattern in an open fracture?",
+        "Why is the grade assigned at the first operation and not in the emergency department?"
+      ]
+    },
+    {
+      "num": 7,
+      "title": "Debridement, fixation and cover",
+      "summary": "The treatment of an open tibial fracture is one operation in principle and several in practice.<br>The order is always the same.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "7.1",
+          "title": "The first hour",
+          "items": [
+            "An antibiotic is given within the first hour, and it is chosen to cover the organisms of the environment and of the skin.",
+            "Tetanus prophylaxis is given according to the immunisation history of the patient.",
+            "The wound is covered with a sterile dressing and the leg is splinted, and the patient is taken to the operating theatre."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.2",
+          "title": "The debridement",
+          "items": [
+            "Every piece of dead tissue is removed, including skin, fat, muscle and bone that has lost its blood supply.",
+            "The wound is washed with a large volume of fluid, and the fracture is stabilised in the same operation.",
+            "The wound is left open in the severe grades, and a second look is performed after forty eight hours to remove any tissue that has died since."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.3",
+          "title": "The cover",
+          "items": [
+            "The soft tissue cover is the decisive step, because the bone cannot heal without a blood supply and the blood supply comes with the soft tissue.",
+            "A local muscle flap or a free flap is used when the envelope is lost, and the cover is achieved within the first week.",
+            "The combination of early fixation and early cover is the principle that reduced the infection rate in these injuries."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the debridement of an open fracture",
+          "text": "The surgical removal of all dead and contaminated tissue from the wound, including muscle and bone, which is the step that decides whether the fracture becomes infected."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Step",
+            "What is done",
+            "Why the order matters"
+          ],
+          "rows": [
+            [
+              "Antibiotic",
+              "Within the first hour",
+              "The contamination is still on the surface and the drug reaches it"
+            ],
+            [
+              "Debridement",
+              "All dead tissue is removed",
+              "Dead tissue is the food of the infection and the barrier to healing"
+            ],
+            [
+              "Fixation",
+              "The bone is held in the same operation",
+              "A moving fracture damages the soft tissue that is trying to cover it"
+            ],
+            [
+              "Cover",
+              "A flap within the first week",
+              "The bone and the metal need a living envelope to heal and to resist infection"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The open fracture is treated with an antibiotic in the first hour, tetanus prophylaxis, debridement, fixation and cover.",
+        "All dead tissue is removed and the wound is left open in the severe grades with a second look at forty eight hours.",
+        "The soft tissue cover, with a flap if needed, is the step that decides the outcome and it is done within the first week."
+      ],
+      "questions": [
+        "Why is the wound of a severe open fracture left open at the first operation?",
+        "Why must the soft tissue cover be achieved within the first week?"
+      ]
+    },
+    {
+      "num": 8,
+      "title": "The infected non-union",
+      "summary": "The infected non-union of the tibia is one of the hardest problems in orthopaedic surgery.<br>It is the combination of a fracture that will not heal and a bone that is infected.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "8.1",
+          "title": "What it looks like",
+          "items": [
+            "The wound may discharge through a sinus, and the radiograph shows a dead piece of bone inside a cavity.",
+            "The dead bone is the sequestrum, the new bone that forms around it is the involucrum, and the cavity is the bed in which the infection persists.",
+            "The fracture does not heal because the infection destroys the bone and because the blood supply is gone."
+          ]
+        },
+        {
+          "type": "pagebreak"
+        },
+        {
+          "type": "section",
+          "n": "8.2",
+          "title": "What the treatment has to do",
+          "items": [
+            "The dead bone and all the infected tissue are removed, and the cavity is left clean.",
+            "The antibiotics are given for a long period and are chosen from the cultures taken at the operation.",
+            "The defect is then reconstructed, with a bone graft, a bone transport or a free flap that brings its own blood supply."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.3",
+          "title": "Why it takes so long",
+          "items": [
+            "Each step depends on the one before it, and the reconstruction cannot begin until the infection has been controlled.",
+            "The patient may need several operations over a year, and the limb may still be shortened or stiff at the end.",
+            "The prevention is the first operation, which is why the debridement and the cover are done properly the first time."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the infected non-union",
+          "text": "A fracture that has not healed and is infected, with dead bone inside it, which needs the removal of the dead bone, a long course of antibiotics and a reconstruction of the defect."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Term",
+            "What it means",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "Sequestrum",
+              "A piece of dead bone separated from the living bone",
+              "It harbours the infection and must be removed"
+            ],
+            [
+              "Involucrum",
+              "New bone laid down around the dead bone",
+              "It shows that the periosteum is still alive"
+            ],
+            [
+              "Sinus",
+              "A track from the bone to the skin",
+              "It discharges and it recurs until the dead bone is removed"
+            ],
+            [
+              "Bone transport",
+              "The gradual movement of a segment of bone into a defect",
+              "It rebuilds a large defect without a graft"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The infected non-union is a fracture that will not heal and a bone that is infected.",
+        "The sequestrum is dead bone that harbours the infection and must be removed.",
+        "The defect is then reconstructed with a graft, a bone transport or a free flap."
+      ],
+      "questions": [
+        "Why does the fracture fail to heal when it is infected?",
+        "Why must the dead bone be removed before the reconstruction?"
+      ]
+    },
+    {
+      "num": 9,
+      "title": "The tibial plateau and the Schatzker classification",
+      "summary": "The tibial plateau is the articular surface of the upper tibia.<br>A fracture of it is a fracture of the joint, and the joint surface has to be rebuilt.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "9.1",
+          "title": "The mechanism",
+          "items": [
+            "The plateau breaks when an axial load drives the femoral condyle into it, and the direction of the load decides which side breaks.",
+            "A valgus force breaks the lateral plateau, and a varus force breaks the medial one, which is stronger and needs more force.",
+            "A pedestrian struck by a car and a fall from a height are the two common mechanisms, and the second produces the worse fractures."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.2",
+          "title": "The Schatzker classification",
+          "items": [
+            "Type one is a split of the lateral plateau, and type two is a split with a depression of the lateral plateau.",
+            "Type three is a pure depression of the lateral plateau, and type four is a fracture of the medial plateau.",
+            "Type five is a fracture of both plateaus, and type six is a fracture of both plateaus with a dissociation of the metaphysis from the diaphysis."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.3",
+          "title": "Why the classification matters",
+          "items": [
+            "The type predicts the approach, the need for a graft under the depressed fragment and the prognosis.",
+            "The computed tomography scan is part of the assessment, because it shows the depression and the split in three dimensions.",
+            "The higher types have a worse outcome, because they involve more of the joint surface and more of the soft tissue."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the Schatzker classification",
+          "text": "A classification of the tibial plateau fractures into six types, from a split of the lateral plateau to a fracture of both plateaus with a dissociation of the metaphysis from the diaphysis."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Type",
+            "The fracture",
+            "The usual problem"
+          ],
+          "rows": [
+            [
+              "One",
+              "A split of the lateral plateau",
+              "A simple fragment that can be screwed back"
+            ],
+            [
+              "Two",
+              "A split with a depression of the lateral plateau",
+              "A depressed area that needs a graft under it"
+            ],
+            [
+              "Three",
+              "A depression of the lateral plateau with an intact rim",
+              "A sunken surface that is hard to see on a plain film"
+            ],
+            [
+              "Four",
+              "A fracture of the medial plateau",
+              "A high energy injury with a risk to the ligaments and the vessels"
+            ],
+            [
+              "Five",
+              "A fracture of both plateaus",
+              "A complex reconstruction of the whole surface"
+            ],
+            [
+              "Six",
+              "Both plateaus with a metaphyseal dissociation",
+              "A fracture that behaves like a shaft fracture as well as a joint fracture"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The tibial plateau breaks under an axial load, the lateral side more often because valgus is commoner.",
+        "The Schatzker classification runs from a split of the lateral plateau to a fracture of both plateaus with a metaphyseal dissociation.",
+        "The computed tomography scan is part of the assessment."
+      ],
+      "questions": [
+        "Why does a valgus force break the lateral plateau more often than the medial one?",
+        "Why does a type six fracture behave like a shaft fracture as well as a joint fracture?"
+      ]
+    },
+    {
+      "num": 10,
+      "title": "The plateau and the soft tissues",
+      "summary": "A tibial plateau fracture damages more than the bone.<br>The cartilage, the meniscus, the ligaments and the compartments are all at risk in the same injury.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "10.1",
+          "title": "The cartilage and the meniscus",
+          "items": [
+            "The articular cartilage is crushed by the condyle that drives into it, and it does not grow back.",
+            "The meniscus is torn or detached in a large proportion of these fractures, and it is repaired when it is found at the operation.",
+            "The quality of the reduction of the articular surface is the strongest predictor of the late arthrosis."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.2",
+          "title": "The ligaments",
+          "items": [
+            "The medial collateral ligament is injured in the medial plateau fractures, and the anterior cruciate ligament in a large proportion of the lateral ones.",
+            "A fracture of the medial plateau with a widened joint on the lateral side is a fracture-dislocation, and the reduction of the joint is urgent.",
+            "The ligaments are examined after the bone has been stabilised, because the examination before it is unreliable."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.3",
+          "title": "The compartments",
+          "items": [
+            "A tibial plateau fracture is a high energy injury of the proximal leg, and the compartments below it are at risk.",
+            "The anterior compartment is the one that is most often affected, and the pulses are usually present when it is.",
+            "The pressure is measured when the pain is out of proportion, and the fasciotomy is performed when the pressure is high."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: a fracture-dislocation of the knee",
+          "text": "A tibial plateau fracture with a displacement of the joint itself, in which the ligaments and the joint capsule are torn as well as the bone, so the reduction of the joint is urgent."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "How it is injured",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "Articular cartilage",
+              "Crushed by the condyle",
+              "It does not regenerate, so the joint surface must be restored at the time of the injury"
+            ],
+            [
+              "Meniscus",
+              "Torn or detached by the same force",
+              "It is repaired at the operation, and a lost meniscus leads to arthrosis"
+            ],
+            [
+              "Medial collateral ligament",
+              "Torn in the medial plateau fractures",
+              "The joint becomes unstable on the medial side"
+            ],
+            [
+              "Anterior compartment",
+              "Swollen by the fracture and the bleeding",
+              "A compartment syndrome that needs a fasciotomy"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A plateau fracture damages the cartilage and the meniscus at the moment of the injury.",
+        "The ligaments are injured with it, and a medial plateau fracture with a lateral widening is a fracture-dislocation.",
+        "The anterior compartment is at risk of a compartment syndrome."
+      ],
+      "questions": [
+        "Why is the cartilage of the plateau so important in the outcome?",
+        "Why is the examination of the ligaments done after the bone is stabilised?"
+      ]
+    },
+    {
+      "num": 11,
+      "title": "The pilon fracture",
+      "summary": "A pilon fracture is a fracture of the distal tibia in which the articular surface of the plafond is driven upwards by the talus.<br>It is a joint fracture and a soft tissue injury at the same time.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "11.1",
+          "title": "The mechanism",
+          "items": [
+            "The talus is driven into the plafond by an axial load, as in a fall from a height.",
+            "The articular surface is broken into several pieces, and the metaphysis above it is crushed and comminuted.",
+            "The fibula is usually broken as well, and the whole ankle becomes unstable."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.2",
+          "title": "The classification",
+          "items": [
+            "The Ruedi and Allgower classification describes three types, from a fracture without displacement of the articular surface to a fracture with a severe comminution and impaction.",
+            "The classification is simple and it is still used, although the computed tomography scan now describes the fracture in more detail.",
+            "The number of fragments and the state of the soft tissue, rather than the type alone, decide the plan.",
+            "A type with a modest comminution can still behave badly when the skin over it is badly damaged, and a severe comminution can heal well when the skin is intact."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.3",
+          "title": "The soft tissue and the timing",
+          "items": [
+            "The skin over the distal tibia is thin, and it is stretched over the fracture by the swelling.",
+            "A plate placed under that skin at the wrong time breaks down, and the metal becomes exposed.",
+            "The treatment is therefore staged: an external fixator to hold the length while the swelling settles, and then a definitive fixation through a limited approach when the skin has recovered."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: a pilon fracture",
+          "text": "A fracture of the distal tibia in which the articular surface of the plafond is broken and driven upwards by the talus, usually with a severe injury of the thin skin over it."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Type",
+            "The fracture",
+            "The outlook"
+          ],
+          "rows": [
+            [
+              "One",
+              "A fracture of the plafond without displacement of the articular surface",
+              "The best of the three"
+            ],
+            [
+              "Two",
+              "A fracture with a displacement of the articular surface but a comminution that is not severe",
+              "A reconstruction of the surface is possible"
+            ],
+            [
+              "Three",
+              "A severe comminution with an impaction of the metaphysis",
+              "The worst, and the arthrosis is common"
+            ],
+            [
+              "Any type with a severe soft tissue injury",
+              "The skin is at risk whatever the bone looks like",
+              "The timing of the operation follows the skin"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A pilon fracture is a fracture of the distal tibia in which the talus drives the plafond upwards.",
+        "The skin over the distal tibia is thin, so the treatment is staged with an external fixator until the swelling settles.",
+        "The Ruedi and Allgower classification describes three types, and the third has the worst outlook."
+      ],
+      "questions": [
+        "Why is a pilon fracture treated in stages?",
+        "Why does the talus produce a pilon fracture?"
+      ]
+    },
+    {
+      "num": 12,
+      "title": "The ankle as a ring",
+      "summary": "The ankle is a ring of bone and ligament, and a break in one part of a ring is accompanied by a break in another part.<br>That single idea explains most of the classification of the ankle fractures.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "12.1",
+          "title": "The four parts of the ring",
+          "items": [
+            "The ring is formed by the tibia with its medial malleolus, the fibula with its lateral malleolus, the syndesmosis between the two, and the deltoid ligament on the medial side.",
+            "The talus sits inside the ring and it is held by the shape of the mortise and by those ligaments.",
+            "A force that breaks one part of the ring must break or tear another part, because the ring cannot open at one point only."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.2",
+          "title": "The mortise",
+          "items": [
+            "The mortise is the socket formed by the tibial plafond, the medial malleolus and the lateral malleolus.",
+            "Its width is measured by the medial clear space and the tibiofibular clear space on the radiograph.",
+            "The talus moves inside the mortise during dorsiflexion, so the mortise must be restored to within a millimetre for the joint to work.",
+            "The width is not fixed, because the fibula moves slightly outwards as the foot dorsiflexes, and that small movement is the reason the mortise has to be held rather than fused."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.3",
+          "title": "Why the ring matters in practice",
+          "items": [
+            "It explains why an isolated fracture of the medial malleolus is rare and why a fracture of the fibula above the syndesmosis implies a tear of the medial side.",
+            "It explains why the whole fibula is examined in every ankle injury, because the break may be at the top and the pain at the bottom.",
+            "It explains why the treatment is judged by the mortise and not by the fracture line.",
+            "It also explains why an ankle can look well reduced on the table and still be unstable, because the part of the ring that failed may be a ligament that does not show on the radiograph.",
+            "A ring that is broken in two places can rotate about the second break, so the mortise opens when the foot is loaded even though the bone ends are touching."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the ankle ring",
+          "text": "The ring formed by the tibia, the fibula, the syndesmosis and the deltoid ligament, within which the talus moves, in which a break at one point is accompanied by a break or a tear at another."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Part of the ring",
+            "Structure",
+            "What a break in it means"
+          ],
+          "rows": [
+            [
+              "Lateral",
+              "The fibula and the lateral malleolus",
+              "A fracture of the fibula at some level"
+            ],
+            [
+              "Medial",
+              "The medial malleolus and the deltoid ligament",
+              "A fracture of the medial malleolus or a tear of the deltoid"
+            ],
+            [
+              "The tie",
+              "The syndesmosis between the tibia and the fibula",
+              "A widening of the tibiofibular space"
+            ],
+            [
+              "The socket",
+              "The tibial plafond and the two malleoli",
+              "The mortise, whose width decides the stability"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The ankle is a ring of the tibia, the fibula, the syndesmosis and the deltoid ligament.",
+        "A break in one part of the ring is accompanied by a break or a tear in another.",
+        "The talus must sit in a mortise restored to within a millimetre."
+      ],
+      "questions": [
+        "Why does a fracture of the fibula above the syndesmosis imply a tear of the medial side?",
+        "Why is the mortise and not the fracture line the measure of the result?"
+      ]
+    },
+    {
+      "num": 13,
+      "title": "The Weber classification",
+      "summary": "The Weber classification describes the level of the fibular fracture in relation to the syndesmosis, and that level records the mechanism and predicts the stability.<br>It is the classification that is used in the clinic because it needs one radiograph and one line.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "13.1",
+          "title": "The three types",
+          "items": [
+            "A type A fracture lies below the level of the syndesmosis, in the lateral malleolus under the joint line.",
+            "A type B fracture lies at the level of the syndesmosis, and it may be stable or unstable depending on the medial side and on the syndesmosis.",
+            "A type C fracture lies above the level of the syndesmosis, and it is unstable because the syndesmosis has been disrupted."
+          ]
+        },
+        {
+          "type": "figure",
+          "free": true,
+          "num": "13.1",
+          "src": "figs/weber.png",
+          "caption": "A schematic of the Weber classification (section 13.1): the wide column is the tibia on the medial side and the narrow column is the fibula on the lateral side, the solid line is the joint line and the dashed line is the level of the syndesmosis. The fracture is drawn across the fibula at the level that names the type: below the syndesmosis in A, at it in B and above it in C. The bones are drawn as two plain columns, so their shape, the malleoli, the talus and the ligaments are not shown, and the figure is a record of the level of the fracture and of nothing else.",
+          "takeaway": "The level of the fibular fracture records where the force left the ring: a break below the syndesmosis leaves the ring broken in one place and the ankle stable, and a break above it means the syndesmosis has torn, so the ring is broken in two places and the ankle is unstable."
+        },
+        {
+          "type": "section",
+          "n": "13.2",
+          "title": "What the level tells you",
+          "items": [
+            "The level records where the force left the ring, and therefore which structures were torn on the way.",
+            "A low fracture leaves the syndesmosis intact, so the ring is broken in one place and the ankle is stable.",
+            "A high fracture has passed through the syndesmosis, so the ring is broken in two places and the ankle is unstable."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.3",
+          "title": "Where the classification stops",
+          "items": [
+            "It does not describe the medial side, which decides the stability of a type B fracture.",
+            "It does not describe the posterior malleolus, which carries the posterior inferior tibiofibular ligament.",
+            "It does not describe the soft tissue, which decides when the operation can be done."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the Weber classification",
+          "text": "A classification of the ankle fractures by the level of the fibular fracture in relation to the syndesmosis, from type A below it to type C above it, which records the mechanism and predicts the stability."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Type",
+            "The fibular fracture",
+            "The syndesmosis",
+            "The stability"
+          ],
+          "rows": [
+            [
+              "A",
+              "Below the syndesmosis, in the lateral malleolus",
+              "Intact",
+              "Stable"
+            ],
+            [
+              "B",
+              "At the level of the syndesmosis",
+              "Intact or partly torn",
+              "Stable or unstable, decided by the medial side"
+            ],
+            [
+              "C",
+              "Above the syndesmosis",
+              "Torn",
+              "Unstable"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The Weber classification describes the level of the fibular fracture in relation to the syndesmosis.",
+        "Type A is below it and stable, type B is at it and may be stable or unstable, and type C is above it and unstable.",
+        "The classification says nothing about the medial side, the posterior malleolus or the soft tissue."
+      ],
+      "questions": [
+        "Why is a type A fracture stable?",
+        "Why does the Weber classification not decide the treatment on its own?"
+      ]
+    },
+    {
+      "num": 14,
+      "title": "The Lauge-Hansen classification",
+      "summary": "The Lauge-Hansen classification describes the mechanism of an ankle fracture by the position of the foot at the moment of the injury and the direction of the force.<br>It is the classification that explains why the bone broke where it did.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "14.1",
+          "title": "The two parts of the name",
+          "items": [
+            "The first word is the position of the foot, supination or pronation, and the second is the direction of the force on the talus.",
+            "The position of the foot decides which side of the ring is under tension and which is under compression.",
+            "The direction of the force decides the order in which the structures fail."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.2",
+          "title": "The four patterns",
+          "items": [
+            "Supination-adduction produces a transverse fracture of the lateral malleolus below the joint line and then a vertical fracture of the medial malleolus.",
+            "Supination-external rotation is the commonest pattern, and it produces a fracture of the lateral malleolus at or above the joint line with a tear of the deltoid or a fracture of the medial malleolus.",
+            "Pronation-external rotation produces a fracture of the fibula above the syndesmosis with a tear of the syndesmosis and of the medial side.",
+            "Pronation-abduction produces a transverse fracture of the medial malleolus and a fracture of the fibula above the syndesmosis with a tear of the syndesmosis."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.3",
+          "title": "Why it is worth learning",
+          "items": [
+            "The classification predicts the structures that are injured, so it tells the surgeon what to look for beyond the bone.",
+            "It explains why a fracture that looks small on the radiograph can be unstable, because the stages follow one another.",
+            "The Weber classification is easier to use, and the two are used together in practice."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the Lauge-Hansen classification",
+          "text": "A classification of the ankle fractures by the position of the foot and the direction of the deforming force, which names the structures that fail and the order in which they fail."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pattern",
+            "The foot",
+            "The first structure to fail",
+            "The usual fibular fracture"
+          ],
+          "rows": [
+            [
+              "Supination-adduction",
+              "Supinated",
+              "The lateral side, in tension",
+              "Transverse, below the joint line"
+            ],
+            [
+              "Supination-external rotation",
+              "Supinated",
+              "The anterior inferior tibiofibular ligament, then the fibula",
+              "Oblique, at or above the joint line"
+            ],
+            [
+              "Pronation-external rotation",
+              "Pronated",
+              "The medial side, then the syndesmosis",
+              "Above the syndesmosis"
+            ],
+            [
+              "Pronation-abduction",
+              "Pronated",
+              "The medial side, then the syndesmosis",
+              "Transverse, above the syndesmosis"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The Lauge-Hansen classification names the position of the foot and the direction of the force.",
+        "Supination-external rotation is the commonest pattern.",
+        "It predicts the structures that fail and the order in which they fail."
+      ],
+      "questions": [
+        "Why does the position of the foot decide which side of the ring is injured first?",
+        "Why can a small fracture on the radiograph be unstable?"
+      ]
+    },
+    {
+      "num": 15,
+      "title": "The mortise and the stress views",
+      "summary": "The width of the mortise decides whether an ankle fracture is stable.<br>It is measured on the radiograph and, when the film is normal, on a stress view.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "15.1",
+          "title": "The measurements",
+          "items": [
+            "The medial clear space is the distance between the medial malleolus and the medial side of the talus, and more than four millimetres is abnormal.",
+            "The tibiofibular clear space is measured between the tibia and the fibula above the joint, and more than five millimetres suggests a syndesmotic injury.",
+            "The talus should sit symmetrically in the mortise, and any lateral shift is a sign of instability."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "15.2",
+          "title": "The stress views",
+          "items": [
+            "The gravity stress view is taken with the patient lying on the side and the foot unsupported, so the weight of the foot pulls the talus into the mortise.",
+            "The external rotation stress view is taken with the foot rotated while the leg is held, and it opens the syndesmosis when it is torn.",
+            "The weight-bearing view shows the mortise under the load that the patient will put on it, and it is the most physiological of the three."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "15.3",
+          "title": "Why a normal film is not enough",
+          "items": [
+            "A type B fracture with a torn deltoid ligament may look reduced at rest and open on a stress view.",
+            "Treating that ankle as stable leaves a mortise that widens in walking and an arthrosis that follows.",
+            "The stress view is therefore taken whenever the medial side is tender, even when the resting film looks acceptable."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the medial clear space",
+          "text": "The distance between the medial malleolus and the medial border of the talus on an anteroposterior radiograph of the ankle, which is abnormal when it exceeds four millimetres."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Measurement",
+            "Where it is taken",
+            "The abnormal value"
+          ],
+          "rows": [
+            [
+              "Medial clear space",
+              "Between the medial malleolus and the talus",
+              "More than four millimetres"
+            ],
+            [
+              "Tibiofibular clear space",
+              "Between the tibia and the fibula above the joint",
+              "More than five millimetres"
+            ],
+            [
+              "Talar shift",
+              "The position of the talus in the mortise",
+              "Any lateral shift"
+            ],
+            [
+              "The gravity stress view",
+              "The mortise with the foot unsupported",
+              "A widening of the medial clear space"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The medial clear space is abnormal above four millimetres and the tibiofibular clear space above five.",
+        "A gravity or external rotation stress view opens a mortise that looks reduced at rest.",
+        "A normal resting radiograph does not exclude an unstable ankle."
+      ],
+      "questions": [
+        "Why is a gravity stress view taken when the resting radiograph looks normal?",
+        "Why is the mortise measured rather than the fracture line?"
+      ]
+    },
+    {
+      "num": 16,
+      "title": "The treatment of the ankle fracture",
+      "summary": "The treatment of an ankle fracture is decided by the stability of the mortise and by the state of the soft tissue.<br>The fracture line itself is the least important of the three.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "16.1",
+          "title": "The stable fractures",
+          "items": [
+            "A stable fracture is treated in a cast or a boot, and the patient is allowed to bear weight early.",
+            "The early weight bearing is safe because the mortise is intact and the fracture cannot displace under the load.",
+            "The patient is reviewed with a radiograph at two weeks, and the position is checked before the weight bearing continues."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "16.2",
+          "title": "The unstable fractures",
+          "items": [
+            "An unstable fracture is treated with open reduction and internal fixation.",
+            "The fibula is fixed first, because it restores the lateral wall of the mortise and the length of the ring.",
+            "The medial malleolus is fixed when it is fractured, and the deltoid ligament is repaired when the medial side is open and the ligament is torn."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "16.3",
+          "title": "The syndesmosis and the posterior malleolus",
+          "items": [
+            "The syndesmosis is reduced and held with a screw or a flexible device when it is torn.",
+            "The posterior malleolus is fixed when its fragment is more than a quarter of the articular surface or when the mortise remains unstable after the fibula is fixed.",
+            "The aim in every case is a mortise that is restored to within a millimetre, because that is what the joint needs to work."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the open reduction and internal fixation of an ankle fracture",
+          "text": "The operation in which the fibula, the medial malleolus and the syndesmosis are rebuilt and held with plates, screws or a flexible device so that the mortise is restored to its normal width."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Injury",
+            "The treatment",
+            "The reason"
+          ],
+          "rows": [
+            [
+              "A stable fracture",
+              "A cast or a boot with early weight bearing",
+              "The mortise is intact, so the fracture cannot displace under load"
+            ],
+            [
+              "An unstable fracture",
+              "Open reduction and internal fixation",
+              "The ring is broken in two places and has to be rebuilt"
+            ],
+            [
+              "A torn deltoid ligament",
+              "Repair when the medial side is open",
+              "The medial side is one wall of the mortise"
+            ],
+            [
+              "A torn syndesmosis",
+              "A screw or a flexible device",
+              "The tibia and the fibula have to be held together while the ligaments heal"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A stable ankle fracture is treated in a cast or a boot with early weight bearing.",
+        "An unstable one is treated with open reduction and internal fixation, the fibula first.",
+        "The aim is a mortise restored to within a millimetre, because a residual talar shift leads to arthrosis."
+      ],
+      "questions": [
+        "Why is the fibula fixed before the medial side?",
+        "Why is early weight bearing allowed in a stable ankle fracture?"
+      ]
+    },
+    {
+      "num": 17,
+      "title": "The posterior malleolus and the syndesmosis",
+      "summary": "The posterior malleolus is the back of the distal tibia, and it is the attachment of the posterior inferior tibiofibular ligament.<br>Its fracture is therefore a fracture of the stability of the syndesmosis as well as of the bone.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "17.1",
+          "title": "Why the fragment matters",
+          "items": [
+            "A fragment of the posterior malleolus carries the posterior inferior tibiofibular ligament with it, so the stability of the syndesmosis depends on where the fragment goes.",
+            "A large fragment that is displaced leaves the syndesmosis unstable and the talus able to shift backwards.",
+            "A small fragment that is not displaced has little effect on the stability, which is why size alone does not decide the treatment."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "17.2",
+          "title": "When it is fixed",
+          "items": [
+            "It is fixed when the fragment is more than a quarter of the articular surface of the plafond.",
+            "It is also fixed when the mortise remains unstable after the fibula has been fixed, whatever the size of the fragment.",
+            "The fixation is done through a posterior approach or from the front, and the reduction of the fragment restores the posterior wall of the mortise."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "17.3",
+          "title": "The syndesmosis",
+          "items": [
+            "A torn syndesmosis is reduced and held while the ligaments heal, with a screw or with a flexible device.",
+            "A rigid screw holds the fibula still and limits the small movement that the fibula makes in dorsiflexion, so it is removed before weight bearing in some protocols or replaced by a flexible device.",
+            "A malreduction of the syndesmosis is one of the causes of a poor result after an ankle fracture, and it is checked in the mortise view at the end of the operation."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the posterior malleolus",
+          "text": "The posterior part of the distal tibia, which carries the posterior inferior tibiofibular ligament and forms the posterior wall of the mortise, and whose fracture is fixed when it is large or when the mortise stays unstable."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "Its role",
+            "What happens when it is not restored"
+          ],
+          "rows": [
+            [
+              "Posterior malleolus",
+              "It carries the posterior inferior tibiofibular ligament",
+              "The syndesmosis stays unstable and the talus can shift backwards"
+            ],
+            [
+              "The syndesmosis",
+              "It holds the tibia and the fibula together",
+              "The mortise widens in walking and arthrosis follows"
+            ],
+            [
+              "A syndesmotic screw",
+              "It holds the reduction while the ligaments heal",
+              "It limits the movement of the fibula and may break if it is left in"
+            ],
+            [
+              "A flexible device",
+              "It holds the reduction and allows movement",
+              "It is technically more demanding to place"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The posterior malleolus carries the posterior inferior tibiofibular ligament.",
+        "It is fixed when its fragment is more than a quarter of the surface or when the mortise stays unstable after the fibula is fixed.",
+        "A rigid syndesmotic screw limits the movement of the fibula and may break."
+      ],
+      "questions": [
+        "Why is the size of the posterior malleolar fragment not the only reason to fix it?",
+        "Why is a rigid syndesmotic screw removed in some protocols?"
+      ]
+    },
+    {
+      "num": 18,
+      "title": "The Maisonneuve fracture",
+      "summary": "The Maisonneuve fracture is a fracture of the proximal fibula with a tear of the distal syndesmosis.<br>The bone breaks at the knee and the patient feels it at the ankle.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "18.1",
+          "title": "What it is",
+          "items": [
+            "The force is an external rotation of the foot with the leg fixed, and it travels up the interosseous membrane.",
+            "The syndesmosis tears, the interosseous membrane tears upwards, and the fibula breaks at its proximal end.",
+            "The medial side is usually injured as well, with a fracture of the medial malleolus or a tear of the deltoid ligament."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "18.2",
+          "title": "Why it is missed",
+          "items": [
+            "The pain and the swelling are at the ankle, and the knee is not examined.",
+            "The ankle radiograph may show only a widened medial clear space, which is easy to read as a simple sprain.",
+            "The tenderness over the proximal fibula is the sign that gives the diagnosis, and it is found only if the knee is examined."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "18.3",
+          "title": "What to do",
+          "items": [
+            "The whole tibia and fibula are imaged in every ankle injury with a medial tenderness, because the film of the ankle does not show the proximal fibula.",
+            "The syndesmosis is reduced and held, and the proximal fibula is usually treated without fixation because it heals on its own.",
+            "The result depends on the reduction of the syndesmosis and not on the fibular fracture, which is why the ankle is the joint that is operated on."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the Maisonneuve fracture",
+          "text": "A fracture of the proximal fibula with a tear of the distal tibiofibular syndesmosis and usually an injury of the medial side, produced by an external rotation of the foot with the leg fixed."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "The Maisonneuve fracture",
+            "A simple lateral ankle sprain"
+          ],
+          "rows": [
+            [
+              "The pain",
+              "At the ankle, with tenderness at the proximal fibula",
+              "At the lateral side of the ankle only"
+            ],
+            [
+              "The radiograph of the ankle",
+              "A widened medial clear space",
+              "Normal, or a small avulsion"
+            ],
+            [
+              "The whole tibia and fibula film",
+              "A fracture of the proximal fibula",
+              "Normal"
+            ],
+            [
+              "The treatment",
+              "Reduction and fixation of the syndesmosis",
+              "A boot and early movement"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A Maisonneuve fracture is a proximal fibular fracture with a distal syndesmotic tear.",
+        "The pain is at the ankle, so the knee must be examined and the whole tibia and fibula imaged.",
+        "The syndesmosis is fixed and the proximal fibula is usually left alone."
+      ],
+      "questions": [
+        "Why is the Maisonneuve fracture easily missed?",
+        "Why is the syndesmosis fixed rather than the proximal fibula?"
+      ]
+    },
+    {
+      "num": 19,
+      "title": "The complications of the fractures of the leg and the ankle",
+      "summary": "The complications of these fractures follow from the soft tissue and the joint, and each of them has an anatomy that explains it.<br>The early ones are the emergencies and the late ones are the reasons the result is judged years later.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "19.1",
+          "title": "The early complications",
+          "items": [
+            "The compartment syndrome is the most urgent, and it is commonest in the high energy fractures, the open fractures and the fractures treated in a cast.",
+            "The deep vein thrombosis follows the immobility, and the pulmonary embolism is its danger.",
+            "The wound breakdown and the infection follow the thin skin and the metal that lies under it."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "19.2",
+          "title": "The late complications",
+          "items": [
+            "The non-union is common in the distal third of the tibia, in the open fractures and after an infection.",
+            "The malunion changes the load on the ankle and the knee, and a rotational malunion changes the gait.",
+            "The post-traumatic arthrosis follows every intra-articular fracture to some degree, and it is reduced by an anatomical reduction at the time of the injury."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "19.3",
+          "title": "The complications that are not about the bone",
+          "items": [
+            "The complex regional pain syndrome follows a small proportion of ankle and foot fractures, with pain out of proportion, swelling and colour change.",
+            "The stiffness of the ankle follows a long period in a cast, and it is prevented by early movement when the fixation allows it.",
+            "The psychological effect of a long recovery is real, and it is part of the reason the plan is explained to the patient at the start."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the post-traumatic arthrosis",
+          "text": "The degeneration of a joint that follows an injury to its articular surface, produced by the damage to the cartilage at the time of the injury and by any residual incongruity of the surface."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Complication",
+            "When it appears",
+            "What it follows"
+          ],
+          "rows": [
+            [
+              "Compartment syndrome",
+              "Within hours",
+              "A high energy fracture, an open fracture or a cast"
+            ],
+            [
+              "Deep vein thrombosis",
+              "Within days to weeks",
+              "Immobility of the leg"
+            ],
+            [
+              "Non-union",
+              "Months",
+              "A distal third fracture, an open fracture or an infection"
+            ],
+            [
+              "Post-traumatic arthrosis",
+              "Years",
+              "An intra-articular fracture with an imperfect reduction"
+            ],
+            [
+              "Complex regional pain syndrome",
+              "Weeks to months",
+              "An ankle or a foot fracture, whatever the bone looks like"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The complications are the compartment syndrome, the deep vein thrombosis, the non-union, the malunion, the infection, the arthrosis and the complex regional pain syndrome.",
+        "The compartment syndrome is the most urgent and is easily missed in a cast because the pulses remain present.",
+        "An anatomical reduction at the time of the injury is the only way to reduce the late arthrosis."
+      ],
+      "questions": [
+        "Why is a compartment syndrome easy to miss in a leg treated in a cast?",
+        "Why does an anatomical reduction reduce the risk of arthrosis?"
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "part": 1,
+      "title": "The tibial shaft fracture",
+      "answers": [
+        "Because the fibula holds the lateral side at its length while the tibia loses its own support on the medial side, so the tibia angulates towards the side that is no longer held.",
+        "Because it is the thinnest part of the bone and its blood supply comes mainly from the periosteum rather than from a large medullary vessel."
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The displacement and the deforming forces",
+      "answers": [
+        "Because the quadriceps pulls the proximal fragment forwards into extension while the calf pulls the distal fragment backwards into plantarflexion.",
+        "Because the rotation changes the direction the foot points in walking, so the whole limb rotates with every step, while a small angulation is partly compensated by the joints above and below."
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The soft tissue envelope of the tibia",
+      "answers": [
+        "Because its medial surface and its anterior crest lie directly under the skin with no muscle, so a displaced fragment tears the skin from the inside.",
+        "Because the skin there is thin, poorly supplied with blood and close to the bone, so a plate under it leaves little soft tissue to cover the metal."
+      ]
+    },
+    {
+      "part": 4,
+      "title": "The closed tibial fracture and the nail",
+      "answers": [
+        "Because it holds the alignment from inside the bone, so the soft tissue that surrounds the fracture is not opened and the knee and the ankle can move early.",
+        "When the fracture is so near the knee or the ankle that the nail cannot hold the short fragment, or when the joint surface has to be rebuilt."
+      ]
+    },
+    {
+      "part": 5,
+      "title": "The healing of the tibia",
+      "answers": [
+        "Because its blood supply comes mainly from the periosteum and from the vessels of the surrounding muscle, and both are damaged by the fracture.",
+        "The hypertrophic one has abundant callus and fails because the fracture still moves, and the atrophic one has no callus and fails because the bone has no blood supply to build it."
+      ]
+    },
+    {
+      "part": 6,
+      "title": "The open tibial fracture and its grading",
+      "answers": [
+        "Because the infection and the failure of healing follow the state of the soft tissue and its blood supply, while the bone heals if it is covered and held still.",
+        "Because the true extent of the muscle damage and the contamination is only seen once the wound has been opened and the dead tissue removed."
+      ]
+    },
+    {
+      "part": 7,
+      "title": "Debridement, fixation and cover",
+      "answers": [
+        "Because some tissue dies after the injury, so a second look is needed to remove it, and closing the wound over it would trap the infection.",
+        "Because the bone and the metal need a living envelope to heal and to resist infection, and a delayed cover allows the wound to become colonised and the bone to become exposed."
+      ]
+    },
+    {
+      "part": 8,
+      "title": "The infected non-union",
+      "answers": [
+        "Because the infection destroys the bone and the blood supply around it, so there is neither the material nor the circulation to build a callus.",
+        "Because the sequestrum harbours the bacteria and no antibiotic can reach it, so any reconstruction placed beside it becomes infected too."
+      ]
+    },
+    {
+      "part": 9,
+      "title": "The tibial plateau and the Schatzker classification",
+      "answers": [
+        "Because the lateral plateau is the weaker side and the valgus force is the commoner mechanism, so the femoral condyle is driven into the lateral surface.",
+        "Because the metaphysis is separated from the diaphysis, so the fracture has to be held for length and alignment as well as for the joint surface."
+      ]
+    },
+    {
+      "part": 10,
+      "title": "The plateau and the soft tissues",
+      "answers": [
+        "Because it is crushed at the moment of the injury and does not regenerate, so a joint surface that is not restored then stays irregular for life.",
+        "Because a knee with a fresh fracture and a swollen capsule cannot be tested reliably, so the ligament examination is repeated once the bone has been held."
+      ]
+    },
+    {
+      "part": 11,
+      "title": "The pilon fracture",
+      "answers": [
+        "Because the skin over the distal tibia is thin and swollen, so a plate placed immediately breaks down, and the bone is held with an external fixator until the skin has recovered.",
+        "Because an axial load drives the talus upwards into the plafond, so the articular surface is crushed from below by the bone that normally moves against it."
+      ]
+    },
+    {
+      "part": 12,
+      "title": "The ankle as a ring",
+      "answers": [
+        "Because the ring cannot open at one point only, so a break high on the fibula with a disrupted syndesmosis must be accompanied by a tear of the deltoid ligament or a fracture of the medial malleolus.",
+        "Because the talus has to move inside the mortise, so a joint that is restored to within a millimetre works while a fracture that looks healed with a widened mortise still leads to arthrosis."
+      ]
+    },
+    {
+      "part": 13,
+      "title": "The Weber classification",
+      "answers": [
+        "Because the fibular fracture lies below the syndesmosis, so the ring is broken at one point only and the medial side and the syndesmosis are intact. The talus stays inside the mortise and the joint is held by the parts of the ring that did not fail.",
+        "Because it says nothing about the medial side, the posterior malleolus or the soft tissue, and each of those can turn a type B fracture into an unstable one."
+      ]
+    },
+    {
+      "part": 14,
+      "title": "The Lauge-Hansen classification",
+      "answers": [
+        "Because the side of the ring that is under tension fails first, and supination puts the lateral side under tension while pronation puts the medial side under tension. That is why the first structure named in each pattern is a ligament on one side and a bone on the other.",
+        "Because the visible fracture is the last stage of a sequence, so the structures that failed before it are torn and the ring is broken in more than one place."
+      ]
+    },
+    {
+      "part": 15,
+      "title": "The mortise and the stress views",
+      "answers": [
+        "Because a torn deltoid ligament can hold the talus in place when the leg is supported, and the mortise only opens when the foot is allowed to hang and pull the talus outwards.",
+        "Because the function of the ankle depends on the talus sitting symmetrically inside the mortise, and a fracture that has healed with a wide mortise still produces arthrosis."
+      ]
+    },
+    {
+      "part": 16,
+      "title": "The treatment of the ankle fracture",
+      "answers": [
+        "Because the fibula is the lateral wall of the mortise, so restoring its length and its position puts the talus back into the socket and makes the medial side easier to judge.",
+        "Because the mortise is intact, so the load of walking is carried by the joint as it normally is and the fracture cannot displace."
+      ]
+    },
+    {
+      "part": 17,
+      "title": "The posterior malleolus and the syndesmosis",
+      "answers": [
+        "Because the fragment carries the ligament that stabilises the syndesmosis, so a small fragment can leave the mortise unstable while a larger one that is not displaced may not. The test is the mortise after the fibula has been fixed, and the size only sets the first question.",
+        "Because it holds the fibula still and limits the small movement the fibula makes in dorsiflexion, and if it is left in place under load it can break."
+      ]
+    },
+    {
+      "part": 18,
+      "title": "The Maisonneuve fracture",
+      "answers": [
+        "Because the pain and the swelling are at the ankle while the fracture is at the knee, so the diagnosis is made only when the proximal fibula is examined and imaged.",
+        "Because the proximal fibular fracture heals on its own, while the torn syndesmosis leaves the mortise unstable and has to be reduced and held."
+      ]
+    },
+    {
+      "part": 19,
+      "title": "The complications of the fractures of the leg and the ankle",
+      "answers": [
+        "Because the cast hides the swelling and the pulses are usually present, so the pain out of proportion and the pain on passive stretch are the signs that must be looked for. A patient who needs more analgesia than the injury explains, and who cannot move the toes, is a patient whose cast is split.",
+        "Because the cartilage is damaged at the moment of the injury and cannot be replaced, so the only thing that can be controlled afterwards is how well the surface is restored."
+      ]
+    }
+  ],
+  "answer_intro": "Each group gives the anatomical explanation for the two self-test questions in its part."
+}

@@ -1,0 +1,1135 @@
+{
+  "meta": {
+    "subject": "MSK",
+    "chapter": "Anatomy",
+    "chapter_no": 1,
+    "part": 1,
+    "lesson": 3,
+    "title": "Classification of Joints",
+    "footer_left": "MYE_N  MSK ch1 p1 L3"
+  },
+  "contents": [
+    [
+      "1 Two coordinates for naming a joint",
+      "9 Hinge motion and its useful approximations"
+    ],
+    [
+      "2 Motion, motion limits and axis vocabulary",
+      "10 Pivot joints and linked axial rotation"
+    ],
+    [
+      "3 Sutures and growth of the skull",
+      "11 Condyloid joints and combined biaxial motion"
+    ],
+    [
+      "4 Syndesmoses and gomphoses",
+      "12 Saddle joints and opposition"
+    ],
+    [
+      "5 Hyaline unions and synchondroses",
+      "13 Plane joints and the value of small glides"
+    ],
+    [
+      "6 Symphyses and limited motion under load",
+      "14 Ball and socket joints balance mobility and containment"
+    ],
+    [
+      "7 The synovial plan in section",
+      "15 Put the classification to work"
+    ],
+    [
+      "8 Ligaments and other accessory tissues",
+      ""
+    ]
+  ],
+  "intro_box": {
+    "kind": "def",
+    "label": "How to use this lesson",
+    "text": "Classify an articulation twice: first by what joins or separates its surfaces, then by what movement is possible. Use named examples to see where an ideal shape succeeds and where supporting tissues complicate the picture. In the worked cases, identify the exact articulation before assigning a class. This material is for study, not patient-specific advice."
+  },
+  "parts": [
+    {
+      "num": 1,
+      "title": "Two coordinates for naming a joint",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "1.1",
+          "title": "Start with the joining structure",
+          "items": [
+            "<b>Articulation.</b> A joint is a site at which skeletal elements come together. It does not have to bend visibly. The roof of the skull contains many joints even though an adult cannot voluntarily move one vault bone against its neighbor. The joint's role can be to hold structures together, allow limited deformation or enable a large range of movement.",
+            "<b>Three structural classes.</b> A fibrous joint joins the elements by dense connective tissue. A cartilaginous joint directly joins them by cartilage. A synovial joint separates the opposing articular surfaces by a cavity bounded by a capsule. The key distinction is the bridge or cavity at the relevant articulation, not simply whether any collagen or cartilage exists nearby.",
+            "<b>The presence test.</b> Most synovial joints have cartilage on the articulating surfaces and fibrous tissue in the capsule. If the mere presence of either material were enough to set the category, they could all be misclassified. Ask whether the tissue directly unites the two surfaces or forms part of a structure that encloses or supports the intervening cavity."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.2",
+          "title": "Make a separate functional observation",
+          "items": [
+            "<b>Three functional classes.</b> A synarthrosis is essentially immobile, an amphiarthrosis moves slightly and a diarthrosis allows relatively free movement. The descriptions are comparative. The fact that a diarthrosis can move does not mean it moves equally in all axes. A hinge can be freely movable in flexion and extension and tightly constrained in a sideways direction.",
+            "<b>The schemes interact without being identical.</b> Synovial joints are assigned to the diarthrosis group in the standard teaching scheme. Some fibrous joints are effectively immobile, while some ligamentous unions permit limited relative motion. Some cartilaginous unions are essentially immobile and others deform slightly. Do not map one functional name to a single structural tissue for every example.",
+            "<b>Specify the joint before classifying it.</b> A region may contain several articulations using different materials. At a vertebral level, the bodies meet through a disc and the articular processes meet in paired synovial joints. Saying the spine is cartilaginous or the spine is synovial throws away that distinction. A complete answer names the surfaces and then classifies that contact."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition",
+          "text": "A structural name describes an anatomical connection. A functional name describes available relative motion. A synovial shape name adds information about the geometry of a specific synovial articulation."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Scheme",
+            "Main question",
+            "Example answer"
+          ],
+          "rows": [
+            [
+              "Structural",
+              "What connects or separates the surfaces?",
+              "Cartilaginous symphysis"
+            ],
+            [
+              "Functional",
+              "How much movement is available?",
+              "Amphiarthrosis"
+            ],
+            [
+              "Synovial geometry",
+              "What kind of opposing surfaces and motion?",
+              "Pivot"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Neither approach replaces the other.",
+        "Articular cartilage does not itself make a synovial joint a cartilaginous joint.",
+        "Identify the exact pair of structures before naming the type."
+      ],
+      "questions": [
+        "How can a joint with both cartilage and dense connective tissue be classified structurally as synovial?",
+        "Why can the label amphiarthrosis not tell you the exact material in a joint?"
+      ],
+      "summary": "Structural names tell you how bones are connected; functional names tell you how much movement is available.<br>Keeping the two schemes separate prevents a shape name from being used as a movement diagnosis."
+    },
+    {
+      "num": 2,
+      "title": "Motion, motion limits and axis vocabulary",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "2.1",
+          "title": "Local movements in a reference position",
+          "items": [
+            "<b>Flexion and extension.</b> At many limb joints, flexion decreases the angle between segments and extension increases it. Describe the actual joint and starting orientation. At a typical anatomical hinge, the main movement occurs around a transverse axis within a sagittal plane. Not every motion convention translates directly between the fingers, thumb, shoulder and lower limb.",
+            "<b>Abduction and adduction.</b> Abduction and adduction describe motion away from or toward an anatomical reference, generally the midline for a limb. Digits have their own reference axes. If you name the movement, state the part of the body it describes. At a biaxial joint, the same segment can flex in one plane and abduct in another.",
+            "<b>Rotation and circumduction.</b> Axial rotation is turning about a longitudinal axis. In circumduction, the end of a limb traces a cone-like route by combining flexion, abduction, extension and adduction. A joint can produce circumduction without having a large, independent axial rotation. The visible path of the end of a finger does not prove a third independent axis."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.2",
+          "title": "Count meaningful motion before assigning an axis name",
+          "items": [
+            "<b>Uniaxial and biaxial.</b> A hinge and a pivot may both be described as mainly uniaxial, even though their actions are different. The hinge principally bends and straightens around one axis. The pivot primarily turns around a different axis. Biaxial joints have substantial motion in two planes, and their geometry may permit a small coupled motion in addition.",
+            "<b>Multiaxial.</b> The shoulder and hip can generate substantial motion in multiple axes, including rotation. Range still varies with position, joint shape and soft tissues. Multiaxial is not the same as equally mobile in all directions. A tight region of the capsule or a bony landmark can limit motion long before the idealized geometric model would stop.",
+            "<b>Translation is separate.</b> Relative sliding of approximated surfaces is not always described by a large angular axis. Plane joints are commonly taught as gliding joints and can show small translations or rotations. Different texts label their axis count differently depending on whether they emphasize available small rotations or the lack of one dominant axis. Name the observed glide and the constraints rather than force a textbook count onto every joint."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Motion description",
+            "What you observe",
+            "Do not confuse with"
+          ],
+          "rows": [
+            [
+              "Flexion or extension",
+              "Change in angle between adjacent segments",
+              "Rotating a whole limb at a distant joint"
+            ],
+            [
+              "Axial rotation",
+              "Turn around the segment's long axis",
+              "Circumduction alone"
+            ],
+            [
+              "Glide",
+              "Small relative translation of surfaces",
+              "A large, unrestricted angular range"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A plane and its rotation axis are not the same thing.",
+        "Circumduction can combine two principal directions without requiring free axial rotation.",
+        "Constrained joints can permit useful motion despite a small local range."
+      ],
+      "questions": [
+        "If a finger tip traces a loop around its resting position, what makes it unsafe to conclude that the metacarpophalangeal joint has a third free axis?",
+        "How can the elbow hinge and proximal radioulnar pivot both be called uniaxial?"
+      ],
+      "summary": "A plane names the space in which a movement takes place; an axis is what the moving segment rotates around.<br>These simple models let you describe a joint without mistaking a movement of the whole limb for a property of one contact."
+    },
+    {
+      "num": 3,
+      "title": "Sutures and growth of the skull",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "3.1",
+          "title": "Where the fibrous tissue sits",
+          "items": [
+            "<b>Between developing bones.</b> The edges of skull-vault bones approach across a fibrous interval. The intervening tissues contribute to growth at the margins while the vault expands. Do not draw a joint cavity with cartilage-capped surfaces here. The tissue spans the interval instead of lining a capsule around a separate space.",
+            "<b>Shape of the boundary.</b> Different sutures can have interlocking, overlapping or relatively straight margins. Their individual patterns can help identify the named junction on a skull. Interlocking geometry does not turn the joint into a synovial hinge and does not mean every line on a skull is a fracture. Anatomic position is essential.",
+            "<b>Fontanelles and molding.</b> In the infant, wider connective-tissue intervals occur where several cranial bones meet. The arrangement permits some molding of the skull at birth and supports development of the growing vault. A fontanelle and the narrow sutures connected to it are not interchangeable terms. A fontanelle can close without all associated sutures fusing at that moment."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.2",
+          "title": "Why timing and site matter",
+          "items": [
+            "<b>Normal fusion varies.</b> Some sutures can become less conspicuous or ossify with age, depending on the site and individual. It is misleading to say that all patent sutures must disappear on one universal birth-to-adult timetable. Distinguish a joint allowing developmental growth from the idea of a freely movable adult joint. A stable vault can contain discernible fibrous boundaries.",
+            "<b>Premature fusion.</b> Craniosynostosis is premature closure of one or more cranial sutures. Head shape can change because growth is restricted across the affected region while growth continues elsewhere. Shape may suggest which suture is involved, but normal variation and other causes of shape change mean that anatomical reasoning does not replace assessment.",
+            "<b>Read the line with its neighbors.</b> In an image or specimen, compare the location and morphology of a line with known sutures. Expected connections between named bones support a developmental boundary. A line extending into an unexpected location after trauma demands context. Neither an irregular outline nor a straight outline alone can reliably settle every case."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "Usual location",
+            "Type of interface"
+          ],
+          "rows": [
+            [
+              "Narrow cranial suture",
+              "Between adjacent vault bones",
+              "Fibrous joint"
+            ],
+            [
+              "Fontanelle",
+              "Wider region where several margins meet in infancy",
+              "Membranous interval"
+            ],
+            [
+              "Physis",
+              "Between metaphysis and epiphysis",
+              "Hyaline cartilage within a growing bone"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Skull molding and growth do not make a suture a diarthrosis.",
+        "The vault's fibrous interfaces differ from cartilaginous regions at the base of the skull.",
+        "Premature fusion changes where expansion can occur."
+      ],
+      "questions": [
+        "Why is it inaccurate to describe a fontanelle as the equivalent of a femoral growth plate?",
+        "What explains the change in skull shape after one suture closes prematurely?"
+      ],
+      "summary": "A suture is a fibrous joint between skull bones, not the cartilage plate of a long bone.<br>It can allow growth and limited deformation while providing a stable adult vault."
+    },
+    {
+      "num": 4,
+      "title": "Syndesmoses and gomphoses",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "4.1",
+          "title": "A syndesmosis connects adjacent bones",
+          "items": [
+            "<b>Interosseous sheets.</b> The radius and ulna are connected along their shafts by an interosseous membrane. This span gives attachment and helps transfer load while permitting the relative movement needed elsewhere in the forearm. The membrane itself is not the pivot. The joint geometry at the proximal and distal contacts and the membrane between the shafts all contribute to overall rotation.",
+            "<b>The distal tibiofibular union.</b> Fibrous structures connect the distal tibia and fibula and help hold the ankle mortise. Slight relative adjustment does not turn this union into the talocrural joint, which is a separate synovial articulation with the talus. One event in the ankle region can affect the mortise through the fibrous union or the neighboring articular surfaces, and those findings should be separated.",
+            "<b>Proximal is not distal.</b> The proximal tibiofibular articulation is usually described as a plane synovial joint. The distal tibiofibular syndesmosis is fibrous. The same two bones can therefore participate in different structural classes depending on where they meet. Name the segment of the connection and do not classify simply by listing the bones."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.2",
+          "title": "A gomphosis fits a root inside a socket",
+          "items": [
+            "<b>A tooth and its alveolus.</b> In a gomphosis, the periodontal ligament attaches the root to the bony socket. The word socket does not make this a ball and socket joint. There is no synovial joint cavity in which a cartilage-covered tooth head rotates freely. This is a fibrous anchorage adapted to maintaining tooth position under load.",
+            "<b>Small movement is compatible with anchorage.</b> Healthy teeth can have slight physiological displacement because supporting tissues deform. That is different from movement at a synovial joint. In a neutral anatomy answer, describe the relevant tissue and note that excessive mobility can reflect injury or disease of the support, rather than appearing simply because this is a socket.",
+            "<b>Find the exact tissue in a clinical example.</b> A high ankle injury can involve the ligamentous attachment between distal tibia and fibula even if the joint surface of the talus has not fractured. Tooth loosening can involve the periodontal support without any synovitis. Clinical examples are most useful when they ask which structure has failed rather than whether the region in general hurts."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "The forearm interosseous membrane is a fibrous connection. The radial head rotating near the ulna is part of a different, synovial connection. Sharing the same bones does not make the two articulations the same."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Example",
+            "Main connector",
+            "Common source of confusion"
+          ],
+          "rows": [
+            [
+              "Forearm shaft union",
+              "Interosseous membrane",
+              "Adjacent synovial radioulnar joints"
+            ],
+            [
+              "Distal tibiofibular joint",
+              "Ligamentous syndesmosis",
+              "Neighboring synovial talocrural joint"
+            ],
+            [
+              "Tooth root and alveolus",
+              "Periodontal ligament",
+              "The word socket mistaken for synovial geometry"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The distal and proximal tibiofibular connections do not have the same structural class.",
+        "A syndesmosis can permit slight movement and transfer forces.",
+        "A gomphosis is held by a ligament, not by a synovial capsule."
+      ],
+      "questions": [
+        "Where is the pivot in the forearm, and what fibrous joint lies between the shafts?",
+        "Why is root movement in a damaged tooth not a normal diarthrosis?"
+      ],
+      "summary": "A ligamentous union can span adjacent bones or anchor a tooth within a socket.<br>Identify what bridges the structures so these fibrous joints are not confused with neighboring synovial joints."
+    },
+    {
+      "num": 5,
+      "title": "Hyaline unions and synchondroses",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "5.1",
+          "title": "Identify what the cartilage is doing",
+          "items": [
+            "<b>Primary cartilaginous joint.</b> The phrase primary cartilaginous joint conventionally refers to a synchondrosis. A continuous bridge of hyaline cartilage connects the parts. This is not a cavity lined by synovium, nor two pieces of bone coated with cartilage and free to glide. It generally provides a stable connection even where it makes an essential contribution to growth.",
+            "<b>Open physis.</b> An epiphyseal plate is a classic temporary synchondrosis between epiphyseal and metaphyseal regions of a long bone. It consists of organized growth cartilage. Chondrocyte proliferation and enlargement, followed by bone formation on the metaphyseal side, add length. Mechanical function and developmental function differ: the plate does not need large relative motion to extend the bone over time.",
+            "<b>Union by bone.</b> When the physis closes, bone connects the once-separated regions. Synostosis names the resulting bony union, not a new freely moving joint. The previous location may remain visible as a line. Distinguish that trace from an open plate by looking at tissue continuity and developmental context."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.2",
+          "title": "Use two examples outside the long bone",
+          "items": [
+            "<b>First sternocostal joint.</b> The first costal cartilage is classically united to the sternum by a synchondrosis. Other sternocostal levels are generally taught as synovial contacts. The practical lesson is to specify the numbered rib and the interface. The connection from a rib to its own costal cartilage is another named interface, not the same as the sternocostal contact.",
+            "<b>Skull base.</b> The spheno-occipital synchondrosis between components of the cranial base contributes to development before fusing. The basis of classification is the cartilage bridge, in contrast with the fibrous sutures of the vault. Do not use a single age from an unspecified study to decide whether it must be fused in all individuals. Imaging method, definition of closure and population can change a timeline.",
+            "<b>Symphysis is a different mechanism.</b> A symphysis is united chiefly through fibrocartilage rather than a continuous hyaline bridge. Both structural classes are cartilaginous, but their organization and usual roles differ. When answering a question about a primary joint, name the predominant bridge and explain its relationship to growth or stability instead of simply repeating the word cartilage."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Example",
+            "Usual state before maturation",
+            "Distinguishing point"
+          ],
+          "rows": [
+            [
+              "Long-bone physis",
+              "Temporary bridge of hyaline cartilage",
+              "Replaced by bony union when closed"
+            ],
+            [
+              "First sternocostal joint",
+              "Direct cartilage connection",
+              "Not classified like most other sternocostal joints"
+            ],
+            [
+              "Spheno-occipital synchondrosis",
+              "Cartilage union at cranial base",
+              "Different from a fibrous suture in the skull vault"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The presence of a cavity would argue against the usual structure of a synchondrosis.",
+        "A fused physis no longer behaves as a cartilaginous joint.",
+        "Not all synchondroses exist only during childhood growth."
+      ],
+      "questions": [
+        "Why can a growth plate be anatomically vital even if its two sides have little relative movement in ordinary use?",
+        "What two chest-wall interfaces must you not confuse when classifying a first rib connection?"
+      ],
+      "summary": "A synchondrosis directly joins skeletal regions with hyaline cartilage.<br>Some are temporary growth sites that become bone, while others persist in their usual adult form."
+    },
+    {
+      "num": 6,
+      "title": "Symphyses and limited motion under load",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "6.1",
+          "title": "Read the layered union",
+          "items": [
+            "<b>Secondary cartilaginous joint.</b> Symphysis is the standard structural name for a secondary cartilaginous joint. Fibrocartilage forms the main union. The bone surfaces may carry hyaline cartilage as part of the interface. Do not classify it as a synchondrosis just because a thin hyaline layer is present. The fibrocartilaginous portion is the important bridge for classification.",
+            "<b>Pubic symphysis.</b> At the front of the pelvis, the left and right pubic bodies meet through a fibrocartilaginous disc with supporting ligaments. The small permitted movement is compatible with its role as part of a weight-bearing ring. Pregnancy can be associated with increased mobility, but marked painful separation is not assumed to be a routine finding. The anatomical relationship does not give a diagnosis without clinical context.",
+            "<b>Intervertebral symphysis.</b> Neighboring vertebral bodies meet through an intervertebral disc. The annulus provides a layered external restraint and the more hydrated nucleus distributes load within the disc. Movement between neighboring bodies is limited, but small motions add across many spinal levels. An answer about whole-spine movement therefore need not contradict classifying the individual body-to-body joint as an amphiarthrosis."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.2",
+          "title": "Separate the disc from its neighboring joints",
+          "items": [
+            "<b>Vertebral articular processes.</b> Facet joints between articular processes have synovial cavities. At the same level the vertebral bodies participate in a symphysis. Combining all of these contacts as one kind of joint would hide different structures, loads and possible problems. When a case gives a level, trace whether it concerns the body, disc or posterior articular process.",
+            "<b>Manubriosternal interface.</b> The manubrium and body of the sternum meet at an interface conventionally described as a symphysis. Fusion or anatomical variation can alter a particular specimen. It should not be confused with the neighboring rib attachments or assumed to be a typical synovial cavity solely because it forms a visible angle.",
+            "<b>Compressive and shear roles.</b> A fibrocartilaginous union accepts loads transmitted between two bones while limiting their separation. Long collagen fibers help resist tension, while the disc's organized tissue transmits and distributes compression. Exact mechanical properties vary by site. The term fibrocartilage is not an instruction to treat a pubic disc, a vertebral disc and an intra-articular meniscus as interchangeable."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Contact",
+            "Main structural feature",
+            "Typical functional emphasis"
+          ],
+          "rows": [
+            [
+              "Pubic bodies",
+              "Fibrocartilaginous disc in anterior pelvic ring",
+              "Small motion with force transfer"
+            ],
+            [
+              "Neighboring vertebral bodies",
+              "Intervertebral disc",
+              "Segmental load sharing and limited movement"
+            ],
+            [
+              "Vertebral articular processes",
+              "Synovial facet joints",
+              "Gliding and guidance, not a symphysis"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A symphysis is a fibrocartilaginous union, not a synonym for any joint containing fibrocartilage.",
+        "Small motions at many spinal levels sum into larger regional movement.",
+        "Name the actual vertebral surfaces in a classification answer."
+      ],
+      "questions": [
+        "Why does movement of the whole lower back not establish that each intervertebral body joint is freely movable?",
+        "How would you distinguish a pubic symphysis from the cartilaginous bridge of a physis?"
+      ],
+      "summary": "A symphysis joins skeletal elements with fibrocartilage, often against thin hyaline surfaces.<br>Limited deformation helps combine support with load sharing in the spine, pelvis and chest."
+    },
+    {
+      "num": 7,
+      "title": "The synovial plan in section",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "7.1",
+          "title": "Start from the bearing surfaces",
+          "items": [
+            "<b>Articular cartilage.</b> Many synovial surfaces are capped by hyaline cartilage, which helps distribute load and provides a low-friction contact. There are exceptions, including regions covered by fibrous or fibrocartilaginous tissue. The category still depends on the presence of the cavity. Do not classify a joint solely by the exact type of coating over one surface.",
+            "<b>A narrow cavity.</b> The synovial cavity is a potential space containing a limited amount of fluid under normal conditions. It need not resemble a wide air gap. In a diagram the space is widened only to make it visible. A film's joint interval does not show every structure directly because cartilage is relatively radiolucent and the image combines tissues along its beam.",
+            "<b>Relate fluid to lining.</b> Synovial fluid lies in the cavity and helps reduce friction. It also supports exchange with the avascular articular cartilage. The synovial membrane lines the inner fibrous capsule and other nonarticular surfaces as appropriate rather than growing across the normal bearing cartilage. Keep the cavity, the lining and the coating separate when labelling each feature."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.2",
+          "title": "Trace the containment wall",
+          "items": [
+            "<b>Outer fibrous capsule.</b> The fibrous layer joins the bones near the periphery of the articulating surfaces. It encloses rather than fills the interval. Its tension can vary with joint position, influencing which excursions are permitted. The strength and direction of a given layer depend on the joint's use and the ligamentous structures that reinforce it.",
+            "<b>What the figure shows.</b> In the drawing the two bone ends are colored pale olive and their articular layers face a light blue cavity. The dark outer outline bounds rather than crosses the gap, with a thin green lining drawn just inside its top and bottom walls. Follow the lining until it approaches the cartilage margin; there is no lining drawn between the cartilage and its own underlying bone."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figs/cavity.png",
+          "num": "7.1",
+          "width": 96,
+          "caption": "Simplified section of a typical synovial articulation, not to scale (section 7.2).",
+          "takeaway": "The dark articular layers coat separate bone ends. The cavity lies between them, while the capsule and synovial lining form its surrounding wall."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "Position",
+            "Main role in the diagram"
+          ],
+          "rows": [
+            [
+              "Articular cartilage",
+              "On each bone end",
+              "Bearing surface and load transfer"
+            ],
+            [
+              "Cavity and fluid",
+              "Between separately coated surfaces",
+              "Allows low-friction relative movement"
+            ],
+            [
+              "Synovial membrane",
+              "Lining inner nonarticular walls",
+              "Contributes to and maintains the synovial environment"
+            ],
+            [
+              "Fibrous capsule",
+              "Outer enclosing wall",
+              "Mechanical containment"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A cavity is a distinguishing feature even where motion is small.",
+        "The synovial membrane and articular cartilage line different regions.",
+        "Cartilage on each separate bone end is different from a cartilage bridge between bones."
+      ],
+      "questions": [
+        "What one observation in a specimen is more useful than finding cartilage when separating a synovial joint from a synchondrosis?",
+        "How should you correct a drawing that places synovial membrane across both normal bearing cartilage surfaces?"
+      ],
+      "summary": "The characteristic cavity lies between separately coated surfaces and is enclosed by a capsule.<br>An inside-out reading of a section identifies what moves, what lubricates it and what holds the joint together."
+    },
+    {
+      "num": 8,
+      "title": "Ligaments and other accessory tissues",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "8.1",
+          "title": "Stable does not mean motionless",
+          "items": [
+            "<b>Static restraints.</b> Ligaments connect bones and limit excessive translation or rotation. Their fibers tighten selectively with joint position and load. A capsule may incorporate a thicker intrinsic ligament, while an extrinsic ligament lies outside it. An intracapsular structure can still lie outside the synovial cavity if the membrane reflects around it. Capsule location and cavity location are different statements.",
+            "<b>Dynamic restraints.</b> Muscles and tendons crossing a joint can resist or guide movement as they contract. At the shoulder the cuff helps center the humeral head in the shallow socket during movement. This is a contribution to stability, not a change of the joint's structural class. Passive anatomy and active coordination can both matter when explaining why a joint behaves the way it does.",
+            "<b>Labrum.</b> A fibrocartilaginous rim can deepen a socket and increase the contact boundary. At the glenohumeral joint it helps compensate for limited bony depth; at the hip it supplements an already deeper acetabulum. A labrum borders a cavity rather than connecting the two bones across the whole articulation. Its presence does not make the contact a cartilaginous joint."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.2",
+          "title": "Discs, menisci and fluid sacs",
+          "items": [
+            "<b>Intra-articular fibrocartilage.</b> Menisci or discs can improve how irregular joint surfaces fit, distribute load or separate regions of motion. The knee menisci and the temporomandibular disc differ in shape and attachments. Their shared presence does not erase the surrounding synovial organization. Identify whether the structure lies within the articulation or actually unites the two bones without a cavity.",
+            "<b>Bursae and sheaths.</b> A bursa reduces friction between adjacent moving tissues such as tendon and bone or skin and bone. A tendon sheath provides a similar low-friction sliding environment along a tendon. These spaces are not automatically continuous with the main joint cavity. Their relationship depends on location, so describe swelling over a particular structure rather than calling every nearby fluid collection a joint effusion.",
+            "<b>Localize the limiting tissue.</b> If a motion becomes painful, a student should name the intended movement and identify tissues loaded during it. The cartilage, capsule, collateral ligament, muscle and neighboring bursa can produce different observations under similar-looking conditions. Anatomy narrows the possibilities but cannot diagnose the injured tissue from shape or pain alone."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Accessory structure",
+            "Relationship to the joint",
+            "Common contribution"
+          ],
+          "rows": [
+            [
+              "Ligament",
+              "Within, integrated with or outside capsule",
+              "Limits excessive relative movement"
+            ],
+            [
+              "Labrum",
+              "Rim around a socket",
+              "Deepens or increases contact boundary"
+            ],
+            [
+              "Meniscus or disc",
+              "Within selected articulations",
+              "Helps fit and distribute load or separates motion regions"
+            ],
+            [
+              "Bursa",
+              "Between moving tissues, often adjacent to joint",
+              "Reduces local friction"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A meniscus does not convert a synovial joint into a symphysis.",
+        "Muscle action can improve stability without removing permitted motion.",
+        "An intracapsular structure is not necessarily directly exposed to the synovial cavity."
+      ],
+      "questions": [
+        "Why can a joint with a shallow socket remain stable during ordinary movement?",
+        "A fibrocartilaginous disc is present in a synovial articulation. What feature should determine the structural class?"
+      ],
+      "summary": "Ligaments, muscle, discs and adjacent fluid sacs modify how a synovial joint handles movement.<br>Distinguishing these tissues explains why a geometry label cannot predict stability by itself."
+    },
+    {
+      "num": 9,
+      "title": "Hinge motion and its useful approximations",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "9.1",
+          "title": "One main arc at a clear example",
+          "items": [
+            "<b>Humeroulnar contact.</b> The trochlea of the humerus is received by the trochlear notch of the ulna. Their matched contours support bending and straightening at the elbow. This statement refers to the humeroulnar part of a joint complex. It does not say that the forearm as a whole cannot rotate when the elbow is bent.",
+            "<b>Finger interphalangeal joint.</b> The interphalangeal articulation largely permits flexion and extension around a transverse axis. Collateral support helps resist abnormal motion away from its expected arc. The angulation of a digit after an injury is an observation about alignment, not evidence that a sideways movement was a normal degree of freedom at that joint.",
+            "<b>Talocrural example.</b> The ankle mortise formed by tibia and fibula receives the talar trochlea. The talocrural joint contributes primarily to dorsiflexion and plantar flexion. The foot can also move in ways that involve other joints, especially below the talus. Separate the talocrural contribution from the movement of the whole foot when explaining why ankle is an imprecise answer."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.2",
+          "title": "Why a biological hinge is not a door hinge",
+          "items": [
+            "<b>Surface shape and supporting tissues.</b> Unlike a manufactured hinge with a fixed pin, articular surfaces are living structures and contact may shift as a joint moves. Ligament tension and neighboring anatomy may change across the range. One dominant movement does not imply mathematically perfect motion about a single unchanging axis. The classification is useful because it captures what happens most.",
+            "<b>Knee as a modified example.</b> The tibiofemoral joint principally flexes and extends but also exhibits rolling, gliding and coupled rotation. Some axial rotation is available especially with knee flexion. Describing it as a modified hinge acknowledges that difference. Describing it as a pure pivot because the tibia can turn in a flexed knee would miss the dominant motion and its geometry.",
+            "<b>Stress directions versus normal excursion.</b> Varus and valgus describe angular relationships and loading directions; they are not names for freely available hinge movement. At the knee or elbow, tissues that normally resist side-to-side opening can be stressed by such loading. Anatomical prediction helps locate structures to examine, but the direction of a force alone does not prove which structure failed."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Example",
+            "Dominant action",
+            "Useful qualification"
+          ],
+          "rows": [
+            [
+              "Humeroulnar",
+              "Flexion and extension",
+              "Nearby radioulnar joints permit forearm rotation"
+            ],
+            [
+              "Interphalangeal",
+              "Flexion and extension",
+              "Collateral structures limit deviation"
+            ],
+            [
+              "Tibiofemoral",
+              "Flexion and extension",
+              "Coupled glide and rotation make it a modified hinge"
+            ],
+            [
+              "Talocrural",
+              "Dorsiflexion and plantar flexion",
+              "Other foot joints contribute additional motion"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "State the exact articulation, not just its region.",
+        "A hinge description captures the main movement, not every small component.",
+        "Sideways ligament stress is not ordinary hinge motion."
+      ],
+      "questions": [
+        "Why can someone pronate the forearm with the humeroulnar joint held near a fixed flexion angle?",
+        "Give a reason to call the knee a modified hinge rather than a perfect hinge."
+      ],
+      "summary": "A hinge is shaped for predominantly flexion and extension rather than free axial spin.<br>Identify the specific articulation and its soft-tissue restraints before transferring a simplified model to an entire joint complex."
+    },
+    {
+      "num": 10,
+      "title": "Pivot joints and linked axial rotation",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "10.1",
+          "title": "The forearm turns as a linked segment",
+          "items": [
+            "<b>Proximal radioulnar joint.</b> The head of the radius rotates in relation to the radial notch of the ulna. The annular ligament helps retain the radius against that notch, completing much of the surrounding ring. It limits displacement while allowing rotation. State that the ring has both a bony relationship and a ligamentous component when explaining how rotation is constrained.",
+            "<b>Distal radioulnar contribution.</b> During pronation and supination, the radius and the hand rotate relative to the ulna. At the distal end the orientation and relationship are different from the proximal radial head in its ring. A correct forearm sketch shows the two ends acting together; it does not portray the whole radius as rotating inside the proximal ring without relative movement at its distal end.",
+            "<b>Joint movement is not the same as wrist movement.</b> Holding the elbow near the side while turning the palm helps illustrate forearm rotation. Movements of the shoulder can change the orientation of the whole upper limb, and wrist motion can change hand position. Neither substitutes for identifying the paired radioulnar joints when naming the anatomical source of pronation and supination."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.2",
+          "title": "The upper cervical example",
+          "items": [
+            "<b>The dens as a pivot.</b> At the median atlantoaxial articulation, the dens of the axis articulates with the anterior arch of the atlas and is held by the transverse ligament. Relative rotation of atlas and head around the dens contributes substantially to turning the head. This is a different contact from the atlanto-occipital joints that connect the skull to the atlas.",
+            "<b>Neighboring atlantoaxial contacts.</b> The left and right lateral atlantoaxial joints accompany rotation with movement at their articular surfaces. Describing the median joint as a pivot does not imply that all contacts between atlas and axis are pivots. An atlas view should locate the central contact and the lateral contacts separately, then explain how they work together.",
+            "<b>A constrained axis matters clinically.</b> A structure that retains the pivot must limit displacement while still allowing ordinary turning. Fracture or injury to its restraints can change stability without changing the name of the normal articulation. The anatomy helps explain why loss of restraint can matter; clinical suspicion of cervical instability requires professional assessment rather than reproduction of motion by a learner."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pivot example",
+            "Central moving relationship",
+            "Nearby contributor"
+          ],
+          "rows": [
+            [
+              "Proximal radioulnar",
+              "Radial head in ring of ulna and annular ligament",
+              "Distal radioulnar contact moves as part of forearm rotation"
+            ],
+            [
+              "Median atlantoaxial",
+              "Atlas rotates in relation to the dens",
+              "Lateral atlantoaxial joints accompany rotation"
+            ],
+            [
+              "Humeroulnar, for contrast",
+              "Matched surfaces mainly flex and extend",
+              "Nearby pivot does not make this contact a pivot"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A pivot permits turning around an axis, rather than bending around the hinge axis.",
+        "Both radioulnar joints contribute to pronation and supination.",
+        "Median and lateral atlantoaxial joints should not be assigned the same geometry by regional name alone."
+      ],
+      "questions": [
+        "What completes the proximal ring that retains the radial head while allowing rotation?",
+        "Which articulation provides the classic craniovertebral pivot, and which neighboring contacts accompany it?"
+      ],
+      "summary": "A pivot permits rotation of a rounded part within a supporting ring.<br>The motion is often shared with neighboring contacts, so identify both the central pivot and the structures that guide the movement."
+    },
+    {
+      "num": 11,
+      "title": "Condyloid joints and combined biaxial motion",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "11.1",
+          "title": "Identify shape and direction together",
+          "items": [
+            "<b>Condyloid or ellipsoid.</b> A condyloid joint has a rounded articulating surface received by a shallow depression. Ellipsoid emphasizes the oval nature of the opposing shapes in a classic example. The shapes favor one orientation over free spin. Do not confuse a word applied to a rounded bony projection with a complete classification of every joint formed by that projection.",
+            "<b>Radiocarpal contact.</b> The radiocarpal joint includes the distal radius and the articular disc on the proximal side, facing the proximal carpal row with details that depend on position. The ulna does not simply meet the carpal bones as a second load-bearing surface beside the radius. Name the radius, distal disc and carpal surfaces rather than describing direct ulnocarpal contact across the disc.",
+            "<b>Two principal movements.</b> Flexion and extension change hand position in one plane, while radial and ulnar deviation change it in another. The movement observed at the hand is shared with other wrist articulations. Small coupled movements do occur, but the radiocarpal joint does not provide the large independent axial turn of forearm pronation. That distinction is more useful than stating that the wrist never rotates at all."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.2",
+          "title": "Use the knuckle as a second example",
+          "items": [
+            "<b>Metacarpophalangeal joints.</b> At the bases of the fingers, the metacarpal heads articulate with the bases of the proximal phalanges. Flexion and extension allow closing and opening around an object; abduction and adduction spread or bring together the digits. State the limb position if you compare excursion in different postures. Ligament tension can change throughout the arc.",
+            "<b>Combined movements.</b> A digit can trace a circumductory pattern through sequential flexion, abduction, extension and adduction. If a drawing shows a cone, mark the fixed proximal region and the sweeping distal tip. Do not draw a curved arrow around the finger's own long axis unless you are describing axial rotation rather than the combined path.",
+            "<b>A joint at the base of the thumb is not the same example.</b> The first carpometacarpal joint has a different geometry and contributes to thumb opposition. It should not be substituted for the metacarpophalangeal example simply because both are near the thumb or fingers. Identify the adjoining bones named in the question to decide whether the contact is radiocarpal, metacarpophalangeal or carpometacarpal."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Radiocarpal example",
+            "Finger metacarpophalangeal example"
+          ],
+          "rows": [
+            [
+              "Articulating region",
+              "Distal radius and disc facing proximal carpals",
+              "Metacarpal head and proximal phalanx"
+            ],
+            [
+              "Main movements",
+              "Flexion and extension; radial and ulnar deviation",
+              "Flexion and extension; digit abduction and adduction"
+            ],
+            [
+              "Motion to assign elsewhere",
+              "Forearm pronation and supination",
+              "Large independent axial spin not implied by circumduction"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Biaxial means two main axes, not that every accessory movement is absent.",
+        "The radiocarpal and radioulnar contacts explain different motions.",
+        "A metacarpophalangeal joint is not an interphalangeal hinge."
+      ],
+      "questions": [
+        "How can someone rotate the palm without making a large axial rotation at the radiocarpal joint?",
+        "How does the geometry at a finger metacarpophalangeal joint differ functionally from that at an interphalangeal joint?"
+      ],
+      "summary": "An oval or rounded end in a shallow receiving surface supports movement in two main directions.<br>Biaxial motion explains how the hand or digit sweeps a curved path without needing free independent axial rotation."
+    },
+    {
+      "num": 12,
+      "title": "Saddle joints and opposition",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "12.1",
+          "title": "Picture the reciprocal surfaces",
+          "items": [
+            "<b>Convex across one direction.</b> Imagine a surface curving outward along one axis and curving inward along a perpendicular axis. Its partner shows the reciprocal relationship. The paired surfaces can move in more than one plane and still remain in contact. A saddle is not simply a ball that has been flattened; the contact varies with the direction of motion.",
+            "<b>First carpometacarpal articulation.</b> The trapezium meets the base of the first metacarpal. That position connects the first ray to the rest of the hand and permits substantial motion. Do not identify the joint using only the thumb's visible tip. The movement can reflect motion at the base, metacarpophalangeal joint and interphalangeal joint together.",
+            "<b>An unexpected saddle example.</b> The sternoclavicular joint is commonly described as saddle-shaped and has an articular disc. Its movement of the shoulder girdle illustrates why a shape label is not a promise that every saddle has exactly the same functional ranges. Identify elevation and depression, movement forward and back, and coupled axial rotation in the appropriate context rather than assuming it acts just like the thumb."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.2",
+          "title": "Explain opposition as a coordinated action",
+          "items": [
+            "<b>Move the thumb across the palm.</b> Opposition reorients the thumb pad toward the fingers. Motion at the base combines components that bring the thumb away from and across the palm and rotate its presenting surface. Flexion at other joints can help place the pad. Opposition is not accurately described as only one direction of straight-line movement.",
+            "<b>Contact and force.</b> Pad-to-pad pinch depends on alignment and muscle action as well as movement allowed by articular geometry. The base can set the position while the more distal joints adjust contact. Loss of comfortable opposition in a case could reflect joint pain, muscle impairment or another local problem. A joint's name alone does not establish the cause.",
+            "<b>Compare with circumduction.</b> Both movement descriptions can involve more than one direction, but their endpoints are different concepts. Circumduction describes a swept path, while opposition is a coordinated orientation of the thumb pad toward another digit. Draw the thumb pad facing its target if explaining the function rather than showing only a cone traced by the tip."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "First carpometacarpal",
+            "Sternoclavicular"
+          ],
+          "rows": [
+            [
+              "Opposing structures",
+              "Trapezium and first metacarpal",
+              "Medial clavicle and sternum region with disc"
+            ],
+            [
+              "Functional emphasis",
+              "Positions thumb and contributes to opposition",
+              "Permits shoulder girdle movement"
+            ],
+            [
+              "Shared label",
+              "Reciprocal saddle-like surfaces",
+              "Reciprocal saddle-like surfaces"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Trace the direction of curvature on both surfaces of a saddle.",
+        "Thumb opposition turns the pad toward a finger and uses coordinated movement.",
+        "A shared shape label does not make the ranges of two joints identical."
+      ],
+      "questions": [
+        "Why is simple flexion of the thumb not a full description of opposition?",
+        "What two bones form the thumb's saddle joint?"
+      ],
+      "summary": "Each saddle surface is concave in one direction and convex in the other, fitting the other surface reciprocally.<br>The first carpometacarpal joint shows how coupled motion can reorient the thumb for precision and forceful grip."
+    },
+    {
+      "num": 13,
+      "title": "Plane joints and the value of small glides",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "13.1",
+          "title": "Where gliding serves a larger structure",
+          "items": [
+            "<b>Intercarpal example.</b> Many intercarpal contacts allow small relative glides. Together with the radiocarpal articulation they contribute to how the hand moves relative to the forearm. Do not assign all visible wrist movement to one plane joint. In an image of carpal bones, identify which row and contact the question describes before deciding the dominant local contribution.",
+            "<b>Acromioclavicular contact.</b> The acromion and lateral clavicle meet in a small plane synovial articulation. Local motion can accompany changes in position of the shoulder girdle. It is not the same articulation as the glenohumeral joint, even though both participate when the arm moves. The ligaments that stabilize the shoulder region have roles at particular attachments, rather than applying the same way to all contacts.",
+            "<b>Spinal facets.</b> The articular processes of adjacent vertebrae form synovial facet joints. Their orientation can help guide movement and vary by spinal region, alongside contributions from discs and ligaments. A body-to-body symphysis and posterior plane-like contacts can work together in one functional spinal segment. In a description, avoid calling the whole segment a plane joint."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.2",
+          "title": "Apply the shape name with the actual limits",
+          "items": [
+            "<b>Glide is relative displacement.</b> One surface shifts relative to the other while the two remain in contact over some region. A small glide can occur along more than one direction. Some plane contacts also rotate slightly. A text may describe these as nonaxial or count small available axes. Report the motion and location rather than relying on the label alone to communicate anatomy.",
+            "<b>A flat surface does not guarantee instability.</b> Capsule, ligaments and neighboring bones constrain movement that geometric shape might otherwise allow. A slight displacement can matter if it alters the contact pattern or mechanical relationship with neighbors. It is not safe to predict from the word plane alone that each injury will be a subluxation or that the joint normally has a large range.",
+            "<b>Serial local movements.</b> Groups of small glides can contribute to a visible regional movement the same way small angular changes at many spinal levels can contribute to trunk motion. One way to learn the distinction is to describe local motion at a named contact, then add what the motion does for the region. Reverse the reasoning only when you have evidence of which structures moved."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Plane example",
+            "Adjacent or linked structure",
+            "Avoid claiming"
+          ],
+          "rows": [
+            [
+              "Intercarpal contact",
+              "Radiocarpal and other carpal joints",
+              "One small joint generates all wrist motion"
+            ],
+            [
+              "Acromioclavicular contact",
+              "Shoulder girdle and clavicle",
+              "This is the glenohumeral articulation"
+            ],
+            [
+              "Vertebral facet",
+              "Intervertebral disc and opposite facet",
+              "A single structural label applies to the whole level"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A plane synovial joint stays synovial even when its movement is small.",
+        "The local glide is not the full visible regional motion.",
+        "Restrictions reflect both the surfaces and their surroundings."
+      ],
+      "questions": [
+        "Why can a small acromioclavicular movement matter when someone raises the arm?",
+        "At a vertebral level, which articulation is a symphysis and which ones are synovial facets?"
+      ],
+      "summary": "Relatively flat opposing surfaces can slide while ligaments and neighboring bones limit excursion.<br>A small glide at one contact can matter when several joints share a larger regional movement."
+    },
+    {
+      "num": 14,
+      "title": "Ball and socket joints balance mobility and containment",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "14.1",
+          "title": "Compare the available movement",
+          "items": [
+            "<b>Shared pattern.</b> A ball and socket joint permits substantial flexion and extension, abduction and adduction, and rotation. The motions may be combined during a functional task. Even a rounded head is not equally free in every direction, because the socket's rim, the capsule and neighboring structures can restrict the arc. The broad classification gives you an expectation, not an individualized range measurement.",
+            "<b>Glenohumeral joint.</b> The humeral head articulates with a relatively shallow glenoid. This favors range but contributes less bony containment than a deeper socket. Labrum, capsule, ligaments and coordinated muscle forces help maintain alignment. Shoulder movement observed in a patient includes both motion here and motion of the shoulder girdle, so it is not all glenohumeral excursion.",
+            "<b>Hip joint.</b> The femoral head sits in the deeper acetabulum, with additional support from a labrum, a substantial capsule, ligaments and muscles. That geometry suits load transmission while still allowing multiple motions. An answer contrasting the hip and shoulder should name both the structural differences and their consequences rather than simply rank one as good and one as unstable."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.2",
+          "title": "Anticipate what can be injured without guessing",
+          "items": [
+            "<b>Dislocation describes alignment.</b> A dislocation is a loss of normal contact at the named articulation. It is possible at a ball and socket joint without changing the type of that joint. The propensity for dislocation depends on joint geometry, restraints and force direction. No diagnosis follows from the ball and socket label alone, and other joint types can dislocate too.",
+            "<b>Ordinary pose changes restraint.</b> As a limb moves, different parts of the capsule and ligaments tighten. Dynamic muscles can center the head during some tasks, while loads or injury can challenge that control. In a clinical example, identify the pose and relationships first. A plausible direction of displacement should be checked against observations rather than asserted from a general shoulder-versus-hip comparison.",
+            "<b>The axes are local.</b> Internal and external rotation refer to motion of the humerus or femur at the named joint. Nearby joints can change where the hand or foot points. To test your model, hold the other joints constant in a drawing and ask which skeletal segment actually rotates. This avoids confusing hip rotation with movement produced in the lower leg or foot."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Glenohumeral joint",
+            "Hip joint"
+          ],
+          "rows": [
+            [
+              "Head and socket",
+              "Humeral head and glenoid",
+              "Femoral head and acetabulum"
+            ],
+            [
+              "Bony containment",
+              "Relatively shallow surface",
+              "Deeper socket"
+            ],
+            [
+              "Additional support",
+              "Labrum, capsule, ligaments and muscle control",
+              "Labrum, capsule, ligaments and muscle control"
+            ],
+            [
+              "Shared movement type",
+              "Multiple axes including rotation",
+              "Multiple axes including rotation"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Both joints have the same basic geometry and different containment.",
+        "The effect of soft tissue support depends on movement and position.",
+        "A multi-axis joint does not necessarily offer the same range in all directions."
+      ],
+      "questions": [
+        "Why can the glenohumeral joint move much more than a close geometric fit alone would allow without being unsupported?",
+        "What makes the hip suitable for a major load-bearing role despite using the same geometry family as the shoulder?"
+      ],
+      "summary": "A rounded head articulates with a concave socket and can rotate around multiple axes.<br>The contrast between the shoulder and hip shows how soft tissues and socket depth tune the same basic geometry."
+    },
+    {
+      "num": 15,
+      "title": "Put the classification to work",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "15.1",
+          "title": "Three specimens to classify",
+          "items": [
+            "<b>Anterior pelvic ring.</b> Two pubic surfaces meet through a dense fibrocartilaginous structure with no synovial cavity separating them. Classify it as a symphysis, and explain that slight deformation is compatible with pelvic stability. If asked what might account for pain, do not infer separation just from the geometry. Clinical context and examination are needed to address that different question.",
+            "<b>Tooth and jaw.</b> A peg-like root sits in an alveolus and narrow fibrous attachment spans the interface. Call it a gomphosis even though the word socket applies. You would need articular surfaces and a cavity to support calling it a synovial joint. A description of greater-than-expected mobility is still a functional observation, not a replacement for the structural classification.",
+            "<b>Front of the chest.</b> One sternocostal interface uses a continuous hyaline bridge, while another neighboring contact has synovial organization. Describe the numbered rib, how the cartilage relates to the sternum and which interface is actually being shown. If the prompt describes the border of the rib and its own cartilage instead, use costochondral terminology, not sternocostal."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "15.2",
+          "title": "Three movements or findings to explain",
+          "items": [
+            "<b>Hand turning with elbow bent.</b> The palm changes orientation while the humeroulnar flexion angle barely changes. This is consistent with radioulnar rotation rather than a third free axis at the elbow hinge. The model becomes clearer if you identify the paired rotational contacts and the forearm connection between them. It is unnecessary to assign the movement solely to one proximal contact.",
+            "<b>A swollen knee.</b> A synovial joint can show changes involving its lining, cartilage, fluid or supporting tissues. A superficial bursa can also become enlarged next to the joint. The class of the knee tells you where a cavity is and what structures may sit within it, but does not identify a cause of swelling or show that the fluid is inside the cavity.",
+            "<b>Loss of expected alignment.</b> A joint may be partially or completely displaced. Name the articulation, state which surfaces have lost their expected relationship and separate that observation from any assumption about the tissue responsible. A shape can make one displacement pattern easier to imagine. It cannot establish the mechanism or grade an associated injury without compatible findings."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The elbow is a useful localization test. The humeroulnar contact bends and straightens, whereas the proximal radioulnar contact contributes to turning the forearm. A complaint linked to one movement does not diagnose the cause, but it directs attention to a narrower set of structures."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Observation",
+            "Useful anatomical inference",
+            "Limit"
+          ],
+          "rows": [
+            [
+              "Fibrocartilage directly joins the pubic bodies",
+              "Symphysis",
+              "Does not diagnose separation"
+            ],
+            [
+              "The distal hand turns with little change in elbow flexion",
+              "Radioulnar movement is plausible",
+              "Does not establish one injured tissue"
+            ],
+            [
+              "Fluid lies near a synovial articulation",
+              "Locate it relative to capsule and bursae",
+              "Does not identify cause of swelling"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A joint's shape is one predictor of motion, not the whole mechanical system.",
+        "Location, structural class and current clinical state are separate observations.",
+        "A diagnosis requires evidence beyond an expected joint pattern."
+      ],
+      "questions": [
+        "Give both a structural and a functional description of a normal intervertebral body-to-body joint.",
+        "Which two observations would help distinguish a fluid collection in a bursa near the knee from an intra-articular effusion?"
+      ],
+      "summary": "Predict a likely movement or stabilizing structure from anatomy, then verify it against the specimen or case.<br>A joint name tells you what to look for, not what diagnosis to announce."
+    }
+  ],
+  "answers": [
+    {
+      "part": 1,
+      "title": "Two coordinates for naming a joint",
+      "answers": [
+        "The opposing articular surfaces are separated by a cavity. The cartilage covers the separate surfaces and the fibrous tissue supports and encloses them, rather than joining the surfaces as one continuous bridge.",
+        "Amphiarthrosis names limited movement. Limited movement can occur with different structural unions, including a symphysis or some syndesmoses."
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Motion, motion limits and axis vocabulary",
+      "answers": [
+        "Alternating flexion, abduction, extension and adduction can produce a loop. A loop does not distinguish combined biaxial motion from axial spin.",
+        "Each permits one principal angular action, though the hinge's dominant action is flexion and extension and the pivot's is rotation."
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Sutures and growth of the skull",
+      "answers": [
+        "A fontanelle is connective tissue between developing skull bones; the femoral physis is hyaline cartilage inside a growing long bone and contributes to length.",
+        "Growth is constrained across the fused site while other regions can continue expanding, changing the distribution of cranial growth."
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Syndesmoses and gomphoses",
+      "answers": [
+        "The radial head rotates at the proximal radioulnar pivot; there is also rotational motion at the distal radioulnar joint. The interosseous membrane between the shafts is a syndesmosis.",
+        "The tooth is fixed within an alveolus by the periodontal ligament. Its increased mobility does not create a fluid-filled synovial joint cavity."
+      ]
+    },
+    {
+      "part": 5,
+      "title": "Hyaline unions and synchondroses",
+      "answers": [
+        "The cartilage grows and is replaced on one side; this adds length without requiring the epiphysis to move freely relative to the shaft.",
+        "The first sternocostal joint is between the first costal cartilage and the sternum. The costochondral interface is between the rib and its own cartilage."
+      ]
+    },
+    {
+      "part": 6,
+      "title": "Symphyses and limited motion under load",
+      "answers": [
+        "Small motions at several levels add together, and posterior synovial facets also guide movement. A single body-to-body articulation still has limited excursion.",
+        "The pubic union has a fibrocartilaginous disc between skeletal elements. The growing physis is a hyaline cartilage bridge and has a distinct role in linear growth."
+      ]
+    },
+    {
+      "part": 7,
+      "title": "The synovial plan in section",
+      "answers": [
+        "Look for a cavity between the opposing articular surfaces enclosed by a capsule. A synchondrosis instead uses a continuous hyaline cartilage bridge.",
+        "Place the lining along the nonarticular inner capsule and bring it to the appropriate margins. Leave the opposing bearing surfaces covered by articular cartilage."
+      ]
+    },
+    {
+      "part": 8,
+      "title": "Ligaments and other accessory tissues",
+      "answers": [
+        "A labrum, capsule and ligaments can supplement bony containment, and muscle action can help center and guide the head.",
+        "Determine whether a synovial cavity exists between the articulating surfaces. The disc can be an accessory structure within the synovial joint."
+      ]
+    },
+    {
+      "part": 9,
+      "title": "Hinge motion and its useful approximations",
+      "answers": [
+        "Forearm pronation uses the proximal and distal radioulnar articulations. The humeroulnar joint can maintain its flexion angle while that rotation occurs elsewhere.",
+        "The tibiofemoral surfaces roll and glide, and some rotation accompanies or is possible with flexion. The movement is more complex than one rigid pin axis."
+      ]
+    },
+    {
+      "part": 10,
+      "title": "Pivot joints and linked axial rotation",
+      "answers": [
+        "The annular ligament and the ulnar radial notch provide the ring-like relationship around the radial head.",
+        "The median atlantoaxial articulation around the dens is the pivot. The lateral atlantoaxial contacts move as the atlas turns."
+      ]
+    },
+    {
+      "part": 11,
+      "title": "Condyloid joints and combined biaxial motion",
+      "answers": [
+        "The principal turn uses the proximal and distal radioulnar joints. The hand follows movement of the radius without requiring large axial spin within the wrist joint.",
+        "The metacarpophalangeal joint supports flexion and extension plus meaningful abduction and adduction. The interphalangeal joint is organized mainly for flexion and extension."
+      ]
+    },
+    {
+      "part": 12,
+      "title": "Saddle joints and opposition",
+      "answers": [
+        "Opposition also moves and rotates the thumb to face another digit. Several joints can help position the tip for contact.",
+        "The trapezium and the base of the first metacarpal."
+      ]
+    },
+    {
+      "part": 13,
+      "title": "Plane joints and the value of small glides",
+      "answers": [
+        "It helps the shoulder girdle and clavicle adjust their positions as the arm moves. Raising the arm does not occur exclusively at this small contact.",
+        "The vertebral bodies are joined through the disc as a symphysis. The lateral pairs of articular processes form the posterior synovial facets."
+      ]
+    },
+    {
+      "part": 14,
+      "title": "Ball and socket joints balance mobility and containment",
+      "answers": [
+        "A shallow cavity favors movement, while the labrum, capsule, ligaments and muscles provide passive and active support.",
+        "The deeper acetabulum and supporting soft tissues provide substantial containment and load transfer while allowing movement in several axes."
+      ]
+    },
+    {
+      "part": 15,
+      "title": "Put the classification to work",
+      "answers": [
+        "Structurally it is a cartilaginous symphysis. Functionally it permits limited movement and is an amphiarthrosis.",
+        "Determine the precise location of the fluid relative to the capsule and adjacent bursa, then check whether the collection follows the joint cavity or a separate bursal space."
+      ]
+    }
+  ],
+  "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers. The answers explain the anatomical reasoning, not just the names."
+}

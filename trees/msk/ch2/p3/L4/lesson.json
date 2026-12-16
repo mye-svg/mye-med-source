@@ -1,0 +1,1385 @@
+{
+ "meta": {
+  "subject": "MSK",
+  "chapter": "Physiology",
+  "chapter_no": 2,
+  "part": 3,
+  "part_lessons": 18,
+  "lesson": 4,
+  "title": "Levers and Joint Forces",
+  "footer_left": "MYE_N  MSK ch2 p3 L4"
+ },
+ "intro_box": {
+  "kind": "def",
+  "label": "How to use this lesson",
+  "text": "This lesson takes levers and joint forces in 14 parts. Each part ends with two questions, and the answers are grouped at the end."
+ },
+ "contents": [
+  [
+   "1 A joint turns: the moment of a force",
+   "8 Holding still: moments in balance"
+  ],
+  [
+   "2 The three lever classes",
+   "9 Work, power and why levers are inefficient"
+  ],
+  [
+   "3 Mechanical advantage and its price",
+   "10 Gait as a series of moments"
+  ],
+  [
+   "4 Joint reaction force",
+   "11 Sharing a moment between muscles"
+  ],
+  [
+   "5 Levers in the upper limb",
+   "12 When the geometry changes"
+  ],
+  [
+   "6 Levers in the lower limb and spine",
+   "13 Measuring strength as a moment"
+  ],
+  [
+   "7 Moment arms and how they change",
+   "14 Turning the mechanics into advice"
+  ]
+ ],
+ "answer_intro": "The answers are grouped by part, in the order the parts appear.",
+ "answers": [
+  {
+   "part": 1,
+   "title": "A joint turns: the moment of a force",
+   "answers": [
+    "The force multiplied by the perpendicular distance from the axis to the line of action.",
+    "Because the moment depends on the distance as well as the force, so a small force acting far from the axis can exceed a large force acting close to it."
+   ]
+  },
+  {
+   "part": 2,
+   "title": "The three lever classes",
+   "answers": [
+    "The effort acts between the fulcrum and the load, as the biceps flexing the elbow.",
+    "Because that arrangement gives speed and range of movement, which matters more at a joint than the force advantage it gives up."
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Mechanical advantage and its price",
+   "answers": [
+    "The ratio of the effort arm to the load arm.",
+    "Because the muscle inserts close to the joint, so its effort arm is short and the advantage is below one, which means the muscle must generate more force than the load."
+   ]
+  },
+  {
+   "part": 4,
+   "title": "Joint reaction force",
+   "answers": [
+    "Because the surface carries the external load plus the force the muscle generates across the joint, and the muscle force is large when its lever arm is short.",
+    "Because the load arm lengthens, so the muscle must generate more force to hold the same weight, and the reaction force rises with it."
+   ]
+  },
+  {
+   "part": 5,
+   "title": "Levers in the upper limb",
+   "answers": [
+    "Because the biceps inserts between the fulcrum at the joint and the load in the hand.",
+    "Because the axis of rotation moves as the joint changes position, so the perpendicular distance from the axis to the muscle's line of action changes."
+   ]
+  },
+  {
+   "part": 6,
+   "title": "Levers in the lower limb and spine",
+   "answers": [
+    "Because the load sits between the fulcrum and the effort, so the lever has mechanical advantage and the muscle force needed is closer to the load.",
+    "Because the load sits far from the spinal axis, so its moment is large and the extensor muscles must generate a large force to balance it."
+   ]
+  },
+  {
+   "part": 7,
+   "title": "Moment arms and how they change",
+   "answers": [
+    "The perpendicular distance from the joint axis to the muscle's line of action.",
+    "Because the line of action moves relative to the axis as the joint moves, so the perpendicular distance, and with it the moment for a given force, changes."
+   ]
+  },
+  {
+   "part": 8,
+   "title": "Holding still: moments in balance",
+   "answers": [
+    "The moment of the muscle equals the moment of the load and the limb, in the opposite direction.",
+    "Because the long load arm demands a large muscle force to balance the moment, and maintaining that force costs energy continuously."
+   ]
+  },
+  {
+   "part": 9,
+   "title": "Work, power and why levers are inefficient",
+   "answers": [
+    "Distance: the force is multiplied while the distance over which it acts is reduced in the same proportion.",
+    "Because the arrangement lets a small muscle shortening move the hand through a large arc quickly, which is what limb movement needs."
+   ]
+  },
+  {
+   "part": 10,
+   "title": "Gait as a series of moments",
+   "answers": [
+    "Because body weight acts at a long distance from the hip joint, so a large abductor force is needed to balance that moment.",
+    "Because it supports part of the body weight, shortening the effective load arm and reducing the abductor force needed, and with it the joint reaction."
+   ]
+  },
+  {
+   "part": 11,
+   "title": "Sharing a moment between muscles",
+   "answers": [
+    "Because the moment is the product of force and arm, so a longer arm reaches the same moment with a smaller force.",
+    "Through co-contraction of opposing muscles, which adds force across the joint without producing net movement."
+   ]
+  },
+  {
+   "part": 12,
+   "title": "When the geometry changes",
+   "answers": [
+    "It holds the extensor mechanism away from the joint, which increases its moment arm and so reduces the force needed for a given moment.",
+    "It rises, because the same joint moment must be produced with a shorter arm, and the joint reaction rises with it."
+   ]
+  },
+  {
+   "part": 13,
+   "title": "Measuring strength as a moment",
+   "answers": [
+    "Because the moment depends on the moment arm, which changes with joint angle, so the same muscle gives different values at different positions.",
+    "Pain reducing effort, reduced activation, or a change in the moment arm from surgery, injury or position."
+   ]
+  },
+  {
+   "part": 14,
+   "title": "Turning the mechanics into advice",
+   "answers": [
+    "Because the load arm is shorter, so the moment is smaller and the extensor muscle force needed to balance it is lower.",
+    "It reduces the force on the tissue but does not remove it and does not treat a structural problem, so it works alongside assessment rather than instead of it."
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "num": 1,
+   "title": "A joint turns: the moment of a force",
+   "summary": "Movement at a joint is turning, and turning is governed by the moment of a force. The moment is the force multiplied by its perpendicular distance from the axis.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "1.1",
+     "title": "State the multiplication",
+     "items": [
+      "<b>Force times distance.</b> The moment of a force about a joint is the force multiplied by the perpendicular distance from the axis to the line of action [MV].",
+      "<b>Three sources.</b> Muscles, loads and gravity all create moments about a joint, so the movement that follows is the sum of them [MV].",
+      "<b>Movement follows the winner.</b> Movement happens when the muscle moment exceeds the moments opposing it, which is the whole of the mechanics [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.2",
+     "title": "Use the arithmetic on a person",
+     "items": [
+      "<b>Lifting is moment arithmetic.</b> The mechanics of lifting, walking and carrying reduce to this one multiplication [MV].",
+      "<b>Posture advice is applied arithmetic.</b> Advice about holding a load close is a statement about shortening the distance and so reducing the moment [MV].",
+      "<b>Say which distance.</b> The distance is perpendicular to the line of action, not along the limb, and confusing the two is the commonest error [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.3",
+     "title": "Separate moment from force",
+     "items": [
+      "<b>A big force close in can lose.</b> A small force far from the axis can produce a larger moment than a large force near it [MV].",
+      "<b>So strength is not the whole story.</b> Where a muscle attaches and where a load sits decide more than the size of either [MV].",
+      "<b>Name the axis.</b> A moment is meaningless without the axis it is taken about, so the joint has to be named [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.5",
+     "title": "Why the axis has to be named",
+     "items": [
+      "<b>Different axes, different moments.</b> The same force has different moments about the ankle, the knee and the hip [MV].",
+      "<b>So name the joint.</b> A moment without its axis is not a quantity [MV].",
+      "<b>And keep the perpendicular.</b> The distance is perpendicular to the line of action, which the axis defines [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.6",
+     "title": "The three quantities this lesson keeps apart",
+     "items": [
+      "<b>Force.</b> A push or pull, measured in newtons, and on its own it says nothing about turning [MV].",
+      "<b>Moment.</b> The turning effect of a force about an axis, which is what moves a joint [MV].",
+      "<b>Stress.</b> Force divided by the area over which it acts, which is what the tissue experiences [MV].",
+      "<b>Keep them named.</b> Most confusion in this subject comes from using one of these words for another [MV]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Quantity",
+      "Definition"
+     ],
+     "rows": [
+      [
+       "Moment",
+       "Force x perpendicular distance"
+      ],
+      [
+       "Axis",
+       "The joint the moment is taken about"
+      ],
+      [
+       "Muscle moment",
+       "Product of muscle force and its lever arm"
+      ],
+      [
+       "Load moment",
+       "Product of load and its distance"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A moment is force times perpendicular distance.",
+    "Muscle, load and gravity all make moments.",
+    "Movement follows the larger moment."
+   ],
+   "questions": [
+    "How is the moment of a force about a joint calculated?",
+    "Why can a small force produce a larger moment than a large one?"
+   ]
+  },
+  {
+   "num": 2,
+   "title": "The three lever classes",
+   "summary": "Levers are classified by the order of fulcrum, effort and load. Most limb levers are third class, and that choice costs force and buys speed.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "2.1",
+     "title": "Sort by order",
+     "items": [
+      "<b>Third class.</b> The effort acts between fulcrum and load, as the biceps flexing the elbow [MV].",
+      "<b>Second class.</b> The load sits between fulcrum and effort, as in rising onto the toes [MV].",
+      "<b>First class.</b> The fulcrum is in the middle, as in balancing the head on the atlas [MV]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/levers.png",
+     "num": "2.1",
+     "width": "836px",
+     "caption": "The three lever classes drawn in order: first class with the fulcrum between effort and load, second class with the load between fulcrum and effort, third class with the effort between fulcrum and load, original teaching drawing, not to scale (section 2.1).",
+     "takeaway": "Read the order of the three points and the class follows: most limb levers are third class."
+    },
+    {
+     "type": "section",
+     "n": "2.2",
+     "title": "Say what each class buys",
+     "items": [
+      "<b>Third class sacrifices force.</b> It gives speed and range instead, which is why most limb levers are of this class [MV].",
+      "<b>Second class gives advantage.</b> It provides mechanical advantage and power, which is why it is rare in the limbs [MV].",
+      "<b>First class balances.</b> It can trade either way depending on where the effort and load sit relative to the fulcrum [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.3",
+     "title": "Name the class from the anatomy",
+     "items": [
+      "<b>Find the three points.</b> Locate the joint as the fulcrum, the muscle insertion as the effort and the load as the resistance [MV].",
+      "<b>Order them.</b> The class follows from the order along the bone, not from the joint's name [MV].",
+      "<b>Say the order aloud.</b> Stating fulcrum, effort, load in sequence is the shortest complete description [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.5",
+     "title": "Where the classes appear in one movement",
+     "items": [
+      "<b>One movement, several levers.</b> Rising from a chair uses a third-class lever at the elbow, a second-class one at the ankle and a first-class balance at the head [MV].",
+      "<b>Each has its own cost.</b> The classes explain why some joints work hard and others barely load [MV].",
+      "<b>Name the class per joint.</b> That is the shortest way to explain the difference [MV]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Class",
+      "Order",
+      "Example"
+     ],
+     "rows": [
+      [
+       "First",
+       "Fulcrum between",
+       "Head on the atlas"
+      ],
+      [
+       "Second",
+       "Load between",
+       "Rising onto the toes"
+      ],
+      [
+       "Third",
+       "Effort between",
+       "Biceps flexing the elbow"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Class follows the order of fulcrum, effort and load.",
+    "Most limb levers are third class.",
+    "Third class trades force for speed and range."
+   ],
+   "questions": [
+    "What distinguishes a third-class lever, and where is one in the body?",
+    "Why are most limb levers third class?"
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Mechanical advantage and its price",
+   "summary": "Mechanical advantage is the effort arm over the load arm. Above one the lever amplifies force, below one it amplifies speed.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "3.1",
+     "title": "Define it",
+     "items": [
+      "<b>A ratio of arms.</b> Mechanical advantage is the ratio of the effort arm to the load arm [MV].",
+      "<b>Above one.</b> Above one the lever amplifies force, which is what a second-class lever does [MV].",
+      "<b>Below one.</b> Below one it amplifies speed and range instead, which is the third-class case [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.2",
+     "title": "Apply it to a limb",
+     "items": [
+      "<b>Limb levers usually lose.</b> Because the muscle inserts close to the joint, the effort arm is short and the advantage is below one [MV].",
+      "<b>The loss is paid for in force.</b> The muscle must generate more force than the load to move it, and that is why joints are loaded heavily [MV].",
+      "<b>The gain is in speed.</b> A short effort arm moves the load through a larger arc, which is what a limb needs [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.3",
+     "title": "Use it in an explanation",
+     "items": [
+      "<b>Name both arms.</b> State the effort arm and the load arm rather than the advantage alone [MV].",
+      "<b>Say which is being traded.</b> Force and speed are the two sides, and the ratio says which one the joint chose [MV].",
+      "<b>Say the consequence.</b> A low advantage means high internal force, which is why joint loads exceed the load being carried [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.5",
+     "title": "Where the advantage is hidden",
+     "items": [
+      "<b>Small numbers matter.</b> A change in advantage from 0.05 to 0.06 is a twenty per cent change in muscle force [MV].",
+      "<b>So small geometry changes are large force changes.</b> That is why millimetres at an insertion matter [MV].",
+      "<b>Say it in force terms.</b> Expressing the change as force makes it clinically meaningful [MV]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Advantage",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Above one",
+       "Amplifies force"
+      ],
+      [
+       "Equal to one",
+       "Balances"
+      ],
+      [
+       "Below one",
+       "Amplifies speed and range"
+      ],
+      [
+       "Limb joints",
+       "Usually below one"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Advantage is effort arm over load arm.",
+    "Limbs usually have advantage below one.",
+    "The cost is high internal force."
+   ],
+   "questions": [
+    "What is mechanical advantage?",
+    "Why does a limb joint carry more force than the load it moves?"
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Joint reaction force",
+   "summary": "The force across the joint surface is not the load being carried. It is the sum of the load and the muscle force.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "4.1",
+     "title": "Explain the difference",
+     "items": [
+      "<b>Two forces add.</b> The joint surface carries the load plus the muscle force acting across it, so the reaction is larger than either [MV].",
+      "<b>Low advantage means high reaction.</b> Because a short effort arm demands a large muscle force, the reaction force rises with it [MV].",
+      "<b>So the joint is loaded by its own mechanics.</b> The internal load is a property of the lever arrangement, not only of what is being held [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.2",
+     "title": "Use it clinically",
+     "items": [
+      "<b>Holding a weight further out raises the load.</b> A longer load arm needs more muscle force and so raises the reaction [MV].",
+      "<b>Posture changes it.</b> Bringing the load closer reduces both the muscle force and the reaction [MV].",
+      "<b>Say internal, not external.</b> Naming the reaction force as internal keeps it distinct from the weight in the hand [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.3",
+     "title": "Keep the units and the direction",
+     "items": [
+      "<b>Direction matters.</b> The reaction is a vector, and its direction follows the muscle's line of pull [MV].",
+      "<b>Magnitude is not the whole story.</b> The area over which the force acts decides the stress on the cartilage [MV].",
+      "<b>State both.</b> Force and area together describe what the tissue experiences [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.5",
+     "title": "What the cartilage actually experiences",
+     "items": [
+      "<b>Force over area.</b> Stress is the reaction divided by the contact area, so the same force over a smaller area is a larger stress [MV].",
+      "<b>Contact area changes with load and movement.</b> It is not a constant, so stress changes through the cycle [MV].",
+      "<b>Say both.</b> Force alone does not describe the tissue's experience [MV]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "Because a limb joint has an advantage below one, the muscle must generate more force than the load it moves, and the joint surface carries the sum of the two. That is why the load across a joint during ordinary lifting is several times the weight in the hand, and why reducing the load arm helps a painful joint more than reducing the weight alone [MV]."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Force",
+      "What it is"
+     ],
+     "rows": [
+      [
+       "External load",
+       "The weight carried"
+      ],
+      [
+       "Muscle force",
+       "Force generated in the muscle"
+      ],
+      [
+       "Joint reaction",
+       "Load plus muscle force across the surface"
+      ],
+      [
+       "Stress",
+       "Reaction divided by contact area"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The joint carries load plus muscle force.",
+    "Low advantage raises the reaction force.",
+    "Stress depends on area as well as force."
+   ],
+   "questions": [
+    "Why is the joint reaction force larger than the weight being carried?",
+    "Why does holding a weight further from the body increase the load on the joint?"
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Levers in the upper limb",
+   "summary": "The elbow is the textbook third-class lever, and the shoulder adds the complication of a moving axis. The shoulder shows what happens when the axis itself moves during the movement.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "5.1",
+     "title": "Read the elbow",
+     "items": [
+      "<b>Fulcrum, effort, load.</b> The elbow joint is the fulcrum, the biceps insertion is the effort, and the weight in the hand is the load [MV].",
+      "<b>Effort between.</b> The insertion lies between joint and load, which makes it third class [MV].",
+      "<b>Consequence.</b> The biceps must generate a force several times the weight to hold it, and the joint reaction is larger still [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.2",
+     "title": "Add the shoulder",
+     "items": [
+      "<b>The axis moves.</b> The shoulder's axis changes with position, so the moment arms change during the movement [MV].",
+      "<b>So the advantage changes too.</b> A muscle's ability to produce a moment varies through the range for the same activation [MV].",
+      "<b>Say where in the range.</b> A statement about a muscle's moment is incomplete without the joint angle [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.3",
+     "title": "Use it to explain weakness",
+     "items": [
+      "<b>Strength is a moment.</b> What is measured is the moment the muscle can produce, which depends on its arm [MV].",
+      "<b>Position changes the measurement.</b> The same muscle tested at a different angle gives a different result [MV].",
+      "<b>Record the position.</b> A strength finding without the joint angle is not reproducible [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.6",
+     "title": "What changes when the arm is splinted",
+     "items": [
+      "<b>A splint lengthens the load arm.</b> Weight held in a splint sits further from the joint, raising the moment [MV].",
+      "<b>So the muscle works harder.</b> The same object costs more force when carried at a distance [MV].",
+      "<b>Say it in load terms.</b> Advising a sling or a bag changes the mechanics, not only the comfort [MV]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Joint",
+      "Class"
+     ],
+     "rows": [
+      [
+       "Elbow",
+       "Third class"
+      ],
+      [
+       "Ankle in toe rise",
+       "Second class"
+      ],
+      [
+       "Head on atlas",
+       "First class"
+      ],
+      [
+       "Shoulder",
+       "Varies through range"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The elbow is a third-class lever.",
+    "The shoulder's axis moves through the range.",
+    "A strength finding needs its joint angle."
+   ],
+   "questions": [
+    "Why is the elbow a third-class lever?",
+    "Why does a muscle's moment arm change through the range at the shoulder?"
+   ]
+  },
+  {
+   "num": 6,
+   "title": "Levers in the lower limb and spine",
+   "summary": "The ankle in toe rise is the body's second-class lever, and the spine shows the cost of carrying load far from the axis. The ankle gains advantage and the spine loses it, and the tissue consequences differ.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "6.1",
+     "title": "Read the ankle",
+     "items": [
+      "<b>Toe rise is second class.</b> The ball of the foot is the fulcrum, the body weight is the load and the calf muscle is the effort [MV].",
+      "<b>Advantage above one.</b> Because the load sits between fulcrum and effort, the lever gives mechanical advantage [MV].",
+      "<b>So the calf force is closer to the load.</b> The arrangement is more efficient than a third-class one, which is why it can lift the whole body [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.2",
+     "title": "Read the spine",
+     "items": [
+      "<b>A long load arm.</b> A weight held in front of the body sits far from the spinal axis, so its moment is large [MV].",
+      "<b>Muscles pay.</b> The extensor muscles must generate a large force to balance that moment, and the spine carries the sum [MV].",
+      "<b>That is why lifting advice works.</b> Bringing the load closer shortens the arm and reduces both the muscle force and the spinal load [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.3",
+     "title": "Compare the two",
+     "items": [
+      "<b>Different classes, different costs.</b> The ankle gains advantage and the spine loses it, and the tissue consequences differ [MV].",
+      "<b>Both are moment problems.</b> The same multiplication explains both, which is why one rule covers the limbs and the spine [MV].",
+      "<b>Name the arm that matters.</b> In each case the clinically important arm is the one carrying the load [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.5",
+     "title": "Why the spine is a special case",
+     "items": [
+      "<b>The load arm can be long.</b> A weight held in front sits far from the spinal axis, and the moment grows with the distance [MV].",
+      "<b>The muscles are close.</b> Because the extensors insert near the axis, their arm is short and their force is large [MV].",
+      "<b>The two together load the spine.</b> A long load arm and a short effort arm multiply the problem [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.6",
+     "title": "The patella as a fulcrum",
+     "items": [
+      "<b>The knee keeps a sesamoid in its tendon.</b> The patella is the largest sesamoid bone in the body, lying anterior to the knee joint within the quadriceps tendon [KP].",
+      "<b>It holds the tendon off the axis.</b> Displacing the quadriceps tendon from the axis of rotation lengthens the effective moment arm, so the same quadriceps force produces a larger extending moment [KP].",
+      "<b>The gain is largest near full extension.</b> Twice as much torque is needed for the final 15 degrees before full extension as at the start of the movement, and the patella contributes an extra 60 per cent of torque over that last 15 degrees [KP].",
+      "<b>It also spares the tendon.</b> The patella keeps the quadriceps tendon off the femur, limiting friction, and shields the deeper structures of the joint [KP]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Site",
+      "Class",
+      "Consequence"
+     ],
+     "rows": [
+      [
+       "Ankle in toe rise",
+       "Second",
+       "Mechanical advantage"
+      ],
+      [
+       "Elbow",
+       "Third",
+       "High muscle force"
+      ],
+      [
+       "Spine with a front load",
+       "Third",
+       "High extensor force"
+      ],
+      [
+       "Head on atlas",
+       "First",
+       "Balance"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Toe rise is the body's second-class lever.",
+    "A load far from the spine multiplies its moment.",
+    "One multiplication explains limbs and spine."
+   ],
+   "questions": [
+    "Why can the calf lift the whole body in toe rise?",
+    "Why does carrying a weight in front of the body load the spine so heavily?"
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Moment arms and how they change",
+   "summary": "A muscle's moment arm is the perpendicular distance from the joint axis to its line of action. It changes with joint position.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "7.1",
+     "title": "Define the moment arm",
+     "items": [
+      "<b>Perpendicular distance.</b> The moment arm is measured perpendicular to the line of action, not along the muscle [MV].",
+      "<b>It changes with angle.</b> As the joint moves the line of action moves relative to the axis, so the arm changes [MV].",
+      "<b>It peaks somewhere in the range.</b> The arm is greatest where the line of action is most perpendicular to the bone [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.2",
+     "title": "Use it to explain force output",
+     "items": [
+      "<b>Same muscle, different moment.</b> For the same activation the moment produced differs with the arm [MV].",
+      "<b>Strength curves follow it.</b> The shape of a strength curve through the range reflects the moment arm as well as the muscle's length [MV].",
+      "<b>Say which you mean.</b> Moment arm and muscle length are different explanations and both can be true [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.3",
+     "title": "Avoid the common error",
+     "items": [
+      "<b>Not the distance to the joint.</b> Measuring to the joint centre along the bone gives the wrong number unless the line of action is perpendicular [MV].",
+      "<b>Not constant.</b> Treating the arm as fixed gives a straight-line prediction that the body does not follow [MV].",
+      "<b>Draw the perpendicular.</b> Sketching the line of action and dropping a perpendicular to the axis is the reliable method [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.6",
+     "title": "Why moment arms are drawn, not guessed",
+     "items": [
+      "<b>Draw the line of action.</b> Sketch the muscle's direction and drop a perpendicular to the axis [MV].",
+      "<b>Measure along the perpendicular.</b> The number is that distance, not the distance to the joint [MV].",
+      "<b>Check it against the range.</b> A single value describes one angle, so the drawing has to state which [MV]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Term",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Line of action",
+       "The direction the force acts along"
+      ],
+      [
+       "Moment arm",
+       "Perpendicular distance from axis to that line"
+      ],
+      [
+       "Muscle length",
+       "Length of the muscle at that angle"
+      ],
+      [
+       "Moment",
+       "Product of force and moment arm"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The moment arm is perpendicular to the line of action.",
+    "It changes with joint angle.",
+    "It is not the distance along the bone."
+   ],
+   "questions": [
+    "What is a muscle's moment arm?",
+    "Why does the same muscle produce different moments at different joint angles?"
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Holding still: moments in balance",
+   "summary": "A static hold is a balance of moments, not an absence of force. The muscle moment equals the load moment.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "8.1",
+     "title": "State the balance",
+     "items": [
+      "<b>Equal and opposite.</b> In a static hold the muscle moment equals the moment of the load and gravity [MV].",
+      "<b>Force is still present.</b> Nothing moves, but large forces act, which is why holding a weight tires a muscle [MV].",
+      "<b>Balance is about moments.</b> The forces are unequal in size and unequal in arm, and it is the products that match [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.2",
+     "title": "Use the balance to explain fatigue",
+     "items": [
+      "<b>Holding is expensive.</b> The muscle force needed to balance a load moment is fixed by the geometry, so time under load costs energy [MV].",
+      "<b>Moving can be cheaper.</b> Changing the arm changes the required force, which is why a person shifts position when holding [MV].",
+      "<b>Say what is held constant.</b> In a static hold the moment is constant and the muscle force follows the arm [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.3",
+     "title": "Work through a simple case",
+     "items": [
+      "<b>Identify the three moments.</b> Muscle, load and the weight of the limb itself all act about the joint [MV].",
+      "<b>Add them with sign.</b> Moments in opposite directions subtract, which is why a limb's own weight can help or hinder [MV].",
+      "<b>Solve for the muscle.</b> The unknown is the muscle force, and the equation gives it from the arms and the loads [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.6",
+     "title": "How the body avoids holding",
+     "items": [
+      "<b>Locking replaces muscle.</b> Standing with the knee locked uses the close-packed position rather than continuous muscle force [MV].",
+      "<b>Resting on a support.</b> Leaning transfers the moment to something other than muscle [MV].",
+      "<b>So posture is economy.</b> The position chosen is a choice about which moments the body must pay for [MV]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "State",
+      "What is true"
+     ],
+     "rows": [
+      [
+       "Static hold",
+       "Moments balance"
+      ],
+      [
+       "Muscle force",
+       "Set by the load moment and the arm"
+      ],
+      [
+       "Limb weight",
+       "A moment of its own"
+      ],
+      [
+       "Duration",
+       "Costs energy even without movement"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A static hold balances moments, not forces.",
+    "Muscle force follows the moment arm.",
+    "Holding costs energy without movement."
+   ],
+   "questions": [
+    "What balances in a static hold?",
+    "Why does holding a weight at arm's length tire the muscle so quickly?"
+   ]
+  },
+  {
+   "num": 9,
+   "title": "Work, power and why levers are inefficient",
+   "summary": "A lever trades force for distance, and the trade is exact. What is gained in force is paid in distance moved.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "9.1",
+     "title": "Separate work from force",
+     "items": [
+      "<b>Work is force times distance.</b> A lever that halves the force doubles the distance over which it must be applied [MV].",
+      "<b>Nothing is free.</b> The product stays the same in an ideal lever, which is why a force advantage is paid for in movement [MV].",
+      "<b>Power adds time.</b> Power is work per unit time, so speed of movement enters the account [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.2",
+     "title": "Apply it to a limb",
+     "items": [
+      "<b>Limb levers move loads fast.</b> A short effort arm moves the load through a long arc, which is the point of the arrangement [MV].",
+      "<b>The muscle shortens little.</b> The muscle moves through a short distance while the hand moves far, and the forces are correspondingly larger [MV].",
+      "<b>So limbs are built for speed.</b> The inefficiency in force is the price of moving a hand quickly [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.3",
+     "title": "Use it to reason about effort",
+     "items": [
+      "<b>Slow movements are cheaper.</b> Moving a load slowly needs less power for the same work [MV].",
+      "<b>Fast movements cost more.</b> The same work in less time demands more power, which is why rapid lifting feels harder [MV].",
+      "<b>Say which quantity.</b> Work, force and power are different claims, and the advice differs depending on which is limiting [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.5",
+     "title": "Why slow movement is taught",
+     "items": [
+      "<b>Power is time dependent.</b> The same work in more time needs less power [MV].",
+      "<b>So slow lifting is easier.</b> The peak force and the peak power are lower [MV].",
+      "<b>Say which is limited.</b> Advice differs depending on whether force, work or power is the limiting factor [MV]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Quantity",
+      "Definition"
+     ],
+     "rows": [
+      [
+       "Work",
+       "Force x distance moved"
+      ],
+      [
+       "Power",
+       "Work per unit time"
+      ],
+      [
+       "Force advantage",
+       "Bought with distance"
+      ],
+      [
+       "Limb design",
+       "Favours speed over force"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A lever trades force for distance exactly.",
+    "Limbs are built for speed.",
+    "Work, force and power are different claims."
+   ],
+   "questions": [
+    "What does a lever give up when it multiplies force?",
+    "Why are limbs built with a force disadvantage?"
+   ]
+  },
+  {
+   "num": 10,
+   "title": "Gait as a series of moments",
+   "summary": "Walking is a sequence of moments changing direction at each joint. Reading them explains why the joints are loaded as they are.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "10.1",
+     "title": "Follow the moments through stance",
+     "items": [
+      "<b>At the hip.</b> The body weight passes medial to the joint, creating a moment that the abductors must balance [MV].",
+      "<b>At the knee.</b> The ground reaction passes in front of or behind the joint depending on phase, changing the muscle demand [MV].",
+      "<b>At the ankle.</b> The foot acts as a lever about the ankle, and the calf must generate a moment to control it [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.2",
+     "title": "Explain why the hip abductors matter",
+     "items": [
+      "<b>A long load arm.</b> Body weight acts far from the hip, so the abductor force needed is several times body weight [MV].",
+      "<b>That force is the joint load.</b> The reaction at the hip is the sum of body weight and abductor force [MV].",
+      "<b>So a cane helps the joint.</b> Supporting part of the weight reduces the load moment and therefore the muscle force [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.3",
+     "title": "Keep the reading honest",
+     "items": [
+      "<b>Moments change through the cycle.</b> A single number does not describe a gait, because the arms change continuously [MV].",
+      "<b>Muscle activity follows the demand.</b> What is measured electrically reflects the moment the muscle has to produce [MV].",
+      "<b>Say which phase.</b> A statement about joint load is incomplete without the phase of gait [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.6",
+     "title": "What a walking aid changes",
+     "items": [
+      "<b>Support reduces the load moment.</b> A stick takes part of the weight, shortening the effective arm [MV].",
+      "<b>It also changes the muscle demand.</b> Less abductor force means a smaller joint reaction [MV].",
+      "<b>Say which side.</b> The aid is normally used on the opposite side to the painful hip, which is a moment decision [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.7",
+     "title": "The knee moment has two peaks",
+     "items": [
+      "<b>Read the curve, not one number.</b> A typical knee moment-time curve in walking carries two peak extension moments and two peak flexion moments, and the first extension peak is always the larger of the two [KB].",
+      "<b>Stance and swing are different halves.</b> All of those peaks except the second flexion peak fall in stance, so the loaded half of the cycle is where the moments concentrate [KB].",
+      "<b>The size varies with the study.</b> Reported knee moments in normal walking span roughly 0.46 to 1.27 Nm per kilogram, which is why a single published value is a range and not a constant [KB]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.8",
+     "title": "A sideways moment loads one compartment",
+     "items": [
+      "<b>The coronal plane has its own moment.</b> The knee adduction moment and the loads of the medial and lateral compartments are the key coronal parameters, alongside flexion and rotation [KB].",
+      "<b>It is a large moment in ordinary walking.</b> The maximum adduction moment is about 0.26 to 0.36 Nm per kilogram per metre in walking, and higher in running and stair climbing [KB].",
+      "<b>The medial side carries more.</b> The normal knee sits in slight varus, so the medial compartment bears more load than the lateral one, and the adduction moment is what shifts that load [KB]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.9",
+     "title": "Speed raises the moments",
+     "items": [
+      "<b>Walking faster changes the curve.</b> As walking speed increases, the range of movement, the maximum extension moment and the maximum absorption power all increase [KB].",
+      "<b>So the same task is not one load.</b> Two people walking differ in the moments their knees carry whenever their speeds differ, which is why speed belongs in the comparison [KB].",
+      "<b>Say which variable moved.</b> Naming speed, range or moment keeps a gait observation mechanical rather than a matter of appearance [KB]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Phase",
+      "What dominates"
+     ],
+     "rows": [
+      [
+       "Hip stance",
+       "Abductor moment"
+      ],
+      [
+       "Knee stance",
+       "Quadriceps or hamstring demand"
+      ],
+      [
+       "Ankle push off",
+       "Calf moment"
+      ],
+      [
+       "Swing",
+       "Limb weight moments"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Gait is a series of changing moments.",
+    "Body weight acts far from the hip.",
+    "Load and muscle force add at the joint."
+   ],
+   "questions": [
+    "Why do the hip abductors generate a force several times body weight in walking?",
+    "Why does a walking stick reduce the load on a painful hip?"
+   ]
+  },
+  {
+   "num": 11,
+   "title": "Sharing a moment between muscles",
+   "summary": "Several muscles often act about one joint, and the share each takes depends on its moment arm. The share each muscle takes follows its moment arm, and co-contraction adds load without movement.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "11.1",
+     "title": "Explain the sharing",
+     "items": [
+      "<b>Same joint, different arms.</b> Muscles crossing the joint have different moment arms, so the same joint moment demands different forces from each [MV].",
+      "<b>The largest arm does most of the work.</b> A muscle with a long arm produces a given moment with less force [MV].",
+      "<b>Sharing changes with angle.</b> Because arms change through the range, the share changes too [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.2",
+     "title": "Use it to explain substitution",
+     "items": [
+      "<b>When one muscle fails, another can take over.</b> A muscle with a different arm can produce the same moment at a higher force cost [MV].",
+      "<b>Substitution is visible.</b> The movement may look similar while the pattern of activity differs [MV].",
+      "<b>Say what changed.</b> Naming the muscle and its arm explains why the substitution costs more [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.3",
+     "title": "Keep the account simple",
+     "items": [
+      "<b>One moment, several contributors.</b> The joint moment is the sum of the contributions, not the property of a single muscle [MV].",
+      "<b>Antagonists contribute too.</b> Co-contraction adds to the joint load even when it produces no net movement [MV].",
+      "<b>So load is not the same as movement.</b> A joint can be heavily loaded while it does not move [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.5",
+     "title": "How to tell which muscle is working",
+     "items": [
+      "<b>Arm length predicts the share.</b> The muscle with the longer arm contributes more moment for its force [MV].",
+      "<b>Activity does not equal contribution.</b> A small muscle with a short arm can be very active and contribute little [MV].",
+      "<b>Say both.</b> Naming activity and moment together avoids the error [MV]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Muscle",
+      "Share depends on"
+     ],
+     "rows": [
+      [
+       "Long moment arm",
+       "Less force for the same moment"
+      ],
+      [
+       "Short moment arm",
+       "More force for the same moment"
+      ],
+      [
+       "Co-contraction",
+       "Adds load without movement"
+      ],
+      [
+       "Angle",
+       "Changes the share through the range"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Muscles share a joint moment by their arms.",
+    "A long arm does the same work with less force.",
+    "Co-contraction adds load without movement."
+   ],
+   "questions": [
+    "Why does a muscle with a longer moment arm need less force for the same joint moment?",
+    "How can a joint be heavily loaded while it does not move?"
+   ]
+  },
+  {
+   "num": 12,
+   "title": "When the geometry changes",
+   "summary": "Surgery, injury and growth change moment arms, and with them the forces a joint must carry. Surgery, injury and growth all change the arms, and with them the forces the joint carries.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "12.1",
+     "title": "Name the changes",
+     "items": [
+      "<b>The patella is a lever.</b> The patella holds the extensor mechanism away from the joint, increasing its moment arm [MV].",
+      "<b>Its removal costs force.</b> Losing that displacement shortens the arm and raises the quadriceps force needed for the same moment [MV].",
+      "<b>Its position matters.</b> A patella that sits abnormally changes the arm and the load on the joint surface [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.2",
+     "title": "Extend the argument",
+     "items": [
+      "<b>Any geometry change is a moment change.</b> Moving an insertion, changing a joint angle at rest or altering a limb length all change the arms [MV].",
+      "<b>The muscle force follows.</b> A shorter arm means more force for the same moment, and a larger joint reaction [MV].",
+      "<b>The tissue feels it.</b> Higher force over the same area means higher stress, which is where the clinical consequence lies [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.3",
+     "title": "Use it in reasoning",
+     "items": [
+      "<b>Ask which arm changed.</b> Naming the arm that changed turns an observation into a mechanism [MV].",
+      "<b>Ask what force follows.</b> State the direction of the change in muscle force [MV].",
+      "<b>Ask what the tissue sees.</b> Convert the force into stress by naming the contact area [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.6",
+     "title": "Why small geometry changes are large force changes",
+     "items": [
+      "<b>The arm is in the denominator.</b> A small fall in the effort arm raises the required force sharply [MV].",
+      "<b>So millimetres matter.</b> Reattachment a few millimetres closer changes the load on the joint [MV].",
+      "<b>Say the direction.</b> Whether the force rises or falls follows from which arm changed [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.7",
+     "title": "When the patella rides low",
+     "items": [
+      "<b>A low patella shortens the arm.</b> In patella baja the inferior pole sits too close to the tibia, and a decreased lever arm is one of the recorded consequences [KP].",
+      "<b>The mechanism shows the change.</b> Patella baja is also associated with extensor lag, stiffness and a reduced range of motion, all consistent with a shortened moment arm [KP].",
+      "<b>The position is measured, not guessed.</b> The Insall-Salvati index defines it, with a ratio of 0.8 or less taken as diagnostic of patella baja [KP]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Reading a change in the lever as a change in muscle strength. Moving an insertion a few millimetres changes the moment arm and therefore the force the muscle must generate for the same joint moment, without the muscle itself being any weaker. Naming which arm changed, and in which direction, is what separates a mechanical change from a loss of strength [MV]."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Change",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Longer effort arm",
+       "Less muscle force needed"
+      ],
+      [
+       "Shorter effort arm",
+       "More muscle force needed"
+      ],
+      [
+       "Longer load arm",
+       "More muscle force needed"
+      ],
+      [
+       "Smaller contact area",
+       "Higher stress for the same force"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Geometry changes are moment changes.",
+    "A shorter effort arm demands more force.",
+    "Stress depends on force and area together."
+   ],
+   "questions": [
+    "What does the patella contribute to the extensor mechanism?",
+    "What happens to the quadriceps force if the extensor moment arm shortens?"
+   ]
+  },
+  {
+   "num": 13,
+   "title": "Measuring strength as a moment",
+   "summary": "Strength testing measures a moment, and a moment depends on the arm at that angle. A dynamometer records a moment, so the position tested belongs with the number.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "13.1",
+     "title": "State what is measured",
+     "items": [
+      "<b>A moment, not a force.</b> A dynamometer or a manual test records the moment the muscle can produce about the joint [MV].",
+      "<b>The arm is part of the measurement.</b> Because the moment arm varies with angle, the result varies with the position tested [MV].",
+      "<b>So record the position.</b> A strength finding without its joint angle is not reproducible [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.2",
+     "title": "Compare correctly",
+     "items": [
+      "<b>Same position, both sides.</b> Comparison is only valid at the same angle and the same lever [MV].",
+      "<b>Same effort.</b> A maximal test assumes maximal effort, and that assumption belongs in the record [MV].",
+      "<b>Same instrument.</b> Different devices measure different things, so the method travels with the number [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.3",
+     "title": "Interpret with care",
+     "items": [
+      "<b>Weakness has several causes.</b> Less muscle, less activation or a changed arm all reduce the measured moment [MV].",
+      "<b>Pain changes effort.</b> A painful joint produces a lower moment without the muscle being weaker [MV].",
+      "<b>Say which explanation fits.</b> The measurement alone does not separate them [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.5",
+     "title": "What a strength number cannot tell you",
+     "items": [
+      "<b>Not the muscle's size.</b> The moment reflects arm, activation and pain as well as muscle [MV].",
+      "<b>Not the function.</b> What a person can do is a separate measurement [MV].",
+      "<b>Not the cause.</b> The number describes output, and the cause needs examination [MV]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Finding",
+      "Possible cause"
+     ],
+     "rows": [
+      [
+       "Low moment at one angle",
+       "Muscle weakness or pain"
+      ],
+      [
+       "Low moment at all angles",
+       "Weakness or reduced activation"
+      ],
+      [
+       "Changed arm",
+       "Surgery, injury or position"
+      ],
+      [
+       "Normal moment, poor function",
+       "Control or task difficulty"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Strength testing measures a moment.",
+    "The result depends on the joint angle.",
+    "Record position, effort and instrument."
+   ],
+   "questions": [
+    "Why must the joint angle be recorded with a strength measurement?",
+    "What else besides muscle weakness can lower a measured moment?"
+   ]
+  },
+  {
+   "num": 14,
+   "title": "Turning the mechanics into advice",
+   "summary": "Advice about posture and loading is moment arithmetic made usable. Name the arm, the force and the tissue.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "14.1",
+     "title": "Build the advice",
+     "items": [
+      "<b>Shorten the load arm.</b> Bringing a load closer to the body reduces its moment and therefore the muscle force needed [MV].",
+      "<b>Use both arms or both hands.</b> Splitting a load between sides reduces the moment on any one joint [MV].",
+      "<b>Share the load with support.</b> A stick, a rail or a second person takes part of the weight and shortens the effective arm [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.2",
+     "title": "Explain why it works",
+     "items": [
+      "<b>Mechanism, not rule.</b> Saying that the load arm is shorter and the muscle force lower makes the advice understandable and checkable [MV].",
+      "<b>Same advice, different joints.</b> Because the multiplication is the same everywhere, one principle covers the spine, the hip and the elbow [MV].",
+      "<b>Say the limit.</b> Advice reduces load; it does not remove it, and the tissue still has to carry what remains [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.3",
+     "title": "Avoid the overreach",
+     "items": [
+      "<b>Not a cure.</b> Reducing a moment changes the force on the tissue and does not by itself treat a structural problem [MV].",
+      "<b>Not universal.</b> What shortens one arm may lengthen another, so the advice follows the joint involved [MV].",
+      "<b>Not a substitute for assessment.</b> The mechanics explain the load, and the diagnosis still comes from the examination [MV]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.6",
+     "title": "How to test whether the advice is understood",
+     "items": [
+      "<b>Ask for the mechanism.</b> A person who can say why the load is held close has understood the arithmetic [MV].",
+      "<b>Ask for a second example.</b> Applying it to another joint shows it is a principle rather than a rule [MV].",
+      "<b>Ask for the limit.</b> Knowing that it reduces rather than removes load keeps expectations honest [MV]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Advice",
+      "Mechanism"
+     ],
+     "rows": [
+      [
+       "Hold the load close",
+       "Shorter load arm, less muscle force"
+      ],
+      [
+       "Use two hands",
+       "Load split between sides"
+      ],
+      [
+       "Use a stick",
+       "Part of the weight supported"
+      ],
+      [
+       "Move slowly",
+       "Less power for the same work"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Advice is moment arithmetic made usable.",
+    "Shorten the load arm to reduce the force.",
+    "State the mechanism, not just the rule."
+   ],
+   "questions": [
+    "Why does holding a load close to the body reduce the load on the spine?",
+    "What are the limits of posture advice as a treatment?"
+   ]
+  }
+ ]
+}

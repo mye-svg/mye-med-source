@@ -1,0 +1,1856 @@
+{
+  "meta": {
+    "subject": "Anatomy",
+    "chapter": "Lower Limb",
+    "chapter_no": 2,
+    "part": 2,
+    "lesson": 11,
+    "part_lessons": 16,
+    "title": "The ankle joint and the ligament injuries",
+    "footer_left": "MYE_N  Anatomy ch2 p2 L11"
+  },
+  "intro_box": {
+    "kind": "def",
+    "label": "How to study this lesson",
+    "text": "Follow the ankle from its surfaces to its ligaments, and learn each ligament by the movement it resists and the test that examines it. The clinical examples are for anatomy study, not a substitute for patient assessment."
+  },
+  "contents": [
+    [
+      "1 The ankle joint as a hinge in a box",
+      "11 The deltoid ligament"
+    ],
+    [
+      "2 The articular surfaces",
+      "12 The deep deltoid and the medial clear space"
+    ],
+    [
+      "3 The shape of the mortise and the mortise view",
+      "13 The syndesmosis"
+    ],
+    [
+      "4 The axis of movement and the joint line",
+      "14 The movements and their ranges"
+    ],
+    [
+      "5 The capsule, the synovium and the limits of movement",
+      "15 The muscles that move the ankle"
+    ],
+    [
+      "6 What holds the ankle: bones, ligaments and muscles",
+      "16 The mechanisms of injury"
+    ],
+    [
+      "7 The lateral ligament complex",
+      "17 The fractures and the Weber classification"
+    ],
+    [
+      "8 The anterior talofibular ligament",
+      "18 The clinical assessment and the Ottawa rules"
+    ],
+    [
+      "9 The calcaneofibular ligament",
+      "19 The treatment and the return to sport"
+    ]
+  ],
+  "parts": [
+    {
+      "num": 1,
+      "title": "The ankle joint as a hinge in a box",
+      "summary": "The ankle is a synovial hinge between the tibia, the fibula and the talus.<br>The two leg bones build a box and the talus is the tenon that turns inside it.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "1.1",
+          "title": "The three bones",
+          "items": [
+            "The joint is formed by the distal tibia, the distal fibula and the talus, and no other bone takes part in it.",
+            "The tibia carries the weight, the fibula gives the box its lateral wall, and the talus transmits the load to the foot.",
+            "The joint is called the talocrural joint because the movement happens between the talus and the crural bones, not between the foot and the ground."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.2",
+          "title": "Why it is called a box",
+          "items": [
+            "The tibial plafond is the roof, the medial malleolus is the medial wall and the lateral malleolus is the lateral wall, and the three together form the mortise.",
+            "The talar dome sits inside the mortise, and the word tenon describes it exactly, because it is held on three sides.",
+            "The box is open below and behind, and that opening is where the ligaments and the tendons enter and leave."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.3",
+          "title": "What the box has to do",
+          "items": [
+            "It carries the whole body weight through a small articular area, so the surfaces are congruent and the cartilage is thick.",
+            "It allows dorsiflexion and plantarflexion while the foot stays under the leg, so the body can pass over a fixed foot.",
+            "It keeps the talus from sliding sideways, and that duty belongs mostly to the ligaments rather than to the bones."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the talocrural joint",
+          "text": "The synovial hinge joint between the tibial plafond, the two malleoli and the dome of the talus, which carries the body weight from the leg to the foot."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "The ankle joint",
+            "A hinge in the foot"
+          ],
+          "rows": [
+            [
+              "Bones",
+              "Tibia, fibula, talus",
+              "Many bones and many joints"
+            ],
+            [
+              "Shape",
+              "Mortise and tenon",
+              "Arches and a flat platform"
+            ],
+            [
+              "Movement",
+              "Dorsiflexion and plantarflexion",
+              "Inversion and eversion mainly"
+            ],
+            [
+              "Stability",
+              "Bones for congruence, ligaments for restraint",
+              "Ligaments and the shape of the arch"
+            ],
+            [
+              "Failure",
+              "Ligament tear or malleolar fracture",
+              "Sprain of the midfoot and the arch"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The ankle is a synovial hinge between the tibia, the fibula and the talus.",
+        "The tibia and the fibula form the mortise and the talus is the tenon inside it.",
+        "The tibia carries the weight and the fibula forms the lateral wall."
+      ],
+      "questions": [
+        "Why is the ankle described as a mortise and tenon rather than as a simple hinge?",
+        "Which bone of the ankle carries the weight and which one forms the lateral wall?"
+      ]
+    },
+    {
+      "num": 2,
+      "title": "The articular surfaces",
+      "summary": "Four surfaces meet in the ankle, and each one has a shape that matches the load it takes.<br>The cartilage on the talus is the thickest in the body.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "2.1",
+          "title": "The tibial plafond",
+          "items": [
+            "The plafond is the flat lower end of the tibia, and it is the roof of the mortise.",
+            "It is covered by hyaline cartilage and it receives the dome of the talus across its whole width.",
+            "Its anterior lip is wider than its posterior lip, and that difference is the reason the mortise grips the talus more tightly in dorsiflexion."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.2",
+          "title": "The two malleoli",
+          "items": [
+            "The medial malleolus is a downward process of the tibia, and its articular surface faces laterally.",
+            "The lateral malleolus is the lower end of the fibula, and its articular surface faces medially.",
+            "The lateral malleolus reaches about one centimetre further down than the medial one, which is why the joint line is oblique."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.3",
+          "title": "The talar dome",
+          "items": [
+            "The dome is the upper surface of the talus, and it is wider in front than behind.",
+            "It is covered by the thickest hyaline cartilage in the body, because the whole body weight passes through a small area.",
+            "The dome is convex from side to side and slightly concave from front to back, and the plafond is shaped to receive it."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the talar dome",
+          "text": "The convex upper articular surface of the talus, covered by the thickest hyaline cartilage in the body, which turns inside the tibial mortise."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Surface",
+            "Bone",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Roof",
+              "Tibial plafond",
+              "Takes the weight and grips the dome in dorsiflexion"
+            ],
+            [
+              "Medial wall",
+              "Medial malleolus",
+              "Resists medial shift and gives attachment to the deltoid ligament"
+            ],
+            [
+              "Lateral wall",
+              "Lateral malleolus",
+              "Resists lateral shift and gives attachment to the lateral complex"
+            ],
+            [
+              "Floor",
+              "Talar dome",
+              "Transmits the load to the foot and turns inside the mortise"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The articular surfaces are the tibial plafond, the two malleoli and the talar dome.",
+        "The talar cartilage is the thickest in the body because the load passes through a small area.",
+        "The lateral malleolus reaches about one centimetre lower than the medial one."
+      ],
+      "questions": [
+        "Why does the ankle grip the talus more tightly in dorsiflexion?",
+        "Which malleolus reaches further down and what does that produce?"
+      ]
+    },
+    {
+      "num": 3,
+      "title": "The shape of the mortise and the mortise view",
+      "summary": "The mortise is not a square box.<br>Its width and the wedge shape of the talus decide how the joint behaves at each angle.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "3.1",
+          "title": "The talus is a wedge",
+          "items": [
+            "The talar dome is wider anteriorly than posteriorly by a few millimetres.",
+            "In dorsiflexion the wide anterior part enters the mortise and the fit is tight, so the joint is stable.",
+            "In plantarflexion the narrow posterior part sits in the mortise and the joint is loose, so the talus can tilt and the ligaments are at risk."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.2",
+          "title": "The fibula moves",
+          "items": [
+            "The fibula is not a fixed strut, and it rotates and translates slightly as the ankle moves.",
+            "During dorsiflexion the fibula moves laterally and externally, which widens the mortise to accept the wide part of the talus.",
+            "That movement happens at the syndesmosis, and a syndesmotic injury removes it, which is why the joint feels blocked after a high sprain."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.3",
+          "title": "The mortise view",
+          "items": [
+            "The ankle is radiographed in a mortise view with the leg internally rotated about fifteen degrees.",
+            "The rotation brings the joint line into the plane of the film so the clear space is seen in its full width.",
+            "A normal mortise shows an even clear space of a few millimetres between the talus and each malleolus, and any widening is a sign of ligament failure."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical note: the loose position",
+          "text": "The ankle is loosest in plantarflexion, which is why the inversion injury happens with the foot pointed down and why the anterior drawer test is done in slight plantarflexion."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Dorsiflexion",
+            "Plantarflexion"
+          ],
+          "rows": [
+            [
+              "Part of the dome in the mortise",
+              "The wide anterior part",
+              "The narrow posterior part"
+            ],
+            [
+              "Fit of the joint",
+              "Tight and congruent",
+              "Loose, with room to tilt"
+            ],
+            [
+              "Position of the fibula",
+              "Moves laterally and externally",
+              "Returns medially"
+            ],
+            [
+              "Ligament at risk",
+              "The calcaneofibular and the deltoid",
+              "The anterior talofibular"
+            ],
+            [
+              "Clinical use",
+              "Tests the syndesmosis and the deltoid",
+              "Tests the anterior talofibular ligament"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The talar dome is wider in front than behind.",
+        "In dorsiflexion the wide part enters the mortise and the joint is tight.",
+        "In plantarflexion the narrow part sits in the mortise and the joint is loose."
+      ],
+      "questions": [
+        "Why is the ankle less stable in plantarflexion?",
+        "What does the mortise view show that a plain frontal radiograph does not?"
+      ]
+    },
+    {
+      "num": 4,
+      "title": "The axis of movement and the joint line",
+      "summary": "The ankle moves in one plane but not about one simple line.<br>The axis is oblique, and the joint line is oblique too.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "4.1",
+          "title": "An oblique axis",
+          "items": [
+            "The axis of the ankle runs from the anterior and medial side downwards and backwards to the posterior and lateral side.",
+            "It is not transverse, and that is why a pure sagittal movement of the foot is impossible.",
+            "The obliquity means the foot turns slightly as it moves, and the movement is a combination rather than a simple hinge."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.2",
+          "title": "Conjunct rotation",
+          "items": [
+            "In dorsiflexion the foot moves up and slightly outwards, which is abduction.",
+            "In plantarflexion the foot moves down and slightly inwards, which is adduction.",
+            "These small additions are called conjunct rotation, and they are normal, not a sign of injury."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.3",
+          "title": "The oblique joint line",
+          "items": [
+            "The joint line lies at the level of the tip of the medial malleolus and about one centimetre above the tip of the lateral malleolus.",
+            "The line is therefore not horizontal, and a straight frontal radiograph shows it as a blurred overlap rather than a clear space.",
+            "That is the practical reason for the mortise view, and it is also the reason the level of a fracture is described against the joint line rather than against a horizontal plane."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: conjunct rotation",
+          "text": "The small obligatory abduction that accompanies dorsiflexion and the small adduction that accompanies plantarflexion, produced by the oblique axis of the ankle."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "The axis",
+            "The joint line"
+          ],
+          "rows": [
+            [
+              "Direction",
+              "Oblique, from anterior medial to posterior lateral",
+              "Oblique, lower on the lateral side"
+            ],
+            [
+              "Consequence",
+              "Conjunct rotation in each direction",
+              "Needs internal rotation for a clear radiograph"
+            ],
+            [
+              "Level",
+              "Passes through the body of the talus",
+              "At the tip of the medial malleolus, one centimetre above the lateral"
+            ],
+            [
+              "Clinical use",
+              "Explains the mixed movement of the foot",
+              "Defines the level of a malleolar fracture"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The axis of the ankle is oblique, from anterior medial to posterior lateral.",
+        "That obliquity adds a small abduction to dorsiflexion and a small adduction to plantarflexion.",
+        "The joint line is oblique and needs a mortise view to be seen in full width."
+      ],
+      "questions": [
+        "Why does the foot abduct slightly as it dorsiflexes?",
+        "Where does the ankle joint line lie on each side?"
+      ]
+    },
+    {
+      "num": 5,
+      "title": "The capsule, the synovium and the limits of movement",
+      "summary": "The capsule is thin where it is not reinforced, and its two ends set the range of the joint.<br>Its cavity is single, and a different structure limits each direction.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "5.1",
+          "title": "A thin capsule",
+          "items": [
+            "The fibrous capsule is thin in front and behind and thick at the sides where the ligaments blend with it.",
+            "It is attached above to the tibia and the fibula just outside the cartilage, and below to the talus.",
+            "It is loose enough to allow the full range, and it is the structure that gives way last in a severe sprain."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.2",
+          "title": "The synovial cavity",
+          "items": [
+            "The joint has a single synovial cavity that does not communicate with the joints of the foot.",
+            "In a minority of people a small communication exists with the posterior subtalar joint, and that is the route by which infection can spread.",
+            "The cavity does not contain a bursa of significance, which is why an effusion of the ankle shows as a diffuse swelling rather than a localised lump."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.3",
+          "title": "What limits each direction",
+          "items": [
+            "Dorsiflexion is limited by the tension of the calf muscles and the posterior capsule, and by the wide part of the talus meeting the mortise.",
+            "Plantarflexion is limited by the anterior capsule and the extensor tendons, and by the posterior lip of the tibia meeting the talus.",
+            "The limits are therefore muscular at one end and capsular at the other, which is why a tight calf loses dorsiflexion before the joint itself is restricted."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Treating a loss of dorsiflexion as a joint problem without testing it with the knee flexed. If the range returns when the knee bends, the gastrocnemius is short and the joint is not the cause."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Limit",
+            "Dorsiflexion",
+            "Plantarflexion"
+          ],
+          "rows": [
+            [
+              "Joint structure",
+              "Posterior capsule and the wide talar dome",
+              "Anterior capsule and the posterior tibial lip"
+            ],
+            [
+              "Muscle",
+              "The calf, especially the gastrocnemius",
+              "The extensor tendons"
+            ],
+            [
+              "Effect of knee position",
+              "Limited more with the knee straight",
+              "Little change"
+            ],
+            [
+              "Common loss",
+              "A tight gastrocnemius in runners",
+              "Rarely limited except by pain"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The capsule is thin in front and behind and thick at the sides.",
+        "The joint has one synovial cavity with no significant bursa.",
+        "Dorsiflexion is limited by the calf and the posterior capsule, plantarflexion by the anterior capsule."
+      ],
+      "questions": [
+        "Why does an effusion of the ankle produce a diffuse swelling?",
+        "What limits dorsiflexion and what limits plantarflexion?"
+      ]
+    },
+    {
+      "num": 6,
+      "title": "What holds the ankle: bones, ligaments and muscles",
+      "summary": "Three systems keep the talus in the mortise, and each one fails in a different way.<br>The ligaments are the ones that give way first.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "6.1",
+          "title": "The bones give congruence",
+          "items": [
+            "The shape of the mortise and the wedge of the talus hold the joint together when the load is applied.",
+            "The bones fail in a different way from the ligaments, and a fracture of a malleolus is the bone giving way instead of the ligament.",
+            "That is why an eversion injury breaks the medial malleolus more often than it tears the deltoid ligament."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.2",
+          "title": "The ligaments give restraint",
+          "items": [
+            "The lateral complex resists inversion and the deltoid resists eversion, and the syndesmosis holds the two leg bones together.",
+            "The ligaments are the first structures to fail in most injuries, and the order in which they fail is predictable.",
+            "Their position just under the skin on the lateral side is why the swelling of a sprain appears there within an hour."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.3",
+          "title": "The muscles give control",
+          "items": [
+            "The muscles that cross the ankle do not hold it against a load, but they give proprioception and the quick correction that prevents a fall.",
+            "The peroneal muscles are the dynamic guard against inversion, and they are the ones trained in rehabilitation.",
+            "A joint that has healed but not been retrained gives way again, which is why proprioceptive training is part of the treatment and not an extra."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the ring of the ankle",
+          "text": "The continuous ring formed by the tibia, the fibula, the syndesmosis, the talus and the ligaments, in which a break at one point changes the load on every other part."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "System",
+            "What it provides",
+            "How it fails"
+          ],
+          "rows": [
+            [
+              "Bones",
+              "Congruence of the mortise",
+              "Malleolar or talar fracture"
+            ],
+            [
+              "Ligaments",
+              "Restraint at the sides and across the syndesmosis",
+              "Sprain, in a predictable order"
+            ],
+            [
+              "Muscles",
+              "Proprioception and dynamic correction",
+              "Functional instability after healing"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The ankle is held by bones, ligaments and muscles.",
+        "The bones give congruence, the ligaments give restraint, the muscles give proprioception.",
+        "A break anywhere in the ring changes the load on every other part."
+      ],
+      "questions": [
+        "Why does an eversion injury usually break a bone rather than tear the deltoid ligament?",
+        "Why is proprioceptive training part of the treatment of a sprain?"
+      ]
+    },
+    {
+      "num": 7,
+      "title": "The lateral ligament complex",
+      "summary": "Three ligaments on the lateral side resist inversion, and they lie outside the capsule in a thin layer under the skin.<br>Their order of failure is the basis of the clinical grading.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "7.1",
+          "title": "The three ligaments",
+          "items": [
+            "The complex consists of the anterior talofibular, the calcaneofibular and the posterior talofibular ligaments.",
+            "All three run from the lateral malleolus, to the talus and the calcaneus.",
+            "They are extracapsular, and they are covered by the peroneal tendons and their retinacula."
+          ]
+        },
+        {
+          "type": "figure",
+          "num": "1.1",
+          "src": "figs/ankle-ligaments.png",
+          "caption": "The three ligaments of the lateral complex and their attachments (section 7.1). The lateral malleolus is drawn at the top, and each ligament runs from it to a marked attachment point: the neck of the talus, the lateral calcaneus and the posterior process of the talus. The talus and the calcaneus are not drawn, so that the attachments are not confused with the shape of the joint.",
+          "takeaway": "The anterior talofibular ligament is the shortest and reaches the neck of the talus, the calcaneofibular ligament crosses to the calcaneus, and the posterior talofibular ligament reaches the posterior process of the talus, which is the order in which they fail."
+        },
+        {
+          "type": "section",
+          "n": "7.2",
+          "title": "The order of failure",
+          "items": [
+            "The anterior talofibular ligament fails first, because it is the shortest and the weakest.",
+            "The calcaneofibular ligament fails second if the inversion continues.",
+            "The posterior talofibular ligament fails last and only in the severe injuries, often with a fracture of the posterior malleolus."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.3",
+          "title": "Why the swelling is where it is",
+          "items": [
+            "The ligaments lie in front of and below the lateral malleolus, just under the skin.",
+            "The bleeding of a torn ligament therefore collects in that hollow, and the swelling and the bruising appear there first.",
+            "That is why the site of the swelling is a guide to which ligament has failed and not only to the severity."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical note: the grading",
+          "text": "A grade one sprain stretches the anterior talofibular ligament, a grade two tears it with part of the calcaneofibular, and a grade three tears all three with the capsule and produces mechanical instability."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Ligament",
+            "Attachments",
+            "Function and injury"
+          ],
+          "rows": [
+            [
+              "Anterior talofibular",
+              "Anterior border of the lateral malleolus to the talar neck",
+              "Resists inversion in plantarflexion; first to tear"
+            ],
+            [
+              "Calcaneofibular",
+              "Tip of the lateral malleolus to the lateral calcaneus",
+              "Resists inversion in dorsiflexion; second to tear"
+            ],
+            [
+              "Posterior talofibular",
+              "Malleolar fossa to the posterior process of the talus",
+              "Strongest; tears only in severe injuries"
+            ],
+            [
+              "Anterior inferior tibiofibular",
+              "Tibia to fibula anteriorly",
+              "Resists external rotation of the talus"
+            ],
+            [
+              "Posterior inferior tibiofibular",
+              "Tibia to fibula posteriorly",
+              "Strongest of the syndesmotic ligaments"
+            ],
+            [
+              "Deltoid, superficial and deep",
+              "Medial malleolus to talus, calcaneus and navicular",
+              "Resists eversion; the deep part is the strongest restraint"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The lateral complex has three ligaments: anterior talofibular, calcaneofibular and posterior talofibular.",
+        "All three are extracapsular and lie under the peroneal tendons.",
+        "Their order of failure is the basis of the clinical grading."
+      ],
+      "questions": [
+        "Which ligament of the lateral complex is the first to fail and why?",
+        "Why is the swelling of an inversion injury maximal in front of and below the lateral malleolus?"
+      ]
+    },
+    {
+      "num": 8,
+      "title": "The anterior talofibular ligament",
+      "summary": "It is the smallest ligament of the ankle and the one that fails most often.<br>Its course from the malleolus to the talar neck explains the drawer test.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "8.1",
+          "title": "Its attachments",
+          "items": [
+            "It runs from the anterior border of the lateral malleolus to the neck of the talus.",
+            "It is short and it is almost horizontal when the foot is in dorsiflexion.",
+            "It is the only one of the three that lies entirely in front of the joint line."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.2",
+          "title": "Its function",
+          "items": [
+            "It resists inversion with the foot in plantarflexion, which is the position in which the ankle is loosest.",
+            "It also resists the forward shift of the talus under the tibia, and that is the movement the anterior drawer test measures.",
+            "It is tight in plantarflexion and slack in dorsiflexion, so the position of the foot decides how much strain it takes."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.3",
+          "title": "Its injury",
+          "items": [
+            "It tears when the foot rolls inwards with the toes pointed down, the commonest mechanism in sport.",
+            "The tenderness is felt in the hollow in front of the lateral malleolus, and the anterior drawer test reproduces the laxity.",
+            "It heals well on its own, and the treatment of an isolated tear is functional rather than surgical."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the anterior drawer test",
+          "text": "A test of the anterior talofibular ligament in which the foot is held in slight plantarflexion and the talus is drawn forwards, looking for a shift greater than on the other side."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "The anterior talofibular ligament",
+            "The calcaneofibular ligament"
+          ],
+          "rows": [
+            [
+              "Attachments",
+              "Anterior lateral malleolus to the talar neck",
+              "Tip of the lateral malleolus to the lateral calcaneus"
+            ],
+            [
+              "Joints crossed",
+              "The ankle only",
+              "The ankle and the subtalar joint"
+            ],
+            [
+              "Tight in",
+              "Plantarflexion",
+              "Dorsiflexion"
+            ],
+            [
+              "Test",
+              "Anterior drawer",
+              "Talar tilt"
+            ],
+            [
+              "Order of failure",
+              "First",
+              "Second"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The anterior talofibular ligament runs from the anterior lateral malleolus to the talar neck.",
+        "It is the shortest and weakest and is tight in plantarflexion.",
+        "It is the first to tear in an inversion injury and is tested by the anterior drawer."
+      ],
+      "questions": [
+        "Why is the anterior drawer test done with the foot in slight plantarflexion?",
+        "What does the anterior talofibular ligament resist besides inversion?"
+      ]
+    },
+    {
+      "num": 9,
+      "title": "The calcaneofibular ligament",
+      "summary": "It is a cord that crosses two joints, and that is why its injury changes the subtalar joint as well as the ankle.<br>It is tight in dorsiflexion and it is the second ligament to fail.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "9.1",
+          "title": "Its attachments",
+          "items": [
+            "It runs from the tip of the lateral malleolus to the lateral surface of the calcaneus.",
+            "It passes under the peroneal tendons, which lie superficial to it.",
+            "It is the only one of the three that does not attach to the talus."
+          ]
+        },
+        {
+          "type": "pagebreak"
+        },
+        {
+          "type": "section",
+          "n": "9.2",
+          "title": "The two joints it crosses",
+          "items": [
+            "It crosses the ankle joint and the subtalar joint, so it is strained by movement at either one.",
+            "Its tension is greatest in dorsiflexion, when the talus is locked in the mortise.",
+            "That is why the second stage of an inversion injury usually happens with the foot flat rather than pointed.",
+            "It is also the reason a strap placed below the malleolus, and not only in front of it, is what protects the ligament during the first weeks."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.3",
+          "title": "Its injury",
+          "items": [
+            "It fails second, after the anterior talofibular ligament, when the inversion continues.",
+            "Its tenderness is felt below the tip of the lateral malleolus rather than in front of it.",
+            "The talar tilt test examines it, because a tear allows the talus to tilt inside the mortise.",
+            "A tear of the calcaneofibular ligament with an intact anterior talofibular ligament is unusual, and it points to a force applied with the foot flat rather than pointed."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical note: the two sites of tenderness",
+          "text": "Tenderness in front of the lateral malleolus points to the anterior talofibular ligament, and tenderness below the tip points to the calcaneofibular ligament, so the examining finger locates the torn structure."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Attachments",
+              "Tip of the lateral malleolus to the lateral calcaneus"
+            ],
+            [
+              "Joints crossed",
+              "The ankle and the subtalar joint"
+            ],
+            [
+              "Tight in",
+              "Dorsiflexion"
+            ],
+            [
+              "Superficial to it",
+              "The peroneal tendons"
+            ],
+            [
+              "Test",
+              "Talar tilt"
+            ],
+            [
+              "Order of failure",
+              "Second, after the anterior talofibular ligament"
+            ]
+          ]
+        },
+        {
+          "type": "pagebreak_after"
+        }
+      ],
+      "keypoints": [
+        "The calcaneofibular ligament runs from the tip of the lateral malleolus to the lateral calcaneus.",
+        "It crosses both the ankle and the subtalar joint and is tight in dorsiflexion.",
+        "It fails second and is tested by the talar tilt."
+      ],
+      "questions": [
+        "Why does a calcaneofibular tear affect the subtalar joint as well as the ankle?",
+        "Which ligament is examined by the talar tilt test and what does a positive test show?"
+      ]
+    },
+    {
+      "num": 10,
+      "title": "The posterior talofibular ligament",
+      "summary": "It is the strongest of the three and the last to fail.<br>When it tears, the injury is severe and a fracture is often present.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "10.1",
+          "title": "Its attachments",
+          "items": [
+            "It runs from the malleolar fossa on the medial side of the lateral malleolus to the posterior process of the talus.",
+            "It lies almost horizontally behind the joint.",
+            "It is short, thick and strong, and it is the main restraint against the backward shift of the talus."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.2",
+          "title": "When it fails",
+          "items": [
+            "It fails only when the inversion is severe and the other two ligaments have already gone.",
+            "It is often avulsed with a fragment of the posterior process of the talus, or it tears with a fracture of the posterior malleolus.",
+            "A positive posterior drawer and a painful posterior aspect of the ankle after a severe sprain suggest its involvement."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.3",
+          "title": "What its failure means",
+          "items": [
+            "A tear of all three ligaments with the capsule is a grade three injury and produces mechanical instability.",
+            "The joint then needs protection, and in the young athlete a repair may be considered.",
+            "The posterior malleolus fragment matters because it carries part of the articular surface, and a large fragment has to be fixed to restore the joint."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Reading a severe sprain with a small posterior malleolar fragment as a simple ligament injury. The fragment carries articular surface and it changes the treatment."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "The posterior talofibular ligament",
+            "The posterior inferior tibiofibular ligament"
+          ],
+          "rows": [
+            [
+              "Attachments",
+              "Malleolar fossa to the posterior process of the talus",
+              "Tibia to fibula posteriorly"
+            ],
+            [
+              "Function",
+              "Restrains the backward shift of the talus",
+              "Holds the two leg bones together"
+            ],
+            [
+              "Strength",
+              "The strongest of the lateral complex",
+              "The strongest of the syndesmotic ligaments"
+            ],
+            [
+              "Failure",
+              "Only in severe injuries",
+              "In a severe external rotation"
+            ],
+            [
+              "Associated injury",
+              "Posterior malleolar fracture",
+              "Syndesmotic disruption"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The posterior talofibular ligament runs from the malleolar fossa to the posterior process of the talus.",
+        "It is the strongest of the three and resists the backward shift of the talus.",
+        "It fails only in severe injuries, often with a posterior malleolar fracture."
+      ],
+      "questions": [
+        "Why is a posterior malleolar fracture important when the posterior talofibular ligament tears?",
+        "What does a tear of all three lateral ligaments produce?"
+      ]
+    },
+    {
+      "num": 11,
+      "title": "The deltoid ligament",
+      "summary": "The medial side of the ankle is held by one strong triangular ligament with a superficial and a deep part.<br>It is the strongest restraint against eversion.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "11.1",
+          "title": "A triangular band",
+          "items": [
+            "It runs from the medial malleolus and spreads downwards in a fan.",
+            "Its superficial part consists of the tibionavicular, the tibiocalcaneal and the posterior tibiotalar fibres.",
+            "Its deep part is the anterior tibiotalar ligament, which is short and strong and runs to the medial surface of the talus."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.2",
+          "title": "The superficial part",
+          "items": [
+            "The tibionavicular fibres reach the navicular and blend with the spring ligament.",
+            "The tibiocalcaneal fibres reach the sustentaculum tali of the calcaneus.",
+            "The posterior tibiotalar fibres reach the medial side of the talus and the posterior capsule."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.3",
+          "title": "The deep part",
+          "items": [
+            "It is the primary restraint to the lateral shift of the talus and to the eversion of the foot.",
+            "It holds the talus inside the mortise, and its rupture lets the talus tilt and shift laterally.",
+            "That shift widens the medial clear space on the radiograph, which is the sign that the deep part has failed."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the deltoid ligament",
+          "text": "The strong triangular ligament on the medial side of the ankle, with a superficial part that spreads to the navicular and the calcaneus and a deep part that holds the talus in the mortise."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Part",
+            "Fibres",
+            "Attachments"
+          ],
+          "rows": [
+            [
+              "Superficial",
+              "Tibionavicular",
+              "Medial malleolus to the navicular and the spring ligament"
+            ],
+            [
+              "Superficial",
+              "Tibiocalcaneal",
+              "Medial malleolus to the sustentaculum tali"
+            ],
+            [
+              "Superficial",
+              "Posterior tibiotalar",
+              "Medial malleolus to the medial talus and the posterior capsule"
+            ],
+            [
+              "Deep",
+              "Anterior tibiotalar",
+              "Medial malleolus to the medial surface of the talus"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The deltoid ligament is a triangular band from the medial malleolus.",
+        "Its superficial part is tibionavicular, tibiocalcaneal and posterior tibiotalar.",
+        "Its deep part is the anterior tibiotalar ligament."
+      ],
+      "questions": [
+        "Which part of the deltoid ligament holds the talus in the mortise?",
+        "Which structures does the superficial deltoid attach to besides the talus?"
+      ]
+    },
+    {
+      "num": 12,
+      "title": "The deep deltoid and the medial clear space",
+      "summary": "The medial side is the strong side, and the deep deltoid is the reason.<br>Its failure is seen on the radiograph as a widened space.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "12.1",
+          "title": "The strong side",
+          "items": [
+            "The deltoid ligament resists eversion, the medial malleolus resists the medial shift, and the fibula resists the lateral shift.",
+            "The combination means that an eversion force usually breaks a bone rather than tearing the ligament.",
+            "An isolated deltoid tear is therefore rare, and when it is seen the examiner should look for a second injury."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.2",
+          "title": "The medial clear space",
+          "items": [
+            "The medial clear space is the gap between the medial malleolus and the medial side of the talus.",
+            "It is measured on the mortise view and it should be even and narrow.",
+            "Widening of more than a few millimetres means the deep deltoid has failed and the talus has shifted laterally."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.3",
+          "title": "The proximal fibula",
+          "items": [
+            "An isolated deltoid injury with a normal lateral malleolus should raise the suspicion of a fracture of the proximal fibula.",
+            "That is the Maisonneuve injury, in which the force travels up the interosseous membrane and breaks the fibula near the knee.",
+            "The ankle is the site of the pain and the knee is the site of the fracture, which is why the whole fibula is examined in every ankle injury."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "warn",
+          "label": "Warning: examine the whole fibula",
+          "text": "In every ankle injury the fibula is palpated from the malleolus to the head, because a proximal fracture with an intact ankle mortise produces ankle pain and a normal ankle radiograph."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Sign",
+            "What it means"
+          ],
+          "rows": [
+            [
+              "Medial tenderness after an eversion",
+              "Injury of the deltoid or of the medial malleolus"
+            ],
+            [
+              "Widened medial clear space",
+              "Failure of the deep deltoid with lateral shift of the talus"
+            ],
+            [
+              "Isolated medial injury with a normal ankle radiograph",
+              "Suspicion of a proximal fibular fracture"
+            ],
+            [
+              "Tenderness at the fibular head",
+              "A Maisonneuve injury until proved otherwise"
+            ],
+            [
+              "Deltoid tear with a lateral malleolar fracture",
+              "A ring injury that needs the mortise restored"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The deep deltoid is the primary restraint to the lateral shift of the talus.",
+        "Its rupture widens the medial clear space on the mortise view.",
+        "An isolated deltoid injury suggests a proximal fibular fracture."
+      ],
+      "questions": [
+        "What does a widened medial clear space mean?",
+        "Why should an isolated medial injury raise the suspicion of a proximal fibular fracture?"
+      ]
+    },
+    {
+      "num": 13,
+      "title": "The syndesmosis",
+      "summary": "The tibia and the fibula are held together by a set of ligaments that allow a little movement and resist rotation.<br>Their injury is the high ankle sprain.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "13.1",
+          "title": "The three parts",
+          "items": [
+            "The anterior inferior tibiofibular ligament runs from the tibia to the fibula in front and resists external rotation.",
+            "The posterior inferior tibiofibular ligament is the strongest of the group and holds the back of the joint.",
+            "The interosseous membrane runs between the two bones above the joint and takes the force upwards towards the knee."
+          ]
+        },
+        {
+          "type": "pagebreak"
+        },
+        {
+          "type": "section",
+          "n": "13.2",
+          "title": "The high ankle sprain",
+          "items": [
+            "It is produced by an external rotation of the foot with the leg fixed, as in a ski boot or a tackle.",
+            "The anterior inferior tibiofibular ligament tears first, and the tear may extend into the interosseous membrane.",
+            "The pain is above the ankle joint and the tenderness is between the tibia and the fibula, not over a malleolus."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.3",
+          "title": "Why it is missed",
+          "items": [
+            "The swelling is above the joint, where a sprain is not expected.",
+            "The radiograph often looks normal, because the syndesmosis can be torn without a visible widening.",
+            "The squeeze test and the external rotation test reproduce the pain, and they are the reason the diagnosis is made clinically."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical note: the squeeze test",
+          "text": "The tibia and the fibula are squeezed together above the middle of the leg, and pain at the ankle syndesmosis is a positive test, because the force travels down the interosseous membrane to the injured ligament."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "The lateral sprain",
+            "The high ankle sprain"
+          ],
+          "rows": [
+            [
+              "Mechanism",
+              "Inversion with the foot plantarflexed",
+              "External rotation with the leg fixed"
+            ],
+            [
+              "First structure",
+              "Anterior talofibular ligament",
+              "Anterior inferior tibiofibular ligament"
+            ],
+            [
+              "Site of pain",
+              "In front of and below the lateral malleolus",
+              "Above the joint, between the tibia and the fibula"
+            ],
+            [
+              "Test",
+              "Anterior drawer and talar tilt",
+              "Squeeze test and external rotation test"
+            ],
+            [
+              "Radiograph",
+              "Usually normal or a small avulsion",
+              "Often normal, or a widened tibiofibular clear space"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The syndesmosis is formed by the anterior and posterior inferior tibiofibular ligaments and the interosseous membrane.",
+        "It is injured by external rotation of the foot with the leg fixed.",
+        "The anterior inferior tibiofibular ligament tears first and the radiograph is often normal."
+      ],
+      "questions": [
+        "Why is a syndesmotic injury easily missed?",
+        "Which ligament of the syndesmosis tears first and by what force?"
+      ]
+    },
+    {
+      "num": 14,
+      "title": "The movements and their ranges",
+      "summary": "The ankle moves through about seventy degrees in total, and the range is measured with the knee in two positions.<br>The difference between them is a clinical sign in itself.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "14.1",
+          "title": "The normal range",
+          "items": [
+            "Dorsiflexion is about twenty degrees and plantarflexion is about fifty degrees.",
+            "The total arc is therefore about seventy degrees, and most daily activity uses only part of it.",
+            "Walking needs about ten degrees of dorsiflexion and twenty of plantarflexion, which is why a small loss is often unnoticed until the patient runs or climbs stairs."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.2",
+          "title": "Measuring with the knee straight and flexed",
+          "items": [
+            "The range is measured with the knee extended and then flexed to a right angle.",
+            "The gastrocnemius crosses the knee, so a straight knee tightens it and limits dorsiflexion.",
+            "If the range improves when the knee is flexed, the gastrocnemius is short and the joint itself is not restricted."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.3",
+          "title": "What the difference means",
+          "items": [
+            "A loss of dorsiflexion in both positions points to the joint or the capsule.",
+            "A loss only with the knee straight points to the gastrocnemius, and it is treated with stretching rather than with joint mobilisation.",
+            "That single comparison separates two conditions that look the same when the patient is standing."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the Silfverskiold test",
+          "text": "A comparison of dorsiflexion with the knee straight and with the knee flexed, which separates a tight gastrocnemius from a restriction of the ankle joint itself."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Measurement",
+            "Knee straight",
+            "Knee flexed"
+          ],
+          "rows": [
+            [
+              "Dorsiflexion",
+              "About twenty degrees, less if the calf is tight",
+              "About twenty degrees when the calf is normal"
+            ],
+            [
+              "Plantarflexion",
+              "About fifty degrees",
+              "About fifty degrees"
+            ],
+            [
+              "Structure limiting",
+              "The gastrocnemius and the posterior capsule",
+              "The posterior capsule alone"
+            ],
+            [
+              "What a difference means",
+              "A short gastrocnemius",
+              "A normal joint"
+            ],
+            [
+              "What no difference means",
+              "A joint or capsular restriction",
+              "The same restriction"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The ankle allows about twenty degrees of dorsiflexion and fifty of plantarflexion.",
+        "Dorsiflexion is measured with the knee straight and flexed.",
+        "A range that improves with the knee flexed means a short gastrocnemius, not a stiff joint."
+      ],
+      "questions": [
+        "Why does dorsiflexion improve when the knee is flexed in a patient with a tight calf?",
+        "How much dorsiflexion does walking need?"
+      ]
+    },
+    {
+      "num": 15,
+      "title": "The muscles that move the ankle",
+      "summary": "Four groups move the foot at the ankle, and each group has its own nerve.<br>Testing them against resistance locates the weak muscle and the injured nerve.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "15.1",
+          "title": "The dorsiflexors",
+          "items": [
+            "They are the tibialis anterior, the extensor digitorum longus, the extensor hallucis longus and the peroneus tertius.",
+            "All of them are supplied by the deep fibular nerve.",
+            "They lift the foot and they are the group that fails in a common fibular nerve palsy, producing foot drop."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "15.2",
+          "title": "The plantarflexors",
+          "items": [
+            "They are the gastrocnemius, the soleus, the plantaris, the tibialis posterior, the flexor digitorum longus and the flexor hallucis longus, with the peroneus longus and brevis.",
+            "They are supplied by the tibial nerve, except the peronei, which take the superficial fibular nerve.",
+            "The gastrocnemius and the soleus together form the triceps surae, and they are the main push of walking."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "15.3",
+          "title": "The invertors and the evertors",
+          "items": [
+            "The invertors are the tibialis anterior and the tibialis posterior, with the flexor hallucis longus and the flexor digitorum longus.",
+            "The evertors are the peroneus longus and brevis, with the peroneus tertius and the extensor digitorum longus.",
+            "The peronei are the dynamic guard against inversion, and they are the muscles trained after a lateral sprain."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical note: testing against resistance",
+          "text": "Dorsiflexion against resistance tests the deep fibular nerve, eversion against resistance tests the superficial fibular nerve, and plantarflexion and inversion against resistance test the tibial nerve and the tibialis posterior."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Movement",
+            "Muscles",
+            "Nerve"
+          ],
+          "rows": [
+            [
+              "Dorsiflexion",
+              "Tibialis anterior, extensor digitorum longus, extensor hallucis longus, peroneus tertius",
+              "Deep fibular"
+            ],
+            [
+              "Plantarflexion",
+              "Gastrocnemius, soleus, plantaris, tibialis posterior, flexor digitorum longus, flexor hallucis longus",
+              "Tibial"
+            ],
+            [
+              "Plantarflexion and eversion",
+              "Peroneus longus and brevis",
+              "Superficial fibular"
+            ],
+            [
+              "Inversion",
+              "Tibialis anterior, tibialis posterior, flexor hallucis longus, flexor digitorum longus",
+              "Deep fibular and tibial"
+            ],
+            [
+              "Eversion",
+              "Peroneus longus and brevis, peroneus tertius, extensor digitorum longus",
+              "Superficial and deep fibular"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The dorsiflexors are supplied by the deep fibular nerve.",
+        "The plantarflexors are supplied by the tibial nerve except the peronei.",
+        "Eversion against resistance tests the superficial fibular nerve."
+      ],
+      "questions": [
+        "Which nerve supplies the dorsiflexors and what happens when it fails?",
+        "Which muscles evert the foot and which nerve supplies them?"
+      ]
+    },
+    {
+      "num": 16,
+      "title": "The mechanisms of injury",
+      "summary": "Four mechanisms produce almost every ankle injury, and each one loads a different structure first.<br>Reading the mechanism from the history predicts the examination.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "16.1",
+          "title": "Inversion",
+          "items": [
+            "The foot is plantarflexed and inverted, which is the commonest mechanism in sport.",
+            "The anterior talofibular ligament fails first, then the calcaneofibular, then the posterior talofibular in the severe cases.",
+            "The patient feels a tear on the lateral side and the swelling appears in front of and below the lateral malleolus."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "16.2",
+          "title": "Eversion",
+          "items": [
+            "The foot is forced outwards and the deltoid ligament is stressed.",
+            "The medial malleolus or the fibula usually fractures before the ligament tears, so the tenderness is medial and the radiograph shows a fracture or a widened clear space.",
+            "An isolated deltoid tear suggests a proximal fibular fracture."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "16.3",
+          "title": "External rotation and axial load",
+          "items": [
+            "An external rotation of the foot with the leg fixed tears the anterior inferior tibiofibular ligament and produces the high sprain.",
+            "An axial load drives the talus into the plafond and produces a fracture of the tibial plafond or of the talar dome.",
+            "The mechanism is therefore the first question in the history, and it points to the structure to examine first."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the inversion injury",
+          "text": "The commonest ankle injury, in which a plantarflexed and inverted foot tears the lateral ligaments in the order anterior talofibular, calcaneofibular, posterior talofibular."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Mechanism",
+            "Structure injured first",
+            "Clinical clue"
+          ],
+          "rows": [
+            [
+              "Inversion in plantarflexion",
+              "Anterior talofibular ligament",
+              "Tenderness in front of the lateral malleolus"
+            ],
+            [
+              "Inversion in dorsiflexion",
+              "Calcaneofibular ligament",
+              "Tenderness below the lateral malleolus"
+            ],
+            [
+              "Eversion",
+              "Deltoid ligament or medial malleolus",
+              "Medial tenderness, widened medial clear space"
+            ],
+            [
+              "External rotation",
+              "Anterior inferior tibiofibular ligament",
+              "Pain above the joint, positive squeeze test"
+            ],
+            [
+              "Axial loading",
+              "Tibial plafond or talar dome",
+              "Central pain, intra-articular fracture"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Inversion in plantarflexion tears the anterior talofibular ligament first.",
+        "Eversion usually breaks the medial malleolus rather than the deltoid ligament.",
+        "External rotation tears the anterior inferior tibiofibular ligament and produces the high sprain."
+      ],
+      "questions": [
+        "Why does an inversion injury tear the ligaments in a fixed order?",
+        "Which mechanism produces a high ankle sprain?"
+      ]
+    },
+    {
+      "num": 17,
+      "title": "The fractures and the Weber classification",
+      "summary": "The ankle breaks in the same patterns as it sprains, and the level of the fibular fracture tells the mechanism.<br>The Weber system links the two.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "17.1",
+          "title": "Type A",
+          "items": [
+            "The fracture is below the syndesmosis.",
+            "It comes from an inversion force and the syndesmosis is intact.",
+            "The prognosis is good because the mortise stays congruent."
+          ]
+        },
+        {
+          "type": "pagebreak"
+        },
+        {
+          "type": "section",
+          "n": "17.2",
+          "title": "Type B",
+          "items": [
+            "The fracture is at the level of the syndesmosis.",
+            "It comes from an external rotation, and the syndesmosis may be partly torn.",
+            "It is the commonest type, and the stability depends on the state of the syndesmosis."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "17.3",
+          "title": "Type C",
+          "items": [
+            "The fracture is above the syndesmosis.",
+            "It comes from a more severe external rotation with a syndesmotic disruption.",
+            "The mortise is unstable and the treatment has to restore both the fibular length and the syndesmosis."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical note: the posterior malleolus",
+          "text": "A posterior malleolar fracture is produced by the avulsion of the posterior inferior tibiofibular ligament or by the impaction of the talus, and a fragment that involves more than a quarter of the articular surface usually needs fixation."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Type",
+            "Level of the fibular fracture",
+            "Mechanism and stability"
+          ],
+          "rows": [
+            [
+              "A",
+              "Below the syndesmosis",
+              "Inversion, syndesmosis intact, stable"
+            ],
+            [
+              "B",
+              "At the syndesmosis",
+              "External rotation, syndesmosis possibly torn, variable"
+            ],
+            [
+              "C",
+              "Above the syndesmosis",
+              "Severe external rotation, syndesmosis disrupted, unstable"
+            ],
+            [
+              "Posterior malleolus",
+              "The posterior tibial lip",
+              "Avulsion or impaction, needs fixation above a quarter of the surface"
+            ],
+            [
+              "Maisonneuve",
+              "Proximal fibula",
+              "External rotation with a medial injury, the ankle radiograph may look normal"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The Weber classification links the level of the fibular fracture to the mechanism.",
+        "Type A is below the syndesmosis, type B at it and type C above it.",
+        "A posterior malleolar fragment above a quarter of the surface needs fixation."
+      ],
+      "questions": [
+        "What does the level of the fibular fracture in the Weber classification indicate?",
+        "Why does a Maisonneuve injury show ankle pain with a normal ankle radiograph?"
+      ]
+    },
+    {
+      "num": 18,
+      "title": "The clinical assessment and the Ottawa rules",
+      "summary": "The history gives the mechanism and the examination locates the torn structure.<br>The Ottawa rules decide who needs a radiograph.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "18.1",
+          "title": "The history",
+          "items": [
+            "The first questions are the mechanism and whether the patient could bear weight immediately after the injury.",
+            "A patient who could not take four steps at the time of the injury and cannot take them in the department is more likely to have a fracture.",
+            "The direction of the force, the sound heard and the speed of the swelling all point to the structure involved."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "18.2",
+          "title": "The Ottawa ankle rules",
+          "items": [
+            "An ankle radiograph is indicated if there is pain near the malleoli and tenderness at the posterior edge or the tip of either malleolus, or an inability to bear weight for four steps.",
+            "A foot radiograph is indicated if there is pain in the midfoot with tenderness at the navicular or the base of the fifth metatarsal, or an inability to bear weight.",
+            "The rules reduce unnecessary radiographs without missing the fractures that matter."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "18.3",
+          "title": "The examination and the imaging",
+          "items": [
+            "The examination records the site of tenderness, the swelling, the range and the stability.",
+            "The anterior drawer tests the anterior talofibular ligament, the talar tilt tests the calcaneofibular, and the squeeze and external rotation tests examine the syndesmosis.",
+            "Stress radiographs and magnetic resonance imaging are used for suspected instability, an osteochondral lesion, a peroneal tendon tear or a syndesmotic injury that the radiograph does not show."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "warn",
+          "label": "Warning: the whole fibula",
+          "text": "The Ottawa rules decide the ankle radiograph, but they do not exclude a proximal fibular fracture, so the fibular head is palpated in every injured ankle."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Step",
+            "What it establishes"
+          ],
+          "rows": [
+            [
+              "Mechanism from the history",
+              "The structure to examine first"
+            ],
+            [
+              "Ability to bear weight",
+              "The likelihood of a fracture"
+            ],
+            [
+              "Palpation of both malleoli and the whole fibula",
+              "The site of the injury and a proximal fracture"
+            ],
+            [
+              "Anterior drawer and talar tilt",
+              "The state of the lateral ligaments"
+            ],
+            [
+              "Squeeze and external rotation tests",
+              "The state of the syndesmosis"
+            ],
+            [
+              "Ottawa rules and the radiograph",
+              "Whether imaging is needed at all"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The Ottawa ankle rules decide the radiograph from the tenderness and the ability to bear weight.",
+        "The anterior drawer tests the anterior talofibular ligament and the talar tilt the calcaneofibular.",
+        "The squeeze and external rotation tests examine the syndesmosis and the whole fibula is always palpated."
+      ],
+      "questions": [
+        "What are the Ottawa ankle rules used for?",
+        "Which tests examine the lateral ligaments and which examine the syndesmosis?"
+      ]
+    },
+    {
+      "num": 19,
+      "title": "The treatment and the return to sport",
+      "summary": "Treatment follows the grade and the structure injured, and the rehabilitation matters as much as the protection.<br>A healed ligament without control gives way again.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "19.1",
+          "title": "Grades one and two",
+          "items": [
+            "The treatment is functional: early movement, protection with a brace, proprioceptive training and peroneal strengthening.",
+            "Weight bearing is allowed as the pain allows, and the aim is to restore the range and the control of the joint.",
+            "Most patients return to sport within a few weeks, and the rehabilitation is what prevents the recurrence."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "19.2",
+          "title": "Grade three and recurrent instability",
+          "items": [
+            "Immobilisation or surgical repair is reserved for the complete tear and for the ankle that keeps giving way.",
+            "The decision depends on the demands of the patient and on the state of the mortise rather than on the grade alone.",
+            "A widened mortise, a syndesmotic disruption or a displaced fragment changes the plan towards restoring the anatomy."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "19.3",
+          "title": "The syndesmosis and the fracture",
+          "items": [
+            "A syndesmotic injury needs a longer protection because the ligament heals slowly and the mortise has to stay reduced.",
+            "A fracture is treated by restoring the length and the rotation of the fibula and by fixing a large posterior fragment.",
+            "In every case the aim is the same: a congruent mortise, a stable syndesmosis and a foot that is controlled by its muscles."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Returning an athlete to sport as soon as the pain has gone. The ligament may be healed while the control of the joint is not, and the ankle then gives way again."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Grade or injury",
+            "Protection",
+            "Rehabilitation"
+          ],
+          "rows": [
+            [
+              "Grade one",
+              "A brace for a short period",
+              "Early movement and proprioception"
+            ],
+            [
+              "Grade two",
+              "A brace and reduced activity",
+              "Proprioception and peroneal strengthening"
+            ],
+            [
+              "Grade three",
+              "Immobilisation or repair",
+              "A staged return with control work"
+            ],
+            [
+              "Recurrent instability",
+              "Considered for repair",
+              "Long proprioceptive programme"
+            ],
+            [
+              "Syndesmotic injury",
+              "Longer protection, sometimes a screw",
+              "Strength and control after union"
+            ],
+            [
+              "Fracture",
+              "Restoration of the fibula and fixation of a large fragment",
+              "Range, strength and gait"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Treatment follows the grade and the structure injured.",
+        "Grades one and two are functional: early movement, proprioception and peroneal strengthening.",
+        "Grade three, a widened mortise or a displaced fragment point to immobilisation or repair."
+      ],
+      "questions": [
+        "Why is proprioceptive training part of the treatment of every grade?",
+        "What decides the treatment of a grade three injury?"
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "part": 1,
+      "title": "The ankle joint as a hinge in a box",
+      "answers": [
+        "Because the talus is gripped on three sides by the tibial plafond and the two malleoli, so it can turn but cannot slide out without a ligament failing or a malleolus breaking.",
+        "The tibia carries the weight through the plafond and the medial malleolus, and the fibula forms the lateral wall of the box."
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The articular surfaces",
+      "answers": [
+        "Because the talar dome is wider in front than behind and the anterior part of the dome enters the mortise as the foot dorsiflexes, so the fit becomes tighter.",
+        "The lateral malleolus reaches about one centimetre lower than the medial one, and that produces the oblique line of the ankle joint."
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The shape of the mortise and the mortise view",
+      "answers": [
+        "Because the narrow posterior part of the talar dome sits in the mortise and the fit is loose, so the talus can tilt and the lateral ligaments take the strain.",
+        "It shows the joint line in its full width, so the clear space between the talus and each malleolus can be measured and any widening from a ligament injury is seen."
+      ]
+    },
+    {
+      "part": 4,
+      "title": "The axis of movement and the joint line",
+      "answers": [
+        "Because the axis of the joint is oblique rather than transverse, so the movement cannot be pure and a small rotation is built into it.",
+        "At the tip of the medial malleolus, and about one centimetre above the tip of the lateral malleolus."
+      ]
+    },
+    {
+      "part": 5,
+      "title": "The capsule, the synovium and the limits of movement",
+      "answers": [
+        "Because the capsule is thin and there is no significant bursa, so the fluid spreads through the cavity and bulges on both sides of the joint.",
+        "Dorsiflexion is limited by the calf muscles and the posterior capsule, and plantarflexion by the anterior capsule and the extensor tendons."
+      ]
+    },
+    {
+      "part": 6,
+      "title": "What holds the ankle: bones, ligaments and muscles",
+      "answers": [
+        "Because the deltoid ligament is strong and the medial malleolus is the weaker part of the same ring, so the bone gives way first.",
+        "Because the ligaments heal but the reflex control of the peroneal muscles does not return by itself, and without it the ankle gives way again."
+      ]
+    },
+    {
+      "part": 7,
+      "title": "The lateral ligament complex",
+      "answers": [
+        "The anterior talofibular ligament, because it is the shortest and the weakest of the three and it is tight in plantarflexion, the position of the inversion injury.",
+        "Because the torn ligaments lie there, outside the capsule and just under the skin, so the blood collects in that hollow."
+      ]
+    },
+    {
+      "part": 8,
+      "title": "The anterior talofibular ligament",
+      "answers": [
+        "Because the anterior talofibular ligament is tight in plantarflexion, so a tear shows as a forward shift of the talus in that position.",
+        "It resists the forward shift of the talus under the tibia, which is the movement the anterior drawer test measures."
+      ]
+    },
+    {
+      "part": 9,
+      "title": "The calcaneofibular ligament",
+      "answers": [
+        "Because the ligament crosses both joints, so a tear allows abnormal movement at the subtalar joint and not only at the ankle.",
+        "The calcaneofibular ligament, and a positive test shows that the talus tilts inside the mortise because that ligament no longer holds it."
+      ]
+    },
+    {
+      "part": 10,
+      "title": "The posterior talofibular ligament",
+      "answers": [
+        "Because the fragment carries part of the articular surface of the tibia, and a large fragment has to be fixed to restore a congruent joint.",
+        "A grade three injury with mechanical instability, because the capsule goes with them and the talus is no longer held in the mortise."
+      ]
+    },
+    {
+      "part": 11,
+      "title": "The deltoid ligament",
+      "answers": [
+        "The deep part, the anterior tibiotalar ligament, which is short and strong and resists the lateral shift and the tilt of the talus.",
+        "The navicular, with the spring ligament, and the sustentaculum tali of the calcaneus."
+      ]
+    },
+    {
+      "part": 12,
+      "title": "The deep deltoid and the medial clear space",
+      "answers": [
+        "That the deep part of the deltoid ligament has failed and the talus has shifted laterally out of the mortise.",
+        "Because the ring of the ankle cannot break at one point alone, so a medial injury with an intact lateral malleolus suggests the break is above, at the proximal fibula."
+      ]
+    },
+    {
+      "part": 13,
+      "title": "The syndesmosis",
+      "answers": [
+        "Because the swelling and the pain are above the joint where a sprain is not expected, and the radiograph is often normal.",
+        "The anterior inferior tibiofibular ligament, torn by an external rotation of the foot with the leg fixed."
+      ]
+    },
+    {
+      "part": 14,
+      "title": "The movements and their ranges",
+      "answers": [
+        "Because the gastrocnemius crosses the knee, so flexing the knee slackens it and removes its pull on the ankle.",
+        "About ten degrees, which is why a small loss of dorsiflexion is often noticed only when the patient runs or climbs stairs."
+      ]
+    },
+    {
+      "part": 15,
+      "title": "The muscles that move the ankle",
+      "answers": [
+        "The deep fibular nerve, and its failure produces foot drop, because the dorsiflexors can no longer lift the foot.",
+        "The peroneus longus and brevis, with the peroneus tertius and the extensor digitorum longus, supplied by the superficial and the deep fibular nerves."
+      ]
+    },
+    {
+      "part": 16,
+      "title": "The mechanisms of injury",
+      "answers": [
+        "Because the three ligaments differ in length and strength and each is tight in a different position, so the weakest and tightest one fails first and the next takes the load.",
+        "An external rotation of the foot with the leg fixed, which tears the anterior inferior tibiofibular ligament first."
+      ]
+    },
+    {
+      "part": 17,
+      "title": "The fractures and the Weber classification",
+      "answers": [
+        "The mechanism and the state of the syndesmosis, because a fracture below the syndesmosis leaves it intact while one above it means it is disrupted.",
+        "Because the fibula breaks near the knee while the ankle mortise stays intact, so the ankle is painful from the ligament injury but shows no fracture."
+      ]
+    },
+    {
+      "part": 18,
+      "title": "The clinical assessment and the Ottawa rules",
+      "answers": [
+        "To decide whether an ankle radiograph is needed, using the site of the tenderness and the ability to bear weight for four steps.",
+        "The anterior drawer and the talar tilt examine the lateral ligaments, and the squeeze and external rotation tests examine the syndesmosis."
+      ]
+    },
+    {
+      "part": 19,
+      "title": "The treatment and the return to sport",
+      "answers": [
+        "Because the reflex control of the peroneal muscles does not return with healing alone, and without it a healed ankle gives way again.",
+        "The demands of the patient and the state of the mortise rather than the grade alone, with a widened mortise or a displaced fragment pointing to repair."
+      ]
+    }
+  ],
+  "answer_intro": "Each group gives the anatomical explanation for the two self-test questions in its part."
+}

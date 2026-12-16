@@ -1,0 +1,1522 @@
+{
+  "meta": {
+    "subject": "Anatomy",
+    "chapter": "Lower Limb",
+    "chapter_no": 2,
+    "part": 2,
+    "lesson": 8,
+    "part_lessons": 16,
+    "title": "The posterior compartment: the superficial flexors",
+    "footer_left": "MYE_N  Anatomy ch2 p2 L8"
+  },
+  "intro_box": {
+    "kind": "def",
+    "label": "How to study this lesson",
+    "text": "Read the superficial and the deep layers separately, then follow the tendon that turns behind the medial malleolus. The clinical examples are for anatomy study, not a substitute for patient assessment."
+  },
+  "contents": [
+    [
+      "1 The walls and the two layers",
+      "10 The tennis leg"
+    ],
+    [
+      "2 The gastrocnemius",
+      "11 Calf pain and the deep veins"
+    ],
+    [
+      "3 The soleus",
+      "12 The calf pump"
+    ],
+    [
+      "4 The plantaris",
+      "13 Standing, walking and the push-off"
+    ],
+    [
+      "5 The calcaneal tendon",
+      "14 The nerve and the vessels of the compartment"
+    ],
+    [
+      "6 The bursae and the heel",
+      "15 Surface anatomy and examination of the calf"
+    ],
+    [
+      "7 Rupture of the calcaneal tendon",
+      "16 Answering questions about this region"
+    ],
+    [
+      "8 Testing the rupture",
+      "17 Consolidate the calf"
+    ]
+  ],
+  "parts": [
+    {
+      "num": 1,
+      "title": "The walls and the two layers",
+      "summary": "The superficial posterior compartment is the largest of the four.<br>It holds the three muscles that make the calf, and it is built in two layers that are easy to separate once the deep fascia is opened.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "1.1",
+          "title": "Place the compartment",
+          "items": [
+            "The superficial posterior compartment lies behind the deep transverse septum, which separates it from the deep posterior compartment. Behind, it is bounded by the deep fascia of the leg.",
+            "Its anterior wall is the transverse intermuscular septum running between the tibia and the fibula behind the deep muscles. Its medial and lateral walls are the deep fascia and the posterior intermuscular septa.",
+            "Above, the compartment is continuous with the popliteal fossa between the heads of the gastrocnemius. Below, it narrows into the calcaneal tendon."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.2",
+          "title": "Name the two layers",
+          "items": [
+            "The superficial layer is the gastrocnemius and the soleus, with the small plantaris between them. Together the gastrocnemius and the soleus form the triceps surae.",
+            "The deep layer is the deep posterior compartment, which lies on the bones and sends its tendons behind the medial malleolus. The transverse septum separates the two layers.",
+            "The separation matters because the two layers have different nerves of supply in part, different actions and different clinical problems. Keeping them apart in the description keeps the findings apart too.",
+            "Read the scheme from the surface inwards: the two heads of the gastrocnemius, the soleus beneath them, and the tendon they share. The deep layer is a separate compartment, not a part of this one."
+          ]
+        },
+        {
+          "type": "figure",
+          "num": "1.1",
+          "src": "figs/calf-layers.png",
+          "caption": "The two layers of the posterior compartment (section 1.2). Coronal scheme from the knee to the calcaneus, medial side to the left.",
+          "takeaway": "Gastrocnemius and soleus form the superficial layer and insert through the calcaneal tendon. The deep layer lies on the bones and sends its tendons behind the medial malleolus."
+        },
+        {
+          "type": "section",
+          "n": "1.3",
+          "title": "Note the supply",
+          "items": [
+            "The compartment is supplied by the tibial nerve, which gives branches to the gastrocnemius, the soleus and the plantaris. The posterior tibial and fibular arteries supply it through their muscular branches.",
+            "The tibial nerve enters the back of the leg between the heads of the gastrocnemius, then passes beneath the soleal arch. That passage is the reason the arch appears in almost every account of this region.",
+            "The compartment is the compartment of plantarflexion. Its muscles lift the heel and stand the body on the toes, and they are the strongest muscle group of the lower limb."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: triceps surae",
+          "text": "The gastrocnemius and the soleus together, named for the three heads of the group: two from the gastrocnemius and one from the soleus."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Layer",
+            "Muscles",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Superficial",
+              "Gastrocnemius, soleus, plantaris",
+              "Plantarflexion, knee flexion, postural control"
+            ],
+            [
+              "Deep",
+              "Tibialis posterior, flexor digitorum longus, flexor hallucis longus",
+              "Toe flexion, arch support, ankle control"
+            ],
+            [
+              "Separating wall",
+              "Transverse intermuscular septum",
+              "Keeps the two layers apart"
+            ],
+            [
+              "Roof",
+              "Deep fascia of the leg",
+              "Closed above, narrows below into the tendon"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The superficial compartment is the largest of the four.",
+        "The transverse septum separates it from the deep layer.",
+        "It opens above into the popliteal fossa and narrows below into the tendon."
+      ],
+      "questions": [
+        "Why is the compartment described as continuous with the popliteal fossa above?",
+        "What separates the superficial from the deep layer?"
+      ]
+    },
+    {
+      "num": 2,
+      "title": "The gastrocnemius",
+      "summary": "The gastrocnemius forms the visible bulk of the calf.<br>It has two heads, and it is the only muscle of the group that crosses the knee as well as the ankle.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "2.1",
+          "title": "Place the two heads",
+          "items": [
+            "The medial head is the larger. It arises from the posterior surface of the medial femoral condyle and from the capsule of the knee.",
+            "The lateral head arises from the lateral surface of the lateral condyle and from the lateral epicondyle. A small sesamoid, the fabella, lies in the lateral head in a minority of people.",
+            "The two heads join in the middle of the calf and the muscle becomes a broad aponeurosis that fuses with the tendon of the soleus to form the calcaneal tendon."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.2",
+          "title": "Explain the two joints",
+          "items": [
+            "The gastrocnemius flexes the knee and plantarflexes the ankle. Because it crosses both, it is most effective when the knee is extended, where it is at its longest.",
+            "That is why it is a weak flexor of the knee in standing, and why it is stretched in a straight leg raise. The position of the knee changes what the muscle can do at the ankle.",
+            "Its action at the knee also explains why a rupture of the tendon affects the ankle more than the knee: the soleus, which crosses only the ankle, is still present, but it is the smaller contributor to a fast push-off."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.3",
+          "title": "Recognise the medial head",
+          "items": [
+            "The medial head is larger and stronger and reaches further distally. It is the head most often involved in the tennis leg, the tear of the medial head of the gastrocnemius in the middle aged athlete.",
+            "The tear happens when the muscle is working with the knee extended, which is the position in which it is stretched and most loaded. The medial head takes more of that load.",
+            "The gastrocnemius is the fast component of plantarflexion. It works in push-off and jumping and produces the greatest part of the force in sprinting."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Medial head",
+            "Lateral head"
+          ],
+          "rows": [
+            [
+              "Origin",
+              "Posterior medial femoral condyle and capsule",
+              "Lateral condyle and lateral epicondyle"
+            ],
+            [
+              "Size",
+              "Larger, reaches further distally",
+              "Smaller"
+            ],
+            [
+              "Notable feature",
+              "Site of the tennis leg tear",
+              "May contain the fabella"
+            ],
+            [
+              "Action",
+              "Knee flexion and plantarflexion",
+              "Knee flexion and plantarflexion"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The gastrocnemius has two heads and crosses two joints.",
+        "It is most effective with the knee extended.",
+        "The medial head is the site of the tennis leg."
+      ],
+      "questions": [
+        "Why is the gastrocnemius most effective with the knee extended?",
+        "Why does a rupture of the calcaneal tendon not abolish knee flexion?"
+      ]
+    },
+    {
+      "num": 3,
+      "title": "The soleus",
+      "summary": "The soleus lies deep to the gastrocnemius and is the muscle of standing.<br>Its arch is also the passage for the tibial nerve and the posterior tibial vessels.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "3.1",
+          "title": "Place the muscle and the arch",
+          "items": [
+            "The soleus arises from the posterior surface of the head and upper third of the fibula, from the soleal line and the middle third of the medial border of the tibia, and from a fibrous arch between the two bones.",
+            "That arch is the soleal arch. The tibial nerve and the posterior tibial vessels pass beneath it, which is why the arch is a boundary as well as an origin.",
+            "The muscle is broad and flat. Its tendon forms the deeper part of the calcaneal tendon and inserts on the middle part of the posterior surface of the calcaneus."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.2",
+          "title": "Explain the postural role",
+          "items": [
+            "The soleus contains a high proportion of slow fibres. It is continuously active in standing, preventing the body from falling forwards at the ankle.",
+            "That continuous activity is why it gives the calf its endurance, and why it is the muscle that keeps the tibia from rotating forwards over a fixed foot.",
+            "It acts on the ankle only. That is why it is the plantarflexor that works with the knee flexed, when the gastrocnemius is slack."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.3",
+          "title": "Use it in the examination",
+          "items": [
+            "The soleus is tested by the single leg heel raise with the knee flexed. Flexing the knee takes the gastrocnemius out of the movement and leaves the soleus to do the work.",
+            "It is the muscle most often involved in the chronic exertional compartment syndrome of the deep posterior compartment, and its hypertrophy is one of the described causes of popliteal artery entrapment.",
+            "Both facts follow from its position: it lies against the deep structures, and its enlargement narrows the space those structures occupy."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: soleal arch",
+          "text": "The fibrous arch between the tibia and the fibula from which the soleus arises, and beneath which the tibial nerve and posterior tibial vessels pass."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Test",
+            "Position",
+            "Muscle tested"
+          ],
+          "rows": [
+            [
+              "Heel raise, knee straight",
+              "Standing on one leg",
+              "Gastrocnemius and soleus together"
+            ],
+            [
+              "Heel raise, knee flexed",
+              "Standing with the knee bent",
+              "Soleus"
+            ],
+            [
+              "Resisted plantarflexion, knee straight",
+              "Sitting with the knee extended",
+              "Gastrocnemius"
+            ],
+            [
+              "Resisted plantarflexion, knee flexed",
+              "Sitting with the knee bent",
+              "Soleus"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The soleus acts on the ankle only and is the muscle of standing.",
+        "The soleal arch is the passage of the nerve and vessels.",
+        "The flexed knee heel raise tests it alone."
+      ],
+      "questions": [
+        "Why does flexing the knee isolate the soleus in a heel raise?",
+        "Why does soleus hypertrophy narrow the space for the tibial nerve and vessels?"
+      ]
+    },
+    {
+      "num": 4,
+      "title": "The plantaris",
+      "summary": "The plantaris is a small muscle with a very long tendon.<br>Its function is negligible, and its clinical importance is considerable.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "4.1",
+          "title": "Place the muscle",
+          "items": [
+            "The plantaris arises from the lower part of the lateral supracondylar line of the femur and from the oblique popliteal ligament. Its belly lies between the heads of the gastrocnemius.",
+            "Its tendon runs down between the gastrocnemius and the soleus and inserts on the posterior surface of the calcaneus medial to the calcaneal tendon, or blends with the deep fascia of the ankle.",
+            "It is absent in about seven per cent of limbs. Its presence is therefore a normal variation in either direction, which is worth stating before it appears in a report."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.2",
+          "title": "Explain why it matters",
+          "items": [
+            "Its action is a weak plantarflexion and a weak knee flexion. Functionally it can be ignored, and it can be harvested as a tendon graft without a functional loss.",
+            "That is why it is used in the reconstruction of the lateral ligaments of the ankle and of the tendons of the hand. A muscle with no essential function is a source of graft material.",
+            "Its clinical importance lies in its injuries. The plantaris tendon can rupture with a sudden pain in the calf that mimics a deep vein thrombosis, and it can cause persistent posteromedial calf pain when compressed between the gastrocnemius and the soleus."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.3",
+          "title": "Use it as a landmark",
+          "items": [
+            "The plantaris is a landmark in the posterior approach to the knee. Its tendon is identified between the two heads of the gastrocnemius before the vessels are dissected.",
+            "Its long tendon and small belly make it an example of a muscle that has lost most of its function, and it is one of the muscles that vary most in presence and attachments.",
+            "A structure that varies and does little is still worth knowing, because it is the one that produces a mimic."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Detail",
+            "Consequence"
+          ],
+          "rows": [
+            [
+              "Origin",
+              "Lateral supracondylar line, oblique popliteal ligament",
+              "Belly between the gastrocnemius heads"
+            ],
+            [
+              "Tendon",
+              "Long and slender, medial to the calcaneal tendon",
+              "Usable as a graft"
+            ],
+            [
+              "Presence",
+              "Absent in about seven per cent of limbs",
+              "A normal variation"
+            ],
+            [
+              "Injury",
+              "Tendon rupture, compression between the two layers",
+              "Calf pain that mimics a thrombosis"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The plantaris is small, variable and expendable.",
+        "Its tendon is a graft source.",
+        "Its rupture mimics a thrombosis."
+      ],
+      "questions": [
+        "Why can the plantaris be harvested without a functional loss?",
+        "Why does a plantaris rupture mimic a deep vein thrombosis?"
+      ]
+    },
+    {
+      "num": 5,
+      "title": "The calcaneal tendon",
+      "summary": "The calcaneal tendon is the thickest and strongest tendon in the body.<br>Its structure explains both its strength and the place where it fails.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "5.1",
+          "title": "Describe its formation",
+          "items": [
+            "The tendon is formed by the fusion of the tendons of the gastrocnemius and the soleus. It inserts on the middle part of the posterior surface of the calcaneus, about two centimetres above the lower border.",
+            "Its fibres are not parallel. The tendon rotates as it descends, so the fibres of the gastrocnemius come to lie posterolaterally and those of the soleus anteromedially.",
+            "That rotation gives the tendon its ability to store and release the elastic energy of the gait. It is a spring as well as a rope."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.2",
+          "title": "Explain the paratenon",
+          "items": [
+            "The tendon is surrounded by a paratenon rather than a synovial sheath. The paratenon is a thin layer of loose connective tissue that allows the tendon to glide.",
+            "It is the site of the inflammation in Achilles paratendinopathy. That is a different structure from the tendon itself, which is why the two conditions are described separately.",
+            "The tendon is not covered by muscle on its posterior surface, so it can be palpated along its whole length. A structure that can be felt along its whole length can be examined for a gap."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.3",
+          "title": "Explain the blood supply",
+          "items": [
+            "The blood supply comes from the muscular branches at the musculotendinous junction, from the vessels of the paratenon and from the vessels of the calcaneal insertion.",
+            "The zone two to six centimetres above the insertion is the least vascular. That watershed is the site of the rupture and of the degenerative tendinopathy.",
+            "A tendon with three sources and one poor zone fails at the poor zone. That single sentence links the anatomy to the clinical picture."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Detail",
+            "Consequence"
+          ],
+          "rows": [
+            [
+              "Formation",
+              "Tendons of gastrocnemius and soleus",
+              "The strongest tendon of the body"
+            ],
+            [
+              "Insertion",
+              "Middle of the posterior calcaneus, two centimetres above the lower border",
+              "Palpable to its end"
+            ],
+            [
+              "Covering",
+              "Paratenon, not a synovial sheath",
+              "Site of paratendinopathy"
+            ],
+            [
+              "Blood supply",
+              "Musculotendinous junction, paratenon, insertion",
+              "A watershed two to six centimetres above the insertion"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The calcaneal tendon is the strongest in the body.",
+        "Its fibres rotate as it descends, so it stores energy.",
+        "It inserts two centimetres above the lower border of the calcaneus."
+      ],
+      "questions": [
+        "Why is the tendon described as a spring as well as a rope?",
+        "Why does the tendon fail at a predictable level?"
+      ]
+    },
+    {
+      "num": 6,
+      "title": "The bursae and the heel",
+      "summary": "Two bursae lie near the insertion, and each has its own clinical problem.<br>Both are related to the calcaneal tuberosity.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "6.1",
+          "title": "Place the two bursae",
+          "items": [
+            "The retrocalcaneal bursa lies between the tendon and the upper part of the calcaneal tuberosity. The subcutaneous calcaneal bursa lies between the tendon and the skin.",
+            "Their inflammation produces the retrocalcaneal bursitis and the pump bump. The two are distinguished by depth: one is deep to the tendon, the other is superficial to it.",
+            "A prominent posterosuperior tuberosity is associated with both, and it is described as the Haglund deformity. A bony prominence that presses on a bursa produces a bursitis."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.2",
+          "title": "Examine the heel",
+          "items": [
+            "Palpation from both sides of the tendon separates the two bursae. Tenderness deep to the tendon, felt by pinching from the sides, points to the retrocalcaneal bursa.",
+            "Tenderness on the skin side points to the subcutaneous bursa. The distinction is made with the fingers, not with the history.",
+            "The tendon itself lies between the two. A tender tendon is a third possibility, and it is examined by palpating along its length rather than at the heel."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.3",
+          "title": "Keep the three apart",
+          "items": [
+            "Three structures share the back of the heel: the tendon, the retrocalcaneal bursa and the subcutaneous bursa. Each has a different site, and each has a different name in a report.",
+            "Naming the structure is what makes the examination useful. A note that says the heel is tender is not the same as a note that says the tendon is tender.",
+            "The anatomy of the heel is small and crowded. That is exactly why the names matter."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "Position",
+            "Problem"
+          ],
+          "rows": [
+            [
+              "Calcaneal tendon",
+              "Between the two bursae",
+              "Tendinopathy, rupture"
+            ],
+            [
+              "Retrocalcaneal bursa",
+              "Between tendon and tuberosity",
+              "Retrocalcaneal bursitis"
+            ],
+            [
+              "Subcutaneous calcaneal bursa",
+              "Between tendon and skin",
+              "Pump bump"
+            ],
+            [
+              "Posterosuperior tuberosity",
+              "Upper part of the calcaneal tuberosity",
+              "Haglund deformity"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The tendon has a paratenon, not a synovial sheath.",
+        "The watershed is two to six centimetres above the insertion.",
+        "That zone is where it ruptures and degenerates."
+      ],
+      "questions": [
+        "How can the two bursae be distinguished on examination?",
+        "Why is a prominent posterosuperior tuberosity associated with bursitis?"
+      ]
+    },
+    {
+      "num": 7,
+      "title": "Rupture of the calcaneal tendon",
+      "summary": "The rupture happens in the middle aged athlete, usually in a racket sport, with a sudden push-off.<br>The mechanism and the state of the tendon both matter.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "7.1",
+          "title": "Describe the event",
+          "items": [
+            "The patient feels a blow on the back of the ankle and may hear a snap. Turning round to see who struck them is part of the story, because the sensation of a blow is produced by the tendon itself.",
+            "The patient cannot stand on tiptoe. That single functional loss is the most useful question, because it tests the whole muscle-tendon unit at once.",
+            "The tendon is tender and there is a gap. The gap is felt about five centimetres above the insertion, and the tendon loses its tension."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.2",
+          "title": "Explain why the tendon fails",
+          "items": [
+            "The rupture is more common in a tendon that has been degenerated by age, by repeated loading, and by drugs such as fluoroquinolone antibiotics or steroids.",
+            "The histological change is a disorganisation of the collagen. The rupture therefore happens through the diseased segment rather than through a healthy one.",
+            "That is why the injury can follow a movement the patient has performed many times. The load did not change; the tendon did."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.3",
+          "title": "Place the rupture at the watershed",
+          "items": [
+            "The zone two to six centimetres above the insertion has the poorest blood supply. It is also the zone where the tendon's fibres are most twisted.",
+            "A poor blood supply and a twisted fibre pattern meet at the same level, and that level is where the rupture occurs. The clinical picture and the anatomy agree on the site.",
+            "The gap is felt at the same level for the same reason. Palpation is not finding a random depression; it is finding the weak segment."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Accepting a normal radiograph as the answer to a painful calf that cannot lift the heel. The radiograph shows bone, and the injury is in the tendon."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Detail",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "Typical patient",
+              "Middle aged athlete, racket sport",
+              "The tendon is already degenerated"
+            ],
+            [
+              "Mechanism",
+              "Sudden push-off with the knee extended",
+              "The gastrocnemius is at full stretch"
+            ],
+            [
+              "Sensation",
+              "A blow on the back of the ankle",
+              "The tendon itself produces the feeling"
+            ],
+            [
+              "Site",
+              "Two to six centimetres above the insertion",
+              "The watershed and the twist coincide"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Two bursae lie near the insertion.",
+        "The retrocalcaneal one is deep to the tendon.",
+        "The subcutaneous one produces the pump bump."
+      ],
+      "questions": [
+        "Why does the patient describe a blow rather than a tear?",
+        "Why does the rupture occur in a degenerated tendon rather than a healthy one?"
+      ]
+    },
+    {
+      "num": 8,
+      "title": "Testing the rupture",
+      "summary": "Three findings confirm the diagnosis at the bedside.<br>Each follows from the anatomy of the muscle-tendon unit.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "8.1",
+          "title": "Use the Thompson test",
+          "items": [
+            "The patient lies prone with the foot free. The calf is squeezed, and in a normal leg the foot plantarflexes because the squeeze shortens the muscle and pulls on the tendon.",
+            "When the tendon is completely ruptured the foot does not move. The squeeze has nothing to transmit its force to.",
+            "The test is positive only for a complete rupture. A partial tear may still transmit enough force to move the foot."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.2",
+          "title": "Feel for the gap",
+          "items": [
+            "The tendon is palpated along its whole length, which is possible because no muscle covers its posterior surface. A gap is felt about five centimetres above the insertion.",
+            "The gap is best felt with the knee flexed and the ankle relaxed. In that position the two ends separate and the depression is obvious.",
+            "A gap that is not felt does not exclude a rupture. Swelling and blood can fill the defect in the early hours."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.3",
+          "title": "Test the heel raise",
+          "items": [
+            "The patient is asked to stand on tiptoe on the affected leg. A complete rupture makes this impossible.",
+            "The single leg heel raise is the functional test, and it is also the test that separates a tendon rupture from a muscle tear. In a tear of the medial head of the gastrocnemius the patient can still stand on tiptoe.",
+            "That difference is the reason the two conditions are described in the same lesson: the same question, answered differently, separates them."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Test",
+            "What it shows",
+            "What it does not show"
+          ],
+          "rows": [
+            [
+              "Thompson squeeze",
+              "A complete rupture",
+              "A partial tear"
+            ],
+            [
+              "Palpation for a gap",
+              "The level of a complete rupture",
+              "A rupture filled with blood"
+            ],
+            [
+              "Single leg heel raise",
+              "Whether the unit can transmit force",
+              "Which structure is at fault"
+            ],
+            [
+              "Resisted plantarflexion",
+              "Weakness, not absence",
+              "The site of the lesion"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The rupture happens in a degenerated tendon.",
+        "The patient feels a blow and cannot stand on tiptoe.",
+        "The gap is felt about five centimetres above the insertion."
+      ],
+      "questions": [
+        "Why is the Thompson test negative in a partial tear?",
+        "Why can the patient with a tennis leg still stand on tiptoe?"
+      ]
+    },
+    {
+      "num": 9,
+      "title": "Tendinopathy and paratendinopathy",
+      "summary": "Pain in the tendon has two different anatomical sources.<br>Separating them is what makes the examination specific.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "9.1",
+          "title": "Separate the two",
+          "items": [
+            "Achilles tendinopathy is degeneration of the tendon at the watershed zone. It presents with pain in the tendon that is worse at the start of activity, and the tendon is thickened and tender.",
+            "Paratendinopathy is inflammation of the paratenon, the loose layer around the tendon. It produces pain and crepitus along the tendon rather than thickening of the tendon itself.",
+            "One is in the tendon, the other is around it. The examination distinguishes them by whether the thickening moves with the tendon."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.2",
+          "title": "Explain the load",
+          "items": [
+            "The tendon is loaded in every step, and it is loaded most in running and jumping. The watershed zone receives the least blood, so it degenerates first.",
+            "Degeneration is a change in the collagen rather than an inflammation. That is why the treatment is loading exercise rather than rest alone.",
+            "Eccentric loading is used because it loads the tendon while it lengthens, which is the stimulus that remodels it. The anatomy explains the exercise."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.3",
+          "title": "Use imaging",
+          "items": [
+            "Ultrasound shows thickening and increased signal in tendinopathy, and fluid in the paratenon in paratendinopathy. Each finding corresponds to one of the two structures.",
+            "The imaging does not replace the examination. It confirms which structure the examination has already named.",
+            "A tendon that is thickened and a paratenon that is fluid-filled are different findings, and they lead to different names in the report."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: eccentric loading",
+          "text": "Loading a muscle-tendon unit while it lengthens, as in a slow heel drop. It is the standard exercise stimulus for a degenerate tendon."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Tendinopathy",
+            "Paratendinopathy"
+          ],
+          "rows": [
+            [
+              "Site",
+              "Within the tendon at the watershed",
+              "In the paratenon around the tendon"
+            ],
+            [
+              "Examination",
+              "Thickened tendon, tender on palpation",
+              "Crepitus along the tendon"
+            ],
+            [
+              "Imaging",
+              "Thickening and signal change in the tendon",
+              "Fluid in the paratenon"
+            ],
+            [
+              "Main treatment principle",
+              "Eccentric loading",
+              "Load management and gliding"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The Thompson squeeze is positive only in a complete rupture.",
+        "Palpation finds the gap but blood can fill it.",
+        "The single leg heel raise is the functional test."
+      ],
+      "questions": [
+        "Why is eccentric loading used for tendinopathy?",
+        "How does the examination separate the tendon from its paratenon?"
+      ]
+    },
+    {
+      "num": 10,
+      "title": "The tennis leg",
+      "summary": "A tear of the medial head of the gastrocnemius is a muscle injury, not a tendon injury.<br>Its importance is that it mimics two more serious conditions.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "10.1",
+          "title": "Describe the injury",
+          "items": [
+            "The tear happens in the middle aged player who pushes off with the knee extended. The pain is in the medial calf, and the swelling appears within a day.",
+            "The patient can still stand on tiptoe, because the soleus and the lateral head are intact. That single finding separates it from a tendon rupture.",
+            "The medial head is the one involved because it is larger, reaches further distally and takes more of the load in that position."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.2",
+          "title": "Explain the position",
+          "items": [
+            "With the knee extended the gastrocnemius is at its longest. A push-off in that position loads it at the length where it is most vulnerable.",
+            "That is why the injury happens in racket sports, where the player pushes off repeatedly from a straight leg. The position is part of the mechanism, not an incidental detail.",
+            "The same logic explains why the tear is in the muscle belly rather than in the tendon: the muscle is the part that is stretched."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.3",
+          "title": "Separate it from the mimics",
+          "items": [
+            "A deep vein thrombosis produces a swollen tender calf and must not be missed. The history of a sudden event during exertion, and the ability to stand on tiptoe, point away from it.",
+            "A calcaneal tendon rupture produces the same sudden pain but takes away the heel raise. The functional test separates the two.",
+            "A plantaris rupture produces a similar pain with a similar history and no functional loss. It is the least important of the three and the hardest to prove."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Condition",
+            "Heel raise",
+            "Main site",
+            "Key finding"
+          ],
+          "rows": [
+            [
+              "Tennis leg",
+              "Preserved",
+              "Medial head of gastrocnemius",
+              "Pain in the medial calf"
+            ],
+            [
+              "Calcaneal tendon rupture",
+              "Lost",
+              "Tendon at the watershed",
+              "Palpable gap, positive squeeze"
+            ],
+            [
+              "Plantaris rupture",
+              "Preserved",
+              "Plantaris tendon",
+              "Little to find, pain in the calf"
+            ],
+            [
+              "Deep vein thrombosis",
+              "Preserved",
+              "Deep veins",
+              "Swelling, risk factors, imaging needed"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Tendinopathy is in the tendon; paratendinopathy is in the paratenon.",
+        "Eccentric loading is the stimulus for the tendon.",
+        "Imaging names the structure the examination found."
+      ],
+      "questions": [
+        "Why is the heel raise preserved in a tennis leg?",
+        "Why does the tear happen in the medial head?"
+      ]
+    },
+    {
+      "num": 11,
+      "title": "Calf pain and the deep veins",
+      "summary": "A painful swollen calf has a short differential, and the anatomy of the compartment is what orders it.<br>The one that must not be missed is the deep vein thrombosis.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "11.1",
+          "title": "Recognise the venous picture",
+          "items": [
+            "The deep vein thrombosis presents with calf pain and swelling. The calf is tender and its circumference is increased.",
+            "The risk factors are immobility, an operation and malignancy. The history of a long flight, a recent operation or a known cancer raises the probability.",
+            "The D-dimer and the ultrasound make the diagnosis. The anatomy explains why the swelling is in the calf: the deep veins run inside the same compartment as the muscles."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.2",
+          "title": "Explain the overlap",
+          "items": [
+            "A muscle tear and a venous thrombosis both produce pain and swelling in the same closed space. The surface findings therefore overlap, and the history is what separates them.",
+            "A sudden event during exertion favours a tear. A gradual onset after immobility favours a thrombosis.",
+            "The overlap is not a failure of anatomy; it is a consequence of it. Two structures in one compartment produce one set of surface signs."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.3",
+          "title": "Use the pump in the reasoning",
+          "items": [
+            "The calf pump drives the venous return, and the same muscles that are torn are the ones that empty the veins. An injured calf does not pump well, which is why the swelling can persist after a tear.",
+            "Compression and elevation support the pump, and early mobilisation after an operation prevents the stasis that leads to a thrombosis.",
+            "The anatomy of the compartment is therefore the anatomy of venous return as well as of push-off. One compartment, two systems."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Muscle tear",
+            "Deep vein thrombosis"
+          ],
+          "rows": [
+            [
+              "Onset",
+              "Sudden, during exertion",
+              "Gradual, after immobility"
+            ],
+            [
+              "Heel raise",
+              "Usually preserved",
+              "Preserved"
+            ],
+            [
+              "Swelling",
+              "Local, appears over a day",
+              "Diffuse, with a tense calf"
+            ],
+            [
+              "Confirmation",
+              "History and imaging",
+              "D-dimer and ultrasound"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The tennis leg is a tear of the medial head.",
+        "The heel raise is preserved.",
+        "The knee extended position is the mechanism."
+      ],
+      "questions": [
+        "Why do a muscle tear and a deep vein thrombosis look similar at the surface?",
+        "Why does an injured calf swell for longer than the injury alone would explain?"
+      ]
+    },
+    {
+      "num": 12,
+      "title": "The calf pump",
+      "summary": "The calf is a pump as well as a spring.<br>Its contraction empties the deep veins, and its relaxation lets them refill.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "12.1",
+          "title": "Describe the pump",
+          "items": [
+            "Contraction of the muscles compresses the deep veins of the leg and drives blood upwards through the valves. Relaxation allows the veins to refill from the superficial system through the perforating veins.",
+            "The valves make the pump one-way. Without them the blood would be squeezed in both directions and the pump would do nothing.",
+            "The pump is the reason the venous return from the leg depends on walking. A leg that does not move has no pump, whatever its vessels are like."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.2",
+          "title": "Place the pump in the compartment",
+          "items": [
+            "The muscles that pump are the gastrocnemius and the soleus, and the veins they compress are the deep veins that run between and behind them.",
+            "The perforating veins cross the deep fascia to connect the superficial and deep systems. Their valves direct flow inward.",
+            "A pump that fails produces a raised venous pressure and a swollen leg. The anatomy of the compartment is the anatomy of the pump."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.3",
+          "title": "Use it in treatment",
+          "items": [
+            "Compression supports the pump by reducing the volume of the superficial system and increasing the effect of each contraction. Elevation uses gravity to help the return.",
+            "Early mobilisation after an operation prevents the stasis that leads to thrombosis. The reasoning is the pump: movement is what empties the veins.",
+            "The same reasoning explains why a patient who cannot walk has a higher risk of a thrombosis. The risk is mechanical as much as it is medical."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: perforating veins",
+          "text": "Veins that cross the deep fascia and connect the superficial with the deep venous system. Their valves direct flow from superficial to deep."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Element of the pump",
+            "Structure",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Engine",
+              "Gastrocnemius and soleus",
+              "Compress the deep veins"
+            ],
+            [
+              "Channels",
+              "Deep veins of the leg",
+              "Carry blood upwards"
+            ],
+            [
+              "One-way valves",
+              "Within the deep and perforating veins",
+              "Prevent backflow"
+            ],
+            [
+              "Inflow",
+              "Perforating veins",
+              "Refill the deep system on relaxation"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A painful calf can be a tear or a thrombosis.",
+        "The history separates them.",
+        "The calf pump explains why an injured leg swells."
+      ],
+      "questions": [
+        "Why does a leg that is not moving swell?",
+        "Why does compression help the pump?"
+      ]
+    },
+    {
+      "num": 13,
+      "title": "Standing, walking and the push-off",
+      "summary": "The calf works in two different ways in standing and in walking.<br>Separating them explains why the gastrocnemius and the soleus are built differently.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "13.1",
+          "title": "Explain standing",
+          "items": [
+            "In standing the ankle is held just short of dorsiflexion by continuous soleus activity. The body's centre of gravity lies in front of the ankle, so the tibia tends to rotate forwards.",
+            "The soleus prevents that rotation. Its slow fibres make it suited to a continuous low-level task rather than to a brief maximal one.",
+            "The gastrocnemius also acts, but its contribution is smaller in this position and it is slack when the knee is flexed."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.2",
+          "title": "Explain walking",
+          "items": [
+            "In walking the plantarflexors work in push-off. The heel lifts, the ankle plantarflexes and the body is propelled forwards.",
+            "The gastrocnemius, with the knee extending, contributes the fast component. The soleus contributes the sustained component and the postural control.",
+            "The tendon stores energy during the loading of the stance phase and releases it in push-off. That is why the tendon's elastic structure matters for walking, not only for jumping."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.3",
+          "title": "Connect the two roles to the tests",
+          "items": [
+            "A single leg heel raise with the knee straight tests the whole group. The same raise with the knee flexed tests the soleus.",
+            "Standing on tiptoe on one leg is the functional version, and it is the test that a patient with a ruptured tendon cannot perform.",
+            "Each test follows from the anatomy. The position of the knee decides which muscle is doing the work."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Task",
+            "Main muscle",
+            "Reason"
+          ],
+          "rows": [
+            [
+              "Standing still",
+              "Soleus",
+              "Continuous slow activity against a small load"
+            ],
+            [
+              "Push-off in walking",
+              "Gastrocnemius and soleus",
+              "Fast and sustained components together"
+            ],
+            [
+              "Jumping",
+              "Gastrocnemius",
+              "Fast contraction with the knee extending"
+            ],
+            [
+              "Heel raise, knee flexed",
+              "Soleus",
+              "The gastrocnemius is slack"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Contraction empties the deep veins and relaxation refills them.",
+        "Valves make the pump one-way.",
+        "Compression and elevation support it."
+      ],
+      "questions": [
+        "Why is the soleus the main muscle of standing?",
+        "Why does the tendon's elasticity matter in walking?"
+      ]
+    },
+    {
+      "num": 14,
+      "title": "The nerve and the vessels of the compartment",
+      "summary": "The compartment has one nerve and a shared blood supply.<br>Both follow routes that explain several clinical findings.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "14.1",
+          "title": "Follow the tibial nerve",
+          "items": [
+            "The tibial nerve enters the back of the leg between the heads of the gastrocnemius. It then passes beneath the soleal arch and continues down between the two layers.",
+            "It gives branches to the gastrocnemius, the soleus and the plantaris, and it supplies the deep muscles below the arch. Its terminal branches reach the sole.",
+            "Because it passes beneath the arch, an enlarged soleus or a swollen compartment can compress it. That is why the arch appears in the clinical accounts as well as in the descriptive ones."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.2",
+          "title": "Follow the vessels",
+          "items": [
+            "The posterior tibial and fibular arteries supply the compartment through muscular branches. The sural arteries from the popliteal artery supply the gastrocnemius heads.",
+            "The veins accompany the arteries and are the channels of the pump. The deep veins lie between the muscles, which is what makes the pump effective.",
+            "The arterial supply is generous and the venous drainage is dependent on movement. That asymmetry is the reason the venous side produces more symptoms than the arterial side in this region."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.3",
+          "title": "Explain the consequences",
+          "items": [
+            "A compartment syndrome here threatens the plantarflexors and the tibial nerve. The result is a weak push-off and sensory loss in the sole.",
+            "A chronic exertional syndrome of the deep posterior compartment is described with the soleus as the muscle most often involved. The arch and the muscle's position explain why.",
+            "The nerve and the vessels follow the same corridor, so a single rise in pressure threatens both. That is the general rule of a closed compartment, applied to this one."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "Course",
+            "Consequence of compression"
+          ],
+          "rows": [
+            [
+              "Tibial nerve",
+              "Between the gastrocnemius heads, beneath the soleal arch",
+              "Weak plantarflexion, sole sensory loss"
+            ],
+            [
+              "Posterior tibial artery",
+              "Beneath the arch with the nerve",
+              "Reduced distal perfusion"
+            ],
+            [
+              "Fibular artery",
+              "Lateral, deep in the compartment",
+              "Muscular ischaemia"
+            ],
+            [
+              "Sural arteries",
+              "From the popliteal to the gastrocnemius heads",
+              "Ischaemia of the superficial layer"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The soleus holds the tibia in standing.",
+        "The gastrocnemius provides the fast push-off.",
+        "The tendon returns elastic energy."
+      ],
+      "questions": [
+        "Why does the tibial nerve pass beneath the soleal arch?",
+        "Why does the venous side of this region produce more symptoms than the arterial side?"
+      ]
+    },
+    {
+      "num": 15,
+      "title": "Surface anatomy and examination of the calf",
+      "summary": "The calf can be outlined and tested from the surface.<br>A few landmarks and three tests cover the compartment.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "15.1",
+          "title": "Place the landmarks",
+          "items": [
+            "The two heads of the gastrocnemius are visible and palpable, with the medial head the larger. The soleus lies deep to them and cannot be felt separately.",
+            "The calcaneal tendon is palpable along its whole length from the muscle bellies to the calcaneus. The medial and lateral malleoli mark the level where the deep tendons pass.",
+            "The calcaneal tuberosity is the bony mass at the back of the heel, and the posterosuperior part of it is where the bursae lie."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "15.2",
+          "title": "Perform the three tests",
+          "items": [
+            "The single leg heel raise tests the whole unit. Doing it with the knee straight and then flexed separates the gastrocnemius from the soleus.",
+            "The Thompson squeeze tests the continuity of the tendon. Palpation along the tendon finds the gap.",
+            "Each test answers a different question: can the unit work, is it continuous, and where is the defect. Together they cover the compartment."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "15.3",
+          "title": "Record the findings",
+          "items": [
+            "A note should say whether the patient can stand on tiptoe, whether a gap is felt, and whether the squeeze moves the foot. Those three statements describe the state of the tendon.",
+            "Circumference and tenderness describe the swelling. Sensation in the sole describes the nerve.",
+            "Recording by structure rather than by symptom makes the note comparable between examiners, which is what the anatomy is for."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Landmark or test",
+            "What it shows",
+            "Structure"
+          ],
+          "rows": [
+            [
+              "Medial head of gastrocnemius",
+              "The larger visible belly",
+              "Gastrocnemius, medial head"
+            ],
+            [
+              "Calcaneal tendon",
+              "A continuous band to the heel",
+              "Gastrocnemius and soleus tendons"
+            ],
+            [
+              "Calcaneal tuberosity",
+              "The bony mass at the heel",
+              "Insertion and the two bursae"
+            ],
+            [
+              "Thompson squeeze",
+              "Continuity of the tendon",
+              "The muscle-tendon unit"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The tibial nerve passes beneath the soleal arch.",
+        "It supplies the superficial and the deep muscles.",
+        "Compression threatens the sole as well as the calf."
+      ],
+      "questions": [
+        "Why can the soleus not be felt separately from the gastrocnemius?",
+        "Why record the three tendon findings separately?"
+      ]
+    },
+    {
+      "num": 16,
+      "title": "Answering questions about this region",
+      "summary": "A question about the calf is answered in the order the region is built, with the tendon carrying the applied part.<br>The order is compartment, muscles, tendon, then the applied points.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "16.1",
+          "title": "Use the order",
+          "items": [
+            "Begin with the compartment: its walls, the two layers and the three muscles. State that the gastrocnemius crosses two joints and the soleus one.",
+            "Then the calcaneal tendon: its formation, its rotation, its paratenon, its blood supply and the watershed. Add the two bursae.",
+            "Finish with the applied points: rupture, tendinopathy, tennis leg and thrombosis, each tied to one of the structures already named."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "16.2",
+          "title": "Connect each fact to one consequence",
+          "items": [
+            "The watershed gives the site of rupture and degeneration. The paratenon gives paratendinopathy. The two bursae give bursitis and the pump bump. The crossing of the knee gives the heel raise with the knee flexed.",
+            "The pump gives the venous return and the treatment of venous disease. Each consequence starts from a fact already stated.",
+            "Written this way, the applied section is a set of deductions rather than a list of conditions."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "16.3",
+          "title": "Avoid the marking traps",
+          "items": [
+            "Do not say the soleus crosses the knee. It acts on the ankle only, which is why the flexed knee test isolates it.",
+            "Do not describe the tendon as having a synovial sheath. It has a paratenon, and that difference is the name of a condition.",
+            "Do not accept a normal radiograph as the answer to a calf that cannot lift the heel. The radiograph shows bone."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Question",
+            "Include",
+            "Leave out"
+          ],
+          "rows": [
+            [
+              "Compartment and contents",
+              "Walls, two layers, three muscles, nerve and vessels",
+              "Long lists of the deep muscles"
+            ],
+            [
+              "Calcaneal tendon",
+              "Formation, rotation, paratenon, blood supply, bursae",
+              "Operative technique"
+            ],
+            [
+              "Rupture",
+              "Mechanism, gap, squeeze test, heel raise",
+              "Imaging protocols"
+            ],
+            [
+              "Calf pain",
+              "The four causes and the tests that separate them",
+              "Named diseases without a mechanism"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Use compartment, muscles, tendon, applied points as the order.",
+        "Tie each consequence to a structure.",
+        "Name the paratenon rather than a sheath."
+      ],
+      "questions": [
+        "Why must the tendon be described as having a paratenon?",
+        "Why does the flexed knee heel raise belong in an answer about the muscles?"
+      ]
+    },
+    {
+      "num": 17,
+      "title": "Consolidate the calf",
+      "summary": "This final part brings the compartment, the three muscles, the tendon and the pump into one account that can be recalled in order.<br>Read it as a rehearsal for answering, not as a summary to memorise.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "17.1",
+          "title": "Rebuild the region",
+          "items": [
+            "Start with the walls and the two layers. Place the gastrocnemius, the soleus and the plantaris in the superficial layer, and note the arch beneath which the nerve and vessels pass.",
+            "Then the tendon: formed by the two muscles, rotated in its fibres, covered by a paratenon, supplied from three directions with a watershed, and flanked by two bursae.",
+            "Finish with the pump and the tests: the heel raise with the knee straight and flexed, the squeeze, and the palpation for the gap."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "17.2",
+          "title": "Chain each fact to its consequence",
+          "items": [
+            "The watershed explains the rupture and the tendinopathy. The paratenon explains the crepitus. The bursae explain the heel pain. The crossing of the knee explains the tests.",
+            "The pump explains the swelling of an immobile leg and the logic of compression. The nerve's passage beneath the arch explains the sensory loss in the sole in a compartment syndrome.",
+            "Each consequence is one sentence that begins with a fact already stated. That is what an applied section should look like."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "17.3",
+          "title": "Keep the two mimics in view",
+          "items": [
+            "A painful calf can be a tear or a thrombosis, and the history separates them. A foot that cannot lift the heel is a tendon, not a muscle.",
+            "Both distinctions are made at the bedside with the tests in this lesson, and both follow from the anatomy of one compartment.",
+            "If you can name the structure behind each test, you can also say what a positive result means."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Trap",
+            "Anatomical fact that corrects it"
+          ],
+          "rows": [
+            [
+              "Soleus crosses the knee",
+              "It acts on the ankle only"
+            ],
+            [
+              "The tendon has a synovial sheath",
+              "It has a paratenon"
+            ],
+            [
+              "A normal radiograph excludes a rupture",
+              "The radiograph shows bone, not tendon"
+            ],
+            [
+              "Any painful calf is a thrombosis",
+              "A tear, a plantaris rupture and a tendon rupture also present this way"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The tendon explains most of the clinical problems of the calf.",
+        "The watershed explains where it fails.",
+        "Anatomy narrows the site; it does not make the diagnosis."
+      ],
+      "questions": [
+        "What single structure explains most of the clinical problems of the calf?",
+        "How should the tendon be described to earn marks?"
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "part": 1,
+      "title": "The walls and the two layers",
+      "answers": [
+        "Because the two gastrocnemius heads bound the lower part of the fossa, so the space above the muscles opens into it.",
+        "The transverse intermuscular septum, running between the tibia and the fibula behind the deep muscles."
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The gastrocnemius",
+      "answers": [
+        "It crosses the knee, so knee extension lengthens it and puts it at a better length for generating force at the ankle.",
+        "Knee flexion is a minor action of the gastrocnemius and the hamstrings are the main flexors, so its loss is not noticed at the knee."
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The soleus",
+      "answers": [
+        "Flexion slackens the gastrocnemius, which crosses the knee, so the soleus is left as the plantarflexor doing the work.",
+        "The muscle lies against the deep structures and its arch crosses them, so an enlarged belly reduces the space beneath the arch."
+      ]
+    },
+    {
+      "part": 4,
+      "title": "The plantaris",
+      "answers": [
+        "Its action is a weak plantarflexion and knee flexion, and the gastrocnemius and soleus perform both movements with far more force.",
+        "It produces a sudden calf pain with swelling in the same compartment where venous congestion is felt, so the surface findings overlap."
+      ]
+    },
+    {
+      "part": 5,
+      "title": "The calcaneal tendon",
+      "answers": [
+        "Its rotated fibres store elastic energy during loading and release it during push-off, so it returns energy and does not only transmit force.",
+        "The zone two to six centimetres above the insertion has the poorest blood supply, so it is the segment that degenerates first."
+      ]
+    },
+    {
+      "part": 6,
+      "title": "The bursae and the heel",
+      "answers": [
+        "By pinching the tendon from the sides, which feels the deep retrocalcaneal bursa, and by palpating the skin surface, which feels the subcutaneous bursa.",
+        "It presses on the bursa and the tendon against the shoe, so the same prominence produces friction in both places."
+      ]
+    },
+    {
+      "part": 7,
+      "title": "Rupture of the calcaneal tendon",
+      "answers": [
+        "The sudden failure of the tendon produces a sharp sensation at the back of the ankle that feels like an impact from behind.",
+        "Repeated loading and age disorganise the collagen, so the tendon fails at a load it previously tolerated."
+      ]
+    },
+    {
+      "part": 8,
+      "title": "Testing the rupture",
+      "answers": [
+        "Enough tendon fibres remain to transmit the force of the squeeze, so the foot still moves.",
+        "The soleus and the lateral head are intact, so the muscle-tendon unit still works even though the medial head is torn."
+      ]
+    },
+    {
+      "part": 9,
+      "title": "Tendinopathy and paratendinopathy",
+      "answers": [
+        "It loads the tendon while it lengthens, which stimulates remodelling of the collagen without the peak loads of a maximal contraction.",
+        "By moving the tendon: a thickening that moves with the tendon is in the tendon, while crepitus along its surface comes from the paratenon."
+      ]
+    },
+    {
+      "part": 10,
+      "title": "The tennis leg",
+      "answers": [
+        "The soleus and the lateral head of the gastrocnemius are intact, so the muscle-tendon unit can still lift the heel.",
+        "It is the larger head, it reaches further distally and it carries more of the load when the knee is extended."
+      ]
+    },
+    {
+      "part": 11,
+      "title": "Calf pain and the deep veins",
+      "answers": [
+        "Both occur inside the same closed compartment, so both produce pain, tenderness and swelling in the calf.",
+        "The injured muscles cannot pump the veins, so the venous return is reduced and fluid accumulates."
+      ]
+    },
+    {
+      "part": 12,
+      "title": "The calf pump",
+      "answers": [
+        "Without muscle contraction the deep veins are not emptied, so the venous pressure rises and fluid accumulates.",
+        "It reduces the volume of the superficial system, so each muscle contraction produces a larger effect on the deep veins."
+      ]
+    },
+    {
+      "part": 13,
+      "title": "Standing, walking and the push-off",
+      "answers": [
+        "Its slow fibres suit continuous activity, and it acts on the ankle alone, so it works whatever the position of the knee.",
+        "It stores energy during loading and returns it in push-off, which makes walking more efficient."
+      ]
+    },
+    {
+      "part": 14,
+      "title": "The nerve and the vessels of the compartment",
+      "answers": [
+        "The arch is the fibrous origin of the soleus between the tibia and the fibula, and the nerve and vessels pass through the gap it leaves.",
+        "The arterial supply is generous, while the venous return depends on muscle movement, so immobility shows first on the venous side."
+      ]
+    },
+    {
+      "part": 15,
+      "title": "Surface anatomy and examination of the calf",
+      "answers": [
+        "It lies deep to the gastrocnemius, so the superficial muscle covers it; only the movement with the knee flexed shows that it is working.",
+        "Each answers a different question about the same structure, so together they describe whether the unit works, whether it is continuous and where it is damaged."
+      ]
+    },
+    {
+      "part": 16,
+      "title": "Answering questions about this region",
+      "answers": [
+        "Because paratendinopathy is a condition of that layer, so naming it correctly is what makes the clinical description precise.",
+        "It shows that the soleus acts alone at the ankle, which is the fact that separates the two plantarflexors."
+      ]
+    },
+    {
+      "part": 17,
+      "title": "Consolidate the calf",
+      "answers": [
+        "The calcaneal tendon, with its watershed blood supply, its paratenon and its two bursae, all at the same end of one muscle-tendon unit.",
+        "Formation, rotation, covering, blood supply, watershed and bursae, with one consequence attached to each."
+      ]
+    }
+  ],
+  "answer_intro": "Each group gives the anatomical explanation for the two self-test questions in its part."
+}

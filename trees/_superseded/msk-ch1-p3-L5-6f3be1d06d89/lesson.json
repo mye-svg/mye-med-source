@@ -1,0 +1,1310 @@
+{
+  "meta": {
+    "subject": "MSK",
+    "chapter": "Anatomy",
+    "chapter_no": 1,
+    "part": 3,
+    "part_lessons": 18,
+    "lesson": 5,
+    "title": "Thigh Compartments",
+    "footer_left": "MYE_N  MSK ch1 p3 L5"
+  },
+  "contents": [
+    [
+      "1 Three compartments in one sleeve",
+      "7 The obturator nerve and the adductor canal"
+    ],
+    [
+      "2 The fascia lata and the iliotibial tract",
+      "8 The posterior compartment"
+    ],
+    [
+      "3 The anterior compartment",
+      "9 The sciatic nerve in the thigh"
+    ],
+    [
+      "4 The femoral vessels in the thigh",
+      "10 The profunda femoris and the collateral circulation"
+    ],
+    [
+      "5 The femoral nerve in the thigh",
+      "11 Compartment syndrome and the thigh"
+    ],
+    [
+      "6 The medial compartment",
+      "12 Examining the thigh"
+    ]
+  ],
+  "intro_box": {
+    "kind": "def",
+    "label": "How to use this lesson",
+    "text": "This lesson takes thigh compartments in 12 parts. Each part ends with two questions, and the answers are grouped at the end."
+  },
+  "parts": [
+    {
+      "num": 1,
+      "title": "Three compartments in one sleeve",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "1.1",
+          "title": "What divides the thigh",
+          "items": [
+            "The thigh is divided into three compartments by the deep fascia and by intermuscular septa that pass from it to the femur [SP1].",
+            "The lateral septum separates the anterior from the posterior compartment, and the medial septum separates the anterior from the medial [SP1].",
+            "Each compartment carries its own muscles, its own nerve and its own blood supply, which is why a compartment is a functional unit and not a region on a map [SP1].",
+            "<b>The septa are named for what they separate.</b> The lateral intermuscular septum lies between vastus lateralis and the short head of biceps femoris, and the medial one lies between vastus medialis and the adductors [SP1].",
+            "<b>The femur is the strut the septa pull against.</b> Every compartment is bounded by fascia on the outside and by bone on the inside, which is why a fracture opens the compartment it passes through [SP1].",
+            "<b>A compartment does not change size with position.</b> The septa are fascial, so flexing the hip or the knee changes the shape of the muscles inside a compartment but not the compartment itself [SP1]."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figs/section.png",
+          "num": "1.1",
+          "width": "836px",
+          "caption": "A transverse section of the thigh at mid-level, the fascia lata drawn as a ring, the two septa running to the femur and the three compartments named, original teaching diagram, not to scale (section 1.1).",
+          "takeaway": "Two septa make three compartments, and the posterior one is the largest."
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The septa are what make a compartment a closed box, so a swelling inside one raises pressure against the septum instead of spreading through the thigh."
+        },
+        {
+          "type": "section",
+          "n": "1.2",
+          "title": "Why the division is worth learning",
+          "items": [
+            "A muscle's action follows its compartment: the anterior muscles extend the knee, the medial adduct the thigh and the posterior flex the knee and extend the hip [SP1].",
+            "A nerve lesion produces a pattern that follows a compartment rather than a single muscle, so the pattern names the nerve [SP1].",
+            "The arteries reach the compartments in a fixed way, which is why an occlusion produces a block of weakness rather than a random scatter [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Describing the thigh as one muscle mass. Blood, pus and tumour respect the septa, and so does the examination."
+        },
+        {
+          "type": "section",
+          "n": "1.3",
+          "title": "Where the compartments meet",
+          "items": [
+            "The adductor canal is the one corridor where the anterior and medial compartments meet, and the femoral vessels run through it [SP1].",
+            "The sciatic nerve lies behind the posterior compartment against adductor magnus, in a plane that is not itself a compartment [SP1].",
+            "The profunda femoris and its perforating branches cross from the anterior to the posterior compartment through adductor magnus [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "An injection into the anterolateral thigh enters the anterior compartment, and a haematoma there is contained by the septa rather than tracking round the leg."
+        },
+        {
+          "type": "section",
+          "n": "1.4",
+          "title": "Reading a cross-section",
+          "items": [
+            "On a transverse section the femur sits slightly anterior to the middle, so the posterior compartment is the largest and the anterior wraps round the front and sides [SP1].",
+            "The fascia lata appears as a ring, and the septa appear as spokes running from the ring to the bone [SP1].",
+            "The vessels and nerves lie between the muscles rather than inside them, which is why they survive a muscle injury and are injured by a fracture [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A section is the fastest way to see why a posterior thigh injury threatens the sciatic nerve and an anterior one does not."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Compartment",
+            "Muscles",
+            "Nerve",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Anterior",
+              "quadriceps, sartorius, iliopsoas",
+              "femoral",
+              "extend the knee, flex the hip"
+            ],
+            [
+              "Medial",
+              "the adductors and obturator externus",
+              "obturator",
+              "adduct the thigh"
+            ],
+            [
+              "Posterior",
+              "the hamstrings",
+              "sciatic, both parts",
+              "flex the knee, extend the hip"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The septa run from the fascia lata to the femur and make the compartments.",
+        "Anterior extends the knee, medial adducts, posterior flexes the knee and extends the hip.",
+        "The adductor canal and the sciatic plane are where the compartments meet.",
+        "A section shows why a posterior injury threatens the sciatic nerve and an anterior one does not."
+      ],
+      "questions": [
+        "Why does a compartment syndrome of the thigh develop more slowly than one of the leg?",
+        "Which structures make a compartment a closed box, and what follows from that?"
+      ],
+      "summary": "The thigh is three compartments in one fascial sleeve, each with its own muscles, nerve and supply.<br>The septa that divide them are what contain a swelling, and what make a compartment a closed box."
+    },
+    {
+      "num": 2,
+      "title": "The fascia lata and the iliotibial tract",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "2.1",
+          "title": "The sleeve",
+          "items": [
+            "The fascia lata is the deep fascia of the thigh, attached above to the inguinal ligament, the pubis, the iliac crest and the sacrum [SP1].",
+            "It is thickest laterally, where it forms the iliotibial tract, and thinnest anteromedially [SP1].",
+            "It sends three septa to the femur, and those septa are what the compartments are made of [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "Because the lateral fascia is thick, a collection deep to it in the lateral thigh is contained, while the same collection medially spreads under looser tissue."
+        },
+        {
+          "type": "section",
+          "n": "2.2",
+          "title": "The iliotibial tract",
+          "items": [
+            "The tract receives the insertion of tensor fasciae latae and most of gluteus maximus and runs to the lateral condyle of the tibia.",
+            "It stabilises the knee in extension, and it is taut in the standing position.",
+            "It is a graft: a strip of fascia lata is taken to repair a dural defect or to reconstruct a fascia elsewhere."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The tract is the structure that produces the snap felt over the lateral knee in a runner, and the tenderness is at the condyle rather than at the muscle."
+        },
+        {
+          "type": "section",
+          "n": "2.3",
+          "title": "The openings in it",
+          "items": [
+            "The saphenous opening is the gap below and medially, and the great saphenous vein passes through it to join the femoral vein.",
+            "The opening is closed by the cribriform fascia, which is pierced by the vein and by lymphatics.",
+            "The fascia is pierced in a line by the perforating veins, which connect the superficial veins to the deep ones."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A perforating vein that fails is a site of venous ulceration, which is why the ulcer sits above the medial malleolus rather than on it."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "Where it is",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Fascia lata",
+              "the whole thigh, thickest laterally",
+              "encloses the muscles and sends the septa"
+            ],
+            [
+              "Iliotibial tract",
+              "lateral thigh to the lateral tibial condyle",
+              "stabilises the knee in extension"
+            ],
+            [
+              "Saphenous opening",
+              "below and medial",
+              "transmits the great saphenous vein and lymphatics"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The fascia lata is attached above to the ligament, the pubis, the crest and the sacrum.",
+        "The iliotibial tract takes tensor fasciae latae and gluteus maximus to the lateral tibia.",
+        "The saphenous opening transmits the great saphenous vein and is closed by cribriform fascia.",
+        "Perforating veins pierce the fascia and connect the superficial and deep systems."
+      ],
+      "questions": [
+        "Why is the fascia lata thickest on the lateral side?",
+        "What passes through the saphenous opening, and what closes it?"
+      ],
+      "summary": "The fascia lata is the sleeve, thickest laterally where it becomes the iliotibial tract.<br>Its septa make the compartments, and its openings let veins and lymphatics through."
+    },
+    {
+      "num": 3,
+      "title": "The anterior compartment",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "3.1",
+          "title": "The quadriceps",
+          "items": [
+            "The quadriceps femoris is rectus femoris and the three vasti, and all four insert through the patella into the tibial tuberosity by the patellar ligament [SP1].",
+            "Rectus femoris crosses the hip as well as the knee, and the vasti cross the knee only [SP1].",
+            "The four are supplied by the femoral nerve, and they are the only extensors of the knee [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "Because rectus femoris crosses two joints, it is tested with the hip flexed and the knee extended, and a tear shows as a gap above the patella."
+        },
+        {
+          "type": "section",
+          "n": "3.2",
+          "title": "The other two muscles",
+          "items": [
+            "Sartorius runs from the anterior superior iliac spine to the medial surface of the tibia, and it flexes, abducts and laterally rotates the hip [SP1].",
+            "Iliopsoas enters the thigh under the inguinal ligament and is the main flexor of the hip [SP1].",
+            "Pectineus lies in the floor of the femoral triangle and is supplied by the femoral nerve, though it adducts [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "Iliopsoas holds the hip flexed in a psoas abscess and in an inflamed appendix, and the position is a sign rather than a habit."
+        },
+        {
+          "type": "section",
+          "n": "3.3",
+          "title": "What the compartment does in walking",
+          "items": [
+            "The quadriceps controls the knee in the loading response, when the knee flexes slightly under the weight of the body [SP1].",
+            "Its eccentric action is what stops the knee buckling, so weakness shows as giving way rather than as a weak kick [SP1].",
+            "The compartment also absorbs the shock of the foot strike, and its failure shows first on stairs and on uneven ground [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A patient whose knee gives way on stairs is tested for quadriceps power before the joint is imaged."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Muscle",
+            "Origin",
+            "Insertion",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Rectus femoris",
+              "anterior inferior iliac spine",
+              "patella and tibial tuberosity",
+              "extend the knee, flex the hip"
+            ],
+            [
+              "Vastus lateralis",
+              "linea aspera",
+              "patella",
+              "extend the knee"
+            ],
+            [
+              "Vastus medialis",
+              "linea aspera",
+              "patella",
+              "extend the knee"
+            ],
+            [
+              "Sartorius",
+              "anterior superior iliac spine",
+              "medial tibia",
+              "flex, abduct and laterally rotate the hip"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The quadriceps inserts through the patella into the tibial tuberosity.",
+        "Rectus femoris crosses the hip and the knee; the vasti cross the knee only.",
+        "Iliopsoas is the main flexor of the hip and enters under the inguinal ligament.",
+        "The compartment controls the knee in loading, so weakness shows as giving way."
+      ],
+      "questions": [
+        "Which muscle of the anterior compartment crosses two joints, and how is it tested?",
+        "Why does quadriceps weakness show as the knee giving way rather than as a weak kick?"
+      ],
+      "summary": "The anterior compartment extends the knee through the quadriceps and flexes the hip through iliopsoas.<br>Rectus femoris does both, which is why it is tested with the knee bent."
+    },
+    {
+      "num": 4,
+      "title": "The femoral vessels in the thigh",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "4.1",
+          "title": "The artery's course",
+          "items": [
+            "The femoral artery enters the thigh behind the midpoint of the inguinal ligament and runs down the femoral triangle to the adductor canal [SP2].",
+            "The profunda femoris arises from its lateral side within a few centimetres of the ligament, and the artery continues as the popliteal beyond the hiatus [SP2].",
+            "The artery lies in the femoral sheath with the vein, and the nerve lies outside it [SP3]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A ligature placed below the origin of the profunda leaves the thigh supplied and the leg at risk, which is why the level of a ligature is recorded."
+        },
+        {
+          "type": "section",
+          "n": "4.2",
+          "title": "The vein",
+          "items": [
+            "The femoral vein lies medial to the artery, and it receives the great saphenous vein at the saphenous opening [SP1].",
+            "It is the vessel used for central access, and the commonest complication of that access is thrombosis rather than bleeding [SP1].",
+            "It has valves, and those valves are the reason a thrombus that starts in the calf can extend upwards rather than wash away [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The vein is compressed by the artery inside the sheath, so a sheath haematoma can narrow it without an obvious swelling."
+        },
+        {
+          "type": "section",
+          "n": "4.3",
+          "title": "What the vessels tell you",
+          "items": [
+            "A palpable femoral pulse does not exclude an iliac occlusion, because collateral channels can fill the common femoral artery from behind [SP1].",
+            "The venous side is read by swelling, colour and tenderness, since there is no pulse to feel [SP1].",
+            "The two sides are compared, because a unilateral change is the finding that matters [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "An absent femoral pulse with an ischemic leg places the occlusion above the inguinal ligament, and that changes the operation rather than the dressing."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Vessel",
+            "Course in the thigh",
+            "What it is used for"
+          ],
+          "rows": [
+            [
+              "Femoral artery",
+              "ligament to the adductor canal",
+              "palpation, access, inflow for bypass"
+            ],
+            [
+              "Profunda femoris",
+              "from the lateral artery, deep to adductor longus",
+              "supplies the thigh"
+            ],
+            [
+              "Femoral vein",
+              "medial to the artery, in the sheath",
+              "central access"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The femoral artery becomes the popliteal at the adductor hiatus.",
+        "The profunda is the main supply of the thigh and arises within a few centimetres of the ligament.",
+        "The femoral vein is medial, receives the saphenous vein and is used for central access.",
+        "A femoral pulse does not exclude an iliac occlusion."
+      ],
+      "questions": [
+        "Why can a palpable femoral pulse coexist with an occluded iliac artery?",
+        "Why does the level of a femoral artery ligature matter?"
+      ],
+      "summary": "The artery and the vein run in the sheath from the ligament to the adductor canal.<br>The profunda leaves the artery early, and the vein takes the saphenous vein at the opening."
+    },
+    {
+      "num": 5,
+      "title": "The femoral nerve in the thigh",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "5.1",
+          "title": "Course and branches",
+          "items": [
+            "The femoral nerve enters the thigh lateral to the artery and outside the sheath, and it divides into an anterior and a posterior division [SP1].",
+            "The anterior division gives the medial and intermediate cutaneous nerves of the thigh and branches to sartorius and pectineus [OS4].",
+            "The posterior division gives the saphenous nerve and the nerves to the quadriceps [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The saphenous nerve is the longest cutaneous branch of the nerve, and it is at risk in the adductor canal and at the medial knee."
+        },
+        {
+          "type": "section",
+          "n": "5.2",
+          "title": "What a lesion looks like",
+          "items": [
+            "Weakness of knee extension, loss of the knee jerk, and numbness over the anterior and medial thigh [SP1].",
+            "The patient notices the knee giving way before noticing the numbness [SP1].",
+            "The nerve is injured by a penetrating wound, by a stretch in a hip operation and by pressure from a haematoma in the sheath [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A femoral nerve lesion after a groin procedure is found by asking the patient to stand from a chair, not by testing sensation first."
+        },
+        {
+          "type": "section",
+          "n": "5.3",
+          "title": "The nerve in procedures",
+          "items": [
+            "A femoral nerve block is placed lateral to the artery and below the inguinal ligament, where the nerve lies in the iliac fossa plane [SP1].",
+            "The block covers the anterior thigh and the femur, and it does not cover the posterior thigh [SP1].",
+            "A continuous catheter is used for a fractured shaft, and the catheter is secured so that it does not migrate with movement [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A block that produces a weak quadriceps is a motor block, and the patient must not walk unaided while it lasts."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Branch",
+            "What it supplies",
+            "How it is tested"
+          ],
+          "rows": [
+            [
+              "Nerves to the quadriceps",
+              "the four extensors of the knee",
+              "stand from a chair, extend against resistance"
+            ],
+            [
+              "Anterior cutaneous branches",
+              "skin of the front and medial thigh",
+              "light touch"
+            ],
+            [
+              "Saphenous nerve",
+              "skin of the medial leg",
+              "light touch over the medial calf"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The nerve is lateral to the artery and outside the femoral sheath.",
+        "The anterior division supplies the skin of the front and medial thigh.",
+        "The posterior division supplies the quadriceps and gives the saphenous nerve.",
+        "A lesion shows as weak knee extension, a lost knee jerk and a giving-way knee."
+      ],
+      "questions": [
+        "Why is the femoral nerve outside the femoral sheath?",
+        "Which test finds a femoral nerve lesion before sensation is examined?"
+      ],
+      "summary": "The femoral nerve enters lateral to the artery and outside the sheath, and divides into two.<br>Its posterior division carries the saphenous nerve and the quadriceps, which is the part that matters clinically."
+    },
+    {
+      "num": 6,
+      "title": "The medial compartment",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "6.1",
+          "title": "The adductors",
+          "items": [
+            "Adductor longus, adductor brevis, adductor magnus, gracilis and obturator externus make up the medial compartment [SP1].",
+            "They arise from the pubis and the ischium and insert along the linea aspera and the adductor tubercle [SP1].",
+            "Adductor longus is the muscle felt as a firm cord when the thigh is adducted against resistance [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The tendon of adductor longus is a site of groin pain in a kicking athlete, and the pain is reproduced by adduction against resistance."
+        },
+        {
+          "type": "section",
+          "n": "6.2",
+          "title": "What they do",
+          "items": [
+            "They adduct the thigh and assist flexion, and the hamstring part of adductor magnus extends the hip [SP1].",
+            "In walking they steady the pelvis on the stance leg together with the abductors of the hip [SP1].",
+            "Their bulk fills the medial thigh, which is why wasting is seen as a change in contour before it is measured [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A strain of the adductors is the commonest cause of acute groin pain in a kicking athlete, and the examination is adduction against resistance."
+        },
+        {
+          "type": "section",
+          "n": "6.3",
+          "title": "The hiatus in adductor magnus",
+          "items": [
+            "The adductor part of the muscle inserts along the linea aspera and the hamstring part into the adductor tubercle, and the gap between them is the adductor hiatus [SP1].",
+            "The femoral vessels pass through the hiatus from the front of the thigh to the back of the knee [SP1].",
+            "The hiatus is a tendinous arch, so it does not stretch when the muscle contracts [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The hiatus can entrap the femoral artery in a young athlete, and the pain appears with exercise rather than at rest."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Muscle",
+            "Origin",
+            "Insertion",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Adductor longus",
+              "body of the pubis",
+              "middle third of the linea aspera",
+              "adduct the thigh"
+            ],
+            [
+              "Adductor brevis",
+              "inferior pubic ramus",
+              "upper linea aspera",
+              "adduct the thigh"
+            ],
+            [
+              "Adductor magnus",
+              "ischial ramus and tuberosity",
+              "linea aspera and adductor tubercle",
+              "adduct and extend"
+            ],
+            [
+              "Gracilis",
+              "pubic symphysis and ramus",
+              "medial surface of the tibia",
+              "adduct the thigh"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The adductors arise from the pubis and ischium and insert on the linea aspera.",
+        "Adductor magnus has an adductor part and a hamstring part.",
+        "The adductor hiatus transmits the femoral vessels.",
+        "Groin pain in a kicking athlete is tested by adduction against resistance."
+      ],
+      "questions": [
+        "What passes through the adductor hiatus, and where does it go?",
+        "Why is adductor magnus described as having two parts?"
+      ],
+      "summary": "The medial compartment adducts the thigh and steadies the pelvis in walking.<br>The hiatus in adductor magnus is the door the femoral vessels use to reach the back of the knee."
+    },
+    {
+      "num": 7,
+      "title": "The obturator nerve and the adductor canal",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "7.1",
+          "title": "The obturator nerve",
+          "items": [
+            "The obturator nerve arises from the anterior divisions of L2 to L4 and leaves the pelvis through the obturator foramen with the obturator artery [SP1].",
+            "Its anterior branch supplies adductor longus, adductor brevis and gracilis and gives a cutaneous branch to the medial thigh [SP1].",
+            "Its posterior branch supplies obturator externus and adductor magnus [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The nerve is at risk in pelvic surgery and in a difficult delivery, and the loss is weak adduction with numbness on the medial thigh."
+        },
+        {
+          "type": "section",
+          "n": "7.2",
+          "title": "The other supply",
+          "items": [
+            "The hamstring part of adductor magnus is supplied by the tibial part of the sciatic nerve, and pectineus is supplied by the femoral nerve [SP1].",
+            "That double supply is why a lesion of one nerve does not paralyse the whole compartment [SP1].",
+            "Adduction is therefore tested against resistance and compared with the other side rather than assumed from one nerve [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Reading a weak adduction as an obturator palsy without testing the hip extensors, which share the same action through adductor magnus."
+        },
+        {
+          "type": "section",
+          "n": "7.3",
+          "title": "The adductor canal",
+          "items": [
+            "The canal runs from the apex of the femoral triangle to the adductor hiatus, roofed by sartorius and the vasto-adductor membrane [SP2].",
+            "It contains the femoral artery, the femoral vein, the saphenous nerve and the nerve to vastus medialis [SP2].",
+            "It is the route by which the femoral vessels leave the front of the thigh [SP2]."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figs/canal.png",
+          "num": "7.3",
+          "width": "836px",
+          "caption": "The adductor canal from the apex of the femoral triangle to the adductor hiatus, with the femoral artery, the femoral vein and the saphenous nerve inside it, original teaching diagram, not to scale (section 7.3).",
+          "takeaway": "One corridor, three contents, and the hiatus is the door to the back of the knee."
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A block in the canal anaesthetises the knee and the medial leg while sparing most of the quadriceps, which is why it is used when the patient must walk."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Nerve",
+            "Roots",
+            "What it supplies",
+            "Sign of a lesion"
+          ],
+          "rows": [
+            [
+              "Obturator",
+              "L2 to L4",
+              "adductors and the medial thigh skin",
+              "weak adduction, medial thigh numbness"
+            ],
+            [
+              "Nerve to pectineus",
+              "L2 and L3",
+              "pectineus",
+              "not tested on its own"
+            ],
+            [
+              "Tibial part of the sciatic",
+              "L4 to S3",
+              "hamstring part of adductor magnus",
+              "weak adduction with the hip extended"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The obturator nerve comes from L2 to L4 and leaves through the obturator foramen.",
+        "Pectineus is femoral and the hamstring part of adductor magnus is sciatic.",
+        "The canal contains the femoral vessels, the saphenous nerve and the nerve to vastus medialis.",
+        "A canal block spares most of the quadriceps, so the patient can walk."
+      ],
+      "questions": [
+        "Why does an obturator nerve lesion not abolish adduction?",
+        "What does an adductor canal block spare that a femoral block does not?"
+      ],
+      "summary": "The obturator nerve supplies most of the medial compartment, and the sciatic supplies its hamstring part.<br>The adductor canal carries the vessels and the saphenous nerve to the hiatus."
+    },
+    {
+      "num": 8,
+      "title": "The posterior compartment",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "8.1",
+          "title": "The hamstrings",
+          "items": [
+            "Biceps femoris, semitendinosus and semimembranosus arise from the ischial tuberosity and insert on the fibula and the tibia [SP1].",
+            "They flex the knee and extend the hip, and they decelerate the swinging leg before the foot lands [SP1].",
+            "Their long heads cross two joints, which is why they are stretched by flexing the hip and extending the knee [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "An avulsion from the ischial tuberosity is a surgical injury in a sprinter, and it shows as tenderness high in the buttock fold rather than in the middle of the thigh."
+        },
+        {
+          "type": "section",
+          "n": "8.2",
+          "title": "The short head of biceps",
+          "items": [
+            "The short head of biceps femoris arises from the linea aspera and not from the tuberosity, and it crosses the knee only [SP1].",
+            "It is supplied by the common peroneal part of the sciatic nerve, while the rest of the compartment is supplied by the tibial part [SP1].",
+            "Its tendon forms the lateral edge of the popliteal fossa with the tendon of the long head [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "Because of its nerve supply, a sciatic lesion can weaken the short head while sparing the other hamstrings, which is a useful localising sign."
+        },
+        {
+          "type": "section",
+          "n": "8.3",
+          "title": "What the compartment does in gait",
+          "items": [
+            "In terminal swing the hamstrings decelerate the tibia, and in early stance they help extend the hip [SP1].",
+            "Their work is eccentric and fast, which is why a tear happens at speed rather than under a heavy load [SP1].",
+            "They protect the knee from hyperextension at the end of the swing phase [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A hamstring strain is examined with the hip flexed and the knee extended, because that is the position that lengthens the muscle."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Muscle",
+            "Origin",
+            "Insertion",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Biceps femoris, long head",
+              "ischial tuberosity",
+              "head of the fibula",
+              "flex the knee, extend the hip"
+            ],
+            [
+              "Biceps femoris, short head",
+              "linea aspera",
+              "head of the fibula",
+              "flex the knee"
+            ],
+            [
+              "Semitendinosus",
+              "ischial tuberosity",
+              "medial surface of the tibia",
+              "flex the knee, extend the hip"
+            ],
+            [
+              "Semimembranosus",
+              "ischial tuberosity",
+              "posterior medial tibial condyle",
+              "flex the knee, extend the hip"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The hamstrings arise from the ischial tuberosity except the short head of biceps.",
+        "Their work is eccentric and fast, which is why tears happen at speed.",
+        "The short head of biceps is supplied by the common peroneal part of the sciatic nerve.",
+        "A strain is examined with the hip flexed and the knee extended."
+      ],
+      "questions": [
+        "Why does a hamstring tear happen at speed rather than under a heavy load?",
+        "Which part of the posterior compartment is supplied by the common peroneal division?"
+      ],
+      "summary": "The hamstrings flex the knee and extend the hip, and they work hardest when decelerating.<br>The short head of biceps is the one part supplied by the common peroneal division."
+    },
+    {
+      "num": 9,
+      "title": "The sciatic nerve in the thigh",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "9.1",
+          "title": "Course",
+          "items": [
+            "The sciatic nerve leaves the pelvis through the greater sciatic foramen below piriformis and runs down the back of the thigh between the hamstrings and adductor magnus [SP1].",
+            "It divides into the tibial and common peroneal nerves at a variable level, often in the lower third of the thigh [SP1].",
+            "In some people it is already divided at the pelvis, and each part then has its own sheath [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The level of division matters for a block: an injection in the thigh can miss one division and leave the foot partly unanaesthetised."
+        },
+        {
+          "type": "section",
+          "n": "9.2",
+          "title": "What it supplies",
+          "items": [
+            "The tibial part supplies the hamstrings through branches that arise high, near the ischial tuberosity [SP1].",
+            "The common peroneal part supplies the short head of biceps femoris [SP1].",
+            "Below the knee the two parts supply everything, so a lesion in the thigh shows at the ankle and the foot [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A sciatic lesion in the thigh gives weak knee flexion, a foot drop and loss of the ankle jerk, and the ankle jerk is the fastest sign to test."
+        },
+        {
+          "type": "section",
+          "n": "9.3",
+          "title": "Injury in the thigh",
+          "items": [
+            "A posterior dislocation of the hip, a fracture of the shaft and a misplaced gluteal injection can each injure the nerve [SP1].",
+            "The nerve is injured by stretch and by pressure, because it does not lie inside a compartment and is not protected by fascia [SP1].",
+            "Recovery is slow and often incomplete, because the distance to the foot is long [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "Dorsiflexion is recorded before and after any procedure on the back of the thigh or the hip."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Part",
+            "Supplies in the thigh",
+            "Deficit if injured"
+          ],
+          "rows": [
+            [
+              "Tibial part",
+              "the hamstrings except the short head of biceps",
+              "weak knee flexion, loss of the ankle jerk"
+            ],
+            [
+              "Common peroneal part",
+              "the short head of biceps",
+              "foot drop, loss of dorsiflexion"
+            ],
+            [
+              "Whole nerve",
+              "both",
+              "the combined deficit below the knee"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "It leaves the pelvis below piriformis and runs between the hamstrings and adductor magnus.",
+        "The tibial part supplies the hamstrings and the common peroneal part the short head of biceps.",
+        "Injury comes from dislocation, fracture and misplaced injection.",
+        "Dorsiflexion is recorded before and after any procedure on the back of the thigh."
+      ],
+      "questions": [
+        "Why can a block of the sciatic nerve in the thigh leave part of the foot unanaesthetised?",
+        "What is recorded before any operation on the back of the thigh or the hip?"
+      ],
+      "summary": "The sciatic nerve crosses the back of the thigh and divides at a variable level.<br>It supplies the hamstrings above the knee and everything below it, so a lesion shows at the ankle."
+    },
+    {
+      "num": 10,
+      "title": "The profunda femoris and the collateral circulation",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "10.1",
+          "title": "The profunda and its branches",
+          "items": [
+            "The profunda femoris arises from the lateral side of the femoral artery and passes deep to adductor longus [SP1].",
+            "It gives the medial and lateral circumflex femoral arteries and the perforating arteries, which pierce adductor magnus [SP1].",
+            "It is the main supply of the thigh, both anteriorly and posteriorly [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "An injury of the femoral artery below the origin of the profunda can leave the thigh well perfused and the leg ischemic, which is easy to misread as a minor injury."
+        },
+        {
+          "type": "section",
+          "n": "10.2",
+          "title": "The collateral routes",
+          "items": [
+            "When the femoral artery is occluded, blood reaches the leg through the circumflex branches to the gluteal arteries and through the perforators to the popliteal [SP1].",
+            "Those routes are why a chronic iliac occlusion can present with a palpable femoral pulse [SP1].",
+            "They are also why a slowly occluding artery can be silent until the leg is exercised [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The collaterals are the reason the level of an occlusion is judged by the pulses and the symptoms together, not by the pulse alone."
+        },
+        {
+          "type": "section",
+          "n": "10.3",
+          "title": "The named anastomoses",
+          "items": [
+            "The cruciate anastomosis lies at the level of the trochanters and links the inferior gluteal, the medial and lateral circumflex femoral and the first perforating arteries.",
+            "The genicular anastomosis at the knee links the femoral system to the popliteal through the descending branch of the lateral circumflex.",
+            "Both are named because both are used: they are the routes a bypass relies on and the routes an embolus can pass."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figs/cruciate.png",
+          "num": "10.3",
+          "width": "836px",
+          "caption": "The cruciate anastomosis at the level of the trochanters, where the inferior gluteal, the medial and lateral circumflex femoral and the first perforating arteries meet, original teaching diagram, not to scale (section 10.3).",
+          "takeaway": "Four arteries meet at the trochanters, which is why an iliac occlusion can still leave a femoral pulse."
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The descending branch of the lateral circumflex is preserved in a bypass of the superficial femoral artery, because it is what keeps the knee and the leg supplied."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Route",
+            "What it connects",
+            "When it matters"
+          ],
+          "rows": [
+            [
+              "Cruciate anastomosis",
+              "inferior gluteal, circumflex femorals, first perforator",
+              "after occlusion of the common femoral"
+            ],
+            [
+              "Perforating arteries",
+              "profunda to the posterior compartment",
+              "supply of the hamstrings"
+            ],
+            [
+              "Descending branch of the lateral circumflex",
+              "profunda to the genicular network",
+              "supply of the knee and below it"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The profunda arises from the lateral side of the femoral artery and runs deep.",
+        "The perforating arteries pierce adductor magnus and supply the posterior compartment.",
+        "The cruciate anastomosis links the gluteal, circumflex and perforating arteries.",
+        "The descending branch of the lateral circumflex supplies the knee when the femoral is occluded."
+      ],
+      "questions": [
+        "How can the thigh be well perfused while the leg is ischemic after a femoral artery injury?",
+        "Which anastomosis lies at the level of the trochanters, and what joins there?"
+      ],
+      "summary": "The profunda supplies the thigh through the circumflex and perforating arteries.<br>The collaterals it feeds are why an iliac occlusion can still leave a femoral pulse."
+    },
+    {
+      "num": 11,
+      "title": "Compartment syndrome and the thigh",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "11.1",
+          "title": "Why the thigh is different",
+          "items": [
+            "The compartments of the thigh are large and its fascia is compliant, so pressure rises slowly and symptoms appear later than in the leg [SP1].",
+            "The commonest causes are a fracture of the shaft, a crush injury and a bleeding disorder [SP1].",
+            "The thigh can hold a large volume before it becomes tense, so a swollen thigh is measured rather than watched [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A thigh that swells after a fracture is examined for tension and for pain on stretch at every set of observations, because the swelling alone comes late."
+        },
+        {
+          "type": "section",
+          "n": "11.2",
+          "title": "What the patient reports",
+          "items": [
+            "Pain out of proportion to the injury, pain on passive stretch of the muscles of the compartment, and a tense swelling [SP1].",
+            "The pulses are usually present, and their presence does not exclude the diagnosis [SP1].",
+            "Sensation may be altered in the territory of the nerve that crosses the compartment, which is a late sign [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The earliest sign in the anterior compartment is pain on passive knee flexion, and in the posterior compartment pain on hip extension."
+        },
+        {
+          "type": "section",
+          "n": "11.3",
+          "title": "Treatment",
+          "items": [
+            "The fascia is released through a full-length incision over the compartment, and the wound is left open or closed with a vacuum dressing.",
+            "A fasciotomy of the thigh is a large operation, and it is done on the pressure measurement and the clinical findings together.",
+            "A missed compartment syndrome leaves a contracted muscle and a permanent nerve deficit."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The deficit that follows a missed diagnosis is permanent, which is why an equivocal thigh is measured again rather than observed overnight."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Sign",
+            "What it means",
+            "How reliable"
+          ],
+          "rows": [
+            [
+              "Pain on passive stretch",
+              "the muscle is ischemic",
+              "the earliest and most useful"
+            ],
+            [
+              "Tense swelling",
+              "the pressure is rising",
+              "late in the thigh"
+            ],
+            [
+              "Absent pulse",
+              "arterial injury or very late pressure",
+              "not required for the diagnosis"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The commonest causes are a shaft fracture, a crush and a bleeding disorder.",
+        "Pain on passive stretch is the earliest sign and the most useful.",
+        "Pulses are usually present and do not exclude the diagnosis.",
+        "Treatment is a full-length fasciotomy, and the deficit of a missed one is permanent."
+      ],
+      "questions": [
+        "Why are the pulses unreliable in compartment syndrome?",
+        "What operation treats it, and what does a missed diagnosis leave behind?"
+      ],
+      "summary": "The thigh tolerates pressure longer than the leg because its compartments are large and its fascia gives.<br>The diagnosis is made on pain out of proportion and pain on stretch, not on pulses."
+    },
+    {
+      "num": 12,
+      "title": "Examining the thigh",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "12.1",
+          "title": "Inspection and palpation",
+          "items": [
+            "Look at the contour, the scars, the swelling and the position of the leg at rest.",
+            "Feel the temperature, the pulses and the tenderness, and measure the girth at a fixed point.",
+            "The girth is measured from a marked point below the anterior superior iliac spine so that the next examiner measures the same place."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A thigh that is larger on one side is measured and recorded, because a change between visits is worth more than a single number."
+        },
+        {
+          "type": "section",
+          "n": "12.2",
+          "title": "Movement and power",
+          "items": [
+            "Test hip flexion, extension, abduction and adduction, and knee extension and flexion, against resistance and on both sides.",
+            "Test the quadriceps by asking the patient to stand from a chair, which uses the whole compartment rather than one muscle.",
+            "Grade the power and record it, because a change between visits is the finding."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "Standing from a chair without using the arms is the single most useful test of the anterior compartment in a clinic room."
+        },
+        {
+          "type": "section",
+          "n": "12.3",
+          "title": "Sensation and the nerves",
+          "items": [
+            "Map sensation over the anterior, medial, posterior and lateral thigh and over the medial leg.",
+            "Test the knee jerk for L4 and the ankle jerk for S1, the two reflexes of the region.",
+            "A sensory level on the thigh points at the plexus or a root rather than at a nerve in the thigh."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A patient with a sensory level and normal thigh power is investigated for a spinal or plexus cause before a thigh cause is considered."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Test",
+            "What it finds",
+            "Nerve"
+          ],
+          "rows": [
+            [
+              "Stand from a chair",
+              "quadriceps power",
+              "femoral"
+            ],
+            [
+              "Adduction against resistance",
+              "adductor power",
+              "obturator"
+            ],
+            [
+              "Knee flexion against resistance",
+              "hamstring power",
+              "sciatic, tibial part"
+            ],
+            [
+              "Sensation of the medial leg",
+              "saphenous territory",
+              "femoral, saphenous branch"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Girth is measured from a marked point so the next examiner measures the same place.",
+        "Standing from a chair is the most useful test of the anterior compartment.",
+        "The knee jerk is L4 and the ankle jerk is S1.",
+        "A sensory level on the thigh points at the plexus or a root."
+      ],
+      "questions": [
+        "Why is standing from a chair a better test of the quadriceps than a straight-leg raise?",
+        "What does a sensory level on the thigh suggest, and what follows from it?"
+      ],
+      "summary": "The thigh is examined by looking, feeling, measuring and testing power against resistance.<br>A sensory level points at the plexus or the root rather than at a nerve in the thigh."
+    }
+  ],
+  "answers": [
+    {
+      "part": 1,
+      "title": "Three compartments in one sleeve",
+      "answers": [
+        "Because the thigh's compartments are large and its fascia is compliant, so a given volume raises the pressure less and the swelling has to be greater before the muscle is squeezed.",
+        "The deep fascia and the intermuscular septa that run from it to the femur; a swelling inside one compartment therefore raises pressure against the septum instead of spreading, which is why blood and pus stay in one place."
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The fascia lata and the iliotibial tract",
+      "answers": [
+        "Because it carries the pull of the iliotibial tract, which transmits the force of gluteus maximus and tensor fasciae latae to the tibia; medially the fascia only encloses muscle and has nothing to pull against.",
+        "The great saphenous vein and the superficial lymphatics pass through it, and the gap is closed by the cribriform fascia, which they pierce."
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The anterior compartment",
+      "answers": [
+        "Rectus femoris; it is tested with the hip flexed and the knee extended, because that position lengthens it at both joints at once and a tear shows as a gap above the patella.",
+        "Because the muscle works eccentrically in the loading response, letting the knee bend slightly under body weight and then straightening it; the failure is a sudden buckle under load rather than a loss of a straight kick."
+      ]
+    },
+    {
+      "part": 4,
+      "title": "The femoral vessels in the thigh",
+      "answers": [
+        "Because the circumflex and perforating branches can fill the common femoral artery from behind, so the vessel is pulsatile while the flow reaching it comes through collaterals rather than down the iliac.",
+        "Because a ligature below the origin of the profunda leaves the thigh supplied through the profunda while the leg beyond depends on collaterals, so the level decides whether the limb survives."
+      ]
+    },
+    {
+      "part": 5,
+      "title": "The femoral nerve in the thigh",
+      "answers": [
+        "Because the sheath is formed by the transversalis and iliac fascia, which enclose the vessels, while the nerve runs in the plane of the iliac fossa outside it; that is why a sheath haematoma compresses the vessels and leaves the nerve alone.",
+        "Asking the patient to stand from a chair without using the arms, because it needs the quadriceps to work through the whole range under body weight, and the patient notices that failure before the numbness."
+      ]
+    },
+    {
+      "part": 6,
+      "title": "The medial compartment",
+      "answers": [
+        "The femoral artery and vein pass through it from the front of the thigh into the popliteal fossa, where the artery becomes the popliteal artery.",
+        "Because its adductor part is supplied by the obturator nerve and inserts on the linea aspera, while its hamstring part is supplied by the tibial part of the sciatic nerve and inserts on the adductor tubercle, and the two parts do different work."
+      ]
+    },
+    {
+      "part": 7,
+      "title": "The obturator nerve and the adductor canal",
+      "answers": [
+        "Because adductor magnus has a hamstring part supplied by the tibial part of the sciatic nerve and pectineus is supplied by the femoral nerve, so the compartment keeps some of its power.",
+        "Most of the quadriceps power, because the main branches to the quadriceps leave the femoral nerve above the canal; the canal carries the saphenous nerve and the nerve to vastus medialis, so the knee is anaesthetised and the patient can still walk."
+      ]
+    },
+    {
+      "part": 8,
+      "title": "The posterior compartment",
+      "answers": [
+        "Because the muscle works eccentrically at terminal swing, lengthening while it is contracting to slow the tibia before the foot lands, and the force at that moment is far greater than the force of a slow lift.",
+        "The short head of biceps femoris, which arises from the linea aspera rather than the ischial tuberosity, so a sciatic lesion can weaken it while the other hamstrings keep working."
+      ]
+    },
+    {
+      "part": 9,
+      "title": "The sciatic nerve in the thigh",
+      "answers": [
+        "Because the nerve divides at a variable level, sometimes in the lower third of the thigh and sometimes at the pelvis, so an injection below the division can reach only one of the two parts.",
+        "Active dorsiflexion and the power of knee flexion on both sides, because a foot drop that is present afterwards and was not recorded before cannot be attributed."
+      ]
+    },
+    {
+      "part": 10,
+      "title": "The profunda femoris and the collateral circulation",
+      "answers": [
+        "Because an injury below the origin of the profunda leaves the thigh supplied through the profunda and its perforating branches, while the leg beyond the knee depends on collaterals that are too small to carry the demand of exercise, so the thigh looks well and the foot does not.",
+        "The cruciate anastomosis, where the inferior gluteal artery, the medial and lateral circumflex femoral arteries and the first perforating artery meet at the level of the trochanters, which is the route that fills the common femoral when the iliac is occluded."
+      ]
+    },
+    {
+      "part": 11,
+      "title": "Compartment syndrome and the thigh",
+      "answers": [
+        "Because a fasciotomy of the thigh is a large operation and the thigh holds a large volume before it becomes tense, so the decision rests on the pressure measurement and the clinical findings together rather than on the swelling alone; a thigh that is equivocal is measured again rather than watched overnight, and the wound is left open until the swelling has settled.",
+        "Because the pressure inside the compartment rises above the pressure that perfuses the muscle long before it reaches arterial pressure, so the main artery keeps pulsating while the muscle inside the box is starved of blood, and a normal pulse is therefore no reassurance at all in a limb that is tense and painful."
+      ]
+    },
+    {
+      "part": 12,
+      "title": "Examining the thigh",
+      "answers": [
+        "Because it uses the whole compartment through the range that matters, under the weight of the body, and it tests control as well as power; a straight-leg raise can be done by a patient whose quadriceps is weak, so it misses the weakness the patient actually notices on the stairs and on uneven ground, which is the complaint that brought them to the clinic in the first place and the one the examination has to reproduce. A test that the patient can pass with a weak muscle is a test of the wrong thing.",
+        "It suggests a lesion of the plexus or of a nerve root rather than of a nerve in the thigh, so the next step is to examine the back and the plexus and to image the spine rather than the thigh, and the thigh is then examined only to exclude a local cause such as a swelling pressing on a nerve or a scar from an old injury that has altered the sensation in one territory while the power has stayed normal. The examination of the thigh then serves to exclude the local cause and to record the baseline for the next visit."
+      ]
+    }
+  ],
+  "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers. The answers explain the anatomical reasoning, not just the names."
+}

@@ -1,0 +1,1499 @@
+{
+ "meta": {
+  "subject": "Family Medicine",
+  "chapter": "Common chronic diseases",
+  "chapter_no": 4,
+  "part": 1,
+  "lesson": 1,
+  "title": "Hypertension: The Quiet Measurement",
+  "footer_left": "MYE_N  Family Medicine ch4 p1 L1"
+ },
+ "contents": [
+  [
+   "1 Why one clinic reading cannot diagnose hypertension",
+   "2 Measuring blood pressure properly in the practice"
+  ],
+  [
+   "3 The home and ambulatory series",
+   "4 The diagnostic ladder and the treatment threshold"
+  ],
+  [
+   "5 Looking for a secondary cause",
+   "6 The first conversation"
+  ],
+  [
+   "7 The lifestyle foundation, with honest numbers",
+   "8 Choosing the first drug by the patient's profile"
+  ],
+  [
+   "9 Start low, titrate monthly, combine early",
+   "10 Side effects and the safety checks"
+  ],
+  [
+   "11 Targets, and the patients they do not fit",
+   "12 Adherence: the honest numbers and the open question"
+  ],
+  [
+   "13 The annual review and the risks that travel together",
+   "14 Resistant hypertension, emergencies, and continuity as the treatment"
+  ]
+ ],
+ "parts": [
+  {
+   "num": 1,
+   "title": "Why one clinic reading cannot diagnose hypertension",
+   "summary": "A single raised clinic reading is noise in a large minority of patients, because the setting itself raises the pressure.<br>The diagnosis belongs to a series of readings taken in the patient's ordinary life.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "1.1",
+     "title": "The white-coat effect",
+     "items": [
+      "<b>The clinic raises the pressure.</b> The measurement itself, the wait, the unfamiliar room and the expectation of a result all raise pressure in a substantial minority of patients, so a high reading in clinic is a finding to be confirmed rather than a diagnosis.",
+      "<b>It is common, not exotic.</b> A large minority of people with raised clinic readings have normal pressures outside, and treating them means a daily drug and a lifelong label for a number produced by the setting.",
+      "<b>The reverse also exists.</b> Masked hypertension is a normal clinic reading with raised pressures at home, and it is missed entirely if the clinic reading is trusted on its own."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.2",
+     "title": "What the practice does instead",
+     "items": [
+      "<b>Repeat the clinic reading properly.</b> A second and third reading after rest, in the correct posture with the right cuff, is the minimum before anything else is done.",
+      "<b>Then measure outside the clinic.</b> A home series or a twenty-four-hour ambulatory recording confirms or refutes the clinic finding before the diagnosis is written, and the choice between them depends on the patient's ability and the equipment available.",
+      "<b>The protocol is written down.</b> A practice that follows the same sequence for every patient removes the variation that comes from a hurried clinician measuring differently at each visit."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.3",
+     "title": "Why the diagnosis matters enough to be careful",
+     "items": [
+      "<b>It is lifelong.</b> A diagnosis of hypertension enters the record, the register and the annual review, and it follows the patient between services for decades.",
+      "<b>A wrong diagnosis has costs.</b> It means medication, monitoring, possible side effects and, for some patients, insurance and employment consequences, all for a condition the patient may not have.",
+      "<b>A missed diagnosis has costs too.</b> Masked hypertension is untreated, and the patient accumulates the organ damage that treatment exists to prevent."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.4",
+     "title": "The question the first visit answers",
+     "items": [
+      "<b>Is the pressure sustained?</b> Not whether it was high once, but whether the series of readings shows a sustained elevation outside the clinic.",
+      "<b>Is there already organ damage?</b> The first assessment looks for the kidney's protein, the heart's strain and the eye's changes, because their presence changes the threshold for treatment.",
+      "<b>Is there another cause?</b> The young, the severe and the suddenly worsening patient are screened for a secondary cause, because the finds are treatable and the misses are lifelong."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Reading",
+      "What it means",
+      "What to do next"
+     ],
+     "rows": [
+      [
+       "One raised clinic reading",
+       "A possible finding, not a diagnosis",
+       "Repeat properly, then home or ambulatory series"
+      ],
+      [
+       "Raised clinic, normal home series",
+       "White-coat effect",
+       "Do not label; review risk and recheck annually"
+      ],
+      [
+       "Normal clinic, raised home series",
+       "Masked hypertension",
+       "Treat; the risk is real and the clinic hides it"
+      ],
+      [
+       "Raised on both",
+       "Sustained hypertension",
+       "Assess organ damage and total risk, then treat"
+      ],
+      [
+       "Very high with symptoms",
+       "Possible emergency",
+       "Same-day assessment, not a routine series"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A single raised clinic reading is a finding, because the setting itself raises pressure in a large minority of patients.",
+    "The diagnosis rests on a series of readings taken outside the clinic, either at home or over twenty-four hours.",
+    "Masked hypertension is the mirror image and is missed when the clinic reading is trusted alone.",
+    "A wrong diagnosis means a lifelong label and daily treatment for a number produced by the setting.",
+    "The first visit answers three questions: is the pressure sustained, is there organ damage, and is there another cause."
+   ],
+   "questions": [
+    "A 48 year old has a clinic reading of 158/96 at a visit for a sore throat and no previous history. Explain what you would do before writing a diagnosis and why the reading alone is not enough.",
+    "Explain masked hypertension and why a practice that relies on clinic readings alone will systematically undertreat it."
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Measuring blood pressure properly in the practice",
+   "summary": "Most of the error in a clinic reading comes from the measurement itself rather than from the patient.<br>A short, fixed routine removes most of it, and the routine is worth more than any single device.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "2.1",
+     "title": "The conditions of the reading",
+     "items": [
+      "<b>Seated and rested.</b> The patient sits with the back supported, feet flat and the arm supported at heart level, after five minutes of quiet, because talking and standing both raise the reading.",
+      "<b>The right cuff for the arm.</b> A cuff that is too small overestimates pressure, and arm circumference is measured rather than estimated, because obesity is common and the wrong cuff is a systematic error rather than a random one.",
+      "<b>No immediate stimulants.</b> Caffeine, smoking and exercise within the preceding half hour are recorded, because each raises pressure and the reading is interpreted with that in mind."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.2",
+     "title": "Both arms, and which one to use",
+     "items": [
+      "<b>Measure both arms at the first visit.</b> A difference between arms is common and can indicate arterial disease, and the higher arm is the one used for subsequent readings.",
+      "<b>A large difference is a finding.</b> A consistent difference of more than about 15 mmHg is investigated rather than ignored, because it can indicate subclavian or aortic disease.",
+      "<b>Record which arm was used.</b> A series measured on different arms cannot be compared, and the record makes the comparison possible."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.3",
+     "title": "Repeated readings and their average",
+     "items": [
+      "<b>Take at least two readings.</b> The first reading in a visit is usually the highest, and the average of two or three is closer to the patient's true pressure than any single value.",
+      "<b>Use the average, not the worst.</b> Recording the highest reading produces a series that overstates the pressure and leads to treatment that the patient's true level does not justify.",
+      "<b>Note the pulse and the rhythm.</b> An irregular rhythm makes an automated reading unreliable, and the pulse is part of the measurement rather than an optional extra."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.4",
+     "title": "The measurement as a repeatable act",
+     "items": [
+      "<b>Automated devices are the default.</b> A validated upper-arm device is used in preference to auscultation in routine practice, and the device is serviced and checked against its validation status.",
+      "<b>The technique is audited.</b> A practice can observe and record whether the routine was followed, and the measurement is one of the few clinical acts where the error is measurable and cheap to reduce.",
+      "<b>The patient is taught the same routine.</b> A home series is only as good as the technique behind it, so the patient is shown the posture, the cuff and the rest rather than simply given a machine."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Source of error",
+      "Effect on the reading",
+      "How the routine removes it"
+     ],
+     "rows": [
+      [
+       "Talking or standing",
+       "Raises the reading",
+       "Five minutes seated and quiet"
+      ],
+      [
+       "Cuff too small",
+       "Overestimates pressure",
+       "Measure arm circumference, choose the cuff"
+      ],
+      [
+       "Single reading",
+       "Uses the highest value",
+       "Average two or three readings"
+      ],
+      [
+       "Wrong arm",
+       "Series cannot be compared",
+       "Both arms first, then the higher arm"
+      ],
+      [
+       "Irregular rhythm",
+       "Automated reading unreliable",
+       "Note the pulse, confirm manually where needed"
+      ],
+      [
+       "Recent caffeine or smoking",
+       "Raises the reading",
+       "Record the exposure, interpret accordingly"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The measurement routine removes most of the error in a clinic reading, and the routine matters more than the device.",
+    "Both arms are measured at the first visit, the higher arm is used afterwards, and the arm used is recorded.",
+    "At least two readings are taken and the average is recorded, because the first reading is usually the highest.",
+    "Arm circumference is measured rather than estimated, because a small cuff systematically overestimates pressure.",
+    "The same routine is taught to the patient, because a home series is only as good as the technique behind it."
+   ],
+   "questions": [
+    "A patient's clinic readings have been recorded as the highest of three on each visit and the cuff has never been sized. Explain how each of those choices biases the series and what you would change.",
+    "Explain why a difference of 20 mmHg between the arms is recorded and investigated rather than averaged away."
+   ]
+  },
+  {
+   "num": 3,
+   "title": "The home and ambulatory series",
+   "summary": "The home or ambulatory series makes the diagnosis, and it is the patient's own ordinary pressures that count.<br>Teaching the patient the technique is part of the test, not an optional extra.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "3.1",
+     "title": "The home series",
+     "items": [
+      "<b>Morning and evening pairs.</b> Two readings in the morning and two in the evening, each pair a minute apart, over a defined number of days, gives a series that samples the ordinary day.",
+      "<b>Discard the first day.</b> The first day's readings are usually higher, because the patient is learning the technique and is aware of being measured, so they are recorded but excluded from the average.",
+      "<b>The average is the result.</b> The mean of the remaining readings is the number that is interpreted against the home threshold, and the individual readings are kept so that a variable series can be seen."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.2",
+     "title": "The ambulatory recording",
+     "items": [
+      "<b>It samples the whole day and night.</b> A twenty-four-hour recording measures the daytime and night-time pressures and shows whether the pressure falls at night, which home readings cannot.",
+      "<b>It is the reference method where available.</b> Where the equipment and the service exist, ambulatory monitoring confirms the diagnosis and identifies the patient whose pressure does not dip at night.",
+      "<b>It is also the arbiter in disagreement.</b> When home and clinic readings conflict, the ambulatory recording settles it, because it samples both the clinic hours and the rest of the day."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.3",
+     "title": "Teaching the patient",
+     "items": [
+      "<b>The machine is validated and the cuff is sized.</b> A wrist device is not a substitute for a validated upper-arm device, and the cuff is chosen for the arm rather than for convenience.",
+      "<b>The routine is demonstrated.</b> The patient is shown the seated position, the arm at heart level, the rest before the reading and the minute between the pair, and then performs it once under observation.",
+      "<b>The first day's readings are used as a check.</b> A first day that is wildly different from the rest is a sign that the technique or the machine needs review rather than a sign that the patient is unreliable."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.4",
+     "title": "Access and fairness",
+     "items": [
+      "<b>Not every patient can buy a machine.</b> A practice that lends validated devices to those who cannot buy them makes the diagnosis independent of the patient's means, which is the difference between a protocol and a filter.",
+      "<b>The recording is interpreted by the clinician.</b> A series sent as a photograph of a diary is read and entered, so the result is in the record and the next clinician sees the same numbers.",
+      "<b>The patient's effort is acknowledged.</b> A week of readings is work, and the consultation that treats it as work rather than as a formality is the one where the patient returns with the next series."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Method",
+      "What it samples",
+      "Strength",
+      "Limit"
+     ],
+     "rows": [
+      [
+       "Clinic reading",
+       "One moment in an unusual setting",
+       "Available everywhere",
+       "Raised by the setting itself"
+      ],
+      [
+       "Home series",
+       "Ordinary days, morning and evening",
+       "Cheap, repeatable, patient-owned",
+       "No night-time reading, technique dependent"
+      ],
+      [
+       "Ambulatory recording",
+       "A full day and night",
+       "Shows night-time dipping",
+       "Equipment, cost, tolerability"
+      ],
+      [
+       "Automated office series",
+       "Repeated readings without an observer",
+       "Removes observer effect",
+       "Still an office setting"
+      ],
+      [
+       "Self-measurement at a pharmacy",
+       "A single occasion outside the practice",
+       "Accessible",
+       "One reading, no series"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A home series of morning and evening pairs over a defined number of days makes the diagnosis, with the first day discarded.",
+    "The average of the series is the result, and the individual readings are kept so a variable series can be seen.",
+    "Ambulatory recording samples the whole day and night, shows night-time dipping and settles disagreement between home and clinic.",
+    "The patient is taught the technique and observed doing it once, because the series is only as good as the method.",
+    "Lending validated devices to patients who cannot buy one keeps the diagnosis independent of the patient's means."
+   ],
+   "questions": [
+    "A patient brings a week of home readings with the first day much higher than the rest. Explain how you would handle that day and why.",
+    "Explain what an ambulatory recording shows that a home series cannot, and when that difference changes management."
+   ]
+  },
+  {
+   "num": 4,
+   "title": "The diagnostic ladder and the treatment threshold",
+   "summary": "The threshold that triggers treatment is not one number for everyone but a ladder that climbs with total cardiovascular risk and organ damage.<br>The same pressure can need treatment in one patient and observation in another.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "4.1",
+     "title": "Two sets of numbers",
+     "items": [
+      "<b>Clinic and out-of-clinic thresholds differ.</b> The pressure that counts as raised is lower when it is measured at home or over twenty-four hours than when it is measured in the clinic, because the clinic reading carries the setting with it. [NG136]",
+      "<b>The series decides which threshold applies.</b> A diagnosis made on a home or ambulatory series is judged against the out-of-clinic threshold, and a diagnosis made on repeated clinic readings against the clinic threshold.",
+      "<b>Mixing the two mislabels.</b> Applying a clinic threshold to home readings treats patients who do not need it, and applying a home threshold to clinic readings misses those who do."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.2",
+     "title": "The ladder",
+     "items": [
+      "<b>Sustained higher levels are treated in everyone.</b> Above a certain sustained level, the risk of stroke and cardiac events is high enough that treatment is offered regardless of other factors. [NG136]",
+      "<b>Middle levels are treated by risk.</b> At the middle levels the decision rests on total cardiovascular risk, on evidence of organ damage and on established kidney or vascular disease, because the same pressure carries different absolute risk in different patients.",
+      "<b>The risk estimate is the tool.</b> A validated risk equation applied to the patient in front of you gives the number that the conversation is built on, and it is a tool rather than a verdict."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.3",
+     "title": "What raises the stakes at the same pressure",
+     "items": [
+      "<b>Organ damage.</b> Left ventricular strain, kidney impairment, protein in the urine and retinal changes all indicate that the pressure has already done damage, and their presence moves the decision towards treatment.",
+      "<b>Established disease.</b> Previous stroke, coronary disease, peripheral arterial disease and diabetes all raise absolute risk enough that the pressure is treated at lower levels.",
+      "<b>Age and ancestry.</b> Both change the risk estimate and the choice of first drug, and both are recorded rather than assumed."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.4",
+     "title": "Where the numbers come from",
+     "items": [
+      "<b>The thresholds belong to a named guideline.</b> The figures used in the practice come from a national guideline with a date, and the date is recorded with them because the figures are revised.",
+      "<b>The numbers are quoted with their source.</b> A lesson or a note that gives a threshold without its source cannot be checked, and the next revision leaves it silently stale.",
+      "<b>Local adaptation is stated.</b> Where a service adapts a national threshold, the adaptation is written down so that a new clinician does not apply the national figure by habit."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Situation",
+      "What decides treatment",
+      "What the practice does"
+     ],
+     "rows": [
+      [
+       "Sustained high levels",
+       "The level itself",
+       "Treat, and assess organ damage"
+      ],
+      [
+       "Middle levels with high total risk",
+       "The risk estimate",
+       "Offer treatment and discuss it"
+      ],
+      [
+       "Middle levels with organ damage",
+       "The damage already present",
+       "Treat; the damage is the evidence"
+      ],
+      [
+       "Middle levels with low risk",
+       "The risk estimate and the patient's view",
+       "Lifestyle, review, and recheck the series"
+      ],
+      [
+       "Very high level with acute symptoms",
+       "The clinical state",
+       "Same-day assessment, not a routine pathway"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Clinic and out-of-clinic readings are judged against different thresholds, and mixing them mislabels patients in both directions.",
+    "Sustained higher levels are treated in everyone, while middle levels are decided by total cardiovascular risk and organ damage.",
+    "A validated risk equation gives the number the treatment conversation is built on.",
+    "Organ damage and established vascular disease move the decision towards treatment at lower pressures.",
+    "Every threshold is quoted with the guideline it comes from and the date of that guideline."
+   ],
+   "questions": [
+    "Two patients both have a home average of 148/92. One is a 45 year old with no other findings and the other has protein in the urine. Explain why the management may differ and what decides it.",
+    "Explain why applying a clinic threshold to a home series produces overtreatment, and what the correct comparison is."
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Looking for a secondary cause",
+   "summary": "Most hypertension is primary, but a small set of presentations justifies a structured search for another cause.<br>The flags are few and specific, and the finds are treatable.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "5.1",
+     "title": "Who is investigated",
+     "items": [
+      "<b>The young and the severe.</b> A young patient with marked hypertension, or any patient with very severe hypertension at presentation, is investigated because the probability of a secondary cause is higher.",
+      "<b>The suddenly worse.</b> A previously controlled patient whose pressure rises abruptly is investigated, because something has changed and that something is often treatable.",
+      "<b>The resistant case.</b> A patient on three drugs including a diuretic with uncontrolled pressure is investigated in a structured order rather than by adding a fourth drug."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.2",
+     "title": "The specific clues",
+     "items": [
+      "<b>Unexplained low potassium.</b> A low potassium without a diuretic points towards an aldosterone excess, and it is a specific clue that is easily missed in a routine panel.",
+      "<b>A renal bruit or a creatinine jump on an ACE-family drug.</b> Both suggest renal artery disease, and the creatinine rise after starting the drug is a finding rather than a side effect to be ignored.",
+      "<b>The snoring witness.</b> A partner's account of snoring and witnessed pauses suggests sleep apnoea, which is common, treatable and often missed because the question is never asked.",
+      "<b>The drug history.</b> Decongestants, non-steroidal anti-inflammatory drugs, steroids and stimulants all raise pressure, and the history is taken before a new diagnosis is written."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.3",
+     "title": "The structured order of the search",
+     "items": [
+      "<b>Confirm the pressure first.</b> A secondary cause is sought after the diagnosis is confirmed, not instead of confirming it, because a white-coat series produces the same alarm without the disease.",
+      "<b>Then the common before the rare.</b> Adherence, drugs, sleep apnoea and kidney disease are far commoner than an adrenal or a renovascular cause, and they are excluded first.",
+      "<b>Then the specific tests.</b> An aldosterone to renin ratio, renal imaging and a sleep study are requested on the basis of a clue rather than as a panel for every patient."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.4",
+     "title": "What the search changes",
+     "items": [
+      "<b>Some causes are cured.</b> Removing a drug, treating sleep apnoea or correcting a renal artery lesion can lower the pressure or remove the need for part of the treatment.",
+      "<b>Some causes change the drug choice.</b> A patient with an aldosterone excess responds to a specific drug class, and a patient with renal artery disease may worsen on an ACE-family drug.",
+      "<b>Some causes change the follow-up.</b> A secondary cause found in one member of a family prompts consideration of the others, and that is part of the consultation."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Clue",
+      "Possible cause",
+      "First step"
+     ],
+     "rows": [
+      [
+       "Young age with severe hypertension",
+       "Renal or endocrine cause",
+       "Confirm the series, then targeted tests"
+      ],
+      [
+       "Sudden loss of control",
+       "Renal artery disease, drug effect",
+       "Review drugs, check creatinine and potassium"
+      ],
+      [
+       "Low potassium without a diuretic",
+       "Aldosterone excess",
+       "Aldosterone to renin ratio"
+      ],
+      [
+       "Bruit or creatinine rise on an ACE drug",
+       "Renal artery disease",
+       "Stop the drug and image the arteries"
+      ],
+      [
+       "Snoring with witnessed pauses",
+       "Sleep apnoea",
+       "Sleep study and weight discussion"
+      ],
+      [
+       "Decongestants, NSAIDs, steroids, stimulants",
+       "Drug-induced hypertension",
+       "Stop or substitute, then re-measure"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The young, the severe, the suddenly worse and the resistant patient are the ones investigated for a secondary cause.",
+    "Unexplained low potassium, a renal bruit, a creatinine rise on an ACE-family drug and witnessed snoring are the specific clues.",
+    "The drug history is taken before a new diagnosis is written, because common drugs raise pressure.",
+    "The search follows a structured order that excludes the common causes before the rare ones.",
+    "A secondary cause can be cured, can change the drug choice and can change the follow-up of the family."
+   ],
+   "questions": [
+    "A 34 year old presents with a home average of 165/105 and a potassium of 3.1 mmol per litre with no diuretic. Name the cause you would look for first and the test you would request.",
+    "Explain why a rise in creatinine after starting an ACE-family drug is a finding to investigate rather than a side effect to accept."
+   ]
+  },
+  {
+   "num": 6,
+   "title": "The first conversation",
+   "summary": "A newly diagnosed patient meets a number, and the first task is to make it a story rather than a verdict.<br>The absolute risk framing is the honest one, and the drug decision belongs to the patient informed.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "6.1",
+     "title": "Turning a number into a story",
+     "items": [
+      "<b>Nothing hurts today.</b> The patient feels well, and a sentence that acknowledges that before explaining the decades-long risk is what makes the rest of the conversation possible.",
+      "<b>The damage is cumulative.</b> The pressure taxes the arteries over decades and produces strokes, heart failure and kidney disease, and the benefit of treatment is measured in events that never happen.",
+      "<b>The story is the patient's own.</b> The risk is framed in terms of their age, their family and what they want to be doing in twenty years, because a generic explanation is heard as a lecture."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.2",
+     "title": "The absolute risk framing",
+     "items": [
+      "<b>Numbers per hundred, not percentages alone.</b> Saying that out of a hundred people like you this many will have a stroke in the next ten years, and treatment prevents this many, gives the patient something they can weigh.",
+      "<b>Relative risk alone misleads.</b> A halving of risk sounds enormous until the patient learns that their absolute risk was small, and the relative figure without the absolute one is a sales technique rather than a consultation.",
+      "<b>The numbers are the start of a decision, not the decision.</b> The patient's own values decide how much treatment they want for how much reduction, and that is stated rather than assumed."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.3",
+     "title": "Lifestyle and the drug together",
+     "items": [
+      "<b>Lifestyle is the foundation, not the alternative.</b> Salt, weight, movement and alcohol are offered with their realistic effect sizes, and each is presented as an addition to treatment rather than as a way of avoiding it.",
+      "<b>The effect sizes are given honestly.</b> A reduction of a few millimetres of mercury from a change the patient can sustain is worth having, and it is not the same as the effect of a drug.",
+      "<b>The patient chooses what they will do.</b> A plan the patient has agreed to is the only one that survives the year, and the consultation ends with the specific changes they have chosen rather than a list."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.4",
+     "title": "The shared drug decision",
+     "items": [
+      "<b>Offer, do not impose.</b> The drug is offered with its benefits, its side effects and the monitoring it requires, and the patient's answer is recorded.",
+      "<b>Answer the real question.</b> Most patients who hesitate are asking whether they will be on it forever and whether it will change how they feel, and those questions are answered before the prescription is written.",
+      "<b>Record the decision and the reasons.</b> A patient who declines is not a failure of the consultation, and the note that records why protects the next clinician from repeating the same conversation blindly."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Element",
+      "What it does",
+      "What goes wrong without it"
+     ],
+     "rows": [
+      [
+       "Acknowledging that nothing hurts",
+       "Makes the conversation possible",
+       "The patient hears a lecture about a disease they do not have"
+      ],
+      [
+       "Absolute risk in numbers per hundred",
+       "Allows a real decision",
+       "Relative risk makes a small risk sound large"
+      ],
+      [
+       "Lifestyle with realistic effect sizes",
+       "Sets a foundation the patient can keep",
+       "Lifestyle is heard as a way to avoid the drug, and then dropped"
+      ],
+      [
+       "The drug offered with its costs",
+       "A decision the patient owns",
+       "An empty prescription and a patient who stops in silence"
+      ],
+      [
+       "The decision recorded with reasons",
+       "Continuity for the next clinician",
+       "The same conversation repeated, or missed entirely"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The first conversation acknowledges that nothing hurts today before explaining the decades-long risk.",
+    "Absolute risk in numbers per hundred allows a decision that relative risk alone obscures.",
+    "Lifestyle changes are offered with realistic effect sizes as an addition to treatment, not as an alternative.",
+    "The drug is offered with its benefits, side effects and monitoring, and the patient's decision is recorded with the reasons.",
+    "A recorded decision protects the next consultation from repeating a conversation blindly."
+   ],
+   "questions": [
+    "A 52 year old with a ten-year risk of twelve per cent asks what happens if he does nothing. Explain how you would answer using absolute numbers and why the relative figure alone would mislead him.",
+    "Explain why lifestyle advice presented as an alternative to tablets tends to fail, and what the alternative framing is."
+   ]
+  },
+  {
+   "num": 7,
+   "title": "The lifestyle foundation, with honest numbers",
+   "summary": "Salt, weight, movement and alcohol each lower pressure by a realistic and modest amount.<br>Giving the size of each effect honestly is what makes the advice credible and the plan sustainable.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "7.1",
+     "title": "Salt",
+     "items": [
+      "<b>Reducing salt lowers pressure.</b> A sustained reduction lowers systolic pressure by a few millimetres of mercury in most people, and more in those whose pressure is salt sensitive.",
+      "<b>Most salt is already in the food.</b> The patient who adds no salt at the table may still be taking far more than recommended, so the advice is about processed food and cooking rather than about the salt cellar.",
+      "<b>The change has to be sustainable.</b> A diet the patient abandons in a month has no effect on a decades-long risk, so the advice is a specific swap rather than a prohibition."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.2",
+     "title": "Weight and movement",
+     "items": [
+      "<b>Weight loss lowers pressure.</b> Losing a few kilograms produces a measurable fall in pressure, and the effect is proportional to the amount lost rather than an all-or-nothing change.",
+      "<b>Activity has an independent effect.</b> Regular aerobic activity lowers pressure even without weight loss, and the advice is a realistic amount of something the patient will continue rather than an exercise prescription they will abandon.",
+      "<b>Both are hard to sustain.</b> The consultation acknowledges that, and the plan is built on what the patient already does rather than on what they ought to do."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.3",
+     "title": "Alcohol and the other exposures",
+     "items": [
+      "<b>Alcohol raises pressure.</b> Reducing intake lowers pressure in people who drink above the recommended level, and the effect appears within weeks.",
+      "<b>Smoking does not cause hypertension but multiplies the risk.</b> Stopping smoking does not lower the pressure much, and it reduces the vascular risk that the pressure is already multiplying, which is why it is part of the same conversation.",
+      "<b>Caffeine and some drugs are recorded.</b> A heavy caffeine intake and common drugs such as decongestants and anti-inflammatory painkillers raise pressure, and they are part of the history rather than an afterthought."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.4",
+     "title": "Presenting the numbers so they are believed",
+     "items": [
+      "<b>Give the size of the effect.</b> A few millimetres of mercury from a change is a real effect and a small one, and saying so is more credible than implying that lifestyle replaces treatment.",
+      "<b>Add the effects together.</b> Salt, weight, activity and alcohol each contribute, and the combined effect in a motivated patient can be worth a drug.",
+      "<b>Review what was tried.</b> The next visit asks what happened to the plan rather than assuming it failed, because the barrier is often specific and fixable."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Change",
+      "Effect on pressure",
+      "What makes it last"
+     ],
+     "rows": [
+      [
+       "Less salt",
+       "A few millimetres of mercury, more in salt-sensitive patients",
+       "Swapping specific foods rather than banning salt"
+      ],
+      [
+       "Weight loss",
+       "Proportional to the weight lost",
+       "A plan built on what the patient already does"
+      ],
+      [
+       "Regular activity",
+       "Independent of weight loss",
+       "An amount the patient will continue"
+      ],
+      [
+       "Less alcohol",
+       "Falls within weeks in heavier drinkers",
+       "A stated limit the patient accepts"
+      ],
+      [
+       "Stopping smoking",
+       "Little effect on pressure, large effect on total risk",
+       "Treating it as a risk conversation, not a pressure one"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Salt reduction, weight loss, activity and less alcohol each lower pressure by a realistic and modest amount.",
+    "Most dietary salt is already in processed food, so the advice is about specific swaps rather than the salt cellar.",
+    "Smoking has little effect on pressure but multiplies the vascular risk that the pressure creates.",
+    "Giving the size of each effect honestly is what makes the advice credible, and the effects add together.",
+    "The next visit asks what happened to the plan, because the barrier is usually specific and fixable."
+   ],
+   "questions": [
+    "A patient says he never adds salt, so his intake must be low. Explain why that reasoning is unreliable and what you would ask instead.",
+    "Explain how you would present the combined effect of four lifestyle changes without implying that they replace drug treatment."
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Choosing the first drug by the patient's profile",
+   "summary": "The first agent is chosen by age, ancestry and comorbidity rather than by habit, and the reason is explained to the patient.<br>Most patients need more than one drug eventually, so the first choice is about fit rather than about the only treatment.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "8.1",
+     "title": "The two first-line families",
+     "items": [
+      "<b>A calcium-channel blocker.</b> It relaxes arterioles and lowers pressure without affecting the kidney's handling of potassium, which makes it a comfortable first choice in older patients and in patients of African or Caribbean ancestry, where the renin-dependent drugs work less well alone.",
+      "<b>An ACE inhibitor or an angiotensin receptor blocker.</b> It reduces the effect of angiotensin and protects the kidney in proteinuric disease, which makes it the first choice in younger patients, in diabetes with protein in the urine and in heart failure.",
+      "<b>A thiazide-like diuretic.</b> It lowers pressure by reducing sodium and is a reasonable first choice in some patients, and it is a standard third agent because its mechanism adds to both of the others."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.2",
+     "title": "What the profile changes",
+     "items": [
+      "<b>Age.</b> Older patients respond better to a calcium-channel blocker or a diuretic than to an ACE-family drug as monotherapy, and the difference is large enough to decide the first prescription. [NG136]",
+      "<b>Ancestry.</b> Patients of African or Caribbean ancestry respond less well to an ACE-family drug alone, so it is combined with a calcium-channel blocker or a diuretic rather than used by itself.",
+      "<b>Comorbidity.</b> Diabetes with proteinuria, heart failure and established coronary disease each push the choice towards an ACE-family drug, while asthma argues against a beta blocker as anything other than a later add-on."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.3",
+     "title": "Explaining the choice to the patient",
+     "items": [
+      "<b>The reason is stated.</b> A patient who knows why this drug was chosen for them is more likely to take it, and the reason is one sentence rather than a lecture.",
+      "<b>What happens next is stated.</b> The patient is told that the dose will be reviewed in a month, that a second drug is likely rather than a failure, and that the plan is a year of small corrections.",
+      "<b>Pregnancy is considered.</b> The ACE family is avoided in pregnancy, so the possibility is raised before the first prescription in anyone who could become pregnant."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.4",
+     "title": "What the first choice is not",
+     "items": [
+      "<b>It is not the whole treatment.</b> Most patients need two or three drugs to reach target, and presenting the first drug as the answer sets up a sense of failure when the second is added.",
+      "<b>It is not permanent by default.</b> A drug that does not work or does not suit is changed, and a patient who is tolerating a drug badly is switched rather than persuaded.",
+      "<b>It is not the same for every patient.</b> A protocol that prescribes one drug for everyone is easier to audit and worse for the patients whose profile points elsewhere."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Patient profile",
+      "Reasonable first choice",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "Older patient",
+       "Calcium-channel blocker or thiazide-like diuretic",
+       "Better response than an ACE-family drug alone"
+      ],
+      [
+       "African or Caribbean ancestry",
+       "Calcium-channel blocker or diuretic, often combined",
+       "Lower response to ACE-family monotherapy"
+      ],
+      [
+       "Younger patient",
+       "ACE inhibitor or angiotensin receptor blocker",
+       "Good response and kidney protection"
+      ],
+      [
+       "Diabetes with proteinuria",
+       "ACE inhibitor or angiotensin receptor blocker",
+       "Slows the decline in kidney function"
+      ],
+      [
+       "Heart failure",
+       "ACE inhibitor or receptor blocker, with other agents added",
+       "Benefit beyond pressure lowering"
+      ],
+      [
+       "Could become pregnant",
+       "Avoid the ACE family",
+       "Fetal harm"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The first agent is chosen by age, ancestry and comorbidity rather than by habit.",
+    "Older patients and patients of African or Caribbean ancestry respond better to a calcium-channel blocker or a diuretic than to an ACE-family drug alone.",
+    "An ACE-family drug is the first choice in proteinuric diabetes, heart failure and younger patients.",
+    "The reason for the choice and the plan for the next review are both stated to the patient.",
+    "Most patients need more than one drug, so the first choice is about fit rather than about the only treatment."
+   ],
+   "questions": [
+    "A 68 year old of Caribbean ancestry has a home average of 152/94 and no protein in the urine. Explain which first drug you would choose and why the alternative would be less effective alone.",
+    "Explain why an ACE-family drug is chosen first in a younger patient with diabetes and proteinuria, in terms of what it does beyond lowering pressure."
+   ]
+  },
+  {
+   "num": 9,
+   "title": "Start low, titrate monthly, combine early",
+   "summary": "Two drugs at low dose lower pressure more, and more gently, than one drug pushed to its ceiling.<br>Control is a year of small corrections rather than a single prescription.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "9.1",
+     "title": "Why not maximise the first drug",
+     "items": [
+      "<b>The dose-response curve flattens.</b> Doubling the dose of one agent adds little pressure reduction and adds side effects, while a second agent with a different mechanism adds more at a lower dose of each.",
+      "<b>Two mechanisms work together.</b> A calcium-channel blocker and an ACE-family drug act on different pathways, so their effects add and each can be used at a dose the patient tolerates.",
+      "<b>Side effects are dose related.</b> Ankle oedema from a calcium-channel blocker and cough from an ACE inhibitor both worsen with dose, which is why the combination allows a lower dose of each."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.2",
+     "title": "The monthly rhythm",
+     "items": [
+      "<b>Start low and review at a month.</b> The first review checks the pressure, the side effects and the blood tests, and it is where the dose is increased or a second drug is added.",
+      "<b>Change one thing at a time.</b> A single change per review makes the cause of a side effect or a fall in pressure identifiable, while two changes at once leave the clinician guessing.",
+      "<b>Book the next review before the patient leaves.</b> A plan without a date is a hope, and the rhythm is maintained by the appointment rather than by the intention."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.3",
+     "title": "Combining early in one tablet",
+     "items": [
+      "<b>Adherence falls with every extra pill.</b> A single tablet containing two drugs is taken more reliably than two tablets, and the difference is large enough that single-pill combinations are used early.",
+      "<b>Combinations exist at low doses.</b> A low-dose combination is well tolerated and effective, which makes the early combination a treatment choice rather than a rescue for failure. [NG136]",
+      "<b>The patient's routine is the design brief.</b> One tablet once a day fits a life, three tablets twice a day does not, and the regimen is chosen with that in mind."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.4",
+     "title": "What the year looks like",
+     "items": [
+      "<b>Control is a series of corrections.</b> The target is reached by review, adjustment and review, not by a single prescription that either works or does not.",
+      "<b>The patient sees progress.</b> Showing the home averages at each review gives the patient evidence that the effort produces something, which sustains adherence over years.",
+      "<b>Plateaus are expected.</b> A pressure that stops falling at a dose is a reason to add a drug, not evidence that the patient has failed."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Approach",
+      "Pressure effect",
+      "Side effects",
+      "Adherence"
+     ],
+     "rows": [
+      [
+       "One drug at maximum dose",
+       "Modest gain over half dose",
+       "Dose related and more frequent",
+       "One tablet, but a ceiling is reached"
+      ],
+      [
+       "Two drugs at low dose",
+       "Additive, from two mechanisms",
+       "Lower for each drug",
+       "Two tablets unless combined"
+      ],
+      [
+       "Two drugs in one tablet",
+       "The same additive effect",
+       "The same, at low doses",
+       "Best of the options"
+      ],
+      [
+       "Three drugs including a diuretic",
+       "Further additive effect",
+       "Needs monitoring of sodium and potassium",
+       "Depends on the number of tablets"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Adding a second drug at low dose lowers pressure more than maximising the first, with fewer dose-related side effects.",
+    "The rhythm is a monthly review with one change at a time and the next appointment booked before the patient leaves.",
+    "Single-pill combinations are used early because adherence falls with every additional tablet.",
+    "Control is a year of small corrections rather than a single prescription.",
+    "A plateau at a given dose calls for a second agent from another class, and it says nothing about the patient's effort."
+   ],
+   "questions": [
+    "A patient on a calcium-channel blocker at maximum dose still has a home average of 150/92 and has developed ankle swelling. Explain what you would do and why increasing the dose again is the wrong move.",
+    "Explain why a single-pill combination is offered early rather than reserved for patients who have already failed two separate tablets."
+   ]
+  },
+  {
+   "num": 10,
+   "title": "Side effects and the safety checks",
+   "summary": "The common side effects are predictable from the drug class, and each has a specific response rather than a general warning.<br>The blood tests after starting an ACE-family drug are part of the prescription, not an optional extra.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "10.1",
+     "title": "The predictable side effects",
+     "items": [
+      "<b>Ankle swelling with a calcium-channel blocker.</b> It is dose related and commoner in women and in dependent legs, and the response is to reduce the dose, add an ACE-family drug which offsets it, or switch class rather than to add a diuretic.",
+      "<b>Cough with an ACE inhibitor.</b> A dry cough appears in a minority of patients and is the commonest reason for switching within the class, and the switch is to an angiotensin receptor blocker rather than to no treatment.",
+      "<b>Dizziness and postural symptoms.</b> A fall in pressure on standing is a sign of over-treatment, particularly in older patients, and the response is to review the dose rather than to accept it as the cost of treatment."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.2",
+     "title": "The blood tests",
+     "items": [
+      "<b>Kidney function and potassium before and after.</b> An ACE-family drug or a diuretic changes both, and the check is taken before the drug and again after any change of dose.",
+      "<b>A creatinine rise is interpreted.</b> A small rise may be expected and acceptable, while a large rise, or any rise with a falling filtration rate, is investigated for renal artery disease or dehydration.",
+      "<b>Potassium matters in both directions.</b> An ACE-family drug raises potassium and a diuretic lowers it, and a patient on both needs the value checked rather than assumed."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.3",
+     "title": "Intercurrent illness and the sick day rule",
+     "items": [
+      "<b>Dehydration changes the risk.</b> A vomiting illness on top of an ACE-family drug and a diuretic can precipitate kidney injury, and the patient is told what to do before it happens.",
+      "<b>The advice is specific.</b> The patient is told which tablets to pause during a severe vomiting or diarrhoeal illness and when to restart, and the advice is written down rather than given once in passing.",
+      "<b>The practice records that it was given.</b> Sick day advice is entered in the record, so the next clinician knows the patient has it."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.4",
+     "title": "Reporting and reviewing side effects",
+     "items": [
+      "<b>Ask about side effects directly.</b> A patient who stopped a tablet because of a cough often does not volunteer it, and the open question finds it.",
+      "<b>Distinguish the drug from the disease.</b> Tiredness, dizziness and breathlessness can be the pressure, the drug or something else, and the distinction is made before the drug is blamed or continued.",
+      "<b>Record the reaction.</b> A documented intolerance protects the patient from being re-challenged by another clinician and explains the current choice."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Drug class",
+      "Common side effect",
+      "Correct response"
+     ],
+     "rows": [
+      [
+       "Calcium-channel blocker",
+       "Ankle swelling",
+       "Reduce the dose, add an ACE-family drug, or switch"
+      ],
+      [
+       "ACE inhibitor",
+       "Dry cough",
+       "Switch to an angiotensin receptor blocker"
+      ],
+      [
+       "ACE inhibitor or receptor blocker",
+       "Rise in creatinine or potassium",
+       "Check the values, investigate a large rise"
+      ],
+      [
+       "Thiazide-like diuretic",
+       "Low sodium or potassium",
+       "Check the electrolytes, review the dose"
+      ],
+      [
+       "Any agent",
+       "Postural dizziness",
+       "Review the dose and the target"
+      ],
+      [
+       "ACE-family drug plus diuretic during illness",
+       "Kidney injury",
+       "Sick day advice, given in advance and recorded"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Ankle swelling, cough and postural dizziness are the predictable side effects, and each has a specific response rather than a general warning.",
+    "Kidney function and potassium are checked before and after starting or changing an ACE-family drug or a diuretic.",
+    "A creatinine rise is interpreted rather than ignored, because a large rise points to renal artery disease or dehydration.",
+    "Sick day advice is given in advance, written down and recorded, because vomiting on these drugs can injure the kidney.",
+    "Side effects are asked about directly and recorded, so the patient is not re-challenged with a drug that did not suit them."
+   ],
+   "questions": [
+    "A patient on a calcium-channel blocker develops ankle swelling and the pressure is still above target. Explain the three options and why adding a diuretic is not one of them.",
+    "Explain what sick day advice is, why it is given before the illness rather than during it, and what the record should show."
+   ]
+  },
+  {
+   "num": 11,
+   "title": "Targets, and the patients they do not fit",
+   "summary": "The target comes from a named guideline and is adjusted for the patient in front of you.<br>A target that produces falls and confusion is the wrong target for that patient.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "11.1",
+     "title": "Where the target comes from",
+     "items": [
+      "<b>A named guideline sets it.</b> The target used in the practice comes from a national guideline with a date, and the date is recorded because targets are revised. [NG136]",
+      "<b>It is lower than the old habit.</b> Targets have moved down over the last two decades as trials showed benefit at lower pressures, and a clinician trained earlier may still be working to the older figure.",
+      "<b>A target is not a threshold for starting.</b> The decision to treat and the level aimed for are separate, and they are explained separately to the patient."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.2",
+     "title": "Where the target must bend",
+     "items": [
+      "<b>The frail older patient.</b> A target set for a fit adult can produce postural hypotension, falls, confusion and kidney injury in a frail patient, and the harm from a fall can exceed the benefit of a lower pressure.",
+      "<b>The patient with symptomatic postural drops.</b> A measured fall in pressure on standing, with symptoms, is a reason to accept a higher pressure than the guideline target.",
+      "<b>The patient who cannot tolerate the drugs needed.</b> If reaching the target requires a combination that produces intolerable side effects, the agreed pressure is the one the patient can live with, recorded with the reason."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.3",
+     "title": "How the target is discussed",
+     "items": [
+      "<b>The patient is told the number and why.</b> A target is a shared destination, and a patient who knows it can see progress and understand a change of plan.",
+      "<b>The measurement used is stated.</b> A home average and a clinic reading are different numbers, and the target quoted is the one that matches the method being used.",
+      "<b>Standing pressures are measured when symptoms suggest them.</b> A seated reading alone can hide postural hypotension, so the standing pressure is taken in the patient who reports dizziness."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.4",
+     "title": "Recording a departure from the target",
+     "items": [
+      "<b>State the reason.</b> A note that records frailty, a fall or an intolerance as the reason for a higher target protects the patient from a later clinician tightening the treatment blindly.",
+      "<b>State what would change it.</b> If the patient's condition changes, the target is revisited, and the note says what would prompt that review.",
+      "<b>Do not call it failure.</b> An agreed target above the guideline figure is a clinical decision, not a failure of the patient or the clinician."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Patient",
+      "Target approach",
+      "What is watched"
+     ],
+     "rows": [
+      [
+       "Fit adult",
+       "The guideline target for the method used",
+       "Home averages, side effects, blood tests"
+      ],
+      [
+       "Frail older patient",
+       "A target adjusted for symptoms and falls",
+       "Standing pressure, falls, confusion, kidney function"
+      ],
+      [
+       "Symptomatic postural drops",
+       "A higher pressure accepted with the reason recorded",
+       "Symptoms and standing readings"
+      ],
+      [
+       "Intolerant of the combination needed",
+       "The pressure the patient can tolerate, recorded",
+       "Side effects and the patient's own report"
+      ],
+      [
+       "Established kidney disease",
+       "The guideline target with careful monitoring",
+       "Creatinine and potassium after every change"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The target comes from a named guideline with a date, and it is not the same as the threshold for starting treatment.",
+    "Frailty, symptomatic postural drops and drug intolerance are the reasons a target is set higher, and the reason is recorded.",
+    "The target quoted matches the measurement method being used, because home and clinic numbers are not interchangeable.",
+    "Standing pressures are measured when symptoms suggest postural hypotension, since a seated reading can hide it.",
+    "An agreed target above the guideline figure is a clinical decision, not a failure."
+   ],
+   "questions": [
+    "An 84 year old with two falls in six months has a clinic pressure at the guideline target and reports dizziness on standing. Explain how you would reassess the target and what you would record.",
+    "Explain why a home average and a clinic reading cannot be judged against the same number."
+   ]
+  },
+  {
+   "num": 12,
+   "title": "Adherence: the honest numbers and the open question",
+   "summary": "About half of long-term prescriptions are not taken as written, and a clinician who knows this asks without surprise.<br>The barrier the patient names is the consultation's real diagnosis.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "12.1",
+     "title": "The size of the problem",
+     "items": [
+      "<b>Non-adherence is common, not exceptional.</b> Roughly half of prescriptions for long-term conditions are not taken as written, and the proportion is similar for antihypertensive drugs.",
+      "<b>It is invisible in the record.</b> A repeat prescription issued is not a tablet swallowed, and the record shows the supply rather than the use.",
+      "<b>It is not a character flaw.</b> Patients stop drugs for reasons that make sense to them, and the reasons are the clinical information."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.2",
+     "title": "How to ask",
+     "items": [
+      "<b>The open question first.</b> Asking how the patient is getting on with the tablets invites an account, while asking whether they take them invites a yes.",
+      "<b>Normalise the answer before it is given.</b> A sentence that says many people miss doses makes it possible for the patient to say so without feeling accused.",
+      "<b>Ask about the last dose, not the general habit.</b> A specific question about yesterday produces a more accurate answer than a question about what the patient usually does."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.3",
+     "title": "The barriers worth naming",
+     "items": [
+      "<b>Cost.</b> A prescription charge or a co-payment can be the whole reason, and it is asked about rather than assumed.",
+      "<b>Side effects.</b> A patient who feels worse on the drug stops it quietly, and the side effect is only found by asking.",
+      "<b>Beliefs about the medicine.</b> Fear of dependence, a view that the pressure is not really high, or a previous experience with a relative's treatment all change behaviour.",
+      "<b>The regimen itself.</b> Three tablets twice a day is a barrier that can be removed by simplifying to one tablet once a day, which is a prescribing decision rather than a counselling one."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.4",
+     "title": "What to do with the answer",
+     "items": [
+      "<b>Remove the barrier rather than repeat the advice.</b> A cost problem is solved with a cheaper regimen, a side effect with a switch, and a complex regimen with a combination tablet.",
+      "<b>Record what was found.</b> The note that records the reason for non-adherence explains an uncontrolled pressure that would otherwise look like treatment failure.",
+      "<b>Revisit without blame.</b> Adherence changes over years, and the question is asked again at the annual review rather than settled once."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Barrier",
+      "How it presents",
+      "What removes it"
+     ],
+     "rows": [
+      [
+       "Cost",
+       "Repeats are not collected, or doses are halved to make them last",
+       "A cheaper or less frequent regimen"
+      ],
+      [
+       "Side effect",
+       "The patient feels worse and stops quietly",
+       "Asking directly, then switching"
+      ],
+      [
+       "Belief about the medicine",
+       "The patient doubts the diagnosis or fears dependence",
+       "The absolute risk conversation, repeated"
+      ],
+      [
+       "Complex regimen",
+       "Missed doses at work or when travelling",
+       "A single-pill combination once daily"
+      ],
+      [
+       "Forgetfulness",
+       "Missed doses with no other reason",
+       "A routine tied to something the patient already does"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Roughly half of long-term prescriptions are not taken as written, so non-adherence is the expected case rather than the exception.",
+    "The open question about how the patient is getting on finds more than a question about whether they take the tablets.",
+    "Cost, side effects, beliefs and a complex regimen are the barriers worth naming, and each has a prescribing response.",
+    "Removing the barrier is more effective than repeating the advice.",
+    "The reason for non-adherence is recorded, because it explains an uncontrolled pressure that would otherwise look like treatment failure."
+   ],
+   "questions": [
+    "A patient's home averages remain at 158/96 on three drugs. Explain the sequence of questions you would use before adding a fourth drug, and what you would do with each answer.",
+    "Explain why a question about the last dose taken gives a more useful answer than a question about the patient's usual habit."
+   ]
+  },
+  {
+   "num": 13,
+   "title": "The annual review and the risks that travel together",
+   "summary": "The pressure rarely travels alone, and the annual review is where the kidney, the sugar and the lipids are checked together.<br>A review that treats the pressure alone misses the multiplication.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "13.1",
+     "title": "What the review covers",
+     "items": [
+      "<b>Control.</b> The home averages over the preceding period, not a single clinic reading, and whether the target has been met or deliberately relaxed.",
+      "<b>The kidney.</b> Creatinine, estimated filtration rate and the urine albumin to creatinine ratio, because kidney damage changes the risk and the drug choice. [NG136]",
+      "<b>The other risks.</b> Glucose or HbA1c, a lipid profile, smoking status and weight, because they multiply the risk that the pressure creates.",
+      "<b>The drugs.</b> The list is reviewed and pruned of what the years added, and adherence is asked about again without blame."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.2",
+     "title": "Why the risks are managed together",
+     "items": [
+      "<b>They cluster in the same patient.</b> The hypertensive patient usually carries the weight, the sugar drift or the lipid company, and treating one while ignoring the others leaves most of the risk in place.",
+      "<b>The effect is multiplicative.</b> Two moderate risks together produce more events than either alone, which is why a single organised review is more effective than three separate appointments.",
+      "<b>One visit can cover them.</b> Bloods, urine, pressure, weight and the conversation fit into one appointment, and the patient is more likely to attend one than four."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.3",
+     "title": "The decisions the review produces",
+     "items": [
+      "<b>Continue, adjust or relax.</b> The review ends with a decision about the pressure rather than a statement that it was measured.",
+      "<b>Start something else.</b> A raised glucose or a raised lipid is acted on at the same visit, because the patient is in front of you and the risk is shared.",
+      "<b>Refer when the question exceeds primary care.</b> A falling filtration rate, resistant pressure or a suspected secondary cause goes to the appropriate service with the information it needs."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.4",
+     "title": "Making the review happen",
+     "items": [
+      "<b>The register drives the recall.</b> A practice register of hypertensive patients with a recall system is what turns a guideline into an annual review for the population rather than for the patients who happen to attend.",
+      "<b>The review is recorded in a standard way.</b> The same items recorded in the same order make the practice's control rate measurable and comparable between years.",
+      "<b>The patient knows what the review is for.</b> A patient who understands that the visit is about the kidney and the sugar as well as the pressure attends for a reason rather than out of habit."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Item",
+      "Why it is checked",
+      "What it changes"
+     ],
+     "rows": [
+      [
+       "Home averages",
+       "The control over the period",
+       "Whether the dose or the drug changes"
+      ],
+      [
+       "Creatinine and filtration rate",
+       "Kidney function and drug safety",
+       "The dose, the drug class, referral"
+      ],
+      [
+       "Urine albumin to creatinine ratio",
+       "Early kidney damage",
+       "Tightening of the target and the drug choice"
+      ],
+      [
+       "Glucose or HbA1c",
+       "Coexisting diabetes",
+       "Treatment of a second risk factor"
+      ],
+      [
+       "Lipid profile",
+       "Total cardiovascular risk",
+       "A statin decision"
+      ],
+      [
+       "Smoking status and weight",
+       "Modifiable risk",
+       "The conversation and the referral"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The annual review covers control, the kidney, the other vascular risks, and the drug list including adherence.",
+    "The vascular risks cluster in the same patient and multiply, so a review that treats the pressure alone leaves most of the risk in place.",
+    "One organised visit can cover pressure, bloods, urine, weight and the conversation, and patients attend one appointment more reliably than four.",
+    "The review ends with a decision about the pressure rather than a statement that it was measured.",
+    "A practice register with recall turns the guideline into an annual review for the population."
+   ],
+   "questions": [
+    "A patient attends for a blood pressure review and the urine albumin to creatinine ratio is raised for the first time. Explain what that finding changes and what you would do at the same visit.",
+    "Explain why the vascular risk factors are reviewed together rather than in separate appointments, in terms of both the biology and the patient's attendance."
+   ]
+  },
+  {
+   "num": 14,
+   "title": "Resistant hypertension, emergencies, and continuity as the treatment",
+   "summary": "Resistance is investigated in a structured order that starts with adherence, and the emergency is separated from the very high reading without symptoms.<br>In the end the pressure is controlled by a relationship that lasts decades.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "14.1",
+     "title": "Resistance, in order of frequency",
+     "items": [
+      "<b>Adherence first.</b> The commonest cause of apparent resistance is that the drugs are not being taken, and it is investigated before anything rarer is considered.",
+      "<b>Then the measurement.</b> White-coat effect on top of treatment produces a high clinic reading with controlled home pressures, and the series is checked before the regimen is escalated.",
+      "<b>Then the reversible causes.</b> Salt intake, alcohol, anti-inflammatory painkillers, decongestants, sleep apnoea and kidney disease are reviewed in that order, because each is common and each is treatable.",
+      "<b>Then the rare causes.</b> An aldosterone excess or renal artery disease is sought with a specific test when the common causes have been excluded."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.2",
+     "title": "The very high reading",
+     "items": [
+      "<b>Symptoms decide the urgency.</b> A very high pressure with chest pain, breathlessness, neurology or visual change is an emergency and goes to hospital, while the same number with no symptoms is managed in the practice.",
+      "<b>The asymptomatic patient is not sent home unchanged.</b> The drugs are adjusted, the review is brought forward, and the patient is told what would bring them back sooner.",
+      "<b>The reading is repeated before the decision.</b> A single very high reading is repeated after rest, because the decision to send a patient to hospital should not rest on one measurement in a hurried room."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.3",
+     "title": "The relationship that does the treating",
+     "items": [
+      "<b>Continuity is the mechanism.</b> The pressure is controlled by repeated small corrections over years, and the clinician who remembers the last conversation makes the next one shorter and more honest.",
+      "<b>The patient's trust carries the adherence.</b> A patient who believes the clinician is interested returns with the home series, reports the side effect and says when the tablets ran out.",
+      "<b>The practice holds what the hospital cannot.</b> A hospital treats an episode, and the family practice is the only setting built to hold a thirty-year risk."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.4",
+     "title": "Closing the lesson: the worked example",
+     "items": [
+      "<b>The presentation.</b> A 54 year old man's clinic pressure is high at a visit for back pain, and the protocol runs: a proper repeat, both arms, then a week of home readings that confirm sustained elevation.",
+      "<b>The decisions.</b> His ten-year risk is middling, his kidneys and urine are clean, and the conversation lands on a decision: lifestyle foundation plus a first drug chosen by his profile.",
+      "<b>The years after.</b> The month's review titrates, the annual review checks the kidney and the potassium, and three years later the home readings and uneventful visits are the quiet success the whole system exists to produce."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Presentation",
+      "Decision",
+      "Where it goes"
+     ],
+     "rows": [
+      [
+       "Very high with symptoms",
+       "Emergency",
+       "Hospital the same hour"
+      ],
+      [
+       "Very high without symptoms",
+       "Adjust drugs, review soon",
+       "Practice, with a clear return threshold"
+      ],
+      [
+       "Resistant on three drugs",
+       "Structured search for a cause",
+       "Practice, then specialist if needed"
+      ],
+      [
+       "High clinic, normal home series",
+       "No escalation",
+       "Review risk annually"
+      ],
+      [
+       "Controlled on treatment",
+       "Continue and review annually",
+       "Practice register with recall"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Resistance is investigated in order of frequency: adherence, measurement, reversible causes, then rare causes.",
+    "A very high reading with symptoms is an emergency, and the same number without symptoms is managed in the practice with adjusted drugs and a close review.",
+    "The reading is repeated before a decision that sends a patient to hospital.",
+    "Continuity is the mechanism of control, because the pressure falls through repeated small corrections over years.",
+    "The family practice is the only setting built to hold a thirty-year risk, which is why the relationship is part of the treatment."
+   ],
+   "questions": [
+    "A patient on three drugs including a diuretic has a clinic pressure of 168/98 and home averages of 132/82. Explain what is happening and what you would do before changing any drug.",
+    "Explain how you would separate a very high reading that needs hospital from one that is managed in the practice, and what the patient must be told in the second case."
+   ]
+  }
+ ],
+ "answers": [
+  {
+   "part": 1,
+   "title": "Why one clinic reading cannot diagnose hypertension",
+   "answers": [
+    "I would repeat the reading properly after rest, with a correctly sized cuff, and then arrange a home or ambulatory series before writing the diagnosis. One reading in a room where the patient is expecting bad news is raised by the setting in a large minority of people, so it is a finding to confirm rather than a diagnosis.",
+    "Masked hypertension is a normal clinic pressure with raised pressures in ordinary life. A practice that reads only clinic pressures never sees it, so those patients are neither diagnosed nor treated, and they accumulate the organ damage that treatment exists to prevent."
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Measuring blood pressure properly in the practice",
+   "answers": [
+    "Recording the highest of three readings overstates the pressure, because the first reading in a visit is usually the highest and the average is closer to the true level. An unsized cuff systematically overestimates pressure when the arm is large. I would record the average of two or three readings and measure the arm to choose the cuff.",
+    "A consistent difference between the arms can indicate subclavian or aortic disease, and it is a finding that changes what is examined rather than a nuisance to be averaged away. Averaging it would hide the very thing that needs investigating."
+   ]
+  },
+  {
+   "part": 3,
+   "title": "The home and ambulatory series",
+   "answers": [
+    "The first day is recorded but excluded from the average, because the patient is learning the technique and is aware of being measured, so those readings are usually higher. I would still look at the first day to check that the technique and the machine are being used correctly.",
+    "An ambulatory recording samples the whole day and night and shows whether the pressure falls at night, which a home series cannot. A patient whose pressure does not dip at night carries a higher risk, and that finding changes how aggressively the pressure is treated."
+   ]
+  },
+  {
+   "part": 4,
+   "title": "The diagnostic ladder and the treatment threshold",
+   "answers": [
+    "The 45 year old with no other findings may be managed with lifestyle and review, while the patient with protein in the urine is treated because organ damage is already present and moves the decision towards treatment at that pressure. What decides it is the total cardiovascular risk and the evidence of organ damage, not the number alone.",
+    "Applying a clinic threshold to a home series treats people whose out-of-clinic pressure is normal, which is the white-coat population. The correct comparison is the home average against the out-of-clinic threshold, and the clinic threshold against repeated clinic readings."
+   ]
+  },
+  {
+   "part": 5,
+   "title": "Looking for a secondary cause",
+   "answers": [
+    "I would look for an aldosterone excess, because a young patient with severe hypertension and an unprovoked low potassium is the classic presentation. The first test is the aldosterone to renin ratio, taken with the drugs and the potassium status in mind.",
+    "A rise in creatinine after starting an ACE-family drug can indicate renal artery disease, particularly if the rise is large or the filtration rate falls. It is investigated rather than accepted, because the same disease may be treatable and because continuing the drug in that setting can be harmful."
+   ]
+  },
+  {
+   "part": 6,
+   "title": "The first conversation",
+   "answers": [
+    "I would say that out of a hundred men like him about twelve will have a stroke or a heart attack in the next ten years, and that treatment reduces that number by a few. The relative figure alone, such as a reduction of a quarter, sounds large while the absolute change may be three events in a hundred, and the patient cannot weigh a risk he has not been given in absolute terms.",
+    "Lifestyle advice framed as an alternative invites the patient to try it instead of the drug, and when the pressure does not fall enough the patient concludes that they failed. The alternative framing is that the changes are an addition to treatment, with their own modest effect, and the drug is offered alongside them."
+   ]
+  },
+  {
+   "part": 7,
+   "title": "The lifestyle foundation, with honest numbers",
+   "answers": [
+    "Most salt is already in processed food, so a patient who adds none at the table may still be well above the recommended intake. I would ask about bread, cheese, cured meat, stock cubes, sauces and ready meals rather than about the salt cellar.",
+    "I would give each change its own realistic effect and then say that together they may be worth a drug in someone who keeps them up, while the drug is offered at the same time. Presenting them as additive and modest, rather than as a substitute, is what makes the advice credible and the plan sustainable."
+   ]
+  },
+  {
+   "part": 8,
+   "title": "Choosing the first drug by the patient's profile",
+   "answers": [
+    "I would choose a calcium-channel blocker, or a thiazide-like diuretic, because an ACE-family drug alone is less effective in older patients and in patients of African or Caribbean ancestry. The alternative would lower the pressure less on its own and would still need a second agent.",
+    "An ACE-family drug reduces intraglomerular pressure and the protein leak, so it slows the decline in kidney function beyond the effect of lowering systemic pressure. That is why it is chosen first in proteinuric diabetes even when another drug would lower the number equally."
+   ]
+  },
+  {
+   "part": 9,
+   "title": "Start low, titrate monthly, combine early",
+   "answers": [
+    "I would add a second agent, an ACE-family drug, at a low dose rather than increase the calcium-channel blocker again, because the second mechanism adds pressure reduction and offsets the ankle swelling. Increasing the dose again would add little pressure benefit and more oedema.",
+    "Adherence falls with every additional tablet, so two drugs in one tablet is taken more reliably than two separate tablets from the start. Reserving the combination for failures means the patients most likely to struggle with a complex regimen are given one first."
+   ]
+  },
+  {
+   "part": 10,
+   "title": "Side effects and the safety checks",
+   "answers": [
+    "The options are to reduce the dose, to add an ACE-family drug which offsets the oedema, or to switch to a different class. Adding a diuretic is not one of them because the swelling is caused by arteriolar vasodilatation and postural pooling rather than by fluid overload, so a diuretic adds a drug and a metabolic risk without treating the cause.",
+    "Sick day advice tells the patient which tablets to pause during a severe vomiting or diarrhoeal illness and when to restart, because dehydration on an ACE-family drug and a diuretic can precipitate kidney injury. It is given in advance because the patient cannot be advised at the moment they are too unwell to ask, and the record should show that it was given and what it said."
+   ]
+  },
+  {
+   "part": 11,
+   "title": "Targets, and the patients they do not fit",
+   "answers": [
+    "I would measure the standing pressure, review the drugs that cause postural drops, and accept a higher target if the falls are attributable to treatment. I would record frailty, the falls and the postural readings as the reason for the higher target, and what would prompt a review of that decision.",
+    "A home average is measured in ordinary conditions and is lower than a clinic reading in most people, so the same number means different things depending on how it was obtained. Quoting a clinic target against home readings would over-treat, and quoting a home target against clinic readings would under-treat."
+   ]
+  },
+  {
+   "part": 12,
+   "title": "Adherence: the honest numbers and the open question",
+   "answers": [
+    "I would ask how he is getting on with the tablets, then whether he has missed any in the last week, then about cost, side effects and what he believes about the medicine. A reported barrier is met with a prescribing change, such as a single-pill combination, a switch or a cheaper regimen, and a missed dose with no barrier is met with a routine tied to something he already does.",
+    "A question about the last dose asks for a fact the patient can recall, while a question about the usual habit invites a general answer that tends to be the answer the patient thinks is expected. The specific question is more accurate and easier to answer honestly."
+   ]
+  },
+  {
+   "part": 13,
+   "title": "The annual review and the risks that travel together",
+   "answers": [
+    "A raised urine albumin to creatinine ratio means there is early kidney damage, which raises the total risk and makes an ACE-family drug the drug of choice if it is not already in use. At the same visit I would check the potassium and creatinine, review the pressure, and bring the review forward.",
+    "The risks cluster biologically, so the same patient usually carries the weight, the sugar drift and the lipid problem, and two moderate risks together produce more events than either alone. Practically, one organised visit is attended more reliably than four, so reviewing them together treats more of the risk per contact."
+   ]
+  },
+  {
+   "part": 14,
+   "title": "Resistant hypertension, emergencies, and continuity as the treatment",
+   "answers": [
+    "The clinic reading is high while the home averages are controlled, which is a white-coat effect on treatment rather than true resistance. I would confirm the home series, check adherence and the measurement technique, and avoid escalating the drugs on the basis of the clinic reading alone.",
+    "Symptoms decide it: chest pain, breathlessness, neurological or visual change with a very high pressure is an emergency, while the same number without symptoms is managed in the practice. In the second case the patient must be told that the drugs are being adjusted, that the review is brought forward, and exactly which symptoms would bring them back sooner."
+   ]
+  }
+ ],
+ "answer_intro": "Every part restarts its questions at Q1, so each answer here is labelled with the part it belongs to.<br>Answer the questions before reading these, and treat a wrong answer as a signpost to the section that answers it.",
+ "plates_spec": {
+  "none": true,
+  "reason": "The content is a sequence of decisions and conversations rather than shapes; every part carries its comparison table and no curve or arrangement here would be clearer drawn."
+ }
+}

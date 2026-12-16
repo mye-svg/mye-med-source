@@ -1,0 +1,1091 @@
+{
+ "meta": {
+  "subject": "MSK",
+  "chapter": "Anatomy",
+  "chapter_no": 1,
+  "part": 3,
+  "part_lessons": 18,
+  "lesson": 16,
+  "title": "Back Muscles and Spine Ligaments",
+  "footer_left": "MYE_N  MSK ch1 p3 L16"
+ },
+ "contents": [
+  [
+   "1 The layers of the back",
+   "8 The facet joints"
+  ],
+  [
+   "2 The erector spinae",
+   "9 The pars interarticularis and spondylolysis"
+  ],
+  [
+   "3 The transversospinalis group",
+   "10 Spondylolisthesis"
+  ],
+  [
+   "4 The superficial layer and the thoracolumbar fascia",
+   "11 Strain, load and the deep muscles"
+  ],
+  [
+   "5 Blood supply and the practical anatomy",
+   "12 The triangles of the back"
+  ],
+  [
+   "6 The longitudinal ligaments",
+   "13 What the ligaments and muscles do together"
+  ],
+  [
+   "7 The ligamentum flavum and the posterior band",
+   ""
+  ]
+ ],
+ "intro_box": {
+  "kind": "def",
+  "label": "How to use this lesson",
+  "text": "This lesson takes the muscles, the ligaments and the joints of the back across 13 parts. Each part ends with two questions, and the answers are grouped at the end. Every bullet carries a source tag in square brackets, and the sources are listed at the end of the lesson."
+ },
+ "parts": [
+  {
+   "num": 1,
+   "title": "The layers of the back",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "1.1",
+     "title": "Sort the muscles into three layers",
+     "items": [
+      "<b>The superficial layer.</b> The two muscles of the superficial layer are splenius cervicis and splenius capitis, and they move the shoulder and the neck [BM].",
+      "<b>The intermediate layer.</b> The intermediate muscles are the erector spinae, longissimus, iliocostalis and spinalis, and they move the thoracic cage and flex the upper vertebral column and the head [BM].",
+      "<b>The deep layer.</b> The intrinsic or deep muscles extend from the base of the skull to the sacrum, lie behind the erector spinae, and are short muscles attached to the spinous and transverse processes [BM].",
+      "<b>The rule to keep.</b> Only the intrinsic muscles are true back muscles, and the extrinsic ones belong to the limbs and the thoracic cage [BM]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.2",
+     "title": "Use the nerve supply to tell them apart",
+     "items": [
+      "<b>Dorsal rami for the intrinsic group.</b> The erector spinae is supplied by the lateral and intermediate branches of the dorsal rami of the corresponding level, and the transversospinalis group by the dorsal rami of C1 to L5 [BM].",
+      "<b>Ventral rami for the extrinsic group.</b> Trapezius, latissimus dorsi, levator scapulae and the rhomboids are supplied by the ventral rami of the spinal nerves [BM].",
+      "<b>Why that is the useful test.</b> Because the dorsal ramus is the branch that stays in the back, a muscle supplied by it belongs to the back's own machinery, and a muscle supplied by a ventral ramus has come from somewhere else [BM]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.3",
+     "title": "Know where they come from",
+     "items": [
+      "<b>The embryological source.</b> Skeletal muscle develops from somatic mesoderm, and the epaxial myotomes develop the extensor muscles of the vertebral column [BM].",
+      "<b>Why the direction is described the way it is.</b> As the muscles of the back develop they extend caudally, so the origins and insertions are described as though the fibres ran from below upward, which makes the origin the lower end [BM].",
+      "<b>What that means for reading a muscle table.</b> The origin is inferior to the insertion in most of these muscles, which is the opposite of the habit learned in the limbs [BM]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Layer",
+      "Muscles",
+      "Nerve supply"
+     ],
+     "rows": [
+      [
+       "Superficial",
+       "splenius capitis, splenius cervicis",
+       "dorsal rami"
+      ],
+      [
+       "Intermediate",
+       "iliocostalis, longissimus, spinalis",
+       "dorsal rami, lateral and intermediate branches"
+      ],
+      [
+       "Deep",
+       "semispinalis, multifidus, rotatores",
+       "dorsal rami of C1 to L5"
+      ],
+      [
+       "Extrinsic",
+       "trapezius, latissimus dorsi, rhomboids, levator scapulae",
+       "ventral rami"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The superficial, intermediate and deep layers are the intrinsic back muscles, and only these are true back muscles.",
+    "The intrinsic group is supplied by dorsal rami and the extrinsic group by ventral rami.",
+    "The erector spinae is longissimus, iliocostalis and spinalis, and it moves the thoracic cage.",
+    "The deep group is semispinalis, multifidus and rotatores, attached to the spinous and transverse processes."
+   ],
+   "questions": [
+    "How does the nerve supply separate a true back muscle from a muscle that merely lies on the back?",
+    "Why are the origins of back muscles described as inferior to their insertions?"
+   ],
+   "summary": "The back is built in layers, and the dorsal ramus is the line that separates its own muscles from the ones that have wandered onto it.<br>Only the intrinsic group is the machinery of the spine."
+  },
+  {
+   "num": 2,
+   "title": "The erector spinae",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "2.1",
+     "title": "Build the three columns",
+     "items": [
+      "<b>The three muscles.</b> Three muscles span the whole back and make up the erector spinae: iliocostalis, longissimus and spinalis [BM].",
+      "<b>The common origin.</b> They all share a common tendinous origin, and their attachments are what subdivide them into named parts [BM].",
+      "<b>The columns in order.</b> Spinalis is the most medial of the group in the thoracic region, it runs from the spinous processes of T11 to L2 to the spinous processes of the upper thoracic vertebrae, and it blends with longissimus laterally [BM].",
+      "<b>The lateral column.</b> Longissimus is the largest of the group and has lumbar and thoracic sections, running between transverse processes at successive levels [BM]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/erector.png",
+     "num": "2.1",
+     "width": "820px",
+     "caption": "The three columns of the erector spinae drawn lateral to medial with the levels each one spans, original teaching diagram, not to scale (section 2.1).",
+     "takeaway": "One mass, three columns, and a common tendinous origin."
+    },
+    {
+     "type": "section",
+     "n": "2.2",
+     "title": "Understand what the mass does",
+     "items": [
+      "<b>The action.</b> The erector spinae controls the forward flexion of the thorax, which can occur secondarily to gravity [BM].",
+      "<b>Why the word control.</b> The muscle is not lifting the trunk so much as letting it down and holding it, which is why a back that is fatigued shows up first as a posture that sags rather than as a weakness that is graded [BM].",
+      "<b>The cervical part.</b> The actions of the cervical and capitis groups are unknown, and these muscles are small compared with the larger cervical muscles and have little force capacity [BM].",
+      "<b>What covers it.</b> The erector spinae is covered by the thoracolumbar fascia, the serratus posterior inferior, the rhomboids and the splenius muscles [BM]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Muscle",
+      "Position",
+      "What it spans"
+     ],
+     "rows": [
+      [
+       "Iliocostalis",
+       "lateral column",
+       "the ribs and the costal angles"
+      ],
+      [
+       "Longissimus",
+       "middle column, the largest",
+       "transverse processes at successive levels"
+      ],
+      [
+       "Spinalis",
+       "medial column",
+       "T11 to L2 up to the upper thoracic spinous processes"
+      ],
+      [
+       "Splenius group",
+       "superficial, in the neck",
+       "C7 and the upper thoracic spinous processes to the skull"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The erector spinae is iliocostalis, longissimus and spinalis, with a common tendinous origin.",
+    "Spinalis is the most medial column in the thoracic region and longissimus the largest.",
+    "The mass controls the forward flexion of the thorax rather than lifting it.",
+    "The cervical and capitis parts are small, of little force capacity, and their actions are unknown."
+   ],
+   "questions": [
+    "What does the erector spinae actually do to the thorax?",
+    "Which of the three columns is the largest, and which is the most medial in the thorax?"
+   ],
+   "summary": "Three columns share one tendinous origin and run the length of the back.<br>Their job is controlled letting down of the trunk, not lifting it."
+  },
+  {
+   "num": 3,
+   "title": "The transversospinalis group",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "3.1",
+     "title": "Name the short muscles",
+     "items": [
+      "<b>The three muscles.</b> The deep muscles of the back are semispinalis, multifidus and rotatores [BM].",
+      "<b>Where they lie.</b> They lie posterior to the erector spinae, are short, and are attached to the spinous and transverse processes of the vertebrae [BM].",
+      "<b>How they are enclosed.</b> The deep muscles are enclosed by fascia and extend from the base of the skull to the sacrum [BM]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.2",
+     "title": "Know what they are for",
+     "items": [
+      "<b>Three jobs.</b> They stabilise the vertebral column, they play a role in proprioception and balance, and they move the column and maintain posture [BM].",
+      "<b>Why stabilising is listed first.</b> Because a muscle that short and that close to a segment can only move it a little, while its contribution to holding the segment is large [BM].",
+      "<b>The nerve supply.</b> The group is supplied by the dorsal primary rami of C1 to L5, which is the same dorsal ramus that supplies the rest of the intrinsic back [BM].",
+      "<b>The clinical link.</b> Because these muscles carry proprioceptive information about the segment, a back that has been injured loses part of that information as well as part of its strength [BM]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Muscle",
+      "Span",
+      "Role"
+     ],
+     "rows": [
+      [
+       "Semispinalis",
+       "the longest of the three, up the thoracic and cervical spine",
+       "extension and rotation of the segments it crosses"
+      ],
+      [
+       "Multifidus",
+       "short spans across two to four levels",
+       "segmental stabilisation and proprioception"
+      ],
+      [
+       "Rotatores",
+       "the shortest, across one or two levels",
+       "fine control of rotation"
+      ],
+      [
+       "All three",
+       "posterior to the erector spinae",
+       "stability, balance and posture"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The deep group is semispinalis, multifidus and rotatores.",
+    "These are short muscles attached to spinous and transverse processes and enclosed in fascia.",
+    "They stabilise the column and contribute to proprioception and balance.",
+    "They are supplied by the dorsal rami of C1 to L5."
+   ],
+   "questions": [
+    "Why is a muscle as short as multifidus described as a stabiliser rather than a mover?",
+    "Which rami supply the transversospinalis group?"
+   ],
+   "summary": "The deepest layer works one or two segments at a time.<br>It holds and senses the segment rather than producing the movement you can see."
+  },
+  {
+   "num": 4,
+   "title": "The superficial layer and the thoracolumbar fascia",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "4.1",
+     "title": "Place the muscles that belong to the arm",
+     "items": [
+      "<b>Which muscles they are.</b> Trapezius, latissimus dorsi, levator scapulae and the rhomboids are the extrinsic muscles of the back, and they are supplied by ventral rami [BM].",
+      "<b>Why they are not back muscles.</b> They lie on the back but they move the shoulder and the arm, and their nerve supply comes from the same ventral rami as the limb [BM].",
+      "<b>What that means clinically.</b> A weakness of the shoulder that shows on the back is a limb problem with a back address, and the nerve supply is what tells you so [BM]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.2",
+     "title": "Read the thoracolumbar fascia in layers",
+     "items": [
+      "<b>What it is.</b> The thoracolumbar fascia is a strong aponeurosis lying between the twelfth rib and the iliac crest, and it is attached to the occipital bone, the spinous processes and the iliac crest [AB].",
+      "<b>The three layers.</b> It has anterior, middle and posterior layers: the posterior layer lies over the surface of the erector spinae, the middle layer runs from the lumbar transverse processes to the iliac crest and the last rib, and the anterior layer covers quadratus lumborum [AB].",
+      "<b>What is embedded in it.</b> The middle fibres of transversus and the upper fibres of internal oblique lie within the fascia, which is why it is described as a sheet that the abdominal wall shares with the back [AB].",
+      "<b>Why it is worth knowing.</b> Recent work suggests the lumbodorsal fascia may be a source of idiopathic low back pain because it contains nerve endings, so the sheet is not a passive wrapper [AB]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Layer of fascia",
+      "Where it runs",
+      "What it covers"
+     ],
+     "rows": [
+      [
+       "Posterior",
+       "between the lumbar and sacral spinous processes",
+       "the erector spinae"
+      ],
+      [
+       "Middle",
+       "lumbar transverse processes to iliac crest and twelfth rib",
+       "the space between the layers"
+      ],
+      [
+       "Anterior",
+       "lumbar transverse processes and iliac crest",
+       "quadratus lumborum"
+      ],
+      [
+       "Whole sheet",
+       "twelfth rib to iliac crest",
+       "an aponeurosis shared with the abdominal wall"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Trapezius, latissimus dorsi, levator scapulae and the rhomboids are extrinsic and supplied by ventral rami.",
+    "The thoracolumbar fascia is a strong aponeurosis with anterior, middle and posterior layers.",
+    "The posterior layer lies over the erector spinae and the anterior layer covers quadratus lumborum.",
+    "The fascia contains nerve endings, so it can be a source of low back pain in its own right."
+   ],
+   "questions": [
+    "Why is latissimus dorsi not a true back muscle?",
+    "Which layer of the thoracolumbar fascia covers quadratus lumborum?"
+   ],
+   "summary": "The muscles you can see on the back mostly belong to the arm, and the sheet beneath them is shared with the abdominal wall.<br>The fascia is innervated, which is why it appears in the differential of low back pain."
+  },
+  {
+   "num": 5,
+   "title": "Blood supply and the practical anatomy",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "5.1",
+     "title": "Follow the arteries",
+     "items": [
+      "<b>The named supply.</b> The deep cervical, posterior intercostal, subcostal or lumbar arteries provide the blood supply for all the muscle groups of the back [BM].",
+      "<b>Why it is segmental.</b> Each of those arteries belongs to a level, so the supply of the back follows the same segmentation as its nerve supply [BM].",
+      "<b>What that means in surgery.</b> A flap or an approach that divides the muscles has to respect a segmental pattern of vessels and nerves rather than a single named pedicle [BM]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.2",
+     "title": "Use the layer order in an approach",
+     "items": [
+      "<b>From the skin inward.</b> Skin, superficial fascia continuous with that of the neck, gluteal region and upper limb, then the deep fascia attached to the occipital bone, the spinous processes and the iliac crest, then the muscle layers [AB].",
+      "<b>Where the ligaments sit.</b> Between the thoracic vertebrae and the ribs, and between successive vertebrae, lie the ligaments of the column, among them the ligamentum nuchae running from the external occipital protuberance to the cervical spinous processes [AB].",
+      "<b>Why the order matters.</b> Because the deep fascia is attached to bone at named points, an approach that strips it has to put it back to those points, or the layer that transmits load between the trunk and the limbs is left unattached [AB]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Structure",
+      "Level or attachment",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Deep cervical artery",
+       "the neck",
+       "supplies the upper back muscles"
+      ],
+      [
+       "Posterior intercostal arteries",
+       "the thoracic levels",
+       "supply the thoracic back muscles"
+      ],
+      [
+       "Subcostal and lumbar arteries",
+       "the lower levels",
+       "supply the lumbar back muscles"
+      ],
+      [
+       "Ligamentum nuchae",
+       "occipital protuberance to cervical spinous processes",
+       "a fibrous membrane of the neck"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The back muscles are supplied by deep cervical, posterior intercostal, subcostal and lumbar arteries.",
+    "The supply is segmental and follows the same levels as the dorsal rami.",
+    "The deep fascia attaches to the occipital bone, the spinous processes and the iliac crest.",
+    "The ligamentum nuchae runs from the external occipital protuberance to the cervical spinous processes."
+   ],
+   "questions": [
+    "Why does the arterial supply of the back matter to a surgical approach?",
+    "Where does the deep fascia of the back attach to bone?"
+   ],
+   "summary": "Vessels and nerves reach the back level by level, which is why the anatomy is described segment by segment.<br>The deep fascia is anchored to named points of bone and has to be restored to them."
+  },
+  {
+   "num": 6,
+   "title": "The longitudinal ligaments",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "6.1",
+     "title": "Place the two long ligaments",
+     "items": [
+      "<b>The anterior one.</b> The anterior longitudinal ligament connects the bodies of the vertebrae and prevents anterior dislocation of the vertebrae [VC].",
+      "<b>The posterior one.</b> The posterior longitudinal ligament runs along the posterior portion of the vertebral body, which is the anterior border of the vertebral canal [VC].",
+      "<b>What each resists.</b> The anterior ligament resists lumbar extension, translation and rotation, and the posterior ligament resists lumbar flexion [LS].",
+      "<b>Why they are a pair.</b> Because the column is loaded from both sides, one ligament checks the movement the other allows, and the pair is what keeps the bodies stacked in line [LS]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/longitudinal.png",
+     "num": "6.1",
+     "width": "820px",
+     "caption": "The anterior and posterior longitudinal ligaments drawn on the bodies with the movement each one resists, original teaching diagram, not to scale (section 6.1).",
+     "takeaway": "One ligament in front and one behind, and each resists the movement the other permits."
+    },
+    {
+     "type": "section",
+     "n": "6.2",
+     "title": "Understand the whiplash injury",
+     "items": [
+      "<b>The mechanism.</b> Violent hyperextension of the neck, as in a rear end automobile accident, can damage the anterior longitudinal ligament and crush the posterior portions of the cervical vertebrae [VC].",
+      "<b>Why the crush follows the tear.</b> The ligament is the structure that stops the extension, so once it fails the movement continues into the bone behind it [VC].",
+      "<b>The general lesson.</b> A ligament injury is not only a soft tissue event, because the structure it was restraining then loads whatever lies beyond it [VC]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Ligament",
+      "Position",
+      "Movement it resists"
+     ],
+     "rows": [
+      [
+       "Anterior longitudinal",
+       "front of the vertebral bodies",
+       "extension, translation and rotation"
+      ],
+      [
+       "Posterior longitudinal",
+       "back of the bodies, the anterior border of the canal",
+       "flexion"
+      ],
+      [
+       "Anterior ligament in whiplash",
+       "the neck, in hyperextension",
+       "it tears, and the posterior vertebral bodies are crushed"
+      ],
+      [
+       "Posterior ligament in the lumbar spine",
+       "inside the canal",
+       "flexion, while leaving the posterolateral disc less protected"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The anterior longitudinal ligament connects the bodies and prevents anterior dislocation.",
+    "The posterior longitudinal ligament runs inside the canal on the backs of the bodies.",
+    "The anterior ligament resists extension, translation and rotation, and the posterior resists flexion.",
+    "Hyperextension in a rear end collision can tear the anterior ligament and crush the posterior vertebral bodies."
+   ],
+   "questions": [
+    "Which ligament resists flexion of the lumbar spine, and where does it lie?",
+    "Why can a torn anterior longitudinal ligament be followed by a fracture?"
+   ],
+   "summary": "Two long ligaments run the length of the column, one in front and one behind the bodies.<br>Each checks one direction of movement, and when one fails the movement reaches the bone."
+  },
+  {
+   "num": 7,
+   "title": "The ligamentum flavum and the posterior band",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "7.1",
+     "title": "Know the segmental ligaments",
+     "items": [
+      "<b>The ligamentum flavum.</b> It traverses the entire spinal column and connects the laminae of each vertebra to the next [VC].",
+      "<b>Its position.</b> Together with the posterior longitudinal ligament it is one of the two structural ligaments that surround the vertebral canal, and it forms part of the posterior wall [VC].",
+      "<b>The rest of the set.</b> The segmental ligaments of the lumbar spine include the ligamentum flavum along with the ligaments that tie the spinous and transverse processes, and the facet capsules complete the posterior side [LS].",
+      "<b>Why they are described together.</b> Because they all resist the same movement, separation of the posterior elements in flexion, and they fail as a set rather than one at a time [LS]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.2",
+     "title": "Use the canal's dimensions",
+     "items": [
+      "<b>The canal varies by region.</b> The average diameter of the cervical canal is 17 mm, and in the thoracic spine it starts at about 16 mm at T1 and falls to 14 to 15 mm at T2 [VC].",
+      "<b>Why that is worth knowing.</b> Because the same thickness of ligament or bone encroaches proportionally more where the canal is narrow, which is why the level matters as much as the lesion [VC].",
+      "<b>The anterior border.</b> The posterior longitudinal ligament forms the anterior border of the canal, so the space a root has to travel in is bounded by ligament in front and by ligament and lamina behind [VC]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Structure",
+      "Connects",
+      "Consequence when it changes"
+     ],
+     "rows": [
+      [
+       "Ligamentum flavum",
+       "adjacent laminae, the whole column",
+       "thickening narrows the canal from behind"
+      ],
+      [
+       "Posterior longitudinal ligament",
+       "the backs of the bodies",
+       "the anterior border of the canal"
+      ],
+      [
+       "Interspinous and supraspinous ligaments",
+       "the spinous processes",
+       "part of the posterior restraint in flexion"
+      ],
+      [
+       "Facet capsules",
+       "the articular processes",
+       "the last of the posterior restraints"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The ligamentum flavum connects adjacent laminae along the whole column.",
+    "It is one of the two ligaments that surround the vertebral canal, with the posterior longitudinal ligament.",
+    "The cervical canal averages 17 mm and the thoracic canal about 14 to 16 mm.",
+    "The posterior ligaments resist separation of the spinous processes in flexion."
+   ],
+   "questions": [
+    "Which two ligaments surround the vertebral canal, and where does each lie?",
+    "Why does the diameter of the canal change how much a ligament can encroach on it?"
+   ],
+   "summary": "Behind the canal runs a set of ligaments that all resist the same movement.<br>Their thickness is measured against a canal whose width changes from region to region."
+  },
+  {
+   "num": 8,
+   "title": "The facet joints",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "8.1",
+     "title": "Build the joint",
+     "items": [
+      "<b>What it is.</b> The superior and inferior articular processes create the zygapophyseal, or facet, joints, which are true synovial joints between the articular processes [LS].",
+      "<b>How it is formed.</b> The joint occurs between the superior articular process of one vertebra and the inferior articular process of the vertebra immediately above it [LS].",
+      "<b>The lumbar orientation.</b> In the lumbar spine these joints lie in the sagittal plane and take part in flexion and extension of the spine [LS].",
+      "<b>Why orientation matters.</b> Because a joint set in the sagittal plane allows bending forwards and backwards and resists rotation, so the direction each region can move is written into its facet orientation [LS]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.2",
+     "title": "Know what the joint does to the disc",
+     "items": [
+      "<b>The division of labour.</b> The facets limit range of motion while the disc carries the weight bearing capacity, and in the lumbar spine the facets allow flexion and extension [IV] [LS].",
+      "<b>What follows for rotation.</b> Because the lumbar facets lie sagittally, the segment does not twist freely, and the torsion that is applied has to go somewhere, which is the disc and the facet on the side being compressed [LS].",
+      "<b>Where pain comes from.</b> The facet joints are synovial and innervated, so they are a source of axial back pain as well as a guide to movement, and they are examined by reproducing the movement they permit [LS]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Structure",
+      "Orientation or role",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "Zygapophyseal joint",
+       "superior process of one body to inferior process of the one above",
+       "a true synovial joint"
+      ],
+      [
+       "Lumbar facets",
+       "nearly sagittal",
+       "flexion and extension allowed, rotation resisted"
+      ],
+      [
+       "Disc",
+       "between the endplates",
+       "carries the weight bearing load"
+      ],
+      [
+       "Facet and disc together",
+       "one limits movement, one carries load",
+       "the segment's movement is a compromise between them"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The facet joint is a synovial joint between the articular processes of adjacent vertebrae.",
+    "In the lumbar spine the facets lie nearly sagittally and take part in flexion and extension.",
+    "The facets limit range of motion while the disc carries the weight.",
+    "A segment that cannot rotate freely sends its torsion into the disc."
+   ],
+   "questions": [
+    "Why does the lumbar spine resist rotation more than the thoracic spine?",
+    "Which structure carries the weight and which limits the movement of a lumbar segment?"
+   ],
+   "summary": "The facets are synovial joints whose orientation sets the movement of each region.<br>They limit what the disc has to carry, and they are a source of pain in their own right."
+  },
+  {
+   "num": 9,
+   "title": "The pars interarticularis and spondylolysis",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "9.1",
+     "title": "Locate the bridge",
+     "items": [
+      "<b>Where it is.</b> The pars interarticularis is the part of the lamina between the superior and inferior articular processes of the same vertebra [LS].",
+      "<b>Why it is exposed.</b> It is the bridge of bone between the two joints of the segment, and it is prone to stress fractures in the growing spine [LS].",
+      "<b>What spondylolysis means.</b> Spondylolysis is a posterior defect of the vertebral body at the pars interarticularis, and it usually results from trauma or from chronic repetitive loading and hyperextension [SP].",
+      "<b>What the defect needs.</b> The process requires either a fracture or a deformation of the posterior elements that elongates the pars, so the defect can be a break or a stretch [SP]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/pars.png",
+     "num": "9.1",
+     "width": "820px",
+     "caption": "The pars interarticularis drawn as the bridge between the two articular processes, with the extension stress that fractures it and the slip that can follow, original teaching diagram, not to scale (section 9.1).",
+     "takeaway": "The bridge between two joints is the part that breaks under extension."
+    },
+    {
+     "type": "section",
+     "n": "9.2",
+     "title": "Understand who gets it and why",
+     "items": [
+      "<b>The isthmic type.</b> Isthmic spondylolisthesis refers to a defect within the pars from repetitive microtrauma, and it accounts for the vast majority of cases in children and adolescents [SP].",
+      "<b>The mechanism.</b> Repetitive microtrauma from hyperextension leads to an elongated or absent pars, which puts additional stress on the facet joints and produces hypermobility and degeneration of the disc space [SP].",
+      "<b>Why the age matters.</b> The growing spine is the one that develops the stress fracture, which is why the same loading in an adult usually produces a different injury [LS] [SP]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Term",
+      "What it is",
+      "Who it affects"
+     ],
+     "rows": [
+      [
+       "Pars interarticularis",
+       "the lamina between the superior and inferior articular processes",
+       "the site of the defect"
+      ],
+      [
+       "Spondylolysis",
+       "a defect of the pars from trauma or repetitive hyperextension",
+       "common in the growing spine"
+      ],
+      [
+       "Isthmic slip",
+       "pars defect from repetitive microtrauma",
+       "children and adolescents"
+      ],
+      [
+       "Degenerative slip",
+       "failure of the posterior elements and ligaments without a pars defect",
+       "adults"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The pars interarticularis is the bridge of lamina between the superior and inferior articular processes.",
+    "Spondylolysis is a defect there from trauma or repetitive loading in hyperextension.",
+    "Isthmic spondylolisthesis is the commonest form in children and adolescents.",
+    "The defect can be a fracture or an elongation of the pars."
+   ],
+   "questions": [
+    "Why is the pars interarticularis the site of a stress fracture?",
+    "What is the difference between the isthmic and the degenerative forms of a slip?"
+   ],
+   "summary": "The bridge between two joints takes the load of every extension.<br>In a growing spine it can break or stretch, and the segment above can then move forward."
+  },
+  {
+   "num": 10,
+   "title": "Spondylolisthesis",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "10.1",
+     "title": "Define the slip and its types",
+     "items": [
+      "<b>The definition.</b> When the pars defect leads to translation of the vertebral body, the result is spondylolisthesis [SP].",
+      "<b>The degenerative type.</b> Degenerative spondylolisthesis is the commonest form in adults, caused by chronic degenerative change in the posterior elements that leaves the surrounding ligamentous structures incompetent and allows elongation and slip [SP].",
+      "<b>The traumatic type.</b> A traumatic slip can follow a high energy flexion and extension injury that produces a fracture dislocation of the posterior elements [SP].",
+      "<b>The dysplastic type.</b> A dysplastic slip results from a congenital anomaly of the posterior elements rather than from loading [SP]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.2",
+     "title": "Understand what the slip does and what follows",
+     "items": [
+      "<b>The stenosis it creates.</b> Reduced disc and facet stability allows the body to translate, which creates a stenotic effect on the exiting nerve roots or on the canal [SP].",
+      "<b>The natural history of the degenerative type.</b> Adults with degenerative slip rarely progress to a high grade, and with further degenerative change the segments may stabilise and the symptoms improve [SP].",
+      "<b>The first treatment.</b> Absent any motor deficit, a non operative course of analgesia, activity modification and injections is the initial approach for several months [SP].",
+      "<b>When surgery is offered.</b> Surgery is reserved for those with neurological deficits, progression of the slip, or pain that limits daily function, and decompression is agreed to be needed when there is a true motor deficit [SP]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Type",
+      "Mechanism",
+      "Typical patient"
+     ],
+     "rows": [
+      [
+       "Isthmic",
+       "pars defect from repetitive microtrauma",
+       "child or adolescent"
+      ],
+      [
+       "Degenerative",
+       "incompetent posterior elements and ligaments",
+       "adult"
+      ],
+      [
+       "Traumatic",
+       "fracture dislocation of the posterior elements",
+       "after a high energy injury"
+      ],
+      [
+       "Dysplastic",
+       "congenital anomaly of the posterior elements",
+       "present from birth"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Spondylolisthesis is translation of one body on the one below, usually through a pars defect.",
+    "The degenerative type is the commonest in adults and rarely reaches a high grade.",
+    "A slip narrows the canal and the foramina and can compress the exiting roots.",
+    "Treatment starts non operatively, and surgery is for deficit, progression or disabling pain."
+   ],
+   "questions": [
+    "Which type of slip is commonest in adults, and which in adolescents?",
+    "What are the indications for operating on a spondylolisthesis?"
+   ],
+   "summary": "A slip is what happens when the posterior restraints stop holding the body in line.<br>Most are managed without surgery, and the exceptions are deficit, progression and disabling pain."
+  },
+  {
+   "num": 11,
+   "title": "Strain, load and the deep muscles",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "11.1",
+     "title": "Recognise a muscle strain",
+     "items": [
+      "<b>What causes it.</b> Muscle strains in the lumbar region usually result from abnormal tension on a tendon, which can come from overstretching, repetitive use or a muscle tearing under excessive force [LS].",
+      "<b>What happens next.</b> Most lumbar muscle strains respond to conservative treatment [LS].",
+      "<b>Why it is worth separating from a root lesion.</b> A strain produces pain in the muscle and on movement rather than a dermatomal loss, so the examination that looks for a root is what separates the two [LS]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.2",
+     "title": "See why the deep muscles are retrained",
+     "items": [
+      "<b>The muscles that move the segment.</b> Quadratus lumborum, psoas major, the abdominal musculature and the multifidi all play an important role in creating the movements of the lumbar spine [LS].",
+      "<b>The stabilisers.</b> The deep group of the back stabilises the column and contributes to proprioception and balance as well as to movement and posture [BM].",
+      "<b>The reason rehabilitation targets them.</b> Because the structures that sense and hold a segment are the ones a strain disturbs, the exercise that follows an injury is aimed at the deep group rather than at the visible mass [BM] [LS]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.3",
+     "title": "Keep the curvature in mind",
+     "items": [
+      "<b>The lordosis.</b> From the side the lumbar spine has a concave curvature, the lumbar lordosis, which is variable in degree [LS].",
+      "<b>What it does.</b> The curvature transfers the mass of the upper body over the pelvis and allows efficient bipedal motion [LS].",
+      "<b>Why posture is examined.</b> Because the curve is how the trunk's weight reaches the pelvis, a change in it changes the load each segment carries, which is why posture is part of the examination of back pain [LS]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Structure",
+      "Role in load and movement"
+     ],
+     "rows": [
+      [
+       "Multifidus",
+       "segmental control and proprioception"
+      ],
+      [
+       "Quadratus lumborum",
+       "side bending and stabilisation of the twelfth rib"
+      ],
+      [
+       "Psoas major",
+       "hip flexion and lumbar stabilisation"
+      ],
+      [
+       "Abdominal wall",
+       "support of the trunk and control of the lordosis"
+      ],
+      [
+       "Lumbar lordosis",
+       "transfers upper body mass over the pelvis"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A lumbar muscle strain comes from abnormal tension, overstretching, repetition or tearing.",
+    "Most strains respond to conservative treatment.",
+    "The multifidi and the deep abdominal muscles create and control lumbar movement.",
+    "The lordosis transfers the upper body's mass to the pelvis, so changing it changes the load."
+   ],
+   "questions": [
+    "How would you separate a lumbar muscle strain from a root lesion at the bedside?",
+    "Why does rehabilitation after back pain aim at the deep muscles rather than the visible mass?"
+   ],
+   "summary": "The muscle that hurts is usually the one that was loaded abnormally, not the one that is weak.<br>The deep group is what the rehabilitation is for, because it holds and senses the segment."
+  },
+  {
+   "num": 12,
+   "title": "The triangles of the back",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "12.1",
+     "title": "Find the triangle of auscultation",
+     "items": [
+      "<b>Where it is.</b> The triangle of auscultation lies at the inferior angle of the scapula [TA].",
+      "<b>Its borders.</b> The superior border of latissimus dorsi below, the lateral margin of the inferior part of trapezius medially, and the medial border of the scapula laterally [TA].",
+      "<b>Its floor.</b> The floor is rhomboid major, a fascial sheet, the sixth and seventh ribs and the intercostal space, and in the back as a whole the floor is described as endothoracic fascia and pleura [TA] [AB].",
+      "<b>Why it works.</b> The triangle is a thin spot, so breath sounds are heard there better than through muscle, and the patient crosses the arms and bends forward to make it prominent by moving the scapula [TA]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/triangles.png",
+     "num": "12.1",
+     "width": "820px",
+     "caption": "The triangle of auscultation and the inferior lumbar triangle drawn with the muscles that border each one, original teaching diagram, not to scale (section 12.1).",
+     "takeaway": "Muscle borders make gaps, and each gap has a use."
+    },
+    {
+     "type": "section",
+     "n": "12.2",
+     "title": "Find the inferior lumbar triangle",
+     "items": [
+      "<b>Where it is.</b> Petit's triangle, also called the inferior lumbar triangle, is bounded by latissimus dorsi behind, external oblique in front and the iliac crest below, which forms its base [PT].",
+      "<b>Its floor.</b> The floor of the triangle is the internal oblique muscle [PT].",
+      "<b>Why it matters.</b> It is a defined area of weakness through which a lumbar hernia can pass, and the contents may be colon, small bowel or other viscera such as kidney or spleen [PT].",
+      "<b>How rare it is.</b> Only about 300 cases of primary lumbar hernia have been reported, so the triangle is a landmark that is usually silent and occasionally decisive [PT]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Triangle",
+      "Borders",
+      "Why it is used"
+     ],
+     "rows": [
+      [
+       "Auscultation",
+       "latissimus below, trapezius medially, scapula laterally",
+       "breath sounds are heard through a thin spot"
+      ],
+      [
+       "Inferior lumbar",
+       "latissimus behind, external oblique in front, iliac crest below",
+       "a site of lumbar hernia"
+      ],
+      [
+       "Auscultation floor",
+       "rhomboid major, ribs six and seven, intercostal space",
+       "the thin barrier over the lung"
+      ],
+      [
+       "Inferior lumbar floor",
+       "internal oblique",
+       "the layer the hernia passes"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The triangle of auscultation lies at the inferior angle of the scapula, bordered by latissimus dorsi, trapezius and the scapula.",
+    "Its floor is rhomboid major, the sixth and seventh ribs and the intercostal space.",
+    "Petit's triangle is bordered by latissimus dorsi, external oblique and the iliac crest, with internal oblique as its floor.",
+    "Petit's triangle is a rare site of lumbar hernia."
+   ],
+   "questions": [
+    "Which muscles border the triangle of auscultation, and why is it useful?",
+    "What forms the floor of Petit's triangle?"
+   ],
+   "summary": "Two gaps between named muscles are worth remembering, one for listening and one for a hernia.<br>Both are made by the borders of muscles rather than by any structure of their own."
+  },
+  {
+   "num": 13,
+   "title": "What the ligaments and muscles do together",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "13.1",
+     "title": "Put the passive and active systems together",
+     "items": [
+      "<b>The passive side.</b> The longitudinal ligaments, the ligamentum flavum, the interspinous and supraspinous ligaments and the facet capsules hold the column in a shape without any muscle action [VC] [LS].",
+      "<b>The active side.</b> The erector spinae controls flexion of the thorax, and the deep group stabilises individual segments and carries proprioceptive information about them [BM].",
+      "<b>The shared job.</b> Both systems resist the same movement, so a loss on one side is partly taken up by the other, which is why a ligament injury and a muscle strain can present with similar pain and different examinations [VC] [BM]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.2",
+     "title": "Know where the canal is thinnest",
+     "items": [
+      "<b>The dimensions.</b> The cervical canal averages 17 mm, the thoracic canal starts at about 16 mm at T1 and narrows to 14 to 15 mm at T2, and the lumbar canal is described separately by region [VC].",
+      "<b>Why the numbers are used.</b> Because the same encroachment means more where the canal is smaller, which is why a ligament that thickens with age produces symptoms at one level and not another [VC].",
+      "<b>What to carry from the lesson.</b> The back is a stack of segments, each with its own nerve, its own vessels, its own ligaments and its own muscles, and every clinical finding is read one segment at a time [BM] [VC]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "System",
+      "Structures",
+      "What it contributes"
+     ],
+     "rows": [
+      [
+       "Passive",
+       "longitudinal ligaments, ligamentum flavum, interspinous and supraspinous ligaments, facet capsules",
+       "holds the shape of the column without muscle action"
+      ],
+      [
+       "Active, long",
+       "erector spinae",
+       "controls flexion of the thorax"
+      ],
+      [
+       "Active, short",
+       "semispinalis, multifidus, rotatores",
+       "stabilises and senses individual segments"
+      ],
+      [
+       "Shared",
+       "both systems resisting the same movement",
+       "one partly covers the loss of the other"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The passive system holds the column's shape and the active system moves and stabilises it.",
+    "Both resist the same movement, so a loss on one side is partly covered by the other.",
+    "The canal is narrowest in the thoracic region, at 14 to 15 mm around T2.",
+    "Every finding in the back is read one segment at a time."
+   ],
+   "questions": [
+    "Why can a ligament injury and a muscle strain produce similar pain?",
+    "Where is the vertebral canal narrowest, and why does that matter?"
+   ],
+   "summary": "Ligaments set the shape and muscles hold it, and each covers part of the other's failure.<br>The segment is the unit that all of it is organised around."
+  }
+ ],
+ "answers": [
+  {
+   "part": 1,
+   "title": "The layers of the back",
+   "answers": [
+    "By the nerve: the intrinsic muscles are supplied by dorsal rami, which stay in the back, while trapezius, latissimus dorsi, levator scapulae and the rhomboids are supplied by ventral rami, the same rami that serve the limb [BM].",
+    "Because the muscles develop by extending caudally, so the fibres are described as though they ran from below upward, which makes the lower end the origin [BM]."
+   ]
+  },
+  {
+   "part": 2,
+   "title": "The erector spinae",
+   "answers": [
+    "It controls the forward flexion of the thorax, which can occur secondarily to gravity, so its work is letting the trunk down and holding it rather than lifting it [BM].",
+    "Longissimus is the largest of the group, and spinalis is the most medial in the thoracic region, running from the spinous processes of T11 to L2 to the upper thoracic spinous processes and blending with longissimus laterally [BM]."
+   ]
+  },
+  {
+   "part": 3,
+   "title": "The transversospinalis group",
+   "answers": [
+    "Because it crosses only two to four levels, so it can move a segment very little, while its contribution to holding and sensing that segment is large, and the group is described as stabilising the column and contributing to proprioception and balance [BM].",
+    "The dorsal primary rami of C1 to L5, the same branch that supplies the rest of the intrinsic back [BM]."
+   ]
+  },
+  {
+   "part": 4,
+   "title": "The superficial layer and the thoracolumbar fascia",
+   "answers": [
+    "Because it moves the shoulder and the arm and is supplied by ventral rami, which is the supply of the limb rather than of the back, so it lies on the back without belonging to it [BM].",
+    "The anterior layer, which runs from the lumbar transverse processes and the iliac crest and covers quadratus lumborum [AB]."
+   ]
+  },
+  {
+   "part": 5,
+   "title": "Blood supply and the practical anatomy",
+   "answers": [
+    "Because the supply is segmental, each level arriving with its own artery and its own dorsal ramus, so an approach that divides the muscles has to respect a pattern of levels rather than a single named pedicle [BM].",
+    "To the occipital bone, the spinous processes of the vertebrae and the iliac crest, which is why an approach that strips the fascia has to restore it to those points [AB]."
+   ]
+  },
+  {
+   "part": 6,
+   "title": "The longitudinal ligaments",
+   "answers": [
+    "The posterior longitudinal ligament, which runs along the posterior portion of the vertebral bodies and forms the anterior border of the vertebral canal, and it resists lumbar flexion [VC] [LS].",
+    "Because the anterior ligament is what stops extension, so once it tears in hyperextension the movement continues and crushes the posterior parts of the cervical vertebrae, as described in whiplash [VC]."
+   ]
+  },
+  {
+   "part": 7,
+   "title": "The ligamentum flavum and the posterior band",
+   "answers": [
+    "The ligamentum flavum, which connects the laminae along the whole column, and the posterior longitudinal ligament, which runs on the backs of the bodies as the anterior border of the canal [VC].",
+    "Because the canal is not the same width everywhere, averaging 17 mm in the cervical spine and narrowing to 14 to 15 mm in the upper thoracic spine, so the same thickness of ligament encroaches proportionally more where the canal is small [VC]."
+   ]
+  },
+  {
+   "part": 8,
+   "title": "The facet joints",
+   "answers": [
+    "Because its facet joints lie in the sagittal plane, which permits flexion and extension and resists rotation, so the torsion applied to the segment is taken by the disc and by the facet being compressed instead [LS].",
+    "The disc carries the weight bearing load, and the facets limit the range of motion, so the movement of a segment is a compromise between the two [IV] [LS]."
+   ]
+  },
+  {
+   "part": 9,
+   "title": "The pars interarticularis and spondylolysis",
+   "answers": [
+    "Because it is the bridge of lamina between the superior and inferior articular processes, and repetitive loading in hyperextension puts the stress of the whole segment across that bridge, which is why it fractures in the growing spine [LS] [SP].",
+    "The isthmic type is a defect within the pars from repetitive microtrauma and accounts for most cases in children and adolescents, while the degenerative type comes from chronic degeneration of the posterior elements that leaves the ligaments incompetent, and it is the commonest form in adults [SP]."
+   ]
+  },
+  {
+   "part": 10,
+   "title": "Spondylolisthesis",
+   "answers": [
+    "The degenerative type is the commonest in adults and the isthmic type in children and adolescents, where repetitive microtrauma elongates or breaks the pars [SP].",
+    "A neurological deficit, progression of the slip, or pain that limits daily function, with decompression agreed to be necessary when there is a true motor deficit [SP]."
+   ]
+  },
+  {
+   "part": 11,
+   "title": "Strain, load and the deep muscles",
+   "answers": [
+    "A strain gives pain in the muscle and on movement, while a root lesion gives a dermatomal sensory loss, weakness in a myotome and a reflex change, so the root examination is what separates them [LS].",
+    "Because the deep group stabilises the column and carries proprioception and balance, so it is the system a strain disturbs, and retraining it is what restores the segment's control rather than the visible mass [BM] [LS]."
+   ]
+  },
+  {
+   "part": 12,
+   "title": "The triangles of the back",
+   "answers": [
+    "Latissimus dorsi below, the lateral margin of the inferior part of trapezius medially and the medial border of the scapula laterally, and it is used because its floor is thin, so breath sounds are heard there better than through muscle [TA].",
+    "The internal oblique muscle, with latissimus dorsi behind, external oblique in front and the iliac crest as its base [PT]."
+   ]
+  },
+  {
+   "part": 13,
+   "title": "What the ligaments and muscles do together",
+   "answers": [
+    "Because both systems resist the same movement, so a loss on one side is partly covered by the other, and the pain that follows can be similar while the examination that finds it is different [VC] [BM].",
+    "In the thoracic region, narrowing to 14 to 15 mm around T2 against 17 mm on average in the cervical spine, so the same encroachment means more where the canal is smallest [VC]."
+   ]
+  }
+ ],
+ "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers. The answers give the anatomical reasoning and name the source tag where the fact comes from."
+}

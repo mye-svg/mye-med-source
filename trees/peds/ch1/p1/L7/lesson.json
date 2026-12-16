@@ -1,0 +1,1081 @@
+{
+ "meta": {
+  "subject": "Paediatrics",
+  "chapter": "Newborn Assessment and Care",
+  "chapter_no": 1,
+  "part": 1,
+  "part_lessons": 10,
+  "lesson": 7,
+  "title": "Neonatal mortality and perinatal terminology: the windows the numbers are counted in, the causes behind them, and the review that turns a death into a change",
+  "footer_left": "MYE_N  Paediatrics ch1 p1 L7"
+ },
+ "contents": [
+  [
+   "1 The four words, and the two numbers behind them",
+   "5 Warmth, feeding and clean care: what the trials carry and what they do not"
+  ],
+  [
+   "2 Counting deaths so that units can be compared",
+   "6 The first days after discharge, and the delay that matters"
+  ],
+  [
+   "3 The causes, and why the ranking moves",
+   "7 The review of every death, and what it has to produce"
+  ],
+  [
+   "4 Care in pregnancy, and what the evidence about it can carry",
+   "8 The record, the report, and the number that goes up the system"
+  ]
+ ],
+ "intro_box": {
+  "kind": "def",
+  "label": "How to use this lesson",
+  "text": "This lesson is about the words a unit uses when a baby dies, and about the numbers those words produce. The vocabulary is short and most of the harm in it comes from one mistake: treating two different windows as if they were the same. Every figure in the lesson carries the code of the page it came from, and where a source is cited only, the page states no open licence and nothing of its wording is reproduced. Where two sources give different cut-offs, both are printed and the lesson says who sets each, because the number a unit reports depends on the window it counted in."
+ },
+ "parts": [
+  {
+   "num": 1,
+   "title": "The four words, and the two numbers behind them",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "1.1",
+     "title": "A death before birth, and the age that decides",
+     "items": [
+      "<b>A stillbirth is a death before birth, counted from a gestational age the protocol sets.</b> The World Health Organization's stillbirth rate counts a baby delivered without any sign of life from 28 weeks of gestation, per 1,000 total births, and it separates antepartum from intrapartum deaths [SBR]. A national statistics system may set its own age: England and Wales count a stillbirth from 24 weeks, and the stillbirth figures published there refer to babies born at 24 weeks and over [ONS]. The definition is not a fact about the baby; it is a rule about who is counted [SBR][ONS]",
+      "<b>The perinatal period starts earlier than the stillbirth rate does.</b> The perinatal period begins at 22 completed weeks of gestation, which is 154 days, and ends seven completed days after birth, so it includes days 0 to 6 after delivery [GHO][ICD11]. The perinatal mortality rate does not count from there: the indicator counts stillbirths at 28 weeks or more together with early neonatal deaths from day 0 to day 6, per 1,000 births [GHO]. A baby who dies before birth at 24 weeks is inside the perinatal period and outside the perinatal mortality rate, which is the single most confusing fact in this vocabulary [GHO][ICD11][ONS]",
+      "<b>The two numbers in use are both legitimate, and a comparison has to name which one it used.</b> International reporting works with two thresholds, 154 days and 196 days, which are 22 weeks and 28 weeks counted to the day, and the guidance that sets them asks for rates to be reported by gestational age subgroup so that like populations are compared with like [ICD11]. A rate quoted without its threshold cannot be compared with anything, and that is true of a unit's own figure as much as of a country's. Figure 1.1 draws all four windows on one axis, which is how the shared right edge becomes visible rather than asserted [ICD11]"
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/peds_l7_f1.png",
+     "num": "1.1",
+     "width": "836px",
+     "caption": "Four windows on one axis, and the two stillbirth thresholds: the perinatal period, the perinatal mortality rate, the stillbirth rate and the neonatal mortality rate drawn over the same timeline (section 1.1).",
+     "takeaway": "A baby can be inside the perinatal period and outside the perinatal mortality rate, and the only way to see why is to draw the two windows on one axis"
+    },
+    {
+     "type": "section",
+     "n": "1.2",
+     "title": "The two neonatal windows, and why they are not one window",
+     "items": [
+      "<b>A death in the first week is an early neonatal death, and a death after it is a late one.</b> The neonatal period covers days 0 to 27 after birth, and it is divided at seven completed days: days 0 to 6 are the early neonatal period and days 7 to 27 are the late one [ICD11][LAWN]. A death on day 6 and a death on day 20 are each neonatal deaths and are not the same event clinically, which is the reason the division exists [LAWN]",
+      "<b>The early window and the late window do not have the same causes.</b> Preterm birth complications and intrapartum complications dominate the first week, at 40.8 and 27.0 per cent of those deaths, while infection accounts for almost half of the deaths after it [LAWN]. A unit that reports one combined neonatal mortality rate has averaged different problems together, and the average tells it nothing about which one to act on [LAWN]",
+      "<b>The neonatal period ends after day 27 and not at the end of the first month.</b> The window is counted in completed days from birth, so a baby who dies on day 28 has died in the post-neonatal period even though the family would describe the death as a newborn death [ICD11]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.3",
+     "title": "Why the window is the number",
+     "items": [
+      "<b>The same deaths give different rates under different windows.</b> England reported 3.9 stillbirths per 1,000 live births and stillbirths and a neonatal mortality rate of 3.0 deaths per 1,000 live births in 2024, with the stillbirth figure counted from 24 weeks and the neonatal figure counted for deaths under 28 days [ONS]. Neither number is wrong; each is the answer to a different question, and the question is the window [ONS]",
+      "<b>A target is a window with a number attached.</b> The English ambition set in 2017 was to halve the rates recorded in 2010 for stillbirth and for neonatal death in babies born at 24 weeks or later, by 2025, with current targets of 1.5 neonatal deaths and 2.6 stillbirths per 1,000 [ONS]. A unit measured against that target is being measured in that window, which is why the definition is a management fact and not only a statistical one [ONS]",
+      "<b>A death outside the window is not a smaller death, it is an uncounted one.</b> A baby born dead before the 24-week threshold is outside the stillbirth count in England, because the law counts a stillbirth from 24 weeks [ONS]. A baby born alive before that threshold who then dies is a neonatal death and is counted, because the neonatal rate is counted over live births and not over births from a set gestation, which is why the same report describes the rate as lower for longer gestations rather than describing a gestation that is excluded [ONS]. The family's loss is the same size in both cases, and only one of them appears in the figures"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "The term",
+      "The window it covers",
+      "Who sets the boundary",
+      "What it is used for"
+     ],
+     "rows": [
+      [
+       "Stillbirth",
+       "A death before birth, from the age the protocol sets",
+       "28 weeks for the WHO stillbirth rate; 24 weeks for English statistics",
+       "A count of deaths before birth, and the numerator of the stillbirth rate [SBR][ONS]"
+      ],
+      [
+       "Perinatal period",
+       "22 weeks of gestation to 7 completed days after birth",
+       "WHO and ICD-11, 154 days to day 6",
+       "The window in which a death before or just after birth is counted together [GHO][ICD11]"
+      ],
+      [
+       "Early neonatal death",
+       "Days 0 to 6 after birth",
+       "ICD-11, within the neonatal period",
+       "The deaths most affected by care at the birth [ICD11][LAWN]"
+      ],
+      [
+       "Late neonatal death",
+       "Days 7 to 27 after birth",
+       "ICD-11, within the neonatal period",
+       "The deaths in which infection dominates, and which follow-up is meant to catch [ICD11][LAWN]"
+      ],
+      [
+       "Neonatal period",
+       "Days 0 to 27 after birth",
+       "ICD-11",
+       "The denominator of the neonatal mortality rate, and the window of the neonatal death review [ICD11]"
+      ]
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "def",
+     "label": "Definition",
+     "text": "Perinatal mortality: the death of a baby before birth from the gestational age the reporting system counts, or in the first seven completed days after birth, expressed as a rate per 1,000 births and always quoted with the gestational age threshold and the denominator it was counted on [GHO][SBR]"
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A baby is born at 25 weeks with no signs of life. In the international stillbirth rate that death is not counted, because the threshold is 28 weeks [SBR]. It is inside the perinatal period, which starts at 22 weeks [GHO][ICD11], so a perinatal mortality rate calculated on the full period would include it and the standard indicator would not. In England the same death is a stillbirth, because the national figure counts from 24 weeks [ONS]. The family has lost a baby in all three systems, and three different documents will count it three different ways [SBR][GHO][ONS]"
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Using \"perinatal\" and \"neonatal\" as if they were the same window. The perinatal period begins before birth, at 22 weeks, and ends on day 6; the neonatal period begins at birth and ends on day 27. A rate labelled with the wrong one is not a small error, because the deaths it includes are different deaths, and a unit that compares its own perinatal figure with another unit's neonatal figure will conclude something about its care that its data cannot support [GHO][ICD11]"
+    }
+   ],
+   "keypoints": [
+    "A stillbirth is counted from an age the protocol sets, and the age differs: 28 weeks for the WHO stillbirth rate, 24 weeks for English statistics. [SBR][ONS]",
+    "The perinatal period runs from 22 weeks to day 6, while the perinatal mortality indicator counts stillbirths only from 28 weeks, so a baby can be inside the period and outside the rate. [GHO][ICD11]",
+    "The neonatal period is days 0 to 27, divided at seven days, and the early and late halves have different leading causes, which is why they are reported apart."
+   ],
+   "questions": [
+    "A colleague compares your unit's perinatal mortality rate with another unit's neonatal mortality rate and concludes that your care at birth is better. Give two reasons the comparison cannot support that conclusion, and say what the two units would have to agree before any comparison could.",
+    "A family is told that their baby, who died at 23 weeks, is not counted in the stillbirth statistics. Explain in one paragraph what the cut-off is, who sets it, and what you would say to the family about why the number exists without suggesting the death matters less."
+   ],
+   "summary": "A stillbirth, an early neonatal death, a perinatal death and a neonatal death are four different windows, and the boundary of each one is set by a protocol rather than by nature.<br>The mistake that matters is not a wrong definition but a comparison made across two definitions, which is how the same deaths produce two different rates.",
+   "break_before": true
+  },
+  {
+   "num": 2,
+   "title": "Counting deaths so that units can be compared",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "2.1",
+     "title": "What a rate is made of",
+     "items": [
+      "<b>Every rate in this vocabulary is deaths over a population, and the population is named.</b> The stillbirth rate is deaths before birth at the threshold over total births; the neonatal mortality rate is deaths under 28 days over live births; the perinatal mortality rate is stillbirths at the threshold plus deaths to day 6 over births [SBR][GHO][ONS]. The denominators are not interchangeable, because a stillbirth is not a live birth and the rates are counting from different starting populations [SBR][GHO]",
+      "<b>The denominator decides what the number means, and it has to be printed.</b> England reported 3.9 stillbirths per 1,000 live births and stillbirths, a neonatal mortality rate of 3.0 deaths per 1,000 live births and an infant mortality rate of 3.9 deaths per 1,000 live births in 2024 [ONS]. Three rates, three denominators, and a reader who is not told which one was used cannot tell whether the unit is doing well [ONS]",
+      "<b>The size of the count matters as much as the rate.</b> In 2023 there were 4.8 million deaths in children under five worldwide and 2.3 million of them were newborns, so a single month of life carries nearly half of the deaths of the first five years [IGME]. A global number of that size is a reason to count carefully; it is not a standard against which one unit's rate can be judged [IGME]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.2",
+     "title": "Counting in groups, because the average hides the problem",
+     "items": [
+      "<b>Deaths are counted by age at death and by birth weight, not only in total.</b> The neonatal period is reported in two halves, days 0 to 6 and days 7 to 27, because the causes differ between them [ICD11][LAWN]. International reporting also asks for rates by gestational age subgroup, which is the same principle applied to maturity rather than to age after birth [ICD11]",
+      "<b>A birth weight band is a proxy for maturity when the gestational age is not known.</b> Where gestational age is unavailable, the guidance accepts birth weight and other measures as substitutes for grouping, which is why a register that records the weight is still useful when the dating is poor [GHO]",
+      "<b>The cause is recorded for every death, not only for the ones that are explained.</b> A death surveillance and response system identifies, notifies, counts and determines the cause and the avoidability of each death, and it is the cause field rather than the count that lets the system recommend an action [MPDSR]. A review cannot work from a register that holds only numbers, which is why the record and the rate are one subject and not two [MPDSR][PMRT]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.3",
+     "title": "The three comparisons that are not comparisons",
+     "items": [
+      "<b>Two rates with different windows cannot be set side by side.</b> A perinatal mortality rate and a neonatal mortality rate cover different deaths, so a difference between them may be a difference in the window rather than in the care [GHO][ICD11]",
+      "<b>Two rates with different denominators cannot be set side by side.</b> A stillbirth rate over total births and a neonatal rate over live births count from different populations, and the same deaths produce different figures under each of them [SBR][GHO]",
+      "<b>Two rates from small numbers move for reasons that have nothing to do with care.</b> A unit that counts three deaths a year will see its rate move by a third when one baby dies or does not, which is why the count itself belongs beside the rate [ONS]"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "The rate",
+      "The deaths it counts",
+      "The population underneath",
+      "What it is used for"
+     ],
+     "rows": [
+      [
+       "Stillbirth rate",
+       "Babies born with no signs of life at the gestational threshold",
+       "Total births, live and still",
+       "Comparing deaths before birth between places and years [SBR]"
+      ],
+      [
+       "Perinatal mortality rate",
+       "Stillbirths at the threshold plus deaths from day 0 to day 6",
+       "Births",
+       "The deaths around the time of birth, counted as one event [GHO]"
+      ],
+      [
+       "Neonatal mortality rate",
+       "Deaths from day 0 to day 27 after a live birth",
+       "Live births",
+       "The deaths after birth, and the number a newborn service is judged on [GHO][ONS]"
+      ],
+      [
+       "Early neonatal mortality",
+       "Deaths from day 0 to day 6",
+       "Live births",
+       "The deaths most affected by care at the birth [LAWN]"
+      ],
+      [
+       "Late neonatal mortality",
+       "Deaths from day 7 to day 27",
+       "Live births",
+       "The deaths in which infection dominates, and the ones follow-up can reach [LAWN]"
+      ]
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "def",
+     "label": "Definition",
+     "text": "A mortality rate: the number of deaths in a named population during a named window, divided by the number of that population in the same window and multiplied by 1,000, printed with the window, the denominator and the count, because a rate built on five deaths and a rate built on five hundred mean different things [SBR][GHO]"
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "<b>Illustrative figures.</b> A unit has 12 neonatal deaths and 4,000 live births in a year, which is 3.0 deaths per 1,000 live births. It also has 5 stillbirths, so its perinatal mortality rate is the 12 neonatal deaths plus the 5 stillbirths over the 4,005 births, which is 4.2 per 1,000, and its stillbirth rate is those 5 over the same 4,005 total births, which is 1.2 per 1,000. The 12 deaths appear in the neonatal figure and in the perinatal one, and the 5 stillbirths in the stillbirth figure and in the perinatal one, and none of them can be reconstructed from the others without the denominator [SBR][GHO]"
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Quoting a rate as a verdict. \"Our neonatal mortality is 3 per 1,000\" says nothing until the window, the denominator, the count and the year are beside it, and a unit that improves its rate by moving its denominator from total births to live births has improved its arithmetic rather than its care [SBR][GHO]"
+    }
+   ],
+   "keypoints": [
+    "A rate is deaths over a population in a window, and the window, the denominator and the count belong beside it every time it is written.",
+    "Deaths are counted by age at death and by birth weight or gestational age, because the causes and the opportunities to prevent them differ between the groups.",
+    "The cause recorded for every death is what turns a register into something a unit can act on, and it is the same record the review depends on."
+   ],
+   "questions": [
+    "A unit reports a neonatal mortality rate of 2.8 per 1,000 and a perinatal mortality rate of 6.1 per 1,000 for the same year. Explain what each figure counts, why they cannot be subtracted from one another, and what else you would need before comparing the unit with another.",
+    "Your unit's neonatal mortality rate falls after the denominator is changed from total births to live births, with no change in care. Explain what has happened, and say what the register would have to record for the fall to be a real one."
+   ],
+   "summary": "A rate is a count of deaths over a stated population in a stated window, and every part of that sentence has to be printed beside the number.<br>The three things that make a rate comparable are the window, the denominator and the grouping, and a unit that leaves any of them out has published an opinion."
+  },
+  {
+   "num": 3,
+   "title": "The causes, and why the ranking moves",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "3.1",
+     "title": "What the global figures say",
+     "items": [
+      "<b>Prematurity is the largest single cause, in every region.</b> In the 2023 global estimates, of the causes of newborn deaths, prematurity accounts for 37 per cent, birth asphyxia and trauma for 24, congenital anomalies for 10, pneumonia for 8 and sepsis for 7, with the remainder spread across diarrhoea, meningitis, injuries, tetanus and a group of other causes [IGME]. An earlier estimate of the same question ranked preterm birth complications first in every region it covered, so this is not a finding about well-resourced units only [LAWN]",
+      "<b>The second largest cause is the one that happens in the room.</b> Birth asphyxia and trauma, at 24 per cent of the global share, are events of labour and delivery, which is why a trained team at the birth appears in the prevention of them rather than in the care of the ward afterwards [IGME]",
+      "<b>The congenital and inherited causes are real and they are not the largest.</b> Congenital anomalies account for 10 per cent of the global share, and they are among the deaths of the earliest days rather than only later [IGME]. They matter out of proportion to their share in a unit that has already reduced the others, because they are what remains when intrapartum and infective deaths fall [LAWN]"
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/real_neonatal_resuscitation_training.png",
+     "num": "3.1",
+     "width": "836px",
+     "caption": "Mask ventilation of a newborn resuscitation trainer during a teaching exchange with nurses and health workers in Pohnpei (section 3.1). The figure on the table is a training prop, not a patient. Photograph: Petty Officer 1st Class Eli Medellin, US Navy. Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/. Source: https://commons.wikimedia.org/wiki/File:Training_prop_to_demonstrate_neonatal_resuscitation.webp",
+     "takeaway": "A team that has practised at the birth is what prevents most of these deaths",
+     "w": 60
+    },
+    {
+     "type": "section",
+     "n": "3.2",
+     "title": "Why the ranking moves",
+     "items": [
+      "<b>The ranking is different in the first week and after it.</b> Preterm birth complications at 40.8 per cent and intrapartum complications at 27.0 per cent dominate the first week, while infection accounts for almost half of the deaths that come after it [LAWN]. The same list of causes, ranked twice, gives different orders, and a unit that reports one combined ranking has averaged two problems together [LAWN]",
+      "<b>What a cause label means is decided by a definition, not by a feeling.</b> The cause categories carry definitions: preterm birth complications cover the specific complications of prematurity such as surfactant deficiency, intraventricular haemorrhage and necrotising enterocolitis, and intrapartum complications cover neonatal encephalopathy with criteria suggesting events in labour and an early death in a term baby with no malformation and a history of an acute intrapartum insult [LAWN]. A death can satisfy more than one definition, which is why the attribution is a decision and not a measurement [LAWN]",
+      "<b>A ranking from another population is not a statement about your unit.</b> The global shares are modelled from the vital registration of countries with good data and from studies in similar settings for the rest [LAWN]. They describe the world and the regions, and a unit that wants to know its own ranking has to count its own deaths and review them, which is what the record and the review in the later parts of this lesson are for [LAWN][MPDSR]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.3",
+     "title": "What a unit can do with the ranking",
+     "items": [
+      "<b>The ranking tells you where the preventable deaths are, and that is all it tells you.</b> Preterm and intrapartum causes together account for most early deaths, and infection for most late ones, so the actions that follow are different: care in labour and at the birth for the first, and clean care, feeding and follow-up for the second [LAWN][IGME]",
+      "<b>A cause recorded as unknown is information, not a gap to be filled by guessing.</b> A review may not be able to establish why a baby died even after full investigation, and the honest record says so rather than assigning the least unlikely label [PMRT]",
+      "<b>The ranking is not a measure of the quality of a unit's care.</b> A unit with a high proportion of preterm deaths may be a unit that saves preterm babies who would otherwise have died before birth, and a unit with a low proportion may be one that loses them earlier [LAWN]"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "The cause",
+      "Share of all newborn deaths, 2023",
+      "Share of early neonatal deaths",
+      "What the label covers"
+     ],
+     "rows": [
+      [
+       "Prematurity",
+       "37 per cent",
+       "40.8 per cent",
+       "The specific complications of preterm birth, including surfactant deficiency, intraventricular haemorrhage and necrotising enterocolitis [IGME][LAWN]"
+      ],
+      [
+       "Birth asphyxia and trauma",
+       "24 per cent",
+       "27.0 per cent as intrapartum complications",
+       "Encephalopathy with criteria suggesting events in labour, and an early death at term with no malformation and a history of an acute intrapartum insult [IGME][LAWN]"
+      ],
+      [
+       "Congenital anomalies",
+       "10 per cent",
+       "Not separated in the early and late split quoted here",
+       "Major or lethal congenital disorders, which show up among the deaths of the earliest days [IGME][LAWN]"
+      ],
+      [
+       "Pneumonia",
+       "8 per cent",
+       "Within the infections responsible for almost half of the deaths after the first week",
+       "Lower respiratory infection in the newborn period [IGME][LAWN]"
+      ],
+      [
+       "Sepsis",
+       "7 per cent",
+       "Within the infections responsible for almost half of the deaths after the first week",
+       "Sepsis and other severe infections of the newborn [IGME][LAWN]"
+      ]
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "def",
+     "label": "Definition",
+     "text": "A cause of neonatal death: a category that a programme can act on, assigned to a death from the history, the examination and the investigations, and recorded with the certainty the evidence supports rather than as a single word that closes the question [LAWN][PMRT]"
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A baby born at 29 weeks dies on day 4 with pneumonia. The death is recorded as infection, which is what the baby died of, and the cause that a unit wanting to prevent the next one has to look at is the preterm birth that put the baby in the position to acquire it. The statements are not in conflict and the register holds both: the immediate cause, and the underlying condition that made it lethal [LAWN][IGME]"
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Quoting the global ranking as your unit's ranking. The global shares come from modelled estimates across 194 countries, and a unit that reads 37 per cent prematurity as a description of its own deaths will look for the wrong problem in the wrong place, and will not find the one its own review would have shown it [LAWN][IGME]"
+    }
+   ],
+   "keypoints": [
+    "Prematurity is the largest single cause of newborn death in the global estimates at 37 per cent, and preterm complications were the leading cause in every region, not only where care is good. [IGME][LAWN]",
+    "The ranking is different in the first week and after it: preterm and intrapartum causes dominate early deaths, and infection accounts for almost half of those that come later.",
+    "A global ranking describes the world; a unit's own ranking has to come from its own register and its own reviews."
+   ],
+   "questions": [
+    "A unit's perinatal review finds that 40 per cent of its deaths were in babies born before 32 weeks. Explain what that finding does and does not tell the unit about the quality of its care, and name the two things it would need to know before acting on it.",
+    "Explain why the same list of causes produces two different rankings for early and late neonatal deaths, and say what that means for the way a unit should report its own causes."
+   ],
+   "summary": "The largest single cause of neonatal death in the global estimates is prematurity, and it is the largest in every region rather than only where care is good.<br>What changes with the setting and with the age at death is the size of the other shares, which is why a ranking is only true for the population it was counted in."
+  },
+  {
+   "num": 4,
+   "title": "Care in pregnancy, and what the evidence about it can carry",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "4.1",
+     "title": "What the evidence says",
+     "items": [
+      "<b>Women who had at least one antenatal visit from a skilled provider had about half the odds of a neonatal death.</b> The pooled adjusted odds ratio was 0.46, with a 95 per cent confidence interval from 0.24 to 0.86, for neonatal death among women with at least one antenatal care visit compared with women with none, in a systematic review and meta-analysis of studies from Southern Asia [ANC]. The region is the one with one of the highest neonatal mortality burdens in the world, at 26 deaths per 1,000 live births in the figures the review opens with [ANC]",
+      "<b>The studies were observational, and the number has to be read as an association.</b> The review pooled non-randomised studies and assessed them with a risk-of-bias tool designed for that design [ANC]. An adjusted odds ratio from observational studies compares women who attended with women who did not, and adjustment can only remove the differences the studies measured: the women who reach a clinic may also be the women with more education, more money and more say in the household, and no adjustment in these studies removes what was never recorded [ANC]",
+      "<b>A confidence interval from 0.24 to 0.86 is wide, and the width is part of the finding.</b> The estimate is compatible with a halving of the odds and with a small reduction, which is what a pooled result from four studies should look like [ANC]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.2",
+     "title": "What the number does not say",
+     "items": [
+      "<b>It does not say that one visit prevents a death.</b> The comparison is between women with at least one visit and women with none, so it describes a difference between groups of women rather than the effect of the visit itself [ANC]",
+      "<b>It does not say which part of antenatal care matters.</b> The review measures attendance at a visit from a skilled provider, not the contents of the visit, so it cannot tell a unit whether to spend on more contacts, on transport, or on what happens in the room [ANC]",
+      "<b>It does not transfer to a different population without being counted again.</b> A pooled estimate from Southern Asia describes that evidence base, and the same association in a different setting with different access, different baseline mortality and different reasons for not attending would have to be established rather than assumed. Figure 4.1 draws the two groups, the interval, and the differences that adjustment can only remove if the studies recorded them [ANC]"
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/peds_l7_f2.png",
+     "num": "4.1",
+     "width": "836px",
+     "caption": "The two groups the review compared, the adjusted odds ratio of 0.46 with its interval, the three differences adjustment cannot remove, and the two panels of what the number does and does not support (section 4.2).",
+     "takeaway": "An odds ratio from observational studies is quoted with its design and its interval, and a reader who keeps only the number has kept the part of it that misleads"
+    },
+    {
+     "type": "section",
+     "n": "4.3",
+     "title": "What a unit can do with an association",
+     "items": [
+      "<b>Measure who does not attend, in your own catchment.</b> A unit can count the women who booked and did not come, and the women who came once and not again, without waiting for a trial, and that count is the population the association is about [ANC]",
+      "<b>Say what kind of evidence you are quoting.</b> A number from observational studies is quoted as an association, with its confidence interval and its design, and a number from a trial is quoted as an effect. Mixing them is how a plausible programme becomes a claim it cannot support [ANC]",
+      "<b>Where the trials do not exist, the register is the honest substitute.</b> A unit that changes its antenatal service can record the gestational age at booking, the number of contacts, the birth weight and the outcome of every birth, and compare its own before and after, which is weaker than a trial and far stronger than an assertion [ANC]"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "The claim",
+      "The evidence behind it",
+      "What it supports",
+      "What it does not support"
+     ],
+     "rows": [
+      [
+       "Antenatal care is associated with lower neonatal mortality",
+       "A pooled adjusted odds ratio of 0.46 (0.24 to 0.86) from four observational studies in Southern Asia [ANC]",
+       "That women who attended at least one visit had about half the odds of a neonatal death, in that evidence base",
+       "That attending one visit causes the difference, or that the same size of difference would appear elsewhere [ANC]"
+      ],
+      [
+       "Antenatal care reduces preterm birth and low birth weight",
+       "No source in this lesson states it, so it is not claimed here",
+       "Nothing in this lesson",
+       "Any statement that antenatal care reduces prematurity or birth weight, until a source that measures those outcomes is in hand"
+      ],
+      [
+       "The burden is concentrated",
+       "26 neonatal deaths per 1,000 live births in Southern Asia, in the figures the review opens with [ANC]",
+       "That the region is where the question matters most",
+       "That the figure applies to any single country or unit in the region [ANC]"
+      ]
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "def",
+     "label": "Definition",
+     "text": "Antenatal care: the contacts a woman has with a skilled provider during pregnancy, counted as visits and described by their timing and their contents, which are two different measurements and are often reported as one [ANC]"
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A woman books at 34 weeks, attends once and delivers at 36 weeks. She is inside the group the review calls \"at least one visit\", and the reason she booked late is the thing a unit can act on: the distance, the cost, the previous experience, or nobody having told her when to come. The number from the review would count her attendance as protective, and the clinical question is why the first contact happened at 34 weeks [ANC]"
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Quoting 0.46 as the effect of attending a clinic. It is an adjusted odds ratio from observational studies, it compares two groups of women rather than two policies, and its confidence interval runs from 0.24 to 0.86. A student who says \"antenatal care halves neonatal mortality\" has stated something the studies cannot carry, and an examiner is entitled to ask which way the arrow of causation points [ANC]"
+    }
+   ],
+   "keypoints": [
+    "At least one antenatal visit from a skilled provider was associated with an adjusted odds ratio of 0.46 for neonatal death in Southern Asia, with a confidence interval from 0.24 to 0.86.",
+    "The evidence is observational, so it describes a difference between women who attended and women who did not, not the effect of a visit.",
+    "That antenatal care reduces preterm birth and low birth weight is not claimed in this lesson, because no source in hand states it."
+   ],
+   "questions": [
+    "A colleague tells a pregnant woman that attending the clinic will halve the chance of her baby dying. Using the review's numbers, say what is wrong with the sentence and give the version you would say instead.",
+    "Your unit wants to reduce neonatal deaths and has one budget. Explain what you would measure before choosing between more antenatal contacts and better care at the birth, and what the antenatal evidence can and cannot tell you about the choice."
+   ],
+   "summary": "Antenatal care is associated with a substantially lower odds of neonatal death in the poorest region for newborn survival, and the studies behind that are observational.<br>The lesson of this part is how to use a number like that without turning an association into a promise, and what a unit can measure for itself while the trials it would want do not exist."
+  },
+  {
+   "num": 5,
+   "title": "Warmth, feeding and clean care: what the trials carry and what they do not",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "5.1",
+     "title": "Warmth and feeding, where the evidence is strongest",
+     "items": [
+      "<b>Kangaroo mother care reduces mortality, and the estimate comes from eleven trials.</b> Against conventional care it reduced death during the birth hospitalisation or 28 days of life, with a relative risk of 0.68 and a 95 per cent confidence interval from 0.53 to 0.86, over 11 trials and 10 505 infants, and the review rates that evidence as high certainty [KMC]",
+      "<b>It probably reduces severe infection as well, on weaker evidence.</b> The relative risk for severe infection to the latest follow-up was 0.85, with an interval from 0.79 to 0.92, over nine trials, rated moderate certainty [KMC]",
+      "<b>The intervention is defined by how it is done, not by its name.</b> The review's own conclusions are that kangaroo care should be provided to low birth weight and preterm infants in facilities and at home, that it should be practised for 8 hours or more across the day, which is the dose effect the review describes, and that it should start within the first 24 hours of life [KMC]. A unit that counts a brief cuddle as kangaroo care is not doing the thing that was tested [KMC]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.2",
+     "title": "Clean care, where the evidence is about bundles",
+     "items": [
+      "<b>The trials are mostly of bundles, not of hand hygiene alone.</b> A systematic review of infection prevention in neonatal units in low and middle income countries found 27 eligible publications, and it grouped them into bundles, device care, skin and cord care, prophylaxis, hand hygiene and feeding, with no meta-analysis possible because the studies were too diverse [HAI]",
+      "<b>The reductions that were shown are mostly in device-associated infection.</b> Bundled interventions, most of them aimed at devices, achieved significant reductions in catheter-associated and ventilator-associated infection [HAI]",
+      "<b>The review says the evidence base is limited, and that is the finding to carry.</b> It states plainly that the evidence for infection prevention interventions in these units is limited, which is a different sentence from saying that clean hands do not work, and it is the sentence the sources support [HAI]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.3",
+     "title": "What is not established here, and is therefore not claimed",
+     "items": [
+      "<b>That a trained team at the birth reduces deaths.</b> No source in this lesson states it. What is sourced is that birth asphyxia and trauma account for 24 per cent of newborn deaths globally and that intrapartum complications account for 27.0 per cent of early neonatal deaths, which is why the birth is where a large share of preventable deaths sits, and that is a statement about where the deaths are rather than about what training does to them [IGME][LAWN]",
+      "<b>That clean hands on their own reduce infection.</b> The evidence in hand is for bundles, and the review calls the base limited, so the claim is written as the evidence allows and no further [HAI]",
+      "<b>That a single measure is enough to change a unit's infection rate.</b> The interventions that showed reductions were combinations, which means the unit that changes one thing has not reproduced the study [HAI]"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "The intervention",
+      "The evidence behind it",
+      "The size of the effect",
+      "What the evidence does not carry"
+     ],
+     "rows": [
+      [
+       "Kangaroo mother care",
+       "11 trials, 10,505 low birth weight and preterm infants, high certainty for mortality [KMC]",
+       "Relative risk of death 0.68 (0.53 to 0.86); severe infection 0.85 (0.79 to 0.92), moderate certainty [KMC]",
+       "That a short daily period of skin-to-skin has the same effect, or that it works in babies who are not low birth weight or preterm [KMC]"
+      ],
+      [
+       "Bundles of infection prevention",
+       "27 publications, too diverse to pool, from neonatal units in low and middle income countries [HAI]",
+       "Significant reductions in catheter-associated and ventilator-associated infection [HAI]",
+       "That any single element of the bundle carries the effect, or that the base is strong: the review calls it limited [HAI]"
+      ],
+      [
+       "Cord chlorhexidine and kangaroo care for infection",
+       "Single-centre studies within that review [HAI]",
+       "Reductions in infection reported in those studies [HAI]",
+       "A pooled estimate, or an effect size a unit can quote [HAI]"
+      ],
+      [
+       "A trained team at the birth",
+       "Not established by any source in this lesson",
+       "Not stated",
+       "That training reduces deaths; the sourced statement is only that intrapartum events cause 24 per cent of newborn deaths and 27.0 per cent of early neonatal deaths [IGME][LAWN]"
+      ]
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "def",
+     "label": "Definition",
+     "text": "Kangaroo mother care: continuous skin-to-skin contact with the mother or another carer, started within the first 24 hours where possible and practised for 8 hours or more across the day, with feeding support, which is the intervention the trials measured rather than any period of holding [KMC]"
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A unit buys alcohol hand rub for every cot and records a fall in its infection rate over the following year. The review in hand cannot support the conclusion that the rub did it: the reductions in its studies came from bundles, and a unit that changes one element and observes a change has produced a hypothesis about its own service, which its own register can then test [HAI]"
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Turning a limited evidence base into a strong claim, in either direction. \"Clean hands reduce infection\" and \"clean hands have never been shown to work\" are both unsupported: what the review says is that the evidence for these interventions in these units is limited and that the reductions shown came from bundles [HAI]"
+    }
+   ],
+   "keypoints": [
+    "Kangaroo mother care reduced mortality with a relative risk of 0.68 (0.53 to 0.86) over 11 trials and 10 505 infants, on high certainty evidence, and probably reduced severe infection with a relative risk of 0.85. [KMC]",
+    "The infection-prevention evidence is mostly for bundles and device care, and the review that gathers it calls the base limited.",
+    "That a trained team at the birth reduces deaths is not claimed in this lesson, because no source in hand states it."
+   ],
+   "questions": [
+    "A unit's guideline says \"kangaroo mother care reduces neonatal mortality by a third\". Give the number you would put in its place, the population it applies to, and the two conditions of practice that the trials attached to it.",
+    "A colleague proposes buying alcohol hand rub for every cot as the unit's infection plan, citing the fall in infection in a published study. Explain what the study actually showed, and what you would add to the plan before expecting the same result."
+   ],
+   "summary": "Kangaroo mother care is the one intervention in this part with a trial base and a mortality estimate, and it reduces deaths in low birth weight and preterm babies.<br>The infection-prevention evidence is mostly about bundles and devices rather than about single measures, and the review that gathers it says so, which changes what a unit can claim it has done."
+  },
+  {
+   "num": 6,
+   "title": "The first days after discharge, and the delay that matters",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "6.1",
+     "title": "Where the deaths are, in time",
+     "items": [
+      "<b>In one social autopsy series, over half of the babies who died did so inside their first 24 hours.</b> Of 39 neonatal deaths, social autopsy was completed for 37, and 51.3 per cent of those deaths occurred within the first 24 hours, with 75.6 per cent within the first 6 days and the remainder between day 7 and day 28 [DELAY]",
+      "<b>The leading causes in that series were asphyxia, sepsis and prematurity.</b> Birth asphyxia accounted for 34 per cent of the deaths, bacterial sepsis for 31 per cent and prematurity for 16 per cent [DELAY]",
+      "<b>The time from a family recognising illness to starting treatment was a day.</b> The median was one day, with an interquartile range from one to two and a half days, which is the interval a contact after discharge is trying to shorten [DELAY]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.2",
+     "title": "The three delays, and which one dominated",
+     "items": [
+      "<b>Delay in seeking care outside the home was associated with 81 per cent of the deaths.</b> Delay in treatment seeking outside the home was associated with 81 per cent of the deaths, delay in the care given once the family reached a facility with 16 per cent and delay in transport with 3 per cent [DELAY]",
+      "<b>The deaths behind the home delay were mostly sepsis and asphyxia.</b> The major contributors to the deaths in which the home delay appeared were bacterial sepsis at 33.3 per cent, birth asphyxia at 30 per cent, unspecified illness at 20 per cent and acute lower respiratory tract illness at 6.7 per cent [DELAY]",
+      "<b>The deaths behind the facility delay were the babies who needed care at the birth.</b> For the facility delay the major causes were birth asphyxia at 50 per cent, prematurity at 33.3 per cent and bacterial sepsis at 16.7 per cent [DELAY]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.3",
+     "title": "What that means for the contact after discharge",
+     "items": [
+      "<b>The contact has to reach the family in the first days, because that is where the deaths are.</b> Three quarters of the deaths in that series happened in the range the source gives as days 0 to 6, so a contact arranged for the second week is arranged after the window in which most of these deaths occurred [DELAY]",
+      "<b>The delay that mattered was a decision, not a distance.</b> The dominant delay was in seeking care outside the home, so the useful content of a contact is what a family should look for and what should make them act, which is a teaching task before it is a transport task [DELAY]",
+      "<b>That a follow-up visit reduces deaths is not claimed here.</b> No source in this lesson measures the effect of a follow-up contact on mortality. What is sourced is the timing of the deaths and the shape of the delay, and the lesson uses those to say where and what the contact should be, not to promise that it works [DELAY]"
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "The delay",
+      "What it covers",
+      "Share of deaths associated with it",
+      "What it implies for the contact after discharge"
+     ],
+     "rows": [
+      [
+       "Delay one, seeking care outside the home",
+       "The family recognising that the baby is ill and deciding to act",
+       "81 per cent of the deaths in the series [DELAY]",
+       "The contact has to teach recognition and the decision to act, and to name who to call"
+      ],
+      [
+       "Delay two, reaching care",
+       "The journey to a facility",
+       "3 per cent of the deaths in the series [DELAY]",
+       "Transport matters less in this series, which is not the same as saying it never matters"
+      ],
+      [
+       "Delay three, receiving care",
+       "The care given once the family has arrived",
+       "16 per cent of the deaths in the series [DELAY]",
+       "A unit's own readiness is part of the picture, and its deaths from asphyxia and prematurity are the ones to review"
+      ]
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "def",
+     "label": "Definition",
+     "text": "The three delays: delay in deciding to seek care, delay in reaching care, and delay in receiving care once at a facility, used to locate where in the path a death was lost rather than to name a cause of death [DELAY]"
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A baby goes home at 24 hours, the family notices poor feeding on day 2, waits to see whether it passes, and brings the baby on day 4, when the baby is readmitted with sepsis. In the vocabulary of this part the death that follows, if it does, is associated with delay one, and the clinical task at the first contact was to have named poor feeding as a reason to come back the same day rather than a reason to watch [DELAY]"
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Investing only in transport and calling it access. In the series here the journey accounted for 3 per cent of the deaths and the decision at home for 81, so a programme that buys ambulances and teaches nobody what to look for has addressed the smallest of the three delays, and has no way of knowing that from its own data unless it counts which delay appears in its reviews [DELAY]"
+    }
+   ],
+   "keypoints": [
+    "In one social autopsy series, 51.3 per cent of neonatal deaths occurred within 24 hours and 75.6 per cent within the first 6 days, with a median of one day from recognising illness to starting treatment. [DELAY]",
+    "Delay in seeking care outside the home was associated with 81 per cent of those deaths, against 16 per cent for delay at the facility and 3 per cent for transport. [DELAY]",
+    "That a follow-up contact reduces mortality is not claimed in this lesson, because no source in hand measures it."
+   ],
+   "questions": [
+    "A unit plans a follow-up visit at two weeks for every baby discharged early. Using the timing in this part, say what is wrong with the plan and what you would change, keeping within what the evidence supports.",
+    "A programme has money for one of three things: transport to the facility, a nurse-led home visit in the first week, or training the staff who receive sick babies. Using the three delays, explain how you would decide, and what would make you change your mind."
+   ],
+   "summary": "Most neonatal deaths happen in the first days of life, and in the series with the best evidence on delay, the delay that dominated was the decision at home rather than the journey.<br>That changes what a contact after discharge is for: it has to teach a family to recognise a sick baby early, not only to bring one."
+  },
+  {
+   "num": 7,
+   "title": "The review of every death, and what it has to produce",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "7.1",
+     "title": "What a review is for",
+     "items": [
+      "<b>The principle is review once and review well.</b> Every maternity and neonatal unit in England, Wales, Scotland and Northern Ireland works to one national tool, and bereaved parents helped shape it rather than being consulted after it was written, so a death is reviewed to a single standard and by a group rather than by one clinician's account [PMRT]",
+      "<b>It aims at a clear understanding of why the baby died, and it accepts that this may not be reached.</b> Even after every investigation the unit can run, the cause sometimes stays out of reach, and the review is required to say so rather than to fill the gap; what it does in every case is grade the care that was given [PMRT]",
+      "<b>It produces a document that stays with the baby's record.</b> What comes out of the review is a technical report that goes into the notes, which is what turns the finding into part of the record rather than a memory of a meeting [PMRT]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.2",
+     "title": "The family's part",
+     "items": [
+      "<b>Parents are told that a review will happen and how they can contribute.</b> The tool requires that the family hears from the unit that a review is happening, that it covers their own care as well as the baby's, and what part they can play in it [PMRT]",
+      "<b>The review is designed with parents, not only for them.</b> Bereaved parents helped shape the tool itself, which is a different claim from telling parents what it concluded [PMRT]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.3",
+     "title": "What makes a review possible",
+     "items": [
+      "<b>The record is the input, and the review's report goes back into it.</b> The review works from the clinical record and produces a report that is filed in the medical notes, so a poor record produces a poor review and a good review improves the record for the next one [PMRT]",
+      "<b>The care is graded, which means the review has to say what should have happened.</b> Grading the care provided requires a view of what good care would have been in that case, which is the step that turns a description of a death into a judgement about practice [PMRT]",
+      "<b>A review is a cycle and not an event.</b> A death surveillance and response system identifies, notifies, counts and determines the cause and the avoidability of each death, and its purpose is a continuous cycle in which the aggregated findings are turned into recommended actions that prevent future deaths [MPDSR]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.4",
+     "title": "From finding to action",
+     "items": [
+      "<b>The structured process ends in reporting and actions.</b> The tool sets out stages that run in order, from the review itself through what the unit learns and what it reports, to action; action is the last of them rather than an optional extra [PMRT]",
+      "<b>The findings are aggregated as well as read one by one.</b> The action and surveillance cycle works on the aggregated information as well as on the individual death, which is how a unit finds a pattern that no single review would show [MPDSR]",
+      "<b>The honest limit belongs in the review, not outside it.</b> Where the reason cannot be established, the review says so, and the action may still be taken on what the care looked like rather than on a cause that was never found. Figure 7.1 draws the stages with the product of each, and the report travelling back into the record the next review reads [PMRT]"
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/peds_l7_f3.png",
+     "num": "7.1",
+     "width": "836px",
+     "caption": "The review of one death as four stages with the product of each, the family's contribution feeding the review, and the report travelling back into the record the next review reads (section 7.4).",
+     "takeaway": "The standard the process is held to ends in an action, and a file of reports without a change in practice is the first three stages of a review and not the whole of it"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Stage",
+      "Who does it",
+      "What it produces"
+     ],
+     "rows": [
+      [
+       "The review is triggered and the record assembled",
+       "The unit, through its notification and its notes [PMRT][MPDSR]",
+       "A death that is known to the system and a record complete enough to review [PMRT]"
+      ],
+      [
+       "The multidisciplinary review",
+       "The clinical team, systematically rather than individually",
+       "Why the baby died where that can be established, and a grade for the care given"
+      ],
+      [
+       "The family's contribution",
+       "Parents, told that the review will happen and how to contribute [PMRT]",
+       "The family's account of what happened, as part of the evidence the review uses [PMRT]"
+      ],
+      [
+       "The report",
+       "The reviewing team",
+       "A technical report filed in the notes [PMRT]"
+      ],
+      [
+       "The action",
+       "The unit and the system above it [PMRT][MPDSR]",
+       "Actions to improve future care, and, across deaths, a pattern the aggregated findings show [PMRT][MPDSR]"
+      ]
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "def",
+     "label": "Definition",
+     "text": "A perinatal death review: a structured, multidisciplinary examination of one death, working from the clinical record, with the family told and able to contribute, which grades the care provided, states why the baby died where that can be established, files a report in the notes, and ends in an action [PMRT]"
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A baby dies on day 3 with no explanation found at post mortem. The review cannot say why, and it can still grade the care: the observations were recorded two-hourly, the antibiotic was given four hours after the decision, and the family was told what was happening. The action that follows is about the four hours, and it does not need a cause of death to be justified [PMRT]"
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "A review that produces a report and no change. The standard the process is held to ends in actions to improve future care, so a unit that can show its reports and cannot show what changed has done the first half of a review and called it the whole [PMRT][MPDSR]"
+    }
+   ],
+   "keypoints": [
+    "A review is structured and multidisciplinary, it grades the care provided, it files a report in the notes, and it ends in an action rather than in a conclusion.",
+    "Parents are told the review will happen and how they can contribute, and the process was designed with them rather than only for them.",
+    "A review may not be able to say why a baby died even after full investigation, and it can still change practice on the care it graded."
+   ],
+   "questions": [
+    "A unit can show a complete file of review reports for the year and cannot show a single change in practice that followed them. Using the standard in this part, say what is missing and what you would put in place.",
+    "A family asks what came out of the review into their baby's death, and the review found no cause. Explain what you would tell them, what the review can still say, and why the family's contribution is part of the process rather than a courtesy."
+   ],
+   "summary": "A review is a structured, multidisciplinary look at one death that ends in an action, and the standard it is held to is that the death is reviewed once and reviewed well.<br>The family is part of the process rather than a recipient of it, and the honest outcome of a review may be that the reason cannot be established even after full investigation."
+  },
+  {
+   "num": 8,
+   "title": "The record, the report, and the number that goes up the system",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "8.1",
+     "title": "What the register has to hold",
+     "items": [
+      "<b>Four fields make a death countable and reviewable.</b> The date and the age at death, the birth weight and the gestational age where it is known, and the cause, because without the age the death cannot be placed in the early or the late period, without the weight or the dating it cannot be grouped, and without the cause it cannot be reviewed [GHO][ICD11][LAWN]",
+      "<b>A stillbirth is recorded as antepartum or intrapartum, not only as a stillbirth.</b> The stillbirth rate is disaggregated into antepartum and intrapartum deaths and into fresh and macerated, which is the difference between a death that care in labour might have prevented and one that happened before it [SBR]",
+      "<b>The cause is written from the examination, the history and the tests, with the certainty the evidence supports.</b> The cause categories carry definitions, and where the investigations do not establish a cause the record says so rather than assigning the least unlikely label, which is the same standard the review is held to [LAWN][PMRT]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.2",
+     "title": "What happens to the number",
+     "items": [
+      "<b>Notification and counting are steps in a system, not a formality.</b> A death surveillance and response system identifies, notifies, counts and determines the cause and the avoidability of each death, and each of those is a step that can fail while the others work [MPDSR]",
+      "<b>The findings are aggregated and turned into actions.</b> The cycle works on the aggregated information as well as on the individual death, and its purpose is the actions that prevent future deaths [MPDSR]",
+      "<b>The register strengthens the systems around it.</b> The same process can strengthen civil registration and routine health information systems, because a death that is counted properly in a unit is a death that is counted properly in the country [MPDSR]"
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.3",
+     "title": "What is set locally, and what that means for a student",
+     "items": [
+      "<b>The form, the deadline and the meeting are local arrangements.</b> The sources require that a death is notified, counted, given a cause and that the findings are used; they do not fix the form, the number of days or the cadence of the meeting, and this lesson does not invent them. A student should know what their own unit requires and where it is written [MPDSR][PMRT]",
+      "<b>The failure that matters is not a missing form but a register nobody reads.</b> A unit can complete every form and still learn nothing, because the step that turns a register into practice is the reading of it together and the action that follows [MPDSR][PMRT]",
+      "<b>A death that is not notified is a death that does not exist in the numbers.</b> The count is built from notifications, so the unit that does not notify is invisible in the aggregate, and the pattern that its deaths would have shown is missing for everyone. Figure 8.1 draws the four fields, the notification, and the steps the count passes through on its way up [MPDSR]"
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/peds_l7_f4.png",
+     "num": "8.1",
+     "width": "836px",
+     "caption": "The four fields a death has to be recorded with, the notification that puts it into the count, the aggregate the count goes into, and the action that is the only evidence the cycle turned (section 8.3).",
+     "takeaway": "A death that is not notified is a death that does not exist in the numbers, and the failure that matters is a register nobody reads"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "What is recorded",
+      "Why it is needed",
+      "Where it goes"
+     ],
+     "rows": [
+      [
+       "The date of birth and the age at death",
+       "It places the death in the early or the late neonatal period, which have different causes [ICD11][LAWN]",
+       "The register, and the notification [MPDSR]"
+      ],
+      [
+       "The birth weight and the gestational age",
+       "They group the death so that it can be compared with like deaths, and they stand in for each other when one is unknown [GHO]",
+       "The register, and the reporting by subgroup [ICD11]"
+      ],
+      [
+       "Antepartum or intrapartum, for a stillbirth",
+       "It separates a death before labour from one that care in labour might have prevented [SBR]",
+       "The register, and the stillbirth rate [SBR]"
+      ],
+      [
+       "The cause, with its certainty",
+       "It is what the review works on, and it is the field that turns a count into a pattern [LAWN][PMRT]",
+       "The register, the review, and the aggregated findings [MPDSR]"
+      ],
+      [
+       "The action that followed",
+       "It is the output of the whole cycle, and the only evidence that the cycle turned [PMRT][MPDSR]",
+       "The unit's own record of what changed"
+      ]
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "def",
+     "label": "Definition",
+     "text": "A death notification: the report of a death to the system that counts it, made within the time the local system sets, which is what puts the death into the register and the register into the national figures [MPDSR]"
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A baby dies on the night of the 31st and the form is completed on the 3rd of the following month, so the death is counted in the wrong month. The annual figure is then wrong in both months, the unit's own comparison with last year is wrong, and nobody looking at either month can see it. The notification time is not paperwork; it is what makes the month a fact [MPDSR]"
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Treating the register as the end of the process. A complete register that nobody reads produces no action, and the standard the review is held to ends in actions to improve future care. The test of a record is not whether it is complete but whether anything changed because of it"
+    }
+   ],
+   "keypoints": [
+    "The register has to hold the date and age at death, the birth weight and gestational age, the cause with its certainty, and, for a stillbirth, whether it was antepartum or intrapartum.",
+    "Notification, counting, the determination of cause and the use of the findings are separate steps, and any one of them can fail while the others work.",
+    "The form, the deadline and the meeting cadence are local arrangements; the sourced requirement is the cycle, and a register nobody reads produces no action."
+   ],
+   "questions": [
+    "A unit's register is complete for the year and its review meetings were held. Explain how you would find out whether the cycle actually turned, and name the two records you would ask to see.",
+    "A death is notified three days late and falls into the wrong month. Explain what goes wrong beyond the monthly figure, and say what the unit would have to record to notice the error itself."
+   ],
+   "summary": "A death has to be notified, counted, given a cause and read, and each of those is a different step that can fail on its own.<br>The form, the deadline and the meeting are local arrangements, and the lesson says so rather than inventing them, because the sourced requirement is the cycle and not the paperwork."
+  }
+ ],
+ "answers": [
+  {
+   "part": 1,
+   "title": "The four words, and the two numbers behind them",
+   "answers": [
+    "The perinatal rate and the neonatal rate count different deaths over different windows: the perinatal rate includes stillbirths from the threshold the reporting system uses and deaths up to day 6, and the neonatal rate counts only deaths after a live birth up to day 27, so a unit with a high stillbirth count and good neonatal care can look better or worse than it is depending on which figure is quoted. The windows are also set differently in different systems, with 22 weeks for the start of the perinatal period, 28 weeks for the WHO stillbirth rate and 24 weeks for English statistics. Before any comparison the units would have to agree the same gestational age threshold, the same end of the period, the same denominator, whether it is live births or total births, and the same year and population, and would have to report the rate by gestational age subgroup rather than as one figure [GHO][SBR][ONS][ICD11].",
+    "The cut-off is a gestational age written into the reporting rule, not a judgement about the baby: the WHO stillbirth rate counts from 28 weeks, the perinatal period begins at 22 weeks, and England counts a stillbirth from 24 weeks [SBR][GHO][ONS]. I would say that the number exists so that deaths at the same stage of development are counted together and can be compared between places and years, that a baby born before the threshold is not counted in that figure, and that being outside a statistical window is a fact about the form and not about the loss. I would not offer the family a number at all unless they asked for one, and if they asked I would give them the threshold their own country uses, because the same death is counted differently in different systems [SBR][GHO][ONS]."
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Counting deaths so that units can be compared",
+   "answers": [
+    "The neonatal mortality rate counts deaths after a live birth from day 0 to day 27 over live births, and the perinatal mortality rate counts stillbirths at the reporting threshold plus deaths from day 0 to day 6 over births, so the second includes deaths before birth and stops a week earlier. They are not parts of one whole: the stillbirths are counted in one and not the other, the deaths from day 7 to 27 are counted in one and not the other, and the denominators are different populations. Subtracting one from the other would produce a number with no meaning. Before comparing with another unit I would need the same window, the same gestational age threshold, the same denominator, the same year and the count of deaths behind each rate, and I would want the rates grouped by age at death and by birth weight or gestational age, because a single figure averages two problems with different causes [GHO][SBR][ICD11][LAWN].",
+    "Changing the denominator from total births to live births raises the rate for the same number of deaths, because the population underneath is smaller by the number of stillbirths, so a fall in the printed figure with the same deaths would mean the deaths themselves had fallen and the arithmetic was not the explanation. To show that, the register would have to record every death with its date, its age at death, its birth weight and its gestational age, and the same denominator would have to be used before and after the change, so that the comparison is between two counts of deaths in the same population rather than between two ways of dividing [SBR][GHO][MPDSR]."
+   ]
+  },
+  {
+   "part": 3,
+   "title": "The causes, and why the ranking moves",
+   "answers": [
+    "It tells the unit where most of its deaths are, and it does not tell it whether those deaths were avoidable, because a unit that delivers and resuscitates very preterm babies will accumulate preterm deaths that another unit records as stillbirths or not at all, and a high proportion can be the mark of a service that takes on more risk rather than of worse care. Before acting the unit would need to know the gestational age distribution of its births and the number of deaths behind the percentage, and it would need the review findings on each death, because the proportion is a description of the population and the review is what says whether the care could have been different [LAWN][PMRT].",
+    "The two windows contain different deaths: in the first week the babies who die are largely those whose problems began before or during birth, so preterm birth complications at 40.8 per cent and intrapartum complications at 27.0 per cent account for most of them, while a baby who survives that week and dies later most often dies of an infection, which is why infection accounts for almost half of the deaths after it [LAWN]. A unit should therefore report its causes in each window separately, with the count behind each percentage, and should say which definition it used for each cause, because a single combined ranking averages two problems that call for different actions and hides the one its follow-up could prevent [LAWN][IGME][ICD11]."
+   ]
+  },
+  {
+   "part": 4,
+   "title": "Care in pregnancy, and what the evidence about it can carry",
+   "answers": [
+    "The sentence turns an adjusted odds ratio from observational studies into a promise to one woman. The 0.46 compares women who had at least one visit from a skilled provider with women who had none in a set of studies in Southern Asia, its confidence interval runs from 0.24 to 0.86, and the difference may be produced partly by the other things that distinguish women who reach a clinic, such as education, money and household position, which adjustment can only correct for if they were measured. To one woman I would say that attending gives her blood pressure, weight, urine and blood checked, that problems found can be treated, and that babies of women who attend tend to do better, while being clear that this is not a guarantee for her baby [ANC].",
+    "Before choosing I would measure where my own deaths are: their age at death, their birth weight and gestational age, their causes from the review, and the proportion of women in my catchment who book late or not at all. If most deaths are early deaths in preterm babies, the birth and the care of the small baby are where the deaths are, and if they are late deaths from infection, antenatal contacts are not the lever. The antenatal evidence tells me that attendance is associated with lower neonatal mortality in Southern Asia and it does not tell me that more contacts in my unit would produce the same difference, because it measures attendance rather than the contents of care and it comes from a different population. What it does support is counting my own population: who books, who comes back, and what happens to their babies [ANC][LAWN]."
+   ]
+  },
+  {
+   "part": 5,
+   "title": "Warmth, feeding and clean care: what the trials carry and what they do not",
+   "answers": [
+    "I would write that kangaroo mother care reduced death in hospital after birth, and in the first 28 days [KMC]. The relative risk was 0.68, which is about a third, and the interval runs from 0.53 to 0.86, so the reduction is somewhere between a half and a seventh, on high certainty evidence from 11 trials and 10 505 infants [KMC]. The population is low birth weight and preterm infants, in facilities and at home. The conditions the trials attached are that it starts within the first 24 hours of life and that it is practised for 8 hours or more across the day, because the review describes a probable dose effect and the intervention it measured is not a short period of holding [KMC].",
+    "The study was of a bundle, and most of the bundles in that review targeted device care, so the fall it reported belongs to the combination and not to the hand rub on its own; the review also says the evidence base for these interventions in these units is limited. I would add the rest of the bundle, particularly the care of vascular devices, and I would add a way of knowing whether it worked here: a record of hand hygiene compliance, of catheter days and of culture-confirmed infection, so that the unit is measuring its own service rather than importing a conclusion from a study with a different bundle, a different population and a different baseline [HAI][KMC]."
+   ]
+  },
+  {
+   "part": 6,
+   "title": "The first days after discharge, and the delay that matters",
+   "answers": [
+    "The plan is placed after the window in which most of these deaths occur: three quarters of the deaths in the series happened in the range from day 0 to day 6, and over half of them inside the first day, so a visit at the end of the second week would find the survivors [DELAY]. I would move the contact into the first week, and I would make its content recognition rather than measurement, because the delay that dominated was the family's decision to seek care, which was associated with 81 per cent of the deaths: what to look for, who to call, and that poor feeding or a baby who is hard to wake means the same day rather than the next appointment [DELAY]. I would not promise that the visit reduces mortality, because no source in hand measures that, and I would record what the contact found and what happened to the baby so that the unit can see whether it does [DELAY].",
+    "I would start from my own reviews rather than from the proportions in another country, because the three delays are a way of locating where a death was lost and their balance is local. If my deaths were mostly asphyxia and prematurity in babies who arrived late in labour, the decision and the journey are the problem and the home visit or the transport is the lever. If they were babies who reached the unit and died there, delay three is mine and the training is the lever. The series here points at delay one, at 81 per cent, with transport at 3 per cent, which is a reason to look at my own numbers before buying ambulances. What would change my mind is my own review data showing a different balance, and I would know that only if the reviews record which delay appeared in each death [DELAY]."
+   ]
+  },
+  {
+   "part": 7,
+   "title": "The review of every death, and what it has to produce",
+   "answers": [
+    "What is missing is the last stage: the process runs from the review itself through what the unit learns and what it reports to the action that follows, and a file of reports has stopped at the third of those four. I would put in place a way of turning each grading of care into a named action with an owner and a date, and a way of reading the reports together so that a pattern across deaths becomes visible, because the action cycle works on the aggregated findings as well as on the individual death. I would also check that each report is filed in the medical notes, since a report that lives only in the review file is not part of the record the next clinician reads [PMRT][MPDSR].",
+    "I would say that the review examined the care the baby received and could not establish why the baby died, even though the investigations that were appropriate were carried out, and that this is a possible and honest outcome rather than a failure of the review. I would tell them what the review could say, which is what the care looked like, what was done and how quickly, and what will change as a result. The family's contribution is part of the process because they were told the review would happen and how they could contribute, and because their account of what they saw at home or on the ward is evidence the notes do not contain; the process was designed with parents for that reason, not to make them feel included [PMRT]."
+   ]
+  },
+  {
+   "part": 8,
+   "title": "The record, the report, and the number that goes up the system",
+   "answers": [
+    "I would look for the output of the cycle rather than its inputs: the actions that followed each review, with an owner and a date, and whether the practice changed. The records I would ask to see are the file of reviews with their grading of care, and the unit's own record of what changed as a result, because the standard asks for four things in sequence, the review, what is learned from it, what is reported and the action that follows, and a complete register with meetings held shows the first two and not the last two. I would also read the reviews together rather than one by one, since the aggregated findings are what show a pattern that no single death reveals [PMRT][MPDSR].",
+    "The death is counted in the wrong month, so both months are wrong, the unit's comparison with its own previous year is wrong, and any national figure that includes it is wrong in the same two places; if the unit is monitored against a monthly target, the error can look like a change in care. To notice it the unit would need to record the date of death and the date of notification as separate fields, and to reconcile the two, so that a gap between them is visible as a gap rather than absorbed silently into whichever month the form was completed in [MPDSR]."
+   ]
+  }
+ ],
+ "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers.",
+ "answer_key": "none",
+ "declared_figures": [
+  {
+   "figure": "12 deaths",
+   "class": "HYPOTHETICAL",
+   "page": 10,
+   "reason": "the invented unit in the worked example, not a reported series"
+  },
+  {
+   "figure": "5 stillbirths",
+   "class": "HYPOTHETICAL",
+   "page": 10,
+   "reason": "the invented unit in the worked example, not a reported series"
+  },
+  {
+   "figure": "4,000 live births",
+   "class": "HYPOTHETICAL",
+   "page": 10,
+   "reason": "the invented unit's denominator"
+  },
+  {
+   "figure": "4,005 births",
+   "class": "HYPOTHETICAL",
+   "page": 10,
+   "reason": "the invented unit's denominator, its live births plus its stillbirths"
+  },
+  {
+   "figure": "3.0 deaths per 1,000 live births",
+   "class": "HYPOTHETICAL",
+   "page": 4,
+   "reason": "worked arithmetic on the invented unit"
+  },
+  {
+   "figure": "4.2 per 1,000",
+   "class": "HYPOTHETICAL",
+   "page": 10,
+   "reason": "worked arithmetic on the invented unit"
+  },
+  {
+   "figure": "1.2 per 1,000",
+   "class": "HYPOTHETICAL",
+   "page": 10,
+   "reason": "worked arithmetic on the invented unit"
+  },
+  {
+   "figure": "25 weeks",
+   "class": "HYPOTHETICAL",
+   "page": 6,
+   "reason": "the invented baby in the section 1 case, not a reported case"
+  },
+  {
+   "figure": "29 weeks",
+   "class": "HYPOTHETICAL",
+   "page": 16,
+   "reason": "the invented baby in the section 3 case, not a reported case"
+  },
+  {
+   "figure": "34 weeks",
+   "class": "HYPOTHETICAL",
+   "page": 22,
+   "reason": "the invented woman in the antenatal case, not a reported case"
+  },
+  {
+   "figure": "36 weeks",
+   "class": "HYPOTHETICAL",
+   "page": 22,
+   "reason": "the invented woman's delivery in the antenatal case"
+  },
+  {
+   "figure": "26 deaths",
+   "class": "RESTATEMENT",
+   "page": 18,
+   "reason": "the review prints the same regional rate as 26/1000 live births, and the unit is spelled out for the reader"
+  },
+  {
+   "figure": "23 weeks",
+   "class": "HYPOTHETICAL",
+   "page": 7,
+   "reason": "the invented family in the self-test question for part 1"
+  },
+  {
+   "figure": "40 per cent",
+   "class": "HYPOTHETICAL",
+   "page": 17,
+   "reason": "the invented unit in the self-test question for part 3"
+  },
+  {
+   "figure": "32 weeks",
+   "class": "HYPOTHETICAL",
+   "page": 17,
+   "reason": "the invented unit's gestational threshold in the self-test question for part 3"
+  },
+  {
+   "figure": "24 hours",
+   "class": "HYPOTHETICAL",
+   "page": 25,
+   "reason": "the invented baby in the part 6 case"
+  },
+  {
+   "figure": "two",
+   "class": "FRAMING",
+   "page": 30,
+   "reason": "the invented unit's observation interval in the part 7 case, written two-hourly; a framing count, not a measured quantity"
+  },
+  {
+   "figure": "four",
+   "class": "FRAMING",
+   "page": 33,
+   "reason": "the invented unit's delay in the part 7 case, four hours; part of the case, not a sourced measurement"
+  },
+  {
+   "figure": "two",
+   "class": "HYPOTHETICAL",
+   "page": 34,
+   "reason": "the observation interval in the invented case in the clinical box on this page"
+  },
+  {
+   "figure": "four",
+   "class": "HYPOTHETICAL",
+   "page": 34,
+   "reason": "the delay between the decision and the antibiotic in the invented case in the clinical box on this page"
+  }
+ ],
+ "coverage": {
+  "numbers": {
+   "reason": "The figures left uncoded are count words: 'two', 'three', 'four' and 'first' used as framing in a sentence that names a set (the two rates, the three delays, the four fields of a notification), not measurements. On this build the uncoded set contains 38 count words and 0 measurements and 0 percentages, so no clinical quantity is left without a source."
+  }
+ }
+}

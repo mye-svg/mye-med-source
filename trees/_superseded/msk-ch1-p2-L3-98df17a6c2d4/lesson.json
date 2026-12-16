@@ -1,0 +1,1084 @@
+{
+ "meta": {
+  "subject": "MSK",
+  "chapter": "Anatomy",
+  "chapter_no": 1,
+  "part": 2,
+  "part_lessons": 18,
+  "lesson": 3,
+  "title": "Glenohumeral Joint and Cuff Injury",
+  "footer_left": "MYE_N  MSK ch1 p2 L3"
+ },
+ "contents": [
+  [
+   "1 A shallow ball-and-socket joint",
+   "8 Describe a cuff tear in three dimensions"
+  ],
+  [
+   "2 The labrum, capsule and biceps anchor",
+   "9 Interpreting cuff examination findings"
+  ],
+  [
+   "3 Follow the restraints through an arc",
+   "10 Frozen shoulder and a stiff joint"
+  ],
+  [
+   "4 Anterior and posterior displacement leave different landmarks",
+   "11 The axillary walls and visible folds"
+  ],
+  [
+   "5 Compare the two surfaces that can contribute to recurrence",
+   "12 Match the imaging to the anatomical question"
+  ],
+  [
+   "6 What an acute dislocation adds to the examination",
+   "13 Combine the findings without writing a diagnosis too early"
+  ],
+  [
+   "7 The subacromial region explains contact, not every symptom",
+   "14 Translate a regional label into a useful anatomy answer"
+  ]
+ ],
+ "intro_box": {
+  "kind": "def",
+  "label": "How to use this lesson",
+  "text": "Follow the humeral head, labrum, capsule, cuff and axillary structures as separate layers. Each layer answers a different question in an injury case. The cases describe how clinicians reason about findings; they are not instructions for reducing, provoking or treating an injured shoulder."
+ },
+ "parts": [
+  {
+   "num": 1,
+   "title": "A shallow ball-and-socket joint",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "1.1",
+     "title": "Construct a cross section of the joint",
+     "items": [
+      "<b>The bony contact.</b> The humeral head offers a broad convex surface, while the glenoid is a smaller, shallow concavity. Articular cartilage covers the surfaces that meet. Sketch the head larger than the socket, and mark the boundary where the articular cartilage turns into the nonarticular neck. During motion, the portion of the head that contacts the glenoid changes. A single percentage of head coverage is not a useful patient measurement.",
+      "<b>The socket is not flat.</b> The glenoid is concave, and the labrum extends its rim. When the head is compressed into the socket it takes additional force to translate it away from the center. This is called concavity-compression. In a specimen, place one arrow toward the glenoid for compression and another parallel to the face for translation. They describe different components of a force.",
+      "<b>The scapula is the reference.</b> The glenoid may point in a different direction as the scapula rotates against the thorax. Measure glenohumeral rotation against the scapula rather than the chest wall. A movement that looks like pure arm elevation in a photograph can include rotation of both bones. A useful drawing fixes one body as the reference before adding arrows to the other."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.2",
+     "title": "Compare static and dynamic contributions",
+     "items": [
+      "<b>Resting containment.</b> Articular shape, the labral rim and capsuloligamentous restraints contribute to passive containment. With the joint intact, pressure below that of the surrounding tissues can help resist distraction. These effects are most easily thought of as supporting the relationship between the two surfaces rather than acting as a clamp. A joint open to the atmosphere does not represent the intact pressure environment.",
+      "<b>Active centering.</b> The cuff compresses and helps keep the head centered as other muscles move the arm. The deltoid and cuff can act at the same time. Muscle lines of pull depend on position, so a force drawn for one joint angle should not be transferred without change to every other angle. Consider the labrum and capsule as partners to active control, not replacements for it.",
+      "<b>A large arc has a cost.</b> The shape permits motion about multiple axes with relatively little bony containment. The inferior capsule is less directly reinforced by the cuff than other regions and includes a fold or recess when the arm rests at the side. As the arm is raised, specific ligament regions become important restraints. Describing one region as simply weakest misses the effect of position."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "def",
+     "label": "Definition",
+     "text": "The glenohumeral joint is the most dislocated articulation in the body, accounting for more than 50 per cent of all joint dislocations. Its stability comes from static and dynamic factors together, and the same wide range of motion that makes it useful is what makes it susceptible to instability, so the joint is best described as a constrained compromise rather than as a socket that simply holds a ball. (SICOT-J, Current concepts in anterior glenohumeral instability)"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Contributor",
+      "How it supports the relationship",
+      "When it matters in a comparison"
+     ],
+     "rows": [
+      [
+       "Socket and cartilage",
+       "Shape and contact surface",
+       "Compare joint congruity and force direction"
+      ],
+      [
+       "Labrum and capsuloligamentous tissues",
+       "Deeper rim and direction-dependent restraint",
+       "Compare which region or attachment is affected"
+      ],
+      [
+       "Cuff",
+       "Dynamic compression and force balance",
+       "Compare activity, position and structural continuity"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Establish the glenoid as the reference before describing head movement.",
+    "Compression into a concavity differs from translation across it.",
+    "Stability is shared by bone, passive tissues and muscles."
+   ],
+   "questions": [
+    "What does concavity-compression mean in this joint?",
+    "Why should the effect of a particular capsular ligament be described with the arm position?"
+   ],
+   "summary": "The circular humeral head articulates with a shallow oval glenoid.<br>Bone, labrum, capsule and muscle work together; their contributions change with arm position and load."
+  },
+  {
+   "num": 2,
+   "title": "The labrum, capsule and biceps anchor",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "2.1",
+     "title": "Follow the rim before naming a lesion",
+     "items": [
+      "<b>The fibrocartilaginous rim.</b> The labrum attaches around the margin of the glenoid and contributes to its depth and effective contact.",
+      "Its cross section and attachment differ around the rim.",
+      "A textbook percentage of added depth describes a model or measurement method, not a fixed value. Use anterior, inferior, posterior and superior locations to report precisely where a connection lies.",
+      "<b>Capsule and ligament origin.</b> The glenohumeral ligaments are thickened regions of the capsule rather than isolated cords in an empty joint. The inferior glenohumeral ligament complex has anterior and posterior bands connected by an axillary pouch. Its attachment near the lower glenoid and labrum explains how an injury can involve both the rim and a passive restraint. Its components contribute differently as the shoulder moves.",
+      "<b>Bone and soft tissue lesions are different.</b> A Bankart lesion classically involves the anteroinferior capsulolabral attachment after anterior instability. A bony Bankart lesion also involves a fragment or defect of the anterior glenoid rim. Specify whether you mean rim soft tissue, bone or both. The same dislocation can leave a separate imprint on the humeral head."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.2",
+     "title": "Trace the long head of biceps across the interval",
+     "items": [
+      "<b>Start at the superior anchor.</b> The long head of biceps attaches in the superior labral and supraglenoid region, with variation in the sharing of those attachments. It is distinct from the short head that anchors at the coracoid. This difference explains why injury at the superior labrum can affect the long head region without involving the short head origin.",
+      "<b>Track the intracapsular segment.</b> The proximal tendon courses over the humeral head within the joint capsule but outside the synovial cavity proper, invested by a synovial covering. It exits the joint region through the rotator interval toward the intertubercular groove. On a drawing, mark the superior origin, the intra-articular course and the groove as three different locations rather than treating the groove as its origin.",
+      "<b>Name the lesion narrowly.</b> SLAP stands for superior labrum anterior to posterior. Some such lesions involve the biceps anchor. Overhead loading is one context and not the definition; traumatic and age-related findings can also occur. An imaging finding in the superior labrum needs correlation with where symptoms occur and what function has changed."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.3",
+     "title": "Follow the capsule to its attachments",
+     "items": [
+      "<b>Start where the capsule grips the glenoid.</b> The fibrous capsule attaches to the margin of the glenoid outside the labrum, and the labrum deepens that margin. An avulsion that takes the labrum with it therefore sits at the corner the capsule uses as its anchor, which is why the two are described together.",
+      "<b>Then follow it to the humerus.</b> Distally the capsule reaches the anatomical neck, well above the surgical neck. That offset is what allows the capsule and the cuff tendons that blend with it to be stripped from the bone while the shaft below stays intact.",
+      "<b>Name the two defects separately.</b> A defect on the glenoid rim and an impaction on the posterolateral humeral head describe two different surfaces meeting during the same event. Recording them as one finding loses which side of the joint the damage is on."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Region",
+      "Connection or structure",
+      "Example lesion to describe"
+     ],
+     "rows": [
+      [
+       "Anteroinferior rim",
+       "Labrum and capsular attachment",
+       "Bankart lesion, with or without rim bone involvement"
+      ],
+      [
+       "Superior glenoid and labrum",
+       "Long head of biceps anchor",
+       "Superior labral lesion, sometimes involving the anchor"
+      ],
+      [
+       "Intertubercular groove",
+       "Extra-articular tendon course distal to the interval",
+       "Groove-region tendon abnormality is a different location"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Separate the rim, glenoid bone and head in an instability report.",
+    "The groove is a destination along the biceps tendon course, not the proximal origin.",
+    "A SLAP label describes the superior labrum, not the patient's sport."
+   ],
+   "questions": [
+    "Which region is classically involved in a Bankart lesion?",
+    "How can a tendon course inside the capsule but outside the synovial cavity proper?"
+   ],
+   "summary": "The labrum extends the glenoid rim and supports attachments of the capsule and ligament complex.<br>The long head of biceps has a superior anchor and a separate course to the humeral groove."
+  },
+  {
+   "num": 3,
+   "title": "Follow the restraints through an arc",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "3.1",
+     "title": "Move from arm-at-side to elevated positions",
+     "items": [
+      "<b>Superior and interval region.</b> The superior capsule and structures of the rotator interval contribute to restraint when the arm is relatively adducted, including restraint against inferior translation. The interval lies between the anterior supraspinatus and upper subscapularis region. It contains supporting tissues around the long head of biceps. Its continuity gives a reason to study biceps position and capsular support together.",
+      "<b>Middle region.</b> The middle glenohumeral ligament is variable and can resist anterior translation in some midrange positions. Its appearance is not uniform in specimens or imaging. Identify the surrounding capsule and labrum before calling a variant gap an injury. The basic teaching task is to identify a direction of restraint, not to infer an exact tensile strength.",
+      "<b>Inferior complex.</b> The inferior complex supports the head in abducted positions. Its anterior band is important in resisting anterior translation when the arm is abducted and externally rotated. The posterior band contributes under other loading conditions. Draw the pouch as part of the flexible lower capsule, not a rigid rope that is taut at every point in the arc."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.2",
+     "title": "Separate laxity and instability",
+     "items": [
+      "<b>Translation can occur without symptoms.</b> Laxity is the amount the joint can move under a force, while instability is a symptomatic loss of control or containment. A person may have more passive translation than another person without having a dislocation disorder. In a teaching case, document the history of a slip, apprehension or loss of function and its relation to a position rather than putting everyone with laxity into one diagnosis.",
+      "<b>Apprehension is not just pain.</b> Clinical instability assessments distinguish a feeling that the head may slip from pain alone during an examined position. They require appropriate context and should not be tried on a newly injured shoulder by a student. In a written case, separate the patient's description from measurable translation and from structural findings at the rim.",
+      "<b>There are several directions.</b> Anterior instability is common, but a patient may present with posterior or multidirectional symptoms. Compare the direction of the humeral head motion relative to the glenoid rather than assuming all glenohumeral translation is anterior. A named position or sports history can support a hypothesis, but the direction should be taken from the observed relationship."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Feature",
+      "Plain meaning",
+      "Separate observation"
+     ],
+     "rows": [
+      [
+       "Passive laxity",
+       "Translation available under load",
+       "Symptoms and functional control"
+      ],
+      [
+       "Apprehension",
+       "Sense that the joint may slip, in context",
+       "Structural injury and actual direction"
+      ],
+      [
+       "Dislocation",
+       "The aligned articular relationship is lost",
+       "Associated nerve, vessel and bone injury"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Name the arm position before assigning a major restraint.",
+    "Laxity and instability are not synonymous.",
+    "Describe displacement relative to the glenoid."
+   ],
+   "questions": [
+    "Which part of the inferior ligament complex is important when an abducted, externally rotated arm resists anterior movement?",
+    "Why is greater laxity in one shoulder not enough for an instability diagnosis?"
+   ],
+   "summary": "Different bands of capsule resist translation in different positions.<br>Follow an anterior or posterior force through a specific humeral position before predicting which tissue loads."
+  },
+  {
+   "num": 4,
+   "title": "Anterior and posterior displacement leave different landmarks",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "4.1",
+     "title": "Identify the head before mapping an imprint",
+     "items": [
+      "<b>Anterior displacement.</b> Anterior dislocation is the most common direction.",
+      "Abduction combined with external rotation is a typical setting, but the mechanism reported by the patient is not a substitute for identifying where the head actually lies.",
+      "In an image, first name the direction of displacement relative to the glenoid. Then inspect the rim and head for associated injuries.",
+      "<b>Posterolateral head imprint.</b> With anterior dislocation, the anteroinferior rim can indent the posterolateral part of the humeral head. This is the classic Hill-Sachs lesion. The fracture is a compression or impaction defect, not simply a separate chip of the rim. Once the joint is reduced by a clinical team, the defect may remain visible and deserves its own description.",
+      "<b>The posterior mirror.</b> Posterior displacement can leave an impaction defect on the anteromedial aspect of the head, often called a reverse Hill-Sachs lesion. The posterior rim may also be injured. If only a frontal projection is available, a posterior dislocation can be missed. Separate the question of head position from the question of which surface bears an imprint."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.2",
+     "title": "Use the plate without converting it into a mechanism chart",
+     "items": [
+      "<b>What the plate shows.</b> Two maps pair the displacement direction with the expected side of the head defect. The anterior map pairs an anterior rim with a posterolateral head lesion; the posterior map pairs a posterior rim with an anteromedial head lesion. They show typical relationships, not a reduction technique. The table underneath adds which bone surface to examine and what evidence a limited view can miss."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/imprint.png",
+     "num": "4.1",
+     "width": "836px",
+     "caption": "Dislocation direction and typical humeral head impaction site, schematic and not to scale (section 4.2).",
+     "takeaway": "First identify where the head sits relative to the socket. Describe a glenoid rim injury and a head impaction as separate findings."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Displacement",
+      "Typical head region if an impaction occurs",
+      "Additional question on review"
+     ],
+     "rows": [
+      [
+       "Anterior",
+       "Posterolateral humeral head",
+       "Is there a separate anteroinferior labral or glenoid rim injury?"
+      ],
+      [
+       "Posterior",
+       "Anteromedial humeral head",
+       "Is posterior position shown on an adequate orthogonal view, and is the posterior rim affected?"
+      ],
+      [
+       "Congruent after clinical reduction",
+       "A pre-existing impaction may remain",
+       "Has soft-tissue and neurovascular status been documented separately?"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Name dislocation direction relative to the glenoid.",
+    "A Hill-Sachs lesion is on the humeral head, not the glenoid.",
+    "Reduction restores alignment, not the prior anatomy of every injured structure."
+   ],
+   "questions": [
+    "What part of the humeral head is affected by a typical Hill-Sachs lesion after anterior dislocation?",
+    "Why might a posterior injury be missed on a single frontal image?"
+   ],
+   "summary": "A dislocation is named for where the humeral head lies relative to the glenoid.<br>Each direction can injure the rim and a different area of the head; those injuries are described separately."
+  },
+  {
+   "num": 5,
+   "title": "Compare the two surfaces that can contribute to recurrence",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "5.1",
+     "title": "Read the glenoid and head as a pair",
+     "items": [
+      "<b>Rim injury reduces containment.</b> A soft-tissue Bankart lesion can affect passive restraint. Loss of an anterior glenoid rim segment also changes the bone against which the head can stay centered. Keep those two reductions in containment separate in your description even when they occur in the same patient. The word Bankart by itself does not specify how much bone surface remains.",
+      "<b>Head impaction has a location and extent.</b> A head defect can be shallow or substantial and lies at a particular angle relative to articular contact. Its location affects whether it meets the rim during a given motion. Describe the head surface relative to the glenoid rather than assigning importance from a defect's length alone. Images of each bone can supply different parts of that comparison.",
+      "<b>Glenoid track in plain words.</b> As the arm moves in an elevated position, the glenoid contacts a region of the head. The glenoid track describes that contact region in an instability model. A defect that extends outside the available track can tend to catch the rim in certain conditions. If the glenoid loses bone, the available track can narrow even if the head defect itself has not changed."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.2",
+     "title": "Make predictions from two different examples",
+     "items": [
+      "<b>Same impression, different glenoid.</b> Imagine two heads with similar posterolateral imprints. One shoulder has a nearly preserved glenoid rim; the other has lost a segment of the anterior rim. The paired contact relationship can differ substantially. It is the combined geometry, not a bigger-looking head dent alone, that can make engagement more likely in the example.",
+      "<b>Same glenoid, differently placed impressions.</b> Now keep the glenoid outline similar and compare a defect nearer the edge of the expected contact region with one farther within it. A model can organize why their risks might differ. This is an advanced imaging and clinical interpretation rather than a number to calculate from an uncalibrated sketch. The principle is to measure the interacting surfaces as a pair.",
+      "<b>Recurrence has several contributors.</b> Age at the first event, activity demands, capsulolabral injury, laxity and bone loss all contribute to risk. Recurrent instability does not prove that an isolated labral lesion has failed to heal. In a written case, distinguish the structural findings you can point to from the individual risk estimate and observed history of further events."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Judging instability by the soft tissues alone. The critical size of glenoid bone loss has to be established, because bone loss is commonly present in anterior instability and it changes the plan; the glenoid track concept was adopted clinically for that decision, and assessment of the labrum, capsule, glenohumeral ligaments and cuff is required in addition rather than instead. A description that names a labral tear and stops has not answered the question the surgeon has to answer. (SICOT-J, Current concepts in anterior glenohumeral instability)"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Finding",
+      "Effect to consider",
+      "Compare with"
+     ],
+     "rows": [
+      [
+       "Loss of glenoid rim bone",
+       "Narrower containment and contact region",
+       "Location and extent of humeral head defect"
+      ],
+      [
+       "Head impaction",
+       "Potential for altered contact or engagement",
+       "Available glenoid surface and position"
+      ],
+      [
+       "Capsulolabral injury",
+       "Reduced passive restraint in certain positions",
+       "Bony geometry, symptoms and recurrent events"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Glenoid loss and humeral impaction can interact.",
+    "A paired surface comparison is stronger than a single defect size.",
+    "Recurrence is neither inevitable nor explained by one structure alone."
+   ],
+   "questions": [
+    "How can glenoid rim loss change the importance of the same head defect?",
+    "Why does recurrence not prove one particular labral tear failed to heal?"
+   ],
+   "summary": "Glenoid bone loss reduces the surface available for the head to contact.<br>An impaction on the head can matter more when the usable glenoid contact area is smaller."
+  },
+  {
+   "num": 6,
+   "title": "What an acute dislocation adds to the examination",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "6.1",
+     "title": "Localize common structures at risk",
+     "items": [
+      "<b>Axillary nerve course.</b> The axillary nerve travels behind the proximal humerus close to the lower joint region and the surgical neck. It supplies deltoid and teres minor and a cutaneous territory over part of the lateral shoulder. An injury can affect different components to different degrees. Normal skin sensation in the area does not establish that all motor supply is intact.",
+      "<b>Motor effort needs context.</b> Deltoid contraction can give relevant information when a clinician examines an injured shoulder. Pain, a fracture or limited cooperation can make strength difficult to interpret. Document what was assessed rather than writing a general normal label because the person could move the arm briefly. Assessment of additional nerve distributions helps distinguish a local nerve lesion from a broader injury.",
+      "<b>The artery is an independent question.</b> Vascular injury is less common than simple loss of alignment, but it can accompany trauma around the joint. A change in perfusion, expanding swelling or an evolving neurological finding can warrant urgent reassessment. The patient's skin appearance and pulse are clinical evidence, not properties that can be read off the radiograph."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.2",
+     "title": "Separate urgent assessment and follow-up",
+     "items": [
+      "<b>Examination before and after treatment.</b> Clinicians document the limb's neurovascular state when it can be safely assessed, then recheck after intervention. This distinguishes findings at presentation from an evolving issue. A learner should never try to reduce a shoulder or provoke movement to create a test. The report can still distinguish alignment, function and circulation by name.",
+      "<b>Residual weakness after alignment.</b> Once the bone relationship is restored, there can still be cuff disruption, nerve injury or pain limiting movement. In some cases more than one is present. A timely assessment of persistent deficit is important because naming the prior dislocation does not identify why the arm remains difficult to raise. The examination should relate findings to a specific tissue or territory.",
+      "<b>Associated fractures are not a footnote.</b> A rim fragment, a head impaction and a greater tubercle fracture can accompany dislocation. Greater tubercle injury may change a cuff attachment as well as the bony outline. Good reporting distinguishes those findings from the restored joint position, and states which views or clinical details were used to assess each question."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Domain",
+      "Useful observation",
+      "Timing or distinction"
+     ],
+     "rows": [
+      [
+       "Alignment",
+       "Head relative to glenoid",
+       "Before or after clinical reduction"
+      ],
+      [
+       "Motor and sensation",
+       "Deltoid effort and axillary sensory region among other findings",
+       "Compare nerve territories; record examination limitations"
+      ],
+      [
+       "Perfusion and swelling",
+       "Vascular and soft tissue assessment",
+       "Reassess changes promptly"
+      ]
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "Suspected acute dislocation, new loss of sensation or strength, or circulation concerns after an injury need urgent professional assessment. Do not try to relocate or stress the joint yourself."
+    }
+   ],
+   "keypoints": [
+    "Describe alignment, nerve function and perfusion separately.",
+    "The lateral shoulder skin area does not sample all axillary motor fibers.",
+    "Look for associated bony injury as a separate question."
+   ],
+   "questions": [
+    "Which nerve is particularly relevant when deltoid function changes after a shoulder dislocation?",
+    "Why should an assessment be documented before and after a clinical intervention when possible?"
+   ],
+   "summary": "An aligned joint and a healthy nerve or vessel are separate outcomes.<br>A careful account records findings before and after treatment when possible and notes limitations."
+  },
+  {
+   "num": 7,
+   "title": "The subacromial region explains contact, not every symptom",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "7.1",
+     "title": "Build the space from roof to floor",
+     "items": [
+      "<b>The arch.</b> The acromion and coracoid are connected by the coracoacromial ligament to form an arch over the proximal humeral region. The structures move in relation to each other as the scapula and humerus move. An acromial shape can be described on a suitable image. It does not establish how much load reached a tendon during a painful task.",
+      "<b>The tendon and bursal plane.</b> The supraspinatus tendon crosses deep to the upper shoulder boundary. The subacromial-subdeltoid bursa lies in a gliding plane superficial to the cuff and deep to the overlying roof and deltoid region. Bursa and tendon are different tissues, even though both can change in the same shoulder. In a specimen, name the planes instead of pointing to one broad shaded zone.",
+      "<b>Shape and position interact.</b> A narrowed acromiohumeral interval can accompany changes in humeral head position and large cuff tears. An image in a single posture does not directly measure contact throughout elevation. Distinguish the observed gap, the state of the tendon and the symptoms in a particular task. They are separate statements that can relate without being interchangeable."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.2",
+     "title": "Describe painful movement precisely",
+     "items": [
+      "<b>A painful arc is a task finding.</b> Pain in a middle portion of elevation, often taught with approximate angles, can occur with subacromial or cuff-related pain. The actual onset and end vary. Describe the plane, whether motion is active or passive and what happened in the arc. A student should not treat 60 to 120 degrees as a diagnostic cut-off for one structure.",
+      "<b>Force and pain can overlap.</b> Loading a tendon can provoke pain even if a movement remains possible. Different tasks change muscle demand and pressure in adjacent tissues. An observation that the shoulder hurts in an arc is therefore useful for documenting symptoms and planning a clinical examination, but not sufficient to distinguish tendon from bursa or a different regional cause.",
+      "<b>Name the model honestly.</b> The classic impingement model emphasizes compression between structures. Cuff-related symptoms can involve tissue changes and several loading mechanisms, so mechanical pinching should not be declared the sole cause from morphology or a painful arc alone. In an anatomy lesson, use the arch to learn the spatial relationship and a separate statement to describe the person's findings."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Observation",
+      "Name it as",
+      "Independent evidence needed"
+     ],
+     "rows": [
+      [
+       "Shape of acromion or arch",
+       "Anatomy or morphology",
+       "Actual relationship to symptoms and tissues"
+      ],
+      [
+       "Pain during part of elevation",
+       "Symptom linked to a movement",
+       "Examination and context for likely tissue source"
+      ],
+      [
+       "Bursal thickening or fluid",
+       "A finding in a gliding plane",
+       "Tendon integrity and symptom correlation"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Separate the bursal plane from the cuff tendon.",
+    "Report the movement that caused pain without turning a range into a diagnosis.",
+    "Morphology can support a hypothesis, not replace clinical evidence."
+   ],
+   "questions": [
+    "What structures form the coracoacromial arch?",
+    "Why does a midrange painful arc not prove the supraspinatus tendon is being pinched?"
+   ],
+   "summary": "The coracoacromial arch overlies the cuff and a bursal gliding plane.<br>Pain in part of elevation describes an observation, not a single tissue diagnosis."
+  },
+  {
+   "num": 8,
+   "title": "Describe a cuff tear in three dimensions",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "8.1",
+     "title": "Use the tendon footprint as a reference",
+     "items": [
+      "<b>Partial thickness defects.</b> A defect can involve the articular side, the bursal side or the inside of the tendon. Partial thickness means it does not go through the tissue layer at that site. A report that names the surface helps the reader understand where the lesion begins. Width and retraction are separate descriptors.",
+      "<b>Full thickness defects.</b> A full thickness defect connects the articular and bursal sides at some point, even if some attachment remains across the rest of the tendon width. On imaging, look for the gap and which tendon is affected. The label does not tell you how wide it is, whether adjacent tendons are involved or how much force the person can produce.",
+      "<b>Retraction and muscle changes.</b> A tendon end can move away from its original insertion. Chronic or extensive dysfunction can be accompanied by muscle atrophy or fatty change, but not every full thickness tear produces a visibly wasted fossa. Infraspinatus and supraspinatus contour changes are not interchangeable. Describe the affected muscle separately from the tendon and the direction of migration of the head."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.2",
+     "title": "Put mechanics and risk factors in context",
+     "items": [
+      "<b>Superior migration.</b> The cuff contributes to centering the humeral head while the deltoid raises the arm. A large or chronic deficit in cuff force balance can be accompanied by a more superior head position. This is a useful mechanism for interpreting an image where the interval is genuinely reduced. A plain film can suggest a problem without grading every component of the tear.",
+      "<b>Age, tissue and load.</b> Degenerative cuff tears often affect supraspinatus near its insertion. Age-related tissue change, load, anatomy and perfusion can all be discussed when considering how the tendon is injured. A historical critical zone model of blood supply is not a sufficient causal explanation for an individual tear. Avoid treating every tear as either purely vascular or purely caused by mechanical abrasion.",
+      "<b>Imaging and symptoms can differ.</b> Structural tears can be incidental, while a painful shoulder may have substantial symptoms without a matching full thickness defect. Correlate each imaging finding with the pattern of weakness, movement, onset and impact on tasks. Ask if the new observation changes the anatomical question already raised rather than assuming larger image findings always produce proportionally worse symptoms."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.3",
+     "title": "Describe the tendon by width, thickness and retraction",
+     "items": [
+      "<b>Give the tear a size in two directions.</b> A tear has an extent across the footprint and a depth through the tendon substance. A partial tear keeps fibres attached and behaves differently from a full-thickness one that has lost its bony insertion.",
+      "<b>Describe where the stump has gone.</b> Retraction is measured from the footprint toward the joint, and it decides how much tendon remains for repair. It is a separate fact from the size of the gap and is worth stating in its own words.",
+      "<b>Treat muscle change as part of the description.</b> Fatty infiltration and wasting of the belly record how long the tendon has been detached. A large tear with a healthy belly and a large tear with a replaced belly are not the same problem, even when the measured gap matches."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The cuff stabilises by compressing the head into the glenoid, the concavity-compression mechanism, and by acting as a force couple around the joint with coordinated activation of adjacent muscles. That coupling contains an intrinsically unstable joint and prevents proximal migration of the humerus; when the balance is lost, translation or subluxation of the head follows, and the magnitude and direction of the joint reaction force change with it, which is the mechanical step between a cuff problem and the clinical picture. (The biomechanics of the rotator cuff in health and disease)"
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Descriptor",
+      "Question it answers",
+      "Separate descriptor"
+     ],
+     "rows": [
+      [
+       "Partial or full thickness",
+       "Does the defect reach both surfaces at its location?",
+       "Width across tendon"
+      ],
+      [
+       "Retraction",
+       "Where is the torn end relative to the insertion?",
+       "Muscle size and fatty change"
+      ],
+      [
+       "Superior head position",
+       "Where is head relative to acromion and socket?",
+       "Which tendons are involved and their state"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Depth and width are different dimensions.",
+    "Cuff tension and head position can be related.",
+    "A tissue change on imaging is one part of the clinical picture."
+   ],
+   "questions": [
+    "Can a full thickness defect leave some tendon attached across the footprint?",
+    "What does greater retraction add beyond the phrase full thickness?"
+   ],
+   "summary": "A cuff defect has depth, width and a distance from the footprint.<br>Location and tissue quality help explain altered force transmission; symptoms and function need separate description."
+  },
+  {
+   "num": 9,
+   "title": "Interpreting cuff examination findings",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "9.1",
+     "title": "Start with how the observation is made",
+     "items": [
+      "<b>Active motion.</b> When a patient moves the arm, range depends on muscle activation, tendon force transmission, available joint range and pain. Watching the scapula helps distinguish total reaching from glenohumeral motion. A person can sometimes reach higher by changing the movement of the trunk or scapula. Describe the observed action and compensation before naming the impaired tissue.",
+      "<b>Passive motion.</b> A clinician can assess how far the joint moves when active force from the patient is reduced and can compare the motion at the scapula and humerus. Passive motion provides different information from active movement. If the patient is guarding or pain limits the examination, state that limitation rather than assuming all resistance comes from capsule shortening.",
+      "<b>Pain and loss of force.</b> Pain on resisted motion and a clear strength deficit are not identical. Pain may inhibit force even with an intact tendon. A substantial deficit can also arise from a tear or a nerve problem. Comparing multiple motions and the overall pattern helps determine whether focused imaging or other evaluation would add information."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.2",
+     "title": "Match the classic maneuver to what it samples",
+     "items": [
+      "<b>Empty can and supraspinatus.</b> Resisted elevation in the scapular plane with internal rotation places demand on supraspinatus and other muscles. It can reproduce pain or show weakness. It does not isolate the supraspinatus tendon or by itself distinguish a tear from other painful conditions. Name the position, whether resistance or pain was the issue, and how that evidence relates to other findings.",
+      "<b>Lift-off and subscapularis.</b> A lift-off maneuver samples an internal rotation task associated with subscapularis. It requires adequate ability to put the hand behind the back. If pain or stiffness prevents that starting position, the observed limitation does not necessarily reflect subscapularis strength. A clinician may use other internal rotation observations rather than treating the unavailable maneuver as a positive result.",
+      "<b>External rotation and maintenance.</b> External rotation tasks draw on posterior cuff muscles and can be affected by nerve supply or pain. A finding that the patient cannot maintain a position has a different meaning from discomfort while reaching it. The best anatomy interpretation describes what force or tissue connection is being sampled and checks the full motor distribution before naming an isolated lesion."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Maneuver or observation",
+      "Main question",
+      "Important confounder"
+     ],
+     "rows": [
+      [
+       "Resisted scapular-plane elevation",
+       "Is active force or pain altered in the elevation task?",
+       "Other muscles contribute and pain can limit force"
+      ],
+      [
+       "Lift-off movement",
+       "Can the person generate a selected internal rotation action?",
+       "Starting position may be unavailable because of stiffness"
+      ],
+      [
+       "Maintain external rotation",
+       "Can the posterior system hold the position?",
+       "A tendon, nerve or pain-related problem can contribute"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A targeted maneuver is not an isolated tendon measurement.",
+    "Record active and passive findings separately.",
+    "A failed starting position can make a maneuver uninterpretable."
+   ],
+   "questions": [
+    "Why should the empty can maneuver not be described as isolating supraspinatus?",
+    "If a person cannot put their hand behind their back, why is a lift-off result difficult to interpret?"
+   ],
+   "summary": "A cuff maneuver changes the load on selected tissues; it does not isolate one tendon absolutely.<br>Compare pain, strength and the ability to maintain a position as separate findings."
+  },
+  {
+   "num": 10,
+   "title": "Frozen shoulder and a stiff joint",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "10.1",
+     "title": "Separate a stiff capsule pattern from a limited task",
+     "items": [
+      "<b>Capsule and symptoms.</b> Adhesive capsulitis is associated with inflammatory and fibrotic changes of the capsule and related tissues. Pain and stiffness can affect several directions of glenohumeral motion. Passive external rotation is often particularly restricted. Where comparison is appropriate, controlling scapular compensation helps describe which motion is actually limited.",
+      "<b>Risks versus definition.</b> Diabetes and midlife are associated with primary frozen shoulder. Secondary stiffness can occur after other shoulder problems, injury or immobilization. These contexts guide clinical thinking but are not requirements. A diabetic patient with a painful shoulder does not automatically have frozen shoulder, and a patient without diabetes can still develop it.",
+      "<b>A diagnosis is not a clock.</b> Painful, stiff and recovery phases are educational descriptions. Symptoms can overlap and improvement varies across people. Do not promise recovery within a fixed number of years or imply that all patients pass through three clean phases. Describe the present symptoms, active and passive motion, and changes compared with earlier visits."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.2",
+     "title": "Relate the anatomy to evidence and care options",
+     "items": [
+      "<b>Compare joint-centered alternatives.</b> Osteoarthritis, a recent injury and other causes of stiffness can also limit passive motion. A clinician may order radiographs when the presentation or context warrants checking bone and joint causes. The point is to distinguish likely contributors, not to use an image alone to diagnose capsulitis. Rapidly worsening symptoms or a concerning history can change the evaluation.",
+      "<b>Describe the active-passive pattern precisely.</b> A substantially reduced passive external rotation accompanied by active loss can fit capsular stiffness. Larger active loss with relative preservation of passive range raises other questions, including pain, cuff injury and nerve issues. The distinction is useful when followed by a clinical assessment; it is not a binary rule that tells where every lesion is.",
+      "<b>Treatment choices use shared clinical judgment.</b> A clinician may discuss symptom relief, appropriately dosed rehabilitation and selected interventions such as injection or hydrodilatation. Other options can be considered for persistent cases under specialist care. The right choice depends on diagnosis, goals, health conditions and prior course. This anatomical description gives no stretching prescription or timetable for improvement."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Finding or context",
+      "How it contributes",
+      "Do not equate it with"
+     ],
+     "rows": [
+      [
+       "Loss of passive external rotation",
+       "Useful finding when a stiff shoulder is assessed",
+       "A certain diagnosis without history and other evidence"
+      ],
+      [
+       "Diabetes or immobilization history",
+       "Raises relevant diagnostic considerations",
+       "Proof of capsulitis"
+      ],
+      [
+       "Changing pain or stiffness over time",
+       "Describes course in the individual",
+       "A mandatory timetable for recovery"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Passive external rotation is useful evidence in the stiff shoulder.",
+    "Risk factors and an examination pattern are separate kinds of information.",
+    "Phase names do not promise a personal recovery timetable."
+   ],
+   "questions": [
+    "Which passive motion is often especially limited in frozen shoulder?",
+    "How does the active-passive comparison help when a person cannot lift the arm normally?"
+   ],
+   "summary": "Frozen shoulder commonly presents with pain and restriction of passive motion, particularly external rotation.<br>Time course and associated risks matter, but neither a calendar nor one motion proves the diagnosis."
+  },
+  {
+   "num": 11,
+   "title": "The axillary walls and visible folds",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "11.1",
+     "title": "Build each wall from superficial to deep",
+     "items": [
+      "<b>Anterior wall and fold.</b> Pectoralis major contributes to the anterior wall and makes the prominent anterior fold along its inferior margin.",
+      "Pectoralis minor and the clavipectoral fascia are deeper.",
+      "In a specimen, trace the fold toward the humerus and then note the deeper layers rather than assuming the full wall is one muscle. Their attachments can affect different movements.",
+      "<b>Posterior wall and fold.</b> Subscapularis contributes to the upper posterior wall. Teres major and latissimus dorsi contribute to the lower region and form the visible posterior fold. The term fold names the contour near the edge rather than every muscle forming the wall. Trace the structures toward the humerus and identify their broad anterior and posterior relationships before following the nerves.",
+      "<b>Medial and lateral relations.</b> The chest wall and serratus anterior form important medial relations. Laterally the space narrows near the upper humerus and adjoining arm muscles. The walls explain how the axilla changes shape as the arm moves. A surface photograph will not show the depth of the structures in the central region, which include vessels and components of the brachial plexus."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.2",
+     "title": "Connect the boundaries to shoulder motion",
+     "items": [
+      "<b>The large adductors and internal rotators.</b> Pectoralis major, latissimus dorsi and teres major contribute strongly to actions such as adduction or internal rotation in selected positions. Their strengths and moment arms vary with the task and position. Subscapularis also internally rotates but belongs to the cuff and helps support the joint. A shared direction of motion does not mean the muscles serve the same stability role.",
+      "<b>Changing force balance.</b> Cuff deficiency can upset the coordination that centers the head during joint motion, even if larger muscles still generate movement. It is too simple to say the big adductors alone deform the shoulder whenever the cuff fails. Draw force directions for a named task and include the glenoid, scapula and deltoid as well as the involved cuff tissues.",
+      "<b>Landmark and tissue depth.</b> The folds help orient a diagram of the axilla, but nerves and vessels lie in a changing three-dimensional arrangement. You can use a surface fold to name the expected boundary without knowing where a given vessel lies in that individual. The lesson is regional anatomy, not how to approach a neurovascular structure clinically."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Surface or wall",
+      "Main contributors",
+      "Useful distinction"
+     ],
+     "rows": [
+      [
+       "Anterior fold",
+       "Pectoralis major",
+       "Pectoralis minor lies deeper in the wall"
+      ],
+      [
+       "Posterior wall, high",
+       "Subscapularis",
+       "Does not form the visible lower posterior fold by itself"
+      ],
+      [
+       "Posterior fold",
+       "Latissimus dorsi and teres major",
+       "Distinguish from upper posterior wall"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Name surface folds separately from walls.",
+    "Muscle actions may overlap without identical stability roles.",
+    "The fold locates a boundary, not every nearby nerve or vessel."
+   ],
+   "questions": [
+    "Which two muscles are major contributors to the posterior fold?",
+    "How is subscapularis related to the posterior wall and to shoulder function?"
+   ],
+   "summary": "The axilla lies between the upper limb and the chest wall and contains layered muscular boundaries.<br>The visible folds are surface features; the posterior wall and posterior fold are not synonyms."
+  },
+  {
+   "num": 12,
+   "title": "Match the imaging to the anatomical question",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "12.1",
+     "title": "Read radiographs as views of alignment and bone",
+     "items": [
+      "<b>Initial trauma views.</b> Radiographs can show alignment, fracture and some calcification. Orthogonal views are important when the head may be displaced, because a frontal overlap can hide the direction. The appropriate additional view depends on how safely the limb can be positioned. A clinician can choose an alternative when pain or injury makes the usual view unsuitable.",
+      "<b>CT and bony relationships.</b> CT can add information about three-dimensional bony alignment or complex defects, such as glenoid rim injury or associated fracture. It helps define a cortical shape but does not answer every question about a labral attachment or muscle function. Before reading a measurement, check the plane and the structures used as the reference.",
+      "<b>Calcification is a finding, not the whole case.</b> An opacity near a cuff footprint can suggest calcific tendinopathy in context. A visible deposit does not determine whether a tendon is torn or whether that deposit causes current symptoms. Compare the opacity with the location and timing of pain and with other relevant evidence. Bone findings should not erase separate examination findings just because they are easier to see."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.2",
+     "title": "Compare soft-tissue studies by what they can show",
+     "items": [
+      "<b>Ultrasound and cuff.</b> In experienced hands, ultrasound can evaluate cuff continuity or bursal findings and observe motion in real time. It gives targeted views of superficial soft tissues. It is not generally the primary study for the entire intra-articular glenoid labrum. State whether the question is tendon, bursa, or deep labral attachment before comparing studies.",
+      "<b>MRI and deeper structures.</b> MRI can evaluate cuff tendons and muscles, labral and capsular regions, marrow and surrounding soft tissues. For selected labral questions, an MR arthrographic study may be considered by the treating team. A visible finding still has to fit the case; a tear on an image does not measure the person's strength or account for all symptoms.",
+      "<b>Read the indication with the report.</b> Radiography often starts the acute evaluation, but the next study depends on what the examination and images suggest. Questions such as occult fracture, cuff tear and labral injury do not lead to an identical imaging pathway. Keep a short statement of the clinical question next to the key finding so that a negative result is interpreted in the correct domain."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.3",
+     "title": "Choose the view by the question being asked",
+     "items": [
+      "<b>Ask what the image has to show.</b> A radiograph shows bone position and the alignment of the joint. Ultrasound shows a tendon moving under the hand. Magnetic resonance shows the tendon substance, the labrum and the marrow. Each answers a different question.",
+      "<b>Do not use one test as a clearance for another.</b> A normal radiograph says nothing about a cuff tear, and a report of a tear says nothing about whether the joint is located. The examination decides what needs imaging, and the image does not replace the examination.",
+      "<b>Read the report for the finding it does not contain.</b> A report that describes a tendon but says nothing about retraction or muscle quality has answered a narrower question than the one you asked, and it is reasonable to say so."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Clinical question",
+      "Studies that may be considered in context",
+      "Main distinction"
+     ],
+     "rows": [
+      [
+       "How are the bones aligned after trauma?",
+       "Initial radiographs; CT in selected complex bony cases",
+       "Identify joint relationship and fracture geometry"
+      ],
+      [
+       "Are cuff fibers continuous?",
+       "Ultrasound or MRI, depending on setting",
+       "Structural tendon assessment rather than direct force measurement"
+      ],
+      [
+       "Is a deep labral attachment disrupted?",
+       "MRI or MR arthrography in selected cases",
+       "Not the usual main question of cuff ultrasound"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Identify the question before naming the next study.",
+    "A needed view should not require unsafe movement of an injured limb.",
+    "Ultrasound evaluation of cuff and MRI assessment of labrum are different tasks."
+   ],
+   "questions": [
+    "Why might radiographs be helpful first even when a tendon problem is later suspected?",
+    "Why should ultrasound and MRI not be described as equivalent ways of evaluating the entire labrum?"
+   ],
+   "summary": "Radiography, ultrasound, CT and MRI answer different questions about the same shoulder.<br>Start with the problem to be distinguished rather than choosing a study because it shows more structures."
+  },
+  {
+   "num": 13,
+   "title": "Combine the findings without writing a diagnosis too early",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "13.1",
+     "title": "Work through a dislocation case in two time points",
+     "items": [
+      "<b>Before a clinical reduction.</b> A first radiograph shows the head anterior to the socket. Record direction and whether a separate fracture is seen. If the examination reports a change in sensation over the lateral shoulder, write that separately. Together those findings prompt an axillary nerve question; neither proves the extent of nerve injury or measures perfusion.",
+      "<b>After alignment is restored.</b> If the patient still cannot elevate the arm well, consider pain, cuff injury and nerve injury as potentially overlapping explanations. Ask whether passive range was assessable, what the deltoid and other muscles did, and whether the symptoms and images change the suspected tissue. The loss of motion belongs in the report even if the bony alignment is now normal.",
+      "<b>If instability recurs.</b> A later history of recurrent slips brings the capsulolabral and bony geometry back into the same picture. Compare the glenoid rim, the head lesion and the circumstances of the episodes. A recurrent event can strengthen an instability diagnosis without demonstrating that any particular tissue is the sole cause. Keep the timing separate from the anatomical mechanism."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.2",
+     "title": "Distinguish two painful shoulders with the same complaint",
+     "items": [
+      "<b>Painful active reach.</b> One patient can be moved through more external rotation than they use actively. The difference suggests a role for pain, force transmission or motor control. It does not name a tendon. Compare the onset, resisted findings and the ability of the patient to maintain positions to decide what anatomical question remains.",
+      "<b>Restricted passive rotation.</b> A second patient has marked restriction of passive external rotation along with active loss and a longer history of stiffness. This makes glenohumeral stiffness a more prominent question. Confirm the reference, because the scapula can move while the glenohumeral joint remains restricted. Other bony and joint causes should be considered in clinical assessment.",
+      "<b>Write your conclusion in layers.</b> Use one sentence for the verified structure, one for what movement or sensation was seen, and one for the next anatomical question. For example, say that alignment was restored, active elevation remains limited, and examination or cuff evaluation could distinguish possible causes. Avoid putting all three statements into one diagnostic label."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Case pattern",
+      "Strongest observation already present",
+      "What would distinguish the alternatives"
+     ],
+     "rows": [
+      [
+       "Bony alignment restored, active movement still limited",
+       "History of dislocation and ongoing deficit",
+       "Compare nerve distribution and tendon evidence"
+      ],
+      [
+       "Active loss dominates; passive motion partly preserved",
+       "Difference between movement conditions",
+       "Pain, strength and structural findings"
+      ],
+      [
+       "Passive external rotation substantially restricted",
+       "Measured stiffness under passive assessment",
+       "Rule out other explanations in clinical context"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A changed joint position is not the whole injury.",
+    "Preserve the difference between active effort and passive range.",
+    "State the next question in terms of tissue or function."
+   ],
+   "questions": [
+    "A shoulder reduces under professional care and the radiograph now shows congruity. What observation about the prior axillary concern is still needed?",
+    "How would you distinguish two patients who both say they cannot lift the arm but have different passive rotation findings?"
+   ],
+   "summary": "Write structural findings, observed motion and clinical urgency as separate statements.<br>The strongest next observation is the one that distinguishes two plausible causes of the same finding."
+  },
+  {
+   "num": 14,
+   "title": "Translate a regional label into a useful anatomy answer",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "14.1",
+     "title": "Pull apart similar-sounding labels",
+     "items": [
+      "<b>Labrum and capsule.</b> A labral lesion describes part of the socket's rim. A capsular lesion involves the surrounding sleeve, and a ligament band can be part of that sleeve. Some injuries cross their attachment boundary and should be described accordingly. The two words are not interchangeable when explaining why an abducted joint may be less stable.",
+      "<b>Bursa and synovial cavity.</b> The gliding bursa above an intact cuff is generally separate from the joint space. A full thickness tear can create a communication. This is one reason the depth of a defect matters in a tissue description. Do not call every fluid plane a recess of the joint or every bright fluid collection a full thickness tear from location alone.",
+      "<b>Impaction and avulsion.</b> Impaction describes a compressed area where one bony surface struck another. Avulsion describes tissue or a fragment pulled from an attachment. For the shoulder, contrast the humeral imprint after dislocation with a separate torn labral or rim attachment. Both can coexist and should be credited to the appropriate location."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.2",
+     "title": "Compare a written description with a model",
+     "items": [
+      "<b>A superior labral case.</b> If an image describes a defect at the superior rim touching the long head biceps anchor, note the location before choosing a label. It is not a Bankart lesion simply because the labrum is involved. The clinical question then concerns whether that finding relates to symptoms and what portion of the attachment is affected.",
+      "<b>A subacromial case.</b> A patient experiences pain while lifting the arm and an image shows bursal fluid. The fluid location is useful; it does not by itself determine the source of pain or rule out tendon change. Describe the bursal plane and cuff continuity separately. A second observation is useful only if it adds information rather than restating the regional location.",
+      "<b>A final reference exercise.</b> Place a mark on the glenoid, another on the humeral head and a third over the bursal plane. Choose which mark is the origin of a tissue, which identifies the surface of an impaction and which identifies a symptom-related region. The three marks help write distinct answers instead of relying on one familiar diagnostic name."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Term",
+      "Structure or relationship named",
+      "What to add next"
+     ],
+     "rows": [
+      [
+       "Capsulolabral injury",
+       "Connection between rim and capsule",
+       "Side, level and whether bone is involved"
+      ],
+      [
+       "Head impaction",
+       "Compression defect on humeral articular surface",
+       "Position and relation to glenoid rim"
+      ],
+      [
+       "Subacromial pain",
+       "Symptom in a clinical movement context",
+       "Motion conditions and tissue evidence"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "One regional label can cover several distinct tissues.",
+    "Name which bone carries an impaction.",
+    "Describe independent supporting evidence rather than repeating a label."
+   ],
+   "questions": [
+    "What can create a connection between the bursal plane above the cuff and the joint cavity?",
+    "Why does a superior labral finding at the biceps anchor not fit the location of a classic Bankart lesion?"
+   ],
+   "summary": "One anatomical term should identify one tissue, plane or relationship.<br>Distinguish a location, a structural change and the function the patient was asked to perform."
+  }
+ ],
+ "answers": [
+  {
+   "part": 1,
+   "title": "A shallow ball-and-socket joint",
+   "answers": [
+    "Cuff force can compress the convex head into the shallow concavity of the glenoid. This helps resist translation along the socket surface. The labrum and bony geometry contribute to the effective concavity, while compression is generated by muscle and joint forces.",
+    "Capsular regions tighten or slacken as the humerus rotates and elevates. Different parts can make a greater contribution in different positions. A claim about one position cannot be treated as a rule for the entire arc."
+   ]
+  },
+  {
+   "part": 2,
+   "title": "The labrum, capsule and biceps anchor",
+   "answers": [
+    "The anteroinferior capsulolabral attachment can detach from the glenoid. If an associated rim bone fragment is present the injury has a bony component. A humeral impaction lesion is a separate finding.",
+    "The long head of biceps traverses the intracapsular region with a synovial covering that separates it from the synovial cavity. It goes on to the intertubercular groove. The apparent paradox disappears when the capsule and synovial lining are drawn separately."
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Follow the restraints through an arc",
+   "answers": [
+    "The anterior band contributes substantially in that position. The lower capsule and other tissues also contribute to containment. The answer is position-specific rather than a statement that the same band is the main restraint at every angle.",
+    "A shoulder can translate more under load without symptoms. Instability concerns symptomatic loss of control or containment and may include recurrent slips, apprehension or dislocation. The direction and circumstances of the symptoms add independent evidence."
+   ]
+  },
+  {
+   "part": 4,
+   "title": "Anterior and posterior displacement leave different landmarks",
+   "answers": [
+    "The classic impression is posterolateral on the humeral head. It comes from contact against a glenoid edge during anterior displacement. Describe any separate anteroinferior labral detachment or rim fracture without calling either a Hill-Sachs lesion.",
+    "The frontal view can show overlapping contours without clearly demonstrating anterior versus posterior displacement. An appropriate additional view or cross-sectional imaging can demonstrate the relationship when clinically indicated. Do not force an injured arm into position to obtain a textbook view."
+   ]
+  },
+  {
+   "part": 5,
+   "title": "Compare the two surfaces that can contribute to recurrence",
+   "answers": [
+    "A smaller glenoid surface can narrow the head region available for stable contact. A defect that did not reach the rim under one set of conditions can engage with less containment. The relationship depends on the two surfaces together.",
+    "Recurrent instability can reflect a combination of capsular injury, bone loss, laxity and the loads encountered. A clinical history and imaging may support several interacting reasons. The presence of recurrence says what happened, not which single tissue caused it."
+   ]
+  },
+  {
+   "part": 6,
+   "title": "What an acute dislocation adds to the examination",
+   "answers": [
+    "The axillary nerve is especially relevant because of its course near the joint and proximal humerus. Deltoid and teres minor are motor targets; sensation may change over part of the lateral shoulder. Pain and other injuries can also affect apparent strength.",
+    "Changes over time separate the initial status from a new or evolving problem. The position of the bones may improve while a nerve or arterial deficit persists. The fact that a patient has had treatment does not tell you the outcome of a separate neurovascular check."
+   ]
+  },
+  {
+   "part": 7,
+   "title": "The subacromial region explains contact, not every symptom",
+   "answers": [
+    "The coracoid, coracoacromial ligament and acromion form the roof-like boundary. The tendon and the subacromial-subdeltoid bursa lie in nearby layers below it. The arch is not itself a cuff muscle.",
+    "Pain can occur in that part of movement for more than one reason and a measured angle does not identify the tissue. A useful description names the task and range, then compares symptoms with other movement, strength or imaging findings as appropriate."
+   ]
+  },
+  {
+   "part": 8,
+   "title": "Describe a cuff tear in three dimensions",
+   "answers": [
+    "Yes. A narrow defect can cross the entire thickness at one point while adjacent fibers remain attached. The depth label should not be used as a synonym for complete detachment across the whole footprint.",
+    "Retraction describes where the torn tissue sits relative to the insertion and speaks to a different dimension of the injury. The condition of the muscle and the clinical function still need their own assessment."
+   ]
+  },
+  {
+   "part": 9,
+   "title": "Interpreting cuff examination findings",
+   "answers": [
+    "Other muscles contribute to the elevation effort, and pain can influence both motion and force. The maneuver supplies a finding to compare with the rest of the examination rather than a direct view of one tendon.",
+    "Reaching the starting position requires available motion. If stiffness or pain prevents it, failure to lift off does not establish loss of subscapularis strength. The clinician needs a suitable alternative and supporting findings."
+   ]
+  },
+  {
+   "part": 10,
+   "title": "Frozen shoulder and a stiff joint",
+   "answers": [
+    "External rotation is often disproportionately restricted. A clinician interprets that in the context of the available range, symptoms and other possible joint conditions. Scapular movement can otherwise make the overall shoulder motion look different from the glenohumeral range.",
+    "Limited active motion and limited passive motion can fit stiffness or guarding. Relatively preserved passive motion with much weaker active performance raises a different set of questions, including impaired motor effort or tendon force transmission. A useful comparison indicates which finding was measured and how."
+   ]
+  },
+  {
+   "part": 11,
+   "title": "The axillary walls and visible folds",
+   "answers": [
+    "Latissimus dorsi and teres major contribute to the posterior fold. The upper wall also includes subscapularis, which is not the same as the lower visible contour. This distinction helps during orientation of an anterior or posterior specimen.",
+    "Subscapularis occupies the costal side of the scapula and forms part of the upper posterior wall of the axilla. It internally rotates the humerus and contributes to cuff support. Sharing an action with larger internal rotators does not give it the same attachment or stabilizing role."
+   ]
+  },
+  {
+   "part": 12,
+   "title": "Match the imaging to the anatomical question",
+   "answers": [
+    "Radiographs can establish alignment and show a fracture or another bony finding, especially following trauma. They also guide the choice of later assessment. A normal radiograph does not show every tendon or labral structure.",
+    "Ultrasound can evaluate much of the cuff and bursal plane but has a limited role in evaluating the entire deep labral ring. MRI and selected arthrographic studies can address different intra-articular questions. The treating team selects the study by the symptoms, examination and initial findings."
+   ]
+  },
+  {
+   "part": 13,
+   "title": "Combine the findings without writing a diagnosis too early",
+   "answers": [
+    "Alignment is restored, but the nerve examination still needs reassessment, including appropriate motor and sensory observations. This can show whether a deficit was present earlier, persisted or changed. Circulatory status and tissue injury are still separate questions.",
+    "Describe their active and passive ranges separately and say whether the scapula was compensating. Relative preservation of passive range asks about pain, tendon or motor effort, while marked passive restriction raises a stiffness question. Neither pattern supplies a unique diagnosis without other evidence."
+   ]
+  },
+  {
+   "part": 14,
+   "title": "Translate a regional label into a useful anatomy answer",
+   "answers": [
+    "A full thickness defect through the cuff can create a communication, whereas the intact bursa and joint are generally separate spaces. The location of fluid raises a tissue question without establishing the entire injury pattern.",
+    "The classic Bankart lesion involves the anteroinferior capsulolabral attachment, not the superior biceps anchor. Identify the region first and then describe the nature of the finding, rather than calling any labral injury Bankart."
+   ]
+  }
+ ],
+ "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers. The answers explain the anatomical reasoning, not just the names."
+}

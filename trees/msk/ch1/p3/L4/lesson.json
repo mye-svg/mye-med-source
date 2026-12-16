@@ -1,0 +1,1345 @@
+{
+  "meta": {
+    "subject": "MSK",
+    "chapter": "Anatomy",
+    "chapter_no": 1,
+    "part": 3,
+    "part_lessons": 18,
+    "lesson": 4,
+    "title": "Femoral Triangle",
+    "footer_left": "MYE_N  MSK ch1 p3 L4"
+  },
+  "contents": [
+    [
+      "1 The triangle and its boundaries",
+      "7 The femoral canal and femoral hernia"
+    ],
+    [
+      "2 The contents and their order",
+      "8 The lymphatics and the nodes"
+    ],
+    [
+      "3 The femoral sheath",
+      "9 The adductor canal"
+    ],
+    [
+      "4 The femoral artery",
+      "10 Surface anatomy and the great saphenous vein"
+    ],
+    [
+      "5 The femoral vein",
+      "11 The triangle in trauma and in procedures"
+    ],
+    [
+      "6 The femoral nerve",
+      "12 Examining the region"
+    ]
+  ],
+  "intro_box": {
+    "kind": "def",
+    "label": "How to use this lesson",
+    "text": "This lesson takes femoral triangle in 12 parts. Each part ends with two questions, and the answers are grouped at the end."
+  },
+  "parts": [
+    {
+      "num": 1,
+      "title": "The triangle and its boundaries",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "1.1",
+          "title": "The three sides",
+          "items": [
+            "The femoral triangle is bounded above by the inguinal ligament, laterally by the medial border of sartorius and medially by the medial border of adductor longus [SP1].",
+            "Its apex points downwards where sartorius crosses adductor longus, and its base is the inguinal ligament itself [SP1].",
+            "It is a triangle of the surface: the structures inside it are deep to the fascia lata, and the triangle is the window through which they are reached [SP1].",
+            "<b>The four landmarks are on the skin.</b> The anterior superior iliac spine, the pubic tubercle, the mid-inguinal point and the midpoint of the inguinal ligament are the four points every examination of the region refers to [SP1].",
+            "<b>Two midpoints, two meanings.</b> The mid-inguinal point lies halfway between the anterior superior iliac spine and the pubic symphysis and marks the femoral artery; the midpoint of the ligament lies halfway between the spine and the tubercle and marks the deep inguinal ring [SP1].",
+            "<b>The tubercle is the medial anchor.</b> The inguinal ligament ends on it, the lacunar ligament runs from it, and the femoral canal opens just lateral to it [SP1].",
+            "<b>The spine is the lateral anchor.</b> Sartorius starts there, the ligament starts there, and a line drawn from it to the tubercle is the base of the triangle on the skin [SP1]."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figs/triangle.png",
+          "num": "1.1",
+          "width": "836px",
+          "caption": "The femoral triangle with the inguinal ligament as its base, sartorius as its lateral border and adductor longus as its medial border, original teaching diagram, not to scale (section 1.1).",
+          "takeaway": "Three sides, one base at the ligament, and everything inside runs from pelvis to thigh."
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The femoral pulse is felt at the midpoint of the inguinal ligament, and that point is the base of the triangle rather than the middle of the thigh."
+        },
+        {
+          "type": "section",
+          "n": "1.2",
+          "title": "The floor and the roof",
+          "items": [
+            "The floor is formed from lateral to medial by iliopsoas, pectineus and adductor longus, with the pectineal part of the fascia covering pectineus [SP1].",
+            "The roof is the fascia lata, pierced by the saphenous opening below and medially, and by the great saphenous vein through it [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Treating the triangle as a closed compartment. It is a space with a floor and a roof, and its contents run through it rather than belonging to it."
+        },
+        {
+          "type": "section",
+          "n": "1.3",
+          "title": "Why the boundaries matter",
+          "items": [
+            "Because the sides are muscle and ligament, the triangle does not change shape with the position of the limb, which is why it is used for access [SP1].",
+            "Every structure within it runs from the pelvis to the thigh, so a swelling in the triangle is either a hernia through the canal, a lymph node or a vascular swelling [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A pulsatile swelling in the triangle is arterial until proven otherwise, and it is not aspirated before imaging."
+        },
+        {
+          "type": "section",
+          "n": "1.4",
+          "title": "Where the borders are not quite the borders",
+          "items": [
+            "<b>Sartorius is a surface marker, not a wall.</b> The muscle crosses the triangle obliquely and the space it borders is open beneath it, so the lateral corner is a line on the skin rather than a septum in the tissue [SP1].",
+            "<b>The apex is a gap, not a point.</b> Sartorius crosses adductor longus at the apex and the femoral vessels leave the triangle there through a space that admits a finger, which is how the canal is entered from the front [SP1].",
+            "<b>The floor is muscular and gives.</b> Iliopsoas and pectineus lie under the contents, and because the floor is muscle rather than bone, a swelling in the triangle can spread backwards instead of forwards [SP1].",
+            "<b>The medial corner is a ligament, not a muscle.</b> The lacunar ligament runs from the inguinal ligament to the pectineal line and forms the medial wall of the femoral canal, which is why a hernia that passes beside it is trapped against bone [SP1].",
+            "<b>The lateral corner is the iliopsoas.</b> The muscle forms the lateral part of the floor and the femoral nerve lies in the groove between it and the artery, so the corner is a gutter rather than a point [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Treating the lateral border as a fixed wall. Sartorius crosses the triangle obliquely and its edge moves when the hip rotates, so a landmark taken from that border alone is wrong as soon as the leg is turned out."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Boundary",
+            "Structure",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Superior",
+              "inguinal ligament",
+              "the base of the triangle"
+            ],
+            [
+              "Lateral",
+              "sartorius",
+              "its medial border"
+            ],
+            [
+              "Medial",
+              "adductor longus",
+              "its medial border"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The triangle is bounded by the inguinal ligament, sartorius and adductor longus, and it is a window rather than a compartment.",
+        "The floor is iliopsoas, pectineus and adductor longus; the roof is the fascia lata.",
+        "The pulse is felt at the midpoint of the inguinal ligament."
+      ],
+      "questions": [
+        "Why is the femoral pulse felt at the midpoint of the inguinal ligament rather than lower in the thigh?",
+        "What forms the floor of the triangle, and why does it matter for access?"
+      ],
+      "summary": "The triangle is bounded by the inguinal ligament above, sartorius laterally and adductor longus medially.<br>Its floor is muscle and its roof is fascia, and everything inside passes from pelvis to thigh."
+    },
+    {
+      "num": 2,
+      "title": "The contents and their order",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "2.1",
+          "title": "Lateral to medial",
+          "items": [
+            "From lateral to medial the contents are the femoral nerve, the femoral artery, the femoral vein, the empty space and the lymphatics, which is the order the mnemonic NAVEL records [SP1].",
+            "The order matters because it is the same order that governs the safe placement of a needle or a line [SP1].",
+            "The nerve lies outside the femoral sheath; the vessels lie inside it [SP1]."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figs/contents.png",
+          "num": "2.1",
+          "width": "836px",
+          "caption": "The contents of the triangle in order from lateral to medial, the femoral nerve outside the sheath, then the artery, the vein, the empty space and the lymphatics, original teaching diagram, not to scale (section 2.1).",
+          "takeaway": "The order is the order a needle works through, and the nerve is the structure outside the sheath."
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A femoral nerve block is placed lateral to the artery, and a femoral central line is placed medial to it, because the nerve is lateral and the vein is medial."
+        },
+        {
+          "type": "section",
+          "n": "2.2",
+          "title": "What each structure does here",
+          "items": [
+            "The femoral nerve supplies the anterior thigh and the hip flexors, and it gives the saphenous nerve as its longest cutaneous branch [SP1].",
+            "The femoral artery continues as the popliteal after passing through the adductor canal [SP1].",
+            "The femoral vein drains the limb and receives the great saphenous vein at the saphenous opening [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Describing the femoral artery as the main supply of the thigh. It supplies the thigh largely through the profunda femoris, which arises within a few centimetres of the ligament."
+        },
+        {
+          "type": "section",
+          "n": "2.3",
+          "title": "The order in practice",
+          "items": [
+            "The pulse is palpated first, and the artery's position then places the vein medially and the nerve laterally [SP1].",
+            "A swelling that lies medial to the pulse is more likely to be a hernia or a node than a vascular structure [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The relationship is used in the opposite direction as well: an absent pulse with a swelling medial to where the pulse should be is a femoral hernia containing bowel, not a vascular mass."
+        },
+        {
+          "type": "section",
+          "n": "2.4",
+          "title": "The order that matters clinically",
+          "items": [
+            "<b>Lateral to medial, the mnemonic is a safety rule.</b> Nerve, artery, vein, empty space, lymphatics, and the further medial a needle goes the closer it comes to the canal and to the peritoneum [SP1].",
+            "<b>The empty space is not empty.</b> It is the channel the lymphatics use, and it is the compartment that a femoral hernia enlarges when it descends [SP1].",
+            "<b>Two structures are outside the sheath.</b> The nerve lies lateral to it and the lymphatics lie in the canal, so a sheath haematoma can compress the artery and the vein without touching the nerve [SP1].",
+            "<b>The order is also the order of a dissection.</b> Opening the sheath from the lateral side meets the nerve first, then the artery, then the vein, so the plane is found by following the structures rather than by cutting towards them [SP1].",
+            "<b>A swelling that crosses the order is not of the triangle.</b> A mass that lies across all five structures is coming from behind them, which in practice means a psoas abscess or a pelvic collection rather than a groin lesion [SP1]."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "Position",
+            "Use or risk"
+          ],
+          "rows": [
+            [
+              "Femoral nerve",
+              "lateral to the artery",
+              "block site, at risk from a lateral haematoma"
+            ],
+            [
+              "Femoral artery",
+              "middle of the triangle",
+              "pulse, access"
+            ],
+            [
+              "Femoral vein",
+              "medial to the artery",
+              "central access, thrombosis"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The femoral nerve lies outside the sheath and the vessels inside it.",
+        "The artery's pulse places the vein medially and the nerve laterally.",
+        "The profunda femoris supplies most of the thigh."
+      ],
+      "questions": [
+        "Why is a femoral nerve block placed lateral to the artery and a central line medial to it?",
+        "What does the order of the contents protect you from?"
+      ],
+      "summary": "The contents run from lateral to medial as nerve, artery, vein, empty space and lymphatics.<br>The order governs every needle in the region."
+    },
+    {
+      "num": 3,
+      "title": "The femoral sheath",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "3.1",
+          "title": "What it is",
+          "items": [
+            "The femoral sheath is a funnel of transversalis fascia and iliac fascia that surrounds the femoral vessels for about four centimetres below the inguinal ligament [SP3].",
+            "It has three compartments: lateral for the artery, intermediate for the vein and medial for the canal [SP3].",
+            "The nerve is not in the sheath, which is why the sheath is described as having three compartments and four named contents nearby [SP3]."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figs/sheath.png",
+          "num": "3.1",
+          "width": "836px",
+          "caption": "The femoral sheath in section, showing its three compartments with the artery lateral, the vein intermediate and the canal medial, original teaching diagram, not to scale (section 3.1).",
+          "takeaway": "Three compartments, and the medial one is the canal a hernia uses."
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The canal's compartment is the space through which a femoral hernia descends, and it is the reason the hernia lies medial to the vein."
+        },
+        {
+          "type": "section",
+          "n": "3.2",
+          "title": "Why the sheath exists",
+          "items": [
+            "The sheath allows the vessels to slide under the inguinal ligament as the hip moves, and it is continuous above with the transversalis fascia of the abdomen [SP3].",
+            "That continuity is what makes the femoral route a potential path from the abdomen to the thigh [SP3]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Thinking the sheath ends at the ligament. It begins in the abdomen and ends where it fuses with the vessel walls in the thigh."
+        },
+        {
+          "type": "section",
+          "n": "3.3",
+          "title": "The canal inside it",
+          "items": [
+            "The femoral canal is the medial compartment, about a centimetre long, and it contains fat and a lymph node (of Cloquet) [SP3].",
+            "Its abdominal opening is the femoral ring, bounded in front by the inguinal ligament, behind by the pectineal ligament, medially by the lacunar ligament and laterally by the femoral vein [SP3]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The ring is narrow and its margins are rigid, which is why a femoral hernia strangulates more often than an inguinal one."
+        },
+        {
+          "type": "section",
+          "n": "3.4",
+          "title": "What the sheath tells you on imaging",
+          "items": [
+            "<b>A fluid collection in the canal is a hernia or a node.</b> On CT the canal is a small fat-filled space, and anything that fills it is reported rather than ignored [SP3].",
+            "<b>A sheath haematoma follows a puncture.</b> Blood tracks along the sheath and appears as a collection that crosses the ligament, which is why a groin haematoma can be retroperitoneal [SP3].",
+            "<b>The sheath explains the direction of spread.</b> Because it is continuous with the transversalis fascia, infection and blood follow the same path that a hernia takes [SP3]."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Compartment",
+            "Contents",
+            "Consequence"
+          ],
+          "rows": [
+            [
+              "Lateral",
+              "femoral artery",
+              "compressed against the femoral head"
+            ],
+            [
+              "Intermediate",
+              "femoral vein",
+              "the site of venous access"
+            ],
+            [
+              "Medial",
+              "fat and a lymph node",
+              "the femoral canal and hernia"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The sheath is formed by transversalis and iliac fascia and continues from the abdomen.",
+        "Lateral compartment artery, intermediate vein, medial canal.",
+        "The canal contains fat and the node of Cloquet."
+      ],
+      "questions": [
+        "Why does the femoral sheath matter to a hernia?",
+        "Why is the femoral nerve described as outside the sheath?"
+      ],
+      "summary": "The sheath has three compartments and the nerve is not in it.<br>The medial compartment is the canal, and the canal is where a hernia descends."
+    },
+    {
+      "num": 4,
+      "title": "The femoral artery",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "4.1",
+          "title": "Course and pulse",
+          "items": [
+            "The femoral artery enters the thigh behind the midpoint of the inguinal ligament and runs down the triangle to the apex, where it enters the adductor canal [SP2].",
+            "Its pulse is felt against the head of the femur with the patient lying flat and the hip slightly externally rotated [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The pulse is absent in a significant proportion of people when the hip is flexed, so the examination is done lying flat rather than sitting."
+        },
+        {
+          "type": "section",
+          "n": "4.2",
+          "title": "Branches",
+          "items": [
+            "The profunda femoris arises from the lateral side within a few centimetres of the ligament and gives the circumflex femoral arteries and the perforating arteries [SP2].",
+            "The superficial branches include the superficial external pudendal and the superficial epigastric [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The profunda is the main supply of the thigh, so a femoral artery injury below its origin can leave the thigh perfused while the leg is ischemic."
+        },
+        {
+          "type": "section",
+          "n": "4.3",
+          "title": "Access and its complications",
+          "items": [
+            "The common femoral artery is the standard site for arterial access because it is large, superficial and compressible against the femoral head [SP2].",
+            "A puncture above the ligament risks retroperitoneal bleeding, and one below the profunda risks a false aneurysm or an arteriovenous fistula [SP2].",
+            "<b>The puncture is aimed at the bone.</b> The needle is directed at the femoral head rather than at the pulse, so the artery is compressed against bone after the sheath is withdrawn, and a puncture below the bifurcation cannot be compressed at all [SP2].",
+            "<b>The sheath is closed with pressure, not with a suture.</b> Manual pressure for ten minutes is the standard, and a closure device is used when the artery is diseased or the patient cannot lie flat [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Aiming for the pulse rather than for the bone. The artery is compressed against the femoral head, and a high puncture has nothing behind it to press against."
+        },
+        {
+          "type": "section",
+          "n": "4.4",
+          "title": "The pulse you can and cannot feel",
+          "items": [
+            "<b>The femoral pulse is felt below the midpoint of the ligament.</b> Pressing at the midpoint itself pushes the artery against the ligament rather than against bone, and the pulse is lost [SP2].",
+            "<b>The pulse is not proof of flow.</b> A vessel can be pulsatile and still be partly occluded, which is why an ankle-brachial index or a duplex scan follows the examination when the leg is ischemic [SP2].",
+            "<b>An absent pulse is a finding, not a diagnosis.</b> A scar from a previous catheter, a graft or a covered stent all change what the groin feels like, and the history explains it before the examination does [SP2]."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Branch",
+            "Where it arises",
+            "Supplies"
+          ],
+          "rows": [
+            [
+              "Profunda femoris",
+              "lateral, a few centimetres below the ligament",
+              "the thigh through perforators"
+            ],
+            [
+              "Circumflex femoral",
+              "from the profunda",
+              "the hip and the neck"
+            ],
+            [
+              "Superficial branches",
+              "near the ligament",
+              "the skin of the groin"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The profunda femoris is the main supply of the thigh.",
+        "A puncture above the ligament bleeds retroperitoneally.",
+        "A puncture below the profunda risks a false aneurysm."
+      ],
+      "questions": [
+        "Why does a femoral puncture aim at the bone rather than at the pulse?",
+        "Why can a thigh remain perfused after a femoral artery injury?"
+      ],
+      "summary": "The artery runs from the ligament to the adductor canal and gives the profunda early.<br>A puncture must be at the bone, not at the pulse."
+    },
+    {
+      "num": 5,
+      "title": "The femoral vein",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "5.1",
+          "title": "Position and relations",
+          "items": [
+            "The femoral vein lies medial to the artery in the triangle, and it receives the great saphenous vein at the saphenous opening [SP2].",
+            "It is valved, and the valves are what make it the site of venous access in an emergency [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The vein is medial to the artery at the level of the ligament and comes to lie behind it higher in the thigh, so the relationship is level-dependent."
+        },
+        {
+          "type": "section",
+          "n": "5.2",
+          "title": "Central venous access",
+          "items": [
+            "The femoral vein is used for central access when the neck is not available, and the landmark is the artery's pulse [SP2].",
+            "The needle is inserted about a centimetre medial to the arterial pulse and directed towards the umbilicus, with ultrasound preferred [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Using the femoral route in a patient who needs to be mobilised or who has a femoral line infection risk, because the site is the one most likely to become colonised."
+        },
+        {
+          "type": "section",
+          "n": "5.3",
+          "title": "Thrombosis",
+          "items": [
+            "Femoral vein thrombosis presents with a swollen leg, and it is diagnosed by ultrasound rather than by examination [SP2].",
+            "It follows immobility, surgery and compression, and it is the reason the vein is examined in any swollen leg [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A swollen leg with a normal femoral pulse and a positive ultrasound is a deep vein thrombosis; a swollen leg with an absent pulse is an arterial problem until proven otherwise."
+        },
+        {
+          "type": "section",
+          "n": "5.4",
+          "title": "Reading the vein on a film and on a screen",
+          "items": [
+            "<b>Compression is the test.</b> A normal femoral vein collapses under the ultrasound probe and a thrombosed one does not, which is why compression is the first manoeuvre rather than colour flow [SP2].",
+            "<b>The level matters.</b> A clot that reaches the common femoral vein above the saphenous junction changes the management from a leg problem to a pelvic one [SP2].",
+            "<b>What the vein looks like afterwards.</b> A recanalised vein has thickened walls and reflux, and the post-thrombotic leg is the long-term cost of the original clot [SP2]."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Level",
+            "Relation of vein to artery",
+            "Consequence"
+          ],
+          "rows": [
+            [
+              "At the ligament",
+              "medial",
+              "the landmark for access"
+            ],
+            [
+              "Higher in the thigh",
+              "behind",
+              "why a high puncture can hit the vein"
+            ],
+            [
+              "At the canal",
+              "medial again",
+              "the hernia lies medial to it"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The great saphenous vein joins the femoral vein at the saphenous opening.",
+        "Femoral access is used when the neck is unavailable.",
+        "Femoral vein thrombosis is diagnosed by ultrasound."
+      ],
+      "questions": [
+        "Why is the relation between the femoral artery and vein described as level-dependent?",
+        "What are the risks of a femoral central line?"
+      ],
+      "summary": "The vein lies medial to the artery at the ligament and behind it higher up.<br>Its position is level-dependent, which is why the landmark is stated with the level."
+    },
+    {
+      "num": 6,
+      "title": "The femoral nerve",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "6.1",
+          "title": "Course and branches",
+          "items": [
+            "The femoral nerve arises from the posterior divisions of the anterior rami of L2 to L4 and enters the thigh lateral to the artery, outside the sheath [SP2].",
+            "It supplies iliacus and pectineus within the abdomen and pelvis, then quadriceps, sartorius and the hip flexors in the thigh [SP2].",
+            "Its cutaneous branches are the anterior cutaneous nerves of the thigh and the saphenous nerve [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A femoral nerve lesion produces weakness of knee extension and loss of sensation over the anterior thigh and the medial leg."
+        },
+        {
+          "type": "section",
+          "n": "6.2",
+          "title": "The nerve block",
+          "items": [
+            "A femoral nerve block is placed lateral to the artery, below the inguinal ligament, and it anaesthetises the anterior thigh and the knee [SP2].",
+            "It is used for analgesia after hip and knee surgery and for positioning before a spinal [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Assuming a femoral block covers the whole leg. It does not cover the posterior thigh or the lateral leg, which belong to the sciatic and lateral cutaneous nerves."
+        },
+        {
+          "type": "section",
+          "n": "6.3",
+          "title": "Injury",
+          "items": [
+            "The nerve can be injured by a misplaced injection, by a haematoma in the iliacus and by a pelvic fracture [SP2].",
+            "A patient who cannot extend the knee after a femoral puncture has a nerve injury and is assessed before the next attempt [SP2].",
+            "<b>The nerve is also injured by position.</b> A patient held in a hip flexion and abduction position for a long operation can stretch it, and the weakness is found on the ward rather than in theatre [SP2].",
+            "<b>The recovery is measured in months.</b> The fibres are intact in most injuries and regrow at about a millimetre a day, so the quadriceps returns slowly and the sensory loss returns first [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "Weakness of knee extension in a patient on anticoagulants with hip pain suggests an iliacus haematoma compressing the nerve."
+        },
+        {
+          "type": "section",
+          "n": "6.4",
+          "title": "The nerve that is not in the triangle",
+          "items": [
+            "<b>The femoral nerve is lateral to the artery and outside the sheath.</b> It is the structure a haematoma spares, and it is the structure a lateral-to-medial needle reaches first [SP2].",
+            "<b>Its branches leave below the ligament.</b> The anterior division supplies the skin of the front of the thigh and the medial cutaneous nerve of the thigh, and the posterior division supplies the quadriceps [SP2].",
+            "<b>Injury shows as a weak quadriceps.</b> The knee gives way on stairs and the patient notices the leg rather than the numbness, which is the reason a nerve injury after a groin procedure is often found late [SP2]."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Branch",
+            "Supplies",
+            "Lesion"
+          ],
+          "rows": [
+            [
+              "Muscular branches",
+              "quadriceps, sartorius, pectineus",
+              "weak knee extension"
+            ],
+            [
+              "Anterior cutaneous",
+              "front of the thigh",
+              "numbness"
+            ],
+            [
+              "Saphenous",
+              "medial leg and foot",
+              "numbness, at risk in knee surgery"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Roots L2 to L4, posterior divisions.",
+        "It supplies quadriceps, sartorius, pectineus and iliacus.",
+        "Its longest branch is the saphenous nerve."
+      ],
+      "questions": [
+        "What does a femoral nerve lesion look like?",
+        "What does a femoral nerve block not cover?"
+      ],
+      "summary": "The nerve enters lateral to the artery and supplies the front of the thigh and the knee.<br>Its lesion is a weak knee extension with numbness below it."
+    },
+    {
+      "num": 7,
+      "title": "The femoral canal and femoral hernia",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "7.1",
+          "title": "Why a hernia happens here",
+          "items": [
+            "The femoral ring is a persistent opening about a centimetre across, closed only by fat and a lymph node [SP3].",
+            "Raised intra-abdominal pressure pushes bowel or omentum through the canal and out through the saphenous opening [SP3]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A femoral hernia presents as a swelling below and lateral to the pubic tubercle, whereas an inguinal hernia is above and medial to it."
+        },
+        {
+          "type": "section",
+          "n": "7.2",
+          "title": "Why it is dangerous",
+          "items": [
+            "The ring is small and its boundaries are the inguinal ligament, the lacunar ligament, the pectineal ligament and the femoral vein, none of which gives [SP3].",
+            "Strangulation and obstruction are therefore more common than in an inguinal hernia, and the diagnosis is often made at operation [SP3]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Dismissing a small groin lump in an older woman as a lymph node. The femoral hernia is small, deep and easy to miss, and it is the one that strangulates."
+        },
+        {
+          "type": "section",
+          "n": "7.3",
+          "title": "Repair",
+          "items": [
+            "The repair closes the ring, and the approach may be above or below the inguinal ligament [SP3].",
+            "A strangulated hernia needs resection of dead bowel at the same operation [SP3]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A femoral hernia with a cough impulse that has disappeared and a tender lump is strangulated until proven otherwise, and it is a surgical emergency."
+        },
+        {
+          "type": "section",
+          "n": "7.4",
+          "title": "The hernia that is found late",
+          "items": [
+            "<b>Small and deep.</b> A femoral hernia can be a centimetre across, it sits behind the fascia and it is easily missed in a patient who is obese or who has a wide pelvis [SP3].",
+            "<b>It presents with obstruction.</b> A patient with small bowel obstruction and no previous abdominal surgery is examined for a femoral hernia before anything else is assumed [SP3].",
+            "<b>Imaging helps but does not replace the examination.</b> An ultrasound or CT shows the hernia when the examination is equivocal, and it also shows whether the bowel inside is viable [SP3]."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Inguinal hernia",
+            "Femoral hernia"
+          ],
+          "rows": [
+            [
+              "Relation to the tubercle",
+              "above and medial",
+              "below and lateral"
+            ],
+            [
+              "Ring",
+              "larger, more forgiving",
+              "narrow and rigid"
+            ],
+            [
+              "Strangulation",
+              "less common",
+              "more common"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Below and lateral to the pubic tubercle is a femoral hernia.",
+        "The ring is bounded by the inguinal, lacunar and pectineal ligaments and the vein.",
+        "Repair closes the ring; a strangulated hernia is an emergency."
+      ],
+      "questions": [
+        "Why does a femoral hernia strangulate more often than an inguinal one?",
+        "Where is a femoral hernia relative to the pubic tubercle?"
+      ],
+      "summary": "The femoral ring is narrow, rigid and closed only by fat and a node.<br>That is why a femoral hernia strangulates."
+    },
+    {
+      "num": 8,
+      "title": "The lymphatics and the nodes",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "8.1",
+          "title": "Superficial and deep",
+          "items": [
+            "The superficial inguinal nodes lie in a chain below the inguinal ligament and drain the skin of the lower limb, the perineum and the lower abdominal wall [SP1].",
+            "The deep nodes lie along the femoral vessels, and one of them sits in the femoral canal [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The horizontal group drains the lower abdominal wall and the perineum, and the vertical group drains the leg, so the pattern of enlargement points at the source."
+        },
+        {
+          "type": "section",
+          "n": "8.2",
+          "title": "The saphenous opening",
+          "items": [
+            "The great saphenous vein passes through the saphenous opening in the fascia lata to join the femoral vein [SP1].",
+            "The opening is the place where the superficial and deep lymphatic systems meet, and it is the place a femoral hernia emerges [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Describing the saphenous opening as a hole in the sheath. It is a hole in the fascia lata, and the sheath lies deep to it."
+        },
+        {
+          "type": "section",
+          "n": "8.3",
+          "title": "What a lump in the groin can be",
+          "items": [
+            "A lymph node, a femoral hernia, a saphena varix, a psoas abscess and a lipoma are the common possibilities [SP1].",
+            "The examination uses the pulse, the cough impulse, the effect of lying down and the presence of other nodes [SP1]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A saphena varix disappears on lying down and has a thrill, which is what distinguishes it from a hernia at the same site."
+        },
+        {
+          "type": "section",
+          "n": "8.4",
+          "title": "Repair, and what the repair changes",
+          "items": [
+            "<b>The repair narrows the canal.</b> Suturing the inguinal ligament to the pectineal ligament closes the defect and, with it, the medial end of the sheath [SP3].",
+            "<b>Nerves are at risk in the repair.</b> The ilioinguinal nerve and the genital branch of the genitofemoral nerve cross the field, and a repair that includes them in the stitch produces pain that outlasts the operation [SP3].",
+            "<b>A mesh plug fills the canal.</b> The plug is placed through the defect into the canal, and it works because the canal is a rigid space that holds it against the peritoneum [SP3]."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Lump",
+            "Test",
+            "Result"
+          ],
+          "rows": [
+            [
+              "Lymph node",
+              "palpation, other nodes",
+              "firm, discrete"
+            ],
+            [
+              "Femoral hernia",
+              "cough impulse, relation to the tubercle",
+              "below and lateral"
+            ],
+            [
+              "Saphena varix",
+              "lying down",
+              "disappears, thrill"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Superficial nodes drain the leg, the perineum and the lower abdominal wall.",
+        "The deep nodes lie along the vessels, one in the canal.",
+        "A saphena varix disappears on lying and has a thrill."
+      ],
+      "questions": [
+        "How is a saphena varix distinguished from a femoral hernia?",
+        "Why does the pattern of enlarged nodes matter?"
+      ],
+      "summary": "The nodes lie in two groups and the saphenous opening is where the systems meet.<br>A groin lump is a node, a hernia, a varix or a collection until examined."
+    },
+    {
+      "num": 9,
+      "title": "The adductor canal",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "9.1",
+          "title": "Where it starts and ends",
+          "items": [
+            "The adductor canal begins at the apex of the femoral triangle and ends at the adductor hiatus in adductor magnus [SP2].",
+            "Its roof is the vastoadductor membrane, and its walls are vastus medialis laterally and adductor longus and magnus medially [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The canal is the site of the adductor canal block, which anaesthetises the knee while sparing the quadriceps."
+        },
+        {
+          "type": "section",
+          "n": "9.2",
+          "title": "Its contents",
+          "items": [
+            "The femoral artery and vein pass through it, with the nerve to vastus medialis and the saphenous nerve [SP2].",
+            "The saphenous nerve leaves the canal to become superficial at the knee, which is why it is at risk in knee surgery [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Calling the canal Hunter's canal without knowing what it carries. The name is old; the contents are what the examination and the block depend on."
+        },
+        {
+          "type": "section",
+          "n": "9.3",
+          "title": "Compression here",
+          "items": [
+            "The artery can be compressed in the canal by muscle hypertrophy in athletes, producing exertional leg pain [SP2].",
+            "The popliteal artery is the continuation, so a canal problem can present as claudication in a young person [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "Exertional calf pain in a young athlete with normal resting pulses is examined for popliteal entrapment and for adductor canal compression."
+        },
+        {
+          "type": "section",
+          "n": "9.4",
+          "title": "The canal in surgery and in sport",
+          "items": [
+            "<b>The canal is the route of the femoral artery to the back of the knee.</b> A bypass graft that runs from the femoral to the popliteal artery passes through it, and the graft is placed in the canal rather than around it [SP2].",
+            "<b>It is also a site of nerve injury.</b> The saphenous nerve is at risk in knee arthroscopy and in vein harvest, and the numbness that follows is on the medial leg [SP2].",
+            "<b>And a site of entrapment.</b> A hypertrophied vastus medialis or a fibrous band across the canal can compress the artery in a young athlete, producing pain that only appears with exercise [SP2]."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "In the canal",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Femoral artery",
+              "yes",
+              "continues as the popliteal"
+            ],
+            [
+              "Saphenous nerve",
+              "yes",
+              "becomes superficial at the knee"
+            ],
+            [
+              "Nerve to vastus medialis",
+              "yes",
+              "supplies the quadriceps"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Roof is the vastoadductor membrane; walls are vastus medialis and adductor longus and magnus.",
+        "Contents: femoral artery and vein, nerve to vastus medialis, saphenous nerve.",
+        "Compression in the canal causes exertional leg pain."
+      ],
+      "questions": [
+        "What is in the adductor canal, and why is it used for a block?",
+        "Why does a canal problem present as exertional pain?"
+      ],
+      "summary": "The adductor canal continues the triangle to the adductor hiatus.<br>Its block anaesthetises the knee and spares the quadriceps."
+    },
+    {
+      "num": 10,
+      "title": "Surface anatomy and the great saphenous vein",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "10.1",
+          "title": "The landmarks",
+          "items": [
+            "The inguinal ligament runs from the anterior superior iliac spine to the pubic tubercle, and its midpoint overlies the femoral artery [SP2].",
+            "The femoral vein lies a finger's breadth medial to the artery, and the nerve a finger's breadth lateral [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The landmarks are marked before a procedure rather than estimated during it, because the consequences of being a centimetre out are different for each structure."
+        },
+        {
+          "type": "section",
+          "n": "10.2",
+          "title": "The great saphenous vein",
+          "items": [
+            "The great saphenous vein runs up the medial side of the leg and thigh and joins the femoral vein at the saphenous opening [SP2].",
+            "It receives the superficial circumflex iliac, superficial epigastric and superficial external pudendal veins near its termination [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Cannulating the saphenous vein at the ankle without knowing where it runs. It lies anterior to the medial malleolus, and it is close to the saphenous nerve."
+        },
+        {
+          "type": "section",
+          "n": "10.3",
+          "title": "Varicose veins and the junction",
+          "items": [
+            "Varicose veins follow incompetence at the saphenofemoral junction or in the perforating veins [SP2].",
+            "The junction is examined with the patient standing and the leg relaxed, because the reflux appears only when the vein is filled [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A cough impulse at the saphenous opening with a thrill is a saphena varix, and it is not a hernia."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Landmark",
+            "Position",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Inguinal ligament",
+              "spine to tubercle",
+              "the base of the triangle"
+            ],
+            [
+              "Femoral pulse",
+              "midpoint",
+              "places the vein and the nerve"
+            ],
+            [
+              "Saphenous opening",
+              "below and medial",
+              "the junction of the saphenous vein"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The midpoint of the ligament overlies the artery.",
+        "The great saphenous vein joins the femoral vein at the saphenous opening.",
+        "Varicose veins are examined standing."
+      ],
+      "questions": [
+        "Why are the landmarks marked before a procedure rather than estimated?",
+        "Where does the great saphenous vein lie at the ankle?"
+      ],
+      "summary": "The landmarks are the ligament, the pulse and the tubercle.<br>The saphenous vein runs anterior to the medial malleolus and joins at the opening."
+    },
+    {
+      "num": 11,
+      "title": "The triangle in trauma and in procedures",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "11.1",
+          "title": "Bleeding",
+          "items": [
+            "A femoral artery injury in the triangle bleeds into the thigh and can be concealed, and the pulse may still be present distally through collaterals [SP2].",
+            "The hard signs are expanding haematoma, absent pulse, bruit and pulsatile bleeding [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A normal distal pulse does not exclude a femoral artery injury, because the profunda and the collaterals can maintain flow."
+        },
+        {
+          "type": "section",
+          "n": "11.2",
+          "title": "Procedures that use the triangle",
+          "items": [
+            "Arterial access, central venous access, femoral nerve block and saphenous vein harvest all use the same few centimetres [SP2].",
+            "Each uses a different structure and therefore a different landmark, and the landmark is what keeps them apart [SP2].",
+            "<b>Each procedure has its own landmark and its own complication.</b> Arterial access risks a haematoma, venous access risks a thrombosis, and a nerve block risks a motor block that keeps the patient in bed [SP2].",
+            "<b>The same few centimetres are shared, so the record matters.</b> A patient who has had three groin punctures has scar tissue that changes the landmarks, and the next operator needs to know where the previous ones were [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Preparing the triangle as one field without marking which structure each needle is aimed at."
+        },
+        {
+          "type": "section",
+          "n": "11.3",
+          "title": "What goes wrong afterwards",
+          "items": [
+            "A pseudoaneurysm, an arteriovenous fistula, a haematoma and a nerve injury are the complications, and each presents in the days after the procedure [SP2].",
+            "Ultrasound is the first investigation for all four [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A groin swelling with a bruit after a puncture is a pseudoaneurysm, and it is imaged rather than needled."
+        },
+        {
+          "type": "section",
+          "n": "11.4",
+          "title": "Documenting the procedure",
+          "items": [
+            "<b>Mark the landmarks before the needle.</b> The ligament, the pulse and the tubercle are marked on the skin, and the mark is what the next clinician reads [SP2].",
+            "<b>Record the number of attempts.</b> The complication rate rises with each pass, and the count is the only record of how much trauma the vessels have had [SP2].",
+            "<b>Check the distal pulses afterwards.</b> A pulse that was present before and absent after is the finding that changes the next hour [SP2]."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Complication",
+            "Presentation",
+            "First step"
+          ],
+          "rows": [
+            [
+              "Pseudoaneurysm",
+              "swelling with a bruit",
+              "ultrasound"
+            ],
+            [
+              "Arteriovenous fistula",
+              "machinery murmur",
+              "ultrasound"
+            ],
+            [
+              "Nerve injury",
+              "weak knee extension",
+              "examination, then imaging"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Hard signs are expanding haematoma, absent pulse, bruit and pulsatile bleeding.",
+        "Pseudoaneurysm and fistula present in the days after a puncture.",
+        "Ultrasound is the first investigation for all of them."
+      ],
+      "questions": [
+        "Why does a normal distal pulse not exclude a femoral artery injury?",
+        "What is the first investigation for a groin swelling with a bruit?"
+      ],
+      "summary": "The triangle is the route for access, block and repair.<br>A normal distal pulse does not exclude an arterial injury."
+    },
+    {
+      "num": 12,
+      "title": "Examining the region",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "12.1",
+          "title": "Look and feel",
+          "items": [
+            "Inspect standing and lying, looking for asymmetry, scars, visible veins and lumps, then palpate from the ligament downwards [SP2].",
+            "Feel the pulse first, because it places everything else [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "Palpation begins away from the lump and moves towards it, so that the patient's guarding does not hide the findings."
+        },
+        {
+          "type": "section",
+          "n": "12.2",
+          "title": "The lump",
+          "items": [
+            "Test for a cough impulse, for reducibility and for the relation to the pubic tubercle [SP2].",
+            "Above and medial to the tubercle is inguinal; below and lateral is femoral [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Examining a groin lump with the patient standing only. Both positions are needed, because a femoral hernia may only be apparent standing and a saphena varix disappears lying."
+        },
+        {
+          "type": "section",
+          "n": "12.3",
+          "title": "The vessels and the nerves",
+          "items": [
+            "Record the pulses at the femoral, popliteal, dorsalis pedis and posterior tibial, and compare both sides [SP2].",
+            "Test knee extension and thigh sensation to assess the femoral nerve [SP2]."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A patient with a groin lump and an absent femoral pulse is imaged before anything is done to the lump."
+        },
+        {
+          "type": "section",
+          "n": "12.4",
+          "title": "One page of the whole triangle",
+          "items": [
+            "<b>Borders:</b> ligament above, sartorius laterally, adductor longus medially, iliopsoas and pectineus behind [SP2].",
+            "<b>Contents:</b> nerve lateral and outside the sheath, then artery, vein, empty space and lymphatics medial to it, all within the sheath from the ligament down to the apex [SP2].",
+            "<b>Clinical meaning:</b> access at the midpoint, hernia through the canal, nerve injury laterally, and a haematoma that can travel retroperitoneally because the sheath is continuous with the fascia above [SP2]."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.5",
+          "title": "What the sheath explains",
+          "items": [
+            "<b>A funnel, not a tube.</b> The femoral sheath is formed by the transversalis fascia and the iliaca fascia, and it is divided into compartments rather than being one space [SP3].",
+            "<b>Three compartments, three occupants.</b> The lateral compartment carries the artery, the intermediate one the vein, and the medial one is the femoral canal [SP3].",
+            "<b>That is why the canal matters.</b> Because the canal is a compartment of the sheath with nothing in it but fat and a lymph node, it is the route a femoral hernia takes [SP3]."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Step",
+            "What it finds",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Pulse",
+              "places the vessels",
+              "the landmark for everything else"
+            ],
+            [
+              "Cough impulse and reducibility",
+              "hernia versus node",
+              "the commonest question"
+            ],
+            [
+              "Knee extension and sensation",
+              "femoral nerve",
+              "the structure most easily injured"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Palpate from the ligament downwards, away from the lump and towards it.",
+        "Above and medial is inguinal; below and lateral is femoral.",
+        "Record the pulses and test knee extension."
+      ],
+      "questions": [
+        "Why is the groin examined lying and standing?",
+        "What is recorded about the vessels before a groin lump is assessed?"
+      ],
+      "summary": "The pulse comes first, then the lump, then the nerves.<br>Both lying and standing are needed."
+    }
+  ],
+  "answers": [
+    {
+      "part": 1,
+      "title": "The triangle and its boundaries",
+      "answers": [
+        "Because the artery enters the thigh behind that point and runs down the triangle from there, so the pulse is most superficial at the base.",
+        "Iliopsoas, pectineus and adductor longus; the floor is muscle and bone, which is what an artery is compressed against after a puncture."
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The contents and their order",
+      "answers": [
+        "Because the nerve lies lateral to the artery and the vein lies medial to it, so the direction of the needle follows the anatomy.",
+        "From needling the wrong structure: knowing the order tells you which way to move if the first pass finds nothing, and which structure you are about to hit."
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The femoral sheath",
+      "answers": [
+        "Because its medial compartment is the femoral canal, and the canal is the path a femoral hernia takes from the abdomen to the thigh.",
+        "Because the sheath is formed from the transversalis and iliac fascia, which enclose the vessels, while the nerve lies in the iliac compartment outside it."
+      ]
+    },
+    {
+      "part": 4,
+      "title": "The femoral artery",
+      "answers": [
+        "Because the artery is compressed against the femoral head, and a puncture placed by feel rather than at the bone may be too high to compress.",
+        "Because the profunda femoris and the collaterals can maintain flow below the injury, so a distal pulse does not exclude it."
+      ]
+    },
+    {
+      "part": 5,
+      "title": "The femoral vein",
+      "answers": [
+        "Because the vein lies medial to the artery at the ligament and passes behind it higher up, so the same instruction is wrong at a different level.",
+        "Arterial puncture, haematoma, infection at a site that is hard to keep clean, and thrombosis, which is why it is used when the neck is not available."
+      ]
+    },
+    {
+      "part": 6,
+      "title": "The femoral nerve",
+      "answers": [
+        "Weakness of knee extension with numbness over the anterior thigh and the medial leg, and a patient who cannot straighten the knee after a puncture has a nerve injury.",
+        "The posterior thigh, supplied by the posterior cutaneous nerve of the thigh, and the lateral leg, supplied by the lateral cutaneous nerve of the calf; neither is a femoral branch."
+      ]
+    },
+    {
+      "part": 7,
+      "title": "The femoral canal and femoral hernia",
+      "answers": [
+        "Because the femoral ring is narrow and bounded by ligaments and the vein, so nothing gives as the contents swell.",
+        "Below and lateral to it, which is the single most useful surface fact about the two hernias."
+      ]
+    },
+    {
+      "part": 8,
+      "title": "The lymphatics and the nodes",
+      "answers": [
+        "It disappears when the patient lies down and has a thrill, while a hernia persists or reduces with a cough impulse.",
+        "Because the horizontal group drains the lower abdominal wall and perineum and the vertical group drains the leg, so which nodes are enlarged points at the source."
+      ]
+    },
+    {
+      "part": 9,
+      "title": "The adductor canal",
+      "answers": [
+        "The femoral artery and vein, the nerve to vastus medialis and the saphenous nerve; a block there anaesthetises the knee while sparing the quadriceps, which allows early walking.",
+        "Because the artery is compressed only when the muscle swells during exercise, so the symptoms appear with exertion and the resting pulse is normal."
+      ]
+    },
+    {
+      "part": 10,
+      "title": "Surface anatomy and the great saphenous vein",
+      "answers": [
+        "Because a centimetre in the wrong direction hits a different structure, and the consequences differ for the nerve, the artery and the vein.",
+        "Anterior to the medial malleolus, close to the saphenous nerve, which is why cannulation there can be painful and can injure the nerve."
+      ]
+    },
+    {
+      "part": 11,
+      "title": "The triangle in trauma and in procedures",
+      "answers": [
+        "Because the profunda and the collateral circulation can maintain distal flow while the main artery is injured.",
+        "An ultrasound, because a pseudoaneurysm and a fistula are both diagnosed by it and neither is needled before imaging."
+      ]
+    },
+    {
+      "part": 12,
+      "title": "Examining the region",
+      "answers": [
+        "Because a femoral hernia may only be apparent standing and a saphena varix disappears lying, so one position misses what the other shows. The mechanism is the same one that makes the swelling tense, and it is why the examination looks for it before imaging. The examination finding and the imaging finding answer different questions, and the lesson keeps them apart for that reason.",
+        "The femoral pulse and the distal pulses on both sides, because an absent femoral pulse changes the assessment of the lump entirely. Naming the structure that limits the swelling is what turns the finding into a diagnosis. It is the same principle that the earlier parts of the lesson set out, applied to one region."
+      ]
+    }
+  ],
+  "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers. The answers explain the anatomical reasoning, not just the names."
+}

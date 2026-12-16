@@ -1,0 +1,1153 @@
+{
+ "meta": {
+  "subject": "MSK",
+  "chapter": "Anatomy",
+  "chapter_no": 1,
+  "part": 1,
+  "lesson": 13,
+  "title": "Skull Vault and Fontanelles",
+  "footer_left": "MYE_N  MSK ch1 p1 L13"
+ },
+ "contents": [
+  [
+   "1 Build a three-dimensional map of the vault",
+   "9 Adjacent skull-base foramina"
+  ],
+  [
+   "2 Learn sutures by their adjacent bones",
+   "10 Dura, venous sinuses and channels in bone"
+  ],
+  [
+   "3 Bone formation and growing margins",
+   "11 Skull fractures and the compartments beneath them"
+  ],
+  [
+   "4 The six fontanelles",
+   "12 Use multiple views to identify a suture or fracture"
+  ],
+  [
+   "5 Fontanelle observations in clinical context",
+   "13 Scalp, periosteum and the edges of a collection"
+  ],
+  [
+   "6 Craniosynostosis changes growth patterns",
+   "14 Integrate development, location and clinical risk"
+  ],
+  [
+   "7 The lateral skull and the pterion",
+   "15 Relate the vault to the meninges"
+  ],
+  [
+   "8 Posterior base: the occipital bone and the large opening",
+   ""
+  ]
+ ],
+ "intro_box": {
+  "kind": "def",
+  "label": "How to use this lesson",
+  "text": "Use three views of the skull. Start above the vault to identify growth boundaries, move to the lateral surface for the pterion, then turn the skull over to locate openings at its base. Clinical examples explain what a finding can suggest and where urgent professional assessment is needed."
+ },
+ "parts": [
+  {
+   "num": 1,
+   "title": "Build a three-dimensional map of the vault",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "1.1",
+     "title": "Find the main bones on external views",
+     "items": [
+      "<b>Frontal bone.</b> The squamous portion rises above the orbits and forms the anterior forehead and front of the vault. Its relationship to the orbits continues below, where frontal bone also contributes to their roofs and the anterior cranial fossa. Do not classify the whole frontal bone as only a flat plate in the roof; a single bone can turn into another surface.",
+      "<b>Paired parietals.</b> From above, the parietal bones fill much of the roof and meet at the sagittal suture. They contact frontal bone in front and occipital bone behind. From the side a parietal bone also meets other bones in the lateral wall. An isolated bone shows several borders, so identifying one contact is not enough to orient all of them.",
+      "<b>Temporal and occipital components.</b> The squamous temporal region makes part of the lateral wall, while deeper temporal components contribute substantially to the base. Occipital bone forms part of the back of the vault and surrounds the foramen magnum below. Use the vault surface and skull-base relationships separately when explaining what lies deep to an external landmark."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.2",
+     "title": "Identify features of a cut bone",
+     "items": [
+      "<b>Outer and inner tables.</b> Many mature calvarial regions show compact outer and inner plates separated by cancellous diploë. Thickness and diploic architecture vary across sites and with development. A uniform three-layer diagram is a useful orientation, not a claim that the same thickness or visible layering exists everywhere. Follow the profile of the actual specimen.",
+      "<b>Internal grooves.</b> The endocranial surface carries impressions associated with vessels and dural venous pathways. A groove represents a relationship between the bone and soft tissue, not presence of the whole vessel inside the bone. Distinguish external contour, channels in diploë, and markings on the inner table before trying to identify what runs in each one.",
+      "<b>Vault and base are a continuous enclosure.</b> The roof curves into walls and joins the cranial floor rather than meeting a flat horizontal seam. Skull-base pits and openings contain different structures from the crown. An opening near the posterior head is not automatically in the posterior calvaria. Use multiple views or a clean section to locate it within the enclosure."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Region",
+      "Main external relationship",
+      "Additional point"
+     ],
+     "rows": [
+      [
+       "Frontal region",
+       "Forehead and front of vault",
+       "Also contributes to orbital roof and anterior base"
+      ],
+      [
+       "Parietal roof",
+       "Paired bones on either side of sagittal suture",
+       "Contact frontal, occipital and lateral bones"
+      ],
+      [
+       "Temporal and occipital regions",
+       "Sides and back",
+       "Specific portions also contribute to skull base"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A named bone can form more than one surface of the skull.",
+    "Diploë lies between compact tables in much of the mature vault.",
+    "An internal groove is distinct from a channel inside the bone."
+   ],
+   "questions": [
+    "Which paired bones meet at the sagittal suture?",
+    "Why is occipital bone not confined to the posterior external surface?"
+   ],
+   "summary": "The calvaria encloses the upper brain and joins the irregular cranial base below.<br>Named bones can have both vault and base contributions; orient the specimen before assigning a boundary."
+  },
+  {
+   "num": 2,
+   "title": "Learn sutures by their adjacent bones",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "2.1",
+     "title": "Read the superior view from front to back",
+     "items": [
+      "<b>Coronal suture.</b> The coronal suture separates frontal bone from the paired parietals. Its left and right sides can be discussed separately in development. It turns laterally rather than stopping at the midpoint of the roof. In a newborn, nearby membrane gaps and the frontal midline seam change what the junction looks like compared with an adult specimen.",
+      "<b>Sagittal suture.</b> The sagittal suture runs between the parietals near the cranial midline. Its anterior end meets the coronal region, and its posterior end meets the lambdoid region. Do not confuse it with the metopic suture between the two developing frontal halves. Alignment in one approximate midline does not make two consecutive sutures the same boundary.",
+      "<b>Lambdoid suture.</b> The lambdoid separates the parietals from occipital bone at the back of the vault. Its usual posterior outline can be irregular and some skulls have small accessory sutural bones. Such patterns can also complicate image interpretation. A particular isolated line is recognized by course, relationships and clinical context, not its shape alone."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.2",
+     "title": "Orient the lateral and named junctions",
+     "items": [
+      "<b>Squamous suture.</b> This lateral suture is between parietal bone and the squamous temporal component. It does not have the same partners as the coronal or lambdoid suture. In a side view, define temporal bone using relevant landmarks rather than guessing whether a line is labeled by position on the page or by the bones it joins.",
+      "<b>Bregma and lambda.</b> In an adult, bregma marks the coronal and sagittal junction and lambda marks the sagittal and lambdoid junction. These correspond to the anterior and posterior fontanelle regions in infancy after those spaces have ossified. A named junction is point-like on a map; a fontanelle is a wider membrane-covered region at the junction.",
+      "<b>Metopic suture.</b> The metopic suture separates the developing frontal halves and usually closes earlier than the major vault sutures. Persistent metopic sutures can be normal variants. A midline ridge and a particular head contour need to be interpreted together instead of assuming any palpable ridge or visible frontal line represents disease."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Suture",
+      "Adjacent bones",
+      "Orientation clue"
+     ],
+     "rows": [
+      [
+       "Coronal",
+       "Frontal and parietal",
+       "Crosses front of superior vault"
+      ],
+      [
+       "Sagittal",
+       "Right and left parietal",
+       "Extends near midline toward occiput"
+      ],
+      [
+       "Lambdoid",
+       "Parietal and occipital",
+       "Marks back of parietal region"
+      ],
+      [
+       "Squamous",
+       "Parietal and squamous temporal",
+       "Viewed laterally"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Use the bone pairs to identify sutures.",
+    "A midline frontal seam is not the sagittal suture.",
+    "Bregma and lambda are junctions, not entire sutures."
+   ],
+   "questions": [
+    "Which boundaries meet at lambda?",
+    "Why does a midline seam in the forehead not necessarily belong to the sagittal suture?"
+   ],
+   "summary": "A suture is a fibrous connection; it is not simply a fracture-like line on the surface.<br>Naming the bones on either side is a more reliable first step than memorizing a silhouette."
+  },
+  {
+   "num": 3,
+   "title": "Bone formation and growing margins",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "3.1",
+     "title": "Connect the formation mechanism with growth",
+     "items": [
+      "<b>Intramembranous formation.</b> In much of the vault, mesenchymal cells differentiate toward bone-forming cells without a pre-existing cartilage model of the whole plate. Growing plates approach one another at sutural sites. This description does not mean membranous tissue remains a soft plate throughout life. Bone formation and remodeling continue as the shape and dimensions change.",
+      "<b>Endochondral components.</b> Much of the cranial base develops from cartilaginous precursors, with endochondral ossification contributing to its growth. Individual named bones can have regions with different developmental origins. Avoid a whole-bone shortcut in which everything called temporal or occipital is assigned exclusively to one mechanism. Relate the distinction to the structure or portion in question.",
+      "<b>Sutural relationships.</b> The space between approaching bones contains fibrous tissue and growing interfaces. Enlargement of the brain and its coverings, bone formation at sutural margins and remodeling all contribute to development. A suture is not a joint that creates growth by freely sliding back and forth. It accommodates changing dimensions while remaining part of the enclosure."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.2",
+     "title": "Distinguish molding, growth and closure",
+     "items": [
+      "<b>Birth molding.</b> During delivery an infant skull can temporarily change contour as pressure acts on compliant plates and the intervening sutural regions. Overlap or asymmetry in the early period can change after birth. Physiologic molding is a short-term mechanical process rather than evidence of new bone added across a suture during delivery.",
+      "<b>Fontanelle closure.</b> A gap at a junction changes as the bone margins approach and ossify. A fontanelle becoming less palpable does not prove all nearby sutures are fused or that head growth has ended. Conversely, a palpable gap does not exclude a problem at a different suture. Clinical assessment considers serial measurements and the shape of the whole head.",
+      "<b>Adult suture appearance.</b> Major sutures can remain evident in older skulls or show varying closure and interdigitation. Finding a visible line in an adult does not show it has a neonatal growth role at that stage. In a teaching collection, age, imaging plane and anatomical variation should inform the interpretation without being inferred from a single line alone."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.3",
+     "title": "The vault closes by intramembranous ossification",
+     "items": [
+      "<b>Mesenchyme, not cartilage.</b> The flat bones of the cranium are the membranous part of the neurocranium and consist of mesenchyme. They are not preformed in cartilage, which is why the vault can grow at its edges while the brain enlarges beneath it [FN].",
+      "<b>Spicules spread from centres.</b> Bony needle-like projections called spicules radiate from primary ossification centres towards the periphery, and the gaps between them are what the fontanelles occupy at birth [FN].",
+      "<b>Two surfaces, two directions.</b> As the infant matures, appositional growth adds new layers of bone to the outer surface through osteoblasts while osteoclasts resorb the inner framework at the same time, so the plate thickens and reshapes rather than simply expanding [FN].",
+      "<b>Each fontanelle closes on its own clock.</b> Every fontanelle closes within its own timeline, and the mechanism is the same intramembranous ossification that formed the plate, not a separate event at the seam [FN]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Process",
+      "Main structure or scale",
+      "Avoid conflating with"
+     ],
+     "rows": [
+      [
+       "Intramembranous ossification",
+       "Bone formation from mesenchymal tissue in much of vault",
+       "Same mechanism for entire skull base"
+      ],
+      [
+       "Molding",
+       "Temporary change in plate relationship and contour",
+       "New long-term bone formation across the suture"
+      ],
+      [
+       "Fontanelle closure",
+       "Bony approximation at a membrane gap",
+       "Fusion of every related suture or end of brain growth"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Formation method depends on the part of the skull.",
+    "Molding and growth act in different ways and over different time spans.",
+    "Fontanelle closure is not a test of all sutures."
+   ],
+   "questions": [
+    "What distinguishes intramembranous and endochondral bone formation in this setting?",
+    "Why can a closed or small fontanelle coexist with ongoing head growth?"
+   ],
+   "summary": "Much of the vault forms by intramembranous ossification; much of the base has a cartilage precursor.<br>Sutures help accommodate growth through activity at bone margins, which is distinct from the transient molding of birth."
+  },
+  {
+   "num": 4,
+   "title": "The six fontanelles",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "4.1",
+     "title": "Locate the two midline gaps",
+     "items": [
+      "<b>Anterior fontanelle.</b> The largest gap is at the junction of the developing frontal halves and the two parietals. Its outline is commonly described as diamond shaped. The sagittal suture approaches from behind and the metopic suture from in front, with the two coronal limbs reaching from the sides. The region corresponds to bregma in an adult map.",
+      "<b>Posterior fontanelle.</b> This smaller gap lies at the posterior end of the sagittal suture, where the parietals meet occipital bone at the two lambdoid limbs. Its shape is commonly triangular. It generally closes earlier than the anterior gap. The location of the occipital bone is a useful check if the head is rotated in an illustration.",
+      "<b>What the diagram shows.</b> The upper view uses separate colors for paired frontal, paired parietal and occipital regions. Connect the diamond to four limbs and the triangle to three. Lateral fontanelles are omitted because this view is intended to make the superior junctions clear. Widths and outlines are stylized and should not be used to estimate normal dimensions."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/fontanelles.png",
+     "num": "4.1",
+     "width": "836px",
+     "caption": "Superior view showing the anterior and posterior fontanelle regions and their sutures, not to scale (section 4.1).",
+     "takeaway": "The metopic suture belongs to the frontal halves; the sagittal suture lies between parietals. The two midline gaps are at opposite ends of the sagittal course."
+    },
+    {
+     "type": "section",
+     "n": "4.2",
+     "title": "Find the paired lateral gaps and understand timing",
+     "items": [
+      "<b>Sphenoidal and mastoid sites.</b> Each anterolateral gap is called the sphenoidal fontanelle, in the region later mapped as the pterion. Each posterolateral gap is the mastoid fontanelle, in the region of asterion. The names use neighboring bones and landmarks. Neither gap is on the midline, and the lateral positions are best appreciated in a side view.",
+      "<b>Closure does not occur at a deadline.</b> The posterior gap often closes during the first few months, and the anterior gap commonly remains open into the second year, with a broad normal spread. Different lateral gaps also have different typical timelines; the mastoid gap may remain open beyond infancy. Treat these as developmental trends rather than deciding normality from one date alone.",
+      "<b>Follow the child over time.</b> An examination interprets fontanelle size and closure along with age, head shape, growth trajectory and other health findings. A small opening with head growth following its curve is a different concern from a new distortion or changing growth pattern. The presence of a gap is not a substitute for checking the bones, sutures and the rest of the exam."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.3",
+     "title": "Sizes, shapes and the times they close",
+     "items": [
+      "<b>The anterior fontanelle.</b> It is the largest of the six, diamond-shaped, ranging from 0.6 to 3.6 cm with a mean of 2.1 cm. The two frontal bones form one half of it with the metopic suture between them, the parietal bones complete it and give rise to the sagittal suture, and the junction of frontal with parietal establishes the coronal suture [FN].",
+      "<b>Its closure and its variation.</b> The anterior fontanelle closes on average between 13 and 24 months. Infants of African descent have larger fontanelles, 1.4 to 4.7 cm, and male infants close sooner than female infants [FN].",
+      "<b>The posterior fontanelle.</b> It is triangular, arises where the parietal and occipital bones meet, gives rise to the lambdoid suture, and closes completely within about six to eight weeks. Its average size is 0.5 cm in Caucasian infants and 0.7 cm in infants of African descent [FN].",
+      "<b>The paired lateral fontanelles.</b> The mastoid fontanelle, also called the posterolateral fontanelle, sits at the junction of temporal, parietal and occipital bones and closes between six and eighteen months. The sphenoid fontanelle, also called the anterolateral fontanelle, sits where sphenoid, parietal, temporal and frontal bones converge and closes at about six months [FN].",
+      "<b>A third fontanelle.</b> A third fontanelle between the anterior and posterior ones is uncommon, reported in 6.4 per cent of an unselected series of 1020 newborns, and it is associated with Down syndrome and with congenital infection such as rubella [FN]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Gap",
+      "Map location",
+      "Typical comparison"
+     ],
+     "rows": [
+      [
+       "Anterior",
+       "Frontal and parietal junction",
+       "Largest, generally open longer than posterior gap"
+      ],
+      [
+       "Posterior",
+       "Parietal and occipital junction",
+       "Smaller, usually closes in early infancy"
+      ],
+      [
+       "Sphenoidal and mastoid pairs",
+       "Side of head",
+       "Different sites and closure patterns"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Count two midline and four lateral gaps.",
+    "The fontanelle is a space at a junction, not the name of a whole suture.",
+    "Assess closure in the context of growth and shape."
+   ],
+   "questions": [
+    "Which bones border the anterior fontanelle?",
+    "Which two adult map regions correspond to the lateral fontanelles?"
+   ],
+   "summary": "The anterior and posterior gaps lie on the midline; two smaller gaps sit on each side.<br>Their geometry comes from the junctions around them, and closure varies by site and individual."
+  },
+  {
+   "num": 5,
+   "title": "Fontanelle observations in clinical context",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "5.1",
+     "title": "Describe the observation accurately",
+     "items": [
+      "<b>Tension and infant position.</b> Crying or lying flat can transiently change the appearance or fullness of a fontanelle. Clinical interpretation takes account of how the infant was positioned and whether they were calm. Persistent bulging in an otherwise appropriate setting is more concerning than a brief change. Do not press the fontanelle to try to estimate a pressure reading.",
+      "<b>Persistent bulging.</b> A tense or bulging fontanelle can accompany raised intracranial pressure in some disorders, including hydrocephalus or central nervous system infection. It does not identify the cause. An unwell infant or a finding that persists requires prompt professional evaluation even when the cause is unclear. The absence of bulging does not rule out serious illness.",
+      "<b>Sunken appearance.</b> A sunken fontanelle may be one sign of dehydration. Intake, urine output, behavior, perfusion and other examination findings provide independent information. A single appearance is neither a precise measure of fluid loss nor a way to distinguish every cause of an unwell infant. Position and normal variation can also influence the observation."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.2",
+     "title": "Consider size and timing separately from tension",
+     "items": [
+      "<b>Size and closure patterns.</b> An unusually large or late-closing anterior fontanelle may occur with various conditions, including hypothyroidism or disorders of mineralization. It can also fall within normal variation. Serial head size and the rest of the examination help determine what matters. A finding described as delayed does not establish a specific disease on its own.",
+      "<b>Growth trajectory.</b> Head circumference plotted over time provides a broader view than one gap measurement. A change in the growth pattern, marked asymmetry, developmental concerns or associated symptoms can alter the assessment. A head shape variation and a gap that feels small should be described independently before trying to link them to a cause.",
+      "<b>Avoid proxy measurements.</b> Direct measures of intracranial pressure require specialized clinical methods. Fontanelle appearance gives qualitative information and varies with context. Do not label it a direct gauge or promise that a routine head examination will identify all causes of raised pressure. Anatomy explains why a change can be visible; clinical assessment determines what it means."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.3",
+     "title": "Sunken, bulging, and what each one implies",
+     "items": [
+      "<b>Sunken means volume loss.</b> A sunken fontanelle is primarily due to dehydration, and the finding is read with dry mucous membranes, sunken eyes, poor tear production, reduced peripheral perfusion and a lack of wet diapers [FN].",
+      "<b>Bulging means pressure.</b> A bulging fontanelle may indicate a rise in intracranial pressure, and the list behind it includes hydrocephalus, hypoxemia, meningitis, trauma and haemorrhage [FN].",
+      "<b>Large or late.</b> A large anterior fontanelle or a delay in its closure is associated with Down syndrome, achondroplasia, congenital hypothyroidism, rickets and raised intracranial pressure, while delayed closure of the posterior fontanelle is associated with hydrocephalus or congenital hypothyroidism [FN].",
+      "<b>What a normal one feels like.</b> Fontanelle morphology varies between infants, but characteristically the fontanelle is flat and firm, so the description of a normal finding has to be stated before an abnormal one is named [FN]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "Persistent bulging or an unwell infant needs prompt assessment. A sunken fontanelle can support possible dehydration but should be interpreted alongside other signs and the infant's overall condition."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Finding",
+      "Can support concern about",
+      "Not evidence by itself of"
+     ],
+     "rows": [
+      [
+       "Brief fullness during crying",
+       "Transient pressure or position change",
+       "A specific intracranial disease"
+      ],
+      [
+       "Persistent abnormal tension or bulging",
+       "Possible serious underlying illness",
+       "A measured pressure or confirmed cause"
+      ],
+      [
+       "Sunken appearance",
+       "Possible dehydration",
+       "A precise amount of fluid loss"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Note position, behavior and duration.",
+    "A fontanelle is not a pressure gauge.",
+    "Appearance, size and timing are distinct observations."
+   ],
+   "questions": [
+    "Why can brief fullness during crying differ from persistent bulging?",
+    "Why should an examiner not diagnose dehydration solely from a sunken fontanelle?"
+   ],
+   "summary": "A fontanelle can change with position and transient pressure.<br>Its appearance is a clue, not an intracranial pressure measurement or a stand-alone diagnosis."
+  },
+  {
+   "num": 6,
+   "title": "Craniosynostosis changes growth patterns",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "6.1",
+     "title": "Recognize classic patterns with their qualifications",
+     "items": [
+      "<b>Sagittal synostosis.</b> Early fusion of the sagittal boundary commonly produces a relatively long, narrow skull, often described as scaphocephaly. The bone regions affected are the paired parietals and their midline boundary. Head length can increase while width is constrained, but recognizing a typical pattern is a reason to assess rather than proof of fusion.",
+      "<b>Coronal synostosis.</b> Early closure of one coronal side can produce anterior asymmetry involving the forehead and orbital region. Early closure of both coronal sides often produces a short, broad contour. Brachycephaly describes shape and does not on its own imply bilateral synostosis; positional molding can also produce a broad, short appearance.",
+      "<b>Metopic and lambdoid patterns.</b> Early metopic fusion can be associated with a triangular frontal contour, while a metopic ridge alone can accompany ordinary closure. Unilateral lambdoid synostosis can cause posterior asymmetry, but positional asymmetry occurs more often. Look at the direction of the changes across several views rather than treating all flattening or ridges as one disease."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.2",
+     "title": "Explain the limits of the growth rule",
+     "items": [
+      "<b>Expansion away from affected boundary.</b> The traditional rule describes constraint perpendicular to a prematurely fused suture and compensatory expansion in other directions. It helps predict a broad pattern. It does not fill in every facial, orbital or skull-base feature or specify exactly how many millimeters each dimension changes. Combined or syndromic patterns can be more complex.",
+      "<b>Distinguish positional deformity.</b> External positioning and congenital or acquired preferences can change contour even when sutures are open. History and changes in ear position, forehead contour and skull base can help in trained assessment, but no single sign is perfect. Evaluate in context and refer when needed instead of diagnosing from a single photograph.",
+      "<b>Why early assessment matters.</b> Some children face raised pressure, effects on skull or orbital growth, or other associated problems. Management is individualized by specialists; not every unusual head shape requires surgery. The teaching patterns explain which boundaries should be considered and why concern deserves timely referral. They do not replace that assessment."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Suture pattern",
+      "Common shape association",
+      "Caution"
+     ],
+     "rows": [
+      [
+       "Sagittal",
+       "Long narrow contour",
+       "Shape supports evaluation, not diagnosis alone"
+      ],
+      [
+       "Unilateral coronal",
+       "Anterior asymmetry",
+       "Different from bilateral pattern"
+      ],
+      [
+       "Bilateral coronal",
+       "Short broad contour",
+       "Positional short broad shape can also occur"
+      ],
+      [
+       "Metopic",
+       "Triangular frontal contour in true synostosis",
+       "A solitary ridge can be an ordinary variant"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Side and number of fused sutures matter.",
+    "The direction-of-growth rule is an aid, not a full diagnosis.",
+    "Positional asymmetry does not require a fused suture."
+   ],
+   "questions": [
+    "How can a unilateral coronal pattern differ from bilateral involvement?",
+    "Why is a triangular contour more informative than a ridge alone in a metopic evaluation?"
+   ],
+   "summary": "Early fusion restricts expansion at an affected suture and other regions can continue to grow.<br>The shape pattern depends on the suture, side and number of early closures."
+  },
+  {
+   "num": 7,
+   "title": "The lateral skull and the pterion",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "7.1",
+     "title": "Recognize the four partners",
+     "items": [
+      "<b>Frontal and parietal regions.</b> The frontal squama is anterior, and parietal bone extends above and behind the area. The lateral coronal region approaches their junction. Work from unmistakable bones before identifying a small area where sutures converge. An isolated H-like form on a flat photograph is not enough to tell which side of the head or which surface is shown.",
+      "<b>Temporal and sphenoid regions.</b> The squamous temporal component lies inferiorly and posteriorly, with the greater wing of sphenoid contributing anteriorly and inferiorly. The common arrangement may resemble an H, but variants in the contacts and small sutural bones occur. The four participating bones are a better learning anchor than a guarantee of one shape.",
+      "<b>External landmark limits.</b> The region is above the zygomatic arch near the temple. Distances from the arch and other landmarks vary with age, skull size and position. A fixed measurement is an approximate teaching description, not an individual anatomical target. Distinguish the typical region from a landmark selected on a person's own images for a clinical purpose."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.2",
+     "title": "Explain the relation through the wall",
+     "items": [
+      "<b>Deep arterial course.</b> An anterior branch of the middle meningeal artery often runs deep to or near this region along the inner surface. The external suture pattern does not show the exact position of the artery. A groove can provide an indication of the intracranial course in a particular skull. Keep the vessel distinct from the line between the bones.",
+      "<b>Epidural space under injury conditions.</b> An epidural or extradural hematoma is blood accumulating between the inner skull and the dura. The potential space can open when bleeding separates these tissues. Not every hematoma has the same source or location, and not every fracture through a named region injures the same vessel. Associate the structures without treating the mechanism as certain.",
+      "<b>The lucid interval is not required.</b> Someone with a significant head injury may deteriorate after a period of apparent improvement, but the classic lucid interval does not happen in every epidural hematoma and is not specific. New neurological symptoms, repeated vomiting or worsening alertness after head injury require urgent assessment. Never use a seemingly normal interval as reassurance against an evolving injury."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Landmark or process",
+      "Main relationship",
+      "Limitation"
+     ],
+     "rows": [
+      [
+       "Pterion",
+       "Frontal, parietal, temporal and sphenoid regions",
+       "Exact suture arrangement varies"
+      ],
+      [
+       "Middle meningeal branch",
+       "Near inner skull surface in this region",
+       "Relationship cannot be precisely read off the outside"
+      ],
+      [
+       "Epidural hematoma",
+       "Between skull and dura",
+       "May have different vessels or no classic lucid interval"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Name four bones rather than memorizing one suture drawing.",
+    "Surface landmark and deep arterial course are distinct.",
+    "A lucid interval is neither required nor reassuring in head trauma."
+   ],
+   "questions": [
+    "Which bone contributes through its greater wing at the pterion?",
+    "Where does an epidural hematoma collect relative to skull and dura?"
+   ],
+   "summary": "Four bones approach one another in the pterion region on the side of the skull.<br>Its relationship to an intracranial arterial branch is useful anatomy, but varies and does not by itself diagnose trauma."
+  },
+  {
+   "num": 8,
+   "title": "Posterior base: the occipital bone and the large opening",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "8.1",
+     "title": "Orient the ventral and dorsal relationships",
+     "items": [
+      "<b>Foramen magnum.</b> The large opening connects the cranial cavity with the vertebral canal. At this transition the lower medulla continues into spinal cord and is accompanied by its coverings. The opening is not a joint surface, even though the condyles lie nearby. From below, identify the anterior and posterior edges before naming structures on either side.",
+      "<b>Vascular and neural contents.</b> Vertebral arteries enter the cranial cavity through the foramen magnum. The spinal roots of the accessory nerves ascend through it before the nerves later leave through the jugular foramina. That two-opening relationship matters: entry of a root into the skull is not the same as exit of the named cranial nerve.",
+      "<b>Condyles and atlas.</b> The paired occipital condyles lie beside the opening and articulate with superior facets of the atlas. Movements at these joints contribute particularly to nodding. The atlantoaxial region below supplies a separate relationship important to axial rotation. To place either joint, name the two bones and their relevant surfaces."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.2",
+     "title": "Separate the nearby canals",
+     "items": [
+      "<b>Hypoglossal canal.</b> A canal near and superior to each occipital condyle carries the hypoglossal nerve out of the cranial cavity. The nerve supplies most intrinsic and extrinsic tongue muscles. Tongue movement therefore gives information about its function; the nearby joint surfaces do not carry that nerve through their bearing contact.",
+      "<b>Jugular neighborhood.</b> The jugular foramen lies more laterally between temporal and occipital regions. It contains distinct venous and neural pathways, including glossopharyngeal, vagus and accessory nerves. The openings can be near one another on a bone map without being interchangeable. Use the foramen magnum and occipital condyles to orient the view before identifying smaller exits.",
+      "<b>Clinical significance of the transition.</b> An injury in this region can affect joints, bone, vessels or cranial nerves. Which structures are at risk depends on the actual fracture path and associated displacements. A lesion described as occipital is not proof of damage to the medulla or any one nerve. Evaluation after significant trauma is guided by clinical findings and imaging."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Landmark",
+      "Principal content or contact",
+      "Distinguish from"
+     ],
+     "rows": [
+      [
+       "Foramen magnum",
+       "Neural transition and vertebral vessels, among other structures",
+       "Adjacent occipital condyles"
+      ],
+      [
+       "Occipital condyle",
+       "Joint contact with atlas",
+       "Canal for hypoglossal nerve nearby"
+      ],
+      [
+       "Hypoglossal canal",
+       "Hypoglossal nerve passage",
+       "Jugular foramen contents more laterally"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The large opening and adjacent joint surfaces are distinct.",
+    "Accessory spinal roots enter by one route and leave the skull by another.",
+    "The hypoglossal canal passes near the condyle, rather than through its articular surface."
+   ],
+   "questions": [
+    "Which nerve uses the hypoglossal canal?",
+    "How do the accessory spinal roots and the final accessory nerve relate to two skull openings?"
+   ],
+   "summary": "The occipital base surrounds the foramen magnum and provides paired articulating condyles.<br>Identify canal openings separately from the joint surfaces that connect the skull to the atlas."
+  },
+  {
+   "num": 9,
+   "title": "Adjacent skull-base foramina",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "9.1",
+     "title": "Pair the sphenoid openings with their pathways",
+     "items": [
+      "<b>Foramen rotundum.</b> The maxillary division of the trigeminal nerve goes through the foramen rotundum to the pterygopalatine fossa. It is a sensory division. Its corridor differs from the mandibular division's route. In a dry internal view, orient to the greater wing and adjacent structures rather than guessing only from diameter.",
+      "<b>Foramen ovale.</b> The mandibular division of the trigeminal nerve passes through the foramen ovale toward the infratemporal region. It supplies sensation to areas and carries motor supply associated with the muscles of mastication. Other structures may use this opening, but the mandibular division is the core study association. An oval outline alone is not an identification method.",
+      "<b>Foramen spinosum.</b> The middle meningeal artery commonly enters the cranial cavity through foramen spinosum. It then courses on the internal side of the vault, linking this opening to the artery considered near the pterion. Some pathways vary. Do not confuse the artery with the maxillary or mandibular trigeminal division merely because the openings are near each other."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.2",
+     "title": "Continue into temporal and occipital regions",
+     "items": [
+      "<b>Jugular route.</b> The sigmoid sinus leads to the jugular bulb and internal jugular venous drainage at the jugular foramen. Glossopharyngeal, vagus and accessory nerves also pass through the foramen. The venous continuity is a route, not a statement that every portion of the opening transmits the same structure. Distinguish the sinus inside from the vein descending in the neck.",
+      "<b>Facial nerve exit.</b> The facial nerve travels within the temporal bone and emerges through the stylomastoid foramen, between the styloid and mastoid regions. Its later course reaches the parotid region, where it branches. The facial nerve passing through the gland does not mean it supplies the gland's secretory function. A nerve's course and its target function are distinct.",
+      "<b>Compare internal and lower views.</b> Some openings look round or short internally and oblique on the external surface. A canal can have separate appearances at its ends. Confirm its location relative to bones, adjacent openings and destination before using a label. The goal is to identify an anatomical corridor, not match a silhouette without context."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Opening",
+      "Main structure for this lesson",
+      "Destination or relationship"
+     ],
+     "rows": [
+      [
+       "Rotundum",
+       "Maxillary nerve",
+       "Pterygopalatine fossa"
+      ],
+      [
+       "Ovale",
+       "Mandibular nerve",
+       "Infratemporal region"
+      ],
+      [
+       "Spinosum",
+       "Middle meningeal artery",
+       "Inner cranial surface"
+      ],
+      [
+       "Stylomastoid",
+       "Facial nerve",
+       "Extracranial course toward parotid region"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Know which trigeminal division uses each named route.",
+    "Arterial entry at spinosum connects to the vessel's internal course.",
+    "Facial nerve exit is separate from the jugular pathway."
+   ],
+   "questions": [
+    "Which opening carries the mandibular division of the trigeminal nerve?",
+    "How can the vessel entering foramen spinosum be related to a lateral skull landmark?"
+   ],
+   "summary": "The middle cranial fossa and posterior base show groups of openings for named nerves and vessels.<br>Locate the bones and trace destinations rather than memorizing a row that must look identical from every view."
+  },
+  {
+   "num": 10,
+   "title": "Dura, venous sinuses and channels in bone",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "10.1",
+     "title": "Follow a major intracranial drainage pathway",
+     "items": [
+      "<b>Superior sagittal sinus.</b> This sinus runs near the superior attached margin of the falx in relation to the roof midline. Veins from the brain drain to sinuses among other pathways. A midline groove in the skull can show the region of the sinus without being the vessel itself. The sagittal suture outside the skull and the sagittal sinus inside are separate structures.",
+      "<b>Transverse and sigmoid pathways.</b> Venous blood can pass from the posterior sinus confluence region through the transverse and sigmoid routes toward the jugular outlet. These channels do not have identical size or symmetry in all individuals. If a specimen shows greater development on one side, avoid calling every asymmetry obstruction without the appropriate evidence.",
+      "<b>Cavernous sinuses.</b> Paired cavernous sinuses lie beside the sphenoid body in the skull base region and have close relationships to cranial nerves and arterial structures. They are neither in the parietal diploë nor direct copies of the superior sagittal sinus. Learn the local structures by tracing compartments and communications, with further details in the next lesson."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.2",
+     "title": "Separate bone channels from communications",
+     "items": [
+      "<b>Diploic veins.</b> These channels run in the cancellous layer of the vault between the compact tables. Their number, route and connections vary. Injury to this vascular layer can contribute to bleeding. Do not mistake a diploic channel in bone for a dural sinus bounded by dural layers, even though some routes ultimately communicate.",
+      "<b>Emissary veins.</b> Emissary veins traverse openings and connect channels inside the skull with veins outside it. Some allow flow in either direction depending on pressures. The connections help explain how infection can spread in some settings, but a scalp infection does not inevitably spread intracranially. Symptoms and evaluation matter more than assuming a pathway has already been used.",
+      "<b>Fracture and bleeding.</b> A fracture near a sinus or the diploë can damage one or more venous channels. Which compartment contains blood depends on where tissues are injured and separated. Air entering a venous route is a possible complication in particular settings, not an automatic consequence of a fracture line near a sinus. Keep the demonstrated injury separate from anatomical risks."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Structure",
+      "Location",
+      "Example of connection or relevance"
+     ],
+     "rows": [
+      [
+       "Dural sinus",
+       "Within dural arrangement",
+       "Receives intracranial venous drainage"
+      ],
+      [
+       "Diploic vein",
+       "Cancellous layer between calvarial tables",
+       "Intraosseous drainage; can bleed with fracture"
+      ],
+      [
+       "Emissary vein",
+       "Traverses a skull opening",
+       "Connects extracranial and intracranial veins"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Sagittal suture and superior sagittal sinus sit in different layers.",
+    "Diploic veins are within bone.",
+    "Emissary pathways are connections, not proof of spread."
+   ],
+   "questions": [
+    "Which venous channels travel within bone between the calvarial tables?",
+    "Why can a fracture across a named suture not by itself identify the bleeding compartment?"
+   ],
+   "summary": "Dural venous sinuses lie within the dural arrangement; diploic channels are within bone.<br>Emissary veins link extracranial veins to intracranial drainage through openings in the skull."
+  },
+  {
+   "num": 11,
+   "title": "Skull fractures and the compartments beneath them",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "11.1",
+     "title": "Distinguish fracture patterns and their relationships",
+     "items": [
+      "<b>Linear and depressed vault injury.</b> A linear fracture creates a break without necessarily pushing a fragment inward. In a depressed fracture, part of the bone may be displaced toward the cranial contents. Which tissues are threatened depends on position and associated injury. The word depressed does not by itself determine treatment, and absence of visible depression does not clear associated intracranial injury.",
+      "<b>Fracture over vessels.</b> A lateral injury near the pterion can be associated with a middle meningeal injury. A fracture near a dural sinus raises a different vascular concern. Both possibilities require attention to the actual fracture course and intracranial findings. The absence of a particular symptom does not make an at-risk route normal.",
+      "<b>Base injuries and fluid communication.</b> A fracture involving the cribriform area of the anterior base with nearby dural injury can create a path between the cranial cavity and nasal region. Cerebrospinal fluid leakage can occur through this route, but clear nasal fluid is not automatically cerebrospinal fluid. The anatomy explains the possible connection rather than diagnosing leakage based on color or an improvised home test."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.2",
+     "title": "Recognize age-specific considerations",
+     "items": [
+      "<b>The growing skull.</b> Infants and young children have thinner, developing bone and more compliant seams. This changes injury patterns without making the brain protected from serious trauma. A pediatric image may show normal sutures and accessory seams that mimic injury, and injuries can be subtle. Do not read developmental landmarks as automatic reassurance.",
+      "<b>Growing skull fracture.</b> In a rare complication seen mainly in young children, a fracture with a dural tear can enlarge over time as tissue interposes or protrudes and the skull develops. The enlargement is a complication, not normal sutural growth. A changing mass or defect after documented trauma requires professional evaluation rather than waiting for the bone to fill in.",
+      "<b>Assessment depends on the patient.</b> Age, mechanism, neurological observations and other injury findings guide assessment. Unusual drowsiness, worsening symptoms or signs of significant head injury need prompt attention. A skull outline in one view does not show brain function. Keep the intended anatomy lesson separate from choosing imaging or treatment in a real case."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Pattern",
+      "Main anatomical concern",
+      "Limit of label"
+     ],
+     "rows": [
+      [
+       "Depressed vault fracture",
+       "Bone displaced toward dura or brain",
+       "Treatment and associated injury need assessment"
+      ],
+      [
+       "Anterior base injury with dural defect",
+       "Potential cerebrospinal fluid route toward nose",
+       "Clear drainage alone does not establish leakage"
+      ],
+      [
+       "Growing skull fracture",
+       "Enlarging post-traumatic defect and dural injury in a young child",
+       "Not ordinary suture or fontanelle growth"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Look beyond the fractured bone to the compartments around it.",
+    "Skull-base injury can create abnormal communication.",
+    "A growing fracture is a rare complication, not normal development."
+   ],
+   "questions": [
+    "How does the growing skull fracture differ from an open suture?",
+    "Why is a fracture path near a vessel different from proof that the vessel has been torn?"
+   ],
+   "summary": "A skull fracture matters because of the bone involved and the neighboring tissues.<br>Vault, skull base and dural injury are different anatomical descriptions and may coexist."
+  },
+  {
+   "num": 12,
+   "title": "Use multiple views to identify a suture or fracture",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "12.1",
+     "title": "Start with an orientation sequence",
+     "items": [
+      "<b>Superior view.</b> Mark the forehead and back of the head, then locate paired parietals, the midline and the expected transverse boundary at the front. Establish the location of a line before inspecting whether it is smooth or irregular. In infancy, a membrane gap may interrupt the meeting of several lines. In an adult view, the same junction may be point-like.",
+      "<b>Lateral view.</b> Start from the orbit, zygomatic region and external ear area. Find which bone forms the anterior and superior contour, then trace toward the temporal wall. The pterion region is a junction and may have variable details. Avoid naming a narrow line near it until the adjacent bones and direction are clear.",
+      "<b>Inferior or internal view.</b> Establish the foramen magnum and occipital condyles before looking for smaller base openings. In the internal view, use fossae and surrounding landmarks to track routes. An image slice can show one end or an oblique part of a canal rather than its full length. Different projections may answer different orientation questions."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.2",
+     "title": "Keep normal variants and risk in view",
+     "items": [
+      "<b>Sutural bones and asymmetric closure.</b> A small accessory bone between boundaries can appear as extra lines. Similar asymmetry can arise from development or individual variation. Fractures may cross an expected boundary or have other associated findings. A single feature such as an irregular edge does not by itself distinguish normal from traumatic anatomy in every case.",
+      "<b>Compare associated observations.</b> Context includes age, symptoms and evidence of regional injury. A new contour difference after trauma can matter even where the expected suture runs. Equally, a familiar developmental line in a child need not be a fracture. Use a systematic approach with available planes, and do not present a classroom visual rule as a definitive diagnosis.",
+      "<b>Communicate confidence precisely.</b> Separate what was seen, which relationship it matches and what remains unconfirmed. A line located between the parietals is compatible with the sagittal boundary; it does not answer every question about its development or nearby injury. Describe additional concerning changes independently and take clinical uncertainty seriously when the consequences of error are high."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "View",
+      "Start with",
+      "Main teaching advantage"
+     ],
+     "rows": [
+      [
+       "Superior",
+       "Frontal direction and paired parietals",
+       "Follow coronal, sagittal and lambdoid regions"
+      ],
+      [
+       "Lateral",
+       "Orbit and zygomatic or temporal landmarks",
+       "Identify the lateral junctions and adjacent wall"
+      ],
+      [
+       "Inferior or internal",
+       "Foramen magnum and fossae",
+       "Separate joint surfaces from canals and internal grooves"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Establish direction before naming the line.",
+    "Compare the expected bony neighbors and additional findings.",
+    "Developmental variation calls for context, not certainty from shape alone."
+   ],
+   "questions": [
+    "What distinction is clearer after checking both a superior and a lateral view?",
+    "Why is the presence of an irregular edge not a sufficient diagnosis of fracture?"
+   ],
+   "summary": "A normal boundary should be interpreted using location, expected partners and the other views available.<br>Bone variants and age-related changes can mimic injury, so the visual rule never stands alone."
+  },
+  {
+   "num": 13,
+   "title": "Scalp, periosteum and the edges of a collection",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "13.1",
+     "title": "Sort the tissue planes from the surface inward",
+     "items": [
+      "<b>Scalp layers.</b> Skin and dense connective tissue are superficial to the aponeurosis. A loose plane sits below the aponeurosis and above the pericranium, the periosteum of the skull. From the surface, neither the depth nor the size of a collection is always obvious. The specific layer matters because it determines how far fluid can spread.",
+      "<b>Pericranium and sutures.</b> A collection between a bone and its periosteum is constrained at sutural attachments in the classic description of neonatal cephalohematoma. It tends to remain over one bone. This explains why the sutures are useful landmarks when describing extent. It does not turn every small, localized bump into a cephalohematoma without the remainder of the assessment.",
+      "<b>Subgaleal plane.</b> The loose layer under the aponeurosis can accommodate fluid across sutures. A hemorrhage in this plane can become extensive, especially in an infant. Concern about diffuse or expanding scalp swelling and changes in the infant's condition warrants urgent evaluation. Do not wait for the swelling to match a single photograph or to become sharply outlined."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.2",
+     "title": "Interpret the relationship in examples",
+     "items": [
+      "<b>Superficial edema.</b> Caput succedaneum is a more superficial newborn scalp swelling related to pressure. It may cross sutures as well. Crossing a suture alone therefore does not distinguish superficial edema from a deeper collection. Interpret depth, onset, progression and systemic findings together, rather than treating the position of one swelling edge as the diagnosis.",
+      "<b>Different layer, different concern.</b> A dural or intracranial collection is beyond the skull from these extracranial scalp planes. A visible bump does not establish whether deeper injury is present or absent. The relevant anatomical division is skin and subcutaneous tissues, aponeurosis and loose plane, periosteum, bone, then intracranial structures. This sequence keeps different risks separate.",
+      "<b>Communicate clinically useful observations.</b> Identify whether swelling lies over one bone or multiple regions, how it changed and whether there were other concerning features. Time matters because some collections become more evident after the initial examination. These distinctions apply to trained evaluation and are not instructions to palpate forcefully or monitor an unwell newborn without care."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Collection or plane",
+      "Relationship to sutures",
+      "Core distinction"
+     ],
+     "rows": [
+      [
+       "Subperiosteal blood",
+       "Usually limited by suture attachments",
+       "Between skull and periosteum"
+      ],
+      [
+       "Subgaleal blood",
+       "Can extend across sutures",
+       "In a potentially broad deeper scalp plane"
+      ],
+      [
+       "Superficial edema",
+       "Can also cross sutures",
+       "Crossing alone does not identify the depth"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The same surface region can overlie several tissue planes.",
+    "Sutures constrain a subperiosteal collection differently from more extensive scalp planes.",
+    "Expanding scalp swelling or illness in a newborn warrants prompt assessment."
+   ],
+   "questions": [
+    "Why can blood beneath the periosteum remain over a single bone?",
+    "Do findings crossing a suture always identify bleeding in the subgaleal plane?"
+   ],
+   "summary": "A swelling may follow a scalp plane or lie beneath periosteum on a single bone.<br>Which boundaries a collection respects helps locate it, but does not replace assessment of the infant or injury."
+  },
+  {
+   "num": 14,
+   "title": "Integrate development, location and clinical risk",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "14.1",
+     "title": "Move from a location to competing explanations",
+     "items": [
+      "<b>An anterior membrane gap.</b> Locate the diamond-shaped region before describing how large, tense or present it appears. Those observations do not answer the same question. Timing concerns growth, tension can reflect transient or important physiological states, and position changes the view. Keep head growth and signs of acute illness as distinct sources of evidence.",
+      "<b>An unusual shape.</b> Establish which direction widened or narrowed and whether change is symmetric. Compare locations with the expected effects of different sutural patterns and with positional molding. Seek clinical evaluation when features are concerning, instead of declaring fusion from a long head or declaring normal development from an open anterior gap. Describe what can be observed directly.",
+      "<b>A posterior channel.</b> On a base image, identify whether the feature is a normal opening, a vascular groove, a fracture or something uncertain. Foramen magnum contents and the jugular route are distinct even though both are in the posterior base. Identify the nearest condyle and check the course rather than assigning the feature by simple distance from the back of the head."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.2",
+     "title": "Put each link in the right time frame",
+     "items": [
+      "<b>Normal development.</b> Bone formation and remodeling change the relationship of plates over time as the head grows. The closure of one gap is a milestone with variation. Document direction, sequence and measurements when proposing a developmental interpretation. A closure age from a book is a population description, not an individual instruction about what must already have happened.",
+      "<b>Acute injury.</b> The bone contour, blood and neurological function may change at different times. An initial reassuring appearance does not rule out later deterioration, especially after significant trauma. In discussion of the pterion, trace the risk from external wall to internal arterial route, then separate that possible mechanism from evidence that bleeding is actually present.",
+      "<b>Delayed change.</b> Growing fractures illustrate how injury can alter a developmental structure over time. Progressive swelling or an enlarging defect after trauma deserves medical evaluation. A changed contour can have several mechanisms. Record the preceding event and temporal pattern, then use the anatomical map to propose an appropriate distinction rather than offering certainty without evidence."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Question",
+      "Start with",
+      "Then separate"
+     ],
+     "rows": [
+      [
+       "Fontanelle change",
+       "Location and age",
+       "Closure, tension and skull growth"
+      ],
+      [
+       "Head shape",
+       "Direction and symmetry",
+       "Position-related contour and possible fusion"
+      ],
+      [
+       "Trauma",
+       "Fracture region and adjacent tissue",
+       "Structural risk and demonstrated complication"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Keep the scale of the observation clear.",
+    "Separate development from short-term molding and trauma.",
+    "Risk from an anatomical relationship is not a diagnosis."
+   ],
+   "questions": [
+    "Why is an open anterior fontanelle not enough to rule out fusion elsewhere?",
+    "How does a possible vascular injury near a fracture differ from an identified blood collection?"
+   ],
+   "summary": "Map each finding to a boundary and to the tissue on either side.<br>Two observations in the same external region may concern different mechanisms and different time scales."
+  },
+  {
+   "num": 15,
+   "title": "Relate the vault to the meninges",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "15.1",
+     "title": "Locate the coverings from outside in",
+     "items": [
+      "<b>Dura at the inner skull.</b> The cranial dura lies against the inner skull and includes layers that can separate in regions associated with venous drainage. Its inward folds help divide the cranial cavity. Attachment and folds matter when interpreting why collections have different outlines. Do not equate the entire dural arrangement with one freely movable sheet beneath the vault.",
+      "<b>Arachnoid and pia.</b> Arachnoid lies deep to dura, with a cerebrospinal-fluid-containing subarachnoid space between the arachnoid and pia. Pia closely follows the brain surface. An outer collection near bone does not automatically enter the same space that contains cerebrospinal fluid. Name the bordering structures rather than calling all deep layers the same membrane.",
+      "<b>Cranial compartments in a sequence.</b> From the inside of bone inward, an epidural collection can separate skull and dura. Subdural blood spreads near the boundary between dura and arachnoid. Blood in the subarachnoid space occupies a different compartment, among the fluid spaces around the brain. These terms locate material, and none states the cause by itself."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "15.2",
+     "title": "Interpret patterns without a picture-only shortcut",
+     "items": [
+      "<b>Shape is a clue.</b> Classically an epidural collection can be lentiform and limited by dural attachments at sutures. A subdural collection can look crescentic and spread differently along the inner surface. Exceptions and variation occur. Clinical interpretation uses the location, extent, imaging features and other findings rather than one word for outline.",
+      "<b>Connections are potential pathways.</b> A dural tear and a skull-base defect can create an abnormal route for fluid. A fracture crossing a sinus region can threaten venous channels. It is possible for a fracture to concern both bone and another compartment, but each connection needs evidence. Several potential mechanisms do not all become diagnoses in the same patient.",
+      "<b>Use exact layer language.</b> An example involving scalp blood should name the space outside skull; one involving epidural blood should name the space inside skull and outside dura. Neither term is a measure of current pressure or neurological function. Compare the relevant anatomy with the clinical examination and appropriate images when an actual injury is at issue."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Space",
+      "Relationship",
+      "Teaching implication"
+     ],
+     "rows": [
+      [
+       "Subgaleal",
+       "Outside bone beneath scalp aponeurosis",
+       "Can span sutural boundaries across the scalp"
+      ],
+      [
+       "Epidural",
+       "Between cranial dura and skull",
+       "Different compartment from any scalp collection"
+      ],
+      [
+       "Subarachnoid",
+       "Between arachnoid and pia",
+       "Contains cerebrospinal fluid and courses around brain surfaces"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The skull separates scalp compartments from intracranial coverings.",
+    "Different collections can share a region but occupy different spaces.",
+    "Shape is helpful only in context with boundaries and other findings."
+   ],
+   "questions": [
+    "Which fluid normally occupies the subarachnoid space?",
+    "Why can a report of epidural blood not be replaced by a report of scalp swelling?"
+   ],
+   "summary": "The skull, dura and neural coverings are adjacent but do not share identical boundaries.<br>An injury is more clearly described by naming the compartment where material accumulates."
+  }
+ ],
+ "answers": [
+  {
+   "part": 1,
+   "title": "Build a three-dimensional map of the vault",
+   "answers": [
+    "The right and left parietals meet at the sagittal suture.",
+    "Occipital bone continues into the cranial base and surrounds the foramen magnum, in addition to forming part of the posterior vault."
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Learn sutures by their adjacent bones",
+   "answers": [
+    "The sagittal and lambdoid sutures meet at lambda.",
+    "The sagittal suture separates parietals, while a metopic suture is between the frontal halves anteriorly."
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Bone formation and growing margins",
+   "answers": [
+    "Intramembranous bone forms without a cartilage model of that plate, while endochondral bone replaces a cartilage precursor.",
+    "The gap can close even while other sutural growth and remodeling continue; it is not a measure of every boundary."
+   ]
+  },
+  {
+   "part": 4,
+   "title": "The six fontanelles",
+   "answers": [
+    "The developing right and left frontal halves and the paired parietals border the gap.",
+    "The sphenoidal gap corresponds to the pterion region and the mastoid gap to the asterion region on each side."
+   ]
+  },
+  {
+   "part": 5,
+   "title": "Fontanelle observations in clinical context",
+   "answers": [
+    "Behavior and position can transiently increase fullness. Persistent bulging in context raises a different level of concern and requires assessment.",
+    "Hydration is judged with intake, output, perfusion and other findings; a single observation does not quantify or confirm the cause."
+   ]
+  },
+  {
+   "part": 6,
+   "title": "Craniosynostosis changes growth patterns",
+   "answers": [
+    "Unilateral involvement can produce anterior asymmetry, while bilateral involvement more often produces a short broad contour.",
+    "A ridge can accompany normal metopic closure. A broader change in frontal contour and associated findings gives more information about the growth pattern."
+   ]
+  },
+  {
+   "part": 7,
+   "title": "The lateral skull and the pterion",
+   "answers": [
+    "The sphenoid contributes its greater wing.",
+    "It lies between the inner surface of the skull and the dura, in a space created or enlarged by the collection."
+   ]
+  },
+  {
+   "part": 8,
+   "title": "Posterior base: the occipital bone and the large opening",
+   "answers": [
+    "The hypoglossal nerve uses that canal on its way out of the skull.",
+    "Its spinal roots ascend through the foramen magnum and the nerve exits through the jugular foramen."
+   ]
+  },
+  {
+   "part": 9,
+   "title": "Adjacent skull-base foramina",
+   "answers": [
+    "It typically traverses the foramen ovale.",
+    "The middle meningeal artery commonly enters via spinosum, then travels along the inner skull with a branch often near the pterion region."
+   ]
+  },
+  {
+   "part": 10,
+   "title": "Dura, venous sinuses and channels in bone",
+   "answers": [
+    "Diploic veins run within the cancellous diploë.",
+    "A suture identifies a bone boundary, while nearby arteries, dural sinuses and diploic pathways are distinct. Actual tissue injury must be assessed."
+   ]
+  },
+  {
+   "part": 11,
+   "title": "Skull fractures and the compartments beneath them",
+   "answers": [
+    "It is an enlarging traumatic defect associated with dural injury, while a suture is a normal boundary between bones.",
+    "Neighboring structures are at risk, but the path alone does not establish actual damage. Clinical and imaging evidence are needed."
+   ]
+  },
+  {
+   "part": 12,
+   "title": "Use multiple views to identify a suture or fracture",
+   "answers": [
+    "The views separate the midline and front-back roof boundaries from lateral contacts involving temporal and sphenoid regions.",
+    "Normal sutures, accessory bones and age-related changes can also produce irregular edges. Course, neighboring structures and clinical context matter."
+   ]
+  },
+  {
+   "part": 13,
+   "title": "Scalp, periosteum and the edges of a collection",
+   "answers": [
+    "The periosteum attaches at the sutural regions, helping confine a collection beneath it to the bone's area.",
+    "No. Superficial edema and other findings can also cross sutures. Depth and clinical context are essential."
+   ]
+  },
+  {
+   "part": 14,
+   "title": "Integrate development, location and clinical risk",
+   "answers": [
+    "The gap is one junction. A separate suture may be affected while the anterior gap remains open.",
+    "The fracture establishes potential risk based on proximity. The collection is a separate finding requiring its own evidence and localization."
+   ]
+  },
+  {
+   "part": 15,
+   "title": "Relate the vault to the meninges",
+   "answers": [
+    "Cerebrospinal fluid lies between the arachnoid and pia in that space.",
+    "Epidural blood lies inside the skull but outside dura; scalp swelling lies outside the skull in a distinct compartment."
+   ]
+  }
+ ],
+ "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers. The answers explain the anatomical reasoning, not just the names."
+}

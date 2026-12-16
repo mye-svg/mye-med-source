@@ -1,0 +1,1167 @@
+{
+ "meta": {
+  "subject": "MSK",
+  "chapter": "Anatomy",
+  "chapter_no": 1,
+  "part": 3,
+  "part_lessons": 18,
+  "lesson": 17,
+  "title": "Spine Disorders",
+  "footer_left": "MYE_N  MSK ch1 p3 L17"
+ },
+ "contents": [
+  [
+   "1 What scoliosis is",
+   "8 Treating the compression fracture"
+  ],
+  [
+   "2 Examining and measuring the curve",
+   "9 Metastatic disease of the spine"
+  ],
+  [
+   "3 Treating the curve by its size",
+   "10 Infection and the epidural abscess"
+  ],
+  [
+   "4 Ankylosing spondylitis: the inflammatory pattern",
+   "11 The red flag screen"
+  ],
+  [
+   "5 Ankylosing spondylitis: the fused spine",
+   "12 Managing ordinary back pain"
+  ],
+  [
+   "6 Ankylosing spondylitis: treatment",
+   "13 The spine disorders in one frame"
+  ],
+  [
+   "7 Osteoporotic compression fractures",
+   ""
+  ]
+ ],
+ "intro_box": {
+  "kind": "def",
+  "label": "How to use this lesson",
+  "text": "This lesson takes the deformities, the inflammatory, metabolic, neoplastic and infective diseases of the spine across 12 parts, and ends on the red flag screen and the management of ordinary back pain. Each part ends with two questions, and the answers are grouped at the end. Every bullet carries a source tag in square brackets, and the sources are listed at the end of the lesson."
+ },
+ "parts": [
+  {
+   "num": 1,
+   "title": "What scoliosis is",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "1.1",
+     "title": "Define the curve",
+     "items": [
+      "<b>The definition.</b> To be classified as scoliosis a curve must measure at least 10 degrees in the coronal plane, and curves below that do not meet the specification for the diagnosis [AIS].",
+      "<b>Which type is commonest.</b> Adolescent idiopathic scoliosis is the most common form of paediatric scoliosis, it occurs between the ages of 10 and 18, and idiopathic means the cause is unknown and not related to a syndromic, congenital or neuromuscular condition [AIS].",
+      "<b>The other types.</b> Because idiopathic is a diagnosis of exclusion, a curve with a known cause is classified by that cause, and the history is where the exclusion is done [AIS]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.2",
+     "title": "Know who it affects",
+     "items": [
+      "<b>How common.</b> The prevalence of adolescent idiopathic scoliosis is about 1 to 3 per cent, and about 0.1 per cent for curves over 40 degrees, which are the ones that tend to need operative treatment [AIS].",
+      "<b>The pattern.</b> There is a preference for females and for a right-sided curve [AIS].",
+      "<b>The family history.</b> Nearly 30 per cent of patients with adolescent idiopathic scoliosis have a family member with scoliosis, which is why the family history is asked [AIS].",
+      "<b>How it presents.</b> Most adolescents with the condition do not have dramatic back pain from the curvature, and many are very active, which is why the curve is usually found on examination rather than on complaint [AIS]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Feature",
+      "Adolescent idiopathic scoliosis"
+     ],
+     "rows": [
+      [
+       "Age at presentation",
+       "10 to 18 years"
+      ],
+      [
+       "Minimum curve for the diagnosis",
+       "10 degrees in the coronal plane"
+      ],
+      [
+       "Prevalence",
+       "1 to 3 per cent, and 0.1 per cent above 40 degrees"
+      ],
+      [
+       "Sex and side",
+       "more common in females, and right sided"
+      ],
+      [
+       "Family history",
+       "present in nearly 30 per cent"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Scoliosis needs a coronal curve of at least 10 degrees.",
+    "Adolescent idiopathic scoliosis is the commonest form and appears between 10 and 18 years.",
+    "Prevalence is 1 to 3 per cent, falling to 0.1 per cent above 40 degrees.",
+    "Nearly 30 per cent have a family member with scoliosis."
+   ],
+   "questions": [
+    "What curve size is needed before a lateral curvature is called scoliosis?",
+    "Why is most adolescent idiopathic scoliosis found on examination rather than on complaint?"
+   ],
+   "summary": "A curve over ten degrees with no identifiable cause, in a teenager, is the commonest deformity of the spine.<br>It is common, mostly painless and often familial."
+  },
+  {
+   "num": 2,
+   "title": "Examining and measuring the curve",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "2.1",
+     "title": "Measure the angle and the maturity",
+     "items": [
+      "<b>The angle.</b> The size of a curve is recorded as the Cobb angle, measured on the standing radiograph, which is what makes two visits comparable [AIS].",
+      "<b>The maturity.</b> Skeletal maturity is judged with the Risser classification, together with the age of menarche, because a curve in a growing spine behaves differently from one in a mature spine [AIS].",
+      "<b>Why both are needed.</b> The risk that a curve progresses is a product of its size and of how much growth remains, so the angle alone does not say what will happen [AIS]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/curve.png",
+     "num": "2.1",
+     "width": "820px",
+     "caption": "The coronal curve with its Cobb angle drawn against the two things that decide what happens next, the size of the angle and how much growth remains, original teaching diagram, not to scale (section 2.1).",
+     "takeaway": "An angle and a maturity, and the decision follows from the pair."
+    },
+    {
+     "type": "section",
+     "n": "2.2",
+     "title": "Record the shape, not just the number",
+     "items": [
+      "<b>The examination.</b> It must include a neurological assessment and an evaluation of the shape, form and flexibility of the curve [AIS].",
+      "<b>What is documented.</b> Rib prominence, waistline and shoulder height are recorded along with the curve, because a curvature is not an isolated deformity of the spine [AIS].",
+      "<b>How it is recorded.</b> Photographic documentation standing upright and bending over is used to track progression and to judge the operative result [AIS].",
+      "<b>What the bend shows.</b> Forward bending brings out the rotational component as a rib hump on the side of the convexity, which is why the bend is the part of the examination that reveals the rotation the radiograph flattens [AIS]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.3",
+     "title": "Know what the numbers are for",
+     "items": [
+      "<b>One number for size, one for time.</b> The Cobb angle records where the curve is now and the Risser grade records how much growing is left, and the treatment band is read from the pair rather than from either alone [AIS].",
+      "<b>What the record is for.</b> Serial radiographs at 3, 6 or 12 month intervals are what show progression, so the value of each film comes from the one before it [AIS].",
+      "<b>What the photographs add.</b> Standing and bending photographs record the shape that the angle compresses into a single figure, and they are used to track progression and to judge the operative result [AIS].",
+      "<b>What is not measured.</b> The patient's activity and the effect on the trunk are recorded in the history and the examination, because a curve of a given size can be a different problem in two different people [AIS]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Measure",
+      "What it records",
+      "Why it matters"
+     ],
+     "rows": [
+      [
+       "Cobb angle",
+       "the size of the curve on a standing film",
+       "makes two visits comparable"
+      ],
+      [
+       "Risser classification",
+       "skeletal maturity",
+       "how much growth is left"
+      ],
+      [
+       "Age of menarche",
+       "the stage of growth",
+       "part of the same judgement"
+      ],
+      [
+       "Rib prominence",
+       "the rotational component",
+       "visible on forward bending"
+      ],
+      [
+       "Photographs",
+       "the shape standing and bending",
+       "tracks progression and the result"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Curves are measured by the Cobb angle on a standing radiograph.",
+    "Skeletal maturity is judged by the Risser classification and the age of menarche.",
+    "Rib prominence, waistline and shoulder height are documented with the curve.",
+    "Forward bending brings out the rotational component as a rib hump."
+   ],
+   "questions": [
+    "Why is the Cobb angle not enough on its own to predict progression?",
+    "What does forward bending add to the examination of a scoliosis?"
+   ],
+   "summary": "A curve is an angle plus a maturity, recorded with the shape of the trunk around it.<br>Both numbers are needed before anything is decided."
+  },
+  {
+   "num": 3,
+   "title": "Treating the curve by its size",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "3.1",
+     "title": "Observe, brace, or fuse",
+     "items": [
+      "<b>The observation band.</b> Curves of 10 to 25 degrees are monitored with serial radiographs, usually at 3, 6 or 12 month intervals [AIS].",
+      "<b>The bracing band.</b> Curves greater than 25 degrees but less than 40 to 45 degrees are candidates for bracing [AIS].",
+      "<b>The trial behind bracing.</b> The Bracing in Adolescent Idiopathic Scoliosis Trial was an NIH funded randomised controlled trial that showed the effectiveness of bracing in adolescents, although braces are uncomfortable, compliance is low and the overall success of every type of brace has been questioned [AIS].",
+      "<b>The operative band.</b> Curves over 40 to 45 degrees in a skeletally immature patient are operative candidates, and the mainstay of operative treatment is surgical fusion [AIS]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.2",
+     "title": "Know what the operation involves",
+     "items": [
+      "<b>The technique.</b> The leading technique is posterior fusion with pedicle screws and bilateral rods, in place of the older anterior, posterior or combined approaches [AIS].",
+      "<b>How the levels are chosen.</b> Selecting the levels to fuse is a complex decision that takes account of the position of the coronal deformity, the regional kyphosis, shoulder height, L4 tilt and lumbar alignment [AIS].",
+      "<b>The risks in numbers.</b> One national data series estimated neurological injury at 0.9 per cent, respiratory complications at 2.8 per cent, cardiac at 0.8 per cent, infection at 0.5 per cent and gastrointestinal complications at 2.7 per cent [AIS].",
+      "<b>The recovery.</b> Patients are managed in intensive care after surgery, most return home afterwards, and bracing is generally not needed as a post operative therapy [AIS]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.3",
+     "title": "Know what the bands are and are not",
+     "items": [
+      "<b>The ends of the range.</b> A curve under 10 degrees does not meet the diagnosis at all, and curves over 40 degrees are the group that tends to need operative intervention, at a prevalence of about 0.1 per cent [AIS].",
+      "<b>What the bands depend on.</b> Bracing and fusion are decisions taken in a growing spine, which is why the Risser classification and the age of menarche sit beside the angle in the assessment [AIS].",
+      "<b>The screening question.</b> The US Preventive Services Task Force has questioned whether school screening improves patient centred outcomes, so the route by which a curve is found is itself debated [AIS].",
+      "<b>What follows in the clinic.</b> Because the screening route is questioned, many curves are found on examination, and the treatment bands are applied to a curve that has already been seen rather than to a population being screened [AIS]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Curve",
+      "What is done",
+      "Why"
+     ],
+     "rows": [
+      [
+       "10 to 25 degrees",
+       "serial radiographs at 3, 6 or 12 months",
+       "small curves are watched, not treated"
+      ],
+      [
+       "25 to 40 or 45 degrees",
+       "bracing",
+       "the BrAIST trial showed benefit, with low compliance"
+      ],
+      [
+       "over 40 to 45 degrees, immature",
+       "posterior fusion with pedicle screws and rods",
+       "the curve will progress with growth"
+      ],
+      [
+       "any curve with a neurological finding",
+       "investigation before treatment",
+       "a curve with a deficit is not idiopathic"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Curves of 10 to 25 degrees are observed with serial radiographs.",
+    "Curves of 25 to 40 or 45 degrees are candidates for bracing, supported by the BrAIST trial.",
+    "Curves over 40 to 45 degrees in an immature patient are treated by posterior fusion.",
+    "Neurological injury was estimated at 0.9 per cent in one national series."
+   ],
+   "questions": [
+    "What are the three treatment bands for an adolescent idiopathic curve?",
+    "Which trial supports bracing, and what limits its success?"
+   ],
+   "summary": "The curve size and the remaining growth decide between watching, bracing and fusing.<br>Each band has its own evidence and its own limits."
+  },
+  {
+   "num": 4,
+   "title": "Ankylosing spondylitis: the inflammatory pattern",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "4.1",
+     "title": "Recognise inflammatory back pain",
+     "items": [
+      "<b>What the disease is.</b> Ankylosing spondylitis is a chronic inflammatory disease primarily affecting the axial spine, with chronic back pain and progressive spinal stiffness as its hallmarks, and it involves the sacroiliac joints, peripheral joints, digits and entheses [AS].",
+      "<b>The five features.</b> Inflammatory back pain is characterised by at least four of five features: onset before the age of 40, gradual and insidious onset, relief with exercise, lack of improvement with rest, and nocturnal pain that improves on arising [AS].",
+      "<b>Why that set is used.</b> Because mechanical back pain is worse with activity and better with rest, so the pattern is the discriminator, and the set is applied rather than a single feature [AS]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/inflammatory.png",
+     "num": "4.1",
+     "width": "820px",
+     "caption": "The five features of inflammatory back pain drawn against the two directions of mechanical pain, showing why the pattern rather than a single symptom is what separates them, original teaching diagram, not to scale (section 4.1).",
+     "takeaway": "Four of five features, and the pattern is the diagnosis."
+    },
+    {
+     "type": "section",
+     "n": "4.2",
+     "title": "Know who presents and what else to ask",
+     "items": [
+      "<b>The age.</b> The disease commonly presents in people under 40, with about 80 per cent having their first symptoms before 30, and less than 5 per cent are diagnosed after 45 [AS].",
+      "<b>The sex.</b> It is more prevalent in men than in women [AS].",
+      "<b>What else belongs to it.</b> Peripheral arthritis, enthesitis and dactylitis, the sausage digit, are associated with the disease, and it affects systems beyond the skeleton [AS].",
+      "<b>What that changes.</b> Because the disease is systemic, the assessment covers the whole body rather than the spine alone [AS]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.3",
+     "title": "Use the history to separate the two",
+     "items": [
+      "<b>The single question that does most of the work.</b> What happens after rest is the discriminator, because inflammatory pain is not improved by rest while mechanical pain is [AS].",
+      "<b>What the age adds.</b> An onset before the age of 40 is one of the five features, and about 80 per cent of patients have their first symptoms before 30 [AS].",
+      "<b>What the night adds.</b> Nocturnal pain that improves on arising is the fifth feature, and it separates a spine that is inflamed at rest from one that is simply loaded during the day [AS].",
+      "<b>What to do with a partial pattern.</b> Four of the five features are needed, so a patient with two is investigated for the other causes rather than labelled [AS]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Feature",
+      "Inflammatory",
+      "Mechanical"
+     ],
+     "rows": [
+      [
+       "Onset",
+       "gradual and insidious",
+       "usually related to an event"
+      ],
+      [
+       "Age at onset",
+       "before 40",
+       "any age"
+      ],
+      [
+       "With exercise",
+       "better",
+       "worse"
+      ],
+      [
+       "With rest",
+       "no improvement",
+       "better"
+      ],
+      [
+       "At night",
+       "pain that improves on arising",
+       "less typical"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Ankylosing spondylitis is an inflammatory disease of the axial spine and sacroiliac joints.",
+    "Inflammatory back pain needs four of five features, including onset before 40 and relief with exercise.",
+    "About 80 per cent have their first symptoms before 30, and it is commoner in men.",
+    "Peripheral arthritis, enthesitis and dactylitis belong to the same disease."
+   ],
+   "questions": [
+    "Which five features define inflammatory back pain, and how many are needed?",
+    "Why is the pattern more useful than a single symptom in separating inflammatory from mechanical pain?"
+   ],
+   "summary": "The spine that is stiff in the morning and better with use is telling a different story from the one that hurts after loading.<br>The five features are how that story is read."
+  },
+  {
+   "num": 5,
+   "title": "Ankylosing spondylitis: the fused spine",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "5.1",
+     "title": "See the bamboo spine",
+     "items": [
+      "<b>The sign.</b> Vertebral body fusion by syndesmophytes produces the bamboo spine sign, and it typically involves the thoracolumbar or lumbosacral junction [AS].",
+      "<b>What fusion does.</b> The fusion predisposes the patient to progressive back stiffness and to postural abnormality, which is the fixed stooped posture of late disease [AS].",
+      "<b>The imaging order.</b> Plain radiography is the first line imaging modality, and magnetic resonance imaging may be needed to detect more subtle fatty or inflammatory change [AS].",
+      "<b>What MRI adds.</b> It shows active inflammatory lesions in the sacroiliac joints as bone marrow oedema on STIR and fat suppressed T2 weighted images, though such oedema is also seen in people without the disease [AS]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.2",
+     "title": "Understand why a fused spine fractures easily",
+     "items": [
+      "<b>The risk list.</b> Patients face an increased risk of fractures, atlantoaxial subluxation, spinal cord injury and, rarely, cauda equina syndrome [AS].",
+      "<b>Why the risk is high.</b> A fused segment has lost the movement that normally absorbs force, so the whole load arrives at the bone, and a spine that cannot bend breaks instead [AS].",
+      "<b>What that means in trauma.</b> A minor mechanism in a patient with a bamboo spine is a serious injury until imaging says otherwise, which is why the history of the disease changes how a fall is assessed [AS]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Finding",
+      "What it shows"
+     ],
+     "rows": [
+      [
+       "Syndesmophytes",
+       "fusion of the vertebral bodies"
+      ],
+      [
+       "Bamboo spine",
+       "the fused column, typically at the thoracolumbar or lumbosacral junction"
+      ],
+      [
+       "Plain radiograph",
+       "the first line imaging modality"
+      ],
+      [
+       "Bone marrow oedema on STIR",
+       "active inflammation in the sacroiliac joints"
+      ],
+      [
+       "Fracture after minor trauma",
+       "the consequence of a spine that cannot bend"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Syndesmophyte fusion produces the bamboo spine, usually at the thoracolumbar or lumbosacral junction.",
+    "Plain radiography is first line and MRI shows active inflammation as bone marrow oedema.",
+    "A fused spine carries a raised risk of fracture, atlantoaxial subluxation and cord injury.",
+    "A minor mechanism can produce a serious injury in a fused spine."
+   ],
+   "questions": [
+    "Why does a fused spine fracture more easily than a mobile one?",
+    "What does MRI add to a plain radiograph in this disease?"
+   ],
+   "summary": "Fusion stiffens the spine and takes away the movement that absorbs force.<br>What is left is a column that breaks instead of bending."
+  },
+  {
+   "num": 6,
+   "title": "Ankylosing spondylitis: treatment",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "6.1",
+     "title": "Set the goals",
+     "items": [
+      "<b>The three aims.</b> Treatment aims to alleviate pain and stiffness, to preserve axial spine mobility and functional ability, and to prevent spinal complications [AS].",
+      "<b>The non drug part.</b> Regular exercise, postural training and physical therapy are the non pharmacological interventions [AS].",
+      "<b>Why exercise is not optional.</b> Because the aim is to preserve mobility, and mobility is what a fused spine takes away, the exercise is treating the thing the disease attacks [AS]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.2",
+     "title": "Use the drugs in order",
+     "items": [
+      "<b>The first line.</b> Non steroidal anti inflammatory drugs are used daily and long term as first line therapy [AS].",
+      "<b>The second line.</b> If they do not give adequate relief they can be combined with or substituted by tumour necrosis factor inhibitors such as adalimumab, infliximab or etanercept [AS].",
+      "<b>The review points.</b> The response to anti inflammatory drugs is assessed four to six weeks after starting, and the response to the biological drugs is assessed on its own schedule [AS].",
+      "<b>What the drugs changed.</b> These treatments have altered the course of the disease, which is why the emphasis has moved from managing deformity to preventing it [AS]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.3",
+     "title": "Understand what the treatment cannot do",
+     "items": [
+      "<b>What is preserved, not restored.</b> The aims are to preserve axial mobility and function, which is a different goal from restoring a spine that has already fused [AS].",
+      "<b>Where the deformity is dealt with.</b> Postural abnormality is part of the disease, so postural training belongs to the treatment rather than to rehabilitation after it [AS].",
+      "<b>What the review points are for.</b> The response to anti inflammatory drugs is judged at four to six weeks, which is the point at which a biological drug is considered [AS].",
+      "<b>What the patient is watched for.</b> Because a fused spine fractures easily and can subluxate at the top, the follow up is as much about the complications as about the pain [AS]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Step",
+      "What it is",
+      "When it is reviewed"
+     ],
+     "rows": [
+      [
+       "Exercise and posture training",
+       "non pharmacological, for mobility",
+       "at every visit"
+      ],
+      [
+       "Anti inflammatory drugs",
+       "daily and long term, first line",
+       "four to six weeks after starting"
+      ],
+      [
+       "Tumour necrosis factor inhibitors",
+       "if anti inflammatory drugs are inadequate",
+       "on their own schedule"
+      ],
+      [
+       "Assessment of the whole patient",
+       "because the disease is systemic",
+       "throughout"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Treatment aims at pain, mobility and prevention of complications.",
+    "Exercise and postural training are part of the treatment, not an add on.",
+    "Anti inflammatory drugs are first line and are reviewed at four to six weeks.",
+    "Tumour necrosis factor inhibitors are added or substituted if relief is inadequate."
+   ],
+   "questions": [
+    "What are the three goals of treatment in ankylosing spondylitis?",
+    "When is the response to anti inflammatory drugs assessed?"
+   ],
+   "summary": "Movement is the treatment and the drugs make it possible.<br>The aim is to keep the spine mobile rather than to wait for it to fuse."
+  },
+  {
+   "num": 7,
+   "title": "Osteoporotic compression fractures",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "7.1",
+     "title": "Know what breaks and why",
+     "items": [
+      "<b>How common.</b> Vertebral compression fractures are the most common osteoporotic fractures, and their incidence rises markedly with age [VCF].",
+      "<b>Which part fails.</b> They usually involve the anterior column of the vertebral body and produce a characteristic wedge shaped deformity [VCF].",
+      "<b>Who they happen to.</b> They are slightly more common in women because of lower bone mineral density, and they result from low energy trauma in osteoporotic bone or high energy trauma in younger patients [VCF].",
+      "<b>The other cause to keep.</b> Neoplastic conditions such as multiple myeloma also produce vertebral fractures, which is why a fracture in unexpected bone is investigated rather than assumed [VCF]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.2",
+     "title": "Grade the collapse and read the consequences",
+     "items": [
+      "<b>The grading.</b> Loss of vertebral height is graded as grade 1 at 20 to 25 per cent, mild, grade 2 at 25 to 40 per cent, moderate, and grade 3 above 40 per cent, severe [VCF].",
+      "<b>What the patient notices.</b> Acute pain, functional impairment and an increased risk of further fractures, although many fractures remain without symptoms [VCF].",
+      "<b>What the examination must cover.</b> Neurological function is examined in all limbs with motor strength, sensation, reflexes and bladder and bowel control, and concurrent injuries are looked for in high energy trauma [VCF].",
+      "<b>Why the neurology comes first.</b> Because the decision between a brace and an operation turns on whether the canal or a root is involved [VCF]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Grade",
+      "Height loss",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "Grade 1",
+       "20 to 25 per cent",
+       "mild collapse"
+      ],
+      [
+       "Grade 2",
+       "25 to 40 per cent",
+       "moderate collapse"
+      ],
+      [
+       "Grade 3",
+       "over 40 per cent",
+       "severe collapse"
+      ],
+      [
+       "Any grade with a deficit",
+       "not a grading question",
+       "the canal or a root is involved"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Vertebral compression fractures are the commonest osteoporotic fractures and usually involve the anterior column.",
+    "They are commoner in women and follow low energy trauma in osteoporotic bone.",
+    "Collapse is graded mild, moderate and severe by height loss.",
+    "Myeloma is the neoplastic cause to remember, and neurology is examined first."
+   ],
+   "questions": [
+    "Which column of the vertebral body fails in an osteoporotic compression fracture?",
+    "What are the three grades of height loss, and why does neurology matter more than the grade?"
+   ],
+   "summary": "Anterior column failure under compression, in bone that is too thin to resist it.<br>The grade describes the shape and the neurology decides the treatment."
+  },
+  {
+   "num": 8,
+   "title": "Treating the compression fracture",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "8.1",
+     "title": "Choose between conservative care and an intervention",
+     "items": [
+      "<b>What the decision balances.</b> Management is individualised, balancing immediate symptom relief, prevention of deformity and the patient's other conditions [VCF].",
+      "<b>The classification used.</b> The Thoracolumbar Injury Classification and Severity score combines the integrity of the posterior ligamentous complex, the injury morphology and the neurological status into a score of 1 to 10 that guides treatment [VCF].",
+      "<b>The instability score.</b> The Spinal Instability Neoplastic Score assesses six criteria, and scores of 0 to 6 suggest a stable lesion, 7 to 12 possible instability needing surgical consultation, and 13 to 18 definite instability [VCF].",
+      "<b>Why two scores exist.</b> Because a fracture in osteoporotic bone and a fracture through tumour are different problems, and each has its own instrument [VCF]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.2",
+     "title": "Know the procedures",
+     "items": [
+      "<b>Vertebroplasty.</b> It stabilises the fracture by percutaneous injection of bone cement without significantly restoring vertebral height [VCF].",
+      "<b>Kyphoplasty.</b> Balloon kyphoplasty offers partial restoration of vertebral height, better correction of segmental kyphosis and a lower rate of cement leakage than vertebroplasty, and recent studies show it improves function and mobility faster than conservative treatment [VCF].",
+      "<b>When instrumentation is used.</b> Some unstable subtypes need internal fixation with or without fusion [VCF].",
+      "<b>The conservative route.</b> Analgesia, mobilisation and treatment of the underlying osteoporosis remain the treatment for the fractures that are stable, which is most of them [VCF]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Option",
+      "What it does",
+      "Limitation"
+     ],
+     "rows": [
+      [
+       "Conservative care",
+       "analgesia, mobilisation, osteoporosis treatment",
+       "the deformity remains"
+      ],
+      [
+       "Vertebroplasty",
+       "cement injected, pain controlled",
+       "height is not restored"
+      ],
+      [
+       "Kyphoplasty",
+       "height partly restored, less cement leakage",
+       "a procedure with its own risks"
+      ],
+      [
+       "Instrumentation",
+       "fixation with or without fusion",
+       "for unstable subtypes"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The choice balances symptom relief, prevention of deformity and the patient's other conditions.",
+    "TLICS scores 1 to 10 for trauma, and SINS scores neoplastic instability.",
+    "Vertebroplasty controls pain without restoring height, and kyphoplasty restores height partly with less leakage.",
+    "Most stable fractures are treated with analgesia, mobilisation and osteoporosis treatment."
+   ],
+   "questions": [
+    "What is the difference between vertebroplasty and kyphoplasty?",
+    "Why does a fracture through tumour need a different score from a traumatic fracture?"
+   ],
+   "summary": "Most fractures are treated with pain control, movement and bone treatment.<br>The procedures are for the ones that stay painful or unstable."
+  },
+  {
+   "num": 9,
+   "title": "Metastatic disease of the spine",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "9.1",
+     "title": "Know how common and where",
+     "items": [
+      "<b>How common.</b> Spinal metastases are the most common tumours of the spine, about 90 per cent of masses found on spinal imaging [SM].",
+      "<b>How often the canal is involved.</b> About 20 per cent present with invasion of the spinal canal and cord compression [SM].",
+      "<b>Where they land.</b> Metastasis is commoner in the thoracic region than the lumbar, and the cervical region is the least likely site [SM].",
+      "<b>The primaries.</b> In descending order the commonest are breast at 21 per cent, lung at 19 per cent, prostate at 7.5 per cent, renal at 5 per cent, gastrointestinal at 4.5 per cent and thyroid at 2.5 per cent [SM]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.2",
+     "title": "Use the route and the imaging difference",
+     "items": [
+      "<b>The route.</b> Haematogenous spread through Batson's plexus is the most common pathway for tumour embolization and spinal invasion, and the plexus has no valves, so pressure can drive cells upward into the spine [SM].",
+      "<b>The imaging difference.</b> A defining feature of spinal metastasis is sparing of the intervertebral disc space, which is almost always involved in infection, so the disc is the structure being read [SM].",
+      "<b>The cost to the patient.</b> Morbidity comes from severe back pain needing high dose analgesia, pathological fracture, hypercalcaemia and spinal cord compression [SM].",
+      "<b>The post mortem figure.</b> In post mortem studies the prevalence of spinal metastasis reached 70 to 90 per cent for breast and prostate primaries [SM]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.3",
+     "title": "Keep the differential in view",
+     "items": [
+      "<b>The route that explains the pattern.</b> Because the plexus is valveless and continuous with the pelvic veins, spread follows pressure rather than direction, which is why the thoracic region is involved more often than the lumbar [SM].",
+      "<b>What the patient reports.</b> The morbidity of spinal metastasis comes from severe back pain needing high dose analgesia, pathological fracture, hypercalcaemia and cord compression, and those are the problems the treatment is aimed at [SM].",
+      "<b>The other lesion to exclude.</b> An infection involves the disc and a metastasis spares it, so the disc is read first when a destructive lesion is found [SM].",
+      "<b>Why the order matters.</b> The two conditions need different treatment and different urgency, and the imaging feature that separates them is available on the first scan [SM]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Feature",
+      "Spinal metastasis",
+      "Infection"
+     ],
+     "rows": [
+      [
+       "Disc space",
+       "spared",
+       "almost always involved"
+      ],
+      [
+       "Region",
+       "thoracic, then lumbar, then cervical",
+       "follows the source"
+      ],
+      [
+       "Route",
+       "Batson's valveless plexus",
+       "haematogenous to the body"
+      ],
+      [
+       "Main problem",
+       "pain, fracture, hypercalcaemia, cord compression",
+       "pain, fever, constitutional symptoms"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Spinal metastases are about 90 per cent of masses found on spinal imaging.",
+    "About 20 per cent present with canal invasion or cord compression.",
+    "Breast, lung and prostate are the commonest primaries, and spread is usually through Batson's plexus.",
+    "Metastasis spares the disc and infection involves it."
+   ],
+   "questions": [
+    "Which finding on imaging separates a metastasis from an infection in the spine?",
+    "Which primaries most often reach the spine, and by what route?"
+   ],
+   "summary": "The spine is where tumour most often lands, and it arrives through a valveless plexus.<br>The spared disc is what separates it from infection."
+  },
+  {
+   "num": 10,
+   "title": "Infection and the epidural abscess",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "10.1",
+     "title": "Recognise the presentation",
+     "items": [
+      "<b>The early picture.</b> The patient often presents with subtle and non specific symptoms, and a high index of suspicion is needed to diagnose a spinal epidural abscess before it causes a neurological deficit [EA].",
+      "<b>The reliable sign.</b> Localised vertebral tenderness to palpation or percussion is almost always present, and the pain becomes more severe and harder to treat [EA].",
+      "<b>What follows.</b> Usually a few days after the spine tenderness, 90 per cent of patients develop radicular pain, and most also develop fever above 38 degrees [EA].",
+      "<b>The acute and chronic forms.</b> The acute form follows a haematogenous source with fever and signs of systemic inflammation, while the chronic form from direct extension of vertebral osteomyelitis can be afebrile and long standing [EA]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.2",
+     "title": "Understand why it is an emergency",
+     "items": [
+      "<b>The speed.</b> Progression to severe spinal cord dysfunction can occur in a matter of a few hours, which is what makes the diagnosis and the treatment imperative [EA].",
+      "<b>The treatment.</b> Decompressive surgery with drainage of the abscess is the gold standard in most circumstances, together with eradication of the source and parenteral antibiotics [EA].",
+      "<b>The organisms.</b> Coagulase negative staphylococci, streptococci and gram negative rods are the likely agents the antibiotics target [EA].",
+      "<b>Why the tenderness matters.</b> Because the examination finding that is almost always there is a tender spine, and the fever may not be, so the spine is examined in every patient with back pain and fever [EA]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Finding",
+      "How often",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "Localised vertebral tenderness",
+       "almost always",
+       "the finding that starts the diagnosis"
+      ],
+      [
+       "Radicular pain",
+       "90 per cent",
+       "a few days after the tenderness"
+      ],
+      [
+       "Fever above 38",
+       "most patients",
+       "supports the diagnosis but is not always present"
+      ],
+      [
+       "Neurological deficit",
+       "the late stage",
+       "the outcome the treatment is racing against"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A spinal epidural abscess often starts with subtle and non specific symptoms, with localised vertebral tenderness.",
+    "Radicular pain follows in 90 per cent and most patients develop fever above 38 degrees.",
+    "Deterioration to cord dysfunction can happen in hours.",
+    "Decompression with drainage and parenteral antibiotics is the treatment."
+   ],
+   "questions": [
+    "Which examination finding is almost always present in a spinal epidural abscess?",
+    "Why is the timing of decompression in an epidural abscess so short?"
+   ],
+   "summary": "A tender spine and a fever that may not be there, and a few days later a radicular pain.<br>The window between that and cord damage is measured in hours."
+  },
+  {
+   "num": 11,
+   "title": "The red flag screen",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "11.1",
+     "title": "Sort the dangerous from the common",
+     "items": [
+      "<b>How much is mechanical.</b> Mechanical back pain makes up about 90 per cent of cases, which is exactly why the rare causes are easy to miss while attention goes to the common ones [LBP].",
+      "<b>What the screen looks for.</b> Red flag features indicate infection, malignancy, fracture, or compression of the spinal cord or cauda equina [LBP].",
+      "<b>When imaging is used.</b> Imaging is reserved for refractory symptoms, neurological deficits, or red flag features [LBP].",
+      "<b>Why the screen comes first.</b> Because it is the one step that changes a conservative plan into an urgent one, and everything else in the assessment can wait behind it [LBP]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/redflags.png",
+     "num": "11.1",
+     "width": "820px",
+     "caption": "The four red flag groups drawn against the diseases they point at, showing how one screen sorts the dangerous causes out of the mechanical majority, original teaching diagram, not to scale (section 11.1).",
+     "takeaway": "Four groups of flags, four diseases, and one decision about urgency."
+    },
+    {
+     "type": "section",
+     "n": "11.2",
+     "title": "Match the flag to the disease",
+     "items": [
+      "<b>The cord and cauda.</b> Retention, saddle numbness and bilateral weakness point at the cauda equina, which is the emergency covered in the previous lesson [CE].",
+      "<b>The fracture group.</b> Trauma, osteoporosis and steroid use raise the probability that the pain is a fracture, which is the group in parts 7 and 8 [VCF].",
+      "<b>The cancer group.</b> Age over fifty, a previous malignancy, weight loss and night pain belong together, and metastasis is the disease behind them [SM].",
+      "<b>The infection group.</b> Fever, recent bacteraemia and immunosuppression belong to the abscess in part 10, where a tender spine is the reliable sign [EA]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.3",
+     "title": "Decide what the screen changes",
+     "items": [
+      "<b>No flag.</b> The plan stays conservative, with reassurance, activity as tolerated, analgesia when appropriate and physical therapy, and no imaging [LBP].",
+      "<b>A fracture flag.</b> The question becomes the grade of the collapse and whether the canal is involved, which is the assessment in parts 7 and 8 [VCF].",
+      "<b>A cancer flag.</b> The question becomes whether the disc is spared and whether there is cord compression, which is the assessment in part 9 [SM].",
+      "<b>An infection flag.</b> The question becomes whether there is an abscess, and the tender spine and the speed of deterioration in part 10 are what answer it [EA]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Flag group",
+      "Features",
+      "Disease behind it"
+     ],
+     "rows": [
+      [
+       "Cauda equina",
+       "retention, saddle numbness, bilateral weakness",
+       "cauda equina syndrome"
+      ],
+      [
+       "Fracture",
+       "trauma, osteoporosis, steroid use",
+       "compression fracture"
+      ],
+      [
+       "Cancer",
+       "age over fifty, previous malignancy, weight loss, night pain",
+       "metastasis"
+      ],
+      [
+       "Infection",
+       "fever, recent bacteraemia, immunosuppression",
+       "epidural abscess or discitis"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Mechanical back pain is about 90 per cent of cases, so the rare causes are easy to miss.",
+    "Red flags indicate infection, malignancy, fracture or cord and cauda compression.",
+    "Imaging is reserved for refractory symptoms, deficits and red flags.",
+    "Each flag group points at a disease covered in an earlier part of this lesson."
+   ],
+   "questions": [
+    "Which four diseases do the red flag groups point at?",
+    "Why is imaging reserved rather than routine?"
+   ],
+   "summary": "One screen separates the dangerous few from the mechanical many.<br>Its presence changes the plan and its absence is what makes conservative care safe."
+  },
+  {
+   "num": 12,
+   "title": "Managing ordinary back pain",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "12.1",
+     "title": "Treat the common case properly",
+     "items": [
+      "<b>The first line.</b> Management is non pharmacological first, and evidence based management emphasises activity as tolerated, analgesics when appropriate and physical therapy interventions [LBP].",
+      "<b>What to expect.</b> Most acute cases resolve within several weeks, and persistent symptoms increase the likelihood of chronic pain and long term disability [LBP].",
+      "<b>The reassurance that is part of the treatment.</b> Where no indication for further testing is present, the patient is reassured and given symptomatic relief, because the explanation is itself an intervention [LBP].",
+      "<b>What to avoid.</b> Rest as a treatment, since the emphasis is on activity as tolerated rather than on staying still [LBP]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.2",
+     "title": "Know who is at risk of the chronic course",
+     "items": [
+      "<b>The risk factors.</b> Occupational or athletic mechanical stress, physical deconditioning, obesity and tobacco use all increase the risk [LBP].",
+      "<b>Where the pain comes from.</b> Nociceptive signalling may originate from the paraspinal muscles, the intervertebral discs, the facet joints or the nerve roots [LBP].",
+      "<b>Why that list matters.</b> Because the source cannot be told apart by the history alone in most cases, the treatment of non specific pain is the same whichever structure is responsible [LBP].",
+      "<b>The cost.</b> An estimated 200 billion dollars is spent annually on managing back pain, with lost work hours and productivity, which is why the conservative default is also the cheaper one [LBP]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Step",
+      "What is done",
+      "Why"
+     ],
+     "rows": [
+      [
+       "Screen",
+       "red flags for infection, cancer, fracture and cauda equina",
+       "decides whether the plan stays conservative"
+      ],
+      [
+       "Reassure",
+       "explain and give symptomatic relief",
+       "part of the treatment, not a courtesy"
+      ],
+      [
+       "Keep active",
+       "activity as tolerated",
+       "the evidence based first line"
+      ],
+      [
+       "Analgesia",
+       "when appropriate",
+       "symptomatic relief while it settles"
+      ],
+      [
+       "Review",
+       "persistent symptoms",
+       "the point at which chronic pain becomes likely"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Non pharmacological management comes first, with activity as tolerated and physical therapy.",
+    "Most acute cases settle within several weeks.",
+    "Persistent symptoms raise the risk of chronic pain and long term disability.",
+    "Occupational stress, deconditioning, obesity and smoking raise the risk of back pain."
+   ],
+   "questions": [
+    "What is the first line management of non specific low back pain?",
+    "Which patients need a review rather than reassurance alone?"
+   ],
+   "summary": "Most back pain is treated with an explanation, movement and time.<br>The screen is what makes that safe, and persistence is what changes it."
+  },
+  {
+   "num": 13,
+   "title": "The spine disorders in one frame",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "13.1",
+     "title": "Put the disorders on one axis",
+     "items": [
+      "<b>The common case.</b> Mechanical back pain is about 90 per cent of presentations, so the rest of the lesson is about the minority that has to be separated from it [LBP].",
+      "<b>The dangerous four.</b> Infection, malignancy, fracture and compression of the cord or cauda equina are the groups the red flag screen exists to find [LBP].",
+      "<b>The deformities.</b> Scoliosis is a structural curve with rotation that behaves according to its size and the remaining growth, while ankylosing spondylitis is an inflammatory disease that stiffens and then fuses the column [AIS] [AS].",
+      "<b>The failures of bone.</b> The osteoporotic compression fracture and the metastasis are both failures of the vertebral body, and the disc is what usually separates them [VCF] [SM]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.2",
+     "title": "Decide in this order",
+     "items": [
+      "<b>First the screen.</b> Red flags decide whether the case is urgent, and imaging is reserved for them, for a deficit or for refractory symptoms [LBP].",
+      "<b>Then the shape.</b> In a deformity the angle and the maturity decide the band, and in an inflammatory presentation the pattern of the pain decides the diagnosis [AIS] [AS].",
+      "<b>Then the bone.</b> A fracture is graded and a tumour is staged, and in both the question that decides the treatment is whether the canal or a root is involved [VCF] [SM].",
+      "<b>Then the common case.</b> What is left is treated with an explanation, activity as tolerated and time, which is the right treatment for most of the patients who come with back pain [LBP]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.3",
+     "title": "Know which parts of the lesson you can act on",
+     "items": [
+      "<b>What a student can do with each group.</b> The deformity and the inflammatory disease are recognised from the history and the examination, the fracture and the tumour from the imaging and the neurology, and the infection from the examination and the markers [AIS] [AS] [VCF] [EA].",
+      "<b>What none of them can be settled by.</b> The history alone, because mechanical pain makes up 90 per cent of presentations and the same symptom belongs to every group in this lesson [LBP].",
+      "<b>The one finding that overrides the rest.</b> A neurological deficit changes the urgency in every group, whether the cause is a disc, a fracture, a tumour or an abscess [LBP] [VCF] [EA].",
+      "<b>What to carry away.</b> The disorders are few, the examination that separates them is short, and the red flag screen is what makes the short examination safe [LBP]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Question",
+      "Disorder",
+      "Where it is covered"
+     ],
+     "rows": [
+      [
+       "Is it dangerous?",
+       "infection, malignancy, fracture, cauda equina",
+       "part 11"
+      ],
+      [
+       "Is it a deformity, and will it progress?",
+       "adolescent idiopathic scoliosis",
+       "parts 1 to 3"
+      ],
+      [
+       "Is it inflammatory?",
+       "ankylosing spondylitis",
+       "parts 4 to 6"
+      ],
+      [
+       "Is the bone the problem?",
+       "compression fracture, metastasis",
+       "parts 7 to 9"
+      ],
+      [
+       "Is there nothing but the pain?",
+       "non specific mechanical back pain",
+       "part 12"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Mechanical back pain is the great majority, and the lesson is about the minority that must be separated from it.",
+    "The dangerous four are infection, malignancy, fracture and cord or cauda compression.",
+    "A deformity is judged by its angle and the remaining growth, and an inflammatory spine by the pattern of the pain.",
+    "The order is screen, then shape, then bone, then the treatment of the common case."
+   ],
+   "questions": [
+    "In what order are the spine disorders assessed, and why does the screen come first?",
+    "Which two disorders are failures of the vertebral body, and what separates them on imaging?"
+   ],
+   "summary": "Thirteen parts reduce to one order of work: is it dangerous, is it a deformity, is it inflammatory, is the bone the problem.<br>What remains is the common case, and it is treated with explanation and movement."
+  }
+ ],
+ "answers": [
+  {
+   "part": 1,
+   "title": "What scoliosis is",
+   "answers": [
+    "A coronal curve of at least 10 degrees, since curves below that do not meet the specification for the diagnosis of scoliosis [AIS].",
+    "Because most adolescents with the condition do not have dramatic back pain from the curvature and many are very active, so there is no complaint that brings them forward and the curve is found when the back is examined [AIS]."
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Examining and measuring the curve",
+   "answers": [
+    "Because progression depends on the size of the angle together with the amount of growth left, which is judged by the Risser classification and the age of menarche, so an angle alone does not predict what will happen [AIS].",
+    "It brings out the rotational component of the curve as a rib hump, which is the part of the deformity the radiograph flattens, and rib prominence and shoulder height are recorded with it [AIS]."
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Treating the curve by its size",
+   "answers": [
+    "Curves of 10 to 25 degrees are observed with radiographs at 3, 6 or 12 months, curves of 25 to 40 or 45 degrees are candidates for bracing, and curves over 40 to 45 degrees in a skeletally immature patient are treated by fusion [AIS].",
+    "The Bracing in Adolescent Idiopathic Scoliosis Trial, an NIH funded randomised controlled trial, and its limits are that braces are uncomfortable, compliance is low and the overall success of every type of brace has been questioned [AIS]."
+   ]
+  },
+  {
+   "part": 4,
+   "title": "Ankylosing spondylitis: the inflammatory pattern",
+   "answers": [
+    "Onset before the age of 40, gradual and insidious onset, relief with exercise, no improvement with rest, and nocturnal pain that improves on arising, and at least four of the five are needed [AS].",
+    "Because mechanical pain is worse with activity and better with rest, so no single symptom separates the two, while the combination of the five features does [AS]."
+   ]
+  },
+  {
+   "part": 5,
+   "title": "Ankylosing spondylitis: the fused spine",
+   "answers": [
+    "Because fusion removes the movement that normally absorbs force, so the load arrives at the bone itself, and the fused spine carries a raised risk of fracture, atlantoaxial subluxation and cord injury [AS].",
+    "It shows active inflammation in the sacroiliac joints as bone marrow oedema on STIR and fat suppressed T2 weighted images, which plain radiography cannot show, though such oedema is also seen in people without the disease [AS]."
+   ]
+  },
+  {
+   "part": 6,
+   "title": "Ankylosing spondylitis: treatment",
+   "answers": [
+    "To alleviate pain and stiffness, to preserve axial spine mobility and functional ability, and to prevent spinal complications [AS].",
+    "Four to six weeks after starting them, while the response to the tumour necrosis factor inhibitors is assessed on its own schedule [AS]."
+   ]
+  },
+  {
+   "part": 7,
+   "title": "Osteoporotic compression fractures",
+   "answers": [
+    "The anterior column of the vertebral body, which fails under compressive loading and produces the wedge shaped deformity [VCF].",
+    "Grade 1 is 20 to 25 per cent height loss, grade 2 is 25 to 40 per cent and grade 3 is above 40 per cent, and neurology matters more because the decision between a brace and an operation turns on whether the canal or a root is involved [VCF]."
+   ]
+  },
+  {
+   "part": 8,
+   "title": "Treating the compression fracture",
+   "answers": [
+    "Vertebroplasty injects bone cement percutaneously and stabilises the fracture without significantly restoring height, while balloon kyphoplasty restores some vertebral height, corrects segmental kyphosis better and has a lower rate of cement leakage [VCF].",
+    "Because the two are different problems: TLICS combines the posterior ligamentous complex, the injury morphology and the neurological status for trauma, while SINS scores six criteria of neoplastic instability, so each has its own instrument [VCF]."
+   ]
+  },
+  {
+   "part": 9,
+   "title": "Metastatic disease of the spine",
+   "answers": [
+    "The intervertebral disc, which metastasis spares and infection almost always involves, so a lesion that respects the disc points at tumour [SM].",
+    "Breast at 21 per cent, lung at 19 per cent, prostate at 7.5 per cent, renal at 5 per cent, gastrointestinal at 4.5 per cent and thyroid at 2.5 per cent, and the usual route is haematogenous spread through the valveless Batson's plexus [SM]."
+   ]
+  },
+  {
+   "part": 10,
+   "title": "Infection and the epidural abscess",
+   "answers": [
+    "Localised vertebral tenderness to palpation or percussion, which is almost always present, with radicular pain following in 90 per cent and fever above 38 degrees in most patients [EA].",
+    "Because progression to severe spinal cord dysfunction can occur in a matter of a few hours, so the interval between the diagnosis and decompression is short by nature [EA]."
+   ]
+  },
+  {
+   "part": 11,
+   "title": "The red flag screen",
+   "answers": [
+    "Infection, malignancy, fracture, and compression of the spinal cord or cauda equina [LBP].",
+    "Because mechanical back pain is about 90 per cent of cases and most settle, so imaging is reserved for refractory symptoms, neurological deficits and red flag features, where the result would change what is done [LBP]."
+   ]
+  },
+  {
+   "part": 12,
+   "title": "Managing ordinary back pain",
+   "answers": [
+    "Non pharmacological management first, with activity as tolerated, analgesics when appropriate and physical therapy, and reassurance where no indication for further testing is present [LBP].",
+    "Those whose symptoms persist, because most acute cases resolve within several weeks and persistent symptoms increase the likelihood of chronic pain and long term disability [LBP]."
+   ]
+  },
+  {
+   "part": 13,
+   "title": "The spine disorders in one frame",
+   "answers": [
+    "Red flags first, because they decide whether the case is urgent, and imaging is reserved for them, a neurological deficit or refractory symptoms [LBP].",
+    "The compression fracture and the metastasis, and the intervertebral disc separates them: metastasis spares the disc while infection and the osteoporotic fracture do not involve it in the same way [VCF] [SM]."
+   ]
+  }
+ ],
+ "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers. The answers give the reasoning and name the source tag where the fact comes from."
+}

@@ -1,0 +1,11 @@
+# References
+- Rotator cuff biomechanics: https://pmc.ncbi.nlm.nih.gov/articles/PMC8111677/ | title: The biomechanics of the rotator cuff in health and disease – A narrative review - PMC
+- Anterior glenohumeral instability review: https://pmc.ncbi.nlm.nih.gov/articles/PMC8439181/ | title: Current concepts in anterior glenohumeral instability: diagnosis and treatment
+- Glenoid track and paired bone lesions: https://pmc.ncbi.nlm.nih.gov/articles/PMC5590004/ | title: ‘On-track’ and ‘off-track’ shoulder lesions
+- Rotator interval anatomy and imaging: https://pmc.ncbi.nlm.nih.gov/articles/PMC5568533/ | title: The Rotator Interval – A Link Between Anatomy and Ultrasound - PMC
+- Long head of biceps tendon anchoring and imaging: https://pmc.ncbi.nlm.nih.gov/articles/PMC8947553/ | title: Anchoring Apparatus of Long Head of the Biceps Tendon: Ultrasonographic Anatomy and Pathologic Conditions
+- Cuff examination: https://pmc.ncbi.nlm.nih.gov/articles/PMC3826176/ | title: Clinical Examination of the Rotator Cuff
+- Evidence and limitations of subacromial and cuff maneuvers: https://pmc.ncbi.nlm.nih.gov/articles/PMC4935057/ | title: Tests for diagnosing subacromial impingement syndrome and rotator cuff disease - PMC
+- BESS frozen shoulder care pathway: https://pmc.ncbi.nlm.nih.gov/articles/PMC12018368/ | title: British Elbow and Shoulder Society patient care pathway: Frozen shoulder - PMC
+- Primary frozen shoulder clinical practice guidelines: https://pmc.ncbi.nlm.nih.gov/articles/PMC12231400/ | title: Clinical Practice Guidelines for Diagnosis and Non-Surgical Treatment of Primary Frozen Shoulder
+- ACR acute shoulder imaging criteria: https://gravitas.acr.org/ACPortal/GetDataForOneTopic?topicId=91 | title: ACR AC Portal

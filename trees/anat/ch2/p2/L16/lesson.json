@@ -1,0 +1,1796 @@
+{
+  "meta": {
+    "subject": "Anatomy",
+    "chapter": "Lower Limb",
+    "chapter_no": 2,
+    "part": 2,
+    "lesson": 16,
+    "part_lessons": 16,
+    "title": "Clinical correlations of the knee, leg and foot",
+    "footer_left": "MYE_N  Anatomy ch2 p2 L16"
+  },
+  "intro_box": {
+    "kind": "def",
+    "label": "How to study this lesson",
+    "text": "Read every fracture here as a soft tissue injury with a broken bone inside it, and learn the ankle as a ring whose mortise has to be restored. The clinical examples are for anatomy study, not a substitute for patient assessment."
+  },
+  "contents": [
+    [
+      "1 The method",
+      "11 The calf: the arterial cause"
+    ],
+    [
+      "2 The pattern and the localisation",
+      "12 The painful heel"
+    ],
+    [
+      "3 Confirmation and the plan",
+      "13 The painful forefoot"
+    ],
+    [
+      "4 The swollen knee and the timing",
+      "14 The stress fracture"
+    ],
+    [
+      "5 The bursae and the joint",
+      "15 The diabetic foot and the neuropathy"
+    ],
+    [
+      "6 The locked knee",
+      "16 The diabetic foot and the ischaemia"
+    ],
+    [
+      "7 The septic knee",
+      "17 The Charcot foot"
+    ],
+    [
+      "8 The knee that gives way",
+      "18 The emergencies and the puzzles"
+    ],
+    [
+      "9 The painful swollen calf",
+      "19 The part as one system"
+    ]
+  ],
+  "parts": [
+    {
+      "num": 1,
+      "title": "The method",
+      "summary": "Four patients can arrive on one morning with a swollen knee, a locked knee, a painful calf and a painful heel.<br>The same five steps separate them, and the steps are the same in every part of the body.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "1.1",
+          "title": "The five steps",
+          "items": [
+            "The first step is the mechanism, because the force that produced the injury narrows the list before any examination is made.",
+            "The second step is the pattern, which is the site of the pain, the timing of the swelling, the locking or the giving way, the ability to bear weight and the distribution of the numbness.",
+            "The third step is the localisation, the fourth is the confirmation by the test or the image, and the fifth is the plan."
+          ]
+        },
+        {
+          "type": "figure",
+          "free": true,
+          "num": "1.1",
+          "src": "figs/method.png",
+          "caption": "A diagram of the five steps of the method that this lesson applies (section 1.1): the mechanism, the pattern, the localisation, the confirmation and the plan, in the order in which they are used, with the arrow showing that order and each step asking one question. The diagram shows the order of the reasoning and nothing else: it is not a picture of any part of the body, and it does not show which test belongs to which step, because that depends on the region and is given in the parts that follow.",
+          "takeaway": "The order is the point: the mechanism removes most of the list before the patient is examined, the localisation decides what the confirmation should be, and the plan comes last because it follows from the diagnosis, the severity and the time rather than from the most striking finding."
+        },
+        {
+          "type": "section",
+          "n": "1.2",
+          "title": "Why the order matters",
+          "items": [
+            "The mechanism comes first because it is known before the examination and it removes most of the impossible diagnoses at once.",
+            "The localisation comes before the confirmation because an image ordered without a question gives an answer to a question nobody asked.",
+            "The plan comes last because it follows from the diagnosis, the severity and the time, and not from the finding that happens to be most striking."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.3",
+          "title": "What the method is not",
+          "items": [
+            "It is not a list of tests to be performed in a fixed order on every patient, because the examination follows the mechanism.",
+            "It is not a substitute for the anatomy, because every step depends on knowing which structure lies where and what it does.",
+            "It is not complete until the reasoning is written down, because a written reasoning can be checked and a remembered one cannot."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the anatomical method",
+          "text": "The habit of moving from the mechanism to the pattern to the localisation to the confirmation to the plan, so that each step is tested by the one before it."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Step",
+            "The question it asks",
+            "What it produces"
+          ],
+          "rows": [
+            [
+              "Mechanism",
+              "How did this happen",
+              "A short list of possible structures"
+            ],
+            [
+              "Pattern",
+              "What exactly is wrong, where and when",
+              "The findings that have to be explained"
+            ],
+            [
+              "Localisation",
+              "Which single level explains all of them",
+              "One structure and one level"
+            ],
+            [
+              "Confirmation",
+              "What test would prove it wrong",
+              "The test or the image that settles it"
+            ],
+            [
+              "Plan",
+              "What has to be done, and how soon",
+              "The treatment and the time it must be done in"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The method has five steps: the mechanism, the pattern, the localisation, the confirmation and the plan.",
+        "Each step is tested by the one before it.",
+        "The mechanism comes first because it is known from the history and it removes most of the impossible diagnoses."
+      ],
+      "questions": [
+        "Why is the mechanism the first step rather than the examination?",
+        "Why is an image ordered only after the localisation?"
+      ]
+    },
+    {
+      "num": 2,
+      "title": "The pattern and the localisation",
+      "summary": "The pattern is the set of findings that have to be explained by one lesion.<br>The localisation is the level that explains all of them and none of the absent ones.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "2.1",
+          "title": "Reading the pattern",
+          "items": [
+            "The site of the pain is compared with the territory of each structure, and the timing of the swelling with the tissue that bled or leaked.",
+            "The function that is lost is compared with the nerve or the muscle that produces it, and the sensation that is lost with the territory of the nerve.",
+            "The absent findings matter as much as the present ones, because a lesion that should have produced a sign and did not is probably not the lesion."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.2",
+          "title": "Choosing the level",
+          "items": [
+            "The level is chosen when one structure explains every finding, and the levels that explain only a part are rejected.",
+            "A lesion of the common fibular nerve at the neck of the fibula and a lesion of the lateral compartment produce a similar foot, and the level is decided by the swelling, the pain and the pressure.",
+            "A lesion of the L5 root and a lesion of the deep fibular nerve both weaken the dorsiflexors, and the level is decided by the back pain and by the muscles that share the root but not the nerve."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.3",
+          "title": "Why the localisation is worth the effort",
+          "items": [
+            "It tells the examiner what to test next, so the examination becomes shorter rather than longer.",
+            "It tells the examiner what the image should show, so a normal image becomes a finding rather than a disappointment.",
+            "It tells the patient what is wrong in one sentence, which is the beginning of the treatment."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the localisation",
+          "text": "The step in which one structure and one level are chosen because they explain every finding of the pattern and none of the findings that are absent."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Two lesions that look alike",
+            "What separates them",
+            "The finding that decides"
+          ],
+          "rows": [
+            [
+              "Common fibular nerve at the neck of the fibula",
+              "A lateral compartment syndrome",
+              "The swelling of the leg and the pain on passive stretch"
+            ],
+            [
+              "L5 root",
+              "The deep fibular nerve",
+              "The back pain, and the weakness of the gluteal and hamstring muscles"
+            ],
+            [
+              "Medial meniscal tear",
+              "A medial collateral ligament sprain",
+              "The joint line tenderness with a positive McMurray test"
+            ],
+            [
+              "Deep vein thrombosis",
+              "A ruptured Baker cyst",
+              "The calf swelling with a popliteal cyst on ultrasound"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The pattern is the set of findings that one lesion has to explain.",
+        "The absent findings are evidence in the same way as the present ones.",
+        "The localisation is the single level that explains all of the findings and none of the absent ones."
+      ],
+      "questions": [
+        "Why do the absent findings matter in the localisation?",
+        "How is a common fibular nerve lesion separated from a lateral compartment syndrome?"
+      ]
+    },
+    {
+      "num": 3,
+      "title": "Confirmation and the plan",
+      "summary": "The confirmation is the test or the image that could prove the localisation wrong.<br>The plan is what follows from the diagnosis, the severity and the time.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "3.1",
+          "title": "Choosing the confirmation",
+          "items": [
+            "The test is chosen because its result would change the plan, not because it is available.",
+            "The radiograph confirms a fracture, the ultrasound a tendon, a cyst or a clot, the magnetic resonance an internal derangement of a joint, and the computed tomography the bony detail of a complex fracture.",
+            "A test that cannot change the plan is not ordered, and a test whose result does not fit the localisation is a reason to revise the reasoning rather than to repeat the test."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.2",
+          "title": "Writing the plan",
+          "items": [
+            "The plan names the diagnosis, the treatment, the time and the person who will do it.",
+            "The time is decided by the tissue at risk: an ischaemic limb, a compartment syndrome, a septic joint and an open fracture are treated within hours, while a meniscal tear is treated within weeks.",
+            "The plan also names what will be done if the first treatment fails, because the failure is common enough to be planned for."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.3",
+          "title": "When the reasoning is wrong",
+          "items": [
+            "A finding that does not fit is the most useful finding, because it shows where the reasoning broke.",
+            "The response is to return to the pattern and to look for the second lesion that was not considered.",
+            "The patient is told that the diagnosis has changed, because a plan that changes without an explanation is a plan the patient will not follow."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the confirmation",
+          "text": "The test or the image chosen because its result would change the plan, which is used to test the localisation rather than to confirm it."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Confirmation",
+            "What it shows",
+            "When it is the right test"
+          ],
+          "rows": [
+            [
+              "Radiograph",
+              "The bone and the joint space",
+              "A fracture, a dislocation or an arthrosis"
+            ],
+            [
+              "Ultrasound",
+              "The soft tissue, the fluid and the flow",
+              "A tendon, a cyst, a clot or a collection"
+            ],
+            [
+              "Magnetic resonance",
+              "The cartilage, the ligaments, the menisci and the bone marrow",
+              "An internal derangement without a bony injury"
+            ],
+            [
+              "Computed tomography",
+              "The bone in three dimensions",
+              "A complex fracture or a coalition"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The confirmation is the test that could prove the localisation wrong, so it is chosen because its result would change the plan.",
+        "A result that does not fit is a reason to revise the reasoning.",
+        "The plan names the diagnosis, the treatment, the time and the person."
+      ],
+      "questions": [
+        "Why is a test that cannot change the plan not ordered?",
+        "What should be done when a test result does not fit the localisation?"
+      ]
+    },
+    {
+      "num": 4,
+      "title": "The swollen knee and the timing",
+      "summary": "The timing of the swelling is the first discriminator in the injured knee, because it records which tissue bled.<br>Blood appears within two hours and synovial fluid takes half a day.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "4.1",
+          "title": "Within the first two hours",
+          "items": [
+            "A knee that swells within an hour or two of the injury is filled with blood.",
+            "The haemarthrosis points to a tear of the anterior cruciate ligament, an osteochondral fracture or a peripheral meniscal tear in the vascular zone.",
+            "The tense haemarthrosis is aspirated, both to relieve the pain and to allow the examination while the knee is still accessible."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.2",
+          "title": "Over twelve to twenty four hours",
+          "items": [
+            "A knee that swells over twelve to twenty four hours is filled with synovial fluid.",
+            "The effusion points to a meniscal tear in the avascular zone, a synovial reaction or a ligamentous injury without a vascular breach.",
+            "The difference between the two timings is the difference between a vascular injury and a synovial reaction, and it is available from the history alone."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.3",
+          "title": "The swelling that is not in the joint",
+          "items": [
+            "A swelling confined to the front of the patella that moves with the skin is a prepatellar bursitis, and it does not fill the joint.",
+            "A swelling above the patella that bulges the quadriceps tendon away from the femur is a suprapatellar effusion, and the patellar tap is positive.",
+            "A swelling in the popliteal fossa that appears when the knee is extended is a Baker cyst, and it communicates with the joint through a valve."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: a haemarthrosis",
+          "text": "Blood inside the knee joint, which appears within one or two hours of the injury and points to a vascular breach such as an anterior cruciate tear or an osteochondral fracture."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Timing",
+            "The fluid",
+            "The likely lesion"
+          ],
+          "rows": [
+            [
+              "Within one to two hours",
+              "Blood",
+              "Anterior cruciate tear, osteochondral fracture, peripheral meniscal tear"
+            ],
+            [
+              "Twelve to twenty four hours",
+              "Synovial fluid",
+              "Central meniscal tear, synovitis, sprain"
+            ],
+            [
+              "In front of the patella, moving with the skin",
+              "Bursal fluid",
+              "Prepatellar bursitis"
+            ],
+            [
+              "Above the patella with a positive tap",
+              "Joint fluid",
+              "An effusion of any cause"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A knee that swells within two hours is filled with blood, which points to an anterior cruciate tear, an osteochondral fracture or a peripheral meniscal tear.",
+        "A knee that swells over twelve to twenty four hours is filled with synovial fluid.",
+        "A swelling in front of the patella that moves with the skin is a bursitis and does not fill the joint."
+      ],
+      "questions": [
+        "Why does a haemarthrosis appear within two hours while an effusion takes half a day?",
+        "Why is a tense haemarthrosis aspirated?"
+      ]
+    },
+    {
+      "num": 5,
+      "title": "The bursae and the joint",
+      "summary": "The knee has a large synovial cavity and several bursae around it, and the difference between them is the difference between a joint and a soft tissue problem.<br>The position of the swelling and the patellar tap separate the two at the bedside.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "5.1",
+          "title": "The synovial cavity",
+          "items": [
+            "The cavity of the knee extends upwards under the quadriceps as the suprapatellar bursa, so an effusion of the joint appears above the patella.",
+            "It does not extend in front of the patella, because the prepatellar bursa is separate from it.",
+            "That is why a prepatellar swelling moves with the skin and does not give a patellar tap, while a joint effusion does."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.2",
+          "title": "The bursae around the knee",
+          "items": [
+            "The prepatellar bursa lies between the skin and the patella, and it is inflamed by kneeling.",
+            "The infrapatellar bursa lies between the patellar tendon and the tibia, and the pes anserine bursa lies on the medial side below the joint.",
+            "Each bursa has its own position and its own cause, and each produces a swelling that is not in the joint."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.3",
+          "title": "Why the distinction matters",
+          "items": [
+            "A bursitis is treated with rest, padding and, if it is infected, drainage, and it does not need the joint to be aspirated.",
+            "A septic joint needs the joint to be aspirated and washed, and treating it as a bursitis loses the cartilage.",
+            "The position of the swelling and the patellar tap separate the two at the bedside, before any image is taken."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the suprapatellar bursa",
+          "text": "The upward extension of the synovial cavity of the knee under the quadriceps muscle, which fills with fluid when the joint does and produces the swelling above the patella."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Swelling",
+            "Position",
+            "In the joint"
+          ],
+          "rows": [
+            [
+              "Suprapatellar effusion",
+              "Above the patella, bulging the quadriceps",
+              "Yes, with a positive patellar tap"
+            ],
+            [
+              "Prepatellar bursitis",
+              "In front of the patella, moving with the skin",
+              "No"
+            ],
+            [
+              "Infrapatellar bursitis",
+              "Below the patella, over the tendon",
+              "No"
+            ],
+            [
+              "Baker cyst",
+              "In the popliteal fossa, appearing on extension",
+              "It communicates with the joint"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The suprapatellar bursa is the upward extension of the joint cavity, so a joint effusion appears above the patella.",
+        "The prepatellar, infrapatellar and pes anserine bursae are separate from the joint.",
+        "The position of the swelling and the patellar tap separate a bursitis from a septic joint."
+      ],
+      "questions": [
+        "Why does a prepatellar bursitis not produce a patellar tap?",
+        "Why is the difference between a bursitis and a septic joint urgent?"
+      ]
+    },
+    {
+      "num": 6,
+      "title": "The locked knee",
+      "summary": "A knee that cannot be fully extended is locked, and the lock is a mechanical block rather than a pain.<br>It is the difference between a fragment between the surfaces and a muscle that will not relax.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "6.1",
+          "title": "What blocks the joint",
+          "items": [
+            "A displaced meniscal fragment, most often a bucket-handle tear of the medial meniscus, is the commonest cause.",
+            "A loose body, a broken piece of cartilage or bone, is the second cause.",
+            "A torn anterior cruciate ligament stump can also catch between the condyles, and it is recognised at the arthroscopy."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.2",
+          "title": "What the patient describes",
+          "items": [
+            "The knee is held in about twenty degrees of flexion, and the patient cannot straighten it even under anaesthesia.",
+            "There is a block to extension rather than a pain at the end of the range, and that difference separates a lock from a spasm.",
+            "The history usually includes a twist, a click and a swelling, and the locking may come and go as the fragment moves."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.3",
+          "title": "What is done",
+          "items": [
+            "A true lock is an indication for an arthroscopy rather than for physiotherapy, because the fragment has to be removed or repaired.",
+            "The meniscus is repaired when the tear is in the vascular zone and the patient is young, and it is trimmed when the tear cannot be repaired.",
+            "A knee left locked loses extension quickly, and the quadriceps weakens within days, so the delay costs function as well as time."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: a locked knee",
+          "text": "A knee that cannot be brought into full extension because a mechanical structure, usually a displaced meniscal fragment or a loose body, lies between the articular surfaces."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Cause",
+            "The history",
+            "The finding"
+          ],
+          "rows": [
+            [
+              "Bucket-handle meniscal tear",
+              "A twist, a click and a swelling",
+              "A block to extension, with joint line tenderness"
+            ],
+            [
+              "Loose body",
+              "A sudden block, sometimes recurrent",
+              "A palpable body, and a block that comes and goes"
+            ],
+            [
+              "Anterior cruciate stump",
+              "A pop and a haemarthrosis",
+              "A block with a positive Lachman test"
+            ],
+            [
+              "Patellar dislocation reduced",
+              "A giving way and a swelling",
+              "Apprehension, and a block only while the patella is displaced"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A locked knee is a mechanical block to extension, usually a bucket-handle meniscal tear or a loose body.",
+        "It is treated with an arthroscopy rather than with physiotherapy.",
+        "A knee left locked loses extension and the quadriceps weakens within days."
+      ],
+      "questions": [
+        "Why is a locked knee treated with an arthroscopy rather than with physiotherapy?",
+        "How is a true lock separated from a muscle spasm?"
+      ]
+    },
+    {
+      "num": 7,
+      "title": "The septic knee",
+      "summary": "A hot swollen knee with systemic signs is a septic arthritis until it is proved otherwise, and the proof is the aspiration.<br>The joint is a closed space, so the infection has to be reached rather than waited out.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "7.1",
+          "title": "Why it is an emergency",
+          "items": [
+            "The joint is a closed space with a poor blood supply at the cartilage surface, and the bacterial enzymes destroy the cartilage within days.",
+            "The delay in the drainage, rather than the choice of antibiotic, is the factor that decides the outcome.",
+            "The knee is the commonest joint affected in adults, and the hip in children."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.2",
+          "title": "How it presents",
+          "items": [
+            "The knee is hot, swollen and held still, and the patient is systemically unwell with a fever.",
+            "The signs may be muted in an elderly patient, in a patient on steroids and in a patient with rheumatoid disease, and the absence of a fever does not exclude the diagnosis.",
+            "The white cell count and the C reactive protein are raised, and the joint fluid is the test that settles it."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.3",
+          "title": "What is done",
+          "items": [
+            "The joint is aspirated before the antibiotics are given, and the fluid is sent for the cell count, the Gram stain and the culture.",
+            "The joint is then washed, either by repeated aspiration or by an arthroscopy, and the antibiotics are continued according to the culture.",
+            "A prosthesis in the joint changes the plan completely, because an infected replacement has to be treated with the implant in mind."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: a septic arthritis",
+          "text": "An infection of a joint by bacteria, which destroys the cartilage within days and needs the joint to be aspirated and washed and the patient to be given antibiotics."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "A septic knee",
+            "A gout flare"
+          ],
+          "rows": [
+            [
+              "The onset",
+              "Hours to days, with systemic signs",
+              "Hours, often at night"
+            ],
+            [
+              "The joint fluid",
+              "Turbid, with a high white cell count and organisms",
+              "Needle shaped crystals, and no organisms"
+            ],
+            [
+              "The fever",
+              "Usually present, but not always",
+              "Often absent"
+            ],
+            [
+              "The treatment",
+              "Aspiration, washout and antibiotics",
+              "Anti inflammatory drugs, and aspiration if it is tense"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A hot swollen knee with systemic signs is a septic arthritis until it is proved otherwise.",
+        "The joint is aspirated before the antibiotics and then washed.",
+        "The delay in the drainage decides the outcome, because the cartilage is destroyed within days."
+      ],
+      "questions": [
+        "Why is the aspiration done before the antibiotics?",
+        "Why can a septic knee present without a fever?"
+      ]
+    },
+    {
+      "num": 8,
+      "title": "The knee that gives way",
+      "summary": "The knee that gives way is not one diagnosis.<br>The activity that produces the giving way and the moment of the injury separate the three common patterns.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "8.1",
+          "title": "The anterior cruciate pattern",
+          "items": [
+            "The patient describes a twist, a pop and a swelling within hours, and the knee gives way on pivoting.",
+            "The Lachman test is positive, the pivot shift is positive, and the patient may manage daily life but not sport.",
+            "The instability is treated with rehabilitation and with reconstruction when it persists and limits the activity."
+          ]
+        },
+        {
+          "type": "pagebreak"
+        },
+        {
+          "type": "section",
+          "n": "8.2",
+          "title": "The patellar pattern",
+          "items": [
+            "The patient describes the knee giving way while turning, with a pain rather than a pop, and sometimes a dislocation that reduced itself.",
+            "The apprehension test is positive, the J sign is present, and the patella may be high and laterally displaced.",
+            "The treatment is the strengthening of the quadriceps and the rehabilitation of the movement, with surgery for the recurrent dislocation."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.3",
+          "title": "The posterolateral pattern",
+          "items": [
+            "The knee gives way into hyperextension, with a varus thrust in walking.",
+            "The dial test is positive, and there is tenderness over the posterolateral corner.",
+            "It is the injury that is most often missed, and it is the commonest cause of a failed anterior cruciate reconstruction."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the pivot shift",
+          "text": "The abnormal movement of the tibia that appears when a knee with a torn anterior cruciate ligament is extended while it is held in valgus and internal rotation, which shows the functional instability."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pattern",
+            "The mechanism",
+            "The test"
+          ],
+          "rows": [
+            [
+              "Anterior cruciate",
+              "A twist with a pop and a fast swelling",
+              "The Lachman test and the pivot shift"
+            ],
+            [
+              "Patellar",
+              "A turn, with a pain and a feeling of slipping",
+              "The apprehension test and the J sign"
+            ],
+            [
+              "Posterolateral corner",
+              "A hyperextension or a varus blow",
+              "The dial test, and the varus thrust in walking"
+            ],
+            [
+              "Meniscal",
+              "A twist with a click and a lock",
+              "The McMurray test and joint line tenderness"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A knee that gives way on pivoting with a pop and a fast swelling is an anterior cruciate deficiency, with a positive Lachman test and pivot shift.",
+        "A knee that gives way on turning with a pain is patellar instability, with a positive apprehension test.",
+        "A knee that gives way into hyperextension with a varus thrust is a posterolateral corner injury, which is the commonest cause of a failed cruciate reconstruction."
+      ],
+      "questions": [
+        "Why is a posterolateral corner injury the commonest cause of a failed anterior cruciate reconstruction?",
+        "What separates a patellar giving way from an anterior cruciate giving way?"
+      ]
+    },
+    {
+      "num": 9,
+      "title": "The painful swollen calf",
+      "summary": "A painful swollen calf has a short list of serious causes, and the first question is whether the patient can stand on tiptoe.<br>That single question separates the tendon and the muscle from the venous and the arterial causes.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "9.1",
+          "title": "The deep vein thrombosis",
+          "items": [
+            "The calf is painful and swollen, the circumference is increased, and the risk factors are the immobility, the operation, the long flight, the malignancy and the thrombophilia.",
+            "The D-dimer is used to exclude the diagnosis in a patient with a low probability, and the duplex ultrasound shows the clot.",
+            "The anticoagulation is the treatment, and the danger is the pulmonary embolism rather than the leg."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.2",
+          "title": "The other venous cause",
+          "items": [
+            "A ruptured Baker cyst produces a medial popliteal swelling with a calf pain, and it is often mistaken for a deep vein thrombosis.",
+            "The ultrasound shows the cyst and the fluid that has leaked into the calf.",
+            "The treatment is the treatment of the knee, because the cyst is a communication with the joint."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.3",
+          "title": "The questions that separate them",
+          "items": [
+            "The ability to stand on tiptoe separates the tendon and the muscle causes from the venous ones.",
+            "The pulses and the ankle brachial index separate the arterial cause.",
+            "The sensation and the pain on passive stretch separate the compartment syndrome from all of them."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the tennis leg",
+          "text": "A tear of the medial head of the gastrocnemius that produces a sudden pain in the medial calf with a swelling over a day, while the patient can still stand on tiptoe."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Diagnosis",
+            "The key finding",
+            "The test"
+          ],
+          "rows": [
+            [
+              "Deep vein thrombosis",
+              "A painful swollen calf with risk factors",
+              "D-dimer and duplex ultrasound"
+            ],
+            [
+              "Ruptured Baker cyst",
+              "A medial popliteal swelling with calf pain",
+              "Ultrasound"
+            ],
+            [
+              "Tennis leg",
+              "A sudden medial calf pain, still able to stand on tiptoe",
+              "Ultrasound"
+            ],
+            [
+              "Calcaneal tendon rupture",
+              "A blow and a snap, unable to stand on tiptoe",
+              "The Thompson test and a palpable gap"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A painful swollen calf is a deep vein thrombosis until it is excluded.",
+        "The D-dimer excludes it in a low probability patient and the duplex shows the clot.",
+        "A ruptured Baker cyst produces a medial popliteal swelling and is often mistaken for a thrombosis."
+      ],
+      "questions": [
+        "Why can a patient with a tennis leg still stand on tiptoe?",
+        "Why must a deep vein thrombosis be excluded before a calf swelling is treated as a muscle injury?"
+      ]
+    },
+    {
+      "num": 10,
+      "title": "The calf: the muscle, the tendon and the compartment",
+      "summary": "Three structures in the calf produce a sudden pain, and each has a sign that can be found at the bedside.<br>The history alone rarely separates them, so the signs are what the examination is for.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "10.1",
+          "title": "The muscle and the tendon",
+          "items": [
+            "The medial head of the gastrocnemius tears in the middle aged patient who pushes off suddenly, and the pain is in the medial calf.",
+            "The calcaneal tendon ruptures with a blow and a snap, and the patient cannot stand on tiptoe.",
+            "The Thompson test squeezes the calf and looks for the foot to plantarflex, and a foot that does not move means a ruptured tendon."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.2",
+          "title": "The compartment",
+          "items": [
+            "The compartment syndrome produces a pain out of proportion to the injury, a tense compartment and a neurological deficit.",
+            "The pain is worse on the passive stretch of the muscles of the compartment, and the pulses are usually present.",
+            "The pressure measurement confirms it, and the fasciotomy is the treatment."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.3",
+          "title": "Why the three are confused",
+          "items": [
+            "All three produce a painful calf after an activity, and the history alone may not separate them.",
+            "The ability to stand on tiptoe separates the tendon from the other two, and the passive stretch separates the compartment from the muscle tear.",
+            "The ultrasound settles the muscle and the tendon, and the pressure settles the compartment."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the Thompson test",
+          "text": "A test in which the calf is squeezed with the patient prone and the foot should plantarflex, so that a foot which does not move indicates a rupture of the calcaneal tendon."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Cause",
+            "The history",
+            "The bedside sign"
+          ],
+          "rows": [
+            [
+              "Medial head tear",
+              "A sudden push off in a middle aged patient",
+              "Tenderness in the medial calf, and the ability to stand on tiptoe"
+            ],
+            [
+              "Calcaneal tendon rupture",
+              "A blow, a snap and a weak push off",
+              "A positive Thompson test and a palpable gap"
+            ],
+            [
+              "Compartment syndrome",
+              "An injury, a cast or a prolonged pressure",
+              "Pain on passive stretch and a tense compartment"
+            ],
+            [
+              "Deep vein thrombosis",
+              "Immobility, an operation or a flight",
+              "A swollen tender calf with a difference in circumference"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The ability to stand on tiptoe separates the tendon and the muscle causes from the venous ones.",
+        "A tennis leg is a tear of the medial head of the gastrocnemius, and the patient can still stand on tiptoe.",
+        "A calcaneal tendon rupture gives a positive Thompson test and a palpable gap."
+      ],
+      "questions": [
+        "Why does a ruptured calcaneal tendon prevent standing on tiptoe?",
+        "Why are the pulses usually present in a compartment syndrome of the calf?"
+      ]
+    },
+    {
+      "num": 11,
+      "title": "The calf: the arterial cause",
+      "summary": "Intermittent claudication produces a calf pain on walking that is relieved by rest, and it is produced by a stenosis of the arteries above the calf.<br>The pain is in the calf because the patient points at the muscle that is short of blood.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "11.1",
+          "title": "What the patient describes",
+          "items": [
+            "The pain comes on after a fixed distance, it is relieved within a few minutes of standing still, and it does not come on at rest until the disease is severe.",
+            "The distance is recorded, because it is the measure of the severity and the way the treatment is judged.",
+            "The pain is in the calf when the stenosis is in the superficial femoral or the popliteal artery, and in the thigh or the buttock when it is in the iliac artery."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.2",
+          "title": "What the examination finds",
+          "items": [
+            "The pulses are reduced or absent below the stenosis, and the ankle brachial index is below 0.9.",
+            "The skin may be pale and the hair may be lost, and the foot may be cool.",
+            "The duplex shows the stenosis, and the angiography or the computed tomography angiography shows the level."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.3",
+          "title": "Why it is in this lesson",
+          "items": [
+            "The claudication is a calf pain, and it is in the list of the causes of a painful calf because the patient points at the calf.",
+            "It is separated from the other causes by the relation to exercise, the relief by rest, the pulses and the index.",
+            "The anatomy of the arterial tree decides the level of the pain, which is why the femoral, the popliteal and the iliac stenoses produce pain in different places."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: intermittent claudication",
+          "text": "A pain in the muscles of the leg that appears after a fixed distance of walking and is relieved by rest, produced by a stenosis of the arteries that supply them."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Claudication",
+            "Compartment syndrome"
+          ],
+          "rows": [
+            [
+              "Relation to exercise",
+              "Pain after a fixed distance, relieved by rest",
+              "Pain at rest, out of proportion to the injury"
+            ],
+            [
+              "The pulses",
+              "Reduced or absent",
+              "Usually present"
+            ],
+            [
+              "The ankle brachial index",
+              "Below 0.9",
+              "Normal"
+            ],
+            [
+              "The treatment",
+              "Exercise, risk factors and revascularisation",
+              "A fasciotomy"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A compartment syndrome gives pain out of proportion, pain on passive stretch and a neurological deficit, with the pulses usually present.",
+        "The pressure measurement confirms it and the fasciotomy is the treatment.",
+        "The pulses do not exclude it."
+      ],
+      "questions": [
+        "Why does the level of the stenosis decide the site of the claudication pain?",
+        "Why is a normal ankle brachial index not enough to exclude an arterial cause in a diabetic patient?"
+      ]
+    },
+    {
+      "num": 12,
+      "title": "The painful heel",
+      "summary": "The painful heel is localised by the point of the maximal tenderness, because the structures of the heel lie close together and each has its own site.<br>The tenderness is a better guide than the description of the pain.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "12.1",
+          "title": "The plantar surface",
+          "items": [
+            "The plantar fasciitis produces a pain at the medial tuberosity of the calcaneus that is worst with the first steps in the morning.",
+            "The windlass test reproduces it, and the tenderness is at the origin of the fascia rather than over the body of the bone.",
+            "The entrapment of the first branch of the lateral plantar nerve produces a similar pain with a different distribution, and it is distinguished by the electromyography."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.2",
+          "title": "The back of the heel",
+          "items": [
+            "The Achilles tendinopathy produces a pain two to six centimetres above the insertion, with a thickened and tender tendon.",
+            "The retrocalcaneal bursitis produces a pain at the insertion with a swelling of the bursa, and it is worse in shoes with a stiff heel counter.",
+            "The insertional tendinopathy produces a pain exactly at the insertion, and it is separated from the bursitis by the swelling rather than by the pain."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.3",
+          "title": "The bone",
+          "items": [
+            "A calcaneal stress fracture produces a heel pain in the runner or the recruit, with tenderness over the body of the calcaneus.",
+            "The radiograph may be normal at first, and the magnetic resonance imaging shows the oedema.",
+            "The squeeze test of the calcaneus, with the heel squeezed from side to side, reproduces the pain of a stress fracture and not that of a fasciitis."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the windlass test",
+          "text": "A test in which the great toe is extended while the patient stands or the foot is loaded, which reproduces the pain of a plantar fasciitis by tightening the plantar fascia."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Site",
+            "The structure",
+            "The test"
+          ],
+          "rows": [
+            [
+              "The medial tuberosity of the calcaneus",
+              "The plantar fascia",
+              "The windlass test, and the first step in the morning"
+            ],
+            [
+              "Two to six centimetres above the insertion",
+              "The Achilles tendon",
+              "A thickened tendon, and pain on loading"
+            ],
+            [
+              "At the insertion, with a swelling",
+              "The retrocalcaneal bursa",
+              "Tenderness and swelling at the insertion"
+            ],
+            [
+              "The body of the calcaneus",
+              "The bone",
+              "The squeeze test, and oedema on magnetic resonance imaging"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Intermittent claudication is a calf pain after a fixed distance, relieved by rest.",
+        "The pulses are reduced and the ankle brachial index is below 0.9.",
+        "The level of the stenosis decides the site of the pain."
+      ],
+      "questions": [
+        "Why does a calcaneal stress fracture produce tenderness over the body of the bone rather than at the tuberosity?",
+        "Why is the radiograph often normal in a calcaneal stress fracture?"
+      ]
+    },
+    {
+      "num": 13,
+      "title": "The painful forefoot",
+      "summary": "The forefoot has four structures in a small space, and the site of the tenderness separates them.<br>The metatarsal heads, the web space and the first ray each have their own diagnosis.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "13.1",
+          "title": "The metatarsal heads",
+          "items": [
+            "The metatarsalgia produces a diffuse pain under the central metatarsal heads, with callus over the skin.",
+            "The cause is the transfer of load from the first ray or from the lesser toes, and it is treated by the redistribution of the pressure.",
+            "The metatarsal heads are the site of the diabetic ulcer, and the callus is the warning that comes before it."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.2",
+          "title": "The intermetatarsal space",
+          "items": [
+            "The Morton neuroma produces a pain between the third and the fourth metatarsal heads, with a Mulder click.",
+            "The pain radiates into the two toes, and it is worse in a narrow shoe and better when the shoe is removed.",
+            "The tenderness is in the web space rather than over a joint."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.3",
+          "title": "The first ray",
+          "items": [
+            "The hallux valgus produces a pain at the first metatarsophalangeal joint with the deformity, and the pain is on the medial side over the bunion.",
+            "The hallux rigidus produces a pain at the same joint with a loss of dorsiflexion, and the pain is at the end of the range.",
+            "The sesamoids produce a pain under the first metatarsal head, and the tenderness is on the plantar surface rather than on the medial side."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: metatarsalgia",
+          "text": "A diffuse pain under the central metatarsal heads produced by the transfer of load from the first ray or from the lesser toes, with callus over the skin at the site of the pressure."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Site",
+            "The structure",
+            "The test"
+          ],
+          "rows": [
+            [
+              "Under the central metatarsal heads",
+              "The skin and the metatarsal heads",
+              "Callus, and pain on direct pressure"
+            ],
+            [
+              "Between the third and fourth metatarsal heads",
+              "The plantar digital nerve",
+              "The Mulder click, and tenderness in the web space"
+            ],
+            [
+              "The medial side of the first metatarsophalangeal joint",
+              "The bunion and the joint",
+              "The deformity, and pain on the medial eminence"
+            ],
+            [
+              "Under the first metatarsal head",
+              "The sesamoids",
+              "Plantar tenderness, and pain on dorsiflexion of the toe"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The painful heel is localised by the point of the maximal tenderness.",
+        "Plantar fasciitis is at the medial tuberosity and worst with the first steps in the morning, and the windlass test reproduces it.",
+        "A calcaneal stress fracture is tender over the body of the calcaneus, with a normal radiograph at first and oedema on magnetic resonance imaging."
+      ],
+      "questions": [
+        "Why does the Morton neuroma hurt in the third web space rather than over a joint?",
+        "What does the callus under a metatarsal head warn of in a diabetic foot?"
+      ]
+    },
+    {
+      "num": 14,
+      "title": "The stress fracture",
+      "summary": "A stress fracture is a crack in a bone that has been loaded repeatedly rather than injured once, and its radiograph is often normal at first.<br>The history of pain on exercise is the finding that suggests it.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "14.1",
+          "title": "Where they occur",
+          "items": [
+            "The metatarsals, the calcaneus and the tibia are the common sites in runners and in recruits.",
+            "The second and third metatarsals are the commonest in the foot, and the femoral neck and the pelvis occur in the same population.",
+            "The bone fails where the load is highest and the bone is weakest, which is why the site records the activity."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.2",
+          "title": "How they present",
+          "items": [
+            "The pain comes on with exercise and is relieved by rest at first, and later it is present at rest.",
+            "There is a point of tenderness over the bone, and the swelling may be present.",
+            "The radiograph is normal for two to three weeks, and the magnetic resonance imaging shows the oedema from the first days."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.3",
+          "title": "The ones that matter",
+          "items": [
+            "A stress fracture of the fifth metatarsal at the base, in the Jones area, heals slowly because the blood supply there is poor.",
+            "A stress fracture of the anterior tibial cortex can progress to a complete fracture, and it is treated with rest and, sometimes, with a nail.",
+            "A stress fracture of the femoral neck can displace, and the displacement is the complication that changes the outcome."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: a stress fracture",
+          "text": "A fracture produced by repeated loading of a bone that has not adapted to it, which presents with pain on exercise and a normal radiograph at first."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "A stress fracture",
+            "A traumatic fracture"
+          ],
+          "rows": [
+            [
+              "The history",
+              "Pain with exercise over weeks",
+              "A single injury"
+            ],
+            [
+              "The radiograph at first",
+              "Normal",
+              "Shows the fracture"
+            ],
+            [
+              "The magnetic resonance imaging",
+              "Oedema from the first days",
+              "Shows the fracture line"
+            ],
+            [
+              "The treatment",
+              "Rest and a change of load",
+              "Immobilisation or fixation"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The painful forefoot is separated by the site of the tenderness.",
+        "A Morton neuroma is in the third web space with a Mulder click.",
+        "Metatarsalgia is diffuse under the central heads with callus, and hallux valgus and rigidus are at the first joint."
+      ],
+      "questions": [
+        "Why is the radiograph normal in the first two weeks of a stress fracture?",
+        "Why does a stress fracture of the fifth metatarsal base heal slowly?"
+      ]
+    },
+    {
+      "num": 15,
+      "title": "The diabetic foot and the neuropathy",
+      "summary": "The diabetic foot is the combined failure of the nerves, the vessels and the skin, and the neuropathy is the part that allows the damage to happen without pain.<br>The loss of the warning is what makes the other two dangerous.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "15.1",
+          "title": "The sensory loss",
+          "items": [
+            "The loss is in a stocking distribution, and it begins at the toes and moves proximally.",
+            "The examination uses the ten gram monofilament, the vibration sense and the ankle reflex.",
+            "A patient who cannot feel the monofilament has lost the warning that protects the foot from an ulcer."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "15.2",
+          "title": "The motor loss",
+          "items": [
+            "The motor neuropathy weakens the intrinsic muscles of the sole, so the toes claw and the metatarsal heads become prominent.",
+            "The prominent head takes the whole load, the skin over it thickens into a callus, and the callus breaks down into an ulcer.",
+            "The classic site is under the first metatarsal head, and the site of the ulcer maps to the bone beneath it."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "15.3",
+          "title": "The autonomic loss",
+          "items": [
+            "The autonomic neuropathy removes the sweating of the skin, so the skin becomes dry and cracks.",
+            "The cracks become the entry point of an infection, and the infection in a foot without sensation can spread before it is noticed.",
+            "The warmth of the foot is lost, and the skin between the toes becomes macerated."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the protective sensation",
+          "text": "The sensation of the sole that warns the patient of pressure, heat and injury, whose loss in a neuropathy allows an ulcer to develop without pain."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Component",
+            "What is lost",
+            "What follows"
+          ],
+          "rows": [
+            [
+              "Sensory neuropathy",
+              "The protective sensation",
+              "An ulcer that the patient did not feel"
+            ],
+            [
+              "Motor neuropathy",
+              "The intrinsic muscles of the sole",
+              "Claw toes, prominent metatarsal heads and callus"
+            ],
+            [
+              "Autonomic neuropathy",
+              "The sweating of the skin",
+              "Dry cracked skin and an entry point for infection"
+            ],
+            [
+              "The combination",
+              "All three",
+              "A foot that is damaged without pain"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A stress fracture is produced by repeated loading and its radiograph is normal for two to three weeks.",
+        "The magnetic resonance imaging shows the oedema from the first days.",
+        "The fifth metatarsal base and the anterior tibial cortex are the ones that heal slowly or progress."
+      ],
+      "questions": [
+        "Why does the sensory loss of a diabetic neuropathy begin at the toes?",
+        "Why does a claw toe lead to an ulcer under a metatarsal head?"
+      ]
+    },
+    {
+      "num": 16,
+      "title": "The diabetic foot and the ischaemia",
+      "summary": "The ischaemia of the diabetic foot comes from the disease of the arteries of the leg and of the microcirculation, and it decides whether an ulcer can heal.<br>An ulcer that is not perfused cannot heal whatever else is done.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "16.1",
+          "title": "The arterial disease",
+          "items": [
+            "The posterior tibial and the dorsalis pedis arteries are affected, and the disease is often below the knee and in the smaller vessels.",
+            "The pulses are reduced or absent, and the foot is cool.",
+            "The ankle brachial index may be falsely high because the arteries are calcified, so the toe pressure and the transcutaneous oximetry are the more reliable measures."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "16.2",
+          "title": "The ulcer",
+          "items": [
+            "The ulcer is most often plantar under the first metatarsal head, at the site of the highest pressure.",
+            "It is classified by its depth, by the presence of the infection and by the ischaemia, and each of the three changes the treatment.",
+            "The treatment is the offloading, the debridement and the antibiotics, with the revascularisation when the ischaemia is present."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "16.3",
+          "title": "The order of the treatment",
+          "items": [
+            "The infection is treated first when it is present, because it can spread within hours.",
+            "The ischaemia is corrected next, because an ulcer that is not perfused cannot heal whatever else is done.",
+            "The pressure is redistributed throughout, because the ulcer recurs at the same site if the load is unchanged."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the offloading of a diabetic ulcer",
+          "text": "The redistribution of the pressure away from the ulcer, with a cast, a boot or an insole, which is necessary because the ulcer recurs at the same site if the load is unchanged."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "A neuropathic ulcer",
+            "An ischaemic ulcer"
+          ],
+          "rows": [
+            [
+              "The site",
+              "Under a metatarsal head, at a pressure point",
+              "The toes, the heel or the margins of the foot"
+            ],
+            [
+              "The pain",
+              "Absent",
+              "Severe"
+            ],
+            [
+              "The pulses",
+              "Present",
+              "Absent or weak"
+            ],
+            [
+              "The treatment",
+              "Offloading and debridement",
+              "Revascularisation first"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The neuropathy of the diabetic foot removes the protective sensation, weakens the intrinsic muscles and dries the skin.",
+        "The claw toes make the metatarsal heads prominent and the ulcer forms under the first head.",
+        "The monofilament is the test that finds the foot at risk."
+      ],
+      "questions": [
+        "Why is an ischaemic ulcer unlikely to heal with offloading alone?",
+        "Why is a high ankle brachial index unreliable in a diabetic foot?"
+      ]
+    },
+    {
+      "num": 17,
+      "title": "The Charcot foot",
+      "summary": "The Charcot foot is the destruction of a foot that has lost its sensation, and it is the most dramatic consequence of the neuropathy.<br>The bones break and collapse while the patient feels nothing.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "17.1",
+          "title": "What happens",
+          "items": [
+            "The loss of sensation and of muscle tone allows repeated microtrauma to the bones of the midfoot.",
+            "The bones fracture and collapse, the arch falls, and the foot becomes a rocker bottom deformity.",
+            "The skin over the collapsed bones is at risk, and the ulcer that follows is deep and hard to heal."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "17.2",
+          "title": "The two phases",
+          "items": [
+            "The acute phase is warm, swollen and red, and it is often mistaken for an infection or a deep vein thrombosis.",
+            "The chronic phase is the deformed but quiet foot, with the rocker bottom and the prominent bones.",
+            "The difference between the two phases is the temperature and the activity on the imaging, and it decides the treatment."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "17.3",
+          "title": "What is done",
+          "items": [
+            "The acute phase is treated with immobilisation and offloading in a cast, because the bones are soft and the deformity forms while they are loaded.",
+            "The infection is excluded by the aspiration and the imaging, because the two can look the same.",
+            "The chronic phase is treated with a protective shoe or an orthosis, and the surgery is reserved for the foot that cannot be fitted."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the Charcot foot",
+          "text": "The destruction and collapse of the bones of a foot that has lost its protective sensation, which produces a rocker bottom deformity and a deep ulcer over the collapsed bones."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "The acute Charcot foot",
+            "An infection of the foot"
+          ],
+          "rows": [
+            [
+              "The temperature",
+              "Warm, often more than two degrees above the other side",
+              "Warm"
+            ],
+            [
+              "The white cell count",
+              "Usually normal",
+              "Usually raised"
+            ],
+            [
+              "The radiograph at first",
+              "Normal, or a subtle fragmentation",
+              "Normal, or a soft tissue swelling"
+            ],
+            [
+              "The magnetic resonance imaging",
+              "Oedema and fragmentation without a collection",
+              "Oedema with a collection or an abscess"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The ischaemia of the diabetic foot is often below the knee and the ankle brachial index may be falsely high.",
+        "An ischaemic ulcer needs revascularisation before it can heal.",
+        "The order of treatment is the infection, then the ischaemia, then the pressure."
+      ],
+      "questions": [
+        "Why is the acute Charcot foot often mistaken for an infection?",
+        "Why is the acute Charcot foot immobilised in a cast?"
+      ]
+    },
+    {
+      "num": 18,
+      "title": "The emergencies and the puzzles",
+      "summary": "Every case in this part is either an emergency or a puzzle, and the first decision is which of the two is in front of you.<br>The emergencies are treated in hours and the puzzles are worked through in order.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "18.1",
+          "title": "The emergencies",
+          "items": [
+            "An open fracture, a compartment syndrome, a septic joint, a dislocated joint, an ischaemic limb and a limb with a new nerve palsy are the emergencies of this part.",
+            "Each of them threatens tissue that cannot be replaced: the bone, the muscle, the cartilage, the joint surface, the skin and the nerve.",
+            "Each of them is recognised by a sign that is present before the imaging, which is why the examination comes first."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "18.2",
+          "title": "The puzzles",
+          "items": [
+            "The chronic heel pain, the knee that gives way, the calf that aches on walking and the foot that is numb are the puzzles of this part.",
+            "Each of them has several causes that look alike, and each is solved by the localisation rather than by a single test.",
+            "The puzzles can wait a week, and the waiting is what allows the examination to be repeated and the reasoning to be checked."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "18.3",
+          "title": "The rule of the tissue at risk",
+          "items": [
+            "The time allowed is set by the tissue that will be lost, and not by the severity of the symptom that the patient describes.",
+            "Muscle and nerve tolerate a few hours of ischaemia, cartilage a few days of infection, and the skin over a pressure point a few weeks of load.",
+            "That single rule decides the order of the work in every clinic, and it is the reason the same five steps are used in a different rhythm for each patient."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the tissue at risk",
+          "text": "The structure that will be lost if the treatment is delayed, which sets the time allowed for the diagnosis and the treatment of each presentation."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Presentation",
+            "Emergency or puzzle",
+            "The time allowed"
+          ],
+          "rows": [
+            [
+              "An open tibial fracture",
+              "Emergency",
+              "Hours, for the antibiotic and the debridement"
+            ],
+            [
+              "A compartment syndrome",
+              "Emergency",
+              "Hours, before the muscle and the nerve die"
+            ],
+            [
+              "A septic knee",
+              "Emergency",
+              "Hours to a day, before the cartilage is destroyed"
+            ],
+            [
+              "A dislocated knee with a pulseless foot",
+              "Emergency",
+              "Immediately, for the artery and the nerve"
+            ],
+            [
+              "Chronic plantar heel pain",
+              "Puzzle",
+              "Weeks, with the examination and the response to treatment"
+            ],
+            [
+              "A knee that gives way on sport",
+              "Puzzle",
+              "Weeks, with the tests and the imaging"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The acute Charcot foot is warm, swollen and red and is often mistaken for an infection.",
+        "The bones are soft, so it is immobilised in a cast until they consolidate.",
+        "The chronic foot is deformed into a rocker bottom and is treated with a protective shoe."
+      ],
+      "questions": [
+        "Why does the tissue at risk decide the urgency rather than the severity of the symptoms?",
+        "Why are the puzzles allowed to wait a week?"
+      ]
+    },
+    {
+      "num": 19,
+      "title": "The part as one system",
+      "summary": "The knee, the leg and the foot are one system, and the clinical lessons of this part are the anatomy applied to the patient in front of you.<br>The five steps are the thread that runs through all of them.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "19.1",
+          "title": "The structure",
+          "items": [
+            "The tibia, the fibula and the bones of the foot explain the structure, and the knee explains the movement and the stability.",
+            "The muscles of the leg are arranged in four compartments with their own nerves and vessels, and the arrangement is the key to the weak muscle, the sensory loss and the fasciotomy.",
+            "The sole adds the intrinsic muscles that stabilise the toes and the arches that make the foot a spring."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "19.2",
+          "title": "The method",
+          "items": [
+            "The mechanism narrows the list, the pattern records what has to be explained, the localisation chooses one level, the confirmation tests it and the plan follows.",
+            "The same five steps answer the swollen knee, the locked knee, the painful calf and the painful heel, which is why they are taught together.",
+            "The habit is the point of the part, because the habit is what transfers to the next patient."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "19.3",
+          "title": "The tools",
+          "items": [
+            "The Lachman test, the pivot shift, the McMurray test and the dial test are the knee.",
+            "The Thompson test, the passive stretch, the ankle brachial index and the duplex are the leg.",
+            "The monofilament, the windlass test, the Mulder click and the point of maximal tenderness are the foot."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the clinical correlation",
+          "text": "The step in which the anatomy of a region is turned into the examination, the test and the plan for the patient in front of you, and not into a list of structures to be memorised."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Region",
+            "The question",
+            "The test that answers it"
+          ],
+          "rows": [
+            [
+              "The knee",
+              "Is the joint filled with blood, and is it stable",
+              "The timing of the swelling, the Lachman test and the pivot shift"
+            ],
+            [
+              "The leg",
+              "Is the swelling venous, muscular, tendinous or fascial",
+              "The ability to stand on tiptoe, the pulses and the pressure"
+            ],
+            [
+              "The foot",
+              "Which structure is tender",
+              "The point of maximal tenderness, the monofilament and the Mulder click"
+            ],
+            [
+              "The whole part",
+              "What is the mechanism and the level",
+              "The five steps, from the mechanism to the plan"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Every case is either an emergency or a puzzle.",
+        "An open fracture, a compartment syndrome, a septic joint, a dislocation, an ischaemic limb and a new nerve palsy are the emergencies.",
+        "The tissue at risk sets the time allowed, and not the severity of the symptom."
+      ],
+      "questions": [
+        "Why are the five steps the same in the knee, the leg and the foot?",
+        "What is the point of learning the tests as a group for each region?"
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "part": 1,
+      "title": "The method",
+      "answers": [
+        "Because it is known from the history before the patient is touched, and it removes most of the impossible diagnoses before any test is ordered.",
+        "Because an image answers the question it is asked, so an image ordered without a localisation produces a finding that cannot be placed and a plan that cannot be justified."
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The pattern and the localisation",
+      "answers": [
+        "Because a lesion that should have produced a sign and did not is probably not the lesion, so the absence of a finding is evidence in the same way as its presence.",
+        "By the swelling of the leg and the pain on passive stretch, which belong to the compartment and not to the nerve."
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Confirmation and the plan",
+      "answers": [
+        "Because it adds a cost and a delay without changing what is done for the patient, and an unexpected finding in it can start a search that the anatomy does not support.",
+        "The reasoning is revised, starting from the pattern and looking for a second lesion, because a result that does not fit is evidence that the localisation was wrong."
+      ]
+    },
+    {
+      "part": 4,
+      "title": "The swollen knee and the timing",
+      "answers": [
+        "Because blood fills the joint as soon as a vessel in the capsule, the fat pad or the bone bleeds, while a synovial effusion is produced slowly by the inflamed lining.",
+        "Because it relieves the pain and allows the ligaments to be examined while the knee can still be moved, and the examination at that moment cannot be repeated later."
+      ]
+    },
+    {
+      "part": 5,
+      "title": "The bursae and the joint",
+      "answers": [
+        "Because the prepatellar bursa is separate from the joint, so its fluid lies in front of the patella and cannot be displaced into the joint by the examining hand.",
+        "Because a septic joint destroys the cartilage within days, so a bursitis treated as a joint or a joint treated as a bursitis both end badly."
+      ]
+    },
+    {
+      "part": 6,
+      "title": "The locked knee",
+      "answers": [
+        "Because the block is mechanical, so no exercise can remove the fragment that lies between the surfaces, and the knee loses extension while it waits.",
+        "By the block to extension rather than a pain at the end of the range, and by the persistence of the block when the patient is relaxed or anaesthetised."
+      ]
+    },
+    {
+      "part": 7,
+      "title": "The septic knee",
+      "answers": [
+        "Because the antibiotics reduce the number of organisms in the fluid, so a sample taken afterwards may not grow the organism and the treatment has to be chosen blind.",
+        "Because the elderly, the patient on steroids and the patient with rheumatoid disease may not mount a systemic response, so the local signs and the joint fluid are more reliable than the temperature."
+      ]
+    },
+    {
+      "part": 8,
+      "title": "The knee that gives way",
+      "answers": [
+        "Because a knee whose posterolateral corner is torn remains unstable in rotation after the cruciate is reconstructed, so the graft is loaded abnormally and fails.",
+        "The patellar pattern produces a pain rather than a pop, appears on turning rather than on pivoting, and is reproduced by the apprehension test rather than by the Lachman test."
+      ]
+    },
+    {
+      "part": 9,
+      "title": "The painful swollen calf",
+      "answers": [
+        "Because the soleus and the lateral head of the gastrocnemius are intact, so the calf can still plantarflex the ankle against the body weight.",
+        "Because the clot can break away and travel to the lung as a pulmonary embolism, so a missed thrombosis is a risk to life and not only to the leg."
+      ]
+    },
+    {
+      "part": 10,
+      "title": "The calf: the muscle, the tendon and the compartment",
+      "answers": [
+        "Because the calf can no longer pull on the calcaneus, so the ankle cannot be plantarflexed against the body weight.",
+        "Because the pressure that stops the flow is the pressure inside the compartment, which is higher than the capillary pressure but lower than the pressure in the main artery."
+      ]
+    },
+    {
+      "part": 11,
+      "title": "The calf: the arterial cause",
+      "answers": [
+        "Because the muscles that are supplied by the narrowed artery are the ones that become ischaemic during exercise, so the pain appears in their territory.",
+        "Because the arteries are often calcified and cannot be compressed by the cuff, so the index is falsely high and a toe pressure is needed."
+      ]
+    },
+    {
+      "part": 12,
+      "title": "The painful heel",
+      "answers": [
+        "Because the fracture line lies in the cancellous bone of the calcaneal body, while the plantar fascia pulls on the tuberosity, so the two points are different.",
+        "Because the fracture begins as a fine crack in the cancellous bone that does not show until the bone reacts around it, which takes two to three weeks."
+      ]
+    },
+    {
+      "part": 13,
+      "title": "The painful forefoot",
+      "answers": [
+        "Because the nerve is compressed between the third and fourth metatarsal heads under the deep transverse ligament, so the tenderness is in the space and not on a joint line.",
+        "That the load is concentrated over that bone, so the skin there will break down into an ulcer if the pressure is not redistributed."
+      ]
+    },
+    {
+      "part": 14,
+      "title": "The stress fracture",
+      "answers": [
+        "Because the crack is fine and the bone has not yet reacted around it, so the new bone that makes it visible on the film has not formed.",
+        "Because the blood supply of that part of the bone is poor, so the callus forms slowly and the fracture can progress to a non-union."
+      ]
+    },
+    {
+      "part": 15,
+      "title": "The diabetic foot and the neuropathy",
+      "answers": [
+        "Because the longest nerve fibres are affected first, and the fibres that reach the toes are the longest in the body.",
+        "Because the extended metatarsophalangeal joint lifts the toe and pulls the fat pad forward, so the head of the metatarsal stands below the others and takes the whole load."
+      ]
+    },
+    {
+      "part": 16,
+      "title": "The diabetic foot and the ischaemia",
+      "answers": [
+        "Because the tissue is not perfused, so there is no blood supply to bring the cells and the oxygen that healing needs.",
+        "Because the arteries are calcified and resist compression by the cuff, so the index reflects the stiffness of the wall rather than the pressure of the blood."
+      ]
+    },
+    {
+      "part": 17,
+      "title": "The Charcot foot",
+      "answers": [
+        "Because it is warm, swollen and red, and the two conditions share those signs in a foot that cannot feel pain, so the imaging and the aspiration are needed to separate them.",
+        "Because the bones are soft and the deformity forms while they are loaded, so the foot has to be kept still and off the ground until the bones have consolidated."
+      ]
+    },
+    {
+      "part": 18,
+      "title": "The emergencies and the puzzles",
+      "answers": [
+        "Because a patient can be in severe pain from a condition that will not damage anything, and in mild pain from a compartment that will lose its muscle within hours.",
+        "Because nothing in them is being destroyed by the delay, so the examination can be repeated and the reasoning checked before an operation or a long treatment is started."
+      ]
+    },
+    {
+      "part": 19,
+      "title": "The part as one system",
+      "answers": [
+        "Because they depend on the method rather than on the region, so the same order of reasoning works wherever the lesion is.",
+        "Because each test answers a question about one structure, so the group covers the region and the examiner can choose the test that the pattern demands."
+      ]
+    }
+  ],
+  "answer_intro": "Each group gives the anatomical explanation for the two self-test questions in its part."
+}

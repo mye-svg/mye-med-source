@@ -1,0 +1,1393 @@
+{
+ "meta": {
+  "subject": "MSK",
+  "chapter": "Physiology",
+  "chapter_no": 2,
+  "part": 3,
+  "part_lessons": 18,
+  "lesson": 9,
+  "title": "Injury Prevention and Joint Health",
+  "footer_left": "MYE_N  MSK ch2 p3 L9"
+ },
+ "contents": [
+  [
+   "1 What the evidence supports",
+   "8 Body weight and joint load"
+  ],
+  [
+   "2 Warm-up: mechanism and evidence",
+   "9 The cumulative arithmetic of daily load"
+  ],
+  [
+   "3 Muscle balance and dynamic stability",
+   "10 Exercise in osteoarthritis"
+  ],
+  [
+   "4 Proprioception and the recurrent sprain",
+   "11 Falls in older adults"
+  ],
+  [
+   "5 Load management",
+   "12 Prevention that works"
+  ],
+  [
+   "6 Low energy availability",
+   "13 Putting prevention together"
+  ],
+  [
+   "7 Bone and the energy deficit",
+   "14 Screening and the pre-participation question"
+  ]
+ ],
+ "intro_box": {
+  "kind": "def",
+  "label": "How to use this lesson",
+  "text": "This lesson takes injury prevention and joint health in 14 parts. Each part ends with two questions, and the answers are grouped at the end."
+ },
+ "answer_intro": "The answers are grouped by part, in the order the parts appear.",
+ "parts": [
+  {
+   "num": 1,
+   "title": "What the evidence supports",
+   "summary": "Injury prevention is a set of interventions with different strengths of evidence. Knowing which are supported is what separates a programme from a habit.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "1.1",
+     "title": "The problem with intuition",
+     "items": [
+      "<b>Practice is not proof.</b> Warming up before exercise is advocated in injury prevention programmes, but that advocacy is based on limited clinical evidence [WU].",
+      "<b>The question can be tested.</b> Randomised controlled trials have investigated whether warming up reduces injury risk [WU].",
+      "<b>So ask for the trial.</b> A prevention measure is a claim, and a claim has a study behind it or it does not [WU]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.2",
+     "title": "What a review found",
+     "items": [
+      "<b>Five trials of high quality.</b> Five studies reporting sufficient data on warming up and injury risk were of high quality [WU].",
+      "<b>Three positive, two null.</b> Three found a warm-up significantly reduced injury risk, and two found no significant reduction [WU].",
+      "<b>The conclusion was cautious.</b> There was insufficient evidence to endorse or discontinue routine warm-up, though the weight of evidence favoured a decreased risk [WU]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.3",
+     "title": "How to hold that",
+     "items": [
+      "<b>Direction versus certainty.</b> The direction of the effect and the certainty of it are separate statements [WU].",
+      "<b>Say which one you mean.</b> Recommending a warm-up as probable benefit is honest; calling it proven is not [WU].",
+      "<b>Keep the mechanism separate.</b> A plausible mechanism does not upgrade the evidence for the outcome [WU]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.4",
+     "title": "Why prevention is hard to study",
+     "items": [
+      "<b>The outcome is rare and delayed.</b> Injuries are infrequent events, so a trial needs many participants and long follow-up [WU].",
+      "<b>Programmes are bundles.</b> A warm-up is rarely tested alone, which makes the contribution of each part hard to isolate [WU].",
+      "<b>So prevention advice carries uncertainty.</b> That is a property of the field rather than a failure of any one study [WU]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.5",
+     "title": "What a prevention claim owes the reader",
+     "items": [
+      "<b>The mechanism and the trial.</b> Say how a measure could work, then say what was found when it was tested [WU].",
+      "<b>The size of the evidence.</b> One trial, five trials and a meta-analysis are different weights of claim [WU].",
+      "<b>The reader's next step.</b> A claim that cannot be acted on is a fact rather than advice [FP]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Statement",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "Warm-up reduces injury risk",
+       "Weight of evidence favours it, certainty is low"
+      ],
+      [
+       "Routine warm-up is proven",
+       "Not supported by the review"
+      ],
+      [
+       "A plausible mechanism",
+       "Does not establish the outcome"
+      ],
+      [
+       "Prevention trials",
+       "Need large samples and long follow-up"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Warm-up evidence is positive in direction but limited in certainty.",
+    "Mechanism and outcome evidence are separate claims.",
+    "Prevention trials are hard because injuries are rare events."
+   ],
+   "questions": [
+    "What did the review of warm-up trials conclude?",
+    "Why does a plausible mechanism not settle whether a warm-up prevents injury?"
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Warm-up: mechanism and evidence",
+   "summary": "Warming up changes the state of the tissue before the load arrives. The mechanism is real, and the evidence for the outcome is weaker than the mechanism.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "2.1",
+     "title": "What warming changes",
+     "items": [
+      "<b>Tissue state, not tissue strength.</b> A viscoelastic tissue's response depends on its time and history, so the cycles before an effort change the tissue being loaded [LT].",
+      "<b>Rate dependence.</b> The same tissue loaded at different rates reaches a different stress for the same strain, so the rate of the first load matters [LT].",
+      "<b>So the warm-up is a rehearsal.</b> It is the tissue meeting the movement before the movement counts [LT]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.2",
+     "title": "What it does not do",
+     "items": [
+      "<b>It does not build capacity.</b> A single session does not add collagen, bone or mitochondria [AA].",
+      "<b>It does not remove the need for progression.</b> Load still has to rise at the speed the tissue can adapt [SF].",
+      "<b>It does not replace technique.</b> The warm-up prepares the tissue for the demand, it does not change the demand [WU]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.3",
+     "title": "The evidence line",
+     "items": [
+      "<b>Direction favourable.</b> Three of five high-quality trials found a significant reduction in injury risk with a warm-up [WU].",
+      "<b>Not conclusive.</b> Two found no significant effect, and the review could not endorse or discontinue the practice [WU].",
+      "<b>So quote it as it is.</b> A probable benefit with limited certainty is the accurate description [WU]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.4",
+     "title": "Designing one anyway",
+     "items": [
+      "<b>Specific to the session.</b> The rehearsal should resemble the demand that follows [LT].",
+      "<b>Progressive.</b> Intensity rises through the warm-up rather than starting at the working level [LT].",
+      "<b>Honest about the endpoint.</b> The aim is prepared tissue, not a proven reduction in injuries [WU]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.5",
+     "title": "How to describe a warm-up honestly",
+     "items": [
+      "<b>Mechanism, then evidence.</b> Say what the warm-up changes in the tissue, then say what the trials found about injury [LT].",
+      "<b>Give the strength.</b> Favourable but not conclusive is the accurate description of the current evidence [WU].",
+      "<b>Give the alternative.</b> If a patient wants certainty, say that the certainty is not available rather than implying it [WU]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Claim",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "The warm-up changes tissue state",
+       "Supported by rate and history dependence"
+      ],
+      [
+       "The warm-up builds capacity",
+       "Not supported; that takes weeks"
+      ],
+      [
+       "The warm-up reduces injury",
+       "Favoured by the evidence, not proven"
+      ],
+      [
+       "The warm-up replaces progression",
+       "Not supported"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Warming up changes the state of a viscoelastic tissue.",
+    "It does not build capacity or replace progression.",
+    "The outcome evidence is favourable but not conclusive."
+   ],
+   "questions": [
+    "How does a warm-up change a tissue without changing its strength?",
+    "Why is a warm-up not a substitute for progressive loading?"
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Muscle balance and dynamic stability",
+   "summary": "A joint is held by its surfaces, its ligaments and the muscles that cross it. The muscular contribution is the one that can be trained.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "3.1",
+     "title": "What stabilises a joint",
+     "items": [
+      "<b>Three contributors.</b> The main contributors to ankle stability are the articular surfaces, the ligamentous complex and the musculature, which allows dynamic stabilisation of the joint [LA].",
+      "<b>The muscles are the trainable part.</b> Surfaces and ligaments are given, while the muscular contribution responds to training [LA].",
+      "<b>So balance is a programme target.</b> The word balance describes a relationship between muscles, not a property of one [LA]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.2",
+     "title": "What goes wrong",
+     "items": [
+      "<b>Ligaments heal long.</b> Ligaments often heal in an elongated position, which is plastic deformation and reduces their ability to provide restraint [LA].",
+      "<b>So the passive restraint is reduced permanently.</b> The joint then depends more on the muscles that cross it [LA].",
+      "<b>That is why strength work follows injury.</b> It is replacing a lost passive contribution with an active one [LA]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.3",
+     "title": "Load sharing at the knee",
+     "items": [
+      "<b>The joint carries multiples of body weight.</b> The peak load through the knee in walking is two to three times body weight [KB].",
+      "<b>And it is shared unequally.</b> The medial compartment bears 60 to 80 per cent of the load [KB].",
+      "<b>So a muscle that controls alignment changes the share.</b> Balance is a load-distribution question as well as a stability one [KB]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.4",
+     "title": "Reading a balance claim",
+     "items": [
+      "<b>Ask which joint.</b> The muscles that stabilise an ankle are not the muscles that stabilise a knee [LA].",
+      "<b>Ask which direction.</b> Stability is direction specific, and so is the muscle that provides it [LA].",
+      "<b>Ask what was measured.</b> Strength, balance and injury rate are three different outcomes [WU]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.5",
+     "title": "What a strength programme is replacing",
+     "items": [
+      "<b>Passive restraint, replaced by active.</b> When a ligament heals elongated, the muscle that crosses the joint becomes the restraint that can still be trained [LA].",
+      "<b>So the target is control, not size.</b> The question is whether the muscle can act at the moment the joint is challenged [LA].",
+      "<b>And the direction matters.</b> A muscle trained in one direction does not defend the joint in another [LA]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Contributor",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "Articular surfaces",
+       "Given, not trainable"
+      ],
+      [
+       "Ligaments",
+       "Passive restraint, heals elongated"
+      ],
+      [
+       "Musculature",
+       "Dynamic stabilisation, trainable"
+      ],
+      [
+       "Alignment",
+       "Sets how load is shared across the joint"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Stability comes from surfaces, ligaments and muscles.",
+    "Ligaments heal elongated, so the muscular role grows after injury.",
+    "Muscle balance is a load-distribution question as well as a stability one."
+   ],
+   "questions": [
+    "Which contributor to joint stability can be trained, and why does it matter more after an injury?",
+    "Why is muscle balance a load-distribution question at the knee?"
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Proprioception and the recurrent sprain",
+   "summary": "A sprained ankle often sprains again. The reason is a deficit in the sense of joint position rather than a failure of healing.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "4.1",
+     "title": "The two kinds of instability",
+     "items": [
+      "<b>Mechanical instability.</b> This arises from acute injury or chronic repetitive stress that attenuates and alters the mechanical structures of the ligaments [LA].",
+      "<b>Functional instability.</b> This is the feeling of instability or recurrent symptomatic sprains due to proprioceptive deficits [LA].",
+      "<b>They can coexist.</b> A patient can have a loose ligament and a poor position sense at the same time [LA]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.2",
+     "title": "Why it recurs",
+     "items": [
+      "<b>The restraint is altered.</b> Ligaments heal elongated, and plastic deformation reduces their ability to provide restraint [LA].",
+      "<b>The sense is altered.</b> Functional instability is defined by proprioceptive deficit rather than by laxity [LA].",
+      "<b>So the same injury repeats.</b> The joint that gives way on uneven terrain is describing a control problem [LA]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.3",
+     "title": "What the patient reports",
+     "items": [
+      "<b>Giving way.</b> Patients report repeated episodes of the ankle giving way on uneven terrain, or a feeling of looseness [LA].",
+      "<b>Activity avoidance.</b> They may become especially mindful of activities where they expect injury [LA].",
+      "<b>Pain is not the chief complaint.</b> Instability is the presenting problem, and pain is usually secondary [LA]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.4",
+     "title": "Reading a recurrence claim",
+     "items": [
+      "<b>Ask which instability.</b> Mechanical and functional instability are examined differently [LA].",
+      "<b>Ask what was tested.</b> The anterior drawer and talar tilt examine the ligaments, while a proprioceptive deficit needs its own assessment [LA].",
+      "<b>Ask what is being trained.</b> Strength, balance and position sense are separate targets [LA]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Type",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "Mechanical instability",
+       "Ligament attenuation or elongation"
+      ],
+      [
+       "Functional instability",
+       "Proprioceptive deficit, giving way"
+      ],
+      [
+       "Anterior drawer",
+       "Examines the lateral ligaments"
+      ],
+      [
+       "Talar tilt",
+       "Examines the calcaneofibular ligament"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Functional instability is a proprioceptive deficit.",
+    "Ligaments heal elongated, reducing passive restraint.",
+    "Mechanical and functional instability are assessed differently."
+   ],
+   "questions": [
+    "What distinguishes functional from mechanical ankle instability?",
+    "Why does an ankle sprain tend to recur?"
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Load management",
+   "summary": "Most overuse injury is an error of load rather than an accident. The tissue is not weak; the increase was faster than it could answer.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "5.1",
+     "title": "The mechanism",
+     "items": [
+      "<b>Repeated stress, microscopic damage.</b> Stress fractures occur when bone is subjected to repeated mechanical stress that produces microscopic fractures [SF].",
+      "<b>It follows a rise.</b> They often occur when the frequency or degree of physical activity is significantly increased [SF].",
+      "<b>Persistence finishes it.</b> If the activity continues, the microfractures progress until the bone fractures [SF]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/load-vs-capacity.png",
+     "num": "5.1",
+     "width": "836px",
+     "caption": "Load and capacity drawn against time: the load line rises in steps as training increases, the capacity curve follows it with a lag because tissue adaptation takes weeks to months, and the shaded band between them marks the interval in which load is above capacity and damage accumulates (section 5.1).",
+     "takeaway": "Injury sits where the load line is above the capacity curve, so the rate of the rise matters as much as its size."
+    },
+    {
+     "type": "section",
+     "n": "5.2",
+     "title": "The timetable",
+     "items": [
+      "<b>Repair takes months.</b> The normal remodelling cycle takes three to four months [SF].",
+      "<b>Resorption leads.</b> Repetitive loading stimulates osteoclasts to resorb faster than osteoblasts form new bone [SF].",
+      "<b>So progression has a speed limit.</b> The limit is the slowest tissue's repair, not the athlete's enthusiasm [SF]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.3",
+     "title": "The warning signs",
+     "items": [
+      "<b>Symptoms lag.</b> After an abrupt change in activity there is about a three-week lag before symptoms appear [SF].",
+      "<b>So the absence of pain is not safety.</b> The tissue can be behind while the athlete feels well [SF].",
+      "<b>The history is the finding.</b> A recent increase in load is what explains the presentation [SF]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.4",
+     "title": "What load management is",
+     "items": [
+      "<b>It is arithmetic.</b> Volume, intensity and frequency are the terms, and the change in them is what matters [SF].",
+      "<b>It is not rest.</b> Removing load entirely removes the stimulus that maintains the tissue [BR].",
+      "<b>It is a rate decision.</b> The same total load delivered more slowly is a different injury risk [SF]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Treating a pain-free week as proof that the load was safe. Symptoms lag an abrupt change in activity by about three weeks, so a tissue can be behind while the athlete feels well, and the injury presents after the period in which the load could have been adjusted [SF]."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Term",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "Load",
+       "Volume, intensity and frequency of activity"
+      ],
+      [
+       "Capacity",
+       "What the tissue has adapted to carry"
+      ],
+      [
+       "Overuse injury",
+       "Damage accumulating faster than repair"
+      ],
+      [
+       "Safe progression",
+       "Rise at the speed of the slowest tissue"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Overuse injury comes from load rising faster than repair.",
+    "Remodelling takes three to four months per cycle.",
+    "The history of a load change is the diagnostic finding."
+   ],
+   "questions": [
+    "Why is an overuse injury described as an error of load rather than an accident?",
+    "Why is complete rest not the answer to a load problem?"
+   ]
+  },
+  {
+   "num": 6,
+   "title": "Low energy availability",
+   "summary": "A tissue cannot repair without fuel. When intake does not cover the cost of training, the body rations repair, and the musculoskeletal consequences follow.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "6.1",
+     "title": "The definition",
+     "items": [
+      "<b>Energy in minus energy out.</b> Low energy availability is defined as energy from oral nutrition less energy used for exercise [TR].",
+      "<b>Either side can cause it.</b> It may result, intentionally or not, from more energy expenditure, less oral nourishment, or both [TR].",
+      "<b>So it is a balance, not a diet.</b> The same deficit can be produced by training more or eating less [TR]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.2",
+     "title": "The triad",
+     "items": [
+      "<b>Three findings.</b> Low energy, with or without an eating disorder, in combination with a menstrual disorder and altered bone mineral density is the female athlete triad [TR].",
+      "<b>It is a spectrum.</b> A chronic energy deficit can occur with musculoskeletal and reproductive dysfunction together [TR].",
+      "<b>Early identification matters.</b> Recognising low energy early is important to prevent short and long term consequences [TR]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.3",
+     "title": "Why the skeleton suffers",
+     "items": [
+      "<b>Bone needs the signal and the material.</b> Bone formation slows when the anabolic environment is reduced, while the mechanical load continues [TR].",
+      "<b>The load does not fall with the intake.</b> Training continues, so the demand stays while the capacity to repair falls [SF].",
+      "<b>That is the dangerous combination.</b> A rising load with a falling capacity is the setting for a stress fracture [SF]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.4",
+     "title": "Reading an energy claim",
+     "items": [
+      "<b>Ask how it was measured.</b> Energy availability is a calculation from intake and exercise expenditure [TR].",
+      "<b>Ask who it applies to.</b> The triad is defined in female athletes, and the pattern in men is described as subtler [TR].",
+      "<b>Ask what it explains.</b> An energy deficit explains delayed repair rather than the site of an injury [TR]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.5",
+     "title": "Who the energy question is for",
+     "items": [
+      "<b>Anyone training hard and eating little.</b> The deficit is defined by the balance, not by body size [TR].",
+      "<b>The triad is defined in female athletes.</b> The pattern in men is described as subtler, which is not the same as absent [TR].",
+      "<b>So ask the question anyway.</b> Frequent injury with fatigue and weight change is the presentation that raises it [TR]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Concept",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "Low energy availability",
+       "Nutritional energy minus exercise energy"
+      ],
+      [
+       "Menstrual disorder",
+       "Part of the triad in female athletes"
+      ],
+      [
+       "Altered bone mineral density",
+       "Part of the triad"
+      ],
+      [
+       "Chronic deficit",
+       "Musculoskeletal and reproductive dysfunction"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Energy availability is intake minus exercise expenditure.",
+    "The triad combines low energy, menstrual disorder and altered bone density.",
+    "A rising load with a falling capacity is the stress fracture setting."
+   ],
+   "questions": [
+    "How is low energy availability defined?",
+    "What are the three components of the female athlete triad?"
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Bone and the energy deficit",
+   "summary": "Bone is the tissue that pays first when energy is short and load is high. The two mechanisms are separate and they arrive together.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "7.1",
+     "title": "Two inputs",
+     "items": [
+      "<b>Mechanical.</b> Bone adapts to the degree of mechanical loading, with the internal architecture strengthening first and the cortex after it [BR].",
+      "<b>Nutritional.</b> Bone formation depends on the anabolic environment, which a chronic energy deficit reduces [TR].",
+      "<b>So bone needs both.</b> Load without fuel and fuel without load each leave the tissue weaker than the pair together [BR]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.2",
+     "title": "The failure mode",
+     "items": [
+      "<b>Damage accumulates.</b> Repeated loading stimulates osteoclasts to resorb faster than osteoblasts form new bone [SF].",
+      "<b>Repair is rationed.</b> With low energy availability the anabolic side is reduced further [TR].",
+      "<b>The margin disappears.</b> The same training that was sustainable becomes injurious [SF]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.3",
+     "title": "Where it shows",
+     "items": [
+      "<b>Trabecular bone first.</b> The porous network beneath the cortex is particularly weakened when resorption outpaces formation [BR].",
+      "<b>The wrist, hip and spine.</b> Bones with more trabecular bone are the most susceptible to fracture [BR].",
+      "<b>And the sites of stress fracture.</b> The tibia, navicular and metatarsals are the common overuse sites [SF]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.4",
+     "title": "Reading a bone claim",
+     "items": [
+      "<b>Ask which input changed.</b> Mechanical and nutritional causes produce the same scan finding [BR].",
+      "<b>Ask the timescale.</b> Remodelling runs on months, so a recent change in diet is not yet a change in bone [SF].",
+      "<b>Ask what else fell.</b> Energy deficits affect muscle and hormones as well as bone [TR]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Input",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "Mechanical loading",
+       "Architecture strengthens, then cortex"
+      ],
+      [
+       "Energy availability",
+       "Supports the anabolic side of formation"
+      ],
+      [
+       "Low energy plus high load",
+       "Damage outruns repair"
+      ],
+      [
+       "Trabecular bone",
+       "Most susceptible to fracture"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Bone needs both mechanical load and available energy.",
+    "A chronic deficit reduces the anabolic side of formation.",
+    "The combination of high load and low energy is the stress fracture setting."
+   ],
+   "questions": [
+    "Why does low energy availability increase bone injury risk even when training continues?",
+    "Which bone is most susceptible when resorption outpaces formation?"
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Body weight and joint load",
+   "summary": "Load across a joint is a multiple of body weight, so body weight is a lever on every step. The arithmetic is unglamorous and it is the point.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "8.1",
+     "title": "The multiplication",
+     "items": [
+      "<b>Load is a multiple.</b> The peak load through the knee in walking is two to three times body weight [KB].",
+      "<b>So weight scales it.</b> A heavier body produces a larger absolute load for the same movement [KB].",
+      "<b>Every step counts.</b> The load is repeated at every step of every day, which is what makes the multiple matter [KB]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.2",
+     "title": "What weight loss does",
+     "items": [
+      "<b>It unloads the joint.</b> Weight loss is a critical intervention in those who are overweight and obese [OA].",
+      "<b>The size of the effect.</b> Each pound of weight loss can decrease the load across the knee three to six fold [OA].",
+      "<b>It is a mechanical treatment.</b> The effect is a reduction in force rather than a change in the cartilage itself [OA]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.3",
+     "title": "Why it is not the whole answer",
+     "items": [
+      "<b>Load is not the only input.</b> Exercise to improve strength and unloading devices are separate interventions in the same list [OA].",
+      "<b>And weight is not a moral question.</b> It is one term in a load equation that also contains strength and activity [KB].",
+      "<b>So state the mechanism.</b> The advice is to reduce the force across a joint, not to reach a number [OA]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.4",
+     "title": "Reading a weight claim",
+     "items": [
+      "<b>Ask which joint.</b> The multiplication differs between joints and between tasks [KB].",
+      "<b>Ask over what period.</b> The load is cumulative across steps, so the timescale is part of the claim [KB].",
+      "<b>Ask what else changed.</b> Weight loss usually changes activity and strength at the same time [OA]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Measure",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "Peak knee load in walking",
+       "Two to three times body weight"
+      ],
+      [
+       "Medial compartment share",
+       "60 to 80 per cent of the load"
+      ],
+      [
+       "Effect of one pound lost",
+       "Three to six fold decrease in knee load"
+      ],
+      [
+       "Other levers",
+       "Strength, bracing, walking aids"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Joint load is a multiple of body weight, repeated every step.",
+    "Weight loss reduces the load across the knee several fold per pound.",
+    "It is one mechanical intervention among several."
+   ],
+   "questions": [
+    "Why does a modest weight loss change the load on a knee so much?",
+    "Why is weight loss described as a mechanical treatment rather than a cosmetic one?"
+   ]
+  },
+  {
+   "num": 9,
+   "title": "The cumulative arithmetic of daily load",
+   "summary": "A joint does not experience an average day. It experiences thousands of repetitions, and the total is what the tissue answers.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "9.1",
+     "title": "Repetition",
+     "items": [
+      "<b>The cycle repeats.</b> Walking is a repeating cycle, and the load profile of one cycle is repeated for as long as the walking continues [FG].",
+      "<b>The peaks matter.</b> The knee moment curve has two extension and two flexion peaks per cycle, and they recur with every cycle [KB].",
+      "<b>So the daily total is the sum.</b> The tissue responds to the accumulation rather than to any single step [SF]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.2",
+     "title": "Two ways to change it",
+     "items": [
+      "<b>Fewer repetitions.</b> Reducing the number of cycles reduces the total without changing the peak [SF].",
+      "<b>Lower peaks.</b> Reducing the force per cycle reduces the total without changing the number [OA].",
+      "<b>Both are mechanical.</b> The two levers act on the same sum by different routes [KB]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.3",
+     "title": "Why cumulative load is missed",
+     "items": [
+      "<b>It is invisible per step.</b> No single step is remarkable, which is why the accumulation is easy to ignore [KB].",
+      "<b>It has no immediate symptom.</b> Damage can accumulate for weeks before it presents [SF].",
+      "<b>So the history is the measure.</b> The record of what was done is the only estimate of the total [SF]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.4",
+     "title": "Reading a cumulative claim",
+     "items": [
+      "<b>Ask the period.</b> A daily total and a weekly total are different statements [SF].",
+      "<b>Ask what changed.</b> More steps, harder steps or both [KB].",
+      "<b>Ask what the tissue did about it.</b> Repair capacity is the other half of the equation [SF]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Lever",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "Fewer repetitions",
+       "Lower total load for the same peak"
+      ],
+      [
+       "Lower peaks",
+       "Lower total for the same repetition count"
+      ],
+      [
+       "Higher repair capacity",
+       "More load tolerated before damage"
+      ],
+      [
+       "Recent change in either",
+       "The finding that explains the presentation"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The daily total is the sum of many cycles.",
+    "Total load falls if repetitions fall or peaks fall.",
+    "The history of what was done is the only estimate of the total."
+   ],
+   "questions": [
+    "What two levers reduce the total load a joint experiences?",
+    "Why is cumulative load easy to miss until it presents as an injury?"
+   ]
+  },
+  {
+   "num": 10,
+   "title": "Exercise in osteoarthritis",
+   "summary": "An arthritic joint needs movement rather than rest. The evidence for exercise in osteoarthritis is stronger than the intuition that a painful joint should be spared.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "10.1",
+     "title": "What the guidelines list",
+     "items": [
+      "<b>Four mainstays.</b> Non-pharmacological management includes avoiding activities that exacerbate pain or overload the joint, exercise to improve strength, weight loss, and occupational therapy to unload the joint with a brace, splint, cane or crutch [OA].",
+      "<b>Exercise is one of them.</b> It is listed alongside the others rather than as an optional extra [OA].",
+      "<b>The goals are pain and function.</b> Treatment aims to minimise both pain and functional loss [OA]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.2",
+     "title": "The evidence",
+     "items": [
+      "<b>Multiple trials.</b> Exercise programmes combining aerobic and resistance training have been shown to decrease pain and improve physical function [OA].",
+      "<b>So it should be encouraged.</b> The recommendation is that physicians encourage it regularly [OA].",
+      "<b>Water helps too.</b> Water-based activities can relieve symptoms and improve joint function [OA]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.3",
+     "title": "Why rest is the wrong default",
+     "items": [
+      "<b>The muscle is the joint's protection.</b> Exercise to improve strength is a mainstay because the muscles shield the joint [OA].",
+      "<b>Unloading is mechanical.</b> A cane or brace works by reducing the force, which is the same aim as strengthening by a different route [OA].",
+      "<b>So activity and unloading are partners.</b> The programme uses both [OA]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.4",
+     "title": "Reading an arthritis claim",
+     "items": [
+      "<b>Ask which outcome.</b> Pain, function and structural change are different endpoints [OA].",
+      "<b>Ask which exercise.</b> Aerobic and resistance training combined are what the trials tested [OA].",
+      "<b>Ask what was added.</b> Exercise is delivered with weight loss and unloading in the same plan [OA]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.5",
+     "title": "What the trials measured",
+     "items": [
+      "<b>Pain and function.</b> The endpoints in the exercise trials were pain and physical function rather than joint structure [OA].",
+      "<b>Both aerobic and resistance.</b> The programmes combined the two, so the finding belongs to the combination [OA].",
+      "<b>So quote the endpoint.</b> A claim about pain is not a claim about cartilage [OA]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Intervention",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "Avoid overload",
+       "Do not provoke pain by loading the joint"
+      ],
+      [
+       "Exercise",
+       "Strength, aerobic capacity, function"
+      ],
+      [
+       "Weight loss",
+       "Reduces load across the joint"
+      ],
+      [
+       "Unloading devices",
+       "Brace, splint, cane or crutch"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Exercise is a mainstay of osteoarthritis management.",
+    "Aerobic and resistance training together reduce pain and improve function.",
+    "Unloading devices and strengthening work towards the same aim."
+   ],
+   "questions": [
+    "Why is exercise recommended in osteoarthritis rather than rest?",
+    "What does an unloading device have in common with strengthening?"
+   ]
+  },
+  {
+   "num": 11,
+   "title": "Falls in older adults",
+   "summary": "A fall is the dominant musculoskeletal injury of old age, and its risk is countable. The count is what makes prevention possible.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "11.1",
+     "title": "Why risk rises",
+     "items": [
+      "<b>Three reasons.</b> The functions that keep gait stable decline with age, medical issues accumulate, and medications increase with them [FP].",
+      "<b>The gait changes.</b> Ageing brings a wide-based gait with reduced velocity, step length and lower limb strength [FP].",
+      "<b>So the fall is usually multifactorial.</b> It most often results from long-term predisposing factors meeting a short-term trigger such as an adverse drug reaction or a trip [FP]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.2",
+     "title": "The risk factors",
+     "items": [
+      "<b>In order of evidence.</b> A history of falls, impaired balance, reduced muscle strength, visual problems, polypharmacy or psychoactive drugs, gait difficulty, depression, orthostasis, functional limits, age over 80, female sex, incontinence, cognitive difficulties, arthritis, diabetes and pain [FP].",
+      "<b>Medications matter.</b> Antihypertensives, neuroleptics and antipsychotics, sedatives and hypnotics, antidepressants, non-steroidal anti-inflammatory drugs and benzodiazepines are all implicated [FP].",
+      "<b>They are countable.</b> Each factor is a finding that can be listed and addressed [FP]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.3",
+     "title": "The arithmetic",
+     "items": [
+      "<b>Risk doubles per factor.</b> The one year risk of falling doubles for every added risk factor [FP].",
+      "<b>The numbers.</b> It starts at 8 per cent with no risk factors and rises to as much as 78 per cent with four [FP].",
+      "<b>So the count is the assessment.</b> Counting risk factors is a quantitative act, not a description [FP]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.4",
+     "title": "Reading a falls claim",
+     "items": [
+      "<b>Ask how many factors.</b> The risk belongs to the combination rather than to any single factor [FP].",
+      "<b>Ask which are modifiable.</b> Strength, balance, vision and medication are all targets [FP].",
+      "<b>Ask about the environment.</b> A short-term trigger such as an irregular surface is part of the event [FP]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.5",
+     "title": "Why exercise is the intervention and not the reward",
+     "items": [
+      "<b>The muscle is the protection.</b> Exercise to improve strength is one of the mainstays because the muscles shield the joint [OA].",
+      "<b>The cartilage is loaded by movement.</b> Cyclic loading is the joint's normal state, so rest removes the stimulus as well as the pain [OA].",
+      "<b>So the programme comes first.</b> Exercise and unloading devices are partners in the same plan [OA]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Risk factor",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "History of falls",
+       "Strongest evidence"
+      ],
+      [
+       "Impaired balance",
+       "Second strongest"
+      ],
+      [
+       "Reduced muscle strength",
+       "Third strongest"
+      ],
+      [
+       "Four risk factors",
+       "One year risk up to 78 per cent"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Fall risk rises with the number of risk factors.",
+    "The one year risk doubles for each added factor.",
+    "The risk factors are countable and mostly modifiable."
+   ],
+   "questions": [
+    "How does the number of risk factors change the one year risk of falling?",
+    "Which risk factors are modifiable?"
+   ]
+  },
+  {
+   "num": 12,
+   "title": "Prevention that works",
+   "summary": "Prevention is a set of specific interventions rather than a general instruction to be careful. Each one addresses a term in the risk count.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "12.1",
+     "title": "Targeting the factors",
+     "items": [
+      "<b>Strength and balance.</b> Reduced muscle strength and impaired balance are among the strongest risk factors, and both are trainable [FP].",
+      "<b>Medication review.</b> Polypharmacy and psychoactive drugs are named risk factors, so the medication list is a prevention target [FP].",
+      "<b>Vision.</b> Visual problems are on the list, which makes correction part of prevention [FP]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.2",
+     "title": "The environment",
+     "items": [
+      "<b>Short-term triggers.</b> A fall often results from predisposing factors meeting a trigger such as an acute illness or a trip on an irregular surface [FP].",
+      "<b>So the home is part of the assessment.</b> An irregular surface is a modifiable exposure [FP].",
+      "<b>And getting up matters.</b> Injury and its consequences are worse when a fallen person cannot get up [FP]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.3",
+     "title": "What prevention is not",
+     "items": [
+      "<b>It is not one exercise.</b> Each risk factor has its own intervention [FP].",
+      "<b>It is not only the patient.</b> The medication list and the home belong to the plan [FP].",
+      "<b>It is not optional in the elderly.</b> Falls are the dominant musculoskeletal injury of old age [FP]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.4",
+     "title": "Reading a prevention claim",
+     "items": [
+      "<b>Ask which factor was addressed.</b> A programme that changes one term changes the count by one [FP].",
+      "<b>Ask how it was measured.</b> Fall rate, injury rate and a balance test are different outcomes [FP].",
+      "<b>Ask who it was for.</b> The risk profile of an 85 year old with four factors is not that of a 65 year old with none [FP]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Target",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "Strength",
+       "Trainable, a named risk factor"
+      ],
+      [
+       "Balance",
+       "Trainable, a named risk factor"
+      ],
+      [
+       "Medication",
+       "Review polypharmacy and psychoactive drugs"
+      ],
+      [
+       "Home hazards",
+       "Remove irregular surfaces and trip risks"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Each risk factor has its own intervention.",
+    "Medication review and vision correction are prevention.",
+    "The home environment is part of the assessment."
+   ],
+   "questions": [
+    "Why is medication review a fall prevention measure?",
+    "Why is a single exercise programme not a complete falls prevention plan?"
+   ]
+  },
+  {
+   "num": 13,
+   "title": "Putting prevention together",
+   "summary": "The interventions are separate, and the programme is the sum of them. What holds them together is that each one changes a term in a load or risk equation.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "13.1",
+     "title": "The four terms",
+     "items": [
+      "<b>Load.</b> Volume, intensity and frequency, raised at the speed the tissue can answer [SF].",
+      "<b>Capacity.</b> Strength, balance and tissue adaptation, built over weeks to months [AA].",
+      "<b>Energy.</b> Intake covering the cost of training, so repair is not rationed [TR].",
+      "<b>Environment and risk factors.</b> Medication, vision and the surface, each countable [FP]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.2",
+     "title": "Why a bundle",
+     "items": [
+      "<b>Single measures are weak.</b> Even a warm-up has evidence that is favourable but not conclusive [WU].",
+      "<b>Bundles are what programmes test.</b> Prevention programmes combine measures rather than isolating one [WU].",
+      "<b>So the effect belongs to the bundle.</b> That is honest about what the evidence can support [WU]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.3",
+     "title": "Making it checkable",
+     "items": [
+      "<b>Name the term each measure changes.</b> A measure with no term is a habit [SF].",
+      "<b>Name the measure of success.</b> Injury rate, function and a balance test are different endpoints [FP].",
+      "<b>Name the population.</b> An athlete and an 85 year old have different risk counts [FP]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.4",
+     "title": "What it cannot promise",
+     "items": [
+      "<b>It cannot remove risk.</b> Injuries happen to well managed tissues as well [WU].",
+      "<b>It cannot be proven piece by piece.</b> The evidence for single measures is limited [WU].",
+      "<b>It can still be stated as mechanism.</b> Each measure has a term it changes, and that is a checkable claim [SF]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.5",
+     "title": "The bundle, stated plainly",
+     "items": [
+      "<b>Four terms, four measures.</b> Load, capacity, energy and environment each have an intervention and each can be rechecked [SF].",
+      "<b>One measure per term is enough.</b> The programme does not need every possible intervention, only one per term it is addressing [FP].",
+      "<b>And the terms are ranked by the person.</b> An athlete's binding term is usually load, and an older adult's is usually the environment [FP]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Term",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "Load",
+       "What the tissue is asked to carry"
+      ],
+      [
+       "Capacity",
+       "What it has adapted to carry"
+      ],
+      [
+       "Energy",
+       "Fuel available for repair"
+      ],
+      [
+       "Environment",
+       "Medication, vision, surface"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Prevention measures each change a term in a load or risk equation.",
+    "The evidence supports bundles more strongly than single measures.",
+    "State the term and the endpoint to keep the claim checkable."
+   ],
+   "questions": [
+    "What four terms does a prevention programme act on?",
+    "Why is the effect of a prevention programme attributed to the bundle rather than to its parts?"
+   ]
+  },
+  {
+   "num": 14,
+   "title": "Screening and the pre-participation question",
+   "summary": "Screening looks for the terms a person brings to a programme. What it can and cannot predict decides how it should be used.",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "14.1",
+     "title": "What screening finds",
+     "items": [
+      "<b>Risk factors, counted.</b> A history of falls, impaired balance, reduced strength and visual problems are findings that can be listed and counted [FP].",
+      "<b>Instability, examined.</b> Alignment, hypermobility, range of motion and strength are assessed and compared with the other side [LA].",
+      "<b>Previous injury.</b> A history of recurrent or recent sprains is a red flag that guides a closer examination [LA]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.2",
+     "title": "What screening cannot do",
+     "items": [
+      "<b>It cannot predict a single event.</b> Injuries are infrequent, and a risk factor is a probability rather than a prophecy [WU].",
+      "<b>It cannot replace the examination.</b> A questionnaire finds factors, while the examination finds the mechanism [LA].",
+      "<b>It cannot stand in for the trial.</b> Whether screening reduces injury is an outcome question of its own [WU]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.3",
+     "title": "What to do with a finding",
+     "items": [
+      "<b>Name the term it belongs to.</b> A strength deficit is a capacity term, and a medication is an environment term [FP].",
+      "<b>Give it an intervention.</b> A finding without a plan is a note rather than a screen [FP].",
+      "<b>Recheck it.</b> A capacity term can be measured again after training, which is what makes the programme checkable [AA]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.4",
+     "title": "Reading a screening claim",
+     "items": [
+      "<b>Ask what was measured.</b> Balance, strength and ligament laxity are three different tests [LA].",
+      "<b>Ask what it predicted.</b> A test that correlates with a risk factor is not the same as a test that prevents injury [WU].",
+      "<b>Ask who was screened.</b> The same finding means different things in different populations [FP]."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.5",
+     "title": "Where the codes lead",
+     "items": [
+      "<b>Every code resolves.</b> The bracketed codes on the bullets of this lesson are listed with their titles and addresses on the reference page at the end [WU].",
+      "<b>Read the source, not the summary.</b> A lesson can only carry what its sources support, and the source is where the rest is [FP].",
+      "<b>And the mechanism is checkable.</b> Each entry names the work behind the sentence it sits on [OA]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Finding",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "Reduced strength",
+       "A capacity term, trainable"
+      ],
+      [
+       "Impaired balance",
+       "A capacity term, trainable"
+      ],
+      [
+       "Previous sprain",
+       "Altered passive restraint and position sense"
+      ],
+      [
+       "Polypharmacy",
+       "An environment term, reviewable"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Screening finds terms in the load and risk equations.",
+    "A risk factor is a probability, not a prediction of an event.",
+    "Every finding needs an intervention and a recheck."
+   ],
+   "questions": [
+    "What can screening find, and what can it not predict?",
+    "Why does every screening finding need an intervention attached to it?"
+   ]
+  }
+ ],
+ "answers": [
+  {
+   "part": 1,
+   "title": "What the evidence supports",
+   "answers": [
+    "That there was insufficient evidence to endorse or discontinue routine warm-up, although three of five high-quality trials found a significant reduction in injury risk.",
+    "Because the question is about an outcome in people, and only a trial of that outcome can answer it; a mechanism explains how an effect could occur, not whether it does."
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Warm-up: mechanism and evidence",
+   "answers": [
+    "Because the tissue is viscoelastic, so its response depends on its time and history, and the cycles before an effort change the state of the tissue being loaded.",
+    "Because building capacity requires weeks of adaptation, while a warm-up only prepares the tissue that already exists."
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Muscle balance and dynamic stability",
+   "answers": [
+    "The musculature, because surfaces and ligaments are given and ligaments heal in an elongated position that reduces their passive restraint.",
+    "Because the medial compartment carries 60 to 80 per cent of a knee load of two to three times body weight, so the muscles that control alignment shift a large share of the force."
+   ]
+  },
+  {
+   "part": 4,
+   "title": "Proprioception and the recurrent sprain",
+   "answers": [
+    "Functional instability is the feeling of giving way or recurrent sprains from proprioceptive deficits, while mechanical instability comes from attenuation of the ligamentous structures.",
+    "Because the ligament heals elongated and loses restraint while the position sense is impaired, so the joint is both looser and less well controlled."
+   ]
+  },
+  {
+   "part": 5,
+   "title": "Load management",
+   "answers": [
+    "Because the tissue failed after repeated stress that accumulated faster than repair, so the cause is the rate of the increase.",
+    "Because removing load removes the mechanical stimulus that maintains bone and tendon, so the tissue loses capacity while it rests."
+   ]
+  },
+  {
+   "part": 6,
+   "title": "Low energy availability",
+   "answers": [
+    "As energy from oral nutrition minus energy used for exercise, whether from more expenditure, less intake or both.",
+    "Low energy availability with or without an eating disorder, a menstrual disorder, and altered bone mineral density."
+   ]
+  },
+  {
+   "part": 7,
+   "title": "Bone and the energy deficit",
+   "answers": [
+    "Because formation depends on the anabolic environment that the deficit reduces, so the same mechanical load is met with less repair.",
+    "Trabecular bone, which is why the wrist, hip and spine are the sites most prone to fracture."
+   ]
+  },
+  {
+   "part": 8,
+   "title": "Body weight and joint load",
+   "answers": [
+    "Because each pound lost can decrease the load across the knee three to six fold, and that reduction is repeated at every step.",
+    "Because it works by reducing the force the joint has to carry, which is the same currency as bracing or a walking aid."
+   ]
+  },
+  {
+   "part": 9,
+   "title": "The cumulative arithmetic of daily load",
+   "answers": [
+    "Reducing the number of cycles, or reducing the force in each cycle.",
+    "Because no single step is remarkable and there is no immediate symptom, so the accumulation is invisible until damage has built up."
+   ]
+  },
+  {
+   "part": 10,
+   "title": "Exercise in osteoarthritis",
+   "answers": [
+    "Because combined aerobic and resistance exercise has been shown in multiple trials to reduce pain and improve function, and strength protects the joint.",
+    "Both reduce the force the joint has to carry, one by external support and the other by the muscle that crosses the joint."
+   ]
+  },
+  {
+   "part": 11,
+   "title": "Falls in older adults",
+   "answers": [
+    "The risk doubles for every added factor, starting at 8 per cent with none and reaching as much as 78 per cent with four.",
+    "Muscle strength, balance, vision, medication and the home environment, among others."
+   ]
+  },
+  {
+   "part": 12,
+   "title": "Prevention that works",
+   "answers": [
+    "Because polypharmacy and psychoactive drugs are named risk factors for falls, so changing the medication list changes the risk count.",
+    "Because risk is multifactorial, so strength, balance, vision, medication and the home each need their own intervention."
+   ]
+  },
+  {
+   "part": 13,
+   "title": "Putting prevention together",
+   "answers": [
+    "Load, capacity, energy availability, and environment or risk factors.",
+    "Because single measures have limited evidence, while programmes are tested as bundles, so the observed effect belongs to the combination."
+   ]
+  },
+  {
+   "part": 14,
+   "title": "Screening and the pre-participation question",
+   "answers": [
+    "It finds risk factors such as reduced strength, impaired balance and previous injury, but it cannot predict a single injury event.",
+    "Because a finding without a plan is only a note; the point of the screen is to change a term in the equation and then recheck it."
+   ]
+  }
+ ]
+}

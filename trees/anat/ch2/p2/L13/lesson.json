@@ -1,0 +1,1782 @@
+{
+  "meta": {
+    "subject": "Anatomy",
+    "chapter": "Lower Limb",
+    "chapter_no": 2,
+    "part": 2,
+    "lesson": 13,
+    "part_lessons": 16,
+    "title": "The sole of the foot: plantar muscles and nerves",
+    "footer_left": "MYE_N  Anatomy ch2 p2 L13"
+  },
+  "intro_box": {
+    "kind": "def",
+    "label": "How to study this lesson",
+    "text": "Learn the sole by its layers, because the nerve supply follows them, and then read each clinical picture as the failure of one structure. The clinical examples are for anatomy study, not a substitute for patient assessment."
+  },
+  "contents": [
+    [
+      "1 The skin of the sole",
+      "11 The lateral plantar nerve"
+    ],
+    [
+      "2 The fat pads and the compartments of the sole",
+      "12 The sensory territories of the sole"
+    ],
+    [
+      "3 The four layers as a plan",
+      "13 The Morton neuroma"
+    ],
+    [
+      "4 The first layer",
+      "14 The plantar spaces and the spread of infection"
+    ],
+    [
+      "5 The second layer",
+      "15 The diabetic foot"
+    ],
+    [
+      "6 The third layer",
+      "16 Claw toes and the intrinsic muscles"
+    ],
+    [
+      "7 The fourth layer and the interossei",
+      "17 Plantar fibromatosis"
+    ],
+    [
+      "8 The deep plantar arch",
+      "18 The examination of the sole"
+    ],
+    [
+      "9 The tibial nerve in the sole",
+      "19 Two soles in the clinic"
+    ]
+  ],
+  "parts": [
+    {
+      "num": 1,
+      "title": "The skin of the sole",
+      "summary": "The skin of the sole is the thickest in the body and it is bound down to the deep fascia.<br>That binding is why the sole does not slide and why a blister in it hurts so much.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "1.1",
+          "title": "The thickest skin in the body",
+          "items": [
+            "The epidermis of the sole has a thick keratin layer and the skin is hairless, with no sebaceous glands and many sweat glands.",
+            "The dermis is dense and it is tethered to the plantar aponeurosis by strong fibrous septa that cross the subcutaneous fat.",
+            "The result is skin that grips the ground and does not shear, at the price of a skin that cannot stretch much."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.2",
+          "title": "The fibrous septa",
+          "items": [
+            "The septa divide the subcutaneous fat into closed compartments, each holding a small pad of fat.",
+            "They anchor the skin to the deep fascia, so a force on the skin is passed straight to the aponeurosis and the bone.",
+            "A blister in the sole is painful because the fluid collects in a closed compartment under a thick, unyielding layer."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.3",
+          "title": "Why the skin matters clinically",
+          "items": [
+            "A callus is a record of pressure, and its site tells the examiner which bone is being overloaded.",
+            "Thick skin heals slowly and it hides infection until the infection is deep, because the surface stays intact for a long time.",
+            "The sole tolerates load well but tolerates shear badly, which is why a shoe that rubs produces a blister while a heavy load under a well fitting shoe produces only a callus."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the plantar skin",
+          "text": "The thick, hairless skin of the sole, with a thick keratin layer and a dermis bound to the plantar aponeurosis by fibrous septa, which does not slide over the tissues beneath it."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Skin of the sole",
+            "Skin of the dorsum"
+          ],
+          "rows": [
+            [
+              "Thickness",
+              "The thickest in the body",
+              "Thin"
+            ],
+            [
+              "Hair and glands",
+              "Hairless, no sebaceous glands, many sweat glands",
+              "Hair and sebaceous glands present"
+            ],
+            [
+              "Attachment",
+              "Tethered to the plantar aponeurosis by fibrous septa",
+              "Loose over the extensor tendons"
+            ],
+            [
+              "Behaviour under load",
+              "Does not shear, forms callus",
+              "Moves with the shoe, blisters easily"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The skin of the sole is the thickest in the body and is bound to the plantar aponeurosis by fibrous septa.",
+        "It does not slide over the deep tissues.",
+        "A blister in it is painful because the fluid is trapped in a closed compartment."
+      ],
+      "questions": [
+        "Why does the skin of the sole not slide over the tissues beneath it?",
+        "Why is a blister on the sole more painful than one on the dorsum of the foot?"
+      ]
+    },
+    {
+      "num": 2,
+      "title": "The fat pads and the compartments of the sole",
+      "summary": "Under the skin the sole is divided into compartments by the septa of the plantar aponeurosis.<br>Each compartment holds muscles, tendons and a pad of fat.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "2.1",
+          "title": "The fat pads",
+          "items": [
+            "The largest pads lie under the calcaneus and under the heads of the metatarsals, and they are the shock absorbers of the foot.",
+            "Each pad is held in place by fibrous septa that form closed chambers, so the fat cannot be squeezed away from the point of pressure.",
+            "The pads thin with age and in diabetes, and a thin pad over a metatarsal head is one of the steps towards a plantar ulcer."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.2",
+          "title": "The plantar aponeurosis and its septa",
+          "items": [
+            "The plantar aponeurosis is the deep fascia of the sole, and its central band is the thickest part.",
+            "It sends two medial and two lateral septa upwards to the bones and the metatarsals, and those septa are the walls of the compartments.",
+            "The central compartment is the deepest and the most closed, and it is the one that matters in the spread of infection."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.3",
+          "title": "The three compartments",
+          "items": [
+            "The medial compartment contains the abductor hallucis, the tendon of flexor hallucis longus and the flexor hallucis brevis.",
+            "The central compartment contains the flexor digitorum brevis, the tendons of the long flexors, the quadratus plantae, the lumbricals, the adductor hallucis and the interossei.",
+            "The lateral compartment contains the abductor digiti minimi and the flexor digiti minimi brevis."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the central compartment of the sole",
+          "text": "The space between the plantar aponeurosis below and the interosseous fascia and metatarsals above, crossed by the long flexor tendons and their sheaths, which is the closed space of the sole."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Compartment",
+            "Contents",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "Medial",
+              "Abductor hallucis, flexor hallucis longus tendon, flexor hallucis brevis",
+              "Communicates with the central compartment at its deep end"
+            ],
+            [
+              "Central",
+              "Flexor digitorum brevis, the long flexor tendons, quadratus plantae, lumbricals, adductor hallucis, interossei",
+              "The closed space in which a puncture wound produces a deep infection"
+            ],
+            [
+              "Lateral",
+              "Abductor digiti minimi, flexor digiti minimi brevis",
+              "Small and separate, and rarely the site of a deep infection"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The fat pads lie under the calcaneus and the metatarsal heads and are held in closed chambers by septa.",
+        "They thin with age and in diabetes.",
+        "A thin pad over a metatarsal head is one step towards an ulcer."
+      ],
+      "questions": [
+        "Why does the fat of the heel not move away when the heel is loaded?",
+        "Which compartment of the sole is the one that traps an infection?"
+      ]
+    },
+    {
+      "num": 3,
+      "title": "The four layers as a plan",
+      "summary": "The muscles of the sole are described in four layers from the skin to the bone.<br>The layers are a convention of the dissection and not separate functional units.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "3.1",
+          "title": "Why the layers are a convention",
+          "items": [
+            "The layers were defined by what a dissector meets in order, not by what the muscles do.",
+            "Muscles in different layers act together on the same joint, so a layer is a position rather than a function.",
+            "Learning the layers is still worth the effort, because the nerve supply follows them closely and an operation on the sole is planned by layer."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.2",
+          "title": "The order from superficial to deep",
+          "items": [
+            "The first layer is the abductor hallucis, the flexor digitorum brevis and the abductor digiti minimi.",
+            "The second layer is the tendons of the two long flexors, the quadratus plantae and the four lumbricals.",
+            "The third layer is the flexor hallucis brevis, the adductor hallucis and the flexor digiti minimi brevis, and the fourth layer is the interossei with the tendons of tibialis posterior and peroneus longus."
+          ]
+        },
+        {
+          "type": "figure",
+          "free": true,
+          "num": "3.1",
+          "src": "figs/four-layers.png",
+          "caption": "A schematic of the order of the four layers of the sole, from the skin at the top to the metatarsals at the bottom (section 3.2), with the nerve that supplies each layer written under its muscles. The bands show order and nerve supply only: they are not a section through the foot, the muscles are named where they lie rather than drawn, and the size, the shape and the position of each structure are not shown. Layer two carries both plantar nerves because the first lumbrical is medial plantar and the other three are lateral plantar.",
+          "takeaway": "The order is the key: the medial plantar nerve supplies the first layer except the abductor digiti minimi, the first lumbrical and the flexor hallucis brevis, and the lateral plantar nerve supplies everything else, including all seven interossei and the adductor hallucis."
+        },
+        {
+          "type": "section",
+          "n": "3.3",
+          "title": "The rule of nerve supply",
+          "items": [
+            "Every muscle of the sole is supplied by the tibial nerve through its medial and lateral plantar branches.",
+            "The medial plantar nerve takes the first layer except the abductor digiti minimi, the first lumbrical and the flexor hallucis brevis.",
+            "The lateral plantar nerve takes everything else, which includes all the interossei and the adductor hallucis."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the four layers of the sole",
+          "text": "A dissection convention that describes the muscles of the sole in the order in which they are met from the skin to the bone, from the three muscles of the first layer to the interossei and the deep tendons of the fourth."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Layer",
+            "Muscles",
+            "Nerve"
+          ],
+          "rows": [
+            [
+              "First",
+              "Abductor hallucis, flexor digitorum brevis, abductor digiti minimi",
+              "Medial plantar, and lateral plantar for the abductor digiti minimi"
+            ],
+            [
+              "Second",
+              "Tendons of flexor hallucis longus and flexor digitorum longus, quadratus plantae, four lumbricals",
+              "Medial and lateral plantar"
+            ],
+            [
+              "Third",
+              "Flexor hallucis brevis, adductor hallucis, flexor digiti minimi brevis",
+              "Medial and lateral plantar"
+            ],
+            [
+              "Fourth",
+              "Three plantar and four dorsal interossei, tendons of tibialis posterior and peroneus longus",
+              "Lateral plantar"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The plantar aponeurosis sends medial and lateral septa that divide the sole into three compartments.",
+        "The central compartment is the closed one.",
+        "It is the compartment that traps an infection."
+      ],
+      "questions": [
+        "Why is the order of the layers useful if they are not functional units?",
+        "Which muscle of the first layer is not supplied by the medial plantar nerve?"
+      ]
+    },
+    {
+      "num": 4,
+      "title": "The first layer",
+      "summary": "The first layer lies directly under the plantar aponeurosis.<br>It holds the three muscles that a clinician can see and test first.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "4.1",
+          "title": "The abductor hallucis",
+          "items": [
+            "It arises from the medial process of the calcaneal tuberosity, the flexor retinaculum and the plantar aponeurosis.",
+            "It inserts on the medial side of the base of the proximal phalanx of the great toe, with a slip to the medial sesamoid.",
+            "It abducts and flexes the great toe and it supports the medial arch, and it is supplied by the medial plantar nerve."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.2",
+          "title": "The flexor digitorum brevis",
+          "items": [
+            "It arises from the medial process of the calcaneal tuberosity and from the plantar aponeurosis, and it ends in four tendons.",
+            "Each tendon inserts on the middle phalanx of the second to the fifth toe, and each splits in front to let the tendon of flexor digitorum longus pass through it.",
+            "It flexes the proximal interphalangeal joints, and it is tested by asking the patient to flex the toes against resistance with the ankle in the neutral position."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.3",
+          "title": "The abductor digiti minimi and the nerve at risk",
+          "items": [
+            "The abductor digiti minimi arises from the lateral process of the calcaneal tuberosity and the plantar aponeurosis and inserts on the lateral side of the base of the proximal phalanx of the fifth toe.",
+            "It abducts and flexes the fifth toe and supports the lateral arch, and it is the one muscle of this layer supplied by the lateral plantar nerve.",
+            "The nerve to it passes between the first and the second layers, so it is the structure at risk when the plantar fascia is divided."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the first layer of the sole",
+          "text": "The three most superficial muscles of the sole, the abductor hallucis, the flexor digitorum brevis and the abductor digiti minimi, which lie immediately under the plantar aponeurosis."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Muscle",
+            "Origin",
+            "Insertion",
+            "Nerve"
+          ],
+          "rows": [
+            [
+              "Abductor hallucis",
+              "Medial process of the calcaneal tuberosity, flexor retinaculum, plantar aponeurosis",
+              "Medial base of the proximal phalanx of the great toe",
+              "Medial plantar"
+            ],
+            [
+              "Flexor digitorum brevis",
+              "Medial process of the calcaneal tuberosity and the plantar aponeurosis",
+              "Middle phalanges of the second to the fifth toes",
+              "Medial plantar"
+            ],
+            [
+              "Abductor digiti minimi",
+              "Lateral process of the calcaneal tuberosity and the plantar aponeurosis",
+              "Lateral base of the proximal phalanx of the fifth toe",
+              "Lateral plantar"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The muscles of the sole are described in four layers from the skin to the bone.",
+        "The layers are a convention of the dissection and not functional units.",
+        "The nerve supply follows the layers closely."
+      ],
+      "questions": [
+        "Why is the abductor digiti minimi the exception in the first layer?",
+        "How is the flexor digitorum brevis tested?"
+      ]
+    },
+    {
+      "num": 5,
+      "title": "The second layer",
+      "summary": "The second layer holds the two long flexor tendons, the quadratus plantae and the four lumbricals.<br>The two tendons cross each other in the sole.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "5.1",
+          "title": "The crossing tendons",
+          "items": [
+            "The tendon of flexor hallucis longus comes down from the leg and crosses the sole to the great toe, and the tendon of flexor digitorum longus divides into four slips for the other toes.",
+            "The two tendons cross at the knot of Henry, where the flexor digitorum longus tendon passes over the flexor hallucis longus tendon.",
+            "Flexor hallucis longus is the stronger of the two, and its tendon gives a slip to the flexor digitorum longus in many feet, which is why the great toe can flex when the other toes are held."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.2",
+          "title": "The quadratus plantae",
+          "items": [
+            "It arises by two heads from the calcaneus and inserts into the tendon of flexor digitorum longus.",
+            "It pulls the tendon of flexor digitorum longus straight back, correcting the oblique pull that the muscle gives it from the leg.",
+            "Without it the toes would curl towards the medial side, so it is the muscle that keeps the toes in line with the foot, and it is supplied by the lateral plantar nerve."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.3",
+          "title": "The lumbricals",
+          "items": [
+            "The four lumbricals arise from the tendons of flexor digitorum longus, the first from the medial side of the first tendon and the others from the adjacent sides of the tendons.",
+            "They insert on the dorsal expansions of the toes, and they flex the metatarsophalangeal joints while they extend the interphalangeal joints.",
+            "The first lumbrical is supplied by the medial plantar nerve and the other three by the lateral plantar nerve, which is the same split as in the hand."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the quadratus plantae",
+          "text": "A muscle of the second layer that arises from the calcaneus and inserts into the tendon of flexor digitorum longus, which corrects the oblique pull of that tendon so that the toes flex in the line of the foot."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "What it does",
+            "Nerve"
+          ],
+          "rows": [
+            [
+              "Flexor hallucis longus tendon",
+              "Flexes the great toe and supports the medial arch",
+              "Tibial nerve in the leg"
+            ],
+            [
+              "Flexor digitorum longus tendons",
+              "Flex the distal interphalangeal joints of the lesser toes",
+              "Tibial nerve in the leg"
+            ],
+            [
+              "Quadratus plantae",
+              "Straightens the pull of the flexor digitorum longus",
+              "Lateral plantar"
+            ],
+            [
+              "Lumbricals",
+              "Flex the metatarsophalangeal joints and extend the interphalangeal joints",
+              "Medial plantar for the first, lateral plantar for the other three"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The first layer is the abductor hallucis, the flexor digitorum brevis and the abductor digiti minimi.",
+        "All three are medial plantar except the abductor digiti minimi.",
+        "The nerve to the abductor digiti minimi passes between the first and the second layers."
+      ],
+      "questions": [
+        "Why does the foot need a muscle to correct the pull of flexor digitorum longus?",
+        "Why is the nerve supply of the first lumbrical different from the others?"
+      ]
+    },
+    {
+      "num": 6,
+      "title": "The third layer",
+      "summary": "The third layer holds the muscles of the great and the little toe that lie above the interossei.<br>It is the layer in which the surgery for hallux valgus is planned.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "6.1",
+          "title": "The flexor hallucis brevis",
+          "items": [
+            "It has two heads, a medial head from the tendon of tibialis posterior and a lateral head from the cuboid and the lateral cuneiform.",
+            "It inserts on the two sesamoids and, through them, on the base of the proximal phalanx of the great toe.",
+            "It flexes the metatarsophalangeal joint of the great toe, and it is supplied by the medial plantar nerve with a small contribution to its lateral head from the lateral plantar nerve in many feet."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.2",
+          "title": "The adductor hallucis",
+          "items": [
+            "It has an oblique head from the bases of the second, third and fourth metatarsals and a transverse head from the metatarsophalangeal joints of the third to the fifth toes.",
+            "It inserts on the lateral sesamoid and the lateral side of the base of the proximal phalanx of the great toe.",
+            "It adducts the great toe and supports the transverse arch, and its transverse head is the muscle that is released in the operation for hallux valgus."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.3",
+          "title": "The flexor digiti minimi brevis",
+          "items": [
+            "It arises from the base of the fifth metatarsal and the long plantar ligament and inserts on the base of the proximal phalanx of the fifth toe.",
+            "It flexes the fifth toe and it is supplied by the superficial branch of the lateral plantar nerve.",
+            "The two sesamoids under the head of the first metatarsal are the only sesamoid bones of the foot that matter in practice, and they lie in the tendons of this layer."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the sesamoids of the first metatarsal",
+          "text": "Two small bones in the tendons of the flexor hallucis brevis under the head of the first metatarsal, which take part of the load of push off and give the tendon of flexor hallucis longus a pulley to work over."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Muscle",
+            "Action",
+            "Nerve"
+          ],
+          "rows": [
+            [
+              "Flexor hallucis brevis",
+              "Flexes the metatarsophalangeal joint of the great toe",
+              "Medial plantar, with a contribution to the lateral head from the lateral plantar"
+            ],
+            [
+              "Adductor hallucis",
+              "Adducts the great toe and supports the transverse arch",
+              "Deep branch of the lateral plantar"
+            ],
+            [
+              "Flexor digiti minimi brevis",
+              "Flexes the fifth toe",
+              "Superficial branch of the lateral plantar"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The second layer holds the two long flexor tendons, the quadratus plantae and the four lumbricals.",
+        "The quadratus plantae straightens the oblique pull of flexor digitorum longus.",
+        "The first lumbrical is medial plantar and the other three are lateral plantar."
+      ],
+      "questions": [
+        "Why does the adductor hallucis matter in hallux valgus?",
+        "Which nerve supplies the flexor hallucis brevis?"
+      ]
+    },
+    {
+      "num": 7,
+      "title": "The fourth layer and the interossei",
+      "summary": "The fourth layer is the deepest, and it holds the interossei and the tendons of the two muscles that cross the sole from the leg.<br>These two tendons are the last structures of a dissection of the sole.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "7.1",
+          "title": "The interossei",
+          "items": [
+            "There are three plantar and four dorsal interossei, and they fill the four spaces between the metatarsals.",
+            "The plantar interossei arise from the medial sides of the third, fourth and fifth metatarsals and insert on the medial sides of the proximal phalanges, so they adduct the toes towards the second toe.",
+            "The dorsal interossei arise from the adjacent sides of the metatarsals and insert on the bases of the proximal phalanges, and they abduct the toes away from the second toe, which is the axis of the foot."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.2",
+          "title": "What the interossei do",
+          "items": [
+            "They stabilise the toes at push off, when the whole body weight passes over the metatarsal heads.",
+            "They work with the lumbricals to hold the toes flat on the ground and to keep the metatarsophalangeal joints from extending.",
+            "All seven are supplied by the deep branch of the lateral plantar nerve, which is a difference from the hand, where the lumbricals take two nerves."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.3",
+          "title": "The tendons of the fourth layer",
+          "items": [
+            "The tendon of tibialis posterior inserts on the navicular and the adjacent bones of the midfoot, and it is the deepest structure of the medial side.",
+            "The tendon of peroneus longus crosses the sole in the groove under the cuboid to the base of the first metatarsal and the medial cuneiform.",
+            "Both tendons are seen at the end of a dissection of the sole, and both are in the plane where the deep plantar arch runs."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the axis of the toes",
+          "text": "The line of the second toe, from which the dorsal interossei abduct the toes and towards which the plantar interossei adduct them."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Plantar interossei",
+            "Dorsal interossei"
+          ],
+          "rows": [
+            [
+              "Number",
+              "Three",
+              "Four"
+            ],
+            [
+              "Origin",
+              "Medial sides of the third, fourth and fifth metatarsals",
+              "Adjacent sides of the metatarsals"
+            ],
+            [
+              "Insertion",
+              "Medial sides of the proximal phalanges",
+              "Bases of the proximal phalanges"
+            ],
+            [
+              "Action",
+              "Adduct the toes towards the second toe",
+              "Abduct the toes away from the second toe"
+            ],
+            [
+              "Nerve",
+              "Deep branch of the lateral plantar",
+              "Deep branch of the lateral plantar"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The third layer is the flexor hallucis brevis, the adductor hallucis and the flexor digiti minimi brevis.",
+        "The two sesamoids of the great toe lie in the flexor hallucis brevis.",
+        "The transverse head of the adductor hallucis is released in hallux valgus."
+      ],
+      "questions": [
+        "Why is the second toe the axis of the foot for the interossei?",
+        "What happens to the toes when the interossei and the lumbricals are weak?"
+      ]
+    },
+    {
+      "num": 8,
+      "title": "The deep plantar arch",
+      "summary": "The deep plantar arch is the main artery of the sole.<br>It runs between the fourth layer and the interossei and it supplies the toes.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "8.1",
+          "title": "How it is formed",
+          "items": [
+            "The lateral plantar artery enters the sole, runs forward between the first and the second layers and then turns medially between the third and the fourth layers.",
+            "It is completed in front by the deep plantar branch of the dorsalis pedis artery, which passes between the first two metatarsals to join it.",
+            "The arch therefore has two sources, one from the posterior tibial artery through the lateral plantar artery and one from the anterior tibial artery through the dorsalis pedis."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.2",
+          "title": "Its branches",
+          "items": [
+            "Four plantar metatarsal arteries arise from the arch and run forward between the metatarsals.",
+            "Each divides into two plantar digital arteries for the sides of the toes, and each gives a perforating branch that passes to the dorsum.",
+            "The arch also gives small branches to the muscles of the sole and to the metatarsal heads."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.3",
+          "title": "Why the arch matters",
+          "items": [
+            "It is the collateral supply of the toes, so a toe can survive on the dorsalis pedis when the posterior tibial artery is occluded, and the reverse is also true.",
+            "It is the target of a distal bypass in a patient with critical ischaemia of the foot, and it is the reason a palpable dorsalis pedis pulse does not prove that the posterior tibial artery is open.",
+            "Its position in the fourth layer is why a deep infection of the sole and a deep dissection of the sole are both near it."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the deep plantar arch",
+          "text": "The arterial arch of the sole, formed by the lateral plantar artery and completed by the deep plantar branch of the dorsalis pedis artery, which gives the plantar metatarsal and plantar digital arteries."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Deep plantar arch",
+            "Dorsal arterial supply"
+          ],
+          "rows": [
+            [
+              "Main source",
+              "Lateral plantar artery from the posterior tibial",
+              "Dorsalis pedis from the anterior tibial"
+            ],
+            [
+              "Completion",
+              "Deep plantar branch of the dorsalis pedis",
+              "Deep plantar branch to the arch"
+            ],
+            [
+              "Branches",
+              "Four plantar metatarsal arteries and the plantar digital arteries",
+              "Dorsal metatarsal and dorsal digital arteries"
+            ],
+            [
+              "Connection",
+              "Perforating branches through the intermetatarsal spaces",
+              "Perforating branches from the sole"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The fourth layer holds the interossei and the tendons of tibialis posterior and peroneus longus.",
+        "Three plantar interossei adduct and four dorsal interossei abduct around the axis of the second toe.",
+        "All seven are supplied by the lateral plantar nerve."
+      ],
+      "questions": [
+        "Why can the toes survive when the posterior tibial artery is occluded?",
+        "Where does the deep plantar arch lie?"
+      ]
+    },
+    {
+      "num": 9,
+      "title": "The tibial nerve in the sole",
+      "summary": "The tibial nerve divides behind the medial malleolus into the two plantar nerves.<br>Both of them enter the sole through the same narrow gate.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "9.1",
+          "title": "The division",
+          "items": [
+            "The tibial nerve passes behind the medial malleolus under the flexor retinaculum, together with the tendons of tibialis posterior, flexor digitorum longus and flexor hallucis longus and the posterior tibial artery.",
+            "It divides into the medial and the lateral plantar nerves just below the retinaculum.",
+            "The order of the structures behind the medial malleolus from medial to lateral is the tendon of tibialis posterior, the tendon of flexor digitorum longus, the posterior tibial artery, the tibial nerve and the tendon of flexor hallucis longus."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.2",
+          "title": "The route into the sole",
+          "items": [
+            "The medial plantar nerve passes deep to the abductor hallucis and then runs forward between the first and the second layers.",
+            "The lateral plantar nerve passes between the flexor digitorum brevis and the quadratus plantae.",
+            "Both nerves therefore travel in the plane between the first and the second layers, which is the plane a surgeon opens to reach them."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.3",
+          "title": "The tarsal tunnel",
+          "items": [
+            "The tarsal tunnel is the space behind the medial malleolus under the flexor retinaculum, and it is the gate through which the tendons, the artery and the nerve pass into the sole.",
+            "Compression in it produces pain and tingling in the sole and the toes, with tenderness behind the medial malleolus and a positive Tinel sign there.",
+            "The same tunnel is the route by which an infection of the central compartment of the sole can reach the deep posterior compartment of the leg."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the tarsal tunnel",
+          "text": "The space behind the medial malleolus under the flexor retinaculum, through which the three tendons, the posterior tibial artery and the tibial nerve pass from the leg into the sole."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "Position behind the medial malleolus",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Tibialis posterior tendon",
+              "Most medial",
+              "Closest to the medial malleolus"
+            ],
+            [
+              "Flexor digitorum longus tendon",
+              "Second from the medial side",
+              "Crosses the sole in the second layer"
+            ],
+            [
+              "Posterior tibial artery",
+              "Third",
+              "Gives the medial and lateral plantar arteries"
+            ],
+            [
+              "Tibial nerve",
+              "Fourth",
+              "Divides into the two plantar nerves"
+            ],
+            [
+              "Flexor hallucis longus tendon",
+              "Most lateral",
+              "The strongest flexor of the great toe"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The deep plantar arch is formed by the lateral plantar artery and completed by the deep plantar branch of the dorsalis pedis artery.",
+        "It gives the four plantar metatarsal arteries and the plantar digital arteries.",
+        "It is the collateral supply of the toes and the target of a distal bypass."
+      ],
+      "questions": [
+        "Why do both plantar nerves lie in the plane between the first and the second layers?",
+        "Why can an infection of the sole reach the leg?"
+      ]
+    },
+    {
+      "num": 10,
+      "title": "The medial plantar nerve",
+      "summary": "The medial plantar nerve is the larger of the two plantar nerves.<br>It is the median nerve of the foot in both its course and its territory.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "10.1",
+          "title": "Its course",
+          "items": [
+            "It enters the sole deep to the abductor hallucis and then runs forward between the first and the second layers, along the medial side of the sole.",
+            "It lies above the flexor digitorum brevis and below the abductor hallucis, and it is accompanied by the medial plantar artery.",
+            "It ends by dividing into digital branches at the level of the metatarsal bases."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.2",
+          "title": "Its branches",
+          "items": [
+            "Its muscular branches supply the abductor hallucis, the flexor digitorum brevis, the flexor hallucis brevis and the first lumbrical.",
+            "Its cutaneous branches supply the medial part of the sole and the medial three and a half toes.",
+            "Its first digital branch is the proper plantar digital nerve of the medial side of the great toe, and the other three are common digital nerves that divide in the web spaces."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.3",
+          "title": "Its clinical importance",
+          "items": [
+            "Its territory is the one that is spared when the lateral plantar nerve is injured, so the pattern of numbness tells the examiner which nerve has failed.",
+            "It can be compressed under the edge of the abductor hallucis in runners, a condition known as jogger's foot, with pain along the medial sole and the arch.",
+            "The same nerve supplies the first lumbrical, which is one of the first muscles to fail in a neuropathy and the one that helps keep the second toe flat."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the medial plantar nerve",
+          "text": "The larger branch of the tibial nerve in the sole, which supplies the abductor hallucis, the flexor digitorum brevis, the flexor hallucis brevis and the first lumbrical, and the skin of the medial sole and the medial three and a half toes."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Medial plantar nerve",
+            "Median nerve of the hand"
+          ],
+          "rows": [
+            [
+              "Relative size",
+              "The larger of the two plantar nerves",
+              "The larger of the two nerves of the hand"
+            ],
+            [
+              "Muscles supplied",
+              "Abductor hallucis, flexor digitorum brevis, flexor hallucis brevis, first lumbrical",
+              "Thenar muscles and the first two lumbricals"
+            ],
+            [
+              "Skin supplied",
+              "Medial sole and medial three and a half toes",
+              "Palmar surface of the lateral three and a half digits"
+            ],
+            [
+              "Reason for the comparison",
+              "It is the nerve of the medial side of the foot",
+              "It is the nerve of the thumb side of the hand"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The tibial nerve divides under the flexor retinaculum into the medial and the lateral plantar nerves.",
+        "Behind the medial malleolus the order is tibialis posterior, flexor digitorum longus, artery, nerve, flexor hallucis longus.",
+        "The tarsal tunnel is also the route of infection from the sole into the leg."
+      ],
+      "questions": [
+        "Why is the medial plantar nerve compared with the median nerve?",
+        "What does a loss of sensation on the lateral side of the sole with normal medial sensation suggest?"
+      ]
+    },
+    {
+      "num": 11,
+      "title": "The lateral plantar nerve",
+      "summary": "The lateral plantar nerve is the smaller of the two, and it supplies everything in the sole that the medial plantar nerve does not.<br>It is the ulnar nerve of the foot in its territory.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "11.1",
+          "title": "Its course",
+          "items": [
+            "It passes between the flexor digitorum brevis and the quadratus plantae, running laterally and forwards.",
+            "It gives a branch to the abductor digiti minimi and then divides into a superficial and a deep branch.",
+            "Its first branch, the inferior calcaneal nerve, runs to the abductor digiti minimi and the periosteum of the calcaneus, and it is the nerve that is blamed in some cases of heel pain."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.2",
+          "title": "The superficial branch",
+          "items": [
+            "It supplies the abductor digiti minimi and the flexor digiti minimi brevis.",
+            "It gives the proper plantar digital nerve of the lateral side of the fifth toe and the common digital nerve of the fourth web space.",
+            "It supplies the skin of the lateral part of the sole and the lateral one and a half toes."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.3",
+          "title": "The deep branch",
+          "items": [
+            "It turns medially and deeply, and it supplies the adductor hallucis, the lateral three lumbricals and all seven interossei.",
+            "It also supplies the deep transverse metatarsal ligaments and the joints of the midfoot.",
+            "Because it supplies all the interossei, it is the nerve whose failure produces the clawing of the toes in a neuropathy."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the lateral plantar nerve",
+          "text": "The smaller branch of the tibial nerve in the sole, which supplies every plantar muscle not supplied by the medial plantar nerve, including all the interossei and the adductor hallucis, and the skin of the lateral sole and the lateral one and a half toes."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Branch",
+            "Muscles",
+            "Skin"
+          ],
+          "rows": [
+            [
+              "Inferior calcaneal branch",
+              "Abductor digiti minimi, periosteum of the calcaneus",
+              "None"
+            ],
+            [
+              "Superficial branch",
+              "Abductor digiti minimi, flexor digiti minimi brevis",
+              "Lateral sole and lateral one and a half toes"
+            ],
+            [
+              "Deep branch",
+              "Adductor hallucis, lateral three lumbricals, all interossei",
+              "The deep structures and the joints"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The medial plantar nerve supplies the abductor hallucis, the flexor digitorum brevis, the flexor hallucis brevis and the first lumbrical.",
+        "It supplies the medial sole and the medial three and a half toes.",
+        "It is the median nerve of the foot."
+      ],
+      "questions": [
+        "Why does the deep branch of the lateral plantar nerve matter so much in a neuropathy?",
+        "Which nerve supplies the skin of the lateral one and a half toes?"
+      ]
+    },
+    {
+      "num": 12,
+      "title": "The sensory territories of the sole",
+      "summary": "The skin of the foot is divided between five nerves, and the boundaries between them are how a lesion is placed.<br>The boundaries are the same on both sides and they do not move with time.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "12.1",
+          "title": "The two plantar nerves",
+          "items": [
+            "The medial plantar nerve supplies the medial part of the sole and the medial three and a half toes.",
+            "The lateral plantar nerve supplies the lateral part of the sole and the lateral one and a half toes.",
+            "The boundary between them runs through the middle of the sole, so the two territories meet on the fourth toe."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.2",
+          "title": "The other three nerves",
+          "items": [
+            "The medial calcaneal branches of the tibial nerve supply the skin of the heel.",
+            "The saphenous nerve supplies the medial border of the foot as far as the head of the first metatarsal.",
+            "The sural nerve supplies the lateral border of the foot and the lateral side of the fifth toe, and the superficial fibular nerve supplies the dorsum except for the first web space, which belongs to the deep fibular nerve."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.3",
+          "title": "Why the boundaries matter",
+          "items": [
+            "A sensory loss that stops at the midline of the fourth toe is a lesion of one plantar nerve, while a loss of the whole sole points to the tibial nerve before it divides.",
+            "A loss on the medial border with a normal sole points to the saphenous nerve, which is a branch of the femoral nerve and not of the sciatic nerve.",
+            "The pattern of numbness is therefore a map of the nerve, and it is recorded before any imaging is ordered."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the three and a half toes rule",
+          "text": "The division of the toes between the two plantar nerves, in which the medial plantar nerve supplies the medial three and a half toes and the lateral plantar nerve supplies the lateral one and a half."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Nerve",
+            "Territory",
+            "Parent nerve"
+          ],
+          "rows": [
+            [
+              "Medial plantar",
+              "Medial sole and medial three and a half toes",
+              "Tibial"
+            ],
+            [
+              "Lateral plantar",
+              "Lateral sole and lateral one and a half toes",
+              "Tibial"
+            ],
+            [
+              "Medial calcaneal",
+              "Heel",
+              "Tibial"
+            ],
+            [
+              "Saphenous",
+              "Medial border of the foot",
+              "Femoral"
+            ],
+            [
+              "Sural",
+              "Lateral border of the foot and the lateral side of the fifth toe",
+              "Tibial, through the sural nerve"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The lateral plantar nerve supplies everything in the sole that the medial plantar nerve does not.",
+        "Its superficial branch takes the abductor digiti minimi, the flexor digiti minimi brevis and the lateral one and a half toes.",
+        "Its deep branch takes the adductor hallucis, the lateral three lumbricals and all the interossei."
+      ],
+      "questions": [
+        "Why does a loss of sensation on the medial border of the foot point to a nerve other than the tibial nerve?",
+        "What does a sensory loss over the whole sole suggest?"
+      ]
+    },
+    {
+      "num": 13,
+      "title": "The Morton neuroma",
+      "summary": "The Morton neuroma is a thickening of a plantar digital nerve in the forefoot.<br>It is the commonest cause of a pain that feels like a pebble under the ball of the foot.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "13.1",
+          "title": "What it is",
+          "items": [
+            "It is a perineural fibrosis of a plantar digital nerve, and the name neuroma is a misnomer because there is no true new growth of nerve tissue.",
+            "It affects the third web space in about two thirds of cases, where the nerve passes between the heads of the third and fourth metatarsals.",
+            "The nerve is compressed between the metatarsal heads and the deep transverse metatarsal ligament, and the compression is worse in a narrow shoe and in a foot with a flat transverse arch."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.2",
+          "title": "How it presents",
+          "items": [
+            "The pain is in the forefoot and it radiates into the third and fourth toes, and it is worse in a shoe and better when the shoe is taken off.",
+            "The patient often says it feels like a pebble or a fold in the sock under the ball of the foot.",
+            "The examination finds tenderness in the web space and a Mulder click, which is a palpable click produced by squeezing the metatarsal heads together."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.3",
+          "title": "The differential and the treatment",
+          "items": [
+            "The differential includes synovitis of the metatarsophalangeal joint, a stress fracture of a metatarsal, a ganglion and a nerve sheath tumour.",
+            "A wider shoe, a metatarsal pad and an orthosis are tried first, and an injection of steroid around the nerve is used when they fail.",
+            "An operation removes the nerve through a dorsal incision, and it leaves a numb area between the toes that the patient should know about before consenting."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the Morton neuroma",
+          "text": "A perineural fibrosis of a plantar digital nerve, most often in the third web space, produced by compression between the metatarsal heads and the deep transverse metatarsal ligament."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Morton neuroma",
+            "Synovitis of the metatarsophalangeal joint"
+          ],
+          "rows": [
+            [
+              "Site of pain",
+              "Between the metatarsal heads, in the web space",
+              "Over the joint, on the dorsum or the plantar surface"
+            ],
+            [
+              "Radiation",
+              "Into the two adjacent toes",
+              "Into the whole toe, with movement"
+            ],
+            [
+              "Examination",
+              "Tenderness in the web space, Mulder click",
+              "Tenderness over the joint, pain at the end of the range"
+            ],
+            [
+              "Imaging",
+              "Often normal, ultrasound or magnetic resonance may show the thickening",
+              "Shows the joint effusion and the erosions"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The skin of the foot is divided between five nerves.",
+        "The saphenous supplies the medial border and the sural the lateral border.",
+        "The pattern of numbness places the lesion before any image is taken."
+      ],
+      "questions": [
+        "Why is the third web space the commonest site?",
+        "What is the Mulder click?"
+      ]
+    },
+    {
+      "num": 14,
+      "title": "The plantar spaces and the spread of infection",
+      "summary": "The central compartment of the sole is a closed space, and that is what makes a small puncture wound dangerous.<br>The anatomy of the compartment decides where the infection goes.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "14.1",
+          "title": "The closed space",
+          "items": [
+            "The central compartment is bounded below by the plantar aponeurosis and above by the interosseous fascia and the metatarsals.",
+            "It is crossed by the long flexor tendons and their sheaths, which are the only continuous routes out of it.",
+            "The fat and the muscles inside it are held by septa, so pus under pressure follows the tendons rather than spreading freely."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.2",
+          "title": "The routes of spread",
+          "items": [
+            "Pus tracks along the sheaths of the flexor tendons into the tarsal tunnel and from there into the deep posterior compartment of the leg.",
+            "It reaches the dorsum of the foot through the perforating vessels and the fascial planes between the metatarsals.",
+            "It can also spread between the first and the second layers towards the medial side, where it presents as a swelling of the medial sole."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.3",
+          "title": "The clinical rule",
+          "items": [
+            "A puncture wound of the sole, especially through a rubber sole, is explored and imaged for a retained foreign body rather than treated as a trivial injury.",
+            "The infection is treated with antibiotics that cover the organisms of the skin and the environment, and Pseudomonas is the organism that is classically associated with a wound through a rubber sole.",
+            "The wound may look small while the infection is already deep, so the examination looks for tenderness away from the entry point and for signs in the leg."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: a plantar space",
+          "text": "A potential space between the layers of the sole, continuous with the tendon sheaths, which becomes a real space when pus or blood collects in it."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Route",
+            "Where the infection goes",
+            "What it produces"
+          ],
+          "rows": [
+            [
+              "Along the flexor sheaths",
+              "Through the tarsal tunnel into the deep posterior compartment of the leg",
+              "Pain and swelling in the calf with a wound in the sole"
+            ],
+            [
+              "Through the perforating vessels",
+              "To the dorsum of the foot",
+              "Dorsal swelling with a plantar entry wound"
+            ],
+            [
+              "Between the first and second layers",
+              "To the medial side of the sole",
+              "A swelling of the medial sole and the arch"
+            ],
+            [
+              "Into the fat pads",
+              "Within the closed compartments",
+              "A tense and very tender sole"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The Morton neuroma is a perineural fibrosis of a plantar digital nerve in the third web space.",
+        "The pain radiates into the third and fourth toes and eases when the shoe is removed.",
+        "The Mulder click supports the diagnosis."
+      ],
+      "questions": [
+        "Why is a puncture wound through a rubber sole more dangerous than one through a leather sole?",
+        "Why does a deep infection of the sole show signs in the leg?"
+      ]
+    },
+    {
+      "num": 15,
+      "title": "The diabetic foot",
+      "summary": "The diabetic foot is the place where neuropathy, ischaemia and infection meet.<br>The anatomy of the sole explains both the site of the ulcer and the silence of the patient.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "15.1",
+          "title": "The three factors",
+          "items": [
+            "The neuropathy removes the protective sensation, so a blister, a foreign body or a hot surface is not felt.",
+            "The ischaemia comes from disease of the posterior tibial and the dorsalis pedis arteries and from the microcirculation, and it slows healing.",
+            "The infection follows the other two, and it spreads easily in a foot that cannot feel it."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "15.2",
+          "title": "The mechanics of the ulcer",
+          "items": [
+            "The motor neuropathy weakens the intrinsic muscles, so the toes claw and the metatarsal heads become prominent.",
+            "The prominent head takes the whole load of standing and walking, the skin over it thickens into a callus and the callus breaks down into an ulcer.",
+            "The classic site is under the head of the first metatarsal, and the site of the ulcer maps to the bone beneath it."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "15.3",
+          "title": "The examination",
+          "items": [
+            "Sensation is tested with a ten gram monofilament and with vibration, and the pulses are felt at the dorsalis pedis and the posterior tibial artery.",
+            "The ankle brachial index is measured, and a value above 1.3 suggests calcified arteries that cannot be compressed rather than a good blood supply.",
+            "The foot is examined for callus, for the shape of the toes, for the skin between the toes and for the Charcot deformity of the midfoot, which produces a rocker bottom foot."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the diabetic foot",
+          "text": "A foot in which neuropathy, ischaemia and infection combine, with loss of protective sensation, a claw toe deformity and a plantar ulcer under a prominent metatarsal head."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Factor",
+            "What it does",
+            "What it looks like"
+          ],
+          "rows": [
+            [
+              "Sensory neuropathy",
+              "Removes the warning of pain",
+              "An ulcer the patient did not feel"
+            ],
+            [
+              "Motor neuropathy",
+              "Weakens the intrinsic muscles and claws the toes",
+              "Prominent metatarsal heads and callus under them"
+            ],
+            [
+              "Autonomic neuropathy",
+              "Dry skin and lost sweating",
+              "Fissures and cracked skin"
+            ],
+            [
+              "Ischaemia",
+              "Slows healing and hides infection",
+              "Cold foot, absent pulses, a low ankle brachial index"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The central compartment of the sole is a closed space crossed by the flexor tendon sheaths.",
+        "Pus tracks through the tarsal tunnel into the leg or through the perforating vessels to the dorsum.",
+        "A puncture wound through a rubber sole is explored and treated with antibiotics."
+      ],
+      "questions": [
+        "Why does the ulcer form under the first metatarsal head?",
+        "Why is a high ankle brachial index not reassuring in a diabetic patient?"
+      ]
+    },
+    {
+      "num": 16,
+      "title": "Claw toes and the intrinsic muscles",
+      "summary": "The shape of the toes is decided by the balance between the intrinsic muscles of the sole and the long muscles of the leg.<br>When one group fails, the other wins and the toe changes shape.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "16.1",
+          "title": "The normal balance",
+          "items": [
+            "The lumbricals and the interossei flex the metatarsophalangeal joints and extend the interphalangeal joints.",
+            "The long extensors extend the metatarsophalangeal joints and the long flexors flex the interphalangeal joints.",
+            "In a normal foot the two groups balance, and the toes lie flat on the ground through the whole of the stance phase."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "16.2",
+          "title": "What happens when the intrinsics fail",
+          "items": [
+            "The long extensors pull the metatarsophalangeal joints into extension, and the long flexors pull the interphalangeal joints into flexion.",
+            "The result is the claw toe, with the metatarsophalangeal joint up and the interphalangeal joints down.",
+            "The metatarsal head then stands below the level of the other heads, and the fat pad that should protect it slides forward, so the skin over the head takes the load."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "16.3",
+          "title": "The three deformities",
+          "items": [
+            "The claw toe has an extended metatarsophalangeal joint and flexed proximal and distal interphalangeal joints, and it is the deformity of intrinsic weakness.",
+            "The hammer toe has a flexed proximal interphalangeal joint with an extended distal joint, and it is usually a fixed deformity of the second toe.",
+            "The mallet toe has a flexed distal interphalangeal joint only, and it is the deformity that rubs on the end of the shoe."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the claw toe",
+          "text": "A toe with an extended metatarsophalangeal joint and flexed interphalangeal joints, produced by weakness of the intrinsic muscles of the sole and the unopposed action of the long extensors and flexors."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Deformity",
+            "Metatarsophalangeal joint",
+            "Proximal interphalangeal joint",
+            "Distal interphalangeal joint"
+          ],
+          "rows": [
+            [
+              "Claw toe",
+              "Extended",
+              "Flexed",
+              "Flexed"
+            ],
+            [
+              "Hammer toe",
+              "Extended or neutral",
+              "Flexed",
+              "Extended"
+            ],
+            [
+              "Mallet toe",
+              "Neutral",
+              "Neutral",
+              "Flexed"
+            ],
+            [
+              "Normal toe",
+              "Neutral",
+              "Neutral",
+              "Neutral"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The diabetic foot combines neuropathy, ischaemia and infection.",
+        "The intrinsic weakness claws the toes and makes the metatarsal heads prominent.",
+        "The ulcer forms under the first metatarsal head and the monofilament finds the foot at risk."
+      ],
+      "questions": [
+        "Why does the metatarsal head become prominent in a claw toe?",
+        "Which muscles hold the toes flat on the ground in a normal foot?"
+      ]
+    },
+    {
+      "num": 17,
+      "title": "Plantar fibromatosis",
+      "summary": "Plantar fibromatosis is a benign thickening of the plantar aponeurosis.<br>It produces a firm nodule in the sole and it is related to the contracture of the hand.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "17.1",
+          "title": "What it is",
+          "items": [
+            "It is a proliferation of fibroblasts in the plantar aponeurosis, and the nodules are benign and do not spread to other organs.",
+            "It is known as Ledderhose disease, and it is bilateral in about a quarter of the patients.",
+            "It is associated with Dupuytren contracture of the hand, with diabetes and with epilepsy, which suggests that more than one factor is involved."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "17.2",
+          "title": "How it presents",
+          "items": [
+            "The patient feels a firm nodule in the medial part of the sole, usually in the central band of the aponeurosis.",
+            "It is painless in most people and it is found when a shoe presses on it or when the foot is examined for another reason.",
+            "The skin over it is normal and it is not attached to the nodule, which helps to separate it from a skin lesion."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "17.3",
+          "title": "The treatment",
+          "items": [
+            "Most patients need nothing more than a soft insole and a shoe that does not press on the nodule.",
+            "An injection of steroid may reduce the pain, and an orthosis may spread the pressure around the nodule.",
+            "Surgery is reserved for a painful or deforming nodule, and it has a high rate of recurrence and of a painful scar."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: plantar fibromatosis",
+          "text": "A benign proliferation of fibroblasts in the plantar aponeurosis that produces one or more firm nodules in the sole, often bilateral and often associated with Dupuytren contracture."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Plantar fibromatosis",
+            "Plantar fasciitis"
+          ],
+          "rows": [
+            [
+              "Site",
+              "A nodule in the medial part of the sole",
+              "Pain at the medial calcaneal tuberosity"
+            ],
+            [
+              "What is felt",
+              "A firm lump in the aponeurosis",
+              "Tenderness without a lump"
+            ],
+            [
+              "Pattern of pain",
+              "Pain on direct pressure over the nodule",
+              "Pain on the first steps in the morning"
+            ],
+            [
+              "Association",
+              "Dupuytren contracture, diabetes, epilepsy",
+              "Load, a tight calf, a high body mass"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The lumbricals and the interossei flex the metatarsophalangeal joints and extend the interphalangeal joints.",
+        "Their weakness produces the claw toe.",
+        "A claw toe lifts the metatarsal head into the line of load."
+      ],
+      "questions": [
+        "Why does plantar fibromatosis need treatment only sometimes?",
+        "What does the association with Dupuytren contracture suggest?"
+      ]
+    },
+    {
+      "num": 18,
+      "title": "The examination of the sole",
+      "summary": "The sole is examined with the patient standing and then lying, and every step of the examination is a test of a structure.<br>The order is the same in every patient and it is quick to follow.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "18.1",
+          "title": "The inspection",
+          "items": [
+            "The skin is looked at for callus, for an ulcer and for the cracks of dry skin, and the site of a callus is recorded because it maps to the bone beneath it.",
+            "The toes are looked at for clawing, for a hammer toe and for the position of the metatarsal heads.",
+            "The sole is looked at from behind with the patient standing, where the heel and the arches are seen in the plane of the leg."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "18.2",
+          "title": "The sensation and the circulation",
+          "items": [
+            "Sensation is tested with a ten gram monofilament on the plantar surface of the toes and the metatarsal heads, and with vibration at the great toe.",
+            "The pulses are felt at the dorsalis pedis and the posterior tibial artery, and the ankle brachial index is measured when a pulse is absent.",
+            "The temperature and the colour of the foot are recorded, and the skin between the toes is examined for maceration, which is the door of many infections."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "18.3",
+          "title": "The tests of the muscles and the nerves",
+          "items": [
+            "The flexor digitorum brevis is tested by asking the patient to flex the toes against resistance with the ankle neutral.",
+            "The tendon reflexes and the sensation in the two plantar territories separate a lesion of one plantar nerve from a lesion of the tibial nerve.",
+            "The plantar response and the straight leg raise are part of the same examination when a neurological cause is suspected."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the ten gram monofilament test",
+          "text": "A test of protective sensation in which a nylon filament that bends at ten grams of force is applied to the sole, and a patient who cannot feel it has lost the warning that protects the foot from an ulcer."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Step",
+            "What is tested",
+            "What a positive finding means"
+          ],
+          "rows": [
+            [
+              "Inspection of the callus",
+              "The distribution of load",
+              "A prominent bone under the callus"
+            ],
+            [
+              "Ten gram monofilament",
+              "Protective sensation",
+              "A foot at risk of an ulcer"
+            ],
+            [
+              "Dorsalis pedis and posterior tibial pulses",
+              "The arterial supply",
+              "Ischaemia, and an ankle brachial index is needed"
+            ],
+            [
+              "Flexion of the toes against resistance",
+              "Flexor digitorum brevis and the medial plantar nerve",
+              "A lesion of the medial plantar nerve or of the muscle"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Plantar fibromatosis is a benign nodule of the plantar aponeurosis.",
+        "It is often bilateral and associated with Dupuytren contracture.",
+        "It is treated only when it is painful or deforming."
+      ],
+      "questions": [
+        "Why is the site of a callus recorded in the examination of the sole?",
+        "Why is the skin between the toes examined in every diabetic foot?"
+      ]
+    },
+    {
+      "num": 19,
+      "title": "Two soles in the clinic",
+      "summary": "Two patients show how the same anatomy produces one sole that is silent and one that is painful.<br>The same structures explain both, and the difference is which one has failed.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "19.1",
+          "title": "The painless sole",
+          "items": [
+            "A diabetic man steps on a nail at home, feels a sharp pain for a moment and then nothing, and three days later the middle of his sole is swollen and discharging.",
+            "The wound is small and the skin around it looks normal, but the tenderness extends along the arch and there is pain in the calf.",
+            "The anatomy explains both: the neuropathy removed the warning, and the central compartment carried the infection along the tendon sheaths into the leg."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "19.2",
+          "title": "The painful sole",
+          "items": [
+            "A young runner has a pain under the ball of the foot that radiates into the third and fourth toes, and it is worse in a tight shoe and better when the shoe is off.",
+            "There is tenderness in the third web space and a click when the metatarsal heads are squeezed together.",
+            "The anatomy explains the site: the plantar digital nerve of that web space is the one that is compressed between two mobile metatarsal heads under the deep transverse ligament."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "19.3",
+          "title": "What the anatomy predicts",
+          "items": [
+            "Each symptom points to a structure, and the structure decides the examination and the image that are needed.",
+            "The painless ulcer points to the nerve, the callus points to the bone, and the deep infection points to the compartment and its routes.",
+            "The sole is small, but the whole of the foot is read from it."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: reading the sole",
+          "text": "The habit of translating each finding on the sole, the callus, the ulcer, the nodule and the area of numbness, into the structure beneath it, so that the examination leads to the diagnosis."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Presentation",
+            "Structure involved",
+            "The test that shows it"
+          ],
+          "rows": [
+            [
+              "A painless plantar ulcer",
+              "Sensory neuropathy and a prominent metatarsal head",
+              "The ten gram monofilament and the site of the callus"
+            ],
+            [
+              "Pain in the third web space with a click",
+              "A plantar digital nerve in the third web space",
+              "Tenderness in the web space and the Mulder click"
+            ],
+            [
+              "Swelling of the sole with pain in the calf",
+              "The central compartment and the flexor sheaths",
+              "Tenderness along the arch and in the calf, with the wound marked"
+            ],
+            [
+              "A firm nodule in the medial sole",
+              "The plantar aponeurosis",
+              "Palpation of the nodule and the skin over it"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The examination of the sole records the callus, the sensation, the pulses and the shape of the toes.",
+        "Each finding points to a structure beneath it.",
+        "The painless ulcer and the painful web space are two ends of the same anatomy."
+      ],
+      "questions": [
+        "Why does a diabetic patient with a puncture wound of the sole need examination of the leg?",
+        "Why does the pain of a Morton neuroma ease when the shoe is removed?"
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "part": 1,
+      "title": "The skin of the sole",
+      "answers": [
+        "Because strong fibrous septa run from the dermis through the fat to the plantar aponeurosis, so the skin and the deep fascia move as one layer.",
+        "Because the fluid is trapped in a closed compartment between thick keratin and unyielding septa, so the pressure inside it rises instead of spreading."
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The fat pads and the compartments of the sole",
+      "answers": [
+        "Because the fat is held in closed chambers by fibrous septa, so it behaves as a fluid cushion under pressure instead of flowing sideways.",
+        "The central compartment, because it is bounded below by the plantar aponeurosis and above by the interosseous fascia and the metatarsals, with only the tendon sheaths as a way out."
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The four layers as a plan",
+      "answers": [
+        "Because the nerve supply follows the layers and an operation on the sole is planned by layer, so the order predicts both what is seen and what is at risk.",
+        "The abductor digiti minimi, which is supplied by the lateral plantar nerve."
+      ]
+    },
+    {
+      "part": 4,
+      "title": "The first layer",
+      "answers": [
+        "Because it is the only muscle of that layer supplied by the lateral plantar nerve, while the other two are supplied by the medial plantar nerve.",
+        "By asking the patient to flex the toes against resistance with the ankle in the neutral position, so that the long flexors of the leg cannot do the work instead."
+      ]
+    },
+    {
+      "part": 5,
+      "title": "The second layer",
+      "answers": [
+        "Because that muscle comes from the leg at an oblique angle, so without the quadratus plantae its tendons would pull the toes towards the medial side instead of straight back.",
+        "Because it lies on the medial side of the first tendon and is reached by the medial plantar nerve, while the other three lie further lateral and are reached by the lateral plantar nerve."
+      ]
+    },
+    {
+      "part": 6,
+      "title": "The third layer",
+      "answers": [
+        "Because its transverse head pulls the great toe towards the lesser toes, so it is released in the operation that corrects the deformity.",
+        "The medial plantar nerve, which reaches the muscle from its medial side and supplies both heads in most feet."
+      ]
+    },
+    {
+      "part": 7,
+      "title": "The fourth layer and the interossei",
+      "answers": [
+        "Because the second metatarsal is the longest and the most fixed of the metatarsals, so the other toes move around it and it does not move itself.",
+        "The long extensors and the long flexors act without their opponents, so the metatarsophalangeal joints extend, the interphalangeal joints flex, and the toes claw."
+      ]
+    },
+    {
+      "part": 8,
+      "title": "The deep plantar arch",
+      "answers": [
+        "Because the deep plantar arch is completed by the deep plantar branch of the dorsalis pedis artery, so blood can reach the arch from the anterior tibial artery instead.",
+        "Between the third and the fourth layers of the sole, above the interossei and below the tendons and muscles of the third layer."
+      ]
+    },
+    {
+      "part": 9,
+      "title": "The tibial nerve in the sole",
+      "answers": [
+        "Because both enter the sole deep to the abductor hallucis and then pass between the flexor digitorum brevis and the deeper muscles, which is the same plane for both.",
+        "Because the tendon sheaths and the tarsal tunnel form a continuous route from the central compartment of the sole into the deep posterior compartment of the leg."
+      ]
+    },
+    {
+      "part": 10,
+      "title": "The medial plantar nerve",
+      "answers": [
+        "Because it is the nerve of the medial side of the limb, it supplies the muscles of the first ray and the first lumbrical, and its sensory territory covers the medial three and a half toes.",
+        "A lesion of the lateral plantar nerve, because the medial plantar nerve supplies the medial part of the sole and is spared."
+      ]
+    },
+    {
+      "part": 11,
+      "title": "The lateral plantar nerve",
+      "answers": [
+        "Because it supplies all the interossei, so its failure removes the support of the toes and produces the claw toes that lead to pressure under the metatarsal heads.",
+        "The superficial branch of the lateral plantar nerve, through the proper digital nerve of the fifth toe and the common digital nerve of the fourth web space."
+      ]
+    },
+    {
+      "part": 12,
+      "title": "The sensory territories of the sole",
+      "answers": [
+        "Because the medial border is supplied by the saphenous nerve, which comes from the femoral nerve, so the lesion must be above the knee or in the femoral territory.",
+        "A lesion of the tibial nerve before it divides into the medial and lateral plantar nerves, since both territories are affected at once."
+      ]
+    },
+    {
+      "part": 13,
+      "title": "The Morton neuroma",
+      "answers": [
+        "Because the nerve there is the one that is compressed between two adjacent mobile metatarsal heads under the deep transverse ligament, and the third space is where the movement is greatest.",
+        "A palpable click produced when the metatarsal heads are squeezed together and the thickened nerve slips between them, which supports the diagnosis of a Morton neuroma."
+      ]
+    },
+    {
+      "part": 14,
+      "title": "The plantar spaces and the spread of infection",
+      "answers": [
+        "Because the rubber carries the organisms deep into the closed central compartment as the nail passes through it, so the infection starts deep rather than on the surface.",
+        "Because the pus tracks along the flexor tendon sheaths through the tarsal tunnel into the deep posterior compartment of the leg, where it produces pain and swelling far from the wound."
+      ]
+    },
+    {
+      "part": 15,
+      "title": "The diabetic foot",
+      "answers": [
+        "Because the intrinsic weakness claws the toes and the head becomes prominent, so the whole load of standing passes through the skin over that bone. The callus comes before the ulcer, because the skin thickens where the pressure is highest and then breaks down at the same point.",
+        "Because the arteries of a diabetic leg are often calcified and cannot be compressed by the cuff, so a high index reflects stiff arteries rather than a good blood supply. A toe pressure or a duplex scan is needed when the index is high and the foot still looks ischaemic."
+      ]
+    },
+    {
+      "part": 16,
+      "title": "Claw toes and the intrinsic muscles",
+      "answers": [
+        "Because the extended metatarsophalangeal joint lifts the toe and pulls the fat pad forward, so the head of the metatarsal stands below the other heads and takes the pressure.",
+        "The lumbricals and the interossei, which flex the metatarsophalangeal joints and extend the interphalangeal joints against the pull of the long tendons."
+      ]
+    },
+    {
+      "part": 17,
+      "title": "Plantar fibromatosis",
+      "answers": [
+        "Because it is benign and usually painless, so it is treated when the nodule is painful or when it deforms the toes and not because of the diagnosis itself.",
+        "That the two conditions share a constitutional tendency of the fibrous tissue, so a patient with one of them is examined for the other. Both are more common in the same patients, and neither is caused by the other."
+      ]
+    },
+    {
+      "part": 18,
+      "title": "The examination of the sole",
+      "answers": [
+        "Because a callus marks the point where the load is concentrated, so its site points to the bone that is prominent beneath it. The examiner therefore records the callus together with the bone it lies over, and not only the fact that a callus is present.",
+        "Because maceration there is a common entry point for infection and it is hidden from the patient and from a quick look at the sole."
+      ]
+    },
+    {
+      "part": 19,
+      "title": "Two soles in the clinic",
+      "answers": [
+        "Because the infection can track along the flexor tendon sheaths through the tarsal tunnel into the deep posterior compartment of the leg, where it shows as pain and swelling. The wound in the sole is marked and measured, because the size of the entry says nothing about the extent of the infection.",
+        "Because the shoe narrows the forefoot and presses the metatarsal heads together, so removing it takes the compression off the nerve."
+      ]
+    }
+  ],
+  "answer_intro": "Each group gives the anatomical explanation for the two self-test questions in its part."
+}

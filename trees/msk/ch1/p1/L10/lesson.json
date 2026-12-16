@@ -1,0 +1,1074 @@
+{
+ "meta": {
+  "subject": "MSK",
+  "chapter": "Anatomy",
+  "chapter_no": 1,
+  "part": 1,
+  "lesson": 10,
+  "title": "Anatomy of Synovial Joints",
+  "footer_left": "MYE_N  MSK ch1 p1 L10"
+ },
+ "contents": [
+  [
+   "1 A joint is an arrangement of working tissues",
+   "8 Circulation, nerves and referred symptoms"
+  ],
+  [
+   "2 Articular cartilage matrix and load resistance",
+   "9 The knee as two connected articulations"
+  ],
+  [
+   "3 Zonal structure and the tidemark",
+   "10 Knee locking and movement descriptions"
+  ],
+  [
+   "4 Synovial lining and its cells",
+   "11 Osteoarthritis affects the whole joint"
+  ],
+  [
+   "5 Fluid, lubrication and exchange",
+   "12 Synovitis, crystals and infection"
+  ],
+  [
+   "6 The capsule and its ligaments",
+   "13 Read a synovial articulation on images"
+  ],
+  [
+   "7 Menisci, discs and labra",
+   "14 Integrate three joint patterns"
+  ]
+ ],
+ "intro_box": {
+  "kind": "def",
+  "label": "How to use this lesson",
+  "text": "Work from the bearing cartilage into the bone, and from the margin of the cavity into the capsule. Then identify which tissues respond during injury or inflammation. This lesson builds on the classification lesson and focuses on the different jobs inside a synovial joint. It is for medical study, not patient-specific advice."
+ },
+ "parts": [
+  {
+   "num": 1,
+   "title": "A joint is an arrangement of working tissues",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "1.1",
+     "title": "Orient the cavity and bearing surfaces",
+     "items": [
+      "<b>Opposing surfaces.</b> In a typical synovial joint the bones face rather than directly unite through the space. Their bearing surfaces are usually covered by articular cartilage. The body does not need a visibly wide gap for the arrangement to work. Identify the cavity by its boundaries rather than assuming it must look like a large pocket on every view.",
+      "<b>Capsule.</b> The fibrous layer attaches near the margins of the articulations and encloses their relationship. In many joints it is reinforced in places by organized ligament tissue. The inside of the capsule meets a synovial lining in the appropriate nonarticular regions. These layers are different structures even if they are adjacent and appear as one outline in a drawing.",
+      "<b>Synovium and fluid.</b> The synovial membrane and adjacent vessels maintain the environment in the cavity. Lubricating fluid lies in the space rather than in a separate tube. In a section, distinguish material in the cavity from the cell layer lining its edges. A coating that is part of a bone end belongs in another category from that lining."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.2",
+     "title": "The rest of the mechanical system",
+     "items": [
+      "<b>Restraints are position-dependent.</b> The capsule, ligaments and tendons maintain alignment while allowing ordinary movement. Their tension can vary with position and force. A contact can appear relatively loose at one moment and still be constrained at another. When describing motion, name the position and the structures resisting translation or rotation rather than merely saying the joint is stable.",
+      "<b>Accessory components differ.</b> A joint may contain a meniscus or disc, or have a labrum around a socket. A bursa or synovial tendon sheath may lie nearby and sometimes communicate with a joint depending on the location. These structures are not present in exactly the same arrangement everywhere. Identify what the particular joint contains before reasoning from a general list.",
+      "<b>Joint disease spans tissues.</b> Inflammation, matrix change, bone adaptation and altered movement can coexist. A report of changes in one tissue does not establish that all symptoms come from that one site or that neighboring tissues are unaffected. The shared plan is a map for looking for associated findings. It is not a rule that every disease has one exclusive target."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "1.3",
+     "title": "Three tissue classes and three functional classes",
+     "items": [
+      "<b>Two schemes describe the same joint.</b> Histological classification names the predominant connective tissue: fibrous, cartilaginous or synovial. Functional classification names how much movement the joint allows: the immovable synarthrosis, the slightly movable amphiarthrosis and the freely movable diarthrosis [SJ].",
+      "<b>The schemes agree.</b> A synarthrosis is fibrous, an amphiarthrosis is cartilaginous and a diarthrosis is synovial, so naming a joint by its tissue also predicts the movement it permits [SJ].",
+      "<b>Fibrous joints, three kinds.</b> Sutures are immobile and confined to the cranium. Gomphoses are immobile and sit between a tooth and its socket, bound by the periodontal ligament. Syndesmoses are slightly movable, such as the tibiofibular union, which resists a divisive force while the interosseous membrane of the forearm still allows rotation [SJ].",
+      "<b>Cartilaginous joints, two kinds.</b> A synchondrosis holds hyaline cartilage and may be temporary, as the epiphyseal plate is, or permanent, as the first sternocostal joint is. A symphysis holds fibrocartilage, which is thick and strong and resists pulling and bending, as the pubic symphysis and the intervertebral disc do [SJ].",
+      "<b>What holds a synovial joint together.</b> Muscles stabilize joints and muscle strength correlates with joint stability, most of all at synovial joints, where the capsule and ligaments may be the weaker restraint [SJ]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "def",
+     "label": "Definition",
+     "text": "Synovial cavity means the space between bearing surfaces within the capsular arrangement. Synovium is the living tissue lining appropriate nonarticular regions. Synovial fluid is the liquid within the space."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Component",
+      "Position",
+      "Principal clue"
+     ],
+     "rows": [
+      [
+       "Articular cartilage",
+       "On opposing bearing surfaces",
+       "Smooth coating rather than a tissue bridge"
+      ],
+      [
+       "Synovium and cavity",
+       "Lining and enclosed space",
+       "Distinct tissue and fluid compartments"
+      ],
+      [
+       "Fibrous capsule and ligaments",
+       "At and around cavity boundary",
+       "Containment and restraint"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The lining is not the surface cartilage and the fluid is not the lining.",
+    "Joint components have different roles and can be affected together.",
+    "Additional structures are site-specific rather than required in every joint."
+   ],
+   "questions": [
+    "What structures are confused by saying the cartilage itself secretes the fluid coating every joint surface?",
+    "Why does a capsule not make every normal movement equally stiff?"
+   ],
+   "summary": "The cavity lets separate articular surfaces move within a capsule and supporting tissues.<br>Structure helps locate a finding but does not make a joint disease a disorder of only one tissue."
+  },
+  {
+   "num": 2,
+   "title": "Articular cartilage matrix and load resistance",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "2.1",
+     "title": "Name the material before describing its load",
+     "items": [
+      "<b>Type II collagen.</b> Most typical hyaline articular cartilage contains a network dominated by type II collagen. The network provides tensile support and constrains swelling of the rest of the matrix. This differs from the interlaced arrangement of a mature tendon. Some articular surfaces contain fibrous tissue or fibrocartilage, so not every joint uses exactly the same material on every contact.",
+      "<b>Proteoglycans and water.</b> Proteoglycans including aggrecan carry glycosaminoglycan chains that attract water. Compression changes the relationship between the matrix and fluid pressures. The water does not behave like a separate bag inside the coating. It interacts with the solid framework and helps distribute forces while the collagen resists excessive deformation.",
+      "<b>Chondrocytes.</b> Cartilage cells sit in lacunae and maintain their surrounding extracellular matrix. They are not a vascular layer coating the surface. Matrix turnover and repair depend on their local environment. When reading a slide, orient the tissue, locate the cells and identify how their arrangement changes through the thickness before interpreting the specimen's condition."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "2.2",
+     "title": "Think about depth and tissue boundaries",
+     "items": [
+      "<b>Limited intrinsic supply.</b> Mature normal articular cartilage is ordinarily avascular and aneural and lacks an ordinary perichondrium on the bearing surface. Its arrangement suits a low-friction interface but limits direct repair after injury. If cartilage is injured, pain may come from neighboring tissues that are innervated, such as subchondral bone, synovium or capsule. Do not conclude a joint must be painless because cartilage itself lacks nerves.",
+      "<b>Exchange with surrounding tissues.</b> Solutes can reach the cartilage by diffusion through matrix, prominently from the synovial environment in normal adult articular cartilage. Loading and unloading influence fluid and solute transport, but no simple instruction to move or load can be inferred for all situations. Tissue condition, load style and depth matter. The relationship is physiological, not an exercise prescription.",
+      "<b>Geometry and thickness vary.</b> Thickness differs throughout a joint and among joints. A region adapted to one load direction can behave differently when it is damaged or stressed differently. If a figure shows one uniform cartilage thickness, regard it as an orientation aid. If a study compares values, read the named surface and measurement method rather than generalizing to the whole skeleton."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Constituent or feature",
+      "Main contribution",
+      "Important limit"
+     ],
+     "rows": [
+      [
+       "Collagen framework",
+       "Tensile support and containment of swelling",
+       "Fiber orientation varies with depth"
+      ],
+      [
+       "Proteoglycans and water",
+       "Resistance and redistribution under compression",
+       "Behavior depends on matrix and time under load"
+      ],
+      [
+       "Chondrocytes",
+       "Maintain local matrix",
+       "Limited intrinsic repair, especially without vascular access"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Collagen and hydrated matrix work together.",
+    "The healthy bearing layer does not have nerves or direct blood vessels.",
+    "Symptoms can reflect changes in adjacent innervated tissues."
+   ],
+   "questions": [
+    "Why can a hydrated layer resist load without behaving like an unrestrained fluid?",
+    "Why does injury to an aneural coating still matter clinically?"
+   ],
+   "summary": "Cartilage uses a collagen framework and charged matrix components that retain water.<br>The interaction of those materials explains resistance to compression and shear better than calling cartilage a simple pad."
+  },
+  {
+   "num": 3,
+   "title": "Zonal structure and the tidemark",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "3.1",
+     "title": "Read the uncalcified zones in order",
+     "items": [
+      "<b>Superficial zone.</b> Near the joint cavity, collagen lies largely parallel to the surface and chondrocytes tend to be flattened. This organization helps resist surface shear. The lowest point of a specimen on a page is not necessarily the deepest zone; orientation must be grounded in which side faces the cavity. Label that side before naming a row of cells.",
+      "<b>Middle or transitional zone.</b> Deeper in the matrix, cells are more rounded and collagen orientation is less uniformly parallel. The structure transmits loads from the superficial region toward deeper tissue. Do not draw a perfect sharp line between every named zone. The categories help describe differences along a continuous tissue cross section.",
+      "<b>Deep uncalcified zone.</b> Deep cartilage tends to have a more radial collagen orientation and chondrocytes arranged in columns. This relationship is often described relative to the subchondral surface. The deep layer does not mark the end of cartilage; a calcified zone still lies below it. Keep the transition from uncalcified to calcified cartilage separate from the boundary with bone."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "3.2",
+     "title": "Name the two deep interfaces",
+     "items": [
+      "<b>Tidemark.</b> The tidemark marks the interface between uncalcified articular cartilage and calcified cartilage. It is not the outer surface or the boundary between two adjacent bones. A stained section may show more than one line in some contexts. Identify where the line is relative to the matrix and underlying tissues before making an interpretation about disease.",
+      "<b>Calcified cartilage and subchondral bone.</b> Below the tidemark, calcified cartilage provides a transition to the subchondral region. Bone below it has separate architecture and vascular features. Calcium-containing matrix does not make the two tissues identical. In a practical answer name them separately and state what evidence lets you see the junction in the particular preparation.",
+      "<b>What the figure shows.</b> The colored layers run from the joint surface at the top through flattened, rounded and vertically aligned cells. The tidemark is the line above the calcified band. Subchondral bone is drawn below that band. The layer heights and cell density are schematic and cannot be used as anatomical thickness measurements."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/layers.png",
+     "num": "3.1",
+     "width": "836px",
+     "caption": "Schematic section of articular cartilage and subchondral bone, not to scale (section 3.2).",
+     "takeaway": "Follow the cell arrangement from the surface to the deep zone. The tidemark is between uncalcified and calcified cartilage, not between the calcified band and the underlying bone."
+    },
+    {
+     "type": "section",
+     "n": "3.3",
+     "title": "Where the zones come from",
+     "items": [
+      "<b>Mesenchyme first.</b> A joint develops from mesenchyme. Bones form either directly by intramembranous ossification or indirectly by endochondral ossification, and the connective tissue of the joint arises from the mesenchymal cells lying between the developing bones [SJ].",
+      "<b>The interzone.</b> Synovial joint formation begins when joint interzones appear between the emerging long bones at about the sixth week of development, while the paraxial blastema on each side condenses into the hyaline cartilage models of those bones [SJ].",
+      "<b>Capsule, then cavity.</b> By the eighth week the mesenchymal cells at the margins of the interzone become the articular capsule, and cell death within the interzone creates the joint cavity, which fills with synovial fluid produced by mesenchymal cells [SJ].",
+      "<b>The cartilage is a remnant.</b> The articular cartilage is not a layer added on top of finished bone. It is the remnant of the hyaline cartilage model that is being replaced by bone through endochondral ossification between the sixth and eighth weeks [SJ].",
+      "<b>Why the deep boundary is a transition.</b> Because the surface cartilage is the surviving end of that model, the calcified zone below it is the part of the same tissue that ossified, not a seam added afterwards. Read the deep interface as a zone of conversion and the section above it still makes sense [SJ]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Layer or interface",
+      "Recognition feature",
+      "Do not confuse with"
+     ],
+     "rows": [
+      [
+       "Superficial zone",
+       "Flattened cells and surface-oriented fibers",
+       "Transition into calcification"
+      ],
+      [
+       "Deep uncalcified zone",
+       "Radial tendency and cell columns",
+       "Bone marrow region"
+      ],
+      [
+       "Tidemark",
+       "Boundary between uncalcified and calcified cartilage",
+       "Cartilage-to-bone interface below"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Orient the cavity and bone sides before naming the zones.",
+    "The tidemark is within the cartilage-bone transition, above the calcified cartilage band.",
+    "Chondrocyte shape and collagen direction vary with depth."
+   ],
+   "questions": [
+    "Which feature marks the border between calcified and uncalcified articular cartilage?",
+    "Why would a line between calcified cartilage and subchondral bone not be called the tidemark?"
+   ],
+   "summary": "Fibers and chondrocytes are arranged differently from the superficial surface to the deep interface.<br>A slide becomes much easier to read once the cavity side and bone side are identified."
+  },
+  {
+   "num": 4,
+   "title": "Synovial lining and its cells",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "4.1",
+     "title": "Walk from the lumen into the tissue",
+     "items": [
+      "<b>Intima.</b> The thin synovial lining layer contains synoviocytes. It differs from an epithelium with a continuous basement membrane and is not an extension of the cartilage surface. At the edge of a bearing surface, locate the transition between linings and coatings rather than tracing the lining over the entire bone end. Synovial folds can make the geometry more complex on a real specimen.",
+      "<b>Subintima.</b> The tissue beneath the lining contains connective tissue and a vascular supply. The relative amounts and pattern of fat, fibrous tissue and less dense tissue vary with location. That variability is one reason an image of one site should not dictate how synovium must appear everywhere. The nearby vessels contribute to exchange with the cavity and can participate in inflammation.",
+      "<b>Intracapsular versus bathed in fluid.</b> A structure inside the fibrous envelope can lie outside the free synovial space when the lining reflects around it. Learn these as two questions, not one: where is it relative to the fibrous capsule, and where is it relative to the lining? The cruciate ligaments provide a useful example when the difference is hard to imagine on a two-dimensional diagram."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "4.2",
+     "title": "Match cell types to their work",
+     "items": [
+      "<b>Type A.</b> The macrophage-like cell can clear debris and participate in immune responses. The label describes a cell class in the lining, not a diagnosis. Finding macrophage-lineage cells in synovium is not itself evidence of infection. The number, activation and context of cells can change, and both resident and recruited populations matter in diseased tissue.",
+      "<b>Type B.</b> Fibroblast-like synoviocytes contribute hyaluronan and other constituents to the joint environment. Lubricating molecules also have important sources elsewhere in the joint, including superficial-zone chondrocytes for lubricin. Avoid giving the entire fluid composition to one cell type or attributing every lubricant to the same physical mechanism.",
+      "<b>Inflammatory change.</b> A lining can thicken and contain more cells in different forms of arthritis. Increased vascularity, lining hyperplasia and more inflammatory cells are descriptions of tissue response. An inflamed lining is not automatically rheumatoid arthritis. Ask what clinical, laboratory or imaging evidence supports the proposed cause."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Structure",
+      "Main activity",
+      "Identification clue"
+     ],
+     "rows": [
+      [
+       "Type A synoviocyte",
+       "Clearance and immune participation",
+       "Macrophage-like lining cell"
+      ],
+      [
+       "Type B synoviocyte",
+       "Matrix and joint fluid contributions",
+       "Fibroblast-like lining cell"
+      ],
+      [
+       "Subintima",
+       "Support, vascular exchange and response",
+       "Connective tissue deep to lining"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Synovium is not ordinary surface epithelium.",
+    "A structure can be intracapsular without lying free in the synovial cavity.",
+    "Lining inflammation has several possible causes."
+   ],
+   "questions": [
+    "Which lining cell is macrophage-like?",
+    "How can a ligament be inside the fibrous capsule but not free in the cavity?"
+   ],
+   "summary": "The lining faces the cavity on appropriate nonarticular surfaces.<br>Its macrophage-like and fibroblast-like cells do different kinds of work in a shared environment."
+  },
+  {
+   "num": 5,
+   "title": "Fluid, lubrication and exchange",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "5.1",
+     "title": "Separate bulk fluid behavior from boundary lubrication",
+     "items": [
+      "<b>Composition.</b> Normal synovial fluid includes components supplied from plasma and products made within the joint. Hyaluronan contributes substantially to its viscosity. This origin does not make the liquid identical to plasma. Concentrations, molecular sizes and local production matter, particularly when comparing an inflamed joint with a healthy one.",
+      "<b>Lubricating the bearing surface.</b> Motion and load can create different lubrication conditions. Adsorbed molecules such as lubricin help at the surface when contact is close. Interstitial fluid within cartilage contributes to load support and friction behavior as well. If asked what keeps surfaces slippery, explain the system instead of assigning every contribution to the volume of free liquid.",
+      "<b>Solute exchange.</b> Articular cartilage does not bring nutrients directly to chondrocytes through vessels in normal mature tissue. The matrix and fluid allow transport, including waste removal. Time under load and tissue depth can influence exchange. An effusion is not the normal mechanism for improving nutrition; it is an increase in joint cavity fluid with several possible origins."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "5.2",
+     "title": "Interpret change without overreading appearance",
+     "items": [
+      "<b>Normal state.</b> A healthy joint contains relatively little free fluid. A joint's size is not itself evidence of a large normal fluid volume. When an effusion forms, fluid can distend communicating recesses more conspicuously than the tightly constrained contact surfaces themselves. Locate those recesses in the joint under discussion.",
+      "<b>Lower viscosity in inflammation.</b> Inflammatory change may alter hyaluronan and the appearance of synovial fluid. Turbidity or reduced viscosity can be a clue to inflammation but does not identify its source. Gross appearance overlaps among diagnoses. Only use the visible quality to describe a specimen, not to decide whether a patient has an infection.",
+      "<b>Blood and sampling context.</b> Bloody fluid can follow injury or appear for other reasons, and blood can enter a sample as it is collected. The fact that a sample is blood stained does not prove joint bleeding caused every symptom. Interpretation requires the story, examination and additional evidence. A laboratory report should be read with the source joint and timing in mind."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Feature",
+      "Principal reason to describe it",
+      "Limitation"
+     ],
+     "rows": [
+      [
+       "Volume",
+       "May identify excess cavity fluid",
+       "Recess anatomy affects visibility"
+      ],
+      [
+       "Viscosity",
+       "Reflects fluid composition and hyaluronan behavior",
+       "Not a cause-specific diagnostic test"
+      ],
+      [
+       "Turbidity or blood",
+       "Clues about inflammation, injury or sampling",
+       "Appearance is not diagnostic alone"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Joint lubrication depends on the fluid and the bearing surface.",
+    "Normal cartilage exchange is not the same as a pathological effusion.",
+    "Visual fluid findings need testing and context."
+   ],
+   "questions": [
+    "Why is saying viscosity alone prevents cartilage wear incomplete?",
+    "Can fluid that looks inflammatory on collection establish the cause of a swollen joint?"
+   ],
+   "summary": "A small amount of joint fluid helps maintain a low-friction moving interface.<br>Fluid appearance can change in disease, but appearance alone cannot identify the cause."
+  },
+  {
+   "num": 6,
+   "title": "The capsule and its ligaments",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "6.1",
+     "title": "Identify arrangements around the joint",
+     "items": [
+      "<b>Fibrous capsule.</b> The outer layer is dense connective tissue that surrounds the articulating region. Its attachments follow joint morphology and may capture a margin well away from the line of contact. Loose regions, folds and recesses can accommodate movement. A capsule shown close against the bone in a resting diagram can look quite different when a fluid collection distends it.",
+      "<b>Capsular ligaments.</b> Some named bands are thickenings or organized regions of the capsule itself. Read the direction of fibers with the attached bones in mind. Because a joint can move in more than one plane, the same band may check a different combination of motions in different positions. A visible thick band is not necessarily a mechanically separate extracapsular ligament.",
+      "<b>Separate ligaments.</b> A ligament can have a clearly external course or lie within the fibrous envelope. At the knee, the fibular collateral ligament has a separate course lateral to the joint, unlike the deep medial structures that relate closely to the capsule and medial meniscus. The cruciates have an intracapsular position. Use position labels precisely and avoid treating every collateral as the same arrangement."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "6.2",
+     "title": "Translate anatomy into restraint",
+     "items": [
+      "<b>Tension and slack.</b> A ligament primarily resists tension along its fibers. If its attachment sites move closer together or the band changes orientation, its contribution to restraint can change. Ask which displacement lengthens the fibers and which other tissue shares that effect. Do not expect one ligament to stop every displacement equally through the full range.",
+      "<b>Feedback and guarding.</b> Capsule and ligaments have sensory endings that can contribute to pain and joint position sense. Information from muscles and other structures is also involved. After a sprain, altered function can reflect pain, swelling, tissue injury, reflex responses and changes in loading. A possible proprioceptive contribution does not prove that a particular sensory pathway is impaired.",
+      "<b>Dynamic restraint.</b> Muscle and tendon forces can compress surfaces together, guide tracking or counter translation. A person can move actively and resist force differently from the way a joint moves during passive positioning. Resting joint geometry, ligament tension and active support should be described separately so that one observation does not replace the other two."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Structure class",
+      "What the class describes",
+      "Illustrative relationship"
+     ],
+     "rows": [
+      [
+       "Capsular band",
+       "Organized reinforcement of capsule",
+       "Blends with fibrous envelope"
+      ],
+      [
+       "Extracapsular ligament",
+       "Course external to capsule",
+       "Fibular collateral ligament at knee"
+      ],
+      [
+       "Intracapsular ligament",
+       "Course inside fibrous envelope",
+       "Cruciate ligament, with a synovial reflection"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Position labels do not tell how much load a ligament bears.",
+    "Alignment depends on geometry, passive restraints and active forces.",
+    "Pain and sensory feedback are related to innervation, not exclusive to ligaments."
+   ],
+   "questions": [
+    "Why can a band be capsular even when it looks much thicker than the rest of the capsule?",
+    "Why is ligament function better described in a specified joint position?"
+   ],
+   "summary": "The capsule contains the joint while ligaments selectively limit displacement.<br>Whether a ligament is capsular, extra-capsular or intra-capsular describes position rather than a guarantee of its mechanical importance."
+  },
+  {
+   "num": 7,
+   "title": "Menisci, discs and labra",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "7.1",
+     "title": "Compare the arrangements",
+     "items": [
+      "<b>Menisci and load sharing.</b> Two menisci at the knee fit between the femoral condyles and tibial surfaces. They improve congruence and increase contact area. Their wedge cross section and fiber orientation help convert compressive forces into circumferential tension, with attachments holding the tissue in position. Their mechanical role cannot be described only as absorbing shocks.",
+      "<b>An articular disc.</b> A disc at a site such as the temporomandibular joint can partition a cavity into compartments. Different motion components are associated with the compartments. A drawing that shows a complete partition at that site should not be used as a template for the two separate knee menisci. Different locations adapted the accessory material for different jobs.",
+      "<b>Labral rim.</b> The labra of the hip and shoulder lie at socket margins and deepen the effective sockets. The shoulder and hip differ in geometry and in their other restraints. A rim attachment does not generally make a separate chamber like a complete articular disc. Describe the relationship to the socket edge and bearing surface before naming likely effects."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "7.2",
+     "title": "Explain the importance of the knee attachments",
+     "items": [
+      "<b>Medial and lateral patterns.</b> The medial meniscus has more constrained attachments and continuity with parts of the deep medial capsuloligamentous complex. The lateral meniscus is generally more mobile; the popliteus relationship interrupts the capsular attachment in its region. The attachment pattern is anatomically important, but relative tear frequency depends on injury mechanism and context and is not universal.",
+      "<b>Blood supply is a gradient.</b> The outside receives more direct vascular supply than the central portions, particularly in the mature meniscus. Red-red, red-white and white-white are practical descriptions of regions. They are not universal sharp thirds. The shape and stability of a tear, tissue quality, and other injuries also affect healing; inner location does not prove repair is never possible.",
+      "<b>Preserve the connection.</b> Circumferential fibers and root attachments demonstrate why a break at one site can compromise the mechanical behavior of a wider tissue. A meniscus can be visible on an image while its hoop function is impaired by a specific tear. Describe whether the question is about presence, contact mechanics, vascularity, or the continuity of attachments."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Structure",
+      "Arrangement",
+      "Example of contribution"
+     ],
+     "rows": [
+      [
+       "Meniscus",
+       "Wedge between opposing surfaces, with attachments",
+       "Knee contact and load distribution"
+      ],
+      [
+       "Disc",
+       "May partition a cavity into compartments",
+       "Temporomandibular joint motion in different spaces"
+      ],
+      [
+       "Labrum",
+       "Rim attached around a socket",
+       "Effective depth and stability of hip or shoulder socket"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "A meniscus is a load-distributing tissue with functional attachments.",
+    "Vascularity is richer at the meniscal periphery and not divided into exact universal thirds.",
+    "Labra deepen a rim without being the same as a full disc."
+   ],
+   "questions": [
+    "How do meniscal attachments relate to load distribution?",
+    "Why should the term white zone not be used as an absolute prediction that an individual tear cannot heal?"
+   ],
+   "summary": "Accessory structures change the shape or effective contact of a joint.<br>A meniscus, disc and labrum are not interchangeable names for every fibrocartilaginous structure near a cavity."
+  },
+  {
+   "num": 8,
+   "title": "Circulation, nerves and referred symptoms",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "8.1",
+     "title": "Describe supply in anatomical terms",
+     "items": [
+      "<b>Periarticular arteries.</b> Branches of arteries near a joint often form anastomoses around it. At the knee, genicular branches help make a network around the moving region. The presence of alternative arterial connections does not guarantee adequate circulation if an important vessel is injured. Distinguish ordinary anatomy from a clinical judgment about vascular safety.",
+      "<b>Supply varies by structure.</b> Vascular synovium, capsule and subchondral bone have different relationships to the regional vascular network. Mature articular cartilage is typically avascular. Regional blood flow is therefore not the same as direct arterial nourishment of every constituent. Identify where vessels are seen and whether the proposed pathway to a second tissue is indirect.",
+      "<b>Who receives nerve fibers.</b> The capsule, ligaments, synovium and subchondral bone can transmit sensory information. Their nerves may respond to movement, stress, inflammation or injury. One symptomatic movement can load several of them. Relate tenderness or pain to how a tissue is stressed without claiming specificity that the observation does not provide."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.2",
+     "title": "Use Hilton's law as a guide",
+     "items": [
+      "<b>Usual pattern.</b> A nerve that supplies muscles acting on a joint often contributes articular branches and can also supply nearby skin in the territory related to those muscles. This is a regional anatomical guide. Multiple nerves can contribute and the same patient can have pain arising from tissue outside the joint. Do not convert the rule into an exact dermatome chart.",
+      "<b>Referred symptoms.</b> A hip disorder can be felt in the thigh or knee; shoulder pain may be perceived around the upper arm. A perception away from the joint does not prove any particular lesion or nerve entrapment. Examine the local area and consider connected regions as appropriate, especially when the expected local explanation fits poorly.",
+      "<b>Distinguish source from projection.</b> Articular symptoms and a nerve injury can both be experienced around a joint. Objective findings of strength, sensation or reflex change may help separate them. Pain can inhibit effort, which is one reason weakness on movement alone is not a complete nerve examination. The anatomical question is which tissues or pathways can substantiate the observed pattern."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "8.3",
+     "title": "Trace the vessels and the sensory endings",
+     "items": [
+      "<b>Two plexuses.</b> A synovial joint is supplied by rich arterial anastomoses reaching it from either side, the periarticular plexus. Some of those vessels pierce the fibrous capsule and form a deep plexus in the synovial membrane, the circulus vasculosus, which encircles the articular margins [SJ].",
+      "<b>What the plexus reaches.</b> The plexus supplies the articular capsule, the synovial membrane and the ends of the bones. The articular cartilage is avascular hyaline cartilage and is nourished by synovial fluid instead, so a supply that reaches the bone ends still does not enter the cartilage [SJ].",
+      "<b>Peripheral supply elsewhere.</b> Cartilaginous joints receive vessels only at their periphery, because cartilage is avascular, and the intervertebral discs are supplied by capillaries of the vertebral bodies at their margins [SJ].",
+      "<b>Lymph follows the tissue.</b> Joint lymphatics follow the drainage of the surrounding tissue, and some joints contain lymph nodes, such as the popliteal nodes in the popliteal fossa [SJ].",
+      "<b>Sensory endings in the capsule.</b> The capsule and ligaments carry Ruffini endings and Pacinian corpuscles, which give proprioceptive feedback for reflex control of posture and movement, and free nerve endings, which carry diffuse and poorly localized pain. The articular cartilage has no nerve supply [SJ].",
+      "<b>The Gardner observation.</b> The segment of capsule tightened by a muscle's contraction is supplied by the same nerves as the antagonist muscles, which gives the joint local reflex arcs that steady it during movement [SJ]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Item",
+      "General principle",
+      "Interpretation limit"
+     ],
+     "rows": [
+      [
+       "Arterial anastomoses",
+       "Regional vessels connect around a joint",
+       "They do not prove adequate circulation after injury"
+      ],
+      [
+       "Articular innervation",
+       "Branches reach innervated joint tissues from regional nerves",
+       "A single painful motion does not locate one branch"
+      ],
+      [
+       "Referred pain",
+       "Perceived site can differ from source",
+       "Association is not proof of the diagnosis"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Different tissues receive different kinds of vascular and sensory supply.",
+    "Hilton's law guides regional anatomy but is not a precise diagnostic map.",
+    "Hip disease can contribute to knee-region symptoms."
+   ],
+   "questions": [
+    "Why is a periarticular arterial network compatible with avascular articular cartilage?",
+    "What inference is warranted when knee-region pain occurs without a clear local explanation?"
+   ],
+   "summary": "Periarticular vessels and branches from nearby nerves reach several joint tissues.<br>The location of perceived pain does not necessarily identify the joint or tissue producing it."
+  },
+  {
+   "num": 9,
+   "title": "The knee as two connected articulations",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "9.1",
+     "title": "Orient the structures that carry force",
+     "items": [
+      "<b>Tibiofemoral surfaces.</b> The rounded femoral condyles meet medial and lateral tibial surfaces with menisci between them. During movement the contact is not a simple door hinge resting on an immovable pin. Roll, glide and some rotation occur with changing loads. Describe the contact in relation to the named condyle and position if a question asks for mechanics.",
+      "<b>Patellofemoral surfaces.</b> The patella articulates with the femur in the extensor mechanism. Quadriceps muscle force acts through the quadriceps tendon and continues via the patellar ligament to the tibial tuberosity. The patella improves the leverage of the extensors. Tracking is affected by bone shape and soft-tissue forces, so a simple front-view line cannot represent everything that occurs in flexion.",
+      "<b>The cruciates.</b> The ACL is a principal restraint to anterior tibial translation relative to the femur, while the PCL is a principal restraint to posterior translation. Both also contribute to the knee's complex restraint pattern. If you switch which bone is the reference, the apparent translation reverses. State the moving bone and reference segment before naming the stress."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "9.2",
+     "title": "Localize supporting and communicating structures",
+     "items": [
+      "<b>The collaterals.</b> The medial side resists valgus loading and the lateral side includes a fibular collateral ligament resisting varus loading, with other tissues contributing to each. The extent and load response depend on flexion and the specific fibers. Medial and lateral stability cannot be inferred from a single anatomical point or assumed to be identical because the bands are called collaterals.",
+      "<b>Superior recess.</b> The suprapatellar recess extends above the patella deep to the quadriceps and ordinarily communicates with the knee joint. Excess joint fluid can be visible or palpable there. Distinguish this relation from fluid in other bursae such as the prepatellar bursa, which is superficial to the patella and not part of the cavity. Name the tissue plane and avoid relying on the word above alone.",
+      "<b>Extensor continuity.</b> A person may have anterior knee swelling for different reasons. Location alone does not establish whether the joint cavity, bursa or extensor tissues are affected. Anatomy helps work through possibilities, from bone and tendon attachments to the capsular spaces. When reading an image, determine which tissue boundaries the fluid actually crosses or respects."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Structure",
+      "Main relation",
+      "Functional identity"
+     ],
+     "rows": [
+      [
+       "Tibiofemoral contact",
+       "Condyles to tibial surfaces with menisci",
+       "Main weight-bearing articulation of knee"
+      ],
+      [
+       "Patellofemoral contact",
+       "Patella to femoral trochlear region",
+       "Changes position with extensor mechanism"
+      ],
+      [
+       "Suprapatellar recess",
+       "Deep to quadriceps above patella",
+       "Communicating extension of cavity"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The knee is more than a simple hinge.",
+    "The patella participates in the extensor mechanism.",
+    "A suprapatellar joint effusion and prepatellar bursal swelling occupy different planes."
+   ],
+   "questions": [
+    "Which direction of tibial translation is chiefly restrained by the ACL?",
+    "Why does excess joint fluid often appear above rather than directly over the patella?"
+   ],
+   "summary": "The knee contains tibiofemoral and patellofemoral contact within one capsular system.<br>Flexion and extension are its main movements, but it also permits rotation and shifting contact positions."
+  },
+  {
+   "num": 10,
+   "title": "Knee locking and movement descriptions",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "10.1",
+     "title": "Follow the coupled motion",
+     "items": [
+      "<b>Open-chain description.</b> In terminal extension with the foot free, the tibia rotates externally relative to the femur in the usual teaching description of screw-home motion. This is coupled with extension, not a separate deliberate twist. Its exact amount and pattern vary with load and measurement. Do not assume that a visible motion during a test equals a fixed number of degrees.",
+      "<b>Closed-chain description.</b> With the foot fixed, a corresponding description uses internal femoral rotation relative to the tibia in terminal extension. These are reciprocal ways of describing movement at the same articulation. In both cases specify the reference segment. A claim that the joint rotates internally with no named bone does not tell the reader what was observed.",
+      "<b>Why it comes about.</b> Articular geometry, ligament tension and muscle forces contribute. Both femoral condyles have shaped contacts over the tibial surfaces and the restraints become tensioned in particular positions. No single feature accounts for all behavior under all loads. Explain coupled motion through the relationship between surfaces rather than calling the knee a perfect rigid lock."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "10.2",
+     "title": "Reversal and repositioning",
+     "items": [
+      "<b>Popliteus.</b> Popliteus contributes to initiating flexion from the locked position by helping reverse the terminal rotation. With tibial movement free, reversal involves tibial internal rotation relative to the femur. In a closed-chain description it can help rotate the femur externally relative to the tibia. State contribution rather than saying the muscle is the only way the knee can ever flex.",
+      "<b>What a mechanical block means.</b> Failure to extend fully can arise from pain, swelling or an actual mechanical block among other possibilities. These are not the normal screw-home phenomenon. A history of a knee that locks deserves careful interpretation because the same word may describe catching, pain avoidance or loss of motion. Keep the mechanical lesson separate from a diagnosis based on that word.",
+      "<b>Use reference frames in other movements.</b> The same discipline applies when discussing translation on ligament tests and rotation in other joints. Name the moved bone, its reference and the position. If an external load is described, name which segment receives it. A motion statement should remain clear when the reader turns a specimen around or draws it in another view."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Context",
+      "Usual terminal-extension description",
+      "Reversal toward flexion"
+     ],
+     "rows": [
+      [
+       "Open chain",
+       "Tibia rotates externally relative to femur",
+       "Relative tibial internal rotation"
+      ],
+      [
+       "Closed chain",
+       "Femur rotates internally relative to tibia",
+       "Relative femoral external rotation"
+      ],
+      [
+       "Painful loss of extension",
+       "Not a direction of screw-home motion",
+       "Requires explanation beyond normal anatomy"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Coupled terminal rotation depends on the named reference frame.",
+    "Popliteus contributes to reversal of the coupled rotation.",
+    "A reported locked knee is not necessarily an example of normal screw-home motion."
+   ],
+   "questions": [
+    "How does changing from a free tibia to a fixed tibia alter the standard description of terminal rotation?",
+    "Which muscle contributes to reversal of screw-home rotation, and what is the direction if the tibia is free?"
+   ],
+   "summary": "Terminal extension couples motion with a small rotation.<br>Name the moving bone and whether the foot is free or fixed before giving the direction of that rotation."
+  },
+  {
+   "num": 11,
+   "title": "Osteoarthritis affects the whole joint",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "11.1",
+     "title": "Trace changes through the interface",
+     "items": [
+      "<b>Cartilage.</b> The surface can fibrillate, fissure and lose matrix. Chondrocytes respond but mature avascular tissue has limited intrinsic repair. Osteoarthritis is not inevitable surface attrition at the same rate in every joint. Injury, alignment, loading, biology and other factors contribute in different proportions. A condition that includes cartilage degeneration need not have started in the cartilage alone.",
+      "<b>Subchondral bone and margins.</b> Bone beneath the damaged region can remodel and become sclerotic in some areas. Osteophytes grow at joint margins and may alter shape. The location of an osteophyte is therefore different from a defect in the center of the bearing surface. Changes in the deep cartilage and tidemark may be part of the tissue picture but do not by themselves make a clinical diagnosis.",
+      "<b>Joint space on an image.</b> On radiographs the gap between bone outlines indirectly reflects tissues including cartilage and, at the knee, influences from the menisci. Radiographic narrowing is not direct imaging of a single microscopic layer. View, position and weight bearing can affect it. If asked to choose which structure a narrowed interval represents, explain why the gap is a composite clue."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "11.2",
+     "title": "Connect process to symptoms without overreach",
+     "items": [
+      "<b>Synovium can respond.</b> A joint with osteoarthritis can have synovitis and an effusion. This is why contrasting degeneration with inflammation as completely separate categories is misleading. Differences in typical patterns remain useful, but overlapping findings should not be erased. A particular case can have more than one disease process or a new process superimposed on long-term changes.",
+      "<b>Innervated pain sources.</b> Cartilage lacks pain fibers in its normal bearing tissue. Tissues such as capsule, synovium and bone can contribute to pain. The presence of damaged cartilage on an image does not identify which tissue generates the symptom. Some people have structural findings out of proportion to symptoms, and a lower amount of readily visible damage does not guarantee a painless joint.",
+      "<b>Compare movement and structure.</b> Range, load tolerance, pain severity and an image each describe a different side of function. Muscle strength and movement can adapt to pain and changes in shape. Avoid making a prognosis from a picture of one margin alone. Anatomical descriptions are useful when kept distinct from an assessment of task performance or response to treatment."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Finding",
+      "Where it belongs",
+      "Interpretation caution"
+     ],
+     "rows": [
+      [
+       "Fibrillation",
+       "Cartilage surface",
+       "Shows tissue change, not location of pain fibers"
+      ],
+      [
+       "Sclerosis or osteophyte",
+       "Subchondral region or joint margin",
+       "Does not quantify functional loss by itself"
+      ],
+      [
+       "Effusion or synovitis",
+       "Cavity or lining",
+       "Also possible in osteoarthritis, not uniquely rheumatoid"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Osteoarthritis includes several tissue compartments.",
+    "Joint-space narrowing is an indirect sign of altered tissue and geometry.",
+    "Symptoms cannot be graded reliably from structure alone."
+   ],
+   "questions": [
+    "What anatomical compartments can change besides cartilage in osteoarthritis?",
+    "Why is radiographic narrowing not a direct measurement of microscopic cartilage thickness?"
+   ],
+   "summary": "Surface loss is an important finding, but osteoarthritis involves bone, synovium and other tissues too.<br>Recognizing a structural pattern does not establish the degree of pain or what the patient can do."
+  },
+  {
+   "num": 12,
+   "title": "Synovitis, crystals and infection",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "12.1",
+     "title": "Locate the dominant findings",
+     "items": [
+      "<b>Inflammatory arthritis.</b> In rheumatoid disease, persistent inflammatory synovitis may develop into invasive tissue often called pannus. It can damage cartilage and erode bone near the joint margins. This is not a synonym for all thick synovium, and clinical rheumatoid arthritis is not diagnosed from a lone swollen joint or a lining description alone. The pattern over time and across joints matters.",
+      "<b>Crystal disease.</b> Crystals can initiate intense inflammation in a synovial joint. Monosodium urate and calcium pyrophosphate crystals differ and can be distinguished by appropriate microscopy in context. A crystal finding addresses a cause of inflammation, not all possible causes. It must not be used to stop evaluating concurrent infection if the history and examination raise that possibility.",
+      "<b>Infection.</b> A native joint infection can cause synovitis and rapidly damage cartilage and surrounding tissues. It may present without fever. Joint symptoms can overlap with crystal or other inflammatory disease, and delays can be consequential. An acute unexplained hot swollen joint needs prompt clinical assessment rather than a remote diagnosis using a gross description of fluid."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "12.2",
+     "title": "Know what synovial fluid tests can answer",
+     "items": [
+      "<b>Cell count and differential.</b> Leukocyte count and the proportion of neutrophils provide information about inflammation. Values can overlap. Neither a lower count nor a single threshold safely excludes infection in all contexts. Read the tests with the patient's timing, joint type and immune status in mind. Native and prosthetic joint infections are not assessed by identical criteria.",
+      "<b>Gram stain, culture and microscopy.</b> Gram stain can support the diagnosis if informative, but a negative result cannot rule out infection. Culture and other results are interpreted with sampling context and possible prior antibiotics. Crystal microscopy gives a separate category of evidence. No isolated result automatically makes another test irrelevant, especially when an urgent cause remains plausible.",
+      "<b>A supervised clinical decision.</b> Joint fluid is normally obtained in a clinical setting by trained staff when appropriate. The lesson explains what the results represent, not how to perform the procedure. Clinical choices and timing depend on assessment, local guidance and available services. Do not delay urgent evaluation to wait for symptoms to resemble a textbook example more closely."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "An acute unexplained hot, swollen or very painful joint can require urgent assessment even without fever or when crystals are present. Appearance and one laboratory value cannot clear infection."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Finding",
+      "What it can support",
+      "What it cannot establish alone"
+     ],
+     "rows": [
+      [
+       "Invasive inflamed lining",
+       "An inflammatory disease process",
+       "A specific diagnosis without context"
+      ],
+      [
+       "Crystals",
+       "A crystal-associated process",
+       "Absence of infection or another cause"
+      ],
+      [
+       "High inflammatory cell count",
+       "Active synovial inflammation",
+       "Exact cause without history and other tests"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Finding crystals does not exclude concurrent infection.",
+    "A negative Gram stain or lower cell count does not rule out infection.",
+    "Acute unexplained joint inflammation may merit urgent evaluation."
+   ],
+   "questions": [
+    "Why are crystals not enough to clear a patient of concurrent joint infection?",
+    "What is the main shared tissue response in rheumatoid, crystal-related and infectious joint disease?"
+   ],
+   "summary": "A swollen joint can have overlapping tissue responses even when the initiating causes differ.<br>Acute infection is time-sensitive, so the absence of a classic clue must not be treated as exclusion."
+  },
+  {
+   "num": 13,
+   "title": "Read a synovial articulation on images",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "13.1",
+     "title": "Align the image with the anatomical question",
+     "items": [
+      "<b>Begin with landmarks.</b> At the knee, orient the patella, the distal femur and the proximal tibia before trying to name a soft-tissue finding. A frontal view is helpful for comparing the medial and lateral tibiofemoral compartments. A side view can show the relationship of the patella to the femur and help locate a distended suprapatellar recess. Overlapping outlines are a normal consequence of projection.",
+      "<b>Radiography and other methods.</b> In a plain radiograph, mineralized bone is more conspicuous than articular cartilage or a meniscus. Magnetic resonance imaging can separate these soft tissues more directly and can show many intra-articular structures in sections. Ultrasound can distinguish fluid and selected accessible soft tissues but is limited by intervening bone and the acoustic approach. None makes an anatomical assessment independent of image quality and context.",
+      "<b>A plane is not the entire joint.</b> A section can cut through one corner of a three-dimensional structure, omit an attachment or show separate areas in adjacent slices. Trace the structure through its course where possible before claiming it is interrupted. Identify the expected origin and insertion rather than assuming any band crossing the image belongs to the named ligament."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "13.2",
+     "title": "Check whether distinct findings were grouped together",
+     "items": [
+      "<b>Report descriptive findings before cause.</b> Fluid distending a recess can indicate effusion. Thick tissue lining that recess can indicate synovial change. The two can coexist. Neither alone gives the cause, and they need not respond in the same way to movement or compression. Use separate terms so the next reader can tell what the image actually showed.",
+      "<b>Compare the correct locations.</b> Anterior to a patella does not mean deep to the quadriceps tendon. The former describes the side of the bone and the latter a tissue plane. Apparent swelling in a two-dimensional picture can obscure the distinction. Checking a second plane helps when tissue compartments are the important question.",
+      "<b>Know the cost of assuming.</b> Calling an external bursal collection a joint effusion gives the wrong compartment. Calling a limb-position difference cartilage loss gives the wrong tissue conclusion. When a feature is unclear, name what remains indeterminate rather than choosing the most familiar explanation. That distinction can guide what clinical information or imaging would help next."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Method or finding",
+      "Good anatomical use",
+      "Limitation to remember"
+     ],
+     "rows": [
+      [
+       "Plain radiography",
+       "Bone outlines, alignment and indirect interval",
+       "Not direct cartilage or meniscus measurement"
+      ],
+      [
+       "MRI",
+       "Sections of cartilage, menisci and other soft tissues",
+       "Plane, sequence and quality matter"
+      ],
+      [
+       "Ultrasound",
+       "Accessible fluid or periarticular soft tissues",
+       "Cannot see through bone or show all deep structures equally"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Choose the imaging method for the tissue question.",
+    "Outline the relevant bones and tissue plane before naming a fluid compartment.",
+    "An indirect sign should be labeled indirect."
+   ],
+   "questions": [
+    "Why might a lateral knee view and an anterior knee view show different useful parts of the articulation?",
+    "What is lost by calling synovial thickening and effusion the same finding?"
+   ],
+   "summary": "Radiographs emphasize bone and alignment, while other methods can show soft tissues more directly.<br>Before interpreting a finding, identify what the chosen view or method actually distinguishes."
+  },
+  {
+   "num": 14,
+   "title": "Integrate three joint patterns",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "14.1",
+     "title": "Compare the shoulder and the hip",
+     "items": [
+      "<b>Shoulder shape.</b> The humeral head is relatively large compared with the glenoid. The labrum extends the rim, and capsule, ligaments, tendon forces and other tissues share positional support. The shallow arrangement contributes to mobility without implying absent stability. Compare the glenoid labrum with the hip labrum by naming the socket and its normal relationships, not by assuming the two rims carry identical loads.",
+      "<b>Hip shape.</b> More of the femoral head sits within the acetabular configuration. The labral rim and the surrounding capsule contribute to the articulation, while load is transferred through bearing contact. In the center of the acetabulum the fossa differs from the lunate articular region. A deep bony socket does not remove the need for support from soft tissues or make the full cavity a bearing surface.",
+      "<b>Shared tissue, different implications.</b> A reported rim injury describes a structure at an edge. The likelihood that it accounts for symptoms depends on location and other findings. Do not move directly from a labral term to a claim of instability, especially in the absence of a relevant movement pattern and examination. The same restraint principle can be compared across joints without giving them the same diagnosis."
+     ]
+    },
+    {
+     "type": "section",
+     "n": "14.2",
+     "title": "Compare both sockets with the knee",
+     "items": [
+      "<b>Contact geometry.</b> Menisci work between condyles and tibial surfaces, rather than encircling a single deep socket rim. The patella also articulates with the femur within the same capsular system. Thus the question what supports the knee cannot be answered simply by listing cruciate ligaments. Begin with surfaces and their geometry, then add restraints, extensor forces and the tissue contact pattern.",
+      "<b>Use a repeatable practical sequence.</b> Name the articulation and identify the tissues contacting across the cavity. Find the capsule and decide whether the target structure is outside it, embedded in it or inside it. Next ask whether the target touches the free cavity or lies beyond a reflection. Finally identify what changes in load or position would plausibly alter that relationship.",
+      "<b>Label limits of inference.</b> A drawing can explain a typical connection while omitting individual differences in the specimen. A pain location can point toward a possible structure without proving which generates symptoms. A histological feature can show reaction without identifying the cause. Be clear whether the answer claims structure, possible function, or a specific clinical explanation."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Articulation",
+      "Contact pattern",
+      "Accessory or dynamic support"
+     ],
+     "rows": [
+      [
+       "Shoulder",
+       "Humeral head on shallow glenoid",
+       "Labrum, capsule and surrounding muscle-tendon forces"
+      ],
+      [
+       "Hip",
+       "Femoral head within acetabular socket",
+       "Labral rim, strong capsule and load-bearing geometry"
+      ],
+      [
+       "Knee",
+       "Tibiofemoral and patellofemoral relationships",
+       "Menisci, ligaments and extensor system"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Begin comparisons with the named surfaces and planes.",
+    "The relative contributions of shape and soft tissues vary between joints.",
+    "Structure explains possible mechanisms but does not prove a clinical diagnosis."
+   ],
+   "questions": [
+    "What does a shoulder or hip labrum have in common with a meniscus, and how does its position differ?",
+    "What two questions separate an intracapsular position from exposure to the free joint cavity?"
+   ],
+   "summary": "Compare a shallow mobile socket, a deeper load-bearing socket and a modified hinge.<br>The shared requirements stay the same, but their relative dependence on surface shape and soft-tissue restraint changes."
+  }
+ ],
+ "answers": [
+  {
+   "part": 1,
+   "title": "A joint is an arrangement of working tissues",
+   "answers": [
+    "The articular cartilage is the bearing coating. The synovium and its environment contribute material to the fluid in the cavity, with separate roles for the tissue and the liquid.",
+    "Different portions of the capsule and its reinforcements are tensioned as position changes. Movement also depends on the joint geometry and dynamic support."
+   ]
+  },
+  {
+   "part": 2,
+   "title": "Articular cartilage matrix and load resistance",
+   "answers": [
+    "A collagen framework constrains a water-retaining proteoglycan matrix. Both phases carry and distribute load over time.",
+    "Loss of surface function affects surrounding tissues, and pain can be generated by innervated structures such as the bone below or the synovium."
+   ]
+  },
+  {
+   "part": 3,
+   "title": "Zonal structure and the tidemark",
+   "answers": [
+    "The tidemark marks that transition.",
+    "The tidemark lies above the calcified cartilage and separates it from uncalcified cartilage. The cartilage-to-bone boundary is a different interface."
+   ]
+  },
+  {
+   "part": 4,
+   "title": "Synovial lining and its cells",
+   "answers": [
+    "Type A synoviocytes are the macrophage-like cells.",
+    "The synovial lining can reflect around the ligament so the ligament stays on the outer side of the free synovial space."
+   ]
+  },
+  {
+   "part": 5,
+   "title": "Fluid, lubrication and exchange",
+   "answers": [
+    "Lubricin and other surface contributions, interstitial fluid behavior and matrix mechanics also matter.",
+    "No. Different causes can give overlapping appearances; the clinical setting and appropriate tests are also needed."
+   ]
+  },
+  {
+   "part": 6,
+   "title": "The capsule and its ligaments",
+   "answers": [
+    "A capsular band is made by the organization or reinforcement of the capsule. Its thickness does not make it anatomically separate.",
+    "Position changes fiber orientation, length and tension, as well as the contribution of other tissues."
+   ]
+  },
+  {
+   "part": 7,
+   "title": "Menisci, discs and labra",
+   "answers": [
+    "The attachments resist extrusion and let the circumferential fibers develop tension under compression.",
+    "Vascularity varies, and tear shape, stability, tissue quality and associated injuries also affect healing and management."
+   ]
+  },
+  {
+   "part": 8,
+   "title": "Circulation, nerves and referred symptoms",
+   "answers": [
+    "Vessels feed surrounding tissues. Solute exchange through matrix and fluid does not require direct blood vessels in the cartilage.",
+    "A more proximal source such as the hip is worth considering. The symptom does not prove hip disease or disprove a local problem."
+   ]
+  },
+  {
+   "part": 9,
+   "title": "The knee as two connected articulations",
+   "answers": [
+    "The ACL chiefly restrains anterior translation of the tibia relative to the femur.",
+    "The suprapatellar recess extends above the patella and communicates with the cavity. Fluid directly superficial to the patella may be in a different compartment."
+   ]
+  },
+  {
+   "part": 10,
+   "title": "Knee locking and movement descriptions",
+   "answers": [
+    "With the tibia free it rotates externally relative to the femur. With the tibia fixed the reciprocal description is internal rotation of the femur.",
+    "Popliteus helps reverse the rotation. The free tibia rotates internally relative to the femur as the knee begins to flex."
+   ]
+  },
+  {
+   "part": 11,
+   "title": "Osteoarthritis affects the whole joint",
+   "answers": [
+    "Subchondral bone, synovium, menisci where present and other supporting tissues can be involved.",
+    "Radiographs show a gap between bone outlines. The gap can be affected by more than cartilage, as well as by positioning, load and imaging technique."
+   ]
+  },
+  {
+   "part": 12,
+   "title": "Synovitis, crystals and infection",
+   "answers": [
+    "Crystals identify a possible cause of inflammation, but infection can coexist and requires its own consideration and testing.",
+    "All can produce synovitis and effusion. Their initiating causes and patterns of damage differ, so the shared response does not identify the cause."
+   ]
+  },
+  {
+   "part": 13,
+   "title": "Read a synovial articulation on images",
+   "answers": [
+    "Each projection separates or overlaps different outlines. A view suited to one plane or compartment may obscure a different structure.",
+    "Thickening concerns lining tissue; effusion concerns fluid within the cavity. They may coexist, but the terms identify different anatomical information."
+   ]
+  },
+  {
+   "part": 14,
+   "title": "Integrate three joint patterns",
+   "answers": [
+    "Each accessory structure modifies the effective contact or fit. A labrum is at the rim of a socket, while a meniscus lies between bearing surfaces.",
+    "First ask whether the structure is enclosed by the fibrous capsule. Then ask where the synovial lining passes and which side of it faces the free cavity."
+   ]
+  }
+ ],
+ "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers. The answers explain the anatomical reasoning, not just the names."
+}

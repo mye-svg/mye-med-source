@@ -1,0 +1,1339 @@
+{
+  "meta": {
+    "subject": "MSK",
+    "chapter": "Anatomy",
+    "chapter_no": 1,
+    "part": 3,
+    "part_lessons": 18,
+    "lesson": 9,
+    "title": "Popliteal Fossa and Peroneal Nerve",
+    "footer_left": "MYE_N  MSK ch1 p3 L9"
+  },
+  "contents": [
+    [
+      "1 The fossa and its boundaries",
+      "7 The peroneal nerve at the fibular neck"
+    ],
+    [
+      "2 The floor and the roof",
+      "8 The deep and superficial peroneal nerves"
+    ],
+    [
+      "3 The contents and their order",
+      "9 The consequences of a peroneal palsy"
+    ],
+    [
+      "4 The popliteal artery",
+      "10 Entrapment and its mimics"
+    ],
+    [
+      "5 The popliteal vein and the tibial nerve",
+      "11 Examining the fossa and the nerve"
+    ],
+    [
+      "6 The common peroneal nerve in the fossa",
+      "12 Imaging, decompression and recovery"
+    ]
+  ],
+  "intro_box": {
+    "kind": "def",
+    "label": "How to use this lesson",
+    "text": "This lesson takes popliteal fossa and peroneal nerve in 12 parts. Each part ends with two questions, and the answers are grouped at the end."
+  },
+  "parts": [
+    {
+      "num": 1,
+      "title": "The fossa and its boundaries",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "1.1",
+          "title": "A diamond behind the knee",
+          "items": [
+            "The popliteal fossa is a diamond-shaped space behind the knee, and it is a passage rather than a compartment: everything in it is on its way from the thigh to the leg.",
+            "It is bounded above and medially by the semimembranosus and semitendinosus, and above and laterally by the biceps femoris.",
+            "It is bounded below by the two heads of gastrocnemius, and its roof is the deep fascia of the thigh, reinforced by the small saphenous vein and the cutaneous nerves."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figs/fossa.png",
+          "num": "1.1",
+          "width": "836px",
+          "caption": "The popliteal fossa drawn as a diamond, with semimembranosus and semitendinosus above and medially, biceps femoris above and laterally and the two heads of gastrocnemius below, original teaching diagram, not to scale (section 1.1).",
+          "takeaway": "Four corners, one roof, and everything inside is on its way from the thigh to the leg."
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The fossa is the place where a swelling behind the knee is examined, and the commonest swelling there is a bursa that communicates with the joint rather than a tumour."
+        },
+        {
+          "type": "section",
+          "n": "1.2",
+          "title": "Why the shape matters",
+          "items": [
+            "The diamond is narrow above and below, so a swelling inside it is squeezed and produces pain out of proportion to its size.",
+            "The structures inside it change their order from above to below, which is why the relations are described at a stated level.",
+            "The fossa is crossed by the two heads of gastrocnemius, which form its lower boundary and can compress what lies between them."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Describing the fossa as a space behind the knee with the vessels in it. It is a diamond with named walls at four corners, and each corner is a place a mass can arise."
+        },
+        {
+          "type": "section",
+          "n": "1.3",
+          "title": "What lies just outside it",
+          "items": [
+            "Above the fossa the femoral vessels enter it through the adductor hiatus, and below it the anterior and posterior tibial vessels leave it.",
+            "The common peroneal nerve leaves it along the medial border of biceps, and the tibial nerve leaves it between the heads of gastrocnemius.",
+            "The small saphenous vein enters it to join the popliteal vein."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The hiatus above is a site of arterial entrapment, and the exit below is a site of tibial nerve compression, so the two ends of the fossa are examined as well as its middle."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Boundary",
+            "Structure",
+            "What it means clinically"
+          ],
+          "rows": [
+            [
+              "Above and medial",
+              "semitendinosus and semimembranosus",
+              "a mass here is often a bursa"
+            ],
+            [
+              "Above and lateral",
+              "biceps femoris",
+              "the common peroneal nerve runs along it"
+            ],
+            [
+              "Below",
+              "the two heads of gastrocnemius",
+              "the tibial nerve passes between them"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Above: semimembranosus and semitendinosus medially, biceps laterally.",
+        "Below: the two heads of gastrocnemius.",
+        "The roof is the deep fascia, and the floor is the femur and the capsule.",
+        "The fossa is narrow at both ends, so a swelling inside it is tense."
+      ],
+      "questions": [
+        "Why is the popliteal fossa called a passage rather than a compartment?",
+        "Which corner of the fossa does the common peroneal nerve follow, and what follows from it?"
+      ],
+      "summary": "The popliteal fossa is a diamond behind the knee with four named corners.<br>It is a passage, not a compartment, and everything in it is on its way from the thigh to the leg."
+    },
+    {
+      "num": 2,
+      "title": "The floor and the roof",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "2.1",
+          "title": "The floor",
+          "items": [
+            "The floor is the posterior surface of the femur above and the posterior capsule of the knee below.",
+            "Behind that lies the popliteus muscle, which forms the deepest part of the floor and separates the vessels from the bone.",
+            "The popliteus is the muscle that unlocks the knee, and it lies directly on the joint capsule."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "Because the popliteal artery lies on the popliteus and then on the capsule, a posterior dislocation of the knee stretches it over bone, which is why it is torn in that injury."
+        },
+        {
+          "type": "section",
+          "n": "2.2",
+          "title": "The roof",
+          "items": [
+            "The roof is the deep fascia, and it is pierced by the small saphenous vein and by the posterior cutaneous nerve of the thigh.",
+            "The roof is tight, so a swelling under it is tense and painful.",
+            "The fascia is continuous above with the fascia lata of the thigh and below with the deep fascia of the leg."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A tense swelling under the roof is aspirated with care, because the vessels lie immediately beneath and the needle can reach them."
+        },
+        {
+          "type": "section",
+          "n": "2.3",
+          "title": "What the roof carries",
+          "items": [
+            "The small saphenous vein runs up the back of the calf and enters the roof to reach the popliteal vein.",
+            "The posterior cutaneous nerve of the thigh supplies the skin over the fossa, and the sural nerve crosses it lower down.",
+            "A varicosity of the small saphenous vein can present as a swelling in the fossa and be mistaken for a cyst.",
+            "<b>The roof is crossed by the sural nerve lower down.</b> The nerve runs down the midline of the calf to the lateral border of the foot, and it is the one a surgeon identifies before opening the fascia from behind.",
+            "<b>The fascia is opened from behind with the nerve in mind.</b> The sural nerve and the small saphenous vein both run in the roof, and a surgeon who opens the fossa from behind identifies both before dividing anything, because a divided sural nerve leaves a painful neuroma on the lateral border of the foot."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The vein is identified before any swelling in the fossa is needled, because a varicosity that is aspirated bleeds into the space."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Layer",
+            "Structure",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "Floor",
+              "femur, capsule, popliteus",
+              "the artery is stretched over bone in a dislocation"
+            ],
+            [
+              "Roof",
+              "deep fascia",
+              "it holds a swelling tight and it carries the small saphenous vein"
+            ],
+            [
+              "Between",
+              "fat and lymph nodes",
+              "the commonest masses are a node and a bursa"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The popliteal artery lies on the popliteus and then on the capsule.",
+        "The roof is pierced by the small saphenous vein.",
+        "A varicosity can present as a swelling in the fossa.",
+        "A needle in the fossa reaches the vessels immediately."
+      ],
+      "questions": [
+        "Why is the popliteal artery at risk in a knee dislocation?",
+        "Why is a swelling in the fossa tense?"
+      ],
+      "summary": "The floor is the femur, the capsule and popliteus, and the roof is the deep fascia.<br>The roof is tight, so a swelling under it is tense and painful."
+    },
+    {
+      "num": 3,
+      "title": "The contents and their order",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "3.1",
+          "title": "From superficial to deep",
+          "items": [
+            "From behind forwards the contents are the tibial nerve, the popliteal vein and the popliteal artery, and the order is the one the mnemonic records from the surface inwards.",
+            "The order is reversed from the femoral triangle, where the artery is the most superficial of the three.",
+            "The common peroneal nerve lies laterally, along the tendon of biceps, and it is not part of the central bundle."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figs/contents.png",
+          "num": "3.1",
+          "width": "836px",
+          "caption": "The contents of the popliteal fossa from behind forwards: the tibial nerve, the popliteal vein and the popliteal artery, with the common peroneal nerve laterally along biceps femoris, original teaching diagram, not to scale (section 3.1).",
+          "takeaway": "The order is the reverse of the femoral triangle, and the nerve is the first structure a needle meets."
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The order decides which structure a needle meets first from behind, and the tibial nerve is the first."
+        },
+        {
+          "type": "section",
+          "n": "3.2",
+          "title": "What each structure does here",
+          "items": [
+            "The popliteal artery supplies the knee through the genicular branches and continues as the anterior tibial and the tibioperoneal trunk.",
+            "The popliteal vein drains the leg and receives the small saphenous vein.",
+            "The tibial nerve supplies the muscles of the calf and the sole, and the common peroneal nerve supplies the front and lateral side of the leg."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "An injury in the fossa can damage all three, and the deficit is a combination of a foot drop and a weak calf, which is a worse leg than either alone."
+        },
+        {
+          "type": "section",
+          "n": "3.3",
+          "title": "The fat and the lymphatics",
+          "items": [
+            "The space between the structures is filled with fat, and the fat carries lymph nodes that drain the leg.",
+            "The nodes are small and are felt only when they are enlarged.",
+            "A mass in the fossa is therefore a node, a bursa, a vascular swelling or a nerve sheath tumour, in that order of likelihood."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "An enlarged node in the fossa with an unexplained lesion on the foot is a reason to examine the foot rather than to biopsy the node first."
+        },
+        {
+          "type": "section",
+          "n": "3.4",
+          "title": "The relations in one picture",
+          "items": [
+            "<b>Above to below, the bundle twists.</b> At the top of the fossa the nerve is lateral to the vessels, in the middle it lies behind them, and at the bottom it is medial, which is why the relations are described at a stated level.",
+            "<b>The vein follows the artery.</b> The two run together throughout, so a change in one is looked for in the other.",
+            "<b>The common peroneal nerve never joins the bundle.</b> It stays lateral along biceps and leaves the fossa at the fibular neck, which is why a fossa injury can spare it or take it alone.",
+            "<b>A needle that goes straight in from behind meets the nerve first.</b> That is the practical reason the fossa is approached from the side, and the reason an ultrasound is used when it must be approached at all."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "Position",
+            "What it does here"
+          ],
+          "rows": [
+            [
+              "Tibial nerve",
+              "most superficial",
+              "supplies the calf and the sole"
+            ],
+            [
+              "Popliteal vein",
+              "middle",
+              "drains the leg and receives the small saphenous vein"
+            ],
+            [
+              "Popliteal artery",
+              "deepest",
+              "supplies the knee and divides into the vessels of the leg"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The order is the reverse of the femoral triangle.",
+        "The tibial nerve is the first structure a needle meets from behind.",
+        "The popliteal artery gives the genicular branches and divides at the lower border of popliteus.",
+        "A mass in the fossa is a node, a bursa, a vascular swelling or a nerve sheath tumour."
+      ],
+      "questions": [
+        "Which structure lies most superficially in the popliteal fossa, and why does it matter?",
+        "Why is the order of the contents the reverse of the femoral triangle?"
+      ],
+      "summary": "From behind forwards the contents are the tibial nerve, the popliteal vein and the popliteal artery.<br>The common peroneal nerve lies laterally along biceps and is not part of the central bundle."
+    },
+    {
+      "num": 4,
+      "title": "The popliteal artery",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "4.1",
+          "title": "Course",
+          "items": [
+            "The popliteal artery enters the fossa through the adductor hiatus and runs down it against the femur and the capsule.",
+            "It gives five genicular branches that form a network round the knee, and it ends at the lower border of the popliteus by dividing into the anterior tibial and the tibioperoneal trunk.",
+            "It is tethered at both ends, above at the hiatus and below at the soleal arch."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The tethering is why a knee dislocation tears the artery: the joint moves and the vessel cannot."
+        },
+        {
+          "type": "section",
+          "n": "4.2",
+          "title": "The pulse and its absence",
+          "items": [
+            "The popliteal pulse is felt with the knee flexed and the fingers pressed into the middle of the fossa, and it is difficult to feel in a muscular leg.",
+            "An absent popliteal pulse with a present femoral pulse means an occlusion in the thigh or at the hiatus.",
+            "The pulse is not a reliable sign of arterial injury after trauma, because a damaged artery can still transmit a pulse."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A knee dislocation is treated as an arterial injury until an angiogram or a duplex scan says otherwise, whatever the pulse does."
+        },
+        {
+          "type": "section",
+          "n": "4.3",
+          "title": "The aneurysm",
+          "items": [
+            "A popliteal aneurysm is the commonest peripheral aneurysm, and it is bilateral in half of the patients who have one.",
+            "It presents as a swelling behind the knee that pulsates, and it can thrombose or embolize to the foot.",
+            "It is imaged before anything is done to it, and it is repaired when it is large or symptomatic."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "An aneurysm mistaken for a Baker cyst and aspirated is the classic error in this region, which is why the pulse is felt before any swelling behind the knee is needled."
+        },
+        {
+          "type": "section",
+          "n": "4.4",
+          "title": "Why the artery is tethered",
+          "items": [
+            "<b>Above, the adductor hiatus holds it.</b> The vessel passes through a tendinous arch that does not stretch, so it cannot slide upwards when the knee bends.",
+            "<b>Below, the soleal arch holds it.</b> The posterior tibial vessels pass under a fibrous arch in soleus, and that arch is the second fixed point.",
+            "<b>Between the two it is free.</b> The segment between the tethers is the segment that stretches, and it is the segment that tears in a dislocation.",
+            "<b>The genicular branches give it a second chance.</b> The network round the knee can keep the leg supplied when the artery is occluded slowly, which is why a chronic occlusion can be silent and an acute one cannot."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Sign",
+            "What it means",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Absent popliteal pulse, femoral present",
+              "occlusion in the thigh or at the hiatus",
+              "image the artery"
+            ],
+            [
+              "Pulsatile swelling",
+              "aneurysm",
+              "scan before any needle"
+            ],
+            [
+              "Pulse present after a dislocation",
+              "does not exclude injury",
+              "image anyway"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "It divides at the lower border of popliteus into the anterior tibial and the tibioperoneal trunk.",
+        "An absent popliteal pulse with a femoral pulse means an occlusion above.",
+        "A pulse does not exclude an arterial injury.",
+        "A popliteal aneurysm is bilateral in half of the patients."
+      ],
+      "questions": [
+        "Why is a pulse present after a knee dislocation not reassuring?",
+        "What is the classic error with a popliteal aneurysm?"
+      ],
+      "summary": "The popliteal artery runs against bone and is tethered at both ends.<br>It is torn in a knee dislocation, and an aneurysm here is the commonest peripheral aneurysm."
+    },
+    {
+      "num": 5,
+      "title": "The popliteal vein and the tibial nerve",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "5.1",
+          "title": "The vein",
+          "items": [
+            "The popliteal vein lies between the artery and the nerve, and it receives the small saphenous vein and the veins of the calf.",
+            "It is the vessel in which a deep vein thrombosis of the calf extends upwards.",
+            "It is compressed by a popliteal cyst or by a haematoma, and the leg swells."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A swollen leg with a swelling behind the knee is examined for a cyst that is compressing the vein, and the ultrasound shows both."
+        },
+        {
+          "type": "section",
+          "n": "5.2",
+          "title": "The tibial nerve",
+          "items": [
+            "The tibial nerve runs from the top of the fossa to its lower angle, where it passes between the two heads of gastrocnemius.",
+            "It supplies the calf, the deep posterior compartment and the sole.",
+            "It gives the sural nerve with the common peroneal nerve, and that nerve supplies the lateral border of the foot."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A tibial nerve compressed in the fossa produces calf pain and weak toe flexion, and the ankle jerk is lost."
+        },
+        {
+          "type": "section",
+          "n": "5.3",
+          "title": "Entrapment in the fossa",
+          "items": [
+            "The nerve can be compressed by a Baker cyst, a ganglion, a fibrous band or an enlarged muscle.",
+            "The pain is in the calf and the weakness is in the toe flexors and the intrinsic muscles of the foot.",
+            "The diagnosis is made by examination and confirmed by imaging of the fossa.",
+            "<b>The nerve is examined before the swelling is imaged.</b> A tibial nerve that is already weak changes the urgency, because a nerve that has been compressed for weeks recovers less completely than one that is released early."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A calf that is painful, weak and swollen is examined for a popliteal mass as well as for a thrombosis, because the two look the same and are treated differently."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Structure",
+            "Compressed by",
+            "What the patient reports"
+          ],
+          "rows": [
+            [
+              "Popliteal vein",
+              "a cyst or a haematoma",
+              "a swollen leg"
+            ],
+            [
+              "Tibial nerve",
+              "a cyst, a ganglion or a fibrous band",
+              "a painful weak calf, lost ankle jerk"
+            ],
+            [
+              "Both",
+              "a large mass",
+              "swelling with weakness"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The vein receives the small saphenous vein.",
+        "The tibial nerve supplies the calf, the deep posterior compartment and the sole.",
+        "The sural nerve is formed from both peroneal and tibial fibres.",
+        "A popliteal mass mimics a deep vein thrombosis."
+      ],
+      "questions": [
+        "Why does a popliteal cyst produce a swollen leg?",
+        "What is lost in a tibial nerve compression in the fossa?"
+      ],
+      "summary": "The popliteal vein lies between the artery and the nerve, and the tibial nerve runs the length of the fossa.<br>A cyst or a mass in the fossa compresses both and produces a swollen, painful calf."
+    },
+    {
+      "num": 6,
+      "title": "The common peroneal nerve in the fossa",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "6.1",
+          "title": "Its course",
+          "items": [
+            "The common peroneal nerve runs along the medial border of biceps femoris from the top of the fossa to the neck of the fibula.",
+            "It is the most lateral of the structures in the fossa and the most superficial, which is why it is the one injured by a direct blow.",
+            "It leaves the fossa at the fibular neck, where it winds round the bone under the peroneus longus."
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "figs/fibular-neck.png",
+          "num": "6.1",
+          "width": "836px",
+          "caption": "The common peroneal nerve winding round the neck of the fibula under peroneus longus, lying on bone with only skin and fascia over it, original teaching diagram, not to scale (section 6.1).",
+          "takeaway": "The nerve lies on bone at the fibular neck, which is why that point is the one a plaster injures."
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The nerve is felt as a cord behind the head of the fibula, and pressing it produces a tingling in the dorsum of the foot in most people."
+        },
+        {
+          "type": "section",
+          "n": "6.2",
+          "title": "Its branches",
+          "items": [
+            "Above the knee it gives no muscular branch, and its first muscle is the short head of biceps in the thigh.",
+            "In the fossa it gives the lateral cutaneous nerve of the calf and the communicating branch that joins the sural nerve.",
+            "Below the fibular neck it divides into the deep and superficial peroneal nerves."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "Because it has no branch to the calf, a lesion in the fossa produces a foot drop with a normal ankle jerk, which is the pattern that names it."
+        },
+        {
+          "type": "section",
+          "n": "6.3",
+          "title": "Why it is vulnerable here",
+          "items": [
+            "The nerve is superficial, it is fixed against the head of the fibula, and it has little slack.",
+            "A plaster, a bandage, a prolonged position on the side or a direct blow compresses it against bone.",
+            "A stretch injury happens when the knee is forced into varus, because the nerve is bowstrung over the fibular head.",
+            "The nerve is the most lateral and most superficial structure in the fossa, so it is the one a direct blow reaches before the vessels.",
+            "A ganglion of the joint can compress it without any external injury, and the swelling is felt in the fossa rather than on the nerve itself."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The combination of a fixed point and no slack is what makes this the most commonly injured nerve of the lower limb."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Level",
+            "What the nerve gives",
+            "What a lesion there loses"
+          ],
+          "rows": [
+            [
+              "In the thigh",
+              "the short head of biceps",
+              "almost nothing above the knee"
+            ],
+            [
+              "In the fossa",
+              "the lateral cutaneous nerve of the calf and the sural contribution",
+              "foot drop with a normal ankle jerk"
+            ],
+            [
+              "At the fibular neck",
+              "the deep and superficial nerves",
+              "foot drop, weak eversion, numb dorsum"
+            ]
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A patient who cannot dorsiflex after a fall on the knee is examined for the nerve before the knee is imaged: the nerve injury decides the recovery, and the film can wait an hour."
+        }
+      ],
+      "keypoints": [
+        "It is the most lateral and most superficial structure in the fossa.",
+        "Its first muscle is the short head of biceps, in the thigh.",
+        "It divides into the deep and superficial nerves below the fibular neck.",
+        "A varus strain bowstrings it over the fibular head."
+      ],
+      "questions": [
+        "Why does a peroneal lesion in the fossa produce a foot drop with a normal ankle jerk?",
+        "What makes the common peroneal nerve the most vulnerable nerve of the lower limb?"
+      ],
+      "summary": "The common peroneal nerve runs along biceps to the fibular neck, where it winds round the bone.<br>It gives no branch to the calf, so its lesion leaves the ankle jerk intact."
+    },
+    {
+      "num": 7,
+      "title": "The peroneal nerve at the fibular neck",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "7.1",
+          "title": "The anatomy of the turn",
+          "items": [
+            "The nerve passes from the back of the knee to the front of the leg by winding round the neck of the fibula within the fibres of peroneus longus.",
+            "It lies directly on the bone at that point, covered only by skin and fascia.",
+            "It divides within the muscle into the deep and superficial nerves."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The point where it lies on bone is the point a tourniquet, a plaster or a hard bed compresses, and it is the point to examine in any foot drop."
+        },
+        {
+          "type": "section",
+          "n": "7.2",
+          "title": "What compresses it",
+          "items": [
+            "A plaster or a splint that presses on the fibular head, particularly in a patient who cannot complain.",
+            "A prolonged position with the leg externally rotated and the knee flexed, as in a long operation or a stay in intensive care.",
+            "A mass, a ganglion or an osteochondroma of the fibula, which is rare but is looked for when there is no external cause."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A foot drop that appears after a night in hospital, with no other neurology, is a compression at the fibular neck until proven otherwise."
+        },
+        {
+          "type": "section",
+          "n": "7.3",
+          "title": "What the patient notices",
+          "items": [
+            "The foot slaps at heel strike and catches on the ground at the swing phase.",
+            "The patient lifts the knee higher to clear the toes, which is the steppage gait.",
+            "Numbness is noticed on the dorsum of the foot rather than on the leg.",
+            "The ankle jerk is preserved, because that reflex runs through S1 and the tibial nerve, so a normal jerk does not argue against a peroneal lesion.",
+            "Inversion survives while dorsiflexion and eversion fail: tibialis posterior is a tibial nerve muscle, so the foot still turns in but cannot be lifted or turned out.",
+            "Sensation is lost over the dorsum of the foot and the lateral shin, and the first web space is the single most reliable point to test.",
+            "A partial lesion can spare the deep peroneal fibres, so the ankle lifts but the toes do not extend, and that pattern of weakness is itself a clue to where the nerve is pressed.",
+            "Wasting of tibialis anterior shows within a few weeks, and the bulk of the lateral shin is compared with the other leg rather than judged on its own."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The patient often reports a sprained ankle rather than a weak foot, because the foot rolls over on the lateral border."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Cause",
+            "How it happens",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Plaster or splint",
+              "pressure on the fibular head",
+              "remove the pressure and record the deficit"
+            ],
+            [
+              "Prolonged position",
+              "the leg externally rotated on a hard surface",
+              "check the leg after every long procedure"
+            ],
+            [
+              "Mass or ganglion",
+              "compression inside the muscle",
+              "image and decompress"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The nerve winds round the neck within the fibres of peroneus longus.",
+        "It divides within the muscle into the deep and superficial nerves.",
+        "A ganglion or an osteochondroma is looked for when there is no external cause.",
+        "The patient often reports a sprained ankle rather than a weak foot."
+      ],
+      "questions": [
+        "Why is a foot drop after a night in hospital treated as a compression at the fibular neck?",
+        "Why does the patient often describe a sprained ankle?"
+      ],
+      "summary": "At the fibular neck the nerve lies on bone under skin and fascia.<br>A plaster, a hard bed or a long operation compresses it there, and the result is a painless foot drop."
+    },
+    {
+      "num": 8,
+      "title": "The deep and superficial peroneal nerves",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "8.1",
+          "title": "The deep peroneal nerve",
+          "items": [
+            "It runs in the anterior compartment with the anterior tibial artery and supplies the dorsiflexors.",
+            "It supplies the extensor digitorum brevis on the dorsum of the foot and a small patch of skin between the first and second toes.",
+            "Its lesion produces a foot drop with the foot inverted, because tibialis posterior is unopposed."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The first web space is the place to test for an early lesion, because the sensory loss appears before the weakness is complete."
+        },
+        {
+          "type": "section",
+          "n": "8.2",
+          "title": "The superficial peroneal nerve",
+          "items": [
+            "It supplies the evertors and then becomes cutaneous in the lower third of the leg.",
+            "It supplies the dorsum of the foot except the first web space and the lateral border.",
+            "Its lesion produces weak eversion with numbness of the dorsum."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A patient who can dorsiflex but cannot evert has a superficial lesion, and the pattern separates it from a deep one in one step."
+        },
+        {
+          "type": "section",
+          "n": "8.3",
+          "title": "The two together",
+          "items": [
+            "Together they supply every muscle below the knee on the front and lateral side, and every sensation on the dorsum.",
+            "A lesion of the common peroneal nerve at the fibula therefore combines both patterns.",
+            "The ankle jerk is unaffected by either, because it travels through the tibial nerve."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The preserved ankle jerk is the single finding that separates a peroneal palsy from a sciatic one, and it takes a second to test."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Nerve",
+            "Muscles",
+            "Sensory area",
+            "Sign of a lesion"
+          ],
+          "rows": [
+            [
+              "Deep peroneal",
+              "the dorsiflexors and extensor digitorum brevis",
+              "between the first and second toes",
+              "foot drop with inversion"
+            ],
+            [
+              "Superficial peroneal",
+              "the evertors",
+              "the dorsum except the first web space",
+              "weak eversion"
+            ],
+            [
+              "Both, at the fibula",
+              "all of the above",
+              "the whole dorsum",
+              "foot drop and weak eversion together"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The deep nerve runs with the anterior tibial artery.",
+        "Its lesion leaves the foot inverted.",
+        "The superficial nerve becomes cutaneous in the lower third of the leg.",
+        "Neither lesion affects the ankle jerk."
+      ],
+      "questions": [
+        "How does the examination separate a deep from a superficial peroneal lesion?",
+        "Which test separates a peroneal palsy from a sciatic one?"
+      ],
+      "summary": "The deep peroneal nerve supplies the dorsiflexors and the first web space.<br>The superficial peroneal nerve supplies the evertors and the dorsum."
+    },
+    {
+      "num": 9,
+      "title": "The consequences of a peroneal palsy",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "9.1",
+          "title": "The gait",
+          "items": [
+            "The foot cannot be dorsiflexed, so it hangs in plantar flexion and the toes catch the ground.",
+            "The patient compensates by lifting the knee higher, which is the steppage gait, or by circumducting the leg.",
+            "The foot rolls onto the lateral border at heel strike, which produces repeated inversion injuries."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The gait is the first thing seen and the last thing to recover, and it is worth recording on video for the patient as well as in the notes."
+        },
+        {
+          "type": "section",
+          "n": "9.2",
+          "title": "The complications",
+          "items": [
+            "An equinus contracture of the ankle forms within weeks if the foot is not splinted.",
+            "The skin over the lateral border and the sole suffers because sensation is reduced and the foot is loaded abnormally.",
+            "Falls are the main risk in an older patient, and they are the reason the splint is fitted early."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The contracture is harder to treat than the nerve injury, which is why a splint is fitted on the first day rather than after the nerve study."
+        },
+        {
+          "type": "section",
+          "n": "9.3",
+          "title": "What recovery looks like",
+          "items": [
+            "Recovery follows the rule for any nerve: it depends on the level, on whether the fibres are intact, and on how long the muscle waits.",
+            "A compression lesion recovers over weeks to months once the pressure is removed.",
+            "A divided nerve recovers only after repair, and the result is worse the higher the injury."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The patient is told at the first visit that recovery is measured in months, because a patient who expects weeks loses confidence in the plan."
+        },
+        {
+          "type": "section",
+          "n": "9.4",
+          "title": "The foot that will not clear",
+          "items": [
+            "<b>The toe drags at the start of the swing phase.</b> The foot hangs in plantar flexion because gravity and the unopposed calf pull it there, and the toe catches the floor at the moment the leg passes the other.",
+            "<b>The patient lifts the knee to clear it.</b> The high step is a compensation rather than a weakness, and it is the reason the gait is described as steppage.",
+            "<b>The heel strikes on the lateral border.</b> The foot lands inverted, so the ankle rolls and the lateral ligaments are sprained repeatedly, which is why the patient often reports the sprain and not the palsy.",
+            "<b>The compensation fails on stairs and on uneven ground.</b> The step that clears a flat floor does not clear a step, and the patient notices the weakness first where the ground is not level."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Consequence",
+            "Why",
+            "What prevents it"
+          ],
+          "rows": [
+            [
+              "Steppage gait",
+              "the foot cannot clear the ground",
+              "a splint or a functional orthosis"
+            ],
+            [
+              "Equinus contracture",
+              "the ankle is not held in neutral",
+              "splint from the first day and daily range"
+            ],
+            [
+              "Skin damage on the lateral border",
+              "reduced sensation and abnormal loading",
+              "daily inspection and the right footwear"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The patient lifts the knee to clear the toes.",
+        "The foot rolls onto the lateral border at heel strike.",
+        "An equinus contracture forms within weeks without a splint.",
+        "Falls are the main risk in an older patient."
+      ],
+      "questions": [
+        "Why is the contracture a worse problem than the nerve injury?",
+        "What is the steppage gait compensating for?"
+      ],
+      "summary": "A peroneal palsy produces a foot drop, a steppage gait and an ankle that rolls onto its lateral border.<br>The contracture and the skin damage are what outlast the nerve injury."
+    },
+    {
+      "num": 10,
+      "title": "Entrapment and its mimics",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "10.1",
+          "title": "The mimics",
+          "items": [
+            "A lesion of the L5 root produces a foot drop with back pain and a dermatomal sensory loss, and the ankle jerk is normal.",
+            "A sciatic lesion in the thigh produces a foot drop with weak knee flexion and a lost ankle jerk.",
+            "A lesion of the deep peroneal nerve in the anterior compartment spares eversion."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The three are separated by the ankle jerk, the knee flexion and the eversion, and the examination takes less time than ordering the MRI."
+        },
+        {
+          "type": "section",
+          "n": "10.2",
+          "title": "The tests that help",
+          "items": [
+            "The nerve conduction study shows where the conduction is blocked, and it is the test that localises a compression along the nerve.",
+            "The ultrasound shows a ganglion or a thickened nerve at the fibular neck.",
+            "The MRI is used when a mass is suspected and when the plexus or the root is in question."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A study done in the first week can be normal, so the test is booked for three weeks after the onset rather than on the day."
+        },
+        {
+          "type": "section",
+          "n": "10.3",
+          "title": "The decision",
+          "items": [
+            "A compression with a clear external cause is treated by removing the cause and observing.",
+            "A compression with no external cause and no recovery is explored and decompressed.",
+            "A divided nerve is repaired, and a nerve that has been compressed for months may need a tendon transfer as well."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The decision is made on the examination and the study together, and the patient is told what each option is for before either is chosen."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Level",
+            "Knee flexion",
+            "Ankle jerk",
+            "Eversion"
+          ],
+          "rows": [
+            [
+              "L5 root",
+              "normal",
+              "present",
+              "normal"
+            ],
+            [
+              "Sciatic nerve in the thigh",
+              "weak",
+              "lost",
+              "weak"
+            ],
+            [
+              "Common peroneal at the fibula",
+              "normal",
+              "present",
+              "weak or lost"
+            ],
+            [
+              "Deep peroneal only",
+              "normal",
+              "present",
+              "normal"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "An L5 lesion gives back pain and a dermatomal sensory loss.",
+        "A sciatic lesion weakens knee flexion and loses the ankle jerk.",
+        "A deep peroneal lesion spares eversion.",
+        "A nerve study done in the first week can be normal."
+      ],
+      "questions": [
+        "Which three findings separate the four causes of a foot drop?",
+        "Why is a nerve study booked for three weeks after the onset?"
+      ],
+      "summary": "An L5 root lesion, a sciatic lesion and a peroneal lesion all produce a foot drop.<br>The ankle jerk, the knee flexion and the eversion separate them."
+    },
+    {
+      "num": 11,
+      "title": "Examining the fossa and the nerve",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "11.1",
+          "title": "The fossa",
+          "items": [
+            "Look at the contour behind the knee with the patient standing and lying, because a cyst may only be visible in one position.",
+            "Feel for the popliteal pulse with the knee flexed, and feel the swelling for pulsation and for mobility.",
+            "Listen for a bruit over a swelling, which suggests an aneurysm or a fistula."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The pulse is felt before the swelling is needled, and the finding is written down before the needle is out of its packet."
+        },
+        {
+          "type": "section",
+          "n": "11.2",
+          "title": "The nerve",
+          "items": [
+            "Test dorsiflexion, eversion and inversion against resistance, and compare with the other side.",
+            "Test sensation in the first web space, the dorsum of the foot and the lateral border.",
+            "Test the ankle jerk, and test knee flexion to separate a sciatic from a peroneal lesion."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The ankle jerk is the test that changes the plan, so it is done before the sensory map rather than after it."
+        },
+        {
+          "type": "section",
+          "n": "11.3",
+          "title": "What is recorded",
+          "items": [
+            "The power of each movement with a grade, the sensory loss drawn on a map, and the reflexes.",
+            "The findings are dated and signed, and the state of the skin and the foot are recorded with them.",
+            "The record is repeated after any operation, because the comparison is the evidence.",
+            "The examination is repeated at every visit and written the same way each time, because the change between two visits is what shows the nerve is recovering."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "A record that says \"foot drop\" and nothing else cannot be used to decide whether the palsy is new, and the next examiner will ask for it."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Test",
+            "What it examines",
+            "Why it is done first"
+          ],
+          "rows": [
+            [
+              "Popliteal pulse",
+              "the artery",
+              "a pulsatile swelling is not needled"
+            ],
+            [
+              "Dorsiflexion",
+              "the deep peroneal nerve",
+              "it is the movement the patient has lost"
+            ],
+            [
+              "Eversion",
+              "the superficial peroneal nerve",
+              "it separates the two peroneal nerves"
+            ],
+            [
+              "Ankle jerk",
+              "the tibial nerve",
+              "it separates a peroneal from a sciatic lesion"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The pulse is felt before the swelling is needled.",
+        "A bruit over a swelling suggests an aneurysm or a fistula.",
+        "The ankle jerk is tested before the sensory map.",
+        "The findings are dated and signed."
+      ],
+      "questions": [
+        "Why is the pulse felt before a swelling in the fossa is needled?",
+        "Why is the ankle jerk tested before the sensory map?"
+      ],
+      "summary": "The fossa is examined by looking, feeling the pulse and feeling the swelling.<br>The nerve is examined by testing dorsiflexion, eversion, sensation and the ankle jerk."
+    },
+    {
+      "num": 12,
+      "title": "Imaging, decompression and recovery",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "12.1",
+          "title": "Imaging",
+          "items": [
+            "The plain film shows the fibula, the knee and any bony cause of a compression.",
+            "The ultrasound shows a ganglion, a thickened nerve and a mass, and it is the first test for a compression.",
+            "The MRI shows the nerve, the muscle and the fossa, and it is used when the cause is not clear."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The imaging is ordered to answer a question the examination has raised, not to find something to blame for a foot drop."
+        },
+        {
+          "type": "section",
+          "n": "12.2",
+          "title": "Decompression",
+          "items": [
+            "The nerve is decompressed at the fibular neck by dividing the fascia and the fibres of peroneus longus over it.",
+            "The operation is small, and it is done when the compression is established and has not recovered.",
+            "The nerve is handled gently, because handling it is itself an injury."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The patient is warned that the numbness may recover before the power, because the sensory fibres are smaller and regrow sooner."
+        },
+        {
+          "type": "section",
+          "n": "12.3",
+          "title": "After the operation",
+          "items": [
+            "The foot is splinted until the dorsiflexion returns, and the ankle is put through its range every day.",
+            "The patient is reviewed with a repeat study at three months, and the power is recorded at each visit.",
+            "A tendon transfer is offered when recovery has plateaued and the foot drop is fixed."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The plateau is the decision point, not the calendar, and the patient is told that before the first operation."
+        },
+        {
+          "type": "section",
+          "n": "12.4",
+          "title": "What the patient is told",
+          "items": [
+            "<b>That the numbness may recover first.</b> The sensory fibres are smaller and regrow sooner, so the patch on the dorsum of the foot can come back before the power does.",
+            "<b>That the splint is not a sign of failure.</b> It holds the ankle while the nerve recovers, and it is what prevents the contracture that would outlast the palsy.",
+            "<b>That the recovery is measured in months.</b> A compression lesion takes weeks to months and a repaired nerve takes longer, and a patient who expects weeks loses confidence in the plan.",
+            "<b>That the other leg is examined too.</b> A bilateral foot drop points at a general cause rather than at one fibular neck, and the second leg is the clue."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Test",
+            "What it shows",
+            "When it is used"
+          ],
+          "rows": [
+            [
+              "Plain film",
+              "the fibula and the knee",
+              "first, in trauma"
+            ],
+            [
+              "Ultrasound",
+              "a ganglion, a thickened nerve, a mass",
+              "first, in a compression"
+            ],
+            [
+              "MRI",
+              "the nerve, the muscle and the fossa",
+              "when the cause is not clear"
+            ],
+            [
+              "Nerve conduction study",
+              "where conduction is blocked",
+              "three weeks after onset"
+            ]
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical",
+          "text": "The plateau of recovery is the number to give the patient: most return comes in the first six months, and what has not returned by two years is unlikely to return at all."
+        }
+      ],
+      "keypoints": [
+        "The ultrasound is the first test for a compression.",
+        "The MRI is used when the cause is not clear.",
+        "Decompression divides the fascia and the fibres of peroneus longus over the nerve.",
+        "The plateau of recovery decides a tendon transfer."
+      ],
+      "questions": [
+        "What does decompression of the peroneal nerve involve?",
+        "When is a tendon transfer offered?"
+      ],
+      "summary": "The plain film, the ultrasound and the MRI answer three different questions.<br>Decompression is offered when the compression is established and has not recovered."
+    }
+  ],
+  "answers": [
+    {
+      "part": 1,
+      "title": "The fossa and its boundaries",
+      "answers": [
+        "Because nothing in it belongs to it: the vessels are on their way from the thigh to the leg and the nerves are on their way to the calf and the foot, so the space is a corridor between two segments rather than a box with its own contents.",
+        "The upper lateral corner, along the medial border of biceps femoris, and because the nerve is the most lateral and most superficial structure there it is the one a direct blow or a varus strain injures."
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The floor and the roof",
+      "answers": [
+        "Because it lies on the popliteus and then on the posterior capsule, and it is tethered above at the adductor hiatus and below at the soleal arch, so when the joint displaces the vessel is stretched over bone and cannot move with it.",
+        "Because the deep fascia forms a tight roof over the space and the fossa is narrow at both ends, so a collection inside it has nowhere to expand and the pressure rises quickly."
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The contents and their order",
+      "answers": [
+        "The tibial nerve, and it matters because it is the first structure a needle from behind would reach, so the fossa is needled from the side or under ultrasound rather than straight in.",
+        "Because the vessels enter the thigh from the front through the femoral sheath and leave it at the back through the adductor hiatus, so the artery that was superficial in the triangle has become the deepest structure in the fossa."
+      ]
+    },
+    {
+      "part": 4,
+      "title": "The popliteal artery",
+      "answers": [
+        "Because the artery can be torn through its intima and still transmit a pulse, and the limb can lose its supply hours later when the tear thromboses, so the imaging is done whatever the pulse does.",
+        "Mistaking it for a Baker cyst and aspirating it, which is why the pulse is felt and the swelling is scanned before any needle is put into a swelling behind the knee."
+      ]
+    },
+    {
+      "part": 5,
+      "title": "The popliteal vein and the tibial nerve",
+      "answers": [
+        "Because the cyst enlarges in a tight space and compresses the popliteal vein, so the blood cannot leave the leg and the calf swells, which is why a cyst can look exactly like a deep vein thrombosis.",
+        "The power of the toe flexors and of the intrinsic muscles of the foot, and the ankle jerk, with pain in the calf rather than in the foot."
+      ]
+    },
+    {
+      "part": 6,
+      "title": "The common peroneal nerve in the fossa",
+      "answers": [
+        "Because the nerve has no branch to the calf, so the muscles the ankle jerk depends on are supplied by the tibial nerve and are unaffected, and the deficit is confined to the front and lateral side of the leg.",
+        "It is superficial, it lies on bone at the fibular neck, and it has no slack, so pressure or stretch at that one point injures it while the rest of the nerve is protected."
+      ]
+    },
+    {
+      "part": 7,
+      "title": "The peroneal nerve at the fibular neck",
+      "answers": [
+        "Because the nerve is the one structure at that level that lies on bone with only skin over it, and a night on a trolley or a tight bandage is enough pressure to injure it, so the history and the site are enough to make the diagnosis.",
+        "Because the foot rolls onto its lateral border when the dorsiflexors fail, so the ankle gives way repeatedly and the patient notices the sprains rather than the weakness."
+      ]
+    },
+    {
+      "part": 8,
+      "title": "The deep and superficial peroneal nerves",
+      "answers": [
+        "By testing dorsiflexion and eversion separately: the deep nerve produces the foot drop and the superficial one produces the weak eversion, so a patient who can evert but not dorsiflex has a deep lesion.",
+        "The ankle jerk, because it travels through the tibial nerve: it is present in a peroneal palsy and lost in a sciatic one, and it takes a second to test."
+      ]
+    },
+    {
+      "part": 9,
+      "title": "The consequences of a peroneal palsy",
+      "answers": [
+        "Because the nerve may recover and the tendon will not: an ankle held in plantar flexion for weeks becomes fixed, and a fixed ankle is treated with a release or a tendon lengthening rather than with time.",
+        "For the inability to dorsiflex the foot, so the patient lifts the knee higher to clear the toes from the ground, which is why the gait looks like a step rather than a walk."
+      ]
+    },
+    {
+      "part": 10,
+      "title": "Entrapment and its mimics",
+      "answers": [
+        "Knee flexion, the ankle jerk and eversion: the knee flexion separates a sciatic lesion, the ankle jerk separates it again, and eversion separates a deep peroneal lesion from a common peroneal one.",
+        "Because the part of the axon beyond the injury takes about that long to degenerate, so a study done earlier can be normal in a nerve that is already divided."
+      ]
+    },
+    {
+      "part": 11,
+      "title": "Examining the fossa and the nerve",
+      "answers": [
+        "Because a pulsatile swelling is an aneurysm until proven otherwise, and needling it is the one error in this region that cannot be undone, so the pulse is recorded before the needle is out of its packet.",
+        "Because it is the finding that changes the plan, separating a peroneal palsy from a sciatic one, and it takes a second, while the sensory map takes several minutes and does not change the plan."
+      ]
+    },
+    {
+      "part": 12,
+      "title": "Imaging, decompression and recovery",
+      "answers": [
+        "Dividing the fascia and the fibres of peroneus longus over the nerve at the fibular neck, which frees it from the point where it lies on bone, and handling the nerve as little as possible because handling is itself an injury.",
+        "When recovery has plateaued and the foot drop is fixed, which is decided by the examination and the repeat study rather than by the calendar."
+      ]
+    }
+  ],
+  "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers. The answers explain the anatomical reasoning, not just the names."
+}

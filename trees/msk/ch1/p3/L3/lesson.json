@@ -1,0 +1,1287 @@
+{
+ "meta": {
+  "subject": "MSK",
+  "chapter": "Anatomy",
+  "chapter_no": 1,
+  "part": 3,
+  "part_lessons": 18,
+  "lesson": 3,
+  "title": "Gluteal Region",
+  "footer_left": "MYE_N  MSK ch1 p3 L3"
+ },
+ "contents": [
+  [
+   "1 The boundaries and the landmarks",
+   "7 Injections and the safe site"
+  ],
+  [
+   "2 The superficial muscles",
+   "8 Lateral hip pain and the trochanteric bursa"
+  ],
+  [
+   "3 The deep rotators",
+   "9 The gluteal compartment and crush"
+  ],
+  [
+   "4 The nerves of the region",
+   "10 Pressure injury in the region"
+  ],
+  [
+   "5 The greater sciatic foramen",
+   "11 The deep gluteal space and piriformis syndrome"
+  ],
+  [
+   "6 Blood supply and its surgical use",
+   "12 Examining the region"
+  ]
+ ],
+ "intro_box": {
+  "kind": "def",
+  "label": "How to use this lesson",
+  "text": "This lesson takes gluteal region in 12 parts. Each part ends with two questions, and the answers are grouped at the end."
+ },
+ "parts": [
+  {
+   "num": 1,
+   "title": "The boundaries and the landmarks",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "1.1",
+     "title": "Where the region begins and ends",
+     "items": [
+      "The gluteal region lies between the iliac crest above and the gluteal fold below, and between the natal cleft medially and a line from the anterior superior iliac spine to the greater trochanter laterally [S5].",
+      "Its floor is the back of the ilium, the sacrum and the coccyx, the sacrotuberous and sacrospinous ligaments, and the capsule of the hip joint [S5].",
+      "Everything that crosses from the pelvis to the thigh passes through it, which is why it is a region of passages rather than a single compartment [S5].",
+      "<b>Four bony points carry every line in the region.</b> The iliac crest, the posterior superior iliac spine, the greater trochanter and the ischial tuberosity are what surface markings and safe-zone rules are drawn from [S5].",
+      "<b>The region has a roof and a floor.</b> The floor is bone and ligament and the roof is the fat and skin of the buttock, so a deep swelling shows late and a superficial one shows early [S5].",
+      "<b>It opens in three directions.</b> Upwards through the greater sciatic foramen into the pelvis, downwards into the back of the thigh, and laterally round the hip, so blood and infection can leave it by any of the three [S5].",
+      "<b>The fold is skin, not muscle.</b> The gluteal fold is formed by skin tethered to the deep fascia, and the lower border of gluteus maximus lies above it [S5]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/boundaries.png",
+     "num": "1.1",
+     "width": "836px",
+     "caption": "The gluteal region drawn as a surface box, with the iliac crest above, the natal cleft medially, the greater trochanter laterally and the ischial tuberosity below, original teaching diagram, not to scale (section 1.1).",
+     "takeaway": "Four landmarks bound the region, and everything crossing from pelvis to thigh passes through it."
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A wound over the gluteal region is examined for what lies beneath it rather than by its size, because the sciatic nerve and the gluteal vessels are within a few centimetres of the skin."
+    },
+    {
+     "type": "section",
+     "n": "1.2",
+     "title": "The landmarks you can feel",
+     "items": [
+      "The iliac crest is felt along its length, and the posterior superior iliac spine sits under the dimples at the level of the second sacral segment [S5].",
+      "The greater trochanter is the widest point of the hip and lies at the level of the pubic symphysis in a standing adult [S5].",
+      "The ischial tuberosity is felt with the hip flexed, and the gluteal fold lies below and medial to it rather than on it [S5]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Taking the gluteal fold as the lower border of gluteus maximus. The muscle ends higher, and the fold is formed by skin and fat tethered to the deep fascia."
+    },
+    {
+     "type": "section",
+     "n": "1.3",
+     "title": "Why the region is examined at all",
+     "items": [
+      "It carries the abductors that keep the pelvis level in walking, and their failure is visible in the gait before it is felt by the patient [S5].",
+      "It contains the route of the sciatic nerve, so a hip injection, a dislocation or a fracture can each injure the same nerve in the same place [S5]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A patient with buttock pain and a normal hip film is examined for the deep gluteal space, the sacroiliac joint and the spine, in that order of likelihood by age."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Landmark",
+      "Level or relation",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Iliac crest",
+       "highest point at L4",
+       "upper border of the region"
+      ],
+      [
+       "Greater trochanter",
+       "level with the symphysis",
+       "widest point of the hip"
+      ],
+      [
+       "Ischial tuberosity",
+       "felt with the hip flexed",
+       "lower medial boundary"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The gluteal region is a set of passages between the pelvis and the thigh, not a single compartment.",
+    "The crest, the trochanter and the ischial tuberosity are the landmarks that place everything else.",
+    "The gluteal fold is not the lower border of gluteus maximus."
+   ],
+   "questions": [
+    "Why is the gluteal fold not the lower border of gluteus maximus?",
+    "What lies immediately deep to the skin of the gluteal region that makes a wound there serious?"
+   ],
+   "summary": "The gluteal region lies between the iliac crest and the gluteal fold, with the natal cleft as its medial border.<br>Its floor is bone and ligament, its roof is fat and skin, and everything from pelvis to thigh crosses it."
+  },
+  {
+   "num": 2,
+   "title": "The superficial muscles",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "2.1",
+     "title": "Gluteus maximus",
+     "items": [
+      "Gluteus maximus arises from the back of the ilium, the sacrum, the coccyx and the sacrotuberous ligament, and inserts into the iliotibial tract and the gluteal tuberosity of the femur [SP1].",
+      "It extends and laterally rotates the hip, and it is the muscle that rises from sitting and climbs stairs [SP1].",
+      "It is supplied by the inferior gluteal nerve, and it is the only gluteal muscle that does not abduct [SP1]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/layers.png",
+     "num": "2.1",
+     "width": "836px",
+     "caption": "The three layers of muscle in the region drawn as bands of depth, gluteus maximus superficial, medius, minimus and tensor fasciae latae in the middle, and the rotators deep, original teaching diagram, not to scale (section 2.1).",
+     "takeaway": "The layer a structure lies in decides what an injury there reaches."
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A patient who cannot rise from a low chair without using the arms has weak gluteus maximus, and the test is to ask them to rise with the arms folded."
+    },
+    {
+     "type": "section",
+     "n": "2.2",
+     "title": "Gluteus medius and minimus",
+     "items": [
+      "Gluteus medius arises from the outer surface of the ilium between the gluteal lines and inserts into the lateral surface of the greater trochanter [SP1].",
+      "Gluteus minimus lies beneath it, arises between the anterior and inferior lines and inserts into the anterior surface of the trochanter [SP1].",
+      "Both abduct the hip, and their anterior fibres rotate it medially while the posterior fibres rotate it laterally [SP1]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "Both are supplied by the superior gluteal nerve, so a lesion of that nerve weakens abduction whichever of the two is examined."
+    },
+    {
+     "type": "section",
+     "n": "2.3",
+     "title": "Tensor fasciae latae",
+     "items": [
+      "Tensor fasciae latae arises from the anterior iliac crest and inserts into the iliotibial tract, which it tightens [SP1].",
+      "It assists flexion and abduction, and through the tract it stabilises the extended knee [SP1]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Treating tensor fasciae latae as a hip flexor like iliopsoas. It flexes and abducts, and its action on the knee through the tract is the part that matters in running injuries."
+    },
+    {
+     "type": "section",
+     "n": "2.4",
+     "title": "The abductors as a functional unit",
+     "items": [
+      "<b>They work through the whole stance phase.</b> Gluteus medius and minimus contract from heel strike to toe off to hold the pelvis level over the standing leg, and they are active for longer than any other hip muscle in walking [SP1].",
+      "<b>Their tendon is the weak point.</b> The insertion into the lateral trochanter is where degeneration and tears occur, and the tear is the reason a patient cannot abduct against resistance rather than the reason they limp first [SP1].",
+      "<b>Their nerve is at risk in surgery.</b> The superior gluteal nerve crosses the region above piriformis and then runs between the muscle layers, so an approach that splits the abductors too far proximally divides the nerve before the muscle [SP1]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Muscle",
+      "Nerve",
+      "Action"
+     ],
+     "rows": [
+      [
+       "Gluteus maximus",
+       "inferior gluteal",
+       "extension, lateral rotation"
+      ],
+      [
+       "Gluteus medius",
+       "superior gluteal",
+       "abduction, rotation by fibre"
+      ],
+      [
+       "Tensor fasciae latae",
+       "superior gluteal",
+       "flexion, abduction, tightens the tract"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Gluteus maximus is supplied by the inferior gluteal nerve.",
+    "Medius and minimus abduct, and their fibres rotate in opposite directions.",
+    "Tensor fasciae latae tightens the iliotibial tract."
+   ],
+   "questions": [
+    "Why can a patient with weak gluteus maximus still walk on the flat?",
+    "What does the superior gluteal nerve supply, and what does its lesion look like?"
+   ],
+   "summary": "Gluteus maximus extends and laterally rotates, and it is the only gluteal muscle that does not abduct.<br>The abductors are medius and minimus, both on the superior gluteal nerve."
+  },
+  {
+   "num": 3,
+   "title": "The deep rotators",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "3.1",
+     "title": "Piriformis and the key it forms",
+     "items": [
+      "Piriformis arises from the front of the sacrum, passes through the greater sciatic foramen and inserts into the upper border of the greater trochanter [SP2].",
+      "It laterally rotates the extended hip and abducts the flexed hip, so its action reverses with position [SP2].",
+      "It divides the greater sciatic foramen into a suprapiriform and an infrapiriform part, and that division organises everything else in the region [SP2]."
+     ]
+    },
+    {
+     "type": "figure",
+     "src": "figs/foramen.png",
+     "num": "3.1",
+     "width": "836px",
+     "caption": "The greater sciatic foramen with piriformis crossing it, the superior gluteal nerve and vessels above the muscle and the sciatic, inferior gluteal, posterior cutaneous and pudendal nerves below it, original teaching diagram, not to scale (section 3.1).",
+     "takeaway": "Piriformis is the key to the region: the part above it carries the abductors' nerve, the part below carries the sciatic nerve."
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The sciatic nerve usually leaves below piriformis, and in a minority of people it passes through the muscle, which is one explanation offered for symptoms that follow the nerve's course."
+    },
+    {
+     "type": "section",
+     "n": "3.2",
+     "title": "The obturator internus and the gemelli",
+     "items": [
+      "Obturator internus arises inside the pelvis, leaves through the lesser sciatic foramen and inserts into the medial surface of the trochanter [SP2].",
+      "The superior and inferior gemelli arise from the ischial spine and tuberosity and blend with its tendon, so the three act as one muscle [SP2].",
+      "They laterally rotate the extended hip and are supplied by the nerve to obturator internus and the nerve to quadratus femoris [SP2]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Naming the gemelli as separate rotators with separate actions. They are part of one functional unit with obturator internus."
+    },
+    {
+     "type": "section",
+     "n": "3.3",
+     "title": "Quadratus femoris and the rest",
+     "items": [
+      "Quadratus femoris runs from the ischial tuberosity to the intertrochanteric crest and is a strong lateral rotator [SP2].",
+      "Obturator externus lies deeper and more anteriorly and also rotates laterally; it is supplied by the obturator nerve [SP2].",
+      "The rotators work as a group to control rotation during walking rather than to produce a powerful movement [SP2].",
+      "<b>Obturator externus is the one that is often forgotten.</b> It lies on the outer surface of the obturator membrane, rotates the hip laterally and is supplied by the obturator nerve, so it is the rotator that a pelvic fracture near the obturator foramen can injure [SP2].",
+      "<b>The rotators are tested as a group.</b> Resisted lateral rotation with the knee bent loads all of them at once, which is why a single painful rotator is difficult to isolate at the bedside and why imaging is used when one is suspected [SP2]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The gap between the inferior gemellus and quadratus femoris is where the sciatic nerve lies closest to bone, and it is the site of the \"deep gluteal\" tenderness described in athletes."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Muscle",
+      "Course",
+      "Action"
+     ],
+     "rows": [
+      [
+       "Piriformis",
+       "sacrum to the trochanter through the foramen",
+       "rotation, and it divides the foramen"
+      ],
+      [
+       "Obturator internus",
+       "through the lesser foramen",
+       "lateral rotation with the gemelli"
+      ],
+      [
+       "Quadratus femoris",
+       "ischial tuberosity to the crest",
+       "lateral rotation"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Piriformis laterally rotates the extended hip and abducts the flexed hip.",
+    "The gemelli blend with the obturator internus tendon.",
+    "Quadratus femoris is a strong lateral rotator supplied by its own nerve."
+   ],
+   "questions": [
+    "Why does piriformis matter more than its size suggests?",
+    "What do the gemelli do?"
+   ],
+   "summary": "Piriformis divides the greater sciatic foramen and organises the region.<br>The gemelli and obturator internus act as one muscle."
+  },
+  {
+   "num": 4,
+   "title": "The nerves of the region",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "4.1",
+     "title": "Superior and inferior gluteal nerves",
+     "items": [
+      "The superior gluteal nerve leaves through the suprapiriform part of the greater sciatic foramen and supplies gluteus medius, minimus and tensor fasciae latae [SP3].",
+      "The inferior gluteal nerve leaves below piriformis and supplies gluteus maximus alone [SP3]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A hip operation that splits the abductors or stretches them can injure the superior gluteal nerve, and the result is a Trendelenburg gait that appears after the operation rather than before it."
+    },
+    {
+     "type": "section",
+     "n": "4.2",
+     "title": "The sciatic nerve",
+     "items": [
+      "The sciatic nerve leaves the pelvis below piriformis and runs down the back of the thigh, giving no branches in the gluteal region itself [SP3].",
+      "It is the largest nerve in the body and it lies on the ischium, the obturator internus and the quadratus femoris in turn [SP3]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "Its position against bone is why a fall onto the buttock, a misplaced injection and a posterior hip dislocation can all injure it."
+    },
+    {
+     "type": "section",
+     "n": "4.3",
+     "title": "The other nerves",
+     "items": [
+      "The posterior cutaneous nerve of the thigh leaves below piriformis and supplies the skin of the back of the thigh and the perineum [SP3].",
+      "The pudendal nerve leaves below piriformis, crosses the ischial spine and re-enters through the lesser sciatic foramen [SP3]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Forgetting the pudendal nerve when describing the gluteal region. It passes through it twice, and its course is why a pudendal block is given at the ischial spine."
+    },
+    {
+     "type": "section",
+     "n": "4.4",
+     "title": "What the pattern of a nerve lesion tells you",
+     "items": [
+      "<b>Above the muscle.</b> A superior gluteal lesion weakens abduction and produces a Trendelenburg gait, with no sensory loss anywhere, because the nerve is motor to the abductors alone [SP3].",
+      "<b>Below the muscle.</b> A sciatic lesion gives weakness below the knee and sensory loss in the whole leg below it, with the gluteal muscles spared [SP3].",
+      "<b>Between the two.</b> An inferior gluteal lesion weakens extension of the hip and leaves abduction and sensation intact, which is why it is missed unless the patient is asked to rise from a chair [SP3]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Nerve",
+      "Relation to piriformis",
+      "Supplies"
+     ],
+     "rows": [
+      [
+       "Superior gluteal",
+       "above",
+       "abductors and tensor fasciae latae"
+      ],
+      [
+       "Inferior gluteal",
+       "below",
+       "gluteus maximus"
+      ],
+      [
+       "Sciatic",
+       "below",
+       "nothing until the thigh"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The superior gluteal nerve supplies the abductors and tensor fasciae latae.",
+    "The inferior gluteal nerve supplies gluteus maximus alone.",
+    "The sciatic nerve gives no branches in the gluteal region."
+   ],
+   "questions": [
+    "How does the relation of a nerve to piriformis help localise a lesion?",
+    "Why does the sciatic nerve give no branches in the gluteal region?"
+   ],
+   "summary": "The superior gluteal nerve passes above piriformis and the rest pass below.<br>The level of a lesion is read from what is weak and what is numb."
+  },
+  {
+   "num": 5,
+   "title": "The greater sciatic foramen",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "5.1",
+     "title": "The two parts",
+     "items": [
+      "The greater sciatic foramen is bounded by the greater sciatic notch, the sacrospinous ligament and the sacrotuberous ligament [SP3].",
+      "Piriformis divides it: above the muscle pass the superior gluteal nerve and vessels; below it pass the sciatic nerve, the inferior gluteal nerve and vessels, the posterior cutaneous nerve of the thigh and the pudendal nerve [SP3]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The pattern of a lesion tells you the level: weakness of abduction with no sensory loss is above piriformis, while a foot drop with sensory loss is the sciatic nerve below it."
+    },
+    {
+     "type": "section",
+     "n": "5.2",
+     "title": "The lesser sciatic foramen",
+     "items": [
+      "The lesser sciatic foramen lies between the sacrospinous and sacrotuberous ligaments and the ischial tuberosity [SP3].",
+      "It transmits the tendon of obturator internus and the pudendal nerve, which re-enters the pelvis through it [SP3]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The pudendal nerve's two passages are what make it vulnerable to entrapment at the ischial spine, in the canal, or at the entrance to the perineum."
+    },
+    {
+     "type": "section",
+     "n": "5.3",
+     "title": "Why the arrangement is taught",
+     "items": [
+      "The region's contents are described by their relation to piriformis because that relation predicts what a lesion produces [SP3].",
+      "A structure that passes above the muscle cannot be injured by a lesion below it, and the examination uses that logic [SP3]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Listing the foramina without the relations. The list is only useful if it tells you which structure is above and which is below."
+    },
+    {
+     "type": "section",
+     "n": "5.4",
+     "title": "The foramen as a surgical doorway",
+     "items": [
+      "<b>The same opening is a route for the surgeon.</b> The greater sciatic foramen is the corridor used for a posterior approach to the hip, and the structures below piriformis are what the approach must protect [SP3].",
+      "<b>It is also a route for a hernia.</b> A sciatic hernia passes through the foramen and presents as a buttock swelling, which is rare and is found on imaging rather than on examination [SP3].",
+      "<b>And a route for a block.</b> The sciatic nerve can be blocked in the subgluteal space, where the nerve lies between the ischium and the trochanter and is easily seen on ultrasound [SP3]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Foramen",
+      "Boundary",
+      "Contents"
+     ],
+     "rows": [
+      [
+       "Greater sciatic",
+       "notch and the two ligaments",
+       "divided by piriformis"
+      ],
+      [
+       "Lesser sciatic",
+       "the two ligaments and the tuberosity",
+       "obturator internus, pudendal nerve"
+      ],
+      [
+       "Obturator canal",
+       "superior ramus of the pubis",
+       "obturator nerve and vessels"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Above piriformis: superior gluteal nerve and vessels.",
+    "Below piriformis: sciatic, inferior gluteal, posterior cutaneous and pudendal nerves.",
+    "The lesser foramen transmits obturator internus and the pudendal nerve."
+   ],
+   "questions": [
+    "Which structures pass above piriformis, and what does that explain?",
+    "Why does the pudendal nerve pass through the gluteal region twice?"
+   ],
+   "summary": "Two foramina, one divided by piriformis, one crossed twice by the pudendal nerve.<br>The relations are what make the list useful."
+  },
+  {
+   "num": 6,
+   "title": "Blood supply and its surgical use",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "6.1",
+     "title": "The gluteal arteries",
+     "items": [
+      "The superior gluteal artery leaves above piriformis and supplies the upper part of the region and the abductors [S5].",
+      "The inferior gluteal artery leaves below piriformis and supplies the lower part, including the sciatic nerve's companion vessel [S5].",
+      "Both anastomose with the lateral circumflex femoral and the circumflex branches around the trochanter in the cruciate anastomosis [S5]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The anastomosis is what keeps a limb perfused when the femoral artery is occluded, and it is the reason a gluteal flap can survive on a single pedicle."
+    },
+    {
+     "type": "section",
+     "n": "6.2",
+     "title": "The gluteal flap",
+     "items": [
+      "A gluteal flap takes skin and muscle from the buttock on the inferior or superior gluteal vessels and is used to close a sacral or ischial defect [S5].",
+      "The donor site is closed directly, and the patient must not sit on it while it heals [S5]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A flap is planned around the vessels that supply it, so the angiogram is read before the incision rather than after."
+    },
+    {
+     "type": "section",
+     "n": "6.3",
+     "title": "What bleeding here looks like",
+     "items": [
+      "Bleeding in the gluteal region is deep and hidden, and a haematoma can hold a litre before the skin shows it [S5].",
+      "A patient with a gluteal haematoma and a dropping haemoglobin needs imaging rather than observation [S5]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Treating a swollen buttock after a fall as a bruise. The size of the swelling is not a measure of the bleeding, because the fascia limits what can be seen."
+    },
+    {
+     "type": "section",
+     "n": "6.4",
+     "title": "The donor site and its consequences",
+     "items": [
+      "<b>Taking a flap changes the buttock.</b> The donor site loses volume and the scar lies over a load-bearing area, so sitting is restricted while it heals [S5].",
+      "<b>Nerve injury is possible at the donor site.</b> The posterior cutaneous nerve of the thigh runs through the territory of an inferior gluteal flap and can be divided, leaving numbness at the back of the thigh [S5].",
+      "<b>Blood supply decides the design.</b> A flap raised on one perforator must be able to reach the defect without tension, and the reach is planned before the incision [S5]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Vessel",
+      "Course",
+      "Supplies"
+     ],
+     "rows": [
+      [
+       "Superior gluteal",
+       "above piriformis",
+       "abductors, upper buttock"
+      ],
+      [
+       "Inferior gluteal",
+       "below piriformis",
+       "lower buttock, sciatic nerve companion"
+      ],
+      [
+       "Cruciate anastomosis",
+       "round the trochanter",
+       "collateral flow when the femoral artery is blocked"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The superior gluteal artery supplies the upper region and the abductors.",
+    "The inferior gluteal artery supplies the lower region.",
+    "The cruciate anastomosis links the gluteal and femoral systems."
+   ],
+   "questions": [
+    "Why does the gluteal region matter when the femoral artery is occluded?",
+    "Why is a gluteal haematoma dangerous out of proportion to its appearance?"
+   ],
+   "summary": "Two gluteal arteries, one above and one below piriformis, joined to the femoral system.<br>That anastomosis is why a limb survives a femoral occlusion."
+  },
+  {
+   "num": 7,
+   "title": "Injections and the safe site",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "7.1",
+     "title": "Why the site matters",
+     "items": [
+      "The upper outer quadrant of the buttock is chosen because it lies over gluteus medius and minimus, away from the sciatic nerve and the superior gluteal nerve's main trunk [SP2].",
+      "An injection into the lower inner quadrant lies close to the sciatic nerve as it crosses the ischium [SP2]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A patient who reports an electric shock down the leg during an injection has had the needle near the nerve, and the injection is stopped rather than completed."
+    },
+    {
+     "type": "section",
+     "n": "7.2",
+     "title": "What can go wrong",
+     "items": [
+      "A sciatic injection injury produces immediate pain, then weakness and sensory loss in the distribution of the nerve [SP2].",
+      "A gluteal haematoma follows an injection into a vessel, and it is more likely in a patient on anticoagulants [SP2]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Assuming the buttock is a safe site because it is large. It is safe only in the quadrant that avoids the nerve."
+    },
+    {
+     "type": "section",
+     "n": "7.3",
+     "title": "The alternative sites",
+     "items": [
+      "The ventrogluteal site uses the greater trochanter and the anterior superior iliac spine as landmarks and is further from the sciatic nerve [SP2].",
+      "The anterolateral thigh is used when the buttock is not available, and it carries no nerve of comparable size [SP2]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The site is chosen by landmark rather than by habit, and the landmark is confirmed by hand before the needle is loaded."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Site",
+      "Landmarks",
+      "Risk"
+     ],
+     "rows": [
+      [
+       "Upper outer quadrant",
+       "crest and trochanter",
+       "low, if placed correctly"
+      ],
+      [
+       "Lower inner quadrant",
+       "near the natal cleft",
+       "sciatic nerve"
+      ],
+      [
+       "Ventrogluteal",
+       "trochanter and anterior superior spine",
+       "lowest"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The upper outer quadrant lies over the abductors, away from the sciatic nerve.",
+    "The ventrogluteal site is further from the sciatic nerve.",
+    "An electric shock down the leg during injection means the needle is near the nerve."
+   ],
+   "questions": [
+    "Why is the lower inner quadrant of the buttock the wrong place for an injection?",
+    "What do you do if a patient reports an electric shock during an injection?"
+   ],
+   "summary": "The safe site is the upper outer quadrant, and it is safe because of what it avoids.<br>The needle is placed by landmark, not by habit."
+  },
+  {
+   "num": 8,
+   "title": "Lateral hip pain and the trochanteric bursa",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "8.1",
+     "title": "The bursa and what it lies over",
+     "items": [
+      "The trochanteric bursa lies between the greater trochanter and the tendons of gluteus medius and minimus [SP1].",
+      "It is inflamed by friction, by a fall onto the side and by the altered mechanics of a weak abductor [SP1]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "Tenderness over the trochanter with pain on lying on that side is the clinical picture, and the film is usually normal."
+    },
+    {
+     "type": "section",
+     "n": "8.2",
+     "title": "What else causes pain there",
+     "items": [
+      "A tear of the gluteus medius tendon, a stress fracture of the trochanter and referred pain from the lumbar spine all present in the same place [SP1].",
+      "The examination distinguishes them by resisted abduction, by the effect of loading the spine, and by imaging when the picture is unclear [SP1]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Injecting a trochanter that is tender because of a tendon tear. The injection relieves the inflammation and leaves the tear, so the pain returns and the tendon is worse."
+    },
+    {
+     "type": "section",
+     "n": "8.3",
+     "title": "Treatment that works",
+     "items": [
+      "Load management, strengthening of the abductors and weight loss address the cause rather than the bursa [SP1].",
+      "An injection is used to settle an acute flare and to allow the exercise to start [SP1].",
+      "<b>The tendon and the bursa are examined together.</b> Resisted abduction with the hip in extension loads the tendon, while tenderness on direct palpation over the trochanter loads the bursa, and the two findings separate the two structures at the bedside [SP1].",
+      "<b>Imaging follows the examination.</b> An ultrasound or MRI is used when the tendon is suspected, because a tear changes the treatment from loading to repair and an injection alone would leave it [SP1]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A patient whose lateral hip pain has not settled after three months of strengthening needs imaging of the tendon, not another injection."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Cause",
+      "How it presents",
+      "How it is told apart"
+     ],
+     "rows": [
+      [
+       "Trochanteric bursitis",
+       "tenderness, pain lying on the side",
+       "relieved by injection"
+      ],
+      [
+       "Abductor tendon tear",
+       "weak resisted abduction",
+       "imaging of the tendon"
+      ],
+      [
+       "Referred spinal pain",
+       "worse with spinal loading",
+       "spinal examination"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The trochanteric bursa lies between the trochanter and the abductor tendons.",
+    "Tenderness over the trochanter with pain lying on that side is the clinical picture.",
+    "Strengthening and load management treat the cause."
+   ],
+   "questions": [
+    "Why does an injection alone often fail in lateral hip pain?",
+    "What distinguishes a tendon tear from bursitis at the trochanter?"
+   ],
+   "summary": "Lateral hip pain is usually the abductor tendon rather than the bursa.<br>An injection that treats the bursa leaves the tendon."
+  },
+  {
+   "num": 9,
+   "title": "The gluteal compartment and crush",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "9.1",
+     "title": "A compartment that is closed",
+     "items": [
+      "The gluteal muscles lie in a space bounded by the iliotibial tract laterally, the pelvis medially and the deep fascia, and it can become a closed compartment [SP1].",
+      "Compartment syndrome follows a prolonged immobility, a crush or a haematoma in a patient who cannot move [SP1]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A patient found after a prolonged fall or an overdose with a tense, swollen buttock is at risk, and the diagnosis is made on pressure and on the whole picture rather than on pain alone."
+    },
+    {
+     "type": "section",
+     "n": "9.2",
+     "title": "Why it is missed",
+     "items": [
+      "The pain is in a place the patient cannot easily show, and the swelling is hidden by the body's shape [SP1].",
+      "The nerve signs appear late, and by then the muscle is already injured [SP1]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Waiting for the sciatic palsy before considering the compartment. The palsy is a late sign, not an early one."
+    },
+    {
+     "type": "section",
+     "n": "9.3",
+     "title": "Crush injury and the systemic effect",
+     "items": [
+      "A crush of the gluteal muscles releases myoglobin and potassium, and the patient can develop acute kidney injury [SP1].",
+      "Fluid, monitoring and early surgical assessment are the treatment, and the muscle that is dead is removed rather than observed [SP1].",
+      "<b>Pressure is measured rather than inferred.</b> A compartment pressure above about thirty millimetres of mercury, or within thirty of the diastolic pressure, is the number that decides, and it is measured with a needle rather than judged by feel [SP1].",
+      "<b>Time is the muscle's enemy.</b> Muscle tolerates a few hours of ischemia and not a day of it, so the decision to operate is made on the pressure and the clock rather than on waiting for a change in the leg [SP1]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "Dark urine after a prolonged immobility is a warning that the muscle injury is systemic, not local."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Stage",
+      "What happens",
+      "What is done"
+     ],
+     "rows": [
+      [
+       "Compression",
+       "muscle ischemia",
+       "remove the cause, monitor pressure"
+      ],
+      [
+       "Crush",
+       "muscle necrosis, myoglobinuria",
+       "fluids, monitoring, surgery"
+      ],
+      [
+       "Late",
+       "contracture and nerve palsy",
+       "reconstruction"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Compartment syndrome follows prolonged immobility, crush or haematoma.",
+    "A tense swollen buttock after a long lie is the picture.",
+    "Crush releases myoglobin and potassium."
+   ],
+   "questions": [
+    "Why is gluteal compartment syndrome easy to miss?",
+    "What does dark urine after a long lie tell you?"
+   ],
+   "summary": "The gluteal space can become a closed compartment.<br>The nerve signs come late, so the diagnosis is made before them."
+  },
+  {
+   "num": 10,
+   "title": "Pressure injury in the region",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "10.1",
+     "title": "Where pressure falls",
+     "items": [
+      "The ischial tuberosity, the sacrum and the greater trochanter are the three points where pressure is concentrated in a patient who is immobile [S5].",
+      "Pressure injury begins in the muscle over the bone and reaches the skin later, so a small skin lesion can sit over a large cavity [S5]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The depth of a sacral pressure injury is assessed by imaging when the skin looks small, because the cavity beneath is what needs treating."
+    },
+    {
+     "type": "section",
+     "n": "10.2",
+     "title": "Prevention and the abductors",
+     "items": [
+      "Turning, offloading and nutrition prevent most pressure injury, and the abductors that keep the pelvis level are the muscles that waste first in immobility [S5]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Judging a pressure injury by its surface. The stage describes the deepest tissue involved, not the area of skin."
+    },
+    {
+     "type": "section",
+     "n": "10.3",
+     "title": "Reconstruction",
+     "items": [
+      "A flap brings muscle and its blood supply into the defect and is planned on the gluteal vessels [S5].",
+      "The patient must not sit on the repair, so the operation and the rehabilitation are planned together [S5]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A repaired pressure injury that is sat on before it heals fails, and the failure is usually blamed on the flap rather than on the sitting."
+    },
+    {
+     "type": "section",
+     "n": "10.4",
+     "title": "The team that prevents it",
+     "items": [
+      "<b>Turning is a rota, not a request.</b> A patient who cannot move themselves needs a documented turning schedule, and the schedule is what the notes are audited against [S5].",
+      "<b>Pressure-redistributing surfaces are not a substitute for turning.</b> They lengthen the time a tissue can tolerate load; they do not remove the need to change position [S5].",
+      "<b>Nutrition is part of the treatment.</b> A patient who is malnourished cannot repair skin, and the dietitian is part of the team that closes a pressure injury rather than an afterthought [S5]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Site",
+      "Position",
+      "Why"
+     ],
+     "rows": [
+      [
+       "Ischial tuberosity",
+       "sitting",
+       "the body's weight on a small area"
+      ],
+      [
+       "Sacrum",
+       "lying supine",
+       "the bone is subcutaneous"
+      ],
+      [
+       "Greater trochanter",
+       "lying on the side",
+       "the trochanter takes the load"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Pressure injury starts deep and reaches the skin later.",
+    "Turning and offloading prevent most of it.",
+    "A flap is planned on the gluteal vessels."
+   ],
+   "questions": [
+    "Why does a small skin lesion over the sacrum need imaging?",
+    "Why does a repaired pressure injury fail if the patient sits on it?"
+   ],
+   "summary": "Pressure falls on the ischial tuberosity, the sacrum and the trochanter.<br>The injury begins in the muscle, so the skin understates it."
+  },
+  {
+   "num": 11,
+   "title": "The deep gluteal space and piriformis syndrome",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "11.1",
+     "title": "What the term covers",
+     "items": [
+      "The deep gluteal space lies beneath gluteus maximus and contains the sciatic nerve, the rotators and their bursae [SP2].",
+      "Pain attributed to piriformis is now usually described as deep gluteal syndrome, because the muscle is one of several possible sources [SP2]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The diagnosis is made by reproducing the pain with the hip flexed, adducted and internally rotated, and by excluding the spine and the hip joint first."
+    },
+    {
+     "type": "section",
+     "n": "11.2",
+     "title": "What is contested",
+     "items": [
+      "Piriformis syndrome is over-diagnosed when the examination is the only evidence and the spine has not been examined [SP2].",
+      "Imaging can show the nerve's relation to the muscle, but the relation is a variant rather than a disease [SP2]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Diagnosing piriformis syndrome in a patient with buttock pain and a normal hip film without examining the lumbar spine."
+    },
+    {
+     "type": "section",
+     "n": "11.3",
+     "title": "What to do about it",
+     "items": [
+      "Treat the cause: strengthen the abductors, stretch what is tight, and address the sitting posture that provokes it [SP2].",
+      "Injections and release are used when a structured programme has failed, and they are the exception rather than the first step [SP2]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "A patient whose pain is reproduced by sitting on a hard chair and relieved by standing is describing compression of the deep space, and the history alone narrows the diagnosis."
+    },
+    {
+     "type": "section",
+     "n": "11.4",
+     "title": "Telling it apart from the hip",
+     "items": [
+      "<b>The hip joint is excluded first.</b> A hip that has lost internal rotation and hurts at the end of flexion is a joint problem, and the deep gluteal space is not the diagnosis however tender the buttock is [SP2].",
+      "<b>The spine is excluded second.</b> Pain that changes with coughing, with sitting and with the straight leg raise belongs to the spine, and the buttock tenderness that accompanies it is referred rather than causal [SP2].",
+      "<b>Then the deep space is examined.</b> Only after both exclusions does a reproduction of pain on flexion, adduction and internal rotation mean anything, because the same manoeuvre is positive in an irritable hip [SP2]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Term",
+      "What it means",
+      "Problem with it"
+     ],
+     "rows": [
+      [
+       "Piriformis syndrome",
+       "pain attributed to the muscle",
+       "the muscle is one of several sources"
+      ],
+      [
+       "Deep gluteal syndrome",
+       "pain in the deep space",
+       "broader and more honest"
+      ],
+      [
+       "Sciatica",
+       "pain in the nerve's distribution",
+       "does not say where it is compressed"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "The deep gluteal space contains the sciatic nerve and the rotators.",
+    "The pain is reproduced by flexion, adduction and internal rotation.",
+    "Treat the cause before injecting or releasing."
+   ],
+   "questions": [
+    "Why is piriformis syndrome over-diagnosed?",
+    "What history suggests compression in the deep gluteal space?"
+   ],
+   "summary": "Deep gluteal syndrome is a better name than piriformis syndrome.<br>The diagnosis is made after the spine and the hip are excluded."
+  },
+  {
+   "num": 12,
+   "title": "Examining the region",
+   "blocks": [
+    {
+     "type": "section",
+     "n": "12.1",
+     "title": "Look, feel, move",
+     "items": [
+      "Look at the symmetry of the buttocks, the position of the fold and the scars; feel the crest, the trochanter and the ischial tuberosity [SP4].",
+      "Move the hip through its range and note which movement reproduces the pain [SP4]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The patient is examined standing as well as lying, because the abductors are loaded only when standing."
+    },
+    {
+     "type": "section",
+     "n": "12.2",
+     "title": "The tests",
+     "items": [
+      "Trendelenburg's test: stand on one leg, and the pelvis should stay level or rise on the unsupported side [SP4].",
+      "Resisted abduction and resisted external rotation test the abductors and the rotators separately [SP4]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "err",
+     "label": "Common error",
+     "text": "Recording Trendelenburg's sign as positive when the patient is in pain and cannot stand long enough to be tested. The test needs a patient who can stand unaided."
+    },
+    {
+     "type": "section",
+     "n": "12.3",
+     "title": "The gait as a test",
+     "items": [
+      "A Trendelenburg gait leans the trunk over the affected side, and a gluteus maximus gait throws the trunk backwards to lock the hip in extension [SP4].",
+      "Both are visible before any formal test is done [SP4]."
+     ]
+    },
+    {
+     "type": "box",
+     "kind": "clin",
+     "label": "Clinical",
+     "text": "The gait tells you which of the two muscles is weak, and the examination then confirms it."
+    },
+    {
+     "type": "section",
+     "n": "12.4",
+     "title": "What the examination decides",
+     "items": [
+      "<b>Whether the problem is in the region at all.</b> Buttock pain with a normal hip and a normal spine examination is a problem of the deep space or of the soft tissues over the trochanter, and those two are separated by where the tenderness lies [SP4].",
+      "<b>Which structure to treat.</b> A tender trochanter with weak abduction is a tendon problem, a tender deep space reproduced by flexion and adduction is a deep gluteal problem, and a buttock that is tense and swollen after a long lie is neither [SP4].",
+      "<b>Whether the patient needs imaging.</b> The examination decides between a plain film, an ultrasound of the tendon and an MRI of the nerve, and a test ordered without that decision answers a question nobody asked [SP4]."
+     ]
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Test",
+      "What it does",
+      "What a positive means"
+     ],
+     "rows": [
+      [
+       "Trendelenburg",
+       "stand on one leg",
+       "abductor weakness"
+      ],
+      [
+       "Resisted abduction",
+       "push against the examiner",
+       "gluteus medius and minimus"
+      ],
+      [
+       "Resisted lateral rotation",
+       "knee bent, push in",
+       "the deep rotators"
+      ]
+     ]
+    }
+   ],
+   "keypoints": [
+    "Trendelenburg's test assesses the abductors and needs a patient who can stand.",
+    "Resisted abduction and resisted lateral rotation test different groups.",
+    "The gait shows which muscle is weak before the tests do."
+   ],
+   "questions": [
+    "What does a Trendelenburg gait look like, and what does it mean?",
+    "Why is the gait recorded before the formal tests?"
+   ],
+   "summary": "The region is examined standing and lying, and the gait is part of the examination.<br>Each test points at one muscle or one nerve."
+  }
+ ],
+ "answers": [
+  {
+   "part": 1,
+   "title": "The boundaries and the landmarks",
+   "answers": [
+    "Because the muscle ends higher, and the fold is formed by skin and fat tethered to the deep fascia.",
+    "The sciatic nerve and the gluteal vessels, both within a few centimetres of the skin, so a wound is assessed for what it crosses rather than for its size."
+   ]
+  },
+  {
+   "part": 2,
+   "title": "The superficial muscles",
+   "answers": [
+    "Because gluteus maximus is used for rising, climbing and running, and walking on the flat can be managed by the hamstrings and by locking the hip in extension.",
+    "Gluteus medius, minimus and tensor fasciae latae; its lesion weakens abduction and produces a Trendelenburg gait with the trunk leaning over the affected side."
+   ]
+  },
+  {
+   "part": 3,
+   "title": "The deep rotators",
+   "answers": [
+    "Because it divides the greater sciatic foramen, so every structure in the region is described by whether it passes above or below the muscle.",
+    "They blend with the tendon of obturator internus and act with it as one lateral rotator of the extended hip."
+   ]
+  },
+  {
+   "part": 4,
+   "title": "The nerves of the region",
+   "answers": [
+    "Because a structure above the muscle cannot be injured by a lesion below it, so the pattern of weakness and numbness places the lesion above or below.",
+    "Because its branches to the hamstrings arise in the thigh, so a gluteal lesion produces no muscle wasting in the buttock itself."
+   ]
+  },
+  {
+   "part": 5,
+   "title": "The greater sciatic foramen",
+   "answers": [
+    "The superior gluteal nerve and vessels; it explains why a lesion below the muscle spares abduction.",
+    "Because it leaves the pelvis below piriformis, crosses the ischial spine, and re-enters through the lesser sciatic foramen to reach the perineum."
+   ]
+  },
+  {
+   "part": 6,
+   "title": "Blood supply and its surgical use",
+   "answers": [
+    "Because the gluteal arteries anastomose with the femoral system round the trochanter, so blood reaches the limb through the buttock when the main channel is blocked.",
+    "Because it is deep and the fascia limits what can be seen, so a litre can collect before the skin shows it."
+   ]
+  },
+  {
+   "part": 7,
+   "title": "Injections and the safe site",
+   "answers": [
+    "Because the sciatic nerve crosses the ischium there, close to the skin and against bone.",
+    "Stop, withdraw, and record it; the needle is near the nerve and completing the injection risks an injury."
+   ]
+  },
+  {
+   "part": 8,
+   "title": "Lateral hip pain and the trochanteric bursa",
+   "answers": [
+    "Because it settles the inflammation and leaves the tendon that caused it, so the pain returns and the tendon is worse for the delay.",
+    "Weakness of resisted abduction and a tendon that imaging shows torn, rather than tenderness alone."
+   ]
+  },
+  {
+   "part": 9,
+   "title": "The gluteal compartment and crush",
+   "answers": [
+    "Because the swelling is hidden by the body's shape and the nerve signs appear late, when the muscle is already injured.",
+    "That muscle breakdown is systemic, with myoglobin in the urine and a risk of acute kidney injury, so the patient needs fluids and assessment rather than observation."
+   ]
+  },
+  {
+   "part": 10,
+   "title": "Pressure injury in the region",
+   "answers": [
+    "Because the injury begins in the muscle over the bone, so the cavity beneath is larger than the skin suggests.",
+    "Because the flap is muscle and skin moved into a load-bearing area, and load before healing divides it from its bed."
+   ]
+  },
+  {
+   "part": 11,
+   "title": "The deep gluteal space and piriformis syndrome",
+   "answers": [
+    "Because the examination alone can suggest it while the spine has never been examined, and the nerve's relation to the muscle is a variant rather than a disease.",
+    "Pain brought on by sitting on a hard surface and relieved by standing, which describes compression of the space rather than a joint problem."
+   ]
+  },
+  {
+   "part": 12,
+   "title": "Examining the region",
+   "answers": [
+    "The trunk leans over the affected side because the abductors cannot hold the pelvis, and it means the abductors on that side are weak.",
+    "Because it shows which muscle is weak in a loaded position, and the formal tests then confirm what the gait already suggested."
+   ]
+  }
+ ],
+ "answer_intro": "Each part restarts at Q1. Try both questions before checking the answers. The answers explain the anatomical reasoning, not just the names."
+}

@@ -1,0 +1,1759 @@
+{
+  "meta": {
+    "subject": "Anatomy",
+    "chapter": "Lower Limb",
+    "chapter_no": 2,
+    "part": 2,
+    "lesson": 9,
+    "part_lessons": 16,
+    "title": "The posterior compartment: the deep flexors and the tarsal tunnel",
+    "footer_left": "MYE_N  Anatomy ch2 p2 L9"
+  },
+  "intro_box": {
+    "kind": "def",
+    "label": "How to study this lesson",
+    "text": "Read the compartment first, then follow each tendon from its origin to its insertion, and only then read the tunnel, because the order of the contents is the order in which the tendons arrive. The clinical examples are for anatomy study, not a substitute for patient assessment."
+  },
+  "contents": [
+    [
+      "1 The deep posterior compartment",
+      "10 The contents in order"
+    ],
+    [
+      "2 The popliteus",
+      "11 The tibial nerve in the tunnel"
+    ],
+    [
+      "3 The tibialis posterior: the origin and the course",
+      "12 Tarsal tunnel syndrome: what compresses the nerve"
+    ],
+    [
+      "4 The tibialis posterior: the action and the tests",
+      "13 Tarsal tunnel syndrome: the picture and the tests"
+    ],
+    [
+      "5 The flexor digitorum longus",
+      "14 Managing the tunnel"
+    ],
+    [
+      "6 The flexor hallucis longus",
+      "15 Tibialis posterior dysfunction"
+    ],
+    [
+      "7 The master knot of Henry",
+      "16 The deep compartment under exercise"
+    ],
+    [
+      "8 The three tendons behind the medial malleolus",
+      "17 The flexor hallucis longus in the dancer"
+    ],
+    [
+      "9 The tarsal tunnel and its walls",
+      "18 Consolidate the deep compartment"
+    ]
+  ],
+  "parts": [
+    {
+      "num": 1,
+      "title": "The deep posterior compartment",
+      "summary": "It lies on the bones, behind the transverse septum, and it is the way the sole is supplied.<br>Four muscles and one neurovascular bundle pass through it from the knee to the foot.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "1.1",
+          "title": "Place the compartment",
+          "items": [
+            "The deep posterior compartment lies between the interosseous membrane and the transverse intermuscular septum, deep to the superficial posterior compartment.",
+            "It is bounded in front by the posterior surface of the tibia, the interosseous membrane and the fibula, behind by the transverse septum that separates it from the soleus and the gastrocnemius, and medially and laterally by the posterior borders of the tibia and the fibula.",
+            "The septum is the wall that matters in practice: it is the structure a surgeon must divide to decompress the compartment, and it is the wall that keeps a swelling inside the space."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.2",
+          "title": "Name the contents",
+          "items": [
+            "It contains four muscles: the popliteus, the tibialis posterior, the flexor digitorum longus and the flexor hallucis longus.",
+            "It also contains the posterior tibial vessels and the tibial nerve, which run downwards in it and pass behind the medial malleolus into the sole.",
+            "The four muscles are arranged in two layers of their own: the popliteus at the top of the compartment, and the three long muscles below it, with the tibialis posterior lying deepest against the membrane."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.3",
+          "title": "Follow the two ends",
+          "items": [
+            "Above, the compartment is continuous with the popliteal fossa through the opening between the heads of the gastrocnemius.",
+            "Below, it is continuous with the tarsal tunnel behind the medial malleolus.",
+            "Its contents therefore pass from the knee to the sole without leaving a single anatomical space, and that continuity is the reason a swelling or a haematoma at any point can compress the whole neurovascular bundle."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.4",
+          "title": "Note the supply",
+          "items": [
+            "The blood supply comes from the posterior tibial and the fibular arteries, which run within the compartment.",
+            "The nerve supply comes from the tibial nerve, whose branches enter the muscles from their anterior surface, that is from the surface against the interosseous membrane.",
+            "The compartment is the compartment of the plantarflexors of the toes and of the invertors of the foot. Its muscles hold the arches in the standing position, and their weakness is the cause of the acquired flat foot."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the deep posterior compartment",
+          "text": "The fascial space on the posterior surfaces of the tibia, the interosseous membrane and the fibula, closed behind by the transverse intermuscular septum, containing the popliteus, the tibialis posterior and the two long flexors with the tibial nerve and the posterior tibial vessels."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Muscle",
+            "Origin",
+            "Insertion",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Popliteus",
+              "Lateral femoral condyle, lateral meniscus",
+              "Posterior tibia above the soleal line",
+              "Unlocks the knee, weak flexion"
+            ],
+            [
+              "Tibialis posterior",
+              "Posterior tibia, fibula, interosseous membrane",
+              "Navicular tuberosity, cuneiforms, bases of metatarsals 2 to 4",
+              "Inversion, plantarflexion, support of the arch"
+            ],
+            [
+              "Flexor digitorum longus",
+              "Posterior tibia",
+              "Bases of the distal phalanges of toes 2 to 5",
+              "Flexes the toes, plantarflexion"
+            ],
+            [
+              "Flexor hallucis longus",
+              "Fibula and interosseous membrane",
+              "Base of the distal phalanx of the great toe",
+              "Flexes the great toe, plantarflexion"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The deep compartment holds the popliteus, the tibialis posterior and the two long flexors.",
+        "It is bounded in front by the bones and behind by the transverse septum.",
+        "It is continuous above with the popliteal fossa and below with the tarsal tunnel."
+      ],
+      "questions": [
+        "Which wall of the compartment must be divided to decompress it?",
+        "Why can a swelling behind the knee produce symptoms in the sole?"
+      ]
+    },
+    {
+      "num": 2,
+      "title": "The popliteus",
+      "summary": "It is a short muscle on the floor of the popliteal fossa.<br>Its job is not to move the leg but to unlock the fully extended knee.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "2.1",
+          "title": "Position and shape",
+          "items": [
+            "The popliteus is a thin triangular muscle that forms the floor of the popliteal fossa.",
+            "It lies against the posterior surface of the knee joint, and its tendon is intracapsular, covered by synovial membrane where it crosses the joint.",
+            "Its fibres run downwards and medially from the lateral side of the knee to the back of the tibia, which is why it is described as a muscle of the back of the knee rather than of the calf."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.2",
+          "title": "Its three attachments",
+          "items": [
+            "The main origin is the lateral surface of the lateral femoral condyle, below the lateral epicondyle.",
+            "A second attachment, the popliteus tendon, is fixed to the lateral meniscus, and it is this attachment that moves the meniscus during knee flexion.",
+            "The insertion is the posterior surface of the tibia above the soleal line, spreading over a triangular area of bone."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.3",
+          "title": "The unlock action",
+          "items": [
+            "In the standing position with the knee fully extended, the femur is locked on the tibia in a position of slight lateral rotation, the screw home mechanism.",
+            "The popliteus rotates the tibia medially on the femur, or the femur laterally on the fixed tibia, and that small rotation releases the lock and allows flexion to begin.",
+            "It also rotates the tibia medially in the first part of flexion, and it resists the forward displacement of the femur on the tibia, so it is a weak stabiliser as well as an unlocker."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical note: the posterolateral corner",
+          "text": "The popliteus tendon is one of the structures of the posterolateral corner of the knee. A tear there is easily missed on a plain radiograph, and an untreated corner injury leaves the knee unstable in extension."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Popliteus",
+            "The three long muscles below it"
+          ],
+          "rows": [
+            [
+              "Position",
+              "Floor of the popliteal fossa, intracapsular tendon",
+              "Deep in the compartment, tendons passing to the foot"
+            ],
+            [
+              "Main action",
+              "Unlocks the extended knee",
+              "Plantarflexion, toe flexion, inversion"
+            ],
+            [
+              "Joints crossed",
+              "Knee only",
+              "Ankle, and the toes for the two flexors"
+            ],
+            [
+              "Clinical note",
+              "Injured in the posterolateral corner",
+              "Injured by overuse and by tendon degeneration"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The popliteus unlocks the fully extended knee.",
+        "It attaches to the lateral meniscus and to the posterior tibia above the soleal line.",
+        "It crosses the knee only, so it cannot act on the ankle."
+      ],
+      "questions": [
+        "Why is the popliteus unable to act as a plantarflexor of the ankle?",
+        "What does the attachment to the lateral meniscus achieve?"
+      ]
+    },
+    {
+      "num": 3,
+      "title": "The tibialis posterior: the origin and the course",
+      "summary": "It is the deepest muscle of the compartment and the strongest invertor of the foot.<br>Its tendon is the first structure in the tarsal tunnel.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "3.1",
+          "title": "Where it arises",
+          "items": [
+            "The tibialis posterior arises from the posterior surface of the tibia below the soleal line, from the medial surface of the fibula, and from the interosseous membrane between them.",
+            "The tibial head is the larger, and the fibular head lies behind the peroneal vessels, so the two heads embrace the interosseous membrane.",
+            "The fibres converge in the lower third of the leg into a tendon that is at first broad and then narrows as it passes the ankle."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.2",
+          "title": "The tendon behind the malleolus",
+          "items": [
+            "The tendon passes behind the medial malleolus in the groove on its posterior surface, inside a synovial sheath.",
+            "It then passes under the flexor retinaculum with the flexor digitorum longus and the posterior tibial vessels and nerve.",
+            "It is the most anterior of the three tendons in the tunnel, and it is the one closest to the bone, which is why it is the tendon a swollen tunnel presses against first."
+          ]
+        },
+        {
+          "type": "pagebreak"
+        },
+        {
+          "type": "section",
+          "n": "3.3",
+          "title": "Where it inserts",
+          "items": [
+            "It inserts mainly on the tuberosity of the navicular.",
+            "It also sends slips to the medial cuneiform, the intermediate cuneiform, the cuboid and the bases of the second, third and fourth metatarsals.",
+            "The broad insertion is the anatomical basis of its function as the main support of the medial arch, because the tendon is fixed to the whole of the midfoot rather than to a single bone."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the dynamic sling of the arch",
+          "text": "The tibialis posterior tendon, running from behind the medial malleolus to the navicular tuberosity and the midfoot, described as a sling because it lifts the arch from above and from the medial side at the same time."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Origin",
+              "Posterior tibia below the soleal line, medial fibula, interosseous membrane"
+            ],
+            [
+              "Course",
+              "Behind the medial malleolus in its own sheath, then under the flexor retinaculum"
+            ],
+            [
+              "Position in the tunnel",
+              "Most anterior, closest to the bone"
+            ],
+            [
+              "Main insertion",
+              "Tuberosity of the navicular"
+            ],
+            [
+              "Other slips",
+              "Medial and intermediate cuneiforms, cuboid, bases of metatarsals 2 to 4"
+            ],
+            [
+              "Nerve",
+              "Tibial nerve"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The tibialis posterior arises from the tibia, the fibula and the membrane.",
+        "Its tendon passes behind the medial malleolus in its own sheath.",
+        "It inserts on the navicular tuberosity with slips to the cuneiforms, the cuboid and three metatarsals."
+      ],
+      "questions": [
+        "Why does the broad insertion of the tibialis posterior matter mechanically?",
+        "Where does the tendon lie in the tarsal tunnel, and why does that position matter?"
+      ]
+    },
+    {
+      "num": 4,
+      "title": "The tibialis posterior: the action and the tests",
+      "summary": "It inverts the foot and plantarflexes it, and in standing it locks the midfoot so that the arch carries the body weight.<br>Both of its actions are tested at the bedside with the foot in the examiner's hand.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "4.1",
+          "title": "What it does at the foot",
+          "items": [
+            "Its action is inversion and plantarflexion of the foot, and it is the strongest invertor, stronger than the tibialis anterior.",
+            "It works throughout the stance phase, when the body weight passes over the foot, and it is the muscle that converts the flexible foot of the heel strike into the rigid lever of the push-off.",
+            "The change from a flexible to a rigid foot is called the midfoot lock, and the tibialis posterior is the muscle that produces it."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.2",
+          "title": "How the arch is held",
+          "items": [
+            "In the standing position the tendon locks the midfoot and holds the head of the talus against the navicular, so that the arch does not collapse under the body weight.",
+            "The arch is held from above by the tendon and from below by the plantar ligaments; when the tendon fails, the ligaments are left to carry a load they were not designed to carry, and they stretch.",
+            "That is why a tendon problem becomes a deformity: the failure is at first dynamic and later structural."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.3",
+          "title": "How to test it",
+          "items": [
+            "The muscle is tested by asking the patient to invert the foot against resistance with the foot plantarflexed, when the tendon can be felt behind the medial malleolus.",
+            "The tendon is palpated just behind and below the medial malleolus while the foot is actively inverted, and a tender or absent cord is the finding.",
+            "The functional test is the single leg heel raise: the patient stands on one foot and lifts the heel, and the heel should swing into varus as it rises, because the tibialis posterior and the calf pull the heel medially."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical note: the heel raise is the test that decides",
+          "text": "A patient who cannot perform a single leg heel raise on one side, with a flat foot and a tender tendon behind the medial malleolus, has a tibialis posterior dysfunction until it is proved otherwise. The test is functional, and it is more informative than the radiograph."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Test",
+            "What the examiner does",
+            "What a positive finding means"
+          ],
+          "rows": [
+            [
+              "Resisted inversion",
+              "Invert the plantarflexed foot against the examiner's hand",
+              "Pain or weakness in the line of the tendon"
+            ],
+            [
+              "Palpation",
+              "Feel the cord behind and below the medial malleolus during active inversion",
+              "Tenderness, thickening, or an absent cord"
+            ],
+            [
+              "Single leg heel raise",
+              "Stand on one foot and lift the heel ten times",
+              "The heel fails to swing into varus, or the patient cannot rise at all"
+            ],
+            [
+              "Too many toes sign",
+              "Look at the foot from behind",
+              "More toes are visible on the lateral side of the affected foot"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The tibialis posterior is the strongest invertor and the main support of the arch.",
+        "It locks the midfoot in standing and holds the head of the talus.",
+        "A single leg heel raise that cannot be done means the tendon has failed."
+      ],
+      "questions": [
+        "Why does the heel swing into varus during a normal single leg heel raise?",
+        "What is meant by the midfoot lock?"
+      ]
+    },
+    {
+      "num": 5,
+      "title": "The flexor digitorum longus",
+      "summary": "It arises from the tibia and divides into four tendons in the sole, one for each of the lateral four toes.<br>It is the second tendon in the tunnel and the one that crosses the great toe flexor.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "5.1",
+          "title": "Origin and course",
+          "items": [
+            "The flexor digitorum longus arises from the posterior surface of the tibia, medial to the tibialis posterior.",
+            "Its tendon passes behind the medial malleolus in its own synovial sheath, then under the flexor retinaculum and into the sole.",
+            "In the tunnel it lies immediately behind the tibialis posterior tendon, which is to say second in the order from the front."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.2",
+          "title": "The four tendons in the sole",
+          "items": [
+            "In the sole the tendon crosses the tendon of the flexor hallucis longus, receives the tendons of the flexor digitorum accessorius, the quadratus plantae, and divides into four tendons.",
+            "The four tendons insert on the bases of the distal phalanges of the second to the fifth toes, after passing through the flexor sheaths of those toes.",
+            "Each tendon passes through a split in the short flexor tendon of the same toe, which is the arrangement that allows the long flexor to bend the distal joint while the short flexor bends the proximal one."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.3",
+          "title": "What it does",
+          "items": [
+            "It flexes the toes, and it plantarflexes the ankle in addition to its action on the toes.",
+            "It also helps to support the medial arch, because its tendons run along the sole under the metatarsal heads.",
+            "Its action on the toes is strongest at the distal interphalangeal joints, and it is the muscle that curls the toes in the push-off and in gripping the ground."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Treating a painful sole as a plantar fasciitis without testing the long flexors. The flexor digitorum longus and the flexor hallucis longus both run under the arch, and a tenosynovitis of either produces pain in the same place."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Origin",
+              "Posterior surface of the tibia, medial to the tibialis posterior"
+            ],
+            [
+              "Position in the tunnel",
+              "Second from the front, behind the tibialis posterior tendon"
+            ],
+            [
+              "Course in the sole",
+              "Crosses the flexor hallucis longus, receives the quadratus plantae, divides into four"
+            ],
+            [
+              "Insertion",
+              "Bases of the distal phalanges of toes 2 to 5"
+            ],
+            [
+              "Action",
+              "Flexion of the toes, plantarflexion, support of the arch"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The flexor digitorum longus arises from the tibia, medial to the tibialis posterior.",
+        "It crosses the flexor hallucis longus in the sole and divides into four tendons.",
+        "It inserts on the distal phalanges of toes 2 to 5 and helps to support the arch."
+      ],
+      "questions": [
+        "Why does the flexor digitorum longus need the quadratus plantae?",
+        "Where do the four tendons of the flexor digitorum longus insert?"
+      ],
+      "break_before": true
+    },
+    {
+      "num": 6,
+      "title": "The flexor hallucis longus",
+      "summary": "It is the strongest flexor of the great toe, and its tendon is the most posterior structure in the tarsal tunnel.<br>It is the muscle of the push-off and the one that fails in the dancer.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "6.1",
+          "title": "Origin and the groove",
+          "items": [
+            "The flexor hallucis longus arises from the posterior surface of the fibula and from the interosseous membrane.",
+            "Its tendon runs in a groove on the posterior surface of the talus, between the two tubercles behind the ankle joint.",
+            "The groove is the reason the tendon changes direction smoothly as the foot plantarflexes, and it is the place where the tendon is most often inflamed."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.2",
+          "title": "Under the sustentaculum tali",
+          "items": [
+            "The tendon then passes under the sustentaculum tali, a bony shelf on the calcaneus, in its own synovial sheath.",
+            "From there it runs forward in the sole between the two heads of the flexor hallucis brevis and inserts on the base of the distal phalanx of the great toe.",
+            "It is the most posterior and the most lateral of the structures in the tunnel, and it lies against the bone of the posterior talus and the calcaneus."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.3",
+          "title": "The strongest flexor of the great toe",
+          "items": [
+            "It is the strongest flexor of the great toe and it is the muscle of the push-off, the last muscle to act before the foot leaves the ground.",
+            "In the ballet dancer it is under extreme load, because the whole body weight is carried on the great toe in the en pointe position.",
+            "It is also a strong supinator of the foot, because its tendon passes medial to the axis of the subtalar joint."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical note: the dancer's ankle",
+          "text": "The flexor hallucis longus tendon is loaded in every en pointe position. Its tenosynovitis is the commonest cause of posterior ankle pain in the dancer, and it is often associated with an os trigonum, an extra ossicle behind the talus that narrows the space the tendon must pass through."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Origin",
+              "Posterior surface of the fibula, interosseous membrane"
+            ],
+            [
+              "Course",
+              "Groove on the posterior talus, under the sustentaculum tali, into the sole"
+            ],
+            [
+              "Position in the tunnel",
+              "Most posterior, against the bone"
+            ],
+            [
+              "Insertion",
+              "Base of the distal phalanx of the great toe"
+            ],
+            [
+              "Action",
+              "Flexion of the great toe, plantarflexion, supination, push-off"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The flexor hallucis longus arises from the fibula and the membrane.",
+        "Its tendon runs in a groove on the talus and under the sustentaculum tali.",
+        "It is the strongest flexor of the great toe and the muscle of the push-off."
+      ],
+      "questions": [
+        "Why is the flexor hallucis longus described as a supinator as well as a flexor?",
+        "Which structure does the flexor hallucis longus tendon pass under in the foot, and why does it matter?"
+      ]
+    },
+    {
+      "num": 7,
+      "title": "The master knot of Henry",
+      "summary": "The two long flexor tendons cross in the sole and exchange a slip.<br>The crossing is small, and it is the place where the surgery of the flexor tendons becomes difficult.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "7.1",
+          "title": "The crossing in the sole",
+          "items": [
+            "The tendon of the flexor hallucis longus runs forwards and medially in the sole, and the tendon of the flexor digitorum longus runs forwards and laterally.",
+            "They cross in the middle of the sole, with the flexor hallucis longus passing superficial to the tendons of the flexor digitorum longus.",
+            "The point of the crossing is called the master knot of Henry, after the anatomist who described the arrangement in detail."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.2",
+          "title": "The slip to the second and third toes",
+          "items": [
+            "At the crossing the flexor hallucis longus gives a slip to the tendon of the flexor digitorum longus for the second and the third toes.",
+            "The slip means that the great toe flexor also flexes the second and third toes in part, and that the flexor digitorum longus can still act on those toes when its own tendon is divided proximally.",
+            "The arrangement is the reason a transfer of the flexor hallucis longus can be used to restore flexion of the lesser toes, and the reason the great toe must be watched after such a transfer."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.3",
+          "title": "Why surgeons care",
+          "items": [
+            "The crossing is the site of the adhesions that follow an injury or an operation in the sole, and the source of the confusion in the surgery of the flexor tendons of the foot.",
+            "The two tendons lie in the same plane, they share a synovial space in part, and they move over each other with every step, so a scar between them tethering one to the other is a common cause of a stiff toe after surgery.",
+            "The knot is also the landmark for the branches of the medial plantar nerve, which run close to it on their way to the toes."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the master knot of Henry",
+          "text": "The crossing of the flexor hallucis longus and flexor digitorum longus tendons in the sole of the foot, at which the flexor hallucis longus gives a slip to the tendons of the second and third toes."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Flexor hallucis longus",
+            "Flexor digitorum longus"
+          ],
+          "rows": [
+            [
+              "Direction in the sole",
+              "Forwards and medially to the great toe",
+              "Forwards and laterally to the four lesser toes"
+            ],
+            [
+              "Relation at the crossing",
+              "Superficial",
+              "Deep"
+            ],
+            [
+              "Number of tendons",
+              "One, to the great toe",
+              "Four, to toes 2 to 5"
+            ],
+            [
+              "Slip at the knot",
+              "Gives a slip to the tendons of the second and third toes",
+              "Receives the slip"
+            ],
+            [
+              "Clinical use",
+              "Transferred to restore flexion of the lesser toes",
+              "Its tendons are the ones that are restored"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The two long flexor tendons cross in the sole at the master knot of Henry.",
+        "The flexor hallucis longus gives a slip to the tendons of the second and third toes.",
+        "The crossing is a site of adhesions and the landmark for the medial plantar nerve."
+      ],
+      "questions": [
+        "Why does the flexor hallucis longus slip matter when the flexor digitorum longus is cut?",
+        "Where does the crossing lie, and why is that position important?"
+      ]
+    },
+    {
+      "num": 8,
+      "title": "The three tendons behind the medial malleolus",
+      "summary": "Three tendons, one artery and one nerve pass behind the medial malleolus in a strict order.<br>The order is the anatomy most often examined in this region.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "8.1",
+          "title": "The groove and the retinaculum",
+          "items": [
+            "Behind the medial malleolus the bones form a groove that is converted into a canal by the flexor retinaculum.",
+            "The retinaculum runs from the medial malleolus above to the medial surface of the calcaneus below, and it holds the tendons against the bone as they turn from the leg into the sole.",
+            "The tendons do not lie free in the canal: each has a synovial sheath, and the sheaths are separate, so an infection or an inflammation of one tendon does not spread to the others."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.2",
+          "title": "The order",
+          "items": [
+            "From the anterior, at the medial malleolus, to the posterior, towards the calcaneus, the order is fixed.",
+            "The tibialis posterior tendon comes first, then the flexor digitorum longus tendon, then the posterior tibial artery with its venae comitantes, then the tibial nerve, and last the flexor hallucis longus tendon.",
+            "The order is remembered as Tom, Dick And Nervous Harry, one word for each structure in turn.",
+            "The nerve is the fourth of the five, so it is the structure an examiner reaches after the artery and before the great toe flexor when a finger is run backwards from the malleolus."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Order",
+            "Structure",
+            "Note"
+          ],
+          "rows": [
+            [
+              "1",
+              "Tibialis posterior tendon",
+              "Most anterior, closest to the bone"
+            ],
+            [
+              "2",
+              "Flexor digitorum longus tendon",
+              "Its own sheath, behind the tibialis posterior"
+            ],
+            [
+              "3",
+              "Posterior tibial artery and venae comitantes",
+              "The pulse is felt here"
+            ],
+            [
+              "4",
+              "Tibial nerve",
+              "Between the flexor digitorum longus and the flexor hallucis longus"
+            ],
+            [
+              "5",
+              "Flexor hallucis longus tendon",
+              "Most posterior, in its own groove on the bone"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.3",
+          "title": "The sheaths and the nerve",
+          "items": [
+            "Each of the tendons has its own synovial sheath in the tunnel, and the nerve and the vessels lie in the loose connective tissue between them.",
+            "The tibial nerve is therefore not wrapped with a tendon: it lies in the soft tissue, which is why it can be compressed by the swelling of any of the neighbouring sheaths.",
+            "The posterior tibial artery lies immediately in front of the nerve, and its pulse is felt against the bone just behind the medial malleolus, with the foot relaxed and slightly everted.",
+            "The order also explains the direction of a surgical approach: a surgeon who works backwards from the malleolus meets the tendons first, then the artery, and reaches the nerve before the last tendon."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the flexor retinaculum",
+          "text": "The fibrous band running from the medial malleolus to the medial surface of the calcaneus, which converts the bony groove behind the ankle into the tarsal tunnel."
+        }
+      ],
+      "keypoints": [
+        "Behind the medial malleolus the order is fixed from the front to the back.",
+        "Tom, Dick And Nervous Harry names the five structures in order.",
+        "Each tendon has its own sheath and the nerve lies in the loose tissue between them."
+      ],
+      "questions": [
+        "Which structure lies immediately in front of the tibial nerve in the tunnel?",
+        "Why does each tendon have its own sheath in the tunnel?"
+      ],
+      "break_before": true
+    },
+    {
+      "num": 9,
+      "title": "The tarsal tunnel and its walls",
+      "summary": "The tarsal tunnel is a fibro-osseous canal behind the medial malleolus.<br>It has a rigid floor and a fibrous roof, and that combination is what makes it a place where nerves are compressed.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "9.1",
+          "title": "The roof",
+          "items": [
+            "Its roof is the flexor retinaculum, a band that runs from the medial malleolus to the medial surface of the calcaneus.",
+            "The retinaculum is tough and it does not stretch, so anything that enlarges inside the tunnel reduces the space available to the nerve rather than pushing the roof outwards."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.2",
+          "title": "The floor",
+          "items": [
+            "Its floor is formed by the posterior surface of the medial malleolus, the talus, the sustentaculum tali and the calcaneus.",
+            "The floor is bone, and it is concave, so the tunnel is a groove with a lid rather than a tube through soft tissue."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.3",
+          "title": "Why the space is tight",
+          "items": [
+            "The tunnel is a tight space with rigid walls on every side, and its contents fill it completely in the neutral position of the foot.",
+            "The space is reduced further when the foot plantarflexes and inverts, because the tendons shorten and thicken as they turn the corner behind the malleolus.",
+            "That is why the symptoms of a narrow tunnel are worse in the positions that stretch and load the tendons, and why a small swelling is enough to produce a large symptom."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the tarsal tunnel",
+          "text": "The fibro-osseous canal behind the medial malleolus, roofed by the flexor retinaculum and floored by the medial malleolus, the talus, the sustentaculum tali and the calcaneus, through which the tendons, vessels and nerve pass from the leg to the sole."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Boundary",
+            "Structure",
+            "What it means"
+          ],
+          "rows": [
+            [
+              "Roof",
+              "Flexor retinaculum",
+              "Cannot stretch, so pressure rises inside"
+            ],
+            [
+              "Floor",
+              "Medial malleolus, talus, sustentaculum tali, calcaneus",
+              "Rigid and concave"
+            ],
+            [
+              "Anterior wall",
+              "Posterior surface of the medial malleolus",
+              "Bone, with the tibialis posterior tendon against it"
+            ],
+            [
+              "Posterior wall",
+              "The retinaculum and the calcaneus",
+              "Fibrous and bony"
+            ],
+            [
+              "Contents",
+              "Three tendons, one artery, one nerve",
+              "Fill the canal completely"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The roof of the tunnel is the flexor retinaculum.",
+        "The floor is the medial malleolus, the talus, the sustentaculum tali and the calcaneus.",
+        "Rigid walls and full contents are why a small swelling causes a large symptom."
+      ],
+      "questions": [
+        "Why does a small swelling in the tarsal tunnel cause a large symptom?",
+        "Which bone forms the deepest part of the floor of the tunnel?"
+      ]
+    },
+    {
+      "num": 10,
+      "title": "The contents in order",
+      "summary": "Five structures pass through the tunnel, and their order from the front to the back is fixed.<br>The order explains which structure is pressed first and which nerve territory loses sensation.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "10.1",
+          "title": "The five structures",
+          "items": [
+            "The tunnel contains the tendon of the tibialis posterior, the tendon of the flexor digitorum longus, the posterior tibial artery with its venae comitantes, the tibial nerve, and the tendon of the flexor hallucis longus.",
+            "Each of the tendons is enclosed in its own synovial sheath, and the artery and the nerve lie in the loose tissue between them.",
+            "The nerve divides into the medial and the lateral plantar nerves within or just below the tunnel, and the calcaneal branches arise from it above the retinaculum."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.2",
+          "title": "The order from the anterior to the posterior",
+          "items": [
+            "The tibialis posterior tendon lies most anterior, closest to the medial malleolus, and the flexor hallucis longus tendon lies most posterior, in its own groove on the bone of the talus and the calcaneus.",
+            "Between them, in order, lie the flexor digitorum longus tendon, the posterior tibial artery, and the tibial nerve.",
+            "The order is the same in every account because it follows the arrangement of the muscle bellies in the leg: the tibialis posterior is deepest against the membrane, and the flexor hallucis longus is the most posterior muscle of the compartment."
+          ]
+        },
+        {
+          "type": "figure",
+          "num": "1.1",
+          "src": "figs/tarsal-tunnel.png",
+          "caption": "The tarsal tunnel and the order of its contents (section 10.2). Cross section behind the medial malleolus, anterior to the left.",
+          "takeaway": "From the malleolus backwards, anterior to posterior, the order is the tibialis posterior tendon, the flexor digitorum longus tendon, the posterior tibial artery, the tibial nerve, and the flexor hallucis longus tendon in its groove on the bone. The nerve lies immediately deep to the retinaculum, which is why the tunnel compresses the nerve and not a tendon."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Order",
+            "Structure",
+            "What it is next to"
+          ],
+          "rows": [
+            [
+              "1",
+              "Tibialis posterior tendon",
+              "The bone of the medial malleolus"
+            ],
+            [
+              "2",
+              "Flexor digitorum longus tendon",
+              "The tibialis posterior tendon"
+            ],
+            [
+              "3",
+              "Posterior tibial artery and venae comitantes",
+              "The flexor digitorum longus tendon and the nerve"
+            ],
+            [
+              "4",
+              "Tibial nerve",
+              "The artery in front, the flexor hallucis longus behind"
+            ],
+            [
+              "5",
+              "Flexor hallucis longus tendon",
+              "The bone of the posterior talus and the calcaneus"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.3",
+          "title": "Why the order is used",
+          "items": [
+            "The order tells the examiner where to feel the pulse and where to percuss for a Tinel sign, and it tells the surgeon in which plane to look for the nerve.",
+            "It also explains the pattern of a compression: the tibial nerve is the structure that lies immediately deep to the retinaculum, with the artery in front of it and the flexor hallucis longus behind it, so a swelling on either side presses the nerve against the roof.",
+            "That position is the reason the nerve, and not a tendon, is the structure that fails in a tight tunnel: it is the one soft structure lying directly under a roof that cannot stretch."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical note: two things to feel in one place",
+          "text": "Behind the medial malleolus the examiner feels the posterior tibial pulse with the foot relaxed, and percusses the tibial nerve for a Tinel sign. Both are done in the same small area, and both depend on knowing the order of the contents."
+        }
+      ],
+      "keypoints": [
+        "The contents run from the tibialis posterior tendon in front to the flexor hallucis longus tendon behind.",
+        "The artery lies in front of the nerve and the nerve lies behind it.",
+        "The order tells the examiner where to feel the pulse and where to percuss for a Tinel sign."
+      ],
+      "questions": [
+        "Which structure is pressed first when the tunnel narrows from the bony side?",
+        "Why does a swelling of the flexor hallucis longus sheath compress the nerve?"
+      ]
+    },
+    {
+      "num": 11,
+      "title": "The tibial nerve in the tunnel",
+      "summary": "The tibial nerve is the structure the whole region is built around.<br>It enters the tunnel from the leg and leaves it as two plantar nerves.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "11.1",
+          "title": "The nerve before the tunnel",
+          "items": [
+            "The tibial nerve descends in the deep posterior compartment with the posterior tibial vessels, medial to the popliteal vessels above and behind the medial malleolus below.",
+            "It gives muscular branches to the four muscles of the compartment, and it gives the medial calcaneal branches before it reaches the retinaculum.",
+            "Those calcaneal branches pierce the retinaculum or the deep fascia to supply the skin of the heel, and they are the reason the heel is often spared in a tarsal tunnel syndrome."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.2",
+          "title": "The two plantar nerves",
+          "items": [
+            "The nerve divides into the medial and the lateral plantar nerves within or just below the tunnel.",
+            "The medial plantar nerve is the larger, and it supplies the abductor hallucis, the flexor digitorum brevis, the flexor hallucis brevis and the first lumbrical, with the skin of the medial three and a half toes.",
+            "The lateral plantar nerve supplies the quadratus plantae, the abductor and flexor of the little toe, the adductor hallucis, the interossei and the lateral three lumbricals, with the skin of the lateral one and a half toes."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.3",
+          "title": "What the division means clinically",
+          "items": [
+            "A compression inside the tunnel affects both plantar nerves, so the sensory loss covers the whole sole and the weakness affects both the abductor hallucis and the small muscles of the lateral side.",
+            "A compression of a single branch, which happens where the nerve is pressed against the edge of the abductor hallucis, produces a partial picture and is easily missed.",
+            "The calcaneal branches arising above the retinaculum explain why the heel can feel normal while the sole burns."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Expecting the heel to be numb in a tarsal tunnel syndrome. The medial calcaneal branches leave the nerve above the retinaculum, so the heel is usually spared and its normal sensation does not exclude the diagnosis."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Branch",
+            "Muscles supplied",
+            "Skin supplied"
+          ],
+          "rows": [
+            [
+              "Medial calcaneal branches",
+              "None, sensory only",
+              "The heel"
+            ],
+            [
+              "Medial plantar nerve",
+              "Abductor hallucis, flexor digitorum brevis, flexor hallucis brevis, first lumbrical",
+              "Medial three and a half toes and the medial sole"
+            ],
+            [
+              "Lateral plantar nerve",
+              "Quadratus plantae, abductor and flexor digiti minimi, adductor hallucis, interossei, lumbricals 2 to 4",
+              "Lateral one and a half toes and the lateral sole"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The tibial nerve gives the calcaneal branches above the retinaculum.",
+        "It divides into the medial and lateral plantar nerves within or just below the tunnel.",
+        "A compression in the tunnel therefore affects the whole sole and spares the heel."
+      ],
+      "questions": [
+        "Why does a tarsal tunnel syndrome affect both the medial and the lateral plantar nerves?",
+        "Which muscles does the medial plantar nerve supply?"
+      ]
+    },
+    {
+      "num": 12,
+      "title": "Tarsal tunnel syndrome: what compresses the nerve",
+      "summary": "The syndrome is produced by anything that takes space inside the tunnel.<br>The list of causes is long, and most of it is visible on imaging.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "12.1",
+          "title": "The tight space",
+          "items": [
+            "The tunnel has rigid walls, and its contents already fill it, so any enlargement of a structure inside it raises the pressure on the nerve.",
+            "The pressure is not distributed evenly: the nerve is soft and it lies against the retinaculum, so it takes the load whenever the contents swell."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.2",
+          "title": "The causes inside the tunnel",
+          "items": [
+            "A ganglion arising from the tendon sheaths or from the joints of the hindfoot is one of the commonest causes.",
+            "A lipoma, a varicose vein, a thickened retinaculum, a tenosynovitis of any of the three tendons, and an accessory muscle such as an accessory soleus or a long flexor of the fingers are all described.",
+            "The tenosynovitis of the flexor hallucis longus is the one that links this tunnel to the dancer, because the swollen sheath of that tendon presses the nerve from behind."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.3",
+          "title": "The causes outside it",
+          "items": [
+            "A malunited fracture of the calcaneus or of the medial malleolus narrows the tunnel by displacing its walls.",
+            "Systemic disease that thickens the connective tissue, such as diabetes, hypothyroidism and rheumatoid arthritis, narrows the space without a focal mass.",
+            "A foot that is held in valgus for years stretches the nerve, and a foot in varus compresses it, so the shape of the foot itself can be the cause."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical note: look for the cause, not only the nerve",
+          "text": "A tarsal tunnel syndrome is a symptom of something else in most cases. The examination looks for a mass, a thickened retinaculum and a deformity, and the imaging looks for a ganglion, an accessory muscle and a fracture."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Cause",
+            "Example",
+            "How it acts"
+          ],
+          "rows": [
+            [
+              "Space-occupying lesion",
+              "Ganglion, lipoma, varicose vein",
+              "Takes space inside the rigid canal"
+            ],
+            [
+              "Thickened retinaculum",
+              "Post-traumatic or idiopathic fibrosis",
+              "Lowers the roof onto the nerve"
+            ],
+            [
+              "Tenosynovitis",
+              "Flexor hallucis longus in the dancer",
+              "Presses the nerve from behind"
+            ],
+            [
+              "Accessory muscle",
+              "Accessory soleus, accessory flexor",
+              "Adds a compartment that should not be there"
+            ],
+            [
+              "Bone deformity",
+              "Malunited calcaneal fracture",
+              "Narrows the canal by displacing its walls"
+            ],
+            [
+              "Systemic disease",
+              "Diabetes, hypothyroidism, rheumatoid arthritis",
+              "Thickens the tissue of the canal"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The commonest causes are a ganglion, a thickened retinaculum and a tenosynovitis.",
+        "A malunited fracture and an accessory muscle narrow the tunnel from outside.",
+        "Systemic disease narrows it by thickening the tissue of the canal."
+      ],
+      "questions": [
+        "Why does an accessory muscle in the tunnel cause symptoms?",
+        "How can a malunited calcaneal fracture produce a tarsal tunnel syndrome?"
+      ]
+    },
+    {
+      "num": 13,
+      "title": "Tarsal tunnel syndrome: the picture and the tests",
+      "summary": "The diagnosis is clinical first and electrical second.<br>The symptoms have a pattern, and the pattern is what separates the syndrome from a plantar fasciitis.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "13.1",
+          "title": "The symptoms",
+          "items": [
+            "The patient describes a burning pain and a tingling in the sole, worse at night and on walking.",
+            "The pain may radiate up the calf, and it is often relieved by taking the shoe off and by shaking the foot, which is the same relief a patient with a carpal tunnel syndrome describes for the hand.",
+            "The symptoms are usually unilateral, and they come on gradually, so the patient often attributes them to the shoes."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.2",
+          "title": "The signs",
+          "items": [
+            "There is tenderness over the tunnel behind the medial malleolus.",
+            "A Tinel sign is positive when percussion over the nerve reproduces the tingling in the sole, and it is the single most useful sign.",
+            "The sensory loss follows the territory of the plantar nerves, and the motor loss, when present, is a weakness of the toe flexion and of the abductor hallucis.",
+            "The percussion is made along the line of the nerve behind the malleolus, and the patient is asked to say whether the sensation is the one they came with, because a Tinel sign is only positive when it reproduces that sensation."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.3",
+          "title": "The tests that confirm it",
+          "items": [
+            "Nerve conduction studies show a slowing of the tibial nerve across the tunnel, and electromyography shows the denervation of the intrinsic muscles of the foot.",
+            "Ultrasound and magnetic resonance imaging show the cause: a ganglion, a varicosity, a thickened retinaculum, an accessory muscle or a swollen tendon sheath.",
+            "The imaging is not needed to make the diagnosis, but it is needed to plan the operation, because a release that leaves the ganglion in place does not cure the patient."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.4",
+          "title": "What it is confused with",
+          "items": [
+            "A plantar fasciitis causes pain at the heel on the first steps in the morning, and it does not produce tingling or sensory loss.",
+            "A peripheral neuropathy is usually bilateral and symmetrical and affects the hands as well, and a radiculopathy from the lower lumbar spine follows a dermatome rather than the whole sole."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Calling a burning sole a plantar fasciitis for months without percussing the nerve. The two conditions are both common, and the Tinel sign is the test that separates them at the bedside."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Finding",
+            "What it suggests"
+          ],
+          "rows": [
+            [
+              "Burning pain in the sole, worse at night",
+              "A nerve compression rather than a tendon problem"
+            ],
+            [
+              "Positive Tinel behind the medial malleolus",
+              "The tibial nerve is the structure involved"
+            ],
+            [
+              "Sensory loss in the whole sole",
+              "Both plantar nerves, so the compression is in the tunnel"
+            ],
+            [
+              "Weakness of the abductor hallucis",
+              "A motor branch is involved, and the case is more advanced"
+            ],
+            [
+              "Normal heel sensation",
+              "Expected, because the calcaneal branches arise above the retinaculum"
+            ],
+            [
+              "Slowing on nerve conduction",
+              "Confirms the level of the compression"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The syndrome is a burning sole, worse at night and on walking.",
+        "A Tinel sign behind the medial malleolus is the most useful sign.",
+        "Nerve conduction confirms the level and imaging finds the cause."
+      ],
+      "questions": [
+        "Why is the Tinel sign the most useful bedside test in this syndrome?",
+        "What does a normal sensation on the heel tell the examiner?"
+      ]
+    },
+    {
+      "num": 14,
+      "title": "Managing the tunnel",
+      "summary": "The treatment follows the cause.<br>The conservative measures come first, and the release is reserved for the cases that fail them or that have a structural cause.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "14.1",
+          "title": "The conservative step",
+          "items": [
+            "The first measures are a shoe with a wide toe box and a soft heel counter, an orthosis that supports the arch and limits pronation, and a reduction in the activities that load the tunnel.",
+            "A local injection of steroid around the nerve, and not into the tendon, reduces the swelling of the sheaths and is used when a tenosynovitis is the cause.",
+            "Physiotherapy for the tibialis posterior and the calf is added when the foot is pronated, because the position of the foot is part of the cause."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.2",
+          "title": "The release",
+          "items": [
+            "The operation divides the flexor retinaculum along its length, from the medial malleolus to the calcaneus, and it opens the sheath of the tibialis posterior as well when that sheath is thick.",
+            "The release must deal with the cause: a ganglion is excised, a varicosity is ligated, an accessory muscle is divided, and a thickened fascia is opened.",
+            "The nerve is then inspected along the tunnel, because a second point of compression is common and a partial release leaves the patient with the same symptom."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.3",
+          "title": "What the release must include",
+          "items": [
+            "The deep fascia of the leg above the retinaculum must be opened, because the nerve can be compressed at the point where it passes from the leg into the tunnel.",
+            "The fascia over the abductor hallucis must be opened when the nerve is pressed at the distal edge of the tunnel, which is the second site of compression in many cases.",
+            "Releasing only the retinaculum and leaving the two ends tight is the commonest reason a decompression fails."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical note: the two ends of the tunnel",
+          "text": "The tibial nerve can be compressed above the retinaculum as it passes through the deep fascia of the leg, and below it as it passes under the fascia of the abductor hallucis. A release that opens only the retinaculum leaves both ends tight."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Step",
+            "What it does",
+            "When it is used"
+          ],
+          "rows": [
+            [
+              "Wider shoe and orthosis",
+              "Reduces the pressure on the tunnel",
+              "First line in every case"
+            ],
+            [
+              "Steroid injection",
+              "Reduces the swelling of the sheaths",
+              "Tenosynovitis as the cause"
+            ],
+            [
+              "Physiotherapy",
+              "Corrects the pronated foot",
+              "When the foot position is part of the cause"
+            ],
+            [
+              "Release of the retinaculum",
+              "Opens the roof of the tunnel",
+              "Failure of conservative treatment"
+            ],
+            [
+              "Release of the deep fascia above and below",
+              "Removes the two ends of the compression",
+              "In every release"
+            ],
+            [
+              "Excision of the cause",
+              "Removes a ganglion, a varicosity or an accessory muscle",
+              "When imaging shows one"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Conservative treatment is a wider shoe, an orthosis and an injection.",
+        "The release opens the retinaculum and the deep fascia above and below it.",
+        "The cause must be removed or the release will fail."
+      ],
+      "questions": [
+        "Why is a release of the retinaculum alone sometimes not enough?",
+        "When is an injection used in this syndrome?"
+      ]
+    },
+    {
+      "num": 15,
+      "title": "Tibialis posterior dysfunction",
+      "summary": "The failure of the tibialis posterior tendon is the commonest cause of an acquired flat foot in the adult.<br>The deformity passes through stages, and the treatment follows the stage.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "15.1",
+          "title": "The pathology",
+          "items": [
+            "The tendon degenerates behind the medial malleolus, in the zone where it turns around the bone and where its blood supply is poorest.",
+            "The degeneration is not an inflammation: the tendon becomes thickened, then attenuated, then torn, and the sheath around it is often inflamed.",
+            "As the tendon lengthens, the arch collapses and the load passes to the plantar ligaments, which stretch and cannot recover."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "15.2",
+          "title": "The stages",
+          "items": [
+            "In the first stage the deformity is flexible: the foot is flat when the patient stands, and the arch returns when the foot is off the ground.",
+            "In the second stage the deformity is still flexible but the patient cannot perform a single leg heel raise, and the too many toes sign becomes positive.",
+            "In the third stage the deformity is rigid, the subtalar joint is fixed in valgus, and the foot can no longer be corrected passively."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "15.3",
+          "title": "The tests and the treatment by stage",
+          "items": [
+            "The single leg heel raise is the functional test, and the too many toes sign is the visual one.",
+            "In the early stage an orthosis that supports the arch and a programme of strengthening are used, and they are often enough to control the symptoms.",
+            "In the advanced stage the treatment is operative: a tendon transfer, a calcaneal osteotomy and an arthrodesis are used according to the stage and to the mobility of the joints."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical note: the too many toes sign",
+          "text": "Viewed from behind, more toes are visible on the lateral side of the affected foot, because the forefoot has abducted. The sign is quick, it needs no equipment, and it is positive before the deformity becomes rigid."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Stage",
+            "The foot",
+            "The treatment"
+          ],
+          "rows": [
+            [
+              "1",
+              "Flexible flat foot, arch returns off the ground",
+              "Orthosis and strengthening"
+            ],
+            [
+              "2",
+              "Flexible deformity, no single leg heel raise, too many toes sign",
+              "Tendon transfer with a calcaneal osteotomy"
+            ],
+            [
+              "3",
+              "Rigid deformity fixed in valgus",
+              "Arthrodesis of the affected joints"
+            ],
+            [
+              "All stages",
+              "Tender tendon behind the medial malleolus",
+              "Address the tendon, not only the arch"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The tibialis posterior tendon degenerates behind the medial malleolus.",
+        "The deformity passes from flexible to rigid in three stages.",
+        "Orthosis and strengthening early, transfer and osteotomy later, arthrodesis when the deformity is fixed."
+      ],
+      "questions": [
+        "Why does the deformity become rigid in the third stage?",
+        "Why is the single leg heel raise the decisive test?"
+      ]
+    },
+    {
+      "num": 16,
+      "title": "The deep compartment under exercise",
+      "summary": "The deep posterior compartment is the one most often involved in the chronic exertional compartment syndrome of the leg, and the one whose release is most often incomplete.<br>Its own fascial sheath is the reason the operation fails.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "16.1",
+          "title": "The picture",
+          "items": [
+            "The patient describes a pain in the medial calf that begins after a fixed distance of exercise and stops with rest.",
+            "The tenderness is over the compartment, and there is a weakness of the toe flexion after the exercise.",
+            "The symptoms are reproducible at the same distance, which is what separates the condition from a muscle strain that varies with the effort."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "16.2",
+          "title": "The measurement",
+          "items": [
+            "The diagnosis is confirmed by measuring the pressure inside the compartment before the exercise and after it.",
+            "A pressure that stays high after the exercise, instead of falling within minutes, is the finding that confirms the syndrome.",
+            "The measurement must be taken in the deep compartment, not only in the superficial one, because the deep compartment is the one that is usually affected."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "16.3",
+          "title": "The release",
+          "items": [
+            "The release must divide the transverse septum, which is the wall between the deep and the superficial compartments.",
+            "It must also divide the sheath of the tibialis posterior, because that muscle lies in its own fascial sheath within the compartment and the sheath can hold the pressure after the septum has been opened.",
+            "A release that divides the septum and leaves the sheath intact is the reason the operation fails in this compartment."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "err",
+          "label": "Common error",
+          "text": "Releasing the deep posterior compartment through the septum alone. The tibialis posterior lies in a sheath of its own, and a release that leaves the sheath closed leaves the pressure inside it."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Chronic exertional compartment syndrome",
+            "Tarsal tunnel syndrome"
+          ],
+          "rows": [
+            [
+              "Site",
+              "The deep posterior compartment of the leg",
+              "The tunnel behind the medial malleolus"
+            ],
+            [
+              "Trigger",
+              "Exercise, at a fixed distance",
+              "Walking, standing, and at night"
+            ],
+            [
+              "Pain",
+              "Medial calf, tight and aching",
+              "Burning in the sole"
+            ],
+            [
+              "Confirmatory test",
+              "Compartment pressure after exercise",
+              "Nerve conduction and a Tinel sign"
+            ],
+            [
+              "Operation",
+              "Division of the septum and the tibialis posterior sheath",
+              "Release of the retinaculum and the two ends"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The deep posterior compartment is the one most often involved in exertional syndrome.",
+        "The pain comes on at a fixed distance and stops with rest.",
+        "The release must divide the septum and the sheath of the tibialis posterior."
+      ],
+      "questions": [
+        "Why must the sheath of the tibialis posterior be divided during a release?",
+        "What makes the history of a chronic exertional compartment syndrome recognisable?"
+      ]
+    },
+    {
+      "num": 17,
+      "title": "The flexor hallucis longus in the dancer",
+      "summary": "The tendon of the flexor hallucis longus is under extreme load in the dancer, and its tenosynovitis is the cause of the posterior ankle pain that stops a career.<br>The space it turns through is small, and an os trigonum makes it smaller.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "17.1",
+          "title": "The mechanism",
+          "items": [
+            "In the en pointe position the whole body weight passes through the great toe, and the flexor hallucis longus is the muscle that holds the toe and the arch against that load.",
+            "The tendon turns through a sharp angle in the groove on the posterior talus and under the sustentaculum tali, and a tendon that turns a corner under load is a tendon that becomes inflamed.",
+            "The sheath of the tendon swells, the space behind the ankle narrows, and the nerve in the tunnel next door can be compressed as well."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "17.2",
+          "title": "The os trigonum",
+          "items": [
+            "An os trigonum is an accessory ossicle behind the lateral tubercle of the talus, present in a minority of people.",
+            "It narrows the space through which the tendon passes, and it is found in a large proportion of dancers with posterior ankle pain.",
+            "The ossicle itself is not the disease: it is a space that was already small becoming too small for a tendon that is inflamed."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "17.3",
+          "title": "The test",
+          "items": [
+            "The test is the passive extension of the great toe with the ankle in plantarflexion, which reproduces the pain.",
+            "In that position the tendon is stretched around the back of the talus, and a tendon that is inflamed there will hurt.",
+            "The examination also looks for a limitation of the great toe extension with the ankle plantarflexed, which is the functional consequence of the same problem."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "clin",
+          "label": "Clinical note: the dancer's ankle is two diagnoses in one place",
+          "text": "The flexor hallucis longus tenosynovitis and the tarsal tunnel syndrome share the same small space behind the ankle. A dancer with posterior ankle pain and tingling in the sole has both, and the examination must test the nerve as well as the tendon."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Site of pain",
+              "Posterior ankle, behind the lateral malleolus and deep"
+            ],
+            [
+              "Mechanism",
+              "Repeated extreme plantarflexion with the weight on the great toe"
+            ],
+            [
+              "Associated finding",
+              "Os trigonum, and sometimes a tarsal tunnel syndrome"
+            ],
+            [
+              "Test",
+              "Passive extension of the great toe with the ankle plantarflexed"
+            ],
+            [
+              "Consequence",
+              "Limitation of great toe extension, and pain on the push-off"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The flexor hallucis longus tendon turns a corner behind the talus under load.",
+        "Its tenosynovitis is the cause of posterior ankle pain in the dancer.",
+        "An os trigonum narrows the space, and the test is passive great toe extension with the ankle plantarflexed."
+      ],
+      "questions": [
+        "Why is the flexor hallucis longus tendon vulnerable in the dancer?",
+        "What does an os trigonum contribute to the problem?"
+      ]
+    },
+    {
+      "num": 18,
+      "title": "Consolidate the deep compartment",
+      "summary": "The compartment, the tendons and the tunnel are one system, and the clinical pictures in this lesson are the system failing at different points.<br>Read them back against the anatomy that produced them.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "18.1",
+          "title": "Put the two patients together",
+          "items": [
+            "The woman in her fifties with a flattening arch and no single leg heel raise has a tibialis posterior dysfunction: the tendon that holds the arch has failed, and the arch has followed it.",
+            "The man in his forties with a burning sole at night and a Tinel sign behind the medial malleolus has a tarsal tunnel syndrome: the nerve that passes through the tunnel is compressed, and the sole it supplies is the territory that burns.",
+            "Both problems live in the same small compartment behind the ankle, and both are explained by the anatomy of the tendons and of the tunnel."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "18.2",
+          "title": "Answer the question in order",
+          "items": [
+            "A question about this region is answered in the same order every time: the boundaries of the compartment, its contents, the course of each tendon, the order in the tunnel, and then the clinical consequence.",
+            "The order matters because the examiner is looking for the chain of reasoning, not a list of names.",
+            "The clinical part of the answer should name the structure that fails and the function that is lost, as in a tibialis posterior tendon that no longer locks the midfoot, or a tibial nerve that no longer carries sensation from the sole."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "18.3",
+          "title": "What to carry into the exam",
+          "items": [
+            "The tibialis posterior is the deepest muscle, the strongest invertor and the main support of the arch.",
+            "The two long flexors cross in the sole at the master knot of Henry, and the flexor hallucis longus gives a slip to the tendons of the second and third toes.",
+            "The tunnel contains five structures in a fixed order, and the tibial nerve divides into the two plantar nerves within or just below it."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the deep posterior compartment in one sentence",
+          "text": "The space on the bones of the back of the leg that holds the popliteus, the tibialis posterior and the two long flexors with the tibial nerve and the posterior tibial vessels, and that carries them from the knee to the sole."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Condition",
+            "Structure that fails",
+            "The finding that decides it"
+          ],
+          "rows": [
+            [
+              "Tibialis posterior dysfunction",
+              "The tibialis posterior tendon",
+              "No single leg heel raise, too many toes sign"
+            ],
+            [
+              "Tarsal tunnel syndrome",
+              "The tibial nerve in the tunnel",
+              "Tinel sign behind the medial malleolus"
+            ],
+            [
+              "Flexor hallucis longus tenosynovitis",
+              "The flexor hallucis longus tendon",
+              "Pain on passive great toe extension with the ankle plantarflexed"
+            ],
+            [
+              "Chronic exertional compartment syndrome",
+              "The deep posterior compartment",
+              "Pressure that stays high after exercise"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "One compartment links the arch, the tunnel and the sole.",
+        "The tibialis posterior tendon is the structure that ties them together.",
+        "Answer the clinical question by naming the structure that failed and the function that was lost."
+      ],
+      "questions": [
+        "Which single structure links the arch, the tunnel and the sole in this lesson?",
+        "How would you answer a question that asks for the order of the structures behind the medial malleolus?"
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "part": 1,
+      "title": "The deep posterior compartment",
+      "answers": [
+        "The transverse intermuscular septum behind the muscles, together with the sheath of the tibialis posterior, which lies in a fascial sheath of its own within the compartment.",
+        "Because the popliteal fossa, the deep posterior compartment and the tarsal tunnel form one continuous space, so pressure applied at the top is transmitted along the bundle to the foot."
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The popliteus",
+      "answers": [
+        "Because it crosses the knee only. Its insertion is on the tibia above the soleal line, so it has no path to the foot and cannot cross the ankle.",
+        "It pulls the meniscus backwards and medially during flexion, keeping it clear of the moving condyles, and it is one reason the lateral meniscus is injured less often than the medial one."
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The tibialis posterior: the origin and the course",
+      "answers": [
+        "Because the pull is distributed across the navicular, the cuneiforms, the cuboid and three metatarsals, so the tendon holds the whole midfoot as one unit instead of pulling a single bone upwards.",
+        "It lies most anterior, against the bone. That is the position in which it is pressed by any swelling in the tunnel, and it is the tendon that is first affected when the tunnel narrows."
+      ]
+    },
+    {
+      "part": 4,
+      "title": "The tibialis posterior: the action and the tests",
+      "answers": [
+        "Because the tibialis posterior and the calf muscles pull the calcaneus medially as the heel rises, so the heel turns inwards and the arch is lifted at the same time.",
+        "The conversion of the flexible foot into a rigid lever at the end of the stance phase, produced mainly by the tibialis posterior tendon fixing the midfoot while the calf raises the heel."
+      ]
+    },
+    {
+      "part": 5,
+      "title": "The flexor digitorum longus",
+      "answers": [
+        "Because the muscle pulls obliquely from the medial side of the leg, and the quadratus plantae corrects the line of pull so that the four tendons pull straight backwards along the toes.",
+        "On the bases of the distal phalanges of the second, third, fourth and fifth toes, after passing through the flexor sheaths of those toes."
+      ]
+    },
+    {
+      "part": 6,
+      "title": "The flexor hallucis longus",
+      "answers": [
+        "Because its tendon runs medial to the axis of the subtalar joint, so a pull on the tendon turns the sole of the foot inwards while it flexes the great toe.",
+        "It passes under the sustentaculum tali of the calcaneus. The bony shelf holds the tendon in place and is the site where the tendon is compressed and inflamed."
+      ]
+    },
+    {
+      "part": 7,
+      "title": "The master knot of Henry",
+      "answers": [
+        "Because the slip carries the pull of the great toe flexor into the tendons of the second and third toes, so those two toes can still flex when the proximal part of the flexor digitorum longus is no longer attached.",
+        "In the middle of the sole, deep to the plantar fascia and superficial to the flexor digitorum longus tendons. It is the place where the two tendons tether to each other after an injury, and the place a surgeon must dissect to free them."
+      ]
+    },
+    {
+      "part": 8,
+      "title": "The three tendons behind the medial malleolus",
+      "answers": [
+        "The posterior tibial artery with its venae comitantes, which lies between the flexor digitorum longus tendon and the nerve.",
+        "Because the sheaths are separate, the tendons glide over one another without friction, and an inflammation or an infection of one sheath stays inside it instead of spreading to the others."
+      ]
+    },
+    {
+      "part": 9,
+      "title": "The tarsal tunnel and its walls",
+      "answers": [
+        "Because the walls are rigid and the contents already fill the canal, so the swelling cannot be accommodated and the pressure is transmitted to the nerve instead.",
+        "The sustentaculum tali of the calcaneus, the bony shelf that also holds the flexor hallucis longus tendon as it turns into the sole."
+      ]
+    },
+    {
+      "part": 10,
+      "title": "The contents in order",
+      "answers": [
+        "The tibialis posterior tendon, because it lies most anterior and closest to the bone.",
+        "Because the tendon runs in a tight groove on the bone at the posterior end of the canal, so its swollen sheath can only expand forwards, onto the tibial nerve, which is pressed against the retinaculum."
+      ]
+    },
+    {
+      "part": 11,
+      "title": "The tibial nerve in the tunnel",
+      "answers": [
+        "Because the compression happens in the tunnel, before the nerve divides, so both plantar nerves are distal to the point of pressure.",
+        "The abductor hallucis, the flexor digitorum brevis, the flexor hallucis brevis and the first lumbrical, with the skin of the medial three and a half toes."
+      ]
+    },
+    {
+      "part": 12,
+      "title": "Tarsal tunnel syndrome: what compresses the nerve",
+      "answers": [
+        "Because it occupies space in a canal whose contents already fill it, and because its contraction during walking changes the pressure inside the canal with every step.",
+        "By displacing the floor and the walls of the tunnel, so the canal is narrowed and the nerve is pressed against the retinaculum."
+      ]
+    },
+    {
+      "part": 13,
+      "title": "Tarsal tunnel syndrome: the picture and the tests",
+      "answers": [
+        "Because it reproduces the patient's own symptom by stimulating the compressed nerve at the exact point of compression, and it needs nothing but a finger.",
+        "That the calcaneal branches, which leave the nerve above the retinaculum, are unaffected, which is the expected finding in a compression inside the tunnel."
+      ]
+    },
+    {
+      "part": 14,
+      "title": "Managing the tunnel",
+      "answers": [
+        "Because the nerve can be compressed at its entry from the leg and at its exit under the fascia of the abductor hallucis, so both of those points must be opened as well.",
+        "When the cause is a tenosynovitis of one of the tendons in the tunnel, so the swelling of the sheath is reduced and the pressure on the nerve falls."
+      ]
+    },
+    {
+      "part": 15,
+      "title": "Tibialis posterior dysfunction",
+      "answers": [
+        "Because the joints of the hindfoot adapt to the valgus position and their capsules and ligaments shorten, so the deformity can no longer be corrected passively.",
+        "Because it loads the tibialis posterior with the body weight and asks it to lock the midfoot, which is exactly the function the tendon loses first."
+      ]
+    },
+    {
+      "part": 16,
+      "title": "The deep compartment under exercise",
+      "answers": [
+        "Because the muscle lies in its own fascial sheath inside the compartment, so opening the septum alone does not decompress it and the pressure stays high.",
+        "The pain comes on after a fixed distance of exercise and stops with rest, and it is reproducible at the same point on every run."
+      ]
+    },
+    {
+      "part": 17,
+      "title": "The flexor hallucis longus in the dancer",
+      "answers": [
+        "Because it turns a sharp corner behind the talus and under the sustentaculum tali while carrying the whole body weight in the en pointe position.",
+        "It occupies space in an area that is already narrow, so the inflamed tendon has less room to move and the symptoms appear sooner."
+      ]
+    },
+    {
+      "part": 18,
+      "title": "Consolidate the deep compartment",
+      "answers": [
+        "The tibialis posterior tendon: it holds the arch, it is the first structure in the tunnel, and its sheath is the one that must be opened in a compartment release.",
+        "From the anterior to the posterior: tibialis posterior tendon, flexor digitorum longus tendon, posterior tibial artery with its venae comitantes, tibial nerve, and flexor hallucis longus tendon."
+      ]
+    }
+  ],
+  "answer_intro": "Each group gives the anatomical explanation for the two self-test questions in its part."
+}

@@ -1,0 +1,1823 @@
+{
+  "meta": {
+    "subject": "Anatomy",
+    "chapter": "Lower Limb",
+    "chapter_no": 2,
+    "part": 2,
+    "lesson": 14,
+    "part_lessons": 16,
+    "title": "The veins, lymphatics and fascial compartments of the leg",
+    "footer_left": "MYE_N  Anatomy ch2 p2 L14"
+  },
+  "intro_box": {
+    "kind": "def",
+    "label": "How to study this lesson",
+    "text": "Follow the venous return from the foot to the groin, then the lymphatics along the same routes, then the four compartments that decide where a swollen leg becomes dangerous. The clinical examples are for anatomy study, not a substitute for patient assessment."
+  },
+  "contents": [
+    [
+      "1 The two venous systems of the leg",
+      "11 The superficial lymphatics and the nodes"
+    ],
+    [
+      "2 The valves and the calf pump",
+      "12 The popliteal and inguinal nodes"
+    ],
+    [
+      "3 The deep veins of the leg",
+      "13 Lymphoedema"
+    ],
+    [
+      "4 The great saphenous vein",
+      "14 Lymphangitis"
+    ],
+    [
+      "5 The small saphenous vein",
+      "15 The deep fascia and the four compartments"
+    ],
+    [
+      "6 The perforating veins",
+      "16 The anterior and lateral compartments"
+    ],
+    [
+      "7 The posterior arch vein and the venous skin",
+      "17 The posterior compartments"
+    ],
+    [
+      "8 Varicose veins",
+      "18 The compartment syndrome"
+    ],
+    [
+      "9 Chronic venous insufficiency and the ulcer",
+      "19 The fasciotomy and the swollen leg"
+    ]
+  ],
+  "parts": [
+    {
+      "num": 1,
+      "title": "The two venous systems of the leg",
+      "summary": "The veins of the leg are arranged in two systems, one above the deep fascia and one below it.<br>The two are joined by the perforating veins that pierce the fascia.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "1.1",
+          "title": "The superficial system",
+          "items": [
+            "The superficial veins lie in the subcutaneous fat above the deep fascia, and they are the great and the small saphenous veins with their tributaries.",
+            "They are not supported by muscle, so they dilate when the pressure inside them rises.",
+            "They drain the skin and the subcutaneous tissue, and they return that blood to the deep system at the saphenous openings and through the perforating veins."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.2",
+          "title": "The deep system",
+          "items": [
+            "The deep veins lie below the deep fascia and they accompany the arteries as venae comitantes.",
+            "They drain the muscles, the bones and the joints, and they carry most of the blood that returns from the leg.",
+            "They are supported by the muscle around them, so the pressure inside them falls when the muscle contracts and rises when it relaxes."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "1.3",
+          "title": "The perforating and the communicating veins",
+          "items": [
+            "The perforating veins pierce the deep fascia and connect the superficial system to the deep one.",
+            "The communicating veins connect the two saphenous systems to each other without crossing the deep fascia.",
+            "The perforating veins have valves that allow the flow only from the superficial to the deep veins, and when those valves fail the pressure of the deep system is transmitted to the skin."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: a perforating vein",
+          "text": "A vein that pierces the deep fascia and connects a superficial vein to a deep vein, with a valve that normally allows flow only from the superficial to the deep side."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "System",
+            "Veins",
+            "Where it lies",
+            "What it drains"
+          ],
+          "rows": [
+            [
+              "Superficial",
+              "Great and small saphenous veins and their tributaries",
+              "In the subcutaneous fat above the deep fascia",
+              "The skin and the subcutaneous tissue"
+            ],
+            [
+              "Deep",
+              "Anterior tibial, posterior tibial, fibular, popliteal and femoral veins",
+              "Below the deep fascia, with the arteries",
+              "The muscles, the bones and the joints"
+            ],
+            [
+              "Perforating",
+              "The medial calf and ankle perforators, and the lateral calf perforators",
+              "Through the deep fascia",
+              "From the superficial to the deep system"
+            ],
+            [
+              "Communicating",
+              "Cross connections between the two saphenous systems",
+              "In the subcutaneous tissue",
+              "Between the two superficial territories"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The veins of the leg are a superficial system above the deep fascia and a deep system below it.",
+        "The two are joined by the perforating veins that pierce the fascia.",
+        "The superficial veins lie in fat with no muscle to support them, so they dilate when the pressure rises."
+      ],
+      "questions": [
+        "Why do the superficial veins dilate more than the deep ones when the venous pressure rises?",
+        "What is the difference between a perforating and a communicating vein?"
+      ]
+    },
+    {
+      "num": 2,
+      "title": "The valves and the calf pump",
+      "summary": "The blood has to travel upwards against gravity, and three mechanisms do that work.<br>The most important of them is the muscle pump of the calf.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "2.1",
+          "title": "The valves",
+          "items": [
+            "The valves of the leg veins are bicuspid, and they are more numerous here than anywhere else in the body because the column of blood is tall.",
+            "They direct the flow from the superficial to the deep system and from below upwards, and they close when the flow tries to reverse.",
+            "A valve that fails lets blood fall back down the leg, and the pressure in the vein below it rises whenever the person stands."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.2",
+          "title": "The calf pump",
+          "items": [
+            "The muscles of the calf squeeze the deep veins with every step, and the valves above the squeezed segment stop the blood from falling back.",
+            "The result is a pump that pushes blood towards the heart at each contraction and refills the deep veins at each relaxation.",
+            "The pump is the main mechanism of venous return from the leg, and its failure, from immobility or from a weak calf, is the basis of most chronic venous disease."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "2.3",
+          "title": "The other two mechanisms",
+          "items": [
+            "The negative pressure in the thorax during inspiration draws blood upwards into the abdominal and the thoracic veins.",
+            "The pulsation of the arteries beside the veins in the tight compartments of the leg also helps to move the blood along.",
+            "Both of these are small compared with the calf pump, which is why a person who cannot walk has a sluggish return even with normal valves."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the calf pump",
+          "text": "The mechanism by which the muscles of the calf compress the deep veins at every step and, with the valves above them, drive the blood towards the heart."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Mechanism",
+            "How it works",
+            "What happens when it fails"
+          ],
+          "rows": [
+            [
+              "Calf pump",
+              "The muscles squeeze the deep veins at each step",
+              "Blood pools in the leg, and the pressure stays high"
+            ],
+            [
+              "Valves",
+              "They stop the blood from falling back",
+              "Reflux, and a high pressure in the veins below the valve"
+            ],
+            [
+              "Thoracic negative pressure",
+              "Inspiration draws blood into the chest",
+              "A small effect, lost in a ventilated patient"
+            ],
+            [
+              "Arterial pulsation",
+              "The artery beside the vein pushes the blood on",
+              "A small effect, lost in a tight compartment"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The valves of the leg veins are bicuspid and more numerous than elsewhere.",
+        "They direct the flow from the superficial to the deep system and upwards.",
+        "The calf pump is the main mechanism of the return, with the valves and the thoracic pressure as the smaller ones."
+      ],
+      "questions": [
+        "Why are the valves of the leg veins more numerous than those elsewhere in the body?",
+        "Why does a patient who cannot walk develop a swollen leg even with normal valves?"
+      ]
+    },
+    {
+      "num": 3,
+      "title": "The deep veins of the leg",
+      "summary": "The deep veins follow the arteries of the leg, and they are named after them.<br>They join to form the popliteal vein and then the femoral vein.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "3.1",
+          "title": "The three veins of the leg",
+          "items": [
+            "The anterior tibial vein runs with the anterior tibial artery in the anterior compartment.",
+            "The posterior tibial and the fibular veins run in the deep posterior compartment, and the posterior tibial vein is the larger of the two.",
+            "All three are paired with their arteries, and each pair lies inside the same fascial compartment as the artery it follows."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.2",
+          "title": "The popliteal vein",
+          "items": [
+            "The anterior tibial vein joins the posterior tibial and fibular veins behind the knee to form the popliteal vein.",
+            "The popliteal vein lies in the popliteal fossa, superficial to the popliteal artery, and it receives the small saphenous vein.",
+            "It becomes the femoral vein as it passes through the adductor hiatus, and from there it runs up the thigh to the inguinal ligament."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "3.3",
+          "title": "Why the deep veins matter",
+          "items": [
+            "They carry most of the venous blood of the leg, so a thrombosis in them removes a large part of the return.",
+            "They are the vessels that dilate in a deep vein thrombosis, which is why the calf becomes swollen and tender.",
+            "Their valves are the ones that fail after a thrombosis, and the post-thrombotic syndrome is the result of that failure."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the venae comitantes",
+          "text": "The paired deep veins that accompany an artery of the leg inside the same fascial compartment, which drain the muscles and the bones and carry most of the venous return of the limb."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Vein",
+            "Artery it follows",
+            "Compartment"
+          ],
+          "rows": [
+            [
+              "Anterior tibial",
+              "Anterior tibial artery",
+              "Anterior"
+            ],
+            [
+              "Posterior tibial",
+              "Posterior tibial artery",
+              "Deep posterior"
+            ],
+            [
+              "Fibular",
+              "Fibular artery",
+              "Deep posterior"
+            ],
+            [
+              "Popliteal",
+              "Popliteal artery",
+              "Popliteal fossa"
+            ],
+            [
+              "Femoral",
+              "Femoral artery",
+              "Anterior thigh, then the femoral sheath"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The deep veins are the venae comitantes of the arteries of the leg.",
+        "The anterior tibial, posterior tibial and fibular veins form the popliteal vein, which becomes the femoral vein at the adductor hiatus.",
+        "They carry most of the venous blood of the leg and their valves fail after a thrombosis."
+      ],
+      "questions": [
+        "Why does the popliteal vein lie superficial to the popliteal artery in the popliteal fossa?",
+        "Why does a thrombosis of the deep veins cause more swelling than a thrombosis of a superficial vein?"
+      ]
+    },
+    {
+      "num": 4,
+      "title": "The great saphenous vein",
+      "summary": "The great saphenous vein is the longest vein in the body.<br>It runs from the medial side of the foot to the groin, and it is the vein of the graft and of the cutdown.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "4.1",
+          "title": "Its course",
+          "items": [
+            "It begins at the medial end of the dorsal venous arch of the foot, in front of the medial malleolus.",
+            "It ascends in front of the medial malleolus, then along the medial side of the leg and the thigh, lying in the subcutaneous tissue on the deep fascia.",
+            "It passes behind the medial condyle of the femur, where the tendon of the adductor magnus separates it from the femoral artery, and it ends in the femoral vein.",
+            "It has valves along its whole length, and the number of them falls as the vein descends towards the ankle."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.2",
+          "title": "Its termination and its tributaries",
+          "items": [
+            "It ends in the femoral vein at the saphenous opening, about four centimetres below and lateral to the pubic tubercle.",
+            "At its termination it receives the superficial epigastric, the superficial circumflex iliac, the superficial external pudendal and the deep external pudendal veins.",
+            "In the leg it receives the posterior arch vein, which drains the medial calf and communicates with the calf perforators."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "4.3",
+          "title": "Its clinical uses",
+          "items": [
+            "It is the autologous conduit of choice for a coronary artery bypass and for a peripheral arterial bypass, and it is harvested whole or in segments.",
+            "It is the vein of the venous cutdown in a shocked patient, and its superficial position makes it useful for access in an infant or an obese patient.",
+            "Its diameter and its suitability as a conduit are measured by duplex ultrasound before it is harvested, because a vein that is already dilated is a poor graft.",
+            "It is accompanied by the saphenous nerve in the leg, so an operation on the vein can injure the nerve and leave numbness on the medial side of the leg and the foot."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the saphenous opening",
+          "text": "The opening in the deep fascia of the thigh, about four centimetres below and lateral to the pubic tubercle, through which the great saphenous vein passes to end in the femoral vein."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Great saphenous vein",
+            "Small saphenous vein"
+          ],
+          "rows": [
+            [
+              "Beginning",
+              "The medial end of the dorsal venous arch, in front of the medial malleolus",
+              "The lateral end of the dorsal venous arch, behind the lateral malleolus"
+            ],
+            [
+              "Course",
+              "Up the medial side of the leg and the thigh",
+              "Up the back of the calf in the midline"
+            ],
+            [
+              "Termination",
+              "The femoral vein at the saphenous opening",
+              "The popliteal vein in most people"
+            ],
+            [
+              "Nerve beside it",
+              "The saphenous nerve",
+              "The sural nerve"
+            ],
+            [
+              "Common clinical use",
+              "The bypass graft and the venous cutdown",
+              "A graft when the great saphenous is not available"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The great saphenous vein begins at the medial end of the dorsal venous arch and ends in the femoral vein.",
+        "Its opening lies four centimetres below and lateral to the pubic tubercle.",
+        "It is the graft of choice for a bypass and the vein of the cutdown, and the saphenous nerve runs beside it."
+      ],
+      "questions": [
+        "Why is the termination of the great saphenous vein described in relation to the pubic tubercle?",
+        "Why does an operation on the great saphenous vein risk numbness on the medial side of the leg?"
+      ]
+    },
+    {
+      "num": 5,
+      "title": "The small saphenous vein",
+      "summary": "The small saphenous vein drains the lateral side of the foot and the back of the calf.<br>Its course is constant but its ending is not.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "5.1",
+          "title": "Its course",
+          "items": [
+            "It begins at the lateral end of the dorsal venous arch, behind the lateral malleolus.",
+            "It ascends along the lateral border of the calcaneal tendon and then in the midline of the back of the calf, in the subcutaneous tissue.",
+            "It lies beside the sural nerve, and it pierces the deep fascia in the lower part of the popliteal fossa."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.2",
+          "title": "Its termination",
+          "items": [
+            "It ends in the popliteal vein in most people, but it may join the great saphenous vein or the deep veins of the thigh.",
+            "That variability is the reason the vein is imaged before it is treated, and the reason a surgeon does not rely on the textbook ending.",
+            "It communicates with the deep veins through the lateral calf perforators and with the great saphenous system through the communicating veins of the back of the calf."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "5.3",
+          "title": "Its clinical importance",
+          "items": [
+            "Its varicosity is less common than that of the great saphenous vein, but it can be mistaken for a swelling of the calf.",
+            "Its treatment by stripping is complicated by the sural nerve, which lies immediately beside it.",
+            "It is used as a conduit when the great saphenous vein is not available, and its harvest has a higher rate of wound complications in the lower leg."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the small saphenous vein",
+          "text": "The superficial vein of the lateral side of the foot and the back of the calf, which ascends with the sural nerve and ends in the popliteal vein in most people."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Small saphenous vein",
+            "Great saphenous vein"
+          ],
+          "rows": [
+            [
+              "Side of the foot",
+              "Lateral",
+              "Medial"
+            ],
+            [
+              "Relation at the ankle",
+              "Behind the lateral malleolus",
+              "In front of the medial malleolus"
+            ],
+            [
+              "Nerve beside it",
+              "The sural nerve",
+              "The saphenous nerve"
+            ],
+            [
+              "Termination",
+              "Variable, usually the popliteal vein",
+              "Constant, the femoral vein at the saphenous opening"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The small saphenous vein begins behind the lateral malleolus and ends in the popliteal vein in most people.",
+        "Its termination varies, so it is imaged before it is treated.",
+        "The sural nerve lies beside it and is at risk in its stripping."
+      ],
+      "questions": [
+        "Why must the small saphenous vein be imaged before it is treated?",
+        "Why is the sural nerve at risk in an operation on the small saphenous vein?"
+      ]
+    },
+    {
+      "num": 6,
+      "title": "The perforating veins",
+      "summary": "The perforating veins are the valves of the whole system.<br>When they fail, the high pressure of the deep veins reaches the skin.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "6.1",
+          "title": "Where they are",
+          "items": [
+            "The most constant perforating veins lie on the medial side of the lower leg and the ankle, where they connect the posterior arch vein to the posterior tibial veins.",
+            "A second group lies on the lateral side of the calf and connects the small saphenous system to the fibular veins.",
+            "They pierce the deep fascia at fixed points, and each has a valve on its deep side that allows flow only inwards."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.2",
+          "title": "What happens when they fail",
+          "items": [
+            "A failed perforator lets the pressure of the deep veins pass out into the superficial veins whenever the calf muscle contracts.",
+            "The superficial veins then carry a pressure they were not built for, and they dilate and become varicose.",
+            "The skin over the perforators, which is the skin above the medial ankle, receives that pressure directly, and it is the skin that becomes pigmented and then ulcerates."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "6.3",
+          "title": "The clinical use of the map",
+          "items": [
+            "Duplex ultrasound marks the site of each incompetent perforator before an operation, and the marks are made on the skin with the patient standing.",
+            "The perforators are the target of the operation when the deep veins are normal, because closing them removes the pressure from the skin.",
+            "An operation that removes the superficial veins but leaves an incompetent perforator open does not cure the venous hypertension."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: an incompetent perforating vein",
+          "text": "A perforating vein whose valve has failed, so that the pressure of the deep venous system is transmitted outwards into the superficial veins and the skin."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "A competent perforator",
+            "An incompetent perforator"
+          ],
+          "rows": [
+            [
+              "Direction of flow",
+              "From the superficial to the deep vein",
+              "From the deep vein out to the superficial vein"
+            ],
+            [
+              "Effect of the calf pump",
+              "Empties the superficial vein into the deep one",
+              "Forces deep blood into the superficial veins"
+            ],
+            [
+              "Effect on the skin",
+              "None",
+              "Pigmentation, induration and ulceration above the ankle"
+            ],
+            [
+              "Treatment",
+              "None",
+              "Ligation or ablation, marked with duplex ultrasound"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The perforating veins connect the superficial to the deep system, most constantly above the medial ankle.",
+        "A competent perforator carries blood inwards and an incompetent one carries it outwards.",
+        "An incompetent perforator transmits the deep pressure to the skin of the gaiter area."
+      ],
+      "questions": [
+        "Why does an incompetent perforator damage the skin above the medial ankle?",
+        "Why does closing the perforators help only when the deep veins are normal?"
+      ]
+    },
+    {
+      "num": 7,
+      "title": "The posterior arch vein and the venous skin",
+      "summary": "The posterior arch vein is a tributary of the great saphenous vein, and it is the vein whose territory is damaged first in chronic venous disease.<br>It drains the skin that the venous ulcer later appears on.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "7.1",
+          "title": "What it is",
+          "items": [
+            "It runs up the medial side of the calf behind the great saphenous vein and it drains the skin of the medial lower leg.",
+            "It communicates with the perforating veins of the medial calf at several points along its course.",
+            "It is the vein that becomes varicose in the earliest stage of chronic venous disease, and it is the vein that the duplex map marks first."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.2",
+          "title": "The skin it drains",
+          "items": [
+            "The skin of the medial lower leg above the ankle is the gaiter area, and it is the skin that takes the highest venous pressure in the standing position.",
+            "That skin is thin, it has little subcutaneous fat, and it lies directly over the perforators.",
+            "When the pressure rises, the red cells leak into the tissue and break down, and the iron they leave stains the skin brown.",
+            "The skin there also loses its ability to heal, because the capillaries that should repair it are the ones that the pressure has damaged."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "7.3",
+          "title": "The sequence of the skin changes",
+          "items": [
+            "The first change is a brown pigmentation from the deposit of haemosiderin.",
+            "The next is an induration of the skin and the fat, which becomes hard and tethered, and the skin may become white and atrophic.",
+            "The last is the venous ulcer, which is shallow, moist and surrounded by the changed skin."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the gaiter area",
+          "text": "The skin of the lower leg just above the ankle, which is the area of highest venous pressure in the standing position and the area in which the venous ulcer forms."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Stage",
+            "What is seen",
+            "What it means"
+          ],
+          "rows": [
+            [
+              "Pigmentation",
+              "Brown staining of the skin above the medial ankle",
+              "Haemosiderin from the breakdown of red cells"
+            ],
+            [
+              "Induration",
+              "Hard, tethered skin and fat",
+              "Fibrosis of the subcutaneous tissue"
+            ],
+            [
+              "Atrophic skin",
+              "White, thin, shiny skin",
+              "Loss of the epidermis over the damaged area"
+            ],
+            [
+              "Ulcer",
+              "A shallow moist ulcer with sloping edges",
+              "The end stage of the venous hypertension"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The posterior arch vein drains the medial calf and communicates with the perforators.",
+        "Its territory is the first to become varicose and the first to show the skin changes.",
+        "The gaiter skin stains brown with haemosiderin and then ulcerates."
+      ],
+      "questions": [
+        "Why does the skin above the medial ankle stain brown in chronic venous disease?",
+        "Why is the venous ulcer shallow and moist rather than deep and punched out?"
+      ]
+    },
+    {
+      "num": 8,
+      "title": "Varicose veins",
+      "summary": "Varicose veins are dilated and tortuous superficial veins produced by valvular incompetence.<br>They are a sign of a fault in the system and not a disease of the vein alone.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "8.1",
+          "title": "The two mechanisms",
+          "items": [
+            "Primary varicose veins come from a weakness of the vein wall and of its valves, with normal deep veins.",
+            "Secondary varicose veins come from a fault elsewhere, most often an incompetent perforator or a deep vein that has been thrombosed.",
+            "The distinction decides the treatment, because a secondary varicosity will return if only the superficial veins are treated."
+          ]
+        },
+        {
+          "type": "pagebreak"
+        },
+        {
+          "type": "section",
+          "n": "8.2",
+          "title": "What the patient notices",
+          "items": [
+            "The veins are visible and they ache at the end of the day and after standing, and the ache eases on walking and on elevation.",
+            "The ankle may swell in the evening, and the skin above the ankle may begin to change.",
+            "The examination is done with the patient standing, because the veins empty when the leg is raised and the pattern is lost."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "8.3",
+          "title": "The treatment in outline",
+          "items": [
+            "Compression stockings control the symptoms and the swelling while the veins are not treated.",
+            "Endovenous ablation or stripping removes the incompetent trunk, and the perforators are closed at the same time when they are incompetent.",
+            "An operation that removes the visible veins but leaves the incompetent junction does not prevent recurrence."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: a varicose vein",
+          "text": "A superficial vein that is dilated, elongated and tortuous because its valves, or the valves of the perforators that join it, no longer prevent the reflux of blood."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Primary varicose veins",
+            "Secondary varicose veins"
+          ],
+          "rows": [
+            [
+              "Cause",
+              "A weakness of the vein wall and its valves",
+              "An incompetent perforator or a previous deep vein thrombosis"
+            ],
+            [
+              "Deep veins",
+              "Normal",
+              "Often abnormal"
+            ],
+            [
+              "Recurrence after superficial surgery",
+              "Uncommon",
+              "Common unless the cause is treated"
+            ],
+            [
+              "Treatment",
+              "Ablation or stripping of the trunk",
+              "Treat the cause first, then the veins"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Varicose veins come from a weakness of the wall and valves, or from a fault in the deep system or the perforators.",
+        "They are examined with the patient standing.",
+        "Treating only the visible veins fails when the cause is deeper."
+      ],
+      "questions": [
+        "Why are varicose veins examined with the patient standing?",
+        "Why does treating only the visible veins fail in secondary varicosity?"
+      ]
+    },
+    {
+      "num": 9,
+      "title": "Chronic venous insufficiency and the ulcer",
+      "summary": "Chronic venous insufficiency is the long term result of a high venous pressure in the leg.<br>It ends in the skin changes and the ulcer of the gaiter area.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "9.1",
+          "title": "The mechanism",
+          "items": [
+            "The ambulatory venous pressure stays high because the calf pump cannot empty the veins, either from a failed valve or from an obstructed deep vein.",
+            "The high pressure is transmitted to the capillaries of the skin, where it slows the flow and damages the wall.",
+            "The result is the leak of red cells and protein into the tissue, and the skin changes that follow."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.2",
+          "title": "The ulcer",
+          "items": [
+            "The venous ulcer is shallow, moist and irregular, and it lies in the gaiter area above the medial malleolus.",
+            "It is surrounded by pigmented, indurated skin, and the pulses are usually present.",
+            "It is slow to heal and it recurs, because the pressure that produced it is still there when the patient stands."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "9.3",
+          "title": "The treatment in outline",
+          "items": [
+            "Compression is the treatment that works, because it replaces the failed calf pump and lowers the pressure in the skin.",
+            "The wound is cleaned and dressed, and the compression is applied over the dressing from the toes to the knee.",
+            "An operation on the incompetent veins is added when the compression has controlled the ulcer, and the patient is taught to keep walking."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: chronic venous insufficiency",
+          "text": "The long term state produced by a persistently high venous pressure in the leg, in which the skin of the gaiter area becomes pigmented, indurated and finally ulcerated."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Venous ulcer",
+            "Arterial ulcer"
+          ],
+          "rows": [
+            [
+              "Site",
+              "The gaiter area above the medial malleolus",
+              "The toes, the heel and the pressure points"
+            ],
+            [
+              "Appearance",
+              "Shallow, moist, irregular, with sloping edges",
+              "Deep, punched out, with a pale base"
+            ],
+            [
+              "Surrounding skin",
+              "Pigmented and indurated",
+              "Thin, shiny and hairless"
+            ],
+            [
+              "Pulses",
+              "Usually present",
+              "Absent or weak"
+            ],
+            [
+              "Treatment",
+              "Compression and elevation",
+              "Revascularisation, and no compression"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Chronic venous insufficiency is a persistently high venous pressure that damages the skin of the gaiter area.",
+        "The venous ulcer is shallow, moist and surrounded by pigmented, indurated skin.",
+        "Compression is the treatment, and the arterial supply is checked before it is applied."
+      ],
+      "questions": [
+        "Why is compression the treatment of a venous ulcer?",
+        "Why must the arterial supply be checked before compression is applied to a leg ulcer?"
+      ]
+    },
+    {
+      "num": 10,
+      "title": "The deep vein thrombosis",
+      "summary": "A deep vein thrombosis is a clot in a deep vein of the leg, most often in the calf.<br>Its danger is not the leg but the embolus that it can send to the lung.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "10.1",
+          "title": "How it forms",
+          "items": [
+            "The clot forms where the three factors of Virchow meet: a slow flow, an injury to the vein wall and a tendency of the blood to clot.",
+            "Slow flow comes from immobility, from a long flight, from an operation and from a leg in plaster.",
+            "Injury to the wall comes from an operation, a fracture or a previous thrombosis, and the tendency of the blood comes from an inherited or an acquired thrombophilia."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.2",
+          "title": "How it presents",
+          "items": [
+            "The calf is painful, swollen and tender, and the ankle may be swollen, but the signs are not reliable on their own.",
+            "The calf is measured against the other side, and the difference is recorded rather than the absolute size.",
+            "The danger is the pulmonary embolism, which presents with breathlessness, chest pain and a fast pulse, and it can follow a silent thrombosis of the calf."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "10.3",
+          "title": "The investigation and the treatment",
+          "items": [
+            "Duplex ultrasound is the test that shows the clot, and a D-dimer is used to exclude the diagnosis in a patient with a low probability.",
+            "Anticoagulation is the treatment, and it is started before the imaging when the probability is high.",
+            "The prevention is movement and compression, which is why a patient after an operation is mobilised and why a stocking is worn on a long flight."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: a deep vein thrombosis",
+          "text": "A thrombus in a deep vein of the leg that obstructs the return and can break away to lodge in the pulmonary arteries."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Deep vein thrombosis",
+            "Superficial thrombophlebitis"
+          ],
+          "rows": [
+            [
+              "Site",
+              "The deep veins of the calf, the popliteal or the femoral vein",
+              "A superficial vein, often a varicose one"
+            ],
+            [
+              "The leg",
+              "Swollen, tender, warm, with a difference in the calf measurement",
+              "A red, tender cord along the vein"
+            ],
+            [
+              "Danger",
+              "Pulmonary embolism",
+              "Extension into the deep system"
+            ],
+            [
+              "Investigation",
+              "Duplex ultrasound and D-dimer",
+              "Clinical, with duplex if the deep system is a concern"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A deep vein thrombosis forms where slow flow, an injured wall and a tendency to clot meet.",
+        "It swells and tender the calf, and its danger is the pulmonary embolism.",
+        "Duplex ultrasound and D-dimer make the diagnosis, and anticoagulation is the treatment."
+      ],
+      "questions": [
+        "Why is a deep vein thrombosis of the calf dangerous even when the leg is only mildly swollen?",
+        "Why is the calf measured against the other side rather than by its absolute size?"
+      ]
+    },
+    {
+      "num": 11,
+      "title": "The superficial lymphatics and the nodes",
+      "summary": "The lymphatics of the limb follow its veins.<br>The superficial set drains the skin, and the deep set drains the muscles, the bones and the joints.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "11.1",
+          "title": "The two sets",
+          "items": [
+            "The superficial lymphatics lie in the subcutaneous tissue with the superficial veins, and they drain the skin and the fat.",
+            "The deep lymphatics lie beside the deep vessels, and they drain the muscles, the bones and the joints.",
+            "The two sets meet in the popliteal and the inguinal nodes, and the nodes are the filter of the whole limb."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.2",
+          "title": "The route of the superficial set",
+          "items": [
+            "The superficial lymphatics of the foot and the leg ascend with the great saphenous vein to the superficial inguinal nodes.",
+            "A smaller group ascends with the small saphenous vein to the popliteal nodes.",
+            "The lymphatics of the lateral side of the foot may cross to the medial side before they ascend, which is why an infection of the lateral foot can produce tender inguinal nodes."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "11.3",
+          "title": "Why the route matters",
+          "items": [
+            "The route explains the direction of the red streak in lymphangitis, which follows the great saphenous vein.",
+            "It explains why an infection of the foot produces tender nodes in the groin and not in the knee.",
+            "It explains why the removal of the inguinal nodes produces a swelling of the whole leg, because the whole superficial set passes through them."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the superficial lymphatics of the lower limb",
+          "text": "The lymphatic vessels that lie in the subcutaneous tissue beside the saphenous veins and drain the skin and the subcutaneous fat into the superficial inguinal nodes."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Set",
+            "Where it lies",
+            "What it drains",
+            "Where it ends"
+          ],
+          "rows": [
+            [
+              "Superficial",
+              "In the subcutaneous tissue with the saphenous veins",
+              "The skin and the subcutaneous fat",
+              "The superficial inguinal nodes, and the popliteal nodes from the lateral calf"
+            ],
+            [
+              "Deep",
+              "Beside the deep vessels",
+              "The muscles, the bones and the joints",
+              "The popliteal nodes and then the deep inguinal nodes"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The superficial lymphatics lie with the saphenous veins and drain the skin.",
+        "They ascend with the great saphenous vein to the superficial inguinal nodes, and a smaller group with the small saphenous vein to the popliteal nodes.",
+        "The deep lymphatics drain the muscles and the bones to the popliteal and deep inguinal nodes."
+      ],
+      "questions": [
+        "Why does an infection of the foot produce tender nodes in the groin rather than in the knee?",
+        "Why does the removal of the inguinal nodes swell the whole leg?"
+      ]
+    },
+    {
+      "num": 12,
+      "title": "The popliteal and inguinal nodes",
+      "summary": "The nodes of the lower limb are few, and each has a territory that the examiner can map.<br>The territory decides which nodes are felt for which infection or tumour.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "12.1",
+          "title": "The popliteal nodes",
+          "items": [
+            "They lie in the fat of the popliteal fossa, around the vessels.",
+            "They receive the deep lymphatics of the leg and the lymphatics of the knee joint, and they also receive the superficial lymphatics that ascend with the small saphenous vein.",
+            "They are examined with the knee flexed, because the fascia of the fossa is slack in that position and the nodes can be felt."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.2",
+          "title": "The superficial inguinal nodes",
+          "items": [
+            "They lie in the groin below the inguinal ligament, and they are arranged in a horizontal and a vertical group.",
+            "They receive the lymphatics of the lower limb, the perineum, the lower abdominal wall and the external genitalia.",
+            "They are the nodes that become tender in an infection of the foot, and they are the nodes removed in a block dissection of the groin."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "12.3",
+          "title": "The deep inguinal nodes and the node of Cloquet",
+          "items": [
+            "The deep inguinal nodes lie medial to the femoral vein, deep to the fascia lata, and they receive the deep lymphatics of the limb.",
+            "The node of Cloquet lies in the femoral canal, and it is the node that is examined for a spread from the pelvic organs.",
+            "It is also a landmark in hernia surgery, because it lies beside the femoral ring."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the node of Cloquet",
+          "text": "The highest node of the deep inguinal group, lying in the femoral canal beside the femoral ring, which receives lymph from the deep tissues of the limb and from the pelvic organs."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Group",
+            "Position",
+            "Territory"
+          ],
+          "rows": [
+            [
+              "Popliteal",
+              "In the fat of the popliteal fossa",
+              "The deep tissues of the leg, the knee joint and the lateral calf"
+            ],
+            [
+              "Superficial inguinal",
+              "Below the inguinal ligament",
+              "The lower limb, the perineum, the lower abdominal wall and the external genitalia"
+            ],
+            [
+              "Deep inguinal",
+              "Medial to the femoral vein, deep to the fascia lata",
+              "The deep lymphatics of the lower limb"
+            ],
+            [
+              "Node of Cloquet",
+              "In the femoral canal",
+              "The deep inguinal group, and a landmark in femoral hernia"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The popliteal nodes lie in the popliteal fossa and are felt with the knee flexed.",
+        "The superficial inguinal nodes receive the lower limb, the perineum, the lower abdominal wall and the external genitalia.",
+        "The deep inguinal nodes lie medial to the femoral vein, and the node of Cloquet lies in the femoral canal."
+      ],
+      "questions": [
+        "Why are the popliteal nodes examined with the knee flexed?",
+        "Which nodes receive the lymphatics of the perineum?"
+      ]
+    },
+    {
+      "num": 13,
+      "title": "Lymphoedema",
+      "summary": "Lymphoedema is the swelling produced by a lymphatic system that cannot carry the fluid away.<br>It is firm, it does not pit, and it involves the toes.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "13.1",
+          "title": "What causes it",
+          "items": [
+            "It follows the removal of the nodes in a block dissection of the groin, and it follows radiotherapy to the groin or the pelvis.",
+            "It is caused by filarial infection in the parts of the world where the parasite is endemic.",
+            "It may be congenital, from a failure of the lymphatics to develop, and it may appear without a cause."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.2",
+          "title": "What it looks like",
+          "items": [
+            "The swelling is firm and it does not pit, because the fluid is held in the tissue by protein.",
+            "The skin of the toes thickens, and the skin of the dorsum of the toe cannot be pinched between the fingers, which is the Stemmer sign.",
+            "The swelling extends into the toes, which separates it from the venous oedema that stops at the ankle."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "13.3",
+          "title": "The treatment",
+          "items": [
+            "The treatment is the physical reduction of the swelling by massage, compression and exercise, and it is continued for life.",
+            "A diuretic does not help and may harm, because the fluid is not in the vessels and the diuretic only reduces the circulating volume.",
+            "The skin is kept clean and moist, because an infection in a lymphoedematous leg is dangerous and recurs."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the Stemmer sign",
+          "text": "The inability to pinch a fold of skin on the dorsum of the toe between the fingers, which indicates a lymphoedema rather than an oedema of another cause."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Lymphoedema",
+            "Venous oedema"
+          ],
+          "rows": [
+            [
+              "Consistency",
+              "Firm, non-pitting",
+              "Soft, pitting"
+            ],
+            [
+              "The toes",
+              "Involved, with a positive Stemmer sign",
+              "Spared"
+            ],
+            [
+              "Effect of elevation",
+              "Little improvement",
+              "Marked improvement"
+            ],
+            [
+              "Cause",
+              "Obstruction or removal of the lymphatics",
+              "A high venous pressure"
+            ],
+            [
+              "Treatment",
+              "Physical therapy and compression",
+              "Compression and treatment of the veins"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Lymphoedema is a firm, non-pitting swelling that involves the toes and gives a positive Stemmer sign.",
+        "It follows the removal of nodes, radiotherapy, filarial infection or a congenital fault.",
+        "It is treated by physical therapy and compression, and a diuretic does not help."
+      ],
+      "questions": [
+        "Why does a diuretic not help a lymphoedema?",
+        "How does the involvement of the toes separate lymphoedema from venous oedema?"
+      ]
+    },
+    {
+      "num": 14,
+      "title": "Lymphangitis",
+      "summary": "Lymphangitis is an infection of the lymphatic channels, and it draws the anatomy of the superficial lymphatics on the skin.<br>The red line it leaves is a map that can be read.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "14.1",
+          "title": "How it presents",
+          "items": [
+            "A red, warm and tender streak runs up the leg along the course of the great saphenous vein.",
+            "The nodes in the groin are enlarged and tender, and the patient may have a fever.",
+            "The entry point is a wound, a blister, an interdigital fissure or an ulcer on the foot, and it must be looked for between the toes."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.2",
+          "title": "Why the streak follows the vein",
+          "items": [
+            "The lymphatics of the leg run beside the great saphenous vein, so the inflammation of the channels lies along the line of the vein.",
+            "The streak therefore marks the route of the superficial lymphatics and not the vein itself, which is why the vein is not thrombosed.",
+            "The tenderness of the groin nodes marks the next filter in the same route."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "14.3",
+          "title": "The treatment",
+          "items": [
+            "The treatment is an antibiotic that covers the skin organisms, with elevation and rest of the limb.",
+            "The entry point is treated at the same time, because otherwise the infection returns.",
+            "A recurrent lymphangitis damages the lymphatics and leads to a lymphoedema, which is why the entry point matters so much."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: lymphangitis",
+          "text": "An infection of the lymphatic channels of the limb, which presents as a red tender streak along the course of the superficial lymphatics with enlarged and tender regional nodes."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Lymphangitis",
+            "Superficial thrombophlebitis"
+          ],
+          "rows": [
+            [
+              "The line on the leg",
+              "A red streak along the course of the saphenous vein",
+              "A red tender cord along a vein"
+            ],
+            [
+              "The vein",
+              "Not thrombosed",
+              "Thrombosed and palpable"
+            ],
+            [
+              "The groin nodes",
+              "Enlarged and tender",
+              "Not necessarily enlarged"
+            ],
+            [
+              "Cause",
+              "An infection entering through a skin breach",
+              "A clot in a superficial vein"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "Lymphangitis is an infection of the lymphatic channels along the great saphenous vein.",
+        "The vein itself is not thrombosed, which separates it from superficial thrombophlebitis.",
+        "The entry point between the toes is treated at the same time or the infection returns."
+      ],
+      "questions": [
+        "Why does the red streak of lymphangitis follow the line of the great saphenous vein?",
+        "Why must the entry point of a lymphangitis be looked for between the toes?"
+      ]
+    },
+    {
+      "num": 15,
+      "title": "The deep fascia and the four compartments",
+      "summary": "The deep fascia of the leg turns the leg into four closed spaces.<br>The arrangement decides where an injury swells and where the pressure rises.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "15.1",
+          "title": "The walls",
+          "items": [
+            "The deep fascia surrounds the leg and sends two intermuscular septa inwards to the fibula.",
+            "The interosseous membrane between the tibia and the fibula completes the walls of the anterior and the deep posterior compartments.",
+            "The transverse intermuscular septum separates the superficial posterior compartment from the deep one."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "15.2",
+          "title": "The four compartments",
+          "items": [
+            "The anterior compartment lies in front of the interosseous membrane and lateral to the tibia.",
+            "The lateral compartment lies on the lateral side of the fibula, between the two septa.",
+            "The superficial posterior compartment lies behind the deep fascia of the calf, and the deep posterior compartment lies between it and the bones."
+          ]
+        },
+        {
+          "type": "figure",
+          "free": true,
+          "num": "15.1",
+          "src": "figs/compartments.png",
+          "caption": "A map of the four compartments of the leg (section 15.2): the anterior compartment at the front, the lateral compartment on the fibular side, and the superficial and the deep posterior compartments at the back, with the deep one next to the bones. The two ovals are the tibia, the larger and medial, and the fibula, the smaller and lateral, and the line between them is the interosseous membrane. The blocks are a map of the contents and not a drawing to scale: the deep fascia and the two intermuscular septa are not drawn, and no muscle, vessel or nerve is shown in its true size or position. The last line of the superficial posterior block names the structures that run over that compartment rather than in it, and the sural vessels in the line above it are the branches of the popliteal artery that supply the calf muscles, not the sural nerve.",
+          "takeaway": "The nerve tells you the compartment: the deep fibular nerve and a foot drop in the anterior, the superficial fibular nerve and a lost eversion in the lateral, the tibial nerve and a numb sole in the deep posterior, and the sural nerve in the superficial posterior."
+        },
+        {
+          "type": "section",
+          "n": "15.3",
+          "title": "Why the compartments matter",
+          "items": [
+            "Each compartment has its own nerve and its own vessels, so a rise of pressure in one of them damages a defined set of muscles and a defined area of skin.",
+            "The fascia does not stretch, so the swelling inside a compartment raises the pressure and reduces the blood flow.",
+            "The result is the compartment syndrome, which is an emergency of the closed space and not of the swelling alone."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: a fascial compartment of the leg",
+          "text": "One of the four closed spaces of the leg bounded by the deep fascia, the intermuscular septa, the interosseous membrane and the two bones, each containing a defined group of muscles with their nerve and vessels."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Compartment",
+            "Walls",
+            "Nerve",
+            "Vessels"
+          ],
+          "rows": [
+            [
+              "Anterior",
+              "The deep fascia, the interosseous membrane, the tibia and the anterior septum",
+              "Deep fibular nerve",
+              "Anterior tibial artery and vein"
+            ],
+            [
+              "Lateral",
+              "The deep fascia and the two septa beside the fibula",
+              "Superficial fibular nerve",
+              "Muscular branches of the fibular artery"
+            ],
+            [
+              "Superficial posterior",
+              "The deep fascia, the transverse septum and the bones",
+              "Branches of the tibial nerve",
+              "Sural arteries and the small saphenous vein"
+            ],
+            [
+              "Deep posterior",
+              "The interosseous membrane, the tibia and fibula, and the transverse septum",
+              "Tibial nerve",
+              "Posterior tibial and fibular arteries"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The deep fascia, the two intermuscular septa, the interosseous membrane and the two bones divide the leg into four compartments.",
+        "Each compartment has its own nerve and vessels.",
+        "A rise of pressure in a closed compartment damages a defined set of muscles and a defined area of skin."
+      ],
+      "questions": [
+        "Why does swelling inside a compartment raise the pressure so much?",
+        "Why does the deep posterior compartment have the interosseous membrane as one of its walls?"
+      ]
+    },
+    {
+      "num": 16,
+      "title": "The anterior and lateral compartments",
+      "summary": "The anterior compartment holds the dorsiflexors and the deep fibular nerve, and the lateral compartment holds the evertors and the superficial fibular nerve.<br>Both lie lateral to the tibia and both are released through one incision.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "16.1",
+          "title": "The anterior compartment",
+          "items": [
+            "It contains the tibialis anterior, the extensor digitorum longus, the extensor hallucis longus and the peroneus tertius.",
+            "It contains the anterior tibial artery and the deep fibular nerve, which lie on the interosseous membrane.",
+            "Its syndrome produces a foot drop, because the dorsiflexors fail, and a loss of sensation in the first web space, because the deep fibular nerve supplies it."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "16.2",
+          "title": "The lateral compartment",
+          "items": [
+            "It contains the peroneus longus and the peroneus brevis.",
+            "It contains the superficial fibular nerve, which supplies them and then becomes cutaneous on the dorsum of the foot.",
+            "Its syndrome produces a loss of eversion and a sensory loss on the dorsum of the foot, and the foot tends to invert because the invertors are unopposed."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "16.3",
+          "title": "Why the two are grouped",
+          "items": [
+            "They are the two compartments that lie lateral to the tibia, and they are released together through one lateral incision.",
+            "The common fibular nerve winds round the neck of the fibula just above them, so an injury at the knee can produce the same picture as a compartment syndrome below it.",
+            "The distinction between a nerve lesion at the neck of the fibula and a compartment syndrome of the leg is made by the swelling, the pain and the pressure measurement."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the anterior compartment syndrome",
+          "text": "A rise of pressure in the anterior compartment of the leg that damages the dorsiflexors and the deep fibular nerve, producing a foot drop and a loss of sensation in the first web space."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Anterior compartment",
+            "Lateral compartment"
+          ],
+          "rows": [
+            [
+              "Muscles",
+              "Tibialis anterior, extensor digitorum longus, extensor hallucis longus, peroneus tertius",
+              "Peroneus longus and brevis"
+            ],
+            [
+              "Nerve",
+              "Deep fibular",
+              "Superficial fibular"
+            ],
+            [
+              "Movement lost",
+              "Dorsiflexion, and the foot drops",
+              "Eversion"
+            ],
+            [
+              "Sensory loss",
+              "The first web space",
+              "The dorsum of the foot"
+            ],
+            [
+              "Release",
+              "A lateral incision",
+              "The same lateral incision"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The anterior compartment holds the dorsiflexors with the deep fibular nerve and the anterior tibial artery.",
+        "Its syndrome gives a foot drop and numbness of the first web space.",
+        "The lateral compartment holds the peronei with the superficial fibular nerve and loses eversion."
+      ],
+      "questions": [
+        "Why does an anterior compartment syndrome produce a foot drop?",
+        "Why can an injury at the neck of the fibula mimic a lateral compartment syndrome?"
+      ]
+    },
+    {
+      "num": 17,
+      "title": "The posterior compartments",
+      "summary": "The posterior compartments hold the calf muscles and the deep flexors, with the tibial nerve and the posterior tibial vessels.<br>The deep one is the compartment that a single incision most often leaves unreleased.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "17.1",
+          "title": "The superficial posterior compartment",
+          "items": [
+            "It contains the gastrocnemius, the soleus and the plantaris, and all three are supplied by branches of the tibial nerve.",
+            "The two large muscles are supplied by the sural arteries, which are branches of the popliteal artery, while the sural nerve and the small saphenous vein run over the compartment in the subcutaneous tissue and are not in it.",
+            "Its syndrome produces a calf pain and a weakness of plantarflexion, and the swelling is the most obvious of the four because the compartment is large."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "17.2",
+          "title": "The deep posterior compartment",
+          "items": [
+            "It contains the popliteus, the tibialis posterior, the flexor digitorum longus and the flexor hallucis longus.",
+            "It contains the posterior tibial and the fibular arteries and the tibial nerve, and it is the compartment through which the tibial nerve passes to the sole.",
+            "Its syndrome produces pain on the passive extension of the toes, because the long flexors are stretched, and a sensory loss in the sole."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "17.3",
+          "title": "Why the deep posterior compartment is the difficult one",
+          "items": [
+            "It lies behind the interosseous membrane and the bones, and it is covered by the superficial posterior compartment.",
+            "Its release needs the division of the deep transverse septum and of the sheath of the tibialis posterior, and a single incision may not reach it.",
+            "An unreleased deep posterior compartment is a recognised cause of a permanent clawing of the toes and a sensory loss in the sole."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the deep posterior compartment syndrome",
+          "text": "A rise of pressure in the deep posterior compartment that stretches the long flexors and damages the tibial nerve, producing pain on passive toe extension and numbness of the sole."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Superficial posterior",
+            "Deep posterior"
+          ],
+          "rows": [
+            [
+              "Muscles",
+              "Gastrocnemius, soleus, plantaris",
+              "Popliteus, tibialis posterior, flexor digitorum longus, flexor hallucis longus"
+            ],
+            [
+              "Nerve",
+              "Branches of the tibial nerve",
+              "The tibial nerve itself"
+            ],
+            [
+              "Vessels",
+              "Sural arteries and the small saphenous vein",
+              "Posterior tibial and fibular arteries"
+            ],
+            [
+              "Sign of the syndrome",
+              "Calf pain and weak plantarflexion",
+              "Pain on passive toe extension and numbness of the sole"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The superficial posterior compartment holds the calf muscles, which the tibial nerve supplies, and the sural nerve and the small saphenous vein run over it.",
+        "The deep posterior compartment holds the long flexors with the tibial nerve and the posterior tibial vessels.",
+        "Its syndrome gives pain on passive toe extension and numbness of the sole."
+      ],
+      "questions": [
+        "Why does passive extension of the toes hurt in a deep posterior compartment syndrome?",
+        "Why is the deep posterior compartment the one most often left unreleased?"
+      ]
+    },
+    {
+      "num": 18,
+      "title": "The compartment syndrome",
+      "summary": "The compartment syndrome is a rise of pressure inside a closed fascial space that stops the blood flow to the muscles and the nerves within it.<br>It is the one cause of a swollen leg that must be found within hours.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "18.1",
+          "title": "How it happens",
+          "items": [
+            "A fracture, a crush, a torn muscle or a prolonged compression adds fluid or blood to a compartment that cannot expand.",
+            "The pressure inside the compartment rises above the pressure in the capillaries, and the blood can no longer enter.",
+            "The muscle and the nerve at the far end of the compartment suffer first, and the damage becomes permanent within hours."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "18.2",
+          "title": "The signs",
+          "items": [
+            "The pain is out of proportion to the injury, and it is worse on the passive stretch of the muscles of the compartment.",
+            "The compartment is tense to the touch, and the sensation in the territory of its nerve is reduced before the power is lost.",
+            "The pulses are usually present, so a normal pulse does not exclude the diagnosis, and the pressure is measured when the diagnosis is in doubt."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "18.3",
+          "title": "The treatment",
+          "items": [
+            "A pressure within thirty millimetres of mercury of the diastolic pressure is the usual threshold for a fasciotomy.",
+            "The fasciotomy opens every compartment that is under pressure, and the wound is left open until the swelling has gone.",
+            "A delay of a few hours costs muscle and nerve, which is why the diagnosis is made on the examination and not on the imaging."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: the compartment syndrome",
+          "text": "A condition in which the pressure inside a closed fascial compartment rises high enough to reduce the blood flow to the muscles and nerves within it, producing pain on passive stretch and a neurological deficit."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "Compartment syndrome",
+            "Deep vein thrombosis"
+          ],
+          "rows": [
+            [
+              "Pain",
+              "Out of proportion, worse on passive stretch",
+              "A dull ache in the calf"
+            ],
+            [
+              "The compartment",
+              "Tense",
+              "Soft or moderately tense"
+            ],
+            [
+              "Sensation",
+              "Reduced in the territory of the compartment nerve",
+              "Normal"
+            ],
+            [
+              "Pulses",
+              "Present",
+              "Present"
+            ],
+            [
+              "Treatment",
+              "Fasciotomy",
+              "Anticoagulation"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "The compartment syndrome is pain out of proportion, pain on passive stretch, a tense compartment and a neurological deficit.",
+        "The pulses are usually present and do not exclude it.",
+        "A pressure within thirty millimetres of mercury of the diastolic pressure leads to a fasciotomy."
+      ],
+      "questions": [
+        "Why is a palpable pulse not reassuring in a compartment syndrome?",
+        "Why is the diagnosis made on the examination rather than on the imaging?"
+      ]
+    },
+    {
+      "num": 19,
+      "title": "The fasciotomy and the swollen leg",
+      "summary": "The fasciotomy is planned on the map of the compartments, and the swollen leg is read from the same map.<br>The anatomy decides both the operation and the order of the examination.",
+      "blocks": [
+        {
+          "type": "section",
+          "n": "19.1",
+          "title": "The two incisions",
+          "items": [
+            "A lateral longitudinal incision over the fibula opens the anterior and the lateral compartments.",
+            "A medial longitudinal incision behind the tibia opens the superficial and the deep posterior compartments, and it needs the division of the deep transverse septum and the sheath of the tibialis posterior.",
+            "A single incision may not decompress all four compartments, and an incomplete release is a recognised cause of a permanent deficit."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "19.2",
+          "title": "The four causes of a swollen leg",
+          "items": [
+            "A deep vein thrombosis produces a painful, tender and warm swelling, and its danger is the embolus.",
+            "Chronic venous insufficiency produces pigmentation, induration and a shallow ulcer above the medial ankle.",
+            "A lymphoedema is firm, non-pitting, and it involves the toes with a positive Stemmer sign.",
+            "A compartment syndrome produces pain out of proportion, a tense compartment and a neurological deficit, and it needs an operation."
+          ]
+        },
+        {
+          "type": "section",
+          "n": "19.3",
+          "title": "What the examination does",
+          "items": [
+            "The pulses and the ankle brachial index separate an arterial problem from the others, and they are checked before compression is applied.",
+            "The sensation and the power separate a compartment syndrome from a venous problem, and they are recorded at every examination.",
+            "The skin and the toes separate a lymphoedema from a venous oedema, and the calf measurement records the change over time."
+          ]
+        },
+        {
+          "type": "box",
+          "kind": "def",
+          "label": "Definition: a fasciotomy",
+          "text": "The surgical opening of the deep fascia of one or more compartments of the leg to relieve the pressure inside them, leaving the wound open until the swelling has subsided."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Cause",
+            "The leg",
+            "The danger",
+            "The treatment"
+          ],
+          "rows": [
+            [
+              "Deep vein thrombosis",
+              "Swollen, tender, warm, with a calf difference",
+              "Pulmonary embolism",
+              "Anticoagulation"
+            ],
+            [
+              "Chronic venous insufficiency",
+              "Pigmented, indurated skin with a shallow ulcer",
+              "A chronic ulcer that recurs",
+              "Compression and treatment of the veins"
+            ],
+            [
+              "Lymphoedema",
+              "Firm, non-pitting, with the toes involved",
+              "Infection of the swollen limb",
+              "Physical therapy and compression"
+            ],
+            [
+              "Compartment syndrome",
+              "Tense, painful on passive stretch, with a sensory loss",
+              "Permanent muscle and nerve damage",
+              "Fasciotomy"
+            ]
+          ]
+        }
+      ],
+      "keypoints": [
+        "A lateral incision releases the anterior and lateral compartments and a medial one the posterior compartments.",
+        "The deep posterior compartment needs the deep transverse septum and the tibialis posterior sheath divided.",
+        "A swollen leg is read from four causes: thrombosis, venous insufficiency, lymphoedema and compartment syndrome."
+      ],
+      "questions": [
+        "Why does a single incision not always decompress all four compartments of the leg?",
+        "Which two examinations separate the four causes of a swollen leg?"
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "part": 1,
+      "title": "The two venous systems of the leg",
+      "answers": [
+        "Because they lie in fat with no muscle around them to support the wall, so the same pressure distends them while the deep veins are held by the muscle.",
+        "A perforating vein crosses the deep fascia to join a deep vein, and a communicating vein joins two superficial veins without crossing the fascia."
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The valves and the calf pump",
+      "answers": [
+        "Because the column of blood from the foot to the heart is tall, so the pressure at the bottom is high and the flow has to be divided into short segments that the valves can hold.",
+        "Because the calf pump is the main mechanism of the return, so without walking the blood has nothing to push it upwards and it pools in the deep veins."
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The deep veins of the leg",
+      "answers": [
+        "Because the vein crosses from the deep side of the artery below to the superficial side above as the vessels pass through the fossa, so the vein is the more superficial of the two at that level.",
+        "Because the deep veins carry most of the blood that returns from the leg, so a block in them leaves the return with no other route of the same size."
+      ]
+    },
+    {
+      "part": 4,
+      "title": "The great saphenous vein",
+      "answers": [
+        "Because the tubercle can be felt in every patient, so the description gives a surface landmark for the saphenous opening and for the cutdown.",
+        "Because the saphenous nerve runs beside the vein in the leg, so it can be stretched or divided during the harvest and leave a sensory loss in its territory."
+      ]
+    },
+    {
+      "part": 5,
+      "title": "The small saphenous vein",
+      "answers": [
+        "Because its termination varies between the popliteal vein, the great saphenous vein and the deep veins of the thigh, so the surgeon has to know where it ends in that patient.",
+        "Because the nerve lies immediately beside the vein in the calf, so stripping the vein can stretch or divide it and leave numbness on the lateral side of the foot."
+      ]
+    },
+    {
+      "part": 6,
+      "title": "The perforating veins",
+      "answers": [
+        "Because that skin lies directly over the perforators of the lower leg, so it receives the transmitted deep venous pressure and the small vessels in the skin are damaged.",
+        "Because if the deep veins themselves are blocked or leaking, the pressure stays high behind the perforator and closing it does not remove the cause."
+      ]
+    },
+    {
+      "part": 7,
+      "title": "The posterior arch vein and the venous skin",
+      "answers": [
+        "Because the high pressure forces red cells out of the capillaries, and the iron from their breakdown is left in the tissue as haemosiderin.",
+        "Because it is produced by the pressure in the skin and not by an occlusion of a large artery, so the tissue dies at the surface and the ulcer spreads over the skin rather than into the deep tissues."
+      ]
+    },
+    {
+      "part": 8,
+      "title": "Varicose veins",
+      "answers": [
+        "Because the veins fill and distend under the column of blood in that position, so the pattern of the incompetent trunks and perforators is visible and can be marked.",
+        "Because the cause, an incompetent perforator or a deep venous obstruction, is still there, so the pressure that produced the veins is unchanged and they recur."
+      ]
+    },
+    {
+      "part": 9,
+      "title": "Chronic venous insufficiency and the ulcer",
+      "answers": [
+        "Because it replaces the calf pump and lowers the pressure in the skin capillaries, which is the pressure that produced the ulcer.",
+        "Because compression in a leg with an arterial disease can reduce the blood supply further and cause an arterial ulcer to enlarge or the limb to be lost."
+      ]
+    },
+    {
+      "part": 10,
+      "title": "The deep vein thrombosis",
+      "answers": [
+        "Because the clot can break away and travel to the lung as a pulmonary embolism, so the danger does not depend on the size of the swelling.",
+        "Because the normal size of a calf differs between patients, so only the difference between the two sides of the same patient is a reliable sign."
+      ]
+    },
+    {
+      "part": 11,
+      "title": "The superficial lymphatics and the nodes",
+      "answers": [
+        "Because the superficial lymphatics of the foot ascend with the great saphenous vein to the superficial inguinal nodes, so the nodes that filter that drainage are in the groin.",
+        "Because every superficial lymphatic of the limb passes through them, so the whole superficial drainage of the leg is obstructed at once."
+      ]
+    },
+    {
+      "part": 12,
+      "title": "The popliteal and inguinal nodes",
+      "answers": [
+        "Because flexing the knee slackens the deep fascia of the popliteal fossa, so the nodes can be felt through it instead of being hidden behind a tight band.",
+        "The superficial inguinal nodes, which receive the lower limb, the perineum, the lower abdominal wall and the external genitalia."
+      ]
+    },
+    {
+      "part": 13,
+      "title": "Lymphoedema",
+      "answers": [
+        "Because the fluid is held in the tissue by protein and is not in the circulation, so removing water from the blood does not remove it from the leg and may reduce the circulating volume.",
+        "Because lymphoedema extends into the toes and makes the skin there thick, while venous oedema stops at the ankle and leaves the toes thin."
+      ]
+    },
+    {
+      "part": 14,
+      "title": "Lymphangitis",
+      "answers": [
+        "Because the superficial lymphatics of the leg run beside that vein, so the inflamed channels lie along the same line on the skin.",
+        "Because a fissure or a macerated web space is a common and hidden entry for the infection, and the infection returns unless it is treated."
+      ]
+    },
+    {
+      "part": 15,
+      "title": "The deep fascia and the four compartments",
+      "answers": [
+        "Because the walls of the compartment are fascia, membrane and bone, none of which stretches, so the volume added by the swelling has nowhere to go and the pressure rises.",
+        "Because it lies between the membrane in front and the transverse septum behind, so the membrane forms its anterior boundary with the tibia and the fibula."
+      ]
+    },
+    {
+      "part": 16,
+      "title": "The anterior and lateral compartments",
+      "answers": [
+        "Because the pressure damages the deep fibular nerve and the dorsiflexor muscles inside that compartment, so the foot cannot be lifted at the ankle.",
+        "Because the common fibular nerve winds round the neck of the fibula, so a lesion there paralyses the same muscles and produces the same sensory loss without any rise of pressure in the leg."
+      ]
+    },
+    {
+      "part": 17,
+      "title": "The posterior compartments",
+      "answers": [
+        "Because the long flexor muscles lie in that compartment, so stretching them by extending the toes pulls on muscles that are already compressed and ischaemic.",
+        "Because it lies behind the bones and under the superficial posterior compartment, so a single incision may not reach it and its septum and the sheath of tibialis posterior have to be divided separately."
+      ]
+    },
+    {
+      "part": 18,
+      "title": "The compartment syndrome",
+      "answers": [
+        "Because the pressure that stops the flow is the pressure in the small vessels inside the compartment, and the main artery of the limb can still be felt below the swelling.",
+        "Because the muscle and the nerve are damaged within hours, so the decision to operate cannot wait for an imaging study that would only show the swelling."
+      ]
+    },
+    {
+      "part": 19,
+      "title": "The fasciotomy and the swollen leg",
+      "answers": [
+        "Because the deep posterior compartment lies behind the bones and under the superficial posterior one, so it needs its own approach with division of the deep transverse septum and the tibialis posterior sheath.",
+        "The pulses and the ankle brachial index separate an arterial problem, and the sensation and the power separate a compartment syndrome, while the skin and the toes separate a lymphoedema from a venous oedema."
+      ]
+    }
+  ],
+  "answer_intro": "Each group gives the anatomical explanation for the two self-test questions in its part."
+}

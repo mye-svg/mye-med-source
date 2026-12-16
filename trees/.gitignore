@@ -1,0 +1,7 @@
+# Lesson sources only. corpus/ is third-party book text, kept out on purpose; build/ is
+# regenerable from these files plus a kit; figures come in a second pass, once each lane can
+# say which of its plates are drawn rather than cropped out of a book.
+corpus/
+build/
+figs/
+*.pdf
