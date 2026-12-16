@@ -74,29 +74,28 @@ def main():
         return 2
 
     changed, unresolved, scanned = [], [], 0
-    for fn in sorted(os.listdir(idxdir)):
-        if not fn.endswith('.json'):
-            continue
+
+    def one_subject(fn):
         sid = fn[:-5]
         path = os.path.join(idxdir, fn)
+        out = {'changed': [], 'unresolved': [], 'scanned': 0}
         try:
             doc = json.load(open(path, encoding='utf-8'))
         except Exception as e:
-            print('unreadable index %s: %s' % (fn, e))
-            continue
-        dirty = False
+            out['unresolved'].append('unreadable index %s: %s' % (fn, e))
+            return out
         zips = {}
+        dirty = False
         for ck, cv in (doc.get('chapters') or {}).items():
             for pk, pv in ((cv or {}).get('parts') or {}).items():
                 key = (sid, str(ck), str(pk))
                 if only and key not in only:
                     continue
-                rows = (pv or {}).get('lessons') or []
-                for r in rows:
+                for r in (pv or {}).get('lessons') or []:
                     en = str(r.get('en') or '')
                     if not en:
                         continue
-                    scanned += 1
+                    out['scanned'] += 1
                     data = None
                     if en.startswith('/dl/'):
                         f = os.path.join(a.tree, 'dl', en.split('/dl/')[-1])
@@ -114,24 +113,43 @@ def main():
                             if zf is not None and en in zf.namelist():
                                 data = zf.read(en)
                     if data is None:
-                        unresolved.append('%s/%s/%s L%s: no file for %s' % (sid, ck, pk, r.get('n'), en))
+                        out['unresolved'].append('%s/%s/%s L%s: no file for %s' % (sid, ck, pk, r.get('n'), en))
                         continue
                     pages, words = pdf_info(data)
                     if pages is None:
-                        unresolved.append('%s/%s/%s L%s: not a readable PDF (%s)' % (sid, ck, pk, r.get('n'), en))
+                        out['unresolved'].append('%s/%s/%s L%s: not a readable PDF (%s)' % (sid, ck, pk, r.get('n'), en))
                         continue
-                    new = {'pages': pages, 'bytes': len(data)}
+                    nv = {'pages': pages, 'bytes': len(data)}
                     if words:
-                        new['words_en'] = words
-                    diff = {k: (r.get(k), v) for k, v in new.items() if r.get(k) != v}
+                        nv['words_en'] = words
+                    diff = {k: (r.get(k), v) for k, v in nv.items() if r.get(k) != v}
                     if diff:
-                        changed.append('%s/%s/%s L%s %s: %s' % (
+                        out['changed'].append('%s/%s/%s L%s %s: %s' % (
                             sid, ck, pk, r.get('n'), os.path.basename(en),
-                            ', '.join('%s %s->%s' % (k, o, n) for k, (o, n) in diff.items())))
-                        r.update(new)
+                            ', '.join('%s %s->%s' % (k, o, n2) for k, (o, n2) in diff.items())))
+                        r.update(nv)
                         dirty = True
+        for zf in zips.values():
+            try:
+                zf.close()
+            except Exception:
+                pass
         if dirty and not a.dry:
             json.dump(doc, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        return out
+
+    files = [fn for fn in sorted(os.listdir(idxdir)) if fn.endswith('.json')]
+    # tools/deploy/queue.py shadows the stdlib queue module for anything run from this directory,
+    # and concurrent.futures imports it. Drop our own directory from sys.path before importing,
+    # rather than renaming a file another tool owns.
+    _here = os.path.dirname(os.path.abspath(__file__))
+    sys.path[:] = [p for p in sys.path if os.path.abspath(p or '.') != _here]
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for res in ex.map(one_subject, files):
+            scanned += res['scanned']
+            changed.extend(res['changed'])
+            unresolved.extend(res['unresolved'])
 
     print('sync_rows: %d row(s) scanned, %d row(s) %s, %d unresolved'
           % (scanned, len(changed), 'would change' if a.dry else 'changed', len(unresolved)))

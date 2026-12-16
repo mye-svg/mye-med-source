@@ -220,6 +220,17 @@ if [ "$STAGE" = "merge" ] || [ "$STAGE" = "all" ]; then
   if ! MYE_PUBLISH_RUN=1 bash "$HERE/pages_deploy.sh" "$MIRROR" mye-med --merge-only; then
     echo "PUBLISH REFUSED: a changed pack's merged document could not be rebuilt"; exit 27
   fi
+  # Rows must carry numbers nobody measured by hand: every changed part's per-lesson
+  # pages/bytes/words_en are set from the file that row publishes, here and again just before
+  # the gates, so no later step can leave a row with a stale number. Scoped to the changed
+  # parts on purpose - a full-library pass is a separate job, not something to spend on every
+  # deploy.
+  if [ -s "${MYE_CHANGED_PARTS:-/tmp/mye/changed-parts.txt}" ]; then
+    PARTS=$(awk '{printf "%s%s", sep, $1; sep=","}' "${MYE_CHANGED_PARTS:-/tmp/mye/changed-parts.txt}")
+    if [ -n "$PARTS" ]; then
+      python3 "$HERE/sync_rows.py" --tree "$MIRROR" --parts "$PARTS" | sed 's/^/ROWS: /'
+    fi
+  fi
   if [ "$STAGE" = "merge" ]; then echo "STAGE merge complete: run --stage gates."; exit 0; fi
 fi
 
@@ -311,6 +322,14 @@ if ! python3 "$HERE/tree_manifest.py" check --tree "$MIRROR" --manifest "$MANIFE
 fi
 
 if [ "$STAGE" = "gates" ]; then
+  # The pre-gate pass: anything a step after the merge changed is measured again here, so a row
+  # cannot reach the gates with a number that no file on disk supports.
+  if [ -s "${MYE_CHANGED_PARTS:-/tmp/mye/changed-parts.txt}" ]; then
+    PARTS=$(awk '{printf "%s%s", sep, $1; sep=","}' "${MYE_CHANGED_PARTS:-/tmp/mye/changed-parts.txt}")
+    if [ -n "$PARTS" ]; then
+      python3 "$HERE/sync_rows.py" --tree "$MIRROR" --parts "$PARTS" | sed 's/^/ROWS: /'
+    fi
+  fi
   if ! MYE_NO_MERGE=1 MYE_PUBLISH_RUN=1 bash "$HERE/pages_deploy.sh" "$MIRROR" mye-med --gates-only; then
     echo "PUBLISH REFUSED: a pages_deploy gate failed (see above)"
     exit 20
