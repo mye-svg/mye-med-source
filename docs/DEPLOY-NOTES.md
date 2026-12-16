@@ -898,3 +898,35 @@ What surfaced it was a 118-second call ceiling turning a ~140-second stage into 
 not "delete the duplicate"; it is "measure before assuming a long stage is wasteful", because the fix for
 a real duplication (delete it) and the fix for two complementary suites (split the invocation, recording
 both halves) are opposite, and guessing wrong either drops checks or adds bookkeeping to a fault.
+
+## A wildcard rule in `_redirects` beats an exact rule whenever a static file sits at the path
+
+Measured on 16 Dec 2026 while retiring the duplicate msk lesson `msk-ch1-p3-L27.pdf`. Three cases, one rule:
+
+| wildcard matches the path | static file at the path | what answers |
+| --- | --- | --- |
+| no  | yes | the exact rule (301 to the new name) |
+| yes | yes | the wildcard (302 to `/dl/_blocked`), even with the exact rule on the line above it |
+| yes | no  | the exact rule (301 to the new name) |
+
+The measurements, in the order they happened:
+
+1. `/dl/PAT-ch3-Neoplasia.pdf` 301 -> `/dl/MYE-pat-ch3-Neoplasia.pdf` while the old file was still in `dl/`.
+   No wildcard matches `/dl/PAT-*`, so the exact rule fired with the static file present. Deployment b9c5cab1.
+2. `/dl/msk-ch1-p3-L27.pdf` answered 302 to `/dl/_blocked` with the exact 301 on the line above `/dl/msk-*` and the
+   duplicate still in `dl/`. The wildcard won. Deployment 4b84af6e.
+3. `/dl/msk-ch1-p3-L27.pdf` answered 301 to `/dl/msk-ch1-p3-L9.pdf` once the duplicate was moved out of the tree.
+   Same rule, same line, nothing else changed. Deployment 46d54398.
+4. Controlled re-test: a temporary exact 301 for `/dl/msk-ch1-p3-L9.pdf` (a path with a static file) placed above
+   `/dl/msk-*` still answered 302 to `/dl/_blocked`. Deployment d64d6f91; the rule was removed and redeployed as
+   8cd2c6e4, and L9 went back to 302 to `/dl/_blocked` with L27 still 301 to L9.
+
+So: line order does not decide it, and a static file does not by itself shadow a redirect. A wildcard beats an exact
+rule for any path that has a static asset behind it, and the exact rule only takes over once nothing is served there.
+
+The wildcards in `_redirects` as of 16 Dec 2026 that this applies to: `/dl/msk-*`, `/paid-packs/*`, `/packs/msk-*`,
+`/packs/pgnutrition-*`, `/pf/msk/*`, `/pf/pgnutrition/*`, `/pf/*`, `/packs/library/Modules%20and%20Rounds/MSK/*`.
+
+Why this is worth a section: it fails silently. The rule is in the tree, the deploy reports success, and the path keeps
+answering with the wildcard's status. Nobody discovers it from a green deploy. An exact rule under one of these wildcards
+needs its target path to be free of a static file, or it needs the wildcard to be narrowed first.
