@@ -124,6 +124,27 @@ def main():
     if old_note in html:
         html = html.replace(old_note, 'function note(m){try{var s=dd(m);if(!s)return;window.__mmErr.push(s.slice(0,200));')
 
+    # THE RUNTIME ERROR REPORTER MUST BE IN THE BUNDLE. Measured 16 Dec 2026 on the served
+    # APK: assets/www/index.html carried no err.js tag and there was no assets/www/js/err.js
+    # member at all, so Android has never reported a single error while the site, the bot and
+    # Windows all have. The site's reporter is live and proven; the app needs to CARRY it, not
+    # to grow its own. Inlined rather than copied, so there is no second file to go missing:
+    # under file:// a separate <script src> would not resolve anyway.
+    # The build REFUSES rather than warns - a reporter that silently vanishes again on the
+    # next snapshot is the same fault with a longer fuse.
+    err_tag = re.search(r'<script[^>]+src="/js/err\.js[^"]*"[^>]*>\s*</script>', html)
+    if not err_tag:
+        print('BUILD BLOCKED: index.html carries no /js/err.js tag, so the bundled app would '
+              'ship with no runtime error reporter', file=sys.stderr)
+        return 1
+    err_js = get(SITE + '/js/err.js')
+    if len(err_js) < 2000 or 'runtime error reporter' not in err_js:
+        print('BUILD BLOCKED: /js/err.js came back %d bytes and does not look like the '
+              'reporter (expected the site\'s own file)' % len(err_js), file=sys.stderr)
+        return 1
+    html = html[:err_tag.start()] + '<script>' + err_js + '</script>' + html[err_tag.end():]
+    print('err.js inlined from the site (%d bytes)' % len(err_js.encode()))
+
     data = get(SITE + '/practical/data.json')
     cat = get(SITE + '/practical/catalog.json')
     shim = ('<script>window.__OFF={"/practical/data.json":' + data + ',"/practical/catalog.json":' + cat + '};'
@@ -134,6 +155,13 @@ def main():
             'return of.apply(this,arguments)};})();</script>')
     j = html.find('</head>')
     html = html[:j] + shim + html[j:]
+
+    # Read the assembled page back and prove the reporter is in it. A build that writes a page
+    # and never checks what it wrote is how the 13 December snapshot shipped without one.
+    if 'runtime error reporter' not in html or 'src="/js/err.js' in html:
+        print('BUILD BLOCKED: the assembled index.html does not carry the inlined reporter',
+              file=sys.stderr)
+        return 1
 
     path = os.path.join(OUT, 'index.html')
     with open(path, 'w', encoding='utf-8') as f:
