@@ -138,6 +138,34 @@ plates, reported UNCHECKED, and an unchecked gate made the verdict FAIL, so a le
 for having nothing to measure. 6.380 reads a declared `plates_spec: none` as a declared absence.
 If you are on an older kit, that refusal is the kit, not your lesson.
 
+## What the fixture lesson can and cannot answer
+
+The fixture (`tools/deploy/tests/make_fixture_lesson.py`) generates a 14-part lesson source that
+kit 6.97 builds and its gates pass, and 6.380 builds with five failures. It is filler: uniform
+paragraphs, one plate reused twice, one table per part. What it is good for, and what it is not, is
+worth writing down so nobody runs it twice hoping for a different answer.
+
+It **can** show:
+
+- that the kit's verdict is what the stage obeys - the same input assembles with a PASS verdict and
+  is refused with a FAIL one, naming the failed gates;
+- that a real kit build flows through the assembly and out as a pack, with the member named by the
+  kit's rule, the lesson JSON and the verdict inside it, and a merged document equal to the member;
+- that the verdict contract can move under the stage without the pack shape moving, which is how
+  the `UNDECLARED` completeness value was found.
+
+It **cannot** answer whether the renderer changed between two kits. Its layout is filler, so its
+`fill` and `parasplit` numbers are a fact about the filler: the 6.97 build had no split and a clean
+fill, the 6.380 build of the same source showed a 22.2 pt split on page 7 and a thin page 46. That
+difference is not evidence of a renderer change and re-running the fixture will not turn it into
+evidence. The question needs a real lesson, same source, one kit apart, and comparing its own
+`fill` and `parasplit` with page numbers on both builds.
+
+It also cannot say anything about a lane's source shape: it satisfies the validator by
+construction. And it will always fail `markers`, because it states numbers and cites nothing by
+design - which is how the declared-absence contradiction was found, and which is not a fact about
+any real lesson.
+
 ## What is not done
 
 - The 55 short merges are not measured or fixed here. `--remerge` is written and proven (a 219-page
