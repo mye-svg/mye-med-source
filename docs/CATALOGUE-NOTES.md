@@ -110,3 +110,12 @@ describes existed.
 Conclusion to act on later: these are not repairable one at a time with confidence. The rows
 need a **rebuild from source** (page count and word count measured off the shipped PDF), not
 another round of repairs - a repaired number is still a number nobody measured.
+
+**Fifth instance, 16 Dec - and the conclusion it forces.** msk ch1 p2 is the same part, two rows,
+two placeholders: L14 said **633** words (real count 9,547, then 10,081, then 10,154) and L15 said
+**619** (real count 10,844 before the rebuild, 11,433 after). A number that appears twice in one
+part and is wrong both times was not carried forward - it was **written without being measured**.
+
+So content-index's word counts cannot be trusted anywhere, and the rows are **not repairable one
+at a time**: the honest fix is to recount every row from the served files in bulk, once the
+Functions are back and the files can be read. Do not patch individual counts in the meantime.
