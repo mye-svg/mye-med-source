@@ -1,0 +1,75 @@
+# HAZARDS
+
+Not a specification. Each entry is something that actually cost time or nearly shipped a
+wrong thing, in the last two days. If it has not bitten anyone, it does not go in here - a
+description of six surfaces would drift and become a confident wrong answer, while this
+list stays true by staying small.
+
+## 1. There is exactly one deployable tree, and it is /tmp/msk22
+
+A checkout of the repo has no `functions/`, so deploying from one removes every Pages
+Function: `/exe`, `/apk`, `/dl`, `/pf` all answer 404 while the deploy reports success.
+This nearly happened on 13 Dec. `tools/deploy/pages_deploy.sh` now refuses to run unless
+`functions/dl` and `_middleware.js` are present, and it cd's into the tree so wrangler
+resolves `functions/` from there.
+
+## 2. There are two CSS sources, so "the stylesheet says X" is not a claim
+
+`/css/stylec2.css?v=76` is 66,456 bytes. `index.html` carries 124,111 characters of CSS in
+36 inline `<style>` blocks, and an inline block beats a linked sheet at equal specificity.
+Any statement about styling has to name which source it read.
+
+Two consequences seen on 16 Dec: the shell ships
+`body :not(input):not(textarea):not([contenteditable]){user-select:none}` (specificity
+0,1,3) in an inline block, which beats a component rule of 0,1,0 - that is why the reader's
+text was not selectable even after the component stylesheet set `user-select:text`; and
+`--accent` resolves to #3F6B00 (dark olive), not the teal `index.html` declares five times.
+
+## 3. The files that decide what a student can open
+
+- `packs/index/<subject>.json` - the lesson rows: what exists, its file, its page count,
+  and the part's bank. The catalogue and the reader both read this.
+- `notes/books.json` - the notes library's cards: title, page count, and the file each
+  chapter points at. A card states a number the file must support; ch1 said 185 pages for a
+  100-page file.
+- `data/dl-map.json` - authorises a `/dl/` name for a subject. A file in `dl/` that the map
+  does not name answers 404 while the deploy looks healthy. It is generated from the index
+  rows by `tools/deploy/gen_dl_map.py`, which refuses when a file in `dl/` has no entry.
+
+## 4. A generator that writes into the tree cannot sit after the gates
+
+`gen_dl_map.py` rewrote `data/dl-map.json` from inside the gates stage, after the checks.
+The seal then fingerprinted a tree the gates never judged, and the deploy refused with
+"content changed since the gate ran" - correctly. A gate that writes to the thing it judges
+cannot judge it. It now runs first, as an input, and gates take ~84s instead of overrunning.
+
+## 5. A superseded file name is not fixed by a redirect if the map still authorises it
+
+`data/dl-map.json` authorises names, and the bytes come from `dl/<name>`. So an old name
+cannot be "pointed at the current file" inside the map, and it cannot be dropped from the
+map while the old file still sits in `dl/` (the gate would refuse). The fix is a route
+redirect in `functions/dl`, resolving the current name from `notes/books.json` at request
+time so the redirect follows the chapter instead of becoming the next stale name. Do not
+delete the old file: the mapping changes, the file stays.
+
+## 6. A placeholder part title is not a title, and a lane will invent one if it is handed as if it were
+
+Measured from `packs/index/*.json` on 16 Dec 2026: **339 parts carry a placeholder part title**
+across 27 subjects - `Book · Part N` (170), `Part N (Lessons)` (154), a bare `Part N` (15).
+**187 of them hold exactly one lesson**, so a single stub stands in for a whole book part.
+A lane handed one of these and no structure will invent a subject: two biosafety lessons were
+written for a part that is laboratory management end to end.
+
+The rule: **any lane handed a part whose title is a placeholder reads the source book's
+structure first and writes from that. It does not invent a title, and it does not rename the
+part.** The titles stay as they are until Mohammed decides otherwise.
+
+## 7. Two catalogue sources disagree on the same question, and both are the app's
+
+Same test, same day, two files: `packs/index/*.json` gives **339** parts with a placeholder
+title across 27 subjects; `content-index.json` gives **182** across 22, and only ever the
+`Book · Part N` family. That is 157 parts where the two files the app reads disagree about
+what the library contains. It is the second such drift found on 16 Dec (the bank counts were
+the first), and it means any census is a census of one file. Do not reconcile it inside a
+feature lane: it belongs to the catalogue-truth work, and until it is settled, say which file
+a number came from in the same sentence as the number.
