@@ -27,7 +27,9 @@ the served bytes:
      or size matches; three supersedes in one day kept the page count),
    - page count read from the served bytes, not from the index,
    - for a library chapter, the catalogue entry served fresh (`notes/books.json`) carries the
-     new page count.
+     new page count AND the new size string (`s`, e.g. 3.3 MB). Both are validated: the
+     deploy's BOOKS CHECK refuses a row whose s disagrees with the file, which caught a stale
+     12.9 MB on pathology ch1 within a minute of the first attempt.
 3. Keep the replaced file under `/tmp/mye/revert/` before overwriting it, and name it in the
    same message as the change.
 
