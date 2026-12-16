@@ -930,3 +930,17 @@ The wildcards in `_redirects` as of 16 Dec 2026 that this applies to: `/dl/msk-*
 Why this is worth a section: it fails silently. The rule is in the tree, the deploy reports success, and the path keeps
 answering with the wildcard's status. Nobody discovers it from a green deploy. An exact rule under one of these wildcards
 needs its target path to be free of a static file, or it needs the wildcard to be narrowed first.
+
+## notes/MYE-pharm-ch3.pdf — UNATTRIBUTED (recorded 16 Dec 2026)
+
+- Arrived on the build box at **2026-12-12 20:38** (mtime), 3,069,024 bytes,
+  sha256 `7fd6134862732cb09ff7026ae7c72e28df3f19041aad1253224097fe18cea3f7`.
+- Producer signature: headless Chrome print through Ghostscript 9.55 with normalised dates.
+  That is the same pipeline the physiology rewrites came out of, so the signature does not
+  separate the lanes.
+- Not attributable from deploy history: the Cloudflare deployments API returns 75 deployments
+  for this project, oldest 2026-12-16T06:49:30Z. The 12 December window is **gone, not empty**.
+- No build record on the box names it (tooling repo, site build.json, build records).
+- Two hours after the physiology batch that landed 18:26-18:27 the same evening.
+
+Treat as unattributed. Do not guess a lane.
