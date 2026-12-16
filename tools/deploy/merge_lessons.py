@@ -394,6 +394,17 @@ def record_packs(tree, manifest):
     # lesson signature; a part whose merge changed is then exempted from the byte comparison
     # exactly like a part whose lessons changed, which is what it is. A manifest without this
     # key (everything recorded before today) exempts nothing, so no old part is widened.
+    # Whether each pack carries its own sources, so the carrier index has a denominator it can
+    # report instead of a bare count that reads as a map of the library.
+    base["sources"] = {}
+    for p in zips:
+        rel = os.path.relpath(p, tree).replace(os.sep, "/")
+        try:
+            with zipfile.ZipFile(p) as z:
+                names = {os.path.basename(n).lower() for n in z.namelist()}
+            base["sources"][rel] = bool(names & {"sources.json", "resources.json"})
+        except Exception:
+            base["sources"][rel] = False
     base["merged"] = {}
     for p in zips:
         rel = os.path.relpath(p, tree).replace(os.sep, "/")
