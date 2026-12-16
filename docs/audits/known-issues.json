@@ -14,7 +14,7 @@
   "match": [
    "IS the explanation file"
   ],
-  "todo": "PENDING-main-todo",
+  "todo": "todo-01M9Y2Q3E5KQKAF8CS5GJMBFPQ",
   "note": "The pack's merged_EN.pdf is a byte copy of 1_Explanation_EN.pdf (277 pp) rather than a merge of the part's six lessons (291 pages), so the served merged document is not the part document. Found by the merged-identity gate on 16 Dec 2026 at 02:00 while deploying the duplicate-pack removal; the defect was already live, so this exemption changes nothing a student sees and unblocks unrelated changes. Regeneration of the pack is a content job; the todo id is to be supplied by main."
  }
 ]
