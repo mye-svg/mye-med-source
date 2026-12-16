@@ -132,24 +132,16 @@ function denied(request) {
 // Best-effort: a refusal must never depend on the log succeeding, and the file must
 // never be delayed by it. Counters plus a short rolling list of the last refusals.
 function logDeny(context, name, part) {
-  const kv = context.env && context.env.AUDIT_KV;
-  if (!kv) return;
-  const now = new Date();
-  const day = now.toISOString().slice(0, 10);
-  const entry = { ts: now.toISOString(), name: name.slice(0, 120), part: String(part).slice(0, 60) };
-  const bump = async (key) => {
-    const cur = parseInt(await kv.get(key), 10) || 0;
-    await kv.put(key, String(cur + 1));
-  };
-  const job = (async () => {
-    await bump('dl401:d:' + day);
-    await bump('dl401:p:' + String(part).toLowerCase());
-    let last = [];
-    try { last = JSON.parse(await kv.get('dl401:last')) || []; } catch (e) { last = []; }
-    last.unshift(entry);
-    await kv.put('dl401:last', JSON.stringify(last.slice(0, 50)));
-  })();
-  try { context.waitUntil(job); } catch (e) {}
+  /* Observability must not cost the budget the paid content needs. This used to do two KV
+     writes per refusal (a daily counter and a rolling list) in the same namespace that holds
+     the paid bytes, so every expired session competed with the content it was refusing. On
+     15 Dec the account hit its KV daily write limit and the gate could not have stored a
+     single paid file. Refusals now go to the runtime log only: still visible in the log
+     stream and in `wrangler pages deployment tail`, and they cost nothing. */
+  try {
+    console.log(JSON.stringify({ ev: 'dl401', ts: new Date().toISOString(),
+      name: String(name).slice(0, 120), part: String(part).slice(0, 60) }));
+  } catch (e) { /* a refusal must never depend on the log */ }
 }
 
 // ---- the section switch and the file gate must be the same switch ----
@@ -233,8 +225,22 @@ export async function onRequest(context) {
   if (paidHit) {
     let kvBuf = null;
     try { kvBuf = await env.AUDIT_KV.get('paid:file:' + name, 'arrayBuffer'); } catch (e) { kvBuf = null; }
-    res = kvBuf ? new Response(kvBuf, { status: 200, headers: { 'content-type': 'application/pdf' } })
-                : new Response('', { status: 404 });
+    if (kvBuf) {
+      res = new Response(kvBuf, { status: 200, headers: { 'content-type': 'application/pdf' } });
+    } else {
+      // 16 Dec 2026: the KV copy the comment above describes has never existed - the namespace
+      // holds no paid:file: key at all - so every paid download ended at the 500 below. The
+      // bytes do live in the tree under /paid-packs/dl/, and this reads them from there AFTER
+      // the session check above, the same way /pf/ reads a paid pack. env.ASSETS serves assets
+      // and does not run Functions, so this fetch is the file itself and never re-enters the
+      // gate; a caller without a valid session never reaches this line.
+      try {
+        res = await env.ASSETS.fetch(new URL('/paid-packs/dl/' + encodeURIComponent(name), url.origin).toString());
+      } catch (e) {
+        res = null;
+      }
+      if (!res) res = new Response('', { status: 404 });
+    }
   } else {
     res = await env.ASSETS.fetch(request);
   }
@@ -254,7 +260,7 @@ export async function onRequest(context) {
     h.set('cache-control', 'private, max-age=86400');
     h.set('vary', 'authorization');
   } else if (!h.has('cache-control')) {
-    h.set('cache-control', 'public, max-age=86400');
+    h.set('cache-control', 'public, max-age=3600, must-revalidate');
   }
   h.set('x-content-type-options', 'nosniff');
   h.set('x-dl-part', encodeURIComponent(part));

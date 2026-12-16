@@ -70,7 +70,15 @@ export async function onRequest(context) {
   // that could be shared between users
   const asset = await env.ASSETS.fetch(new URL('/paid-packs/' + segs.join('/'), url.origin).toString());
   if (!asset || !asset.ok) {
-    return new Response('not found', { status: 404, headers: { 'cache-control': 'no-store' } });
+    // 16 Dec 2026: a valid session asking for a paid file that is not in the store was told
+    // 404 "not found", which reads as "this never existed, stop asking". The caller has paid
+    // and we owe them a file, so this answers the same way /pf/ does for the same condition:
+    // 503, come back. A malformed name is still a 404 above - that one is the caller's.
+    return new Response('pack unavailable\npath=' + segs.join('/') + '\n', {
+      status: 503,
+      headers: { 'content-type': 'text/plain;charset=UTF-8', 'cache-control': 'no-store',
+        'retry-after': '60', 'x-robots-tag': 'noindex, nofollow' }
+    });
   }
   const h = new Headers(asset.headers);
   h.set('cache-control', 'private, max-age=86400');
