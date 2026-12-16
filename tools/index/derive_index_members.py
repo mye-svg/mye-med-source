@@ -48,6 +48,25 @@ def lang_of(name):
     return None
 
 
+def aux_member(base):
+    """Is this basename an auxiliary file rather than a lesson?
+
+    The test used to be AUX.search(base), which matches an aux word ANYWHERE in the name and so
+    dropped 114 real lessons across 75 parts out of the derived index - "examination", "examples",
+    "recovery", "covering", "Sugar Bank", "Reid Index" are lesson titles. A part then looked short
+    from outside while the lesson sat in its zip.
+
+    A member that carries a lesson number and a language suffix is a lesson, whatever its title says.
+    Everything else carrying an aux word is auxiliary: merged_EN.pdf, 1_Explanation_EN.pdf, Exam1.pdf,
+    question_bank_EN.pdf and 9_QuestionBank_EN.pdf have no lesson number, so they are unaffected. A
+    numbered aux file (L10_Explanation_EN.pdf) would now read as a lesson; no member in the library has
+    that shape, and the two-sided report is what catches it if one ever does.
+    """
+    if lesson_no(base) is not None and lang_of(base) is not None:
+        return False
+    return bool(AUX.search(base))
+
+
 def find_zip(tree, subj, c, p):
     name = '%s-ch%s-p%s.zip' % (subj, c, p)
     for d in ('packs', 'paid-packs'):
@@ -82,7 +101,7 @@ def derive(tree, index_path, write=False, add_missing_rows=False):
                 lessons = collections.defaultdict(dict)
                 for n in members:
                     base = n.split('/')[-1]
-                    if not base.lower().endswith('.pdf') or AUX.search(base):
+                    if not base.lower().endswith('.pdf') or aux_member(base):
                         continue
                     num = lesson_no(base)
                     if num is None:
