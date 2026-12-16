@@ -1,5 +1,5 @@
 {
- "count": 26,
+ "count": 37,
  "note": "Paid lesson PDFs that were duplicated under the served free tree dl/. Moved out on 16 Dec 2026. Restore by copying held_path back to original_path.",
  "items": [
   {
@@ -313,6 +313,138 @@
    "identical_to_paid": true,
    "reason": "paid lesson duplicated in the served free tree",
    "moved_at": "2026-12-16T20:5x+02:00"
+  },
+  {
+   "original_path": "/dl/msk-ch1-p2-L1.pdf",
+   "held_path": "/tmp/src/held/free-tree-dupes/msk-ch1-p2-L1.pdf",
+   "name": "msk-ch1-p2-L1.pdf",
+   "part": "msk-ch1-p2",
+   "bytes": 2136344,
+   "sha256": "bb9ba776244d62fba177797eac70a8a6551e5ffea57d07ea26f1c8fdee2836dd",
+   "paid_copy_sha256": "72587725b79be6952a2b7c29dfa609fc43d11832c68884438ad24a8514347398",
+   "identical_to_paid": false,
+   "reason": "paid lesson duplicated in the served free tree - STALE build, differs from the gated copy",
+   "moved_at": "2026-12-16T21:00+02:00"
+  },
+  {
+   "original_path": "/dl/msk-ch1-p2-L14.pdf",
+   "held_path": "/tmp/src/held/free-tree-dupes/msk-ch1-p2-L14.pdf",
+   "name": "msk-ch1-p2-L14.pdf",
+   "part": "msk-ch1-p2",
+   "bytes": 2240139,
+   "sha256": "de4fd2ffcc45e3f12b7afd7ac0dcb84c92f794f04bdc25e4091467f0e52c67ba",
+   "paid_copy_sha256": "1ec4dc5429d34db395b8c845b921ff51a81e40f8084a4db6bc5e24887e539bb5",
+   "identical_to_paid": false,
+   "reason": "paid lesson duplicated in the served free tree - STALE build, differs from the gated copy",
+   "moved_at": "2026-12-16T21:00+02:00"
+  },
+  {
+   "original_path": "/dl/msk-ch1-p2-L15.pdf",
+   "held_path": "/tmp/src/held/free-tree-dupes/msk-ch1-p2-L15.pdf",
+   "name": "msk-ch1-p2-L15.pdf",
+   "part": "msk-ch1-p2",
+   "bytes": 2382004,
+   "sha256": "a839636fb9ac8a778cee76691cda4492ce5644c1067467524073c9d32bdaeced",
+   "paid_copy_sha256": "9c21969f90319b790e2e50236ec04d31ca30401c490f32fff332154092687ead",
+   "identical_to_paid": false,
+   "reason": "paid lesson duplicated in the served free tree - STALE build, differs from the gated copy",
+   "moved_at": "2026-12-16T21:00+02:00"
+  },
+  {
+   "original_path": "/dl/msk-ch1-p2-L16.pdf",
+   "held_path": "/tmp/src/held/free-tree-dupes/msk-ch1-p2-L16.pdf",
+   "name": "msk-ch1-p2-L16.pdf",
+   "part": "msk-ch1-p2",
+   "bytes": 2474672,
+   "sha256": "989ebbb81bcfd188fa243110fc7918e88d3e5a60f80acfb4a4800f7978686fd9",
+   "paid_copy_sha256": "960ff18b9b0fc3452897c284fd00d5776c278c1e82feb260be995c47d2f7cd74",
+   "identical_to_paid": false,
+   "reason": "paid lesson duplicated in the served free tree - STALE build, differs from the gated copy",
+   "moved_at": "2026-12-16T21:00+02:00"
+  },
+  {
+   "original_path": "/dl/msk-ch1-p2-L17.pdf",
+   "held_path": "/tmp/src/held/free-tree-dupes/msk-ch1-p2-L17.pdf",
+   "name": "msk-ch1-p2-L17.pdf",
+   "part": "msk-ch1-p2",
+   "bytes": 1914820,
+   "sha256": "2c72fac423bba35266c1f0469a19163700b7544fe4396c763825a857e79cc4d2",
+   "paid_copy_sha256": "2228aa618300a75b86beb18b361131882f0eacb49029e43b1f626afd9fa489e4",
+   "identical_to_paid": false,
+   "reason": "paid lesson duplicated in the served free tree - STALE build, differs from the gated copy",
+   "moved_at": "2026-12-16T21:00+02:00"
+  },
+  {
+   "original_path": "/dl/msk-ch1-p2-L18.pdf",
+   "held_path": "/tmp/src/held/free-tree-dupes/msk-ch1-p2-L18.pdf",
+   "name": "msk-ch1-p2-L18.pdf",
+   "part": "msk-ch1-p2",
+   "bytes": 1857090,
+   "sha256": "7019c43be27c6d98b3dc504ff62e99acf0110c7a6353d854491c0630410baef9",
+   "paid_copy_sha256": "b9ac820db32f113cb4e62e89cf416d323166563e3040329a06d678a97e95b888",
+   "identical_to_paid": false,
+   "reason": "paid lesson duplicated in the served free tree - STALE build, differs from the gated copy",
+   "moved_at": "2026-12-16T21:00+02:00"
+  },
+  {
+   "original_path": "/dl/msk-ch1-p2-L2.pdf",
+   "held_path": "/tmp/src/held/free-tree-dupes/msk-ch1-p2-L2.pdf",
+   "name": "msk-ch1-p2-L2.pdf",
+   "part": "msk-ch1-p2",
+   "bytes": 2155690,
+   "sha256": "f2c7344ea33c2e6113a32f9ae3dd7adacd392dc8869dbccb7fca7ca8a7f1036a",
+   "paid_copy_sha256": "7318703fb1c2499f2388c9cfa6c2752ad2c249b7137db0cea632655349a49ea9",
+   "identical_to_paid": false,
+   "reason": "paid lesson duplicated in the served free tree - STALE build, differs from the gated copy",
+   "moved_at": "2026-12-16T21:00+02:00"
+  },
+  {
+   "original_path": "/dl/msk-ch1-p2-L3.pdf",
+   "held_path": "/tmp/src/held/free-tree-dupes/msk-ch1-p2-L3.pdf",
+   "name": "msk-ch1-p2-L3.pdf",
+   "part": "msk-ch1-p2",
+   "bytes": 2175396,
+   "sha256": "6fd0f6ee72821370847b5e661e0ee07a1705109e85c22af3efb99ea7835f65a9",
+   "paid_copy_sha256": "86177a2178f7448f3fcca758cf21d25e7d2b2d806efd92a359445b2aa90f8bd4",
+   "identical_to_paid": false,
+   "reason": "paid lesson duplicated in the served free tree - STALE build, differs from the gated copy",
+   "moved_at": "2026-12-16T21:00+02:00"
+  },
+  {
+   "original_path": "/dl/msk-ch1-p2-L4.pdf",
+   "held_path": "/tmp/src/held/free-tree-dupes/msk-ch1-p2-L4.pdf",
+   "name": "msk-ch1-p2-L4.pdf",
+   "part": "msk-ch1-p2",
+   "bytes": 2272582,
+   "sha256": "f69e638789b25798de3e00574260d8cad528b5207293f90fdfdcbdb8ce83dd19",
+   "paid_copy_sha256": "035ee3d705bac0557282ad3e32a5a06ec18465b008a1787da807b4c88fab8db9",
+   "identical_to_paid": false,
+   "reason": "paid lesson duplicated in the served free tree - STALE build, differs from the gated copy",
+   "moved_at": "2026-12-16T21:00+02:00"
+  },
+  {
+   "original_path": "/dl/msk-ch1-p2-L5.pdf",
+   "held_path": "/tmp/src/held/free-tree-dupes/msk-ch1-p2-L5.pdf",
+   "name": "msk-ch1-p2-L5.pdf",
+   "part": "msk-ch1-p2",
+   "bytes": 2242106,
+   "sha256": "0046f2c37c9bb64ac030b4ae00c5a21f00f45f575540fc3a0a08d35f28f1eafb",
+   "paid_copy_sha256": "5c457e90e77d3ffeb23796f36f93b1338aeff65bd12c7d91d753807bb28a7e71",
+   "identical_to_paid": false,
+   "reason": "paid lesson duplicated in the served free tree - STALE build, differs from the gated copy",
+   "moved_at": "2026-12-16T21:00+02:00"
+  },
+  {
+   "original_path": "/dl/msk-ch1-p3-L2.pdf",
+   "held_path": "/tmp/src/held/free-tree-dupes/msk-ch1-p3-L2.pdf",
+   "name": "msk-ch1-p3-L2.pdf",
+   "part": "msk-ch1-p3",
+   "bytes": 1624062,
+   "sha256": "1ad189cd06d892c8448af5441f31103992af03b4b9a1962eb13738872aef7bc5",
+   "paid_copy_sha256": "be3e7bdeb85f1a24386c12ea72c27202967e9fd237a0abb42459133db58fe446",
+   "identical_to_paid": false,
+   "reason": "paid lesson duplicated in the served free tree - STALE build, differs from the gated copy",
+   "moved_at": "2026-12-16T21:00+02:00"
   }
  ]
 }
