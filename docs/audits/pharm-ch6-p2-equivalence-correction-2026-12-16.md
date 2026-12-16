@@ -116,3 +116,53 @@ equals methylprednisolone 4 mg equals dexamethasone 0.75 mg." The table the lane
 Endotext's Table 1, not anything in the pack. This does not change the fix, and it puts p2 at
 the easy end of the rebuild problem: one sentence in prose, no column structure to
 reconstruct.
+
+## The acceptance test, proved on L02 EN (16 Dec 06:44)
+
+Ran the round trip on p2 lesson 2, English, 3 pages: extract text and structure, reconstruct
+the page, re-render, diff against the original. Working directory /tmp/pharm6check/rt;
+nothing touched in the deploy tree.
+
+Method: pdftohtml -xml recovers every text run with its font size, weight, colour and
+position. recon.py rebuilds an HTML page from that - blocks classified by size and colour
+(band, section heading, sub-heading, note, body), paragraphs split on vertical gaps, inline
+bold and coloured runs preserved - and the page is rendered with the same route the packs use
+(Chrome via puppeteer, A4, margins 15/15/21/15 mm). diff.py compares page count, word tokens
+and order, and the character-weighted font-size mix.
+
+Two calibrations were needed, and they are corpus-level, not per lesson:
+
+* Type scale. pdftohtml reports sizes in pixels at 1.5x points, so CSS pt = units / 1.5. Chrome
+  then rounds each font size to a whole pixel, so every size has to be set about 0.8 units
+  high. Before that the body came out at 16 units instead of 19; after it, the mix matches.
+* Paragraph breaks. First pass merged the whole lesson into one block. The gap histogram shows
+  intra-paragraph gaps of 32-34 units and paragraph breaks of 38-41, so the threshold is 37.
+
+Result on the four measures:
+
+    page count        3 original, 3 rebuilt
+    text              720 word tokens original, 711 rebuilt, ratio 0.973;
+                      word multisets identical - the six token differences are punctuation and
+                      hyphen boundary artifacts of the original's own extraction
+                      ("activity ." vs "activity.", "500-1000" vs "500- 1000")
+    order             same sequence; no reordering
+    font size         identical mix, to one decimal place, across all seven sizes:
+                      19: 91.4%, 14: 2.3%, 15: 2.2%, 12: 1.2%, 23: 1.2%, 29: 0.9%, 17: 0.8%
+
+What does not reproduce on the first pass, and it is visible rather than subtle:
+
+* Bullet markers. They are drawn shapes, not text: the XML has 0 image elements and no bullet
+  character, so a reconstruction has to infer list items from indentation and synthesise them.
+* The cream callout box behind the section heading. Also a drawn rectangle.
+* Per-page word distribution: 223/276/212 rebuilt against 250/292/178 original, because
+  paragraph spacing is a little larger, so content flows onto page 3.
+* The band's small line wraps differently ("dosing patterns" moves to a second line).
+
+So the route reproduces text, order, type scale and page count, and the diff localises what it
+misses. Bullets and background boxes need shape recovery (path or image extraction) or an
+inference from indentation, which is a separate cost per lesson and the reason "recoverable"
+is not the same claim as "recoverable cheaply". The Arabic pass adds the bidi cleaning on top.
+
+Marginal cost per lesson after the corpus-level calibration: one extraction, one
+reconstruction, one render, one diff - minutes, not hours. The calibration itself does not
+repeat per lesson.
