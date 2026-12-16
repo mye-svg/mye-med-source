@@ -17,7 +17,7 @@ usage:
   TREE=/path/to/tree check_bot_retrieval.py
 It prints the two tables and the control; read the change line, not the absolute score.
 """
-import json, glob, math, re
+import json, glob, math, os, re, sys, time
 
 STOP = set("the and for with that this from are was were what which when how does into its can has have not but you your out use used a an of in on to is it as at by or be".split())
 

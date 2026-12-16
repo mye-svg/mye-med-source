@@ -29,7 +29,7 @@ usage:
   write_bot_content.py --tree /tmp/msk22 --sid pganatpath --units new-units.json [--declare "why"] [--dry]
   write_bot_content.py --tree /tmp/msk22 --self-test
 """
-import argparse, json, os, sys
+import argparse, json, os, sys, time
 
 CAP = 25 * 1024 * 1024
 MIN_UNITS = 1
@@ -89,12 +89,20 @@ def compare(mono, units):
     soft = [k for k in mk if k in units and questions(mk[k]) == questions(units[k][0])
             and json.dumps(mk[k], sort_keys=True) != json.dumps(units[k][0], sort_keys=True)]
     soft_detail = {k: (units[k][0], mk[k]) for k in soft}
+    tokens = (sum(len(u.get('words') or []) for u in mk.values()),
+              sum(len(units[k][0].get('words') or []) for k in units))
     return {'monolith': len(mk), 'split': len(units), 'missing': missing, 'extra': extra,
-            'questions_differ': qdiff, 'soft_differ': soft, 'soft_detail': soft_detail}
+            'questions_differ': qdiff, 'soft_differ': soft, 'soft_detail': soft_detail,
+            'tokens': tokens}
 
 
 def report(c):
     print('units: monolith %d, split %d' % (c['monolith'], c['split']))
+    # Printed beside the parity table on purpose: on 16 Dec a split that passed every
+    # structural check had a word count of 597,349 against the monolith's 425,396, which is
+    # the sentence that says "a different index over a different vocabulary" without running
+    # a single query.
+    print('word tokens: monolith %d, split %d' % (c['tokens'][0], c['tokens'][1]))
     print('  in the monolith and not in the split : %d' % len(c['missing']))
     print('  in the split and not in the monolith : %d' % len(c['extra']))
     print('  questions that differ                : %d' % len(c['questions_differ']))
@@ -115,12 +123,47 @@ def report(c):
                 print('        %-7s split %s   monolith %s' % (fld, la, lb))
 
 
+def retrieval_verdict(path, max_age_min):
+    """Refuse a declared words difference without a fresh comparison that is not a regression."""
+    if not path:
+        print('REFUSED: a declared words difference needs --retrieval-check <json> from '
+              'check_bot_retrieval.py. Content parity is not behaviour parity.')
+        return 1
+    if not os.path.exists(path):
+        print('REFUSED: no retrieval comparison at %s' % path)
+        return 1
+    try:
+        r = json.load(open(path, encoding='utf-8'))
+    except Exception as e:                                        # noqa: BLE001
+        print('REFUSED: cannot read the retrieval comparison (%s)' % e)
+        return 1
+    age = time.time() - float(r.get('generated_at', 0) or 0)
+    if age > max_age_min * 60:
+        print('REFUSED: the retrieval comparison is %.0f minutes old, over the %d-minute limit - '
+              'run check_bot_retrieval.py again' % (age / 60.0, max_age_min))
+        return 1
+    m, sp = r.get('monolith_self_hit1'), r.get('split_self_hit1')
+    if m is None or sp is None:
+        print('REFUSED: the comparison does not carry monolith_self_hit1 and split_self_hit1')
+        return 1
+    if sp < m - 0.01:
+        print('REFUSED: the split retrieves worse than the monolith - self-hit@1 %.3f against '
+              '%.3f over %s questions. The declare path cannot cover a retrieval regression.'
+              % (sp, m, r.get('questions', '?')))
+        return 1
+    print('RETRIEVAL OK: self-hit@1 split %.3f against monolith %.3f over %s questions, '
+          '%.0f minutes old' % (sp, m, r.get('questions', '?'), age / 60.0))
+    return 0
+
+
 def main(argv):
     ap = argparse.ArgumentParser()
     ap.add_argument('--tree', default='/tmp/msk22')
     ap.add_argument('--sid')
     ap.add_argument('--units', help='JSON file holding a list of units to append')
     ap.add_argument('--declare', default='', help='why a chunks/words difference is intended')
+    ap.add_argument('--retrieval-check', default='', help='JSON from check_bot_retrieval.py --json-out')
+    ap.add_argument('--retrieval-max-age', type=float, default=60.0, help='minutes')
     ap.add_argument('--dry', action='store_true')
     ap.add_argument('--check', action='store_true')
     a = ap.parse_args(argv)
@@ -149,6 +192,14 @@ def main(argv):
               % len(c['soft_differ']))
         return 1
     if c['soft_differ']:
+        # A declaration is not enough on its own. On 16 Dec the 294-unit words difference was
+        # declared and it had destroyed the index: self-hit@1 0.583 to 0.030. So a declared
+        # words difference must carry a retrieval comparison that is fresh and shows the split
+        # is not worse - and a MISSING or STALE comparison refuses too, because an override
+        # that passes because the check was never run is the same hole in a different place.
+        rc = retrieval_verdict(a.retrieval_check, a.retrieval_max_age)
+        if rc:
+            return 1
         print('DECLARED: %d unit(s) differ in chunks/words - %s' % (len(c['soft_differ']), a.declare))
     if a.check:
         print('CHECK OK: the split says the same thing as the monolith')
