@@ -2,3 +2,7 @@
 *.keystore
 *.p12
 .env
+
+# Python bytecode: tracked for a while, which made git status noisy and hid real changes.
+__pycache__/
+*.pyc
