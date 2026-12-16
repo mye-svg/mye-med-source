@@ -158,8 +158,17 @@ It **cannot** answer whether the renderer changed between two kits. Its layout i
 `fill` and `parasplit` numbers are a fact about the filler: the 6.97 build had no split and a clean
 fill, the 6.380 build of the same source showed a 22.2 pt split on page 7 and a thin page 46. That
 difference is not evidence of a renderer change and re-running the fixture will not turn it into
-evidence. The question needs a real lesson, same source, one kit apart, and comparing its own
-`fill` and `parasplit` with page numbers on both builds.
+evidence. The question needs a real lesson, same source, one kit apart.
+
+**That question is now answered, and the answer is that 6.380 did not change the renderer.** The
+surgery/pediatrics lane rebuilt L4 on 6.380 from the same source with no content edits and got a
+byte-identical PDF: sha256 `d9d81aaf…` (prefix as reported), 35 pages, 2,328,098 bytes, the same
+hash as its 6.379 build. `parasplit` read 1,183 line gaps on both kits, PASS on both, with no gap
+leaving a sentence unfinished; `fill` had the same denominator, the same banners, the same closing
+and exempt pages, and the same percentage on all 35 pages, the only differing line in either file
+being the kit sha stamp. The one verdict change was `plateboxes` leaving the run, 40 passes instead
+of 41, which is not a regression. So the fixture's page-7 split and thin page 46 came from the
+filler, and there is no renderer fault here to chase.
 
 It also cannot say anything about a lane's source shape: it satisfies the validator by
 construction. And it will always fail `markers`, because it states numbers and cites nothing by
