@@ -59,8 +59,12 @@ export async function onRequest(context) {
   const url = new URL(request.url);
   const segs = Array.isArray(params.path) ? params.path : [params.path].filter(Boolean);
 
-  // anything that is not a plain file name is not a pack
-  if (!segs.length || segs.length > 2 || !segs.every((s) => NAME_OK.test(s))) {
+  // Deep paths must REACH THE GATE, not fall past it. The old limit of two segments answered
+  // 404 for /paid-packs/lessons/<subject>/ch<N>/L1_EN.pdf, which then fell through to the static
+  // layer - safe only while the static layer cannot find those files, and a leak the day a
+  // deploy makes them findable. A malformed segment is still a 404; a well-formed deep path is
+  // now refused by the session check like every other paid path.
+  if (!segs.length || segs.length > 6 || !segs.every((s) => NAME_OK.test(s))) {
     return new Response('not found', { status: 404, headers: { 'cache-control': 'no-store' } });
   }
 

@@ -9,7 +9,19 @@ async function assetMap(tag,tok,idx){
   const r=await fetch("https://api.github.com/repos/"+REPO+"/releases/tags/"+tag,{headers:{authorization:"Bearer "+tok,accept:"application/vnd.github+json","user-agent":"mye-med"}});
   if(!r.ok) return null;
   const j=await r.json();
-  const m=new Map((j.assets||[]).map(a=>[a.name,a.id]));
+  /* The release object carries only the first page of assets, and this release has 300+.
+     A name that fell outside that page resolved to a 404 even though the asset existed, so the
+     map is built by walking every page until the list ends. */
+  const m=new Map();
+  for(let page=1;page<=20;page++){
+    const pr=await fetch("https://api.github.com/repos/"+REPO+"/releases/"+j.id+"/assets?per_page=100&page="+page,
+      {headers:{authorization:"Bearer "+tok,accept:"application/vnd.github+json","user-agent":"mye-med"}});
+    if(!pr.ok) break;
+    const list=await pr.json();
+    if(!Array.isArray(list)||!list.length) break;
+    for(const a of list) m.set(a.name,a.id);
+    if(list.length<100) break;
+  }
   cache.set(key,{at:Date.now(),map:m});
   return m;
 }

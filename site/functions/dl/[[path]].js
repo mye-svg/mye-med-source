@@ -195,6 +195,47 @@ export async function onRequest(context) {
     });
   }
 
+  // Superseded names resolve BEFORE the map lookup: they are not rows in the map and never
+  // will be, so a map miss must not 404 them. Both redirect to a NAME, and the client
+  // re-requests it, so every rule below still runs on the request that serves bytes.
+  // Superseded /dl/ lesson names: the door once carried the same lesson under two numberings.
+  const DLALIAS = {
+    'msk-ch1-p3-L27.pdf': 'msk-ch1-p3-L9.pdf',
+  };
+  if (DLALIAS[name]) {
+    return new Response(null, {
+      status: 308,
+      headers: { location: '/dl/' + encodeURIComponent(DLALIAS[name]), 'cache-control': 'public, max-age=300', 'x-robots-tag': 'noindex, nofollow' },
+    });
+  }
+
+  const ALIAS = {
+    'MYE-pharm-ch1-v2.pdf': ['pharm', 1],
+    'MYE-pharm-ch1-v3.pdf': ['pharm', 1],
+    'MYE-pharm-ch2.pdf': ['pharm', 2],
+    'PAT-ch1-Cell-Injury-and-Cell-Death.pdf': ['pat', 1],
+    'PAT-ch3-Neoplasia.pdf': ['pat', 3],
+    'PAT-ch4-Haemodynamic-Disorders.pdf': ['pat', 4],
+  };
+  if (ALIAS[name]) {
+    try {
+      const [asub, achn] = ALIAS[name];
+      const br = await env.ASSETS.fetch(new URL('/notes/books.json', url.origin).toString());
+      if (br.ok) {
+        const bj = await br.json();
+        const sj = (bj.subjects || []).find((x) => String(x.id) === asub);
+        const ch = sj && (sj.chapters || []).find((c) => +c.n === +achn);
+        const cur = ch && ch.f ? String(ch.f).split('/').pop() : '';
+        if (cur && cur !== name) {
+          return new Response(null, {
+            status: 308,
+            headers: { location: '/notes/' + encodeURIComponent(cur), 'cache-control': 'public, max-age=300', 'x-robots-tag': 'noindex, nofollow' },
+          });
+        }
+      }
+    } catch (e) { /* fall through: an unreadable catalogue must not break a download */ }
+  }
+
   const part = map[name];
   if (!part) {
     return new Response('Not found', {
@@ -215,6 +256,46 @@ export async function onRequest(context) {
     }
   }
 
+  // A superseded name is a redirect, not a second copy. The map authorises a NAME for a
+  // subject and the bytes come from dl/<name>, so the map cannot say "old name, current
+  // bytes"; a student following an old link keeps the old build otherwise. The target is
+  // resolved at request time from notes/books.json - the catalogue of record - so when a
+  // chapter moves from v3 to v4 the redirect follows it instead of becoming the next stale
+  // name. It sits AFTER the paid check on purpose: a caller who is refused never learns the
+  // current name. A failed lookup falls through to the normal path, never to a redirect.
+  // ONE OBJECT, MANY NAMES. Every notes chapter is served from notes/. The dl/ folder held a
+  // second copy that a republish never touched, and ten chapters diverged because of it: a
+  // student following a dl/ link read a book of a different length than the catalogue described.
+  // So a name the catalogue of record lists under notes/ is redirected there, after the paid
+  // check, and dl/ stops holding a copy anybody reads.
+  try {
+    const nr = await env.ASSETS.fetch(new URL('/notes/books.json', url.origin).toString());
+    if (nr.ok) {
+      const nb = await nr.json();
+      let isNotes = false;
+      for (const s of (nb.subjects || [])) {
+        for (const c of (s.chapters || [])) {
+          if (c && c.f && String(c.f).split('/').pop() === name) { isNotes = true; break; }
+        }
+        if (isNotes) break;
+      }
+      if (isNotes) {
+        return new Response(null, {
+          status: 308,
+          headers: {
+            location: '/notes/' + encodeURIComponent(name),
+            'content-disposition': 'inline',
+            'cache-control': 'no-store',
+            'x-robots-tag': 'noindex, nofollow',
+          },
+        });
+      }
+    }
+  } catch (e) { /* a failed lookup falls through to the normal path, never to a redirect */ }
+
+  // Superseded names, resolved from the catalogue of record rather than from a hardcoded
+  // target: the entry names the SUBJECT and CHAPTER, and the current file is whatever
+  // books.json says for that chapter today. Move to v4 and this follows, with no edit here.
   // A paid file's bytes are not kept in the free tree: they live under /paid-packs/dl/,
   // which nothing serves without a paying token. This route reads them from there after the
   // check above, so a paying student still downloads, and a future route change or a listing
@@ -238,6 +319,18 @@ export async function onRequest(context) {
         res = await env.ASSETS.fetch(new URL('/paid-packs/dl/' + encodeURIComponent(name), url.origin).toString());
       } catch (e) {
         res = null;
+      }
+      // Second hop, 16 Dec 2026: 18 of the 51 paid names have no copy under /paid-packs/dl/
+      // and all 18 are still in the /dl/ root, so the first hop alone turned those into the
+      // 500 below - a paying student owed a file, told "we owe you a file". /dl/* is routed
+      // through this function, so the root is only reachable past the session check above;
+      // reading it here does not expose it, and this line runs only after isActive() passed.
+      if (!res || !res.ok) {
+        try {
+          res = await env.ASSETS.fetch(new URL('/dl/' + encodeURIComponent(name), url.origin).toString());
+        } catch (e) {
+          res = null;
+        }
       }
       if (!res) res = new Response('', { status: 404 });
     }

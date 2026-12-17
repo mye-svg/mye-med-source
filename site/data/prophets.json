@@ -1,1 +1,484 @@
-{"updated": "2026-11-27", "groups": [{"id": "adam", "ar": "آدم", "en": "Adam"}, {"id": "idris", "ar": "إدريس", "en": "Idris"}, {"id": "nuh", "ar": "نوح", "en": "Nuh"}, {"id": "hud", "ar": "هود", "en": "Hud"}, {"id": "salih", "ar": "صالح", "en": "Salih"}, {"id": "ibrahim", "ar": "إبراهيم", "en": "Ibrahim"}, {"id": "lut", "ar": "لوط", "en": "Lut"}, {"id": "ismail", "ar": "إسماعيل", "en": "Ismail"}, {"id": "ishaq", "ar": "إسحاق", "en": "Ishaq"}, {"id": "yaqub", "ar": "يعقوب", "en": "Yaqub"}, {"id": "yusuf", "ar": "يوسف", "en": "Yusuf"}, {"id": "ayyub", "ar": "أيوب", "en": "Ayyub"}, {"id": "shuaib", "ar": "شعيب", "en": "Shuaib"}, {"id": "musa", "ar": "موسى وهارون", "en": "Musa and Harun"}, {"id": "dawud", "ar": "داود", "en": "Dawud"}, {"id": "sulayman", "ar": "سليمان", "en": "Sulayman"}, {"id": "yunus", "ar": "يونس", "en": "Yunus"}, {"id": "zakariya", "ar": "زكريا ويحيى", "en": "Zakariya and Yahya"}, {"id": "isa", "ar": "عيسى", "en": "Isa"}, {"id": "muhammad", "ar": "السيرة النبوية (محمد ﷺ)", "en": "Seerah (Muhammad ﷺ)"}], "episodes": [{"g": "muhammad", "n": 1, "ar": "السيرة النبوية 1: من المولد إلى غار حراء", "en": "Seerah 1: From the birth to the cave of Hira", "dur": "8:19", "size_mb": 35.7, "url": "https://github.com/mye-svg/mye-med/releases/download/prophets-v1/seerah-ep01-mawlid.mp4", "src_ar": "القرآن الكريم، تفسير ابن كثير، تاريخ الطبري، الأحاديث الصحيحة", "src_en": "Quran, Ibn Kathir, Tabari, authentic (sahih) hadith"}, {"g": "adam", "n": 1, "ar": "قصص الأنبياء — آدم عليه السلام، أبو البشر", "en": "Prophet stories: Adam, the father of mankind", "dur": "6:51", "size_mb": 30.2, "url": "https://github.com/mye-svg/mye-med/releases/download/prophets-v1/anbiya-adam-ep01-v2.mp4", "src_ar": "القرآن الكريم، تفسير ابن كثير، صحيح البخاري، صحيح مسلم، سنن الترمذي، صحيح ابن حبان. تلاوة الآيات: مشاري راشد العفاسي (everyayah.com)", "src_en": "Quran, Ibn Kathir, Sahih al-Bukhari, Sahih Muslim, Sunan al-Tirmidhi, Sahih Ibn Hibban. Recitation: Mishary Rashid Alafasy (everyayah.com)"}, {"g": "idris", "n": 1, "ar": "قصص الأنبياء — إدريس عليه السلام، الصديق النبي", "en": "Prophet stories: Idris, the truthful prophet", "dur": "5:10", "size_mb": 26.5, "url": "https://github.com/mye-svg/mye-med/releases/download/prophets-v1/anbiya-idris-ep01.mp4", "src_ar": "المصادر معروضة على الشاشة في نهاية الفيديو. تلاوة الآيات: مشاري راشد العفاسي (everyayah.com)", "src_en": "Sources are shown on screen in the video. Recitation: Mishary Rashid Alafasy (everyayah.com)"}], "planned": 35}
+{
+ "updated": "2026-12-03",
+ "groups": [
+  {
+   "id": "adam",
+   "ar": "آدم",
+   "en": "Adam"
+  },
+  {
+   "id": "idris",
+   "ar": "إدريس",
+   "en": "Idris"
+  },
+  {
+   "id": "nuh",
+   "ar": "نوح",
+   "en": "Nuh"
+  },
+  {
+   "id": "hud",
+   "ar": "هود",
+   "en": "Hud"
+  },
+  {
+   "id": "salih",
+   "ar": "صالح",
+   "en": "Salih"
+  },
+  {
+   "id": "ibrahim",
+   "ar": "إبراهيم",
+   "en": "Ibrahim"
+  },
+  {
+   "id": "lut",
+   "ar": "لوط",
+   "en": "Lut"
+  },
+  {
+   "id": "ismail",
+   "ar": "إسماعيل",
+   "en": "Ismail"
+  },
+  {
+   "id": "ishaq",
+   "ar": "إسحاق",
+   "en": "Ishaq"
+  },
+  {
+   "id": "yaqub",
+   "ar": "يعقوب",
+   "en": "Yaqub"
+  },
+  {
+   "id": "yusuf",
+   "ar": "يوسف",
+   "en": "Yusuf"
+  },
+  {
+   "id": "ayyub",
+   "ar": "أيوب",
+   "en": "Ayyub"
+  },
+  {
+   "id": "shuaib",
+   "ar": "شعيب",
+   "en": "Shuaib"
+  },
+  {
+   "id": "musa",
+   "ar": "موسى وهارون",
+   "en": "Musa and Harun"
+  },
+  {
+   "id": "dawud",
+   "ar": "داود",
+   "en": "Dawud"
+  },
+  {
+   "id": "sulayman",
+   "ar": "سليمان",
+   "en": "Sulayman"
+  },
+  {
+   "id": "yunus",
+   "ar": "يونس",
+   "en": "Yunus"
+  },
+  {
+   "id": "zakariya",
+   "ar": "زكريا ويحيى",
+   "en": "Zakariya and Yahya"
+  },
+  {
+   "id": "isa",
+   "ar": "عيسى",
+   "en": "Isa"
+  },
+  {
+   "id": "muhammad",
+   "ar": "السيرة النبوية (محمد ﷺ)",
+   "en": "Seerah (Muhammad ﷺ)"
+  }
+ ],
+ "episodes": [
+  {
+   "g": "muhammad",
+   "n": 1,
+   "ar": "السيرة النبوية 1: من المولد إلى غار حراء",
+   "en": "Seerah 1: From the birth to the cave of Hira",
+   "dur": "8:19",
+   "size_mb": 35.7,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=seerah-ep01-mawlid.mp4",
+   "src_ar": "القرآن الكريم، تفسير ابن كثير، تاريخ الطبري، الأحاديث الصحيحة",
+   "src_en": "Quran, Ibn Kathir, Tabari, authentic (sahih) hadith"
+  },
+  {
+   "g": "adam",
+   "n": 1,
+   "ar": "قصص الأنبياء — آدم عليه السلام، أبو البشر",
+   "en": "Prophet stories: Adam, the father of mankind",
+   "dur": "6:51",
+   "size_mb": 30.2,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-adam-ep01-v2.mp4",
+   "src_ar": "القرآن الكريم، تفسير ابن كثير، صحيح البخاري، صحيح مسلم، سنن الترمذي، صحيح ابن حبان. تلاوة الآيات: مشاري راشد العفاسي (everyayah.com)",
+   "src_en": "Quran, Ibn Kathir, Sahih al-Bukhari, Sahih Muslim, Sunan al-Tirmidhi, Sahih Ibn Hibban. Recitation: Mishary Rashid Alafasy (everyayah.com)"
+  },
+  {
+   "g": "idris",
+   "n": 1,
+   "ar": "قصص الأنبياء — إدريس عليه السلام، الصديق النبي",
+   "en": "Prophet stories: Idris, the truthful prophet",
+   "dur": "5:10",
+   "size_mb": 26.5,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-idris-ep01.mp4",
+   "src_ar": "المصادر معروضة على الشاشة في نهاية الفيديو. تلاوة الآيات: مشاري راشد العفاسي (everyayah.com)",
+   "src_en": "Sources are shown on screen in the video. Recitation: Mishary Rashid Alafasy (everyayah.com)"
+  },
+  {
+   "g": "nuh",
+   "n": 1,
+   "ar": "قصص الأنبياء — نوح عليه السلام — الحلقة الأولى: الدعوة",
+   "en": "Prophet stories: Nuh, episode 1: The call",
+   "dur": "8:48",
+   "size_mb": 13.5,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-nuh-ep01.mp4",
+   "src_ar": "القرآن الكريم (العنكبوت ١٤؛ نوح ١–١٢؛ هود ٢٧–٤٠)، تفسير ابن كثير، صحيح البخاري (٤٩٢٠)، ابن حبان (٦١٩٠) عن أبي أمامة، وابن كثير في البداية والنهاية عن ابن عباس. تلاوة الآيات: مشاري راشد العفاسي (everyayah.com)",
+   "src_en": "Quran (29:14; 71:1-12; 11:27-40), Ibn Kathir, Sahih al-Bukhari (4920), Ibn Hibban (6190) from Abu Umamah, Ibn Kathir in al-Bidaya wa al-Nihaya from Ibn Abbas. Recitation: Mishary Rashid Alafasy (everyayah.com)"
+  },
+  {
+   "g": "nuh",
+   "n": 2,
+   "ar": "قصص الأنبياء — نوح عليه السلام — الحلقة الثانية: الطوفان (١/٢)",
+   "en": "Prophet stories: Nuh, episode 2: The flood (1/2)",
+   "dur": "9:04",
+   "size_mb": 12.0,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-nuh-ep02-p1.mp4",
+   "src_ar": "القرآن الكريم (الشعراء ١١٧–١١٨؛ هود ٣٦–٤٤؛ القمر ١٠–١٤؛ المؤمنون ٢٧؛ التحريم ١٠؛ نوح ٢٦–٢٨)، تفسير ابن كثير (هود ٤٠، ٤٣، ٤٤)، صحيح البخاري (٣٣٤٠) ومسلم (١٩٤). تلاوة الآيات: ياسر الدوسري",
+   "src_en": "Quran (26:117-118; 11:36-44; 54:10-14; 23:27; 66:10; 71:26-28), Ibn Kathir (11:40, 43, 44), Sahih al-Bukhari (3340) and Muslim (194). Recitation: Yasser Al-Dosari"
+  },
+  {
+   "g": "nuh",
+   "n": 3,
+   "ar": "قصص الأنبياء — نوح عليه السلام — الحلقة الثانية: الطوفان (٢/٢)",
+   "en": "Prophet stories: Nuh, episode 2: The flood (2/2)",
+   "dur": "4:40",
+   "size_mb": 6.0,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-nuh-ep02-p2.mp4",
+   "src_ar": "القرآن الكريم (هود ٤٤–٤٨؛ العنكبوت ١٥؛ القمر ١٥؛ الصافات ٧٥–٧٩؛ الإسراء ٣)، تفسير ابن كثير (هود ٤٤)، صحيح البخاري ومسلم. تلاوة الآيات: ياسر الدوسري",
+   "src_en": "Quran (11:44-48; 29:15; 54:15; 37:75-79; 17:3), Ibn Kathir (11:44), Sahih al-Bukhari and Muslim. Recitation: Yasser Al-Dosari"
+  },
+  {
+   "g": "hud",
+   "n": 1,
+   "ar": "قصص الأنبياء — هود عليه السلام — الحلقة الأولى: عاد وقوتهم",
+   "en": "Prophet stories: Hud, episode 1: Ad and their power",
+   "dur": "10:07",
+   "size_mb": 13.1,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-hud-ep01-v3.mp4",
+   "src_ar": "القرآن الكريم (الأعراف ٦٥–٧٠؛ هود ٥٠–٥٦؛ الفجر ٦–٨؛ فصلت ١٥؛ الشعراء ١٢٣–١٣٥)، تفسير ابن كثير. تلاوة الآيات: ياسر الدوسري",
+   "src_en": "Quran (7:65-70; 11:50-56; 89:6-8; 41:15; 26:123-135), Ibn Kathir. Recitation: Yasser Al-Dosari"
+  },
+  {
+   "g": "hud",
+   "n": 2,
+   "ar": "قصص الأنبياء — هود عليه السلام — الحلقة الثانية: الريح العقيم",
+   "en": "Prophet stories: Hud, episode 2: The barren wind",
+   "dur": "11:36",
+   "size_mb": 14.3,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-hud-ep02-v2.mp4",
+   "src_ar": "القرآن الكريم (الأحقاف ٢١–٢٦؛ هود ٥٧–٦٠؛ الحاقة ٦–٨؛ القمر ١٨–٢٠؛ فصلت ١٦)، تفسير ابن كثير، صحيح البخاري (٤٨٢٩). تلاوة الآيات: ياسر الدوسري",
+   "src_en": "Quran (46:21-26; 11:57-60; 69:6-8; 54:18-20; 41:16), Ibn Kathir, Sahih al-Bukhari (4829). Recitation: Yasser Al-Dosari"
+  },
+  {
+   "g": "salih",
+   "n": 1,
+   "ar": "قصص الأنبياء — صالح عليه السلام — الحلقة الأولى: ناقة الله",
+   "en": "Prophet stories: Salih, episode 1: The she-camel of Allah",
+   "dur": "8:55",
+   "size_mb": 11.1,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-salih-ep01.mp4",
+   "src_ar": "القرآن الكريم (الأعراف، الشعراء، القمر، الشمس، هود)، تفسير ابن كثير، صحيح البخاري (٣٣٧٧ و٤٩٤٢). تلاوة الآيات: ياسر الدوسري",
+   "src_en": "Quran (Al-A'raf, Ash-Shu'ara, Al-Qamar, Ash-Shams, Hud), Ibn Kathir, Sahih al-Bukhari (3377 and 4942). Recitation: Yasser Al-Dosari"
+  },
+  {
+   "g": "salih",
+   "n": 2,
+   "ar": "قصص الأنبياء — صالح عليه السلام — الحلقة الثانية: الصيحة",
+   "en": "Prophet stories: Salih, episode 2: The cry",
+   "dur": "9:43",
+   "size_mb": 12.1,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-salih-ep02.mp4",
+   "src_ar": "القرآن الكريم (النمل، هود، القمر، فصلت، الأعراف، الحجر)، تفسير ابن كثير، صحيح البخاري (٤٤١٩). تلاوة الآيات: ياسر الدوسري",
+   "src_en": "Quran (An-Naml, Hud, Al-Qamar, Fussilat, Al-A'raf, Al-Hijr), Ibn Kathir, Sahih al-Bukhari (4419). Recitation: Yasser Al-Dosari"
+  },
+  {
+   "g": "ibrahim",
+   "n": 1,
+   "ar": "قصص الأنبياء — إبراهيم عليه السلام — الحلقة الأولى",
+   "en": "Prophet stories: Ibrahim, episode 1",
+   "dur": "12:06",
+   "size_mb": 13.4,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-ibrahim-ep01.mp4"
+  },
+  {
+   "g": "lut",
+   "n": 1,
+   "ar": "قصص الأنبياء — لوط عليه السلام — الحلقة الأولى",
+   "en": "Prophet stories: Lut, episode 1",
+   "dur": "10:07",
+   "size_mb": 10.9,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-lut-ep01.mp4",
+   "src_ar": "القرآن الكريم (الآيات في الفيديو، تلاوة من everyayah)، تفسير ابن كثير",
+   "src_en": "Quran (verses shown in the video, recitation from everyayah), Ibn Kathir"
+  },
+  {
+   "g": "ismail",
+   "n": 1,
+   "ar": "قصص الأنبياء — إسماعيل عليه السلام — الحلقة الأولى",
+   "en": "Prophet stories: Ismail, episode 1",
+   "dur": "9:46",
+   "size_mb": 10.7,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-ismail-ep01.mp4",
+   "src_ar": "القرآن الكريم (الآيات في الفيديو، تلاوة من everyayah)، صحيح البخاري (٣٣٦٤)، تفسير ابن كثير",
+   "src_en": "Quran (verses shown in the video, recitation from everyayah), Sahih al-Bukhari (3364), Ibn Kathir"
+  },
+  {
+   "g": "ishaq",
+   "n": 1,
+   "ar": "قصص الأنبياء — إسحاق عليه السلام — الحلقة الأولى",
+   "en": "Prophet stories: Ishaq, episode 1",
+   "dur": "9:48",
+   "size_mb": 10.7,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-ishaq-ep01.mp4",
+   "src_ar": "القرآن الكريم، تفسير ابن كثير، تلاوة: ياسر الدوسري",
+   "src_en": "Quran, Ibn Kathir tafsir, recitation: Yasser Al-Dosari"
+  },
+  {
+   "g": "yaqub",
+   "n": 1,
+   "ar": "قصص الأنبياء — يعقوب عليه السلام — الحلقة الأولى",
+   "en": "Prophet stories: Yaqub, episode 1",
+   "dur": "12:20",
+   "size_mb": 13.5,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-yaqub-ep01.mp4",
+   "src_ar": "القرآن الكريم، تفسير ابن كثير، تلاوة: ياسر الدوسري",
+   "src_en": "Quran, Ibn Kathir tafsir, recitation: Yasser Al-Dosari"
+  },
+  {
+   "g": "yusuf",
+   "n": 1,
+   "ar": "قصص الأنبياء — يوسف عليه السلام — الحلقة الأولى",
+   "en": "Prophet stories: Yusuf, episode 1",
+   "dur": "11:35",
+   "size_mb": 12.6,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-yusuf-ep01.mp4",
+   "src_ar": "القرآن الكريم، تفسير ابن كثير، حديث البخاري، تلاوة: ياسر الدوسري",
+   "src_en": "Quran, Ibn Kathir tafsir, Bukhari hadith, recitation: Yasser Al-Dosari"
+  },
+  {
+   "g": "ayyub",
+   "n": 1,
+   "ar": "قصص الأنبياء — أيوب عليه السلام — الحلقة الأولى",
+   "en": "Prophet stories: Ayyub, episode 1",
+   "dur": "10:19",
+   "size_mb": 11.6,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-ayyub-ep01-v2.mp4",
+   "src_ar": "القرآن الكريم، تفسير ابن كثير، تلاوة: ياسر الدوسري",
+   "src_en": "Quran, Ibn Kathir tafsir, recitation: Yasser Al-Dosari"
+  },
+  {
+   "g": "shuaib",
+   "n": 1,
+   "ar": "قصص الأنبياء — شعيب عليه السلام — الحلقة الأولى",
+   "en": "Prophet stories: Shuaib, episode 1",
+   "dur": "10:10",
+   "size_mb": 11.6,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-shuaib-ep01-v2.mp4"
+  },
+  {
+   "g": "musa",
+   "n": 1,
+   "ar": "قصص الأنبياء — موسى وهارون عليهما السلام — الحلقة الأولى",
+   "en": "Prophet stories: Musa and Harun, episode 1",
+   "dur": "9:48",
+   "size_mb": 10.5,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-musa-ep01-v2.mp4"
+  },
+  {
+   "g": "dawud",
+   "n": 1,
+   "ar": "قصص الأنبياء — داود عليه السلام — الحلقة الأولى",
+   "en": "Prophet stories: Dawud, episode 1",
+   "dur": "11:05",
+   "size_mb": 12.6,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-dawud-ep01-v3.mp4"
+  },
+  {
+   "g": "sulayman",
+   "n": 1,
+   "ar": "قصص الأنبياء — سليمان عليه السلام — الحلقة الأولى",
+   "en": "Prophet stories: Sulayman, episode 1",
+   "dur": "12:23",
+   "size_mb": 14.0,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-sulayman-ep01-v3.mp4"
+  },
+  {
+   "g": "yunus",
+   "n": 1,
+   "ar": "قصص الأنبياء — يونس عليه السلام — الحلقة الأولى",
+   "en": "Prophet stories: Yunus, episode 1",
+   "dur": "9:47",
+   "size_mb": 10.3,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-yunus-ep01-v2.mp4"
+  },
+  {
+   "g": "zakariya",
+   "n": 1,
+   "ar": "قصص الأنبياء — زكريا ويحيى عليهما السلام — الحلقة الأولى",
+   "en": "Prophet stories: Zakariya and Yahya, episode 1",
+   "dur": "10:19",
+   "size_mb": 11.2,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-zakariya-ep01.mp4"
+  },
+  {
+   "g": "isa",
+   "n": 1,
+   "ar": "قصص الأنبياء — ميلاد عيسى عليه السلام — الحلقة الأولى",
+   "en": "Prophet stories: the birth of Isa, episode 1",
+   "dur": "12:28",
+   "size_mb": 13.8,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-isa-ep01.mp4"
+  },
+  {
+   "g": "muhammad",
+   "n": "1+",
+   "ar": "السيرة النبوية 1: من المولد إلى غار حراء (النسخة الموسعة)",
+   "en": "Seerah 1: From the birth to the cave of Hira (extended version)",
+   "dur": "12:15",
+   "size_mb": 17.3,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=seerah-ep1-extended.mp4",
+   "src_ar": "القرآن الكريم، تفسير ابن كثير، تاريخ الطبري، الأحاديث الصحيحة",
+   "src_en": "Quran, Ibn Kathir, Tabari, authentic (sahih) hadith"
+  },
+  {
+   "g": "ibrahim",
+   "n": 2,
+   "ar": "إبراهيم، الحلقة الثانية: النار والكعبة",
+   "en": "Ibrahim, episode 2: The fire and the Kaaba",
+   "dur": "9:38",
+   "size_mb": 10.0,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-ibrahim-ep02.mp4",
+   "src_ar": "القرآن الكريم، صحيح البخاري ومسلم، ابن كثير (البداية والنهاية وتفسير القرآن العظيم)",
+   "src_en": "Quran, Sahih al-Bukhari and Muslim, Ibn Kathir"
+  },
+  {
+   "g": "ishaq",
+   "n": 2,
+   "ar": "إسحاق، الحلقة الثانية: البشرى والصفوة",
+   "en": "Ishaq, episode 2: The glad tidings and the chosen",
+   "dur": "9:14",
+   "size_mb": 9.7,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-ishaq-ep02.mp4",
+   "src_ar": "القرآن الكريم، صحيح البخاري ومسلم، ابن كثير (البداية والنهاية)",
+   "src_en": "Quran, Sahih al-Bukhari and Muslim, Ibn Kathir (Al-Bidaya wa al-Nihaya)"
+  },
+  {
+   "g": "yusuf",
+   "n": 2,
+   "ar": "يوسف، الحلقة الثانية: السجن والملك",
+   "en": "Yusuf, episode 2: The prison and the king",
+   "dur": "10:28",
+   "size_mb": 11.0,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-yusuf-ep02.mp4",
+   "src_ar": "القرآن الكريم (سورة يوسف)، صحيح البخاري ومسلم، ابن كثير (البداية والنهاية)",
+   "src_en": "Quran (Surat Yusuf), Sahih al-Bukhari and Muslim, Ibn Kathir (Al-Bidaya wa al-Nihaya)"
+  },
+  {
+   "g": "isa",
+   "n": 2,
+   "ar": "عيسى، الحلقة الثانية: الرسالة والرفع",
+   "en": "Isa, episode 2: The message and the ascension",
+   "dur": "10:01",
+   "size_mb": 10.5,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-isa-ep02.mp4",
+   "src_ar": "القرآن الكريم، صحيح البخاري ومسلم، ابن كثير (البداية والنهاية)",
+   "src_en": "Quran, Sahih al-Bukhari and Muslim, Ibn Kathir (Al-Bidaya wa al-Nihaya)"
+  },
+  {
+   "g": "muhammad",
+   "n": 2,
+   "ar": "السيرة النبوية 2: الوحي ودار الأرقم",
+   "en": "Seerah 2: The revelation and Dar al-Arqam",
+   "dur": "9:30",
+   "size_mb": 9.9,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=seerah-ep02-wahy.mp4",
+   "src_ar": "القرآن الكريم، صحيح البخاري ومسلم، سيرة ابن هشام، ابن كثير (البداية والنهاية)",
+   "src_en": "Quran, Sahih al-Bukhari and Muslim, Ibn Hisham (Sira), Ibn Kathir (Al-Bidaya wa al-Nihaya)"
+  },
+  {
+   "g": "sulayman",
+   "n": 2,
+   "ar": "سليمان، الحلقة الثانية: الجن والهدهد",
+   "en": "Sulayman, episode 2: The jinn and the hoopoe",
+   "dur": "9:25",
+   "size_mb": 9.85,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-sulayman-ep02.mp4",
+   "src_ar": "القرآن الكريم، الصحيحان، ابن كثير",
+   "src_en": "Quran, Sahih al-Bukhari and Muslim, Ibn Kathir"
+  },
+  {
+   "g": "dawud",
+   "n": 2,
+   "ar": "داود، الحلقة الثانية: المحراب والملك",
+   "en": "Dawud, episode 2: The mihrab and the kingdom",
+   "dur": "8:14",
+   "size_mb": 8.58,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-dawud-ep02.mp4",
+   "src_ar": "القرآن الكريم، الصحيحان، ابن كثير",
+   "src_en": "Quran, Sahih al-Bukhari and Muslim, Ibn Kathir"
+  },
+  {
+   "g": "yunus",
+   "n": 2,
+   "ar": "يونس، الحلقة الثانية: بطن الحوت والنجاة",
+   "en": "Yunus, episode 2: Inside the whale and deliverance",
+   "dur": "8:23",
+   "size_mb": 8.81,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-yunus-ep02.mp4"
+  },
+  {
+   "g": "ismail",
+   "n": 2,
+   "ar": "إسماعيل، الحلقة الثانية: زمزم والفداء",
+   "en": "Ismail, episode 2: Zamzam and the sacrifice",
+   "dur": "8:52",
+   "size_mb": 9.21,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-ismail-ep02.mp4"
+  },
+  {
+   "g": "zakariya",
+   "n": 2,
+   "ar": "يحيى عليه السلام: الحلقة الثانية",
+   "en": "Yahya, episode 2",
+   "dur": "10:51",
+   "size_mb": 11.28,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-zakariya-ep02.mp4",
+   "src_ar": "القرآن الكريم، الصحيحان، ابن كثير",
+   "src_en": "Quran, Sahih al-Bukhari and Muslim, Ibn Kathir"
+  },
+  {
+   "g": "musa",
+   "n": 2,
+   "ar": "موسى عليه السلام: الحلقة الثانية",
+   "en": "Musa, episode 2",
+   "dur": "10:12",
+   "size_mb": 10.62,
+   "url": "https://mye-med.pages.dev/gha?t=prophets-v1&f=anbiya-musa-ep02.mp4",
+   "src_ar": "القرآن الكريم، الصحيحان، ابن كثير",
+   "src_en": "Quran, Sahih al-Bukhari and Muslim, Ibn Kathir"
+  }
+ ],
+ "planned": 36
+}

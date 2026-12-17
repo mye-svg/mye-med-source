@@ -32,6 +32,14 @@
     return '';
   }
 
+  /* The app stores the session in localStorage.mmAuth as {token,user}. token() above looks in
+     other keys and always came back empty, so the price screen offered a sign-in button to
+     visitors who were already signed in. This is a display check only: it does not change what
+     the gate does. */
+  function authUser() {
+    try { var a = JSON.parse(localStorage.getItem('mmAuth') || 'null'); return !!(a && a.user); } catch (e) { return false; }
+  }
+
   function loadPaid() {
     if (paidKeys) return Promise.resolve(paidKeys);
     if (paidLoading) return paidLoading;
@@ -65,11 +73,40 @@
     var order = ['month', 'term', 'year'];
     var rows = order.filter(function (k) { return p[k]; }).map(function (k) {
       var x = p[k];
-      return '<div style="display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.12);padding:10px 0">'
+      return '<div data-plan="' + esc(k) + '" style="display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.12);padding:10px 0;cursor:pointer;border-radius:8px">'
         + '<b>' + esc(x.ar || k) + '</b><span>' + esc(x.price) + ' جنيه / ' + esc(x.days) + ' يوم</span></div>';
     }).join('');
     if (!rows) return '<div style="padding:12px 0;color:#fbbf24">' + esc((cfg && cfg.note) || 'غير متاح دلوقتي.') + '</div>';
     return rows;
+  }
+
+
+  /* The price rows are the only place on this screen where a plan can be pointed at. Selecting
+     one writes the same mmPayIntent the wall reads, so the wall opens on that plan instead of
+     on its month default. */
+  function bindPlans() {
+    try {
+      var el = document.getElementById('trialScreen'); if (!el) return;
+      var cur = null; try { var i = JSON.parse(localStorage.getItem('mmPayIntent') || 'null'); cur = i && i.plan; } catch (e) {}
+      var rows = el.querySelectorAll('[data-plan]');
+      function paint() {
+        for (var n = 0; n < rows.length; n++) {
+          var on = rows[n].getAttribute('data-plan') === cur;
+          rows[n].style.background = on ? 'rgba(45,212,191,.16)' : '';
+          rows[n].style.padding = '10px 8px';
+        }
+      }
+      for (var n = 0; n < rows.length; n++) {
+        (function (row) {
+          row.onclick = function () {
+            cur = row.getAttribute('data-plan');
+            try { localStorage.setItem('mmPayIntent', JSON.stringify({ plan: cur, ts: Date.now() })); } catch (e) {}
+            paint();
+          };
+        })(rows[n]);
+      }
+      paint();
+    } catch (e) {}
   }
 
   var BASE = 'display:block;width:100%;box-sizing:border-box;margin:0 0 12px;padding:16px 18px;border-radius:14px;font-family:inherit;font-size:17px;line-height:1.25;text-align:center;cursor:pointer;';
@@ -78,26 +115,46 @@
   var BTN3 = 'display:block;width:100%;box-sizing:border-box;margin:2px 0 0;padding:12px;background:transparent!important;border:0!important;color:#94a3b8!important;font-family:inherit;font-size:15px;text-decoration:underline;cursor:pointer;';
   function priceScreen(cfg, note, kind, retry) {
     var isPart = kind === 'part';
-    var signed = !!token();
-    var el = screen('<h2 style="margin:0 0 6px">' + (isPart ? 'الجزء ده للمشتركين' : 'بنك الأسئلة — للمشتركين') + '</h2>'
+    var signed = !!token() || !!authUser();
+    /* One surface at a time: if the pay wall is up, it goes away before the price
+       screen draws, so the wall can never cover this screen. */
+    try { var _pw = document.getElementById('mmPW'); if (_pw) { var _pc = document.getElementById('mmPClose'); if (_pc) _pc.click(); else _pw.parentNode.removeChild(_pw); } } catch (e) {}
+    var el = screen('<h2 style="margin:0 0 6px;color:#e6f1ef">' + (isPart ? 'الجزء ده للمشتركين' : 'بنك الأسئلة — للمشتركين') + '</h2>'
       + (cfg && cfg.unavailable ? '' : '<p style="opacity:.85;margin:0 0 14px">'
           + (isPart ? 'الجزء ده بيتفتح باشتراك. باقي المكتبة مجانية، وأول أسبوع علينا.'
                     : 'المكتبة مجانية بالكامل. بنك الأسئلة بشرح كل سؤال بيتفتح باشتراك، وأول أسبوع علينا.') + '</p>')
       + (note ? '<p style="color:#fbbf24;margin:0 0 12px">' + esc(note) + '</p>' : '')
+      + '<p id="trialWallet" style="display:none;color:#e6f1ef;margin:0 0 12px;font-weight:800;font-size:18px"></p>'
       + plansHTML(cfg)
       + '<div style="margin-top:18px">'
-      + (signed
-          ? '<button id="trialStart" style="' + BTN + '">ابدأ الأسبوع المجاني</button>'
-          : '<button id="trialSignin" style="' + BTN + '">سجّل الدخول / اعمل حساب</button>')
+      + '<button id="trialStart" style="' + BTN + '">ابدأ الأسبوع المجاني</button>'
+      + (signed ? '' : '<button id="trialSignin" style="' + BTN2 + '">سجّل الدخول / اعمل حساب</button>')
       + '<button id="trialSub" style="' + BTN2 + '">اشترك</button>'
       + '<button id="trialBack" style="' + BTN3 + '">رجوع</button>'
       + '</div><p id="trialMsg" style="color:#fbbf24;margin:10px 0 0;min-height:20px"></p><p id="trialSubMsg" style="color:#e2e8f0;background:rgba(15,118,110,.25);border:1px solid rgba(45,212,191,.5);border-radius:12px;padding:12px;margin:10px 0 0;font-size:14.5px;line-height:1.7;display:none"></p>');
     var q = function (id) { return el.querySelector('#' + id); };
     var msg = function (t) { var m = q('trialMsg'); if (m) m.textContent = t; };
+    /* The number is public - the auth worker serves it to anonymous callers - so read that
+       source here rather than /pay/config, which returns an empty wallet. The two walls must
+       never disagree about where a student sends money. */
+    try {
+      fetch('https://mye-med-auth.mye-med.workers.dev/api/pay/public', { cache: 'no-store' })
+        .then(function (r) { return r.json() })
+        .then(function (p) {
+          if (!p || !p.wallet) return;
+          var w = q('trialWallet');
+          if (w) { w.textContent = 'حوّل على فودافون كاش: ' + p.wallet; w.style.display = 'block'; }
+        }).catch(function () {});
+    } catch (e) {}
     // Close this overlay BEFORE routing. Routing under it left the new screen painted
     // underneath the price screen, so «اعمل حساب» looked like a dead button.
     var nav = function (o) { close(); if (window.__go) return window.__go(o); location.href = '/'; };
-    if (q('trialSignin')) q('trialSignin').onclick = function () { nav({ p: 'auth' }); };
+    if (q('trialSignin')) q('trialSignin').onclick = function () {
+      /* Carry a return path the way /sub's sign-in button does, or authSave has nowhere
+         to send the visitor and they end up on the account screen. */
+      try { var _u = new URL(location.href); _u.searchParams.set('back', '/sub'); history.replaceState(null, '', _u.pathname + _u.search + _u.hash); } catch (e) {}
+      nav({ p: 'auth' });
+    };
     if (q('trialSub')) q('trialSub').onclick = function () {
       // The subscribe flow already ships inside the app: the #mmPay wall in index.html
       // reads the plans from /pay/config, shows the Vodafone Cash number, takes «دفعت»
@@ -106,6 +163,9 @@
       // The standalone subscribe page, its own URL, a full page load: the whole button
       // area is one tap target and nothing is drawn under this overlay.
       close();
+      /* Finish the purchase where the plan is chosen and the wallet is shown: the in-app wall.
+         /sub stays as the fallback only if the wall is not on this build. */
+      try { if (typeof window.mmPayOpen === 'function') { window.mmPayOpen(); return } } catch (e) {}
       try { location.assign('/sub'); return } catch (e) {}
       // Only if the navigation itself is impossible: the in-app pay page is still there.
       if (typeof window.mmPayOpen === 'function') { try { window.mmPayOpen(); return } catch (e2) {} }
@@ -113,14 +173,21 @@
       if (sm) { sm.style.display = 'block';
         sm.textContent = 'الاشتراك بيتم بتحويل على فودافون كاش. سجّل الدخول الأول عشان يظهرلك رقم التحويل وخطوات الدفع وكود التفعيل.'; }
     };
+    bindPlans();
     if (q('trialBack')) q('trialBack').onclick = close;
     if (q('trialStart')) q('trialStart').onclick = function () {
+      if (!token()) { msg('سجّل الدخول الأول عشان تبدأ الأسبوع المجاني.'); nav({ p: 'auth' }); return; }
       var b = q('trialStart'); b.disabled = true; b.textContent = '...';
       fetch(API + '/trial/start', { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + token() }, body: JSON.stringify({ device: device() }) })
-        .then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }); })
+        .then(function (r) { return r.text().then(function (t) { var j = null; try { j = JSON.parse(t) } catch (e) {} return { s: r.status, j: j }; }); })
         .then(function (x) {
-          if (x.s === 200 && x.j.active) { close(); if (retry) retry(); return; }
+          if (x.s === 200 && x.j && x.j.active) { close(); if (retry) retry(); return; }
           b.disabled = false; b.textContent = 'ابدأ الأسبوع المجاني';
+          /* A stranger tapping the free week is signed out, so the request carries an empty
+             bearer and the worker answers 401. That is "sign in first", not a connection
+             problem - telling them the connection failed is wrong on the one control that
+             converts a stranger. */
+          if (x.s === 401) { msg('سجّل الدخول الأول عشان تبدأ الأسبوع المجاني.'); return; }
           msg(x.j && x.j.error === 'device_used' ? 'التجربة اتاخدت قبل كده على الجهاز ده.'
             : x.j && x.j.error === 'trial_used' ? 'تجربتك خلصت.' : 'مش قادرين نبدأ التجربة دلوقتي.');
         })

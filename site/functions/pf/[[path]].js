@@ -167,6 +167,48 @@ function paywallDenied() {
   });
 }
 
+// A part with no main document in either home - not inside the pack and not in the loose
+// folder beside it - answered 503 for a paid part and a "missing file" page for a free one.
+// A part whose lessons are served one file at a time (a paid part too big to merge) has no
+// main document at all, so the door becomes a contents page listing what the pack actually
+// carries. Additive: this runs only when the document is absent from both homes, so every
+// part that serves a document today is untouched. The lesson links go through /pf/ and /dl/,
+// which both check entitlement themselves, so a paid contents page shows the list and opens
+// nothing for a caller who is not paying.
+async function contentsPage(context, url, subj, ch, p, list, paidHit) {
+  const base = '/pf/' + subj + '/ch' + ch + '/p' + p + '/';
+  const enc = (n) => n.split('/').map(encodeURIComponent).join('/');
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const num = (n) => {
+    const m = n.match(/(\d+)(?=[^0-9]*$)/);
+    return m ? parseInt(m[1], 10) : 0;
+  };
+  const members = list
+    .filter((e) => /^lessons\/[^/]+\.pdf$/i.test(e.name))
+    .sort((a, b) => num(a.name) - num(b.name) || a.name.localeCompare(b.name));
+  const rows = members.map((e) => {
+    const label = e.name.split('/').pop().replace(/\.pdf$/i, '').replace(/[_-]+/g, ' ');
+    return '<li><a href="' + esc(base + enc(e.name)) + '">' + esc(label) + '</a></li>';
+  }).join('');
+  const title = esc(subj + ' - chapter ' + ch + ', part ' + p);
+  const body = members.length
+    ? '<p>' + members.length + ' lesson' + (members.length === 1 ? '' : 's') + ' in this part. Open one to read it.</p><ol>' + rows + '</ol>'
+    : '<p>This part has no lesson files yet.</p>';
+  const html = '<!doctype html><html lang="en"><head><meta charset="utf-8">' +
+    '<meta name="viewport" content="width=device-width, initial-scale=1">' +
+    '<meta name="robots" content="noindex, nofollow"><title>' + title + '</title>' +
+    '<style>body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;padding:24px;background:#0f1417;color:#e8f0ea}h1{font-size:19px;margin:0 0 4px}p{color:#b8cf9e;font-size:14px;margin:0 0 18px}ol{padding-left:22px;line-height:1.9}a{color:#c6ff00;text-decoration:none}a:hover{text-decoration:underline}</style>' +
+    '</head><body><h1>' + title + '</h1>' + body + '</body></html>';
+  const h = new Headers();
+  h.set('content-type', 'text/html; charset=utf-8');
+  h.set('cache-control', paidHit ? 'private, max-age=900, must-revalidate' : 'public, max-age=900, stale-while-revalidate=86400, stale-if-error=86400');
+  if (paidHit) h.set('vary', 'authorization');
+  h.set('x-robots-tag', 'noindex, nofollow');
+  h.set('x-content-type-options', 'nosniff');
+  h.set('x-pf-contents', '1');
+  return new Response(html, { status: 200, headers: h });
+}
+
 // A missing file is a report, not four words of raw text in a paid section: answer with a
 // page in the app's own voice that names the part and the file so it can be fixed.
 function missingPage(subj, ch, p, wanted, lang) {
@@ -400,6 +442,12 @@ async function onRequestInner(context) {
           }
         });
       }
+    }
+    // No main document in either home. For English the door still has to open, so it becomes a
+    // contents page listing the lesson members the pack actually carries. Not counted as an
+    // open: it is a list, not a download.
+    if (langMode === 'en') {
+      return contentsPage(context, url, subj, ch, p, list, paidHit);
     }
     return missingPage(subj, ch, p, wanted, langMode);
   }
