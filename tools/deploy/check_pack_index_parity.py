@@ -13,7 +13,7 @@ Parts listed in --known are known drift and are printed, not refused.
 
 Exit 0 clean, 29 on any unknown disagreement, 20 when the tree has no packs/index at all.
 """
-import argparse, json, os, sys, zipfile
+import argparse, hashlib, json, os, sys, zipfile
 
 def pack_titles(tree, subj, ch, part):
     for base in ('packs', 'paid-packs'):
@@ -48,14 +48,21 @@ def main():
     if not os.path.isdir(idxdir):
         print('PARITY REFUSED: %s has no packs/index - the app would list nothing' % a.tree)
         return 20
-    known = set()
+    known = {}
+    ceiling = None
     kp = a.known or os.path.join(a.tree, 'data', 'index-parity-known.json')
     if os.path.exists(kp):
         try:
-            known = {k['key'] for k in json.load(open(kp, encoding='utf-8')).get('known', [])}
+            kdoc = json.load(open(kp, encoding='utf-8'))
+            known = {k['key']: k for k in kdoc.get('known', [])}
+            ceiling = kdoc.get('ceiling')
+            if ceiling is None:
+                ceiling = len(known)
         except Exception as e:
             print('PARITY REFUSED: %s is unreadable (%s)' % (kp, e))
             return 29
+    else:
+        ceiling = 0
     checked = same = nopack = 0
     unknown, grandfathered = [], []
     for fn in sorted(os.listdir(idxdir)):
@@ -85,7 +92,8 @@ def main():
                     continue
                 key = '%s/%s/%s' % (subj, ch, pn)
                 item = {'key': key, 'row': len(rowt), 'pack': len(titles),
-                        'first_diff': next((i for i, (x, y) in enumerate(zip(rowt, titles), 1) if x != y), None)}
+                        'first_diff': next((i for i, (x, y) in enumerate(zip(rowt, titles), 1) if x != y), None),
+                        'row_sha': hashlib.sha256('\n'.join(rowt).encode('utf-8')).hexdigest()[:16]}
                 (grandfathered if key in known else unknown).append(item)
     print('pack/index parity: %d parts checked, %d agree, %d known drift, %d unknown, %d with no pack titles'
           % (checked, same, len(grandfathered), len(unknown), nopack))
@@ -98,7 +106,25 @@ def main():
         print('PARITY REFUSED: %d part(s) list lessons that differ from the pack. Re-sync the row '
               '(tools/index/sync_part_titles.py) or record the drift in %s with a reason.' % (len(unknown), kp))
         return 29
-    print('PARITY OK')
+    # 17 Dec 2026, the owner's ruling: data/index-parity-known.json is a work queue, not a waiver.
+    # It may only shrink. If drift grows past the recorded ceiling, the gate refuses.
+    if ceiling is not None and len(grandfathered) > ceiling:
+        print('PARITY REFUSED: known drift GREW from %d to %d parts. %s is a work queue, not a waiver - '
+              'reconcile the new parts instead of recording them.' % (ceiling, len(grandfathered), kp))
+        return 31
+    # A recorded part whose row changed and still drifts is someone editing the row of a known-broken
+    # part instead of reconciling it. That is exactly the case the ceiling must not hide.
+    changed = []
+    for it in grandfathered:
+        was = (known.get(it['key']) or {}).get('row_sha')
+        if was and was != it['row_sha']:
+            changed.append(it['key'])
+    if changed:
+        print('PARITY REFUSED: %d recorded part(s) had their row edited and still disagree with the pack: %s. '
+              'Reconcile the part (re-sync the row to the pack) instead of passing it through.'
+              % (len(changed), ', '.join(changed[:8])))
+        return 32
+    print('PARITY OK (%d parts known drift, ceiling %d)' % (len(grandfathered), ceiling))
     return 0
 
 if __name__ == '__main__':
