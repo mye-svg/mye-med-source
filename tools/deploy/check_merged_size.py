@@ -80,8 +80,27 @@ def loose_merged(tree, pack):
     return base if os.path.isfile(base) else None
 
 
+def one_per_lesson_number(z, names):
+    """One member per lesson number, chosen exactly the way the merge chooses it.
+
+    17 Dec 2026: this gate summed EVERY lesson member, so a pack that carries two generations of
+    the same lessons - micro ch1-ch5 and hist ch4 p2/p3 carry L01_<title>_EN.pdf and
+    Microbiology_ChN_Part1_L01_EN.pdf, and the index rows name both - was reported as shipping a
+    merge half the size of its lessons. The merge itself is one member per lesson number, so the
+    denominator has to be one member per lesson number too, or the gate reports fifteen clean
+    parts as broken and a real fault (msk ch3 p1, whose merged slot held a five-page explanation
+    against 225 pages of lessons) hides among them. merge_lessons.one_per_lesson is the rule the
+    merge uses; using it here is the only way the two numbers can disagree only when they should.
+    """
+    import contextlib
+    import io
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        return merge_lessons.one_per_lesson(z, names)
+
+
 def merged_and_members(pack, refs=None, tree=None):
-    """(merged pages or None, member pages, member count) for one pack."""
+    """(merged pages or None, member pages, member count) for one pack, one member per lesson."""
     merged = None
     if tree:
         lm = loose_merged(tree, pack)
@@ -92,14 +111,14 @@ def merged_and_members(pack, refs=None, tree=None):
                 merged = None
     total = 0
     count = 0
-    seen = set()
     with zipfile.ZipFile(pack) as z:
+        names = []
+        seen = set()
         for i in z.infolist():
             name = i.filename
             if not name.lower().endswith(".pdf"):
                 continue
             base = os.path.basename(name).lower()
-            key = (i.CRC, i.compress_size)
             if refs is not None and name not in refs and base != "merged_en.pdf":
                 continue
             if base == "merged_en.pdf":
@@ -109,14 +128,17 @@ def merged_and_members(pack, refs=None, tree=None):
                     merged = None
                 continue
             if refs is not None or "/lessons/" in name.lower() or base.startswith("l"):
+                key = (i.CRC, i.compress_size)
                 if key in seen:
                     continue
                 seen.add(key)
-                try:
-                    total += pages(z.read(name))
-                    count += 1
-                except Exception:
-                    pass
+                names.append(name)
+        for name in one_per_lesson_number(z, names):
+            try:
+                total += pages(z.read(name))
+                count += 1
+            except Exception:
+                pass
     return merged, total, count
 
 
