@@ -59,8 +59,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--candidate', required=True)
     ap.add_argument('--live', default='https://mye-med.pages.dev/data/drugs.json')
+    ap.add_argument('--patch-verify', metavar='BEFORE.json',
+                    help='prove a patched file changed nothing it was not allowed to change')
     a = ap.parse_args()
     cand = load(a.candidate)
+    if a.patch_verify:
+        return patch_verify(load(a.patch_verify), cand)
     bad = check(cand)
     if bad:
         print('REFUSED: %d shape problem(s)' % len(bad))
@@ -99,6 +103,50 @@ def main():
         print('matched by (name, arabic, company, barcode): %d same price, %d changed' % (same, diff))
         for m in moved:
             print('   price move:', m)
+    return 0
+
+
+FROZEN = (5, 9)          # form index, barcode_valid: never written by a refresh
+MAY_MOVE = (6, 7)        # price, oldprice
+
+
+def patch_verify(before, after):
+    """Every row that existed before must still exist, with the same resolved identity,
+    class, scientific name, form and barcode_valid. Only price and oldprice may move, and
+    only new rows may be added."""
+    problems = []
+    if list(after) != TOP:
+        problems.append('patched key order %r' % (list(after),))
+    def resolved(doc, r):
+        return (r[0], r[1], doc['sci'][r[2]], doc['mfr'][r[3]], doc['cls'][r[4]],
+                doc['frm'][r[5]], r[8], r[9])
+    idx = {}
+    for r in after['r']:
+        idx.setdefault(resolved(after, r), []).append(r)
+    seen = set()
+    moved = 0
+    for r in before['r']:
+        k = resolved(before, r)
+        cands = [c for c in idx.get(k, []) if id(c) not in seen]
+        if not cands:
+            problems.append('row vanished or a frozen field changed: %r' % (k[0][:50],))
+            if len(problems) > 15:
+                break
+            continue
+        c = cands[0]
+        seen.add(id(c))
+        if c[6] != r[6] or c[7] != r[7]:
+            moved += 1
+    added = len(after['r']) - sum(1 for r in before['r'] if True) + problems.count('x')
+    added = len(after['r']) - len(before['r'])
+    print('before %d rows, after %d rows, delta %+d' % (len(before['r']), len(after['r']), added))
+    print('price/oldprice moved on %d rows' % moved)
+    if problems:
+        print('REFUSED: %d row(s) lost a frozen field or disappeared' % len(problems))
+        for p in problems[:15]:
+            print('  -', p)
+        return 2
+    print('OK: every pre-existing row kept its identity, class, form and barcode_valid')
     return 0
 
 
