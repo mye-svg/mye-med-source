@@ -410,9 +410,18 @@ if [ -s "$DLPROBE" ]; then
   while read -r n; do
     [ -z "$n" ] && continue
     dl_n=$((dl_n+1))
-    code=$(curl -s -r 0-64 -o /dev/null -w '%{http_code}' "$BASE/dl/$n?cb=$RANDOM")
+    # A 301/308 from /dl/ to /notes/ is the app's own redirect, not a missing file. Follow it: the
+    # question this check asks is "can a student read these bytes", and a check that cries wolf on
+    # a redirect gets ignored on the day something is really gone. The final URL must stay on the
+    # site, so a redirect that leaves for somewhere else still fails.
+    out=$(curl -s -r 0-64 -L --max-redirs 3 -o /dev/null -w '%{http_code} %{url_effective}' "$BASE/dl/$n?cb=$RANDOM")
+    code=${out%% *}; dl_url=${out#* }
     case "$code" in
-      200|206|401) dl_ok=$((dl_ok+1));;
+      200|206|401)
+        case "$dl_url" in
+          "$BASE"|"$BASE"/*) dl_ok=$((dl_ok+1));;
+          *) echo "SMOKE FAIL: /dl/$n redirected off the site ($dl_url)"; fail=1;;
+        esac;;
       *) echo "SMOKE FAIL: /dl/$n answered $code"; fail=1;;
     esac
   done < "$DLPROBE"
