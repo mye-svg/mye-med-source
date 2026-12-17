@@ -1,0 +1,616 @@
+[
+{
+"part": "anat ch4 p1",
+"class": "count",
+"value": [
+16,
+10
+]
+},
+{
+"part": "cvs ch1 p2",
+"class": "count",
+"value": [
+18,
+26
+]
+},
+{
+"part": "cvs ch1 p3",
+"class": "count",
+"value": [
+18,
+26
+]
+},
+{
+"part": "cvs ch2 p1",
+"class": "count",
+"value": [
+18,
+20
+]
+},
+{
+"part": "cvs ch2 p2",
+"class": "count",
+"value": [
+18,
+23
+]
+},
+{
+"part": "cvs ch3 p3",
+"class": "count",
+"value": [
+18,
+29
+]
+},
+{
+"part": "cvs ch4 p1",
+"class": "count",
+"value": [
+18,
+25
+]
+},
+{
+"part": "cvs ch4 p3",
+"class": "count",
+"value": [
+18,
+29
+]
+},
+{
+"part": "forensic ch1 p1",
+"class": "count",
+"value": [
+14,
+18
+]
+},
+{
+"part": "forensic ch1 p1",
+"class": "title",
+"value": [
+4
+]
+},
+{
+"part": "hist ch4 p2",
+"class": "count",
+"value": [
+14,
+28
+]
+},
+{
+"part": "hist ch4 p3",
+"class": "count",
+"value": [
+14,
+28
+]
+},
+{
+"part": "micro ch1 p1",
+"class": "count",
+"value": [
+16,
+32
+]
+},
+{
+"part": "micro ch2 p1",
+"class": "count",
+"value": [
+16,
+32
+]
+},
+{
+"part": "micro ch3 p1",
+"class": "count",
+"value": [
+16,
+32
+]
+},
+{
+"part": "micro ch4 p1",
+"class": "count",
+"value": [
+16,
+32
+]
+},
+{
+"part": "micro ch5 p1",
+"class": "count",
+"value": [
+16,
+32
+]
+},
+{
+"part": "micro ch6 p1",
+"class": "count",
+"value": [
+16,
+32
+]
+},
+{
+"part": "pall ch2 p3",
+"class": "count",
+"value": [
+10,
+16
+]
+},
+{
+"part": "pall ch3 p1",
+"class": "count",
+"value": [
+10,
+16
+]
+},
+{
+"part": "pall ch3 p2",
+"class": "count",
+"value": [
+10,
+16
+]
+},
+{
+"part": "pall ch3 p3",
+"class": "count",
+"value": [
+10,
+16
+]
+},
+{
+"part": "pall ch4 p1",
+"class": "count",
+"value": [
+10,
+16
+]
+},
+{
+"part": "pall ch4 p2",
+"class": "count",
+"value": [
+10,
+16
+]
+},
+{
+"part": "pall ch4 p3",
+"class": "count",
+"value": [
+10,
+16
+]
+},
+{
+"part": "pall ch5 p1",
+"class": "count",
+"value": [
+10,
+16
+]
+},
+{
+"part": "pall ch5 p2",
+"class": "count",
+"value": [
+10,
+16
+]
+},
+{
+"part": "pall ch5 p3",
+"class": "count",
+"value": [
+10,
+16
+]
+},
+{
+"part": "pall ch6 p1",
+"class": "count",
+"value": [
+10,
+16
+]
+},
+{
+"part": "pall ch6 p2",
+"class": "count",
+"value": [
+10,
+16
+]
+},
+{
+"part": "pall ch6 p3",
+"class": "count",
+"value": [
+10,
+16
+]
+},
+{
+"part": "parasit ch1 p1",
+"class": "count",
+"value": [
+14,
+18
+]
+},
+{
+"part": "parasit ch1 p1",
+"class": "title",
+"value": [
+4
+]
+},
+{
+"part": "parasit ch1 p2",
+"class": "count",
+"value": [
+14,
+18
+]
+},
+{
+"part": "parasit ch1 p2",
+"class": "title",
+"value": [
+4
+]
+},
+{
+"part": "parasit ch2 p1",
+"class": "count",
+"value": [
+14,
+18
+]
+},
+{
+"part": "parasit ch2 p1",
+"class": "title",
+"value": [
+4
+]
+},
+{
+"part": "parasit ch2 p2",
+"class": "count",
+"value": [
+14,
+18
+]
+},
+{
+"part": "parasit ch2 p2",
+"class": "title",
+"value": [
+4
+]
+},
+{
+"part": "parasit ch3 p1",
+"class": "count",
+"value": [
+14,
+18
+]
+},
+{
+"part": "parasit ch3 p1",
+"class": "title",
+"value": [
+4
+]
+},
+{
+"part": "parasit ch3 p2",
+"class": "count",
+"value": [
+14,
+18
+]
+},
+{
+"part": "parasit ch3 p2",
+"class": "title",
+"value": [
+4
+]
+},
+{
+"part": "parasit ch4 p1",
+"class": "count",
+"value": [
+14,
+18
+]
+},
+{
+"part": "parasit ch4 p1",
+"class": "title",
+"value": [
+4
+]
+},
+{
+"part": "pat ch1 p1",
+"class": "count",
+"value": [
+16,
+18
+]
+},
+{
+"part": "pat ch1 p1",
+"class": "title",
+"value": [
+2
+]
+},
+{
+"part": "pat ch2 p1",
+"class": "count",
+"value": [
+16,
+18
+]
+},
+{
+"part": "pat ch2 p1",
+"class": "title",
+"value": [
+2
+]
+},
+{
+"part": "pgdiagnosticradiology ch1 p11",
+"class": "title",
+"value": [
+1
+]
+},
+{
+"part": "pgdiagnosticradiology ch2 p11",
+"class": "title",
+"value": [
+1
+]
+},
+{
+"part": "pgdiagnosticradiology ch3 p2",
+"class": "title",
+"value": [
+1
+]
+},
+{
+"part": "pgdiagnosticradiology ch4 p1",
+"class": "title",
+"value": [
+1
+]
+},
+{
+"part": "pgdiagnosticradiology ch5 p1",
+"class": "title",
+"value": [
+1
+]
+},
+{
+"part": "pgneo ch1 p1",
+"class": "count",
+"value": [
+4,
+10
+]
+},
+{
+"part": "pgneo ch1 p1",
+"class": "title",
+"value": [
+6
+]
+},
+{
+"part": "pgneurosurgery ch1 p11",
+"class": "title",
+"value": [
+1
+]
+},
+{
+"part": "pgneurosurgery ch2 p11",
+"class": "title",
+"value": [
+1
+]
+},
+{
+"part": "pgneurosurgery ch3 p3",
+"class": "title",
+"value": [
+1
+]
+},
+{
+"part": "pgneurosurgery ch4 p1",
+"class": "title",
+"value": [
+1
+]
+},
+{
+"part": "pgneurosurgery ch6 p1",
+"class": "title",
+"value": [
+1
+]
+},
+{
+"part": "pgpediatricsurgery ch1 p1",
+"class": "title",
+"value": [
+1
+]
+},
+{
+"part": "pgpediatricsurgery ch2 p11",
+"class": "title",
+"value": [
+1
+]
+},
+{
+"part": "pgpediatricsurgery ch3 p1",
+"class": "title",
+"value": [
+1
+]
+},
+{
+"part": "pgpediatricsurgery ch4 p1",
+"class": "title",
+"value": [
+1
+]
+},
+{
+"part": "pgpediatricsurgery ch5 p1",
+"class": "title",
+"value": [
+1
+]
+},
+{
+"part": "pgpediatricsurgery ch6 p1",
+"class": "title",
+"value": [
+1
+]
+},
+{
+"part": "phys ch1 p2",
+"class": "count",
+"value": [
+20,
+21
+]
+},
+{
+"part": "phys ch2 p1",
+"class": "count",
+"value": [
+16,
+18
+]
+},
+{
+"part": "phys ch2 p1",
+"class": "title",
+"value": [
+2
+]
+},
+{
+"part": "phys ch2 p2",
+"class": "count",
+"value": [
+10,
+19
+]
+},
+{
+"part": "phys ch2 p2",
+"class": "title",
+"value": [
+8
+]
+},
+{
+"part": "phys ch3 p1",
+"class": "count",
+"value": [
+10,
+19
+]
+},
+{
+"part": "phys ch3 p1",
+"class": "title",
+"value": [
+8
+]
+},
+{
+"part": "phys ch3 p2",
+"class": "count",
+"value": [
+10,
+21
+]
+},
+{
+"part": "phys ch3 p2",
+"class": "title",
+"value": [
+8
+]
+},
+{
+"part": "phys ch4 p3",
+"class": "title",
+"value": [
+3
+]
+},
+{
+"part": "phys ch5 p1",
+"class": "count",
+"value": [
+10,
+20
+]
+},
+{
+"part": "phys ch5 p1",
+"class": "title",
+"value": [
+7
+]
+},
+{
+"part": "phys ch5 p2",
+"class": "count",
+"value": [
+10,
+20
+]
+},
+{
+"part": "phys ch5 p2",
+"class": "title",
+"value": [
+8
+]
+}
+]
