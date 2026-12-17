@@ -1,0 +1,23 @@
+/* MYE_N design tokens — one set for the panel and the app.
+   Spacing, type scale, radii, colour, motion. Nothing here is surface-specific. */
+:root{
+  /* colour */
+  --k-acc:#c9f94e; --k-acc-2:#9ede2f; --k-acc-ink:#0a0a0a;
+  --k-bg:#08090a; --k-surface:#0e1011; --k-surface-2:#131617;
+  --k-line:rgba(255,255,255,.075); --k-line-strong:rgba(255,255,255,.14);
+  --k-text:#eef2e6; --k-mute:#8b9686;
+  --k-acc-soft:rgba(201,249,78,.10); --k-acc-edge:rgba(201,249,78,.32);
+  /* elevation + glow */
+  --k-shadow:0 12px 32px rgba(0,0,0,.38);
+  --k-glow:0 0 0 1px rgba(201,249,78,.28), 0 0 18px rgba(201,249,78,.30);
+  --k-glow-strong:0 0 0 1px rgba(201,249,78,.55), 0 0 24px rgba(201,249,78,.42);
+  /* space */
+  --k-s1:4px; --k-s2:8px; --k-s3:12px; --k-s4:16px; --k-s5:24px; --k-s6:32px;
+  /* radius */
+  --k-r-sm:12px; --k-r-md:16px; --k-r-lg:20px; --k-r-pill:999px;
+  /* type scale */
+  --k-t-11:11px; --k-t-12:12.5px; --k-t-13:13.5px; --k-t-15:15.5px; --k-t-18:18px; --k-t-22:22px;
+  --k-w-bold:700; --k-w-black:800;
+  /* motion */
+  --k-dur:.18s; --k-ease:cubic-bezier(.2,.7,.2,1);
+}

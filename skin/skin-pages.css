@@ -1,0 +1,37 @@
+/* MYE_N — page-level token bridge for the standalone pages.
+   Each of these pages defines its own palette variables; this maps every one of them
+   onto the shared tokens, so the page keeps its markup and loses only its colours. */
+html:root:root:root:root body,html:root:root{
+  --bg:var(--k-bg) !important; --bg2:var(--k-surface-2) !important;
+  --card:var(--k-surface) !important; --card2:var(--k-surface-2) !important;
+  --line:var(--k-line) !important; --bd:var(--k-line) !important; --border:var(--k-line) !important;
+  --fg:var(--k-text) !important; --text:var(--k-text) !important; --ink:var(--k-text) !important;
+  --dim:var(--k-mute) !important; --muted:var(--k-mute) !important; --mut:var(--k-mute) !important; --mu:var(--k-mute) !important;
+  --acc:var(--k-acc) !important; --accent:var(--k-acc) !important; --ac:var(--k-acc) !important; --acc2:var(--k-acc-2) !important;
+  --soft:var(--k-acc-soft) !important; --accent-soft:var(--k-acc-soft) !important;
+  --on-acc:var(--k-acc-ink) !important; --accent-ink:var(--k-acc-ink) !important;
+  --warn:var(--k-acc) !important; --bad:#f87171 !important; --er:#f87171 !important;
+  --radius:var(--k-r-md) !important;
+}
+html:root:root:root:root body{ background:var(--k-bg) !important; color:var(--k-text) !important; }
+html:root:root:root:root body .card,html:root:root:root:root body .box,html:root:root:root:root body section,html:root:root:root:root body .plan{
+  background:linear-gradient(180deg,var(--k-surface),var(--k-surface-2)) !important;
+  border:1px solid var(--k-line) !important; border-radius:var(--k-r-lg) !important; box-shadow:var(--k-shadow) !important;
+}
+html:root:root:root:root body button,html:root:root:root:root body .btn,html:root:root:root:root body a.btn{
+  border-radius:var(--k-r-sm) !important; transition:box-shadow var(--k-dur) var(--k-ease),border-color var(--k-dur) var(--k-ease),color var(--k-dur) var(--k-ease);
+}
+html:root:root:root:root body button:hover,html:root:root:root:root body .btn:hover{ box-shadow:var(--k-glow) !important; }
+html:root:root:root:root body input,html:root:root:root:root body textarea,html:root:root:root:root body select{
+  background:var(--k-surface-2) !important; color:var(--k-text) !important; border:1px solid var(--k-line) !important; border-radius:var(--k-r-sm) !important;
+}
+html:root:root:root:root body input:focus,html:root:root:root:root body textarea:focus{ border-color:var(--k-acc-edge) !important; box-shadow:var(--k-glow) !important; outline:none !important; }
+/* drama/studio style pages read --mye-* tokens */
+html:root:root:root:root body{
+  --mye-bg:var(--k-bg) !important; --mye-card:var(--k-surface) !important; --mye-card-2:var(--k-surface-2) !important;
+  --mye-text:var(--k-text) !important; --mye-sub:var(--k-mute) !important;
+  --mye-accent:var(--k-acc) !important; --mye-accent-2:var(--k-acc-2) !important;
+  --dr-accent:var(--k-acc) !important; --dr-accent-2:var(--k-acc-2) !important;
+  --dr-bg:var(--k-bg) !important; --dr-card:var(--k-surface) !important; --dr-card-2:var(--k-surface-2) !important;
+  --dr-text:var(--k-text) !important; --dr-sub:var(--k-mute) !important;
+}
