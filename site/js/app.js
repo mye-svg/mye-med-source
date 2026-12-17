@@ -1541,17 +1541,42 @@ const PACKBASE="packs/";
    target. Adding a number there is the whole change; nothing is deleted. */
 let __SOON=null,__SOON_P=null;
 function __soonLoad(){if(__SOON)return Promise.resolve(__SOON);if(!__SOON_P){__SOON_P=fetch("data/lessons-soon.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():{}}).then(function(j){__SOON=j||{};return __SOON}).catch(function(){__SOON={};return __SOON})}return __SOON_P}
+/* 17 Dec 2026: an unnumbered unit (id "U1") is a valid lesson id, but the matchers in this
+   file compared ids with unary plus. Plus on "U1" is NaN and NaN equals nothing, so a video or a
+   lesson-map note belonging to such a lesson would silently never appear - and it would look
+   like the lesson has no video rather than like the matcher could not read the id. String
+   first, number second, so "U1" matches "U1" and 3 matches "3". */
+function lidEq(a,b){
+  if(a===undefined||a===null||b===undefined||b===null)return false;
+  if(String(a)===String(b))return true;
+  var x=+a,y=+b;
+  return !isNaN(x)&&!isNaN(y)&&x===y;
+}
+/* The lesson id for a row, read from the row itself. The file name is only a fallback for rows
+   whose lessons entry carries no id, and the row POSITION is never used: a "soon" entry must not
+   land on a lesson because it happens to be the nineteenth file. Returns null when the id cannot
+   be read, and the caller then says so instead of guessing. */
+function lessonIdOf(L,f){
+  try{
+    if(L&&L.n!==undefined&&L.n!==null&&String(L.n).trim()!=="")return String(L.n).trim();
+    var m=/\/L(\d+)[_]/i.exec(String(f||""))||/(?:^|[^0-9])L(\d+)/i.exec(String((L&&L.en)||""));
+    if(m)return String(m[1]);
+    var m2=/\/L([A-Za-z]+\d+)[_]/i.exec(String(f||""));
+    if(m2)return String(m2[1]);
+  }catch(e){}
+  return null;
+}
 function __soonHas(pk,n){try{var l=(__SOON&&__SOON[pk])||null;if(!l||!n)return false;return l.indexOf(+n)>=0}catch(e){return false}}
 let __INT_ASSETS=null,__INT_ASSETS_P=null;
 function intAssetsGet(){if(__INT_ASSETS)return Promise.resolve(__INT_ASSETS);if(!__INT_ASSETS_P){__INT_ASSETS_P=fetch(PACKBASE+"intern/assets.json",{cache:"force-cache"}).then(function(r){return r.ok?r.json():[]}).then(function(x){__INT_ASSETS=new Set(x||[]);return __INT_ASSETS}).catch(function(){__INT_ASSETS=new Set();return __INT_ASSETS})}return __INT_ASSETS_P}
 function intHas(n){return !!(__INT_ASSETS&&__INT_ASSETS.has(n))}
 /* منصة التحفيظ: الرابط في مكان واحد — غيّره هنا بس */
 const TAHFEEZ_URL="https://tahfeez-platform.tahfeez.workers.dev";
-let PACKIDX=null;
-async function packIndex(){if(PACKIDX)return PACKIDX;try{const r=await fetch(PACKBASE+"index-core.json");const j=await r.json();if(j&&j.subjects)PACKIDX=j}catch(e){}if(!PACKIDX){try{const r2=await fetch(PACKBASE+"content-index.json");const j2=await r2.json();if(j2&&j2.subjects)PACKIDX=j2}catch(e){}}try{const fl=PACKIDX&&!PACKIDX.flags;if(fl)/* 16 Dec 2026: flags is the app telling a student which lessons are verified and which are
+let PACKIDX=null,__PACKIDXP=null; /* one in-flight fetch shared by every caller: two callers that arrive before the first response used to fetch index-core and flags twice each. */
+function packIndex(){if(PACKIDX)return Promise.resolve(PACKIDX);if(__PACKIDXP)return __PACKIDXP;__PACKIDXP=(async function(){try{const r=await fetch(PACKBASE+"index-core.json");const j=await r.json();if(j&&j.subjects)PACKIDX=j}catch(e){}if(!PACKIDX){try{const r2=await fetch(PACKBASE+"content-index.json");const j2=await r2.json();if(j2&&j2.subjects)PACKIDX=j2}catch(e){}}try{const fl=PACKIDX&&!PACKIDX.flags;if(fl)/* 16 Dec 2026: flags is the app telling a student which lessons are verified and which are
    not, so a cached copy can mark unverified content verified. Same treatment as subjIndex. */
  fetch(PACKBASE+"index/flags.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j)PACKIDX.flags=j}).catch(function(){});}catch(e){}
-return PACKIDX||{subjects:{}}}
+return PACKIDX||{subjects:{}}})();__PACKIDXP.then(function(v){if(!PACKIDX)__PACKIDXP=null;},function(){__PACKIDXP=null;});return __PACKIDXP}
 const __SUBI={};
 async function subjIndex(s){try{const idx=await packIndex();const cur=((idx.subjects||{})[s]||{});const fk=Object.keys(cur.chapters||{})[0];const ap=fk?Object.values((cur.chapters[fk]||{}).parts||{})[0]:null;if(ap&&ap.lessons)return cur;if(__SUBI[s]){idx.subjects[s]=__SUBI[s];return __SUBI[s]}/* 16 Dec 2026: force-cache served a rebuilt subject index from the browser cache, so a
    returning student searched an index from before the rebuild and found nothing new.
@@ -1580,6 +1605,45 @@ async function unzipAB(ab){
   p+=46+nl+el+cl}
  return out}
 function packInstalled(pk){return +localStorage["pack:"+pk]>0}
+/* 17 Dec 2026: an installed pack used to be final. packInstalled only asked whether a
+   file count was above zero, so a rebuilt part never reached a student who already had
+   it: the site served new bytes and the device kept the old ones forever.
+   Identity comes from headers the download already returns (content-length and
+   last-modified). There is no extra request per open: this check runs only where a pack
+   is being opened anyway, once per part per session.
+   A FAILURE HERE NEVER INVALIDATES OR DELETES THE INSTALLED COPY. If the check or the
+   refetch fails, the student keeps reading the bytes already on the device. Offline
+   opens the old copy rather than nothing, which is the right trade on a bad connection. */
+/* Cloudflare sends an ETag on the pack response and sends neither content-length nor
+   last-modified on a HEAD, so the ETag is the identity that actually exists on the wire.
+   Falls back to length+date if a response ever lacks one. */
+function __packIdOf(h){try{
+  var e=h&&h.get?h.get("etag"):"";
+  if(e)return "e:"+e;
+  var c=h&&h.get?h.get("content-length"):"", m=h&&h.get?h.get("last-modified"):"";
+  return (c||m)?("l:"+(c||"")+"|"+(m||"")):"";
+}catch(e){return ""}}
+var __pkchk={};
+function packIdentity(pk){try{return localStorage["packid:"+pk]||""}catch(e){return ""}}
+function packStaleCheck(pk){
+ try{
+  if(!packInstalled(pk))return;
+  if(typeof navigator!=="undefined"&&navigator.onLine===false)return;
+  if(__pkchk[pk])return; __pkchk[pk]=1;
+  var rel=PACKBASE+pk.replace(/\//g,"-")+".zip";
+  var abs=(location.protocol==="file:"||/^(127\.0\.0\.1|localhost)$/.test(location.hostname))?"https://mye-med.pages.dev/"+rel.replace(/^\//,""):rel;
+  fetch(abs,{method:"HEAD",cache:"no-store"}).then(function(r){
+    if(!r||!r.ok)return;
+    var id=__packIdOf(r.headers);
+    var had=packIdentity(pk);
+    /* An empty identity means UNKNOWN, never "matches": if either side is empty there is
+       nothing to compare, so do nothing rather than refetch on every open. */
+    if(!had||!id||had===id)return;
+    /* background: the student is already reading the installed copy */
+    packInstall(pk).catch(function(){});
+  }).catch(function(){});
+ }catch(e){}
+}
 function packBankJsonName(pdd){const fs=(((pdd||{}).bank||{}).files)||[];const js=fs.filter(f=>/\.json$/i.test(f)&&!/exam|map/i.test(f));return js.length?"Bank/"+js.sort()[0]:null}
 function pbNormItem(it){const qe=it.q_en||it.q||it.question,qr=(it.q_ar&&String(it.q_ar).trim())?it.q_ar:null;let o=it.options_en||it.options||it.o||[];let oa=it.options_ar||null;if(oa&&(!Array.isArray(oa)||!oa.some(function(x){return x&&String(x).trim()})) )oa=null;if(!qe||!o||!o.length)return null;let a=it.answer_index;if(a==null)a=it.answer;if(a==null)a=it.a;if(typeof a==="string"){if(/^[a-d]$/i.test(a.trim()))a=a.trim().toUpperCase().charCodeAt(0)-65;else a=parseInt(a,10)}if(typeof a!=="number"||isNaN(a)||a<0||a>=o.length)return null;const q=qr?[qe,qr]:qe;const oo=oa?o.map((x,i)=>x+"|"+(oa[i]||"")):o.slice();const e=(lang==="ar"?(it.explanation_ar||it.explanation_en||it.x):(it.explanation_en||it.explanation_ar||it.x))||null;return{q:q,o:oo,a:a,e:e}}
 async function packBankSet(pk,pdd,exm){const bn=packBankJsonName(pdd);if(!bn)return null;const ab=await packFileGet(pk,bn);if(!ab)return null;let d=null;try{d=JSON.parse(new TextDecoder().decode(ab))}catch(e){return null}let items=Array.isArray(d)?d:((d.items&&d.items.length)?d.items:(d.mcq||[]));
@@ -1601,7 +1665,11 @@ async function packInstall(pk,onprog){
  try{var _ck2=__pk2key(pk);if(_ck2){var _cb=JSON.stringify({k:_ck2,t:"pack"});if(navigator.sendBeacon){navigator.sendBeacon("dlc",new Blob([_cb],{type:"application/json"}))}else{fetch("dlc",{method:"POST",body:_cb,keepalive:true}).catch(function(){})}}}catch(e){}
  const rel=PACKBASE+pk.replace(/\//g,"-")+".zip";
  const packAbs=(location.protocol==="file:"||/^(127\.0\.0\.1|localhost)$/.test(location.hostname))?"https://mye-med.pages.dev/"+rel.replace(/^\//,""):rel;
- const res=await fetch(packAbs);
+ /* 17 Dec 2026: fetch() with the default cache can answer with the pack body the browser
+    already has, under the OLD etag, while a HEAD for the same URL reports the NEW one. The
+    stale check would then see a mismatch on every open and re-download the same old bytes
+    each session. no-store makes the bytes and the identity come from the same response. */
+ const res=await fetch(packAbs,{cache:"no-store"});
  if(!res.ok)throw new Error("pack "+res.status);
  const tot=+res.headers.get("content-length")||0;
  const rd=res.body.getReader(),chunks=[];let got=0;
@@ -1610,7 +1678,7 @@ async function packInstall(pk,onprog){
  const files=await unzipAB(ab.buffer);
  const c=await caches.open("mye-med-v1");
  for(const name in files)await c.put(packURL(pk,name),new Response(files[name]));
- localStorage["pack:"+pk]=Object.keys(files).length;try{SRCH_BANKS=null;srchIxReset()}catch(e){}}
+ localStorage["pack:"+pk]=Object.keys(files).length;try{localStorage["packid:"+pk]=__packIdOf(res.headers)}catch(e){}try{SRCH_BANKS=null;srchIxReset()}catch(e){}}
 // ===== v8.8.1 practicals: interactive spot test =====
 ;
 function spotHTML(v){const ar=lang==="ar";const figs=SPOTDATA[v.s+"/"+v.c+"/"+v.part]||[];if(!figs.length)return `<p class="note">${t("nores")}</p>`;
@@ -1641,7 +1709,7 @@ function renalL7Path(k){return /^(?:(?:https:\/\/mye-med\.pages\.dev)?\/pf\/)?ph
 async function openPackSheet(sid,chn,pn){
  await subjIndex(sid);let idx=await packIndex();
  let pdd=(((((idx.subjects||{})[sid]||{}).chapters||{})[String(chn)]||{}).parts||{})[String(pn)];
- if(!pdd){try{PACKIDX=null;idx=await packIndex();pdd=(((((idx.subjects||{})[sid]||{}).chapters||{})[String(chn)]||{}).parts||{})[String(pn)]}catch(e){}}
+ if(!pdd){try{PACKIDX=null;__PACKIDXP=null;idx=await packIndex();pdd=(((((idx.subjects||{})[sid]||{}).chapters||{})[String(chn)]||{}).parts||{})[String(pn)]}catch(e){}}
  if(!pdd){try{window.__mmCTfail&&window.__mmCTfail()}catch(e){}return}
  try{await __soonLoad()}catch(e){}
  /* the row state has to say what the part is before it is tapped: a paid part that renders as an
@@ -1655,15 +1723,17 @@ async function openPackSheet(sid,chn,pn){
  const sh=document.createElement("div");sh.id="psheet";sh.className="psheet";
  document.body.appendChild(sh);
  const fill=()=>{
-  const inst=packInstalled(pk);
+  const inst=packInstalled(pk);try{packStaleCheck(pk)}catch(e){}
   const lesFiles=(pdd.files||[]).filter(f=>/(?:Lessons?\/.*|named\/.*_L\d+)_EN\.pdf$/i.test(f)).sort((a,b)=>a.localeCompare(b,undefined,{numeric:true}));
   let body="";
   var _cds=(pdd.cards||[]);
   var _cgrp=_cds.length?`<div class="pgrp">${ar2?"كروت بالصور":"Image cards"} (${_cds.length})</div>`+_cds.map(c=>`<div class="prow" data-card="${esc(c.id)}"><span class="t">🃏 ${esc((c.q||"").slice(0,70))}</span><span class="m">${ar2?"كارت":"card"}</span></div>`).join(""):"";
   if(inst){
    body=lesFiles.map((f,li)=>{const L=(pdd.lessons||[])[li]||{};const fn=f.split("/").pop();
-    var __sm=/\/L(\d+)[_]/i.exec(f)||/(?:^|[^0-9])L(\d+)/i.exec(String(L.en||""));var __sn=__sm?+__sm[1]:0;
-    if(__soonHas(pk,__sn||(li+1)))return `<div class="prow" style="opacity:.8;cursor:default"><span class="t">${icSvg("book")} ${esc(L.title_en||L.title_ar||fn)}</span><span class="m" style="flex:none;margin-inline-start:8px;background:#2f3a2f;color:#ffd166;border-radius:8px;padding:2px 8px;font-weight:700">${ar2?"\u0642\u0631\u064a\u0628\u064b\u0627":"soon"}</span></div>`;
+    /* the id comes from the row, not from the row's position (see lessonIdOf) */
+    var __sn=lessonIdOf(L,f);
+    if(__sn===null){try{console.warn("mm: lesson id unreadable, soon gate not applied",pk,f)}catch(e){}}
+    if(__sn!==null&&__soonHas(pk,__sn))return `<div class="prow" style="opacity:.8;cursor:default"><span class="t">${icSvg("book")} ${esc(L.title_en||L.title_ar||fn)}</span><span class="m" style="flex:none;margin-inline-start:8px;background:#2f3a2f;color:#ffd166;border-radius:8px;padding:2px 8px;font-weight:700">${ar2?"\u0642\u0631\u064a\u0628\u064b\u0627":"soon"}</span></div>`;
     if(__pst==='paid')return `<div class="prow" data-packf="${pk}|${f}"><span class="t">${icSvg("book")} ${esc(L.title_en||L.title_ar||fn)}</span><span class="m" style="flex:none;margin-inline-start:8px;background:#3a2a12;color:#fbbf24;border-radius:8px;padding:2px 8px;font-weight:700">${ar2?"\u0645\u062f\u0641\u0648\u0639":"paid"}</span></div>`;
     return `<div class="prow" data-packf="${pk}|${f}"><span class="t">${icSvg("book")} ${esc(L.title_en||L.title_ar||fn)}</span><span class="m">PDF</span></div>`+(pdd.lessons&&pdd.lessons.length?(L.video&&L.video.url?`<a class="prow" href="${esc(L.video.url)}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;margin-inline-start:14px"><span class="t" style="flex:1;min-width:0;text-align:start">${icSvg("play")} ${esc(L.video.title||"Video")} <small style="opacity:.6">\u00b7 ${esc(L.video.source||"")}</small></span><span class="m" style="flex:none;margin-inline-start:8px">Video</span></a>${__nbtn(sid+"-ch"+chn+"-p"+pn,li,L,ar2)}`:`<div class="prow" style="margin-inline-start:14px;opacity:.55;cursor:default"><span class="t">${icSvg("play")} no video yet</span></div>${__nbtn(sid+"-ch"+chn+"-p"+pn,li,L,ar2)}`):"")}).join("");
    let extra=[["1_Explanation_AR.pdf","doc",ar2?"شرح عربي":"Explanation AR"],["merged_AR_EN.pdf","doc",ar2?"شرح عربي + إنجليزي":"Merged PDF (AR + EN)"],["2_Explanation_AR.pdf","doc",ar2?"شرح بالعربي":"Explanation AR"],["merged_EN.pdf","doc",ar2?"شرح إنجليزي مدمج":"Merged PDF (EN)"],["1_Explanation_EN.pdf","doc",ar2?"شرح إنجليزي مدمج":"Explanation EN"],["3_Quiz.pdf","pencil",ar2?"تدريب":"Quiz"],["4_Exam.pdf","clip",ar2?"امتحان":"Exam"],["4b_Exam2.pdf","clip",ar2?"امتحان ٢":"Exam 2 (PDF)"],["5_MindMap.pdf","nodes",ar2?"خريطة ذهنية":"Mind map"]]
@@ -1715,7 +1785,7 @@ async function openPackSheet(sid,chn,pn){
  };
  fill()}
 // ---- IndexedDB (PDFs) ----
-const BUILD_ID="v8.6-2026-11-26-0813";var _VJ=null;function buildLabel(){try{var _vv=APP_VER||(_VJ&&(_VJ.webver||_VJ.version));return "v"+_vv+(_VJ&&_VJ.built?" · "+_VJ.built:"")+(_VJ&&_VJ.versionCode?" ("+_VJ.versionCode+")":"")}catch(e){return "غير معروف"}}(function(){try{fetch("https://mye-med.pages.dev/version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{_VJ=j;try{if(j&&j.versionName)APP_VER=String(j.versionName);else if(j&&j.version)APP_VER=String(j.version)}catch(e){}try{var _fs=document.querySelectorAll(".ap-foot");for(var _i=0;_i<_fs.length;_i++){if(/^MYE_N v/.test(_fs[_i].textContent))_fs[_i].textContent="MYE_N "+buildLabel()}}catch(e){}}).catch(()=>{})}catch(e){}})();
+const BUILD_ID="v8.6-2026-11-26-0813";var _VJ=null;function buildLabel(){try{var _vv=APP_VER||(_VJ&&(_VJ.webver||_VJ.version));return "v"+_vv+(_VJ&&_VJ.built?" · "+_VJ.built:"")+(_VJ&&_VJ.versionCode?" ("+_VJ.versionCode+")":"")}catch(e){return "غير معروف"}}var __VJC={t:0,p:null};/* one version.json read shared by every caller for 60s; the update checks the student presses himself pass force=true. */function vjson(f){try{var n=Date.now();if(!f&&__VJC.p&&(n-__VJC.t)<60000)return __VJC.p;__VJC.t=n;__VJC.p=fetch("https://mye-med.pages.dev/version.json?t="+n,{cache:"no-store"}).then(function(r){return r.json()});__VJC.p.catch(function(){__VJC.t=0});return __VJC.p}catch(e){return Promise.reject(e)}}(function(){try{vjson().then(j=>{_VJ=j;try{if(j&&j.versionName)APP_VER=String(j.versionName);else if(j&&j.version)APP_VER=String(j.version)}catch(e){}try{var _fs=document.querySelectorAll(".ap-foot");for(var _i=0;_i<_fs.length;_i++){if(/^MYE_N v/.test(_fs[_i].textContent))_fs[_i].textContent="MYE_N "+buildLabel()}}catch(e){}}).catch(()=>{})}catch(e){}})();
 function openDB(){return new Promise((res,rej)=>{const r=indexedDB.open("medmaster",1);r.onupgradeneeded=()=>r.result.createObjectStore("files",{keyPath:"id",autoIncrement:true});r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)})}
 async function sweepStale(){try{if(localStorage.mmBuild===BUILD_ID)return;
  if(typeof SPARTN==="undefined"||typeof SPDFN==="undefined")return;
@@ -3090,7 +3160,7 @@ async function bindSubject(m,s){const key=m.id+"/"+s.id,ar=lang==="ar";sysLinkHi
      const row=document.createElement("div");row.className="plrow";
      const tt=(L2.title_en||L2.title_ar)||((ar?"درس ":"Lesson ")+L2.n);
      const __lm=(window.__LMAPF||{})[s.id+"-ch"+chn+"-p"+pn+"|"+L2.n]||"";
-     const __lmT=(()=>{try{const a=(window.__LMAP||{})[s.id+"-ch"+chn+"-p"+pn]||[];const e=a.find(x=>+x.n===+L2.n);return (e&&e.t)||""}catch(e){return ""}})();
+     const __lmT=(()=>{try{const a=(window.__LMAP||{})[s.id+"-ch"+chn+"-p"+pn]||[];const e=a.find(x=>lidEq(x.n,L2.n));return (e&&e.t)||""}catch(e){return ""}})();
      const __enU=L2.en?(/^(https?:\/\/|\/)/i.test(L2.en)?L2.en:"/pf/"+s.id+"/ch"+chn+"/p"+pn+"/"+L2.en):"";
      const __sameL=!!(__lm&&__enU&&__lm===__enU);
      const __lab=ar?"📖 الدرس":"📖 Lesson";
@@ -3101,7 +3171,7 @@ async function bindSubject(m,s){const key=m.id+"/"+s.id,ar=lang==="ar";sysLinkHi
      if(L2.pdf&&!L2.en)__bb+=SPEC_NOAR?`<button class="btn mini sec" data-pl="pdf">${ar?"🌐 إنجليزي":"🌐 English"}</button>`:`<button class="btn mini sec" data-pl="pdf">📄 PDF</button>`;
      __bb+=SPEC_NOAR?`<button class="btn mini" data-vb="1" style="display:none">${ar?"🎬 فيديوهات":"🎬 Videos"}</button>`:((L2.video&&L2.video.url)?`<a class="btn mini" data-vid="1" href="${esc(L2.video.url)}" target="_blank" rel="noopener" style="text-decoration:none">▶</a>`:"");
      row.innerHTML=`<span class="pln">${L2.n}</span><span class="plt">${esc(tt)}</span><span class="plbtns">${__bb}</span>`;
-     if(SPEC_NOAR&&!pd2.authored){(async()=>{const vb=row.querySelector("[data-vb]");if(!vb)return;let vs=[];if(L2.video&&L2.video.url)vs.push({url:L2.video.url,title:L2.video.title||"",channel:L2.video.source||""});try{const VL=await vidLinksGet(s.id);const e=VL[s.id+"/"+chn+"/"+pn];const ll=e&&(e.lessons||[]).find(x=>+x.n===+L2.n);if(ll)(ll.videos||[]).forEach(v=>{if(v.url&&v.k!=="t"&&!vs.some(z=>z.url===v.url))vs.push(v)})}catch(e){}if(!vs.length){vb.remove();return}vb.style.display="";vb.onclick=ev=>{ev.stopPropagation();let bx=row.nextElementSibling;if(bx&&bx.classList.contains("plvids")){bx.remove();return}bx=document.createElement("div");bx.className="plvids";bx.style.cssText="margin:2px 0 8px;padding:6px 10px;border-radius:10px;background:rgba(255,255,255,.05)";bx.innerHTML=vs.map(v=>`<a href="${esc(v.url)}" target="_blank" rel="noopener" style="display:block;padding:6px 0;color:inherit;text-decoration:none;font-size:13px">▶ ${esc(v.title||v.url)}${v.channel?` <span style="opacity:.6">· ${esc(v.channel)}</span>`:""}</a>`).join("");row.after(bx)}})()}
+     if(SPEC_NOAR&&!pd2.authored){(async()=>{const vb=row.querySelector("[data-vb]");if(!vb)return;let vs=[];if(L2.video&&L2.video.url)vs.push({url:L2.video.url,title:L2.video.title||"",channel:L2.video.source||""});try{const VL=await vidLinksGet(s.id);const e=VL[s.id+"/"+chn+"/"+pn];const ll=e&&(e.lessons||[]).find(x=>lidEq(x.n,L2.n));if(ll)(ll.videos||[]).forEach(v=>{if(v.url&&v.k!=="t"&&!vs.some(z=>z.url===v.url))vs.push(v)})}catch(e){}if(!vs.length){vb.remove();return}vb.style.display="";vb.onclick=ev=>{ev.stopPropagation();let bx=row.nextElementSibling;if(bx&&bx.classList.contains("plvids")){bx.remove();return}bx=document.createElement("div");bx.className="plvids";bx.style.cssText="margin:2px 0 8px;padding:6px 10px;border-radius:10px;background:rgba(255,255,255,.05)";bx.innerHTML=vs.map(v=>`<a href="${esc(v.url)}" target="_blank" rel="noopener" style="display:block;padding:6px 0;color:inherit;text-decoration:none;font-size:13px">▶ ${esc(v.title||v.url)}${v.channel?` <span style="opacity:.6">· ${esc(v.channel)}</span>`:""}</a>`).join("");row.after(bx)}})()}
      if(lpk==="phys/ch3/p3"&&+L2.n===7)lg.insertAdjacentHTML("beforeend",renalL7Warning(ar));
      row.style.cursor="pointer";row.setAttribute("role","button");row.tabIndex=0;
      const _tap=()=>{const _lb=row.querySelector("[data-lesson]");if(_lb){window.open(_lb.getAttribute("href"),"_blank","noopener");return}const pref=ar&&!ENGLISH_ONLY_FN()?"ar":"en";const b0=row.querySelector('[data-pl="'+pref+'"]')||row.querySelector("[data-pl]");if(b0){b0.click();return}const v0=row.querySelector("[data-vid]");if(v0)window.open(v0.href,"_blank","noopener")};
@@ -3182,15 +3252,32 @@ async function pushToggle(){
   const reg=await navigator.serviceWorker.ready;
   let sub=await reg.pushManager.getSubscription();
   if(sub){
-   try{await fetch("https://medmaster-bot.mye-med.workers.dev/push/unsub",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({endpoint:sub.endpoint})})}catch(e){}
-   await sub.unsubscribe();pushInit();return
+   /* 17 Dec 2026: this POST was fire-and-forget, so the answer was never read. Whatever the server
+      said - refused, rate-limited, unreachable - the device behaved as if it had accepted, and a
+      student who turned alerts off was never told that the server was never told. The device stops
+      receiving either way, but the truth is now visible. */
+   let __unsubOK=true;
+   try{const r=await fetch("https://medmaster-bot.mye-med.workers.dev/push/unsub",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({endpoint:sub.endpoint})});__unsubOK=!!(r&&r.ok)}catch(e){__unsubOK=false}
+   await sub.unsubscribe();
+   if(!__unsubOK)alert(ar?"اتقفلت على الجهاز. السيرفر مش متاح دلوقتي، فممكن يكون لسه فاكره إنك مشترك.":"Turned off on this device. The server is unavailable right now, so it may still hold the subscription.");
+   pushInit();return
   }
   const perm=await new Promise(function(res){permSheet("notif",async function(){res(await Notification.requestPermission())})});
   if(perm!=="granted"){alert(ar?"الإشعارات مقفولة من المتصفح — فعّلها من إعدادات الموقع.":"Notifications are blocked; enable them in site settings.");return}
   const pub=RCFG&&RCFG.pushPub;
   if(!pub){alert(ar?"خدمة الإشعارات مش متاحة دلوقتي.":"Push service is not available right now.");return}
   sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:u8FromB64u(pub)});
-  await fetch("https://medmaster-bot.mye-med.workers.dev/push/sub",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({sub:sub.toJSON()})});
+  /* 17 Dec 2026: the response was ignored, so "notifications on" was shown whether or not the
+     server took the subscription - and it was not taking it: the Worker answers 403 to every
+     POST that is not a Telegram update. Registering a subscription the server does not hold
+     tells the student something happened that did not. Check, and if it failed, undo the local
+     subscription and say so. */
+  const __sr=await fetch("https://medmaster-bot.mye-med.workers.dev/push/sub",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({sub:sub.toJSON()})});
+  if(!__sr||!__sr.ok){
+   try{await sub.unsubscribe()}catch(e){}
+   alert(ar?"خدمة الإشعارات مش متاحة دلوقتي، فمفعّلناهاش.":"The notification service is not available right now, so alerts were not enabled.");
+   return;
+  }
   pushInit();
  }catch(e){alert(ar?"حصل خطأ أثناء تفعيل الإشعارات.":"Could not enable notifications.")}
 }
@@ -5666,12 +5753,12 @@ function _pv(j){try{const p=_plat();if(p==="win")return String(j.winver||"");if(
 function _pname(){const p=_plat();return p==="win"?(lang==="ar"?"ويندوز":"Windows"):p==="android"?(lang==="ar"?"أندرويد":"Android"):(lang==="ar"?"الموقع":"Website")}
 var _DL={exe:"",apk:"",ver:""};
 function _dlFix(){try{var A=document.querySelectorAll('a[href*="mye-med-windows-setup"],a[href*="mye-med-android-"]'),p=_plat();for(var i=0;i<A.length;i++){var a=A[i],h=a.getAttribute("href")||"",isExe=/\/exe\/mye-med-windows-setup/i.test(h),isApk=/\/apk\/mye-med-android/i.test(h);if(isExe&&_DL.exe)a.href=_DL.exe;if(isApk&&_DL.apk)a.href=_DL.apk;if(_DL.ver){var V=document.querySelectorAll('[data-dlver]');for(var k=0;k<V.length;k++)V[k].textContent='v'+_DL.ver;}a.style.display=((isExe&&p==="android")||(isApk&&p==="win"))?"none":""}}catch(e){}}
-function _dlLoad(){try{fetch("https://mye-med.pages.dev/version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){if(j&&j.exe)_DL.exe=String(j.exe);if(j&&j.apk)_DL.apk=String(j.apk);if(j&&j.versionName)_DL.ver=String(j.versionName);_dlFix()}).catch(function(){})}catch(e){}}
+function _dlLoad(){try{vjson().then(function(j){if(j&&j.exe)_DL.exe=String(j.exe);if(j&&j.apk)_DL.apk=String(j.apk);if(j&&j.versionName)_DL.ver=String(j.versionName);_dlFix()}).catch(function(){})}catch(e){}}
 function _dlWatch(){try{var t=0;new MutationObserver(function(){clearTimeout(t);t=setTimeout(_dlFix,400)}).observe(document.body||document.documentElement,{childList:true,subtree:true})}catch(e){}}
 _dlLoad();
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",function(){_dlLoad();_dlWatch()});else{_dlLoad();_dlWatch()}
 window.addEventListener("load",function(){_dlLoad();setTimeout(_dlFix,1500)});
-async function _siteVer(){try{const j=await (await fetch("https://mye-med.pages.dev/version.json?t="+Date.now(),{cache:"no-store"})).json();return String(j.version||"")}catch(e){return ""}}
+async function _siteVer(){try{const j=await vjson();return String(j.version||"")}catch(e){return ""}}
 /*MESTATS*/const ME_BOT="https://medmaster-bot.mye-med.workers.dev";
 function meKind(){const u=navigator.userAgent||"";return (window.Capacitor||window.MyeAndroid)?"app":/Electron/i.test(u)?"win":"site"}
 function meDid(){let id=localStorage.mye_did;if(!id){id=[...crypto.getRandomValues(new Uint8Array(12))].map(b=>b.toString(16).padStart(2,"0")).join("");localStorage.mye_did=id}return id}
@@ -5690,9 +5777,9 @@ async function meSignup(){const ar=lang==="ar";const g=i=>document.getElementByI
   if(r.ok){localStorage.mye_signup="1";go({p:"signup"})}else m.textContent=ar?"حصل خطأ، جرب تاني.":"Error, try again."}catch(e){m.textContent=ar?"مفيش اتصال.":"No connection."}}
 
 function winCur(){const m=/mye-med\/(\d+\.\d+\.\d+)/i.exec(navigator.userAgent);return m?m[1]:""}
-async function winLatest(){try{const r=await fetch("https://mye-med.pages.dev/version.json?t="+Date.now(),{cache:"no-store"});const j=await r.json();const v=String(j.winver||"");return /^\d+\.\d+\.\d+$/.test(v)?v:winCur()}catch(e){return winCur()}}
+async function winLatest(){try{const j=await vjson();const v=String(j.winver||"");return /^\d+\.\d+\.\d+$/.test(v)?v:winCur()}catch(e){return winCur()}}
 async function latestVer(){const errs=[];
- try{const c=new AbortController();setTimeout(()=>c.abort(),6000);const r=await fetch("https://mye-med.pages.dev/version.json?t="+Date.now(),{signal:c.signal,cache:"no-store"});if(!r.ok)throw new Error("site "+r.status);const j=await r.json();try{window.UPD_META=j}catch(_){}const v=String(j.androidver||j.version||"");if(/^\d+\.\d+\.\d+$/.test(v))return v;throw new Error("site bad json")}catch(e){errs.push("site: "+(e&&e.message||e))}
+ try{const j=await Promise.race([vjson(),new Promise(function(res,rej){setTimeout(function(){rej(new Error("site timeout"))},6000)})]);try{window.UPD_META=j}catch(_){}const v=String(j.androidver||j.version||"");if(/^\d+\.\d+\.\d+$/.test(v))return v;throw new Error("site bad json")}catch(e){errs.push("site: "+(e&&e.message||e))}
  try{const c=new AbortController();setTimeout(()=>c.abort(),8000);const r=await fetch("https://api.github.com/repos/mye-svg/mye-med/releases/latest",{signal:c.signal,headers:{Accept:"application/vnd.github+json"}});if(!r.ok)throw new Error("github "+r.status);const j=await r.json();const v=String(j.tag_name||"").replace(/^v/,"");if(/^\d+\.\d+\.\d+$/.test(v))return v;throw new Error("github bad tag")}catch(e){errs.push("github: "+(e&&e.message||e))}
  const e=new Error(errs.join(" | "));throw e}
 function verCmp(a,b){const x=String(a).split(".").map(Number),y=String(b).split(".").map(Number);for(let i=0;i<3;i++){const d=(x[i]||0)-(y[i]||0);if(d)return d}return 0}
@@ -5748,7 +5835,7 @@ function updSheet(html){const o=document.getElementById("updsheet");if(o)o.remov
 
 function stampBlock(){const ar=lang==="ar";return `<p class="note" style="text-align:center;margin-top:14px;opacity:.8"><span id="stampv">MYE_N ${buildLabel()}</span> <button class="btn sec" style="padding:4px 12px;margin-inline-start:6px" onclick="updInline()">${ar?"تحديث":"Update"}</button><button class="btn sec" style="padding:4px 12px;margin-inline-start:6px" onclick="window.__wnUser=1;whatsNew()">${ar?"ما الجديد":"What's new"}</button></p><p class="note" id="updinl" style="text-align:center;margin:4px 0 0"></p>`}
 async function updInline(){const ar=lang==="ar",el=document.getElementById("updinl"),say=t=>{if(el)el.textContent=t};say(ar?"جاري التحقق...":"Checking...");
- try{const r=await fetch("https://mye-med.pages.dev/version.json?t="+Date.now(),{cache:"no-store"});const j=await r.json();_VJ=j;const sv=document.getElementById("stampv");if(sv)sv.textContent="MYE_N "+buildLabel();
+ try{const j=await vjson(true);_VJ=j;const sv=document.getElementById("stampv");if(sv)sv.textContent="MYE_N "+buildLabel();
   const _p=_plat(),_pvj=_pv(j);
   const newer=_p==="web"?false:(_p==="android"&&j.versionCode&&selfCode()?j.versionCode>selfCode():verCmp(_pvj,APP_VER)>0);
   if(!newer){say(ar?"✅ أنت على أحدث نسخة (v"+APP_VER+")":"✅ You're on the latest version (v"+APP_VER+")");return}
@@ -5757,16 +5844,16 @@ async function updInline(){const ar=lang==="ar",el=document.getElementById("updi
   if(window.MMUpd&&location.protocol==="file:"){try{updateCheck()}catch(e){}let n=0;const iv=setInterval(()=>{try{if(!document.getElementById("updinl")||++n>900){clearInterval(iv);return}const st=String(MMUpd.status()).split("|").map(Number);if(st[0]===8){say(ar?"✅ التحديث جاهز — اضغط تثبيت":"✅ Update ready — tap Install");clearInterval(iv)}else if(st[2]>0)say("⬇️ "+Math.min(99,Math.floor(st[1]*100/st[2]))+"%")}catch(e){clearInterval(iv)}},1000)}
   else if(el){el.innerHTML=(ar?"🔔 يوجد تحديث: v":"🔔 Update available: v")+_pvj+` · <a href="${j.apk}">${ar?"تحميل":"Download"}</a>`}
  }catch(e){say(ar?"تعذر التحقق. تأكد من الاتصال وجرب تاني.":"Couldn't check. Check your connection and try again.")}}
-async function whatsNew(){if(!window.__wnUser)return;const ar=lang==="ar";updSheet(`<p class="note">${ar?"جاري التحميل...":"Loading..."}</p>`);try{const j=await (await fetch("https://mye-med.pages.dev/version.json?t="+Date.now(),{cache:"no-store"})).json();const c=_pc(j,ar?"ar":"en");updSheet(`<h3 style="margin:0 0 6px">${ar?"ما الجديد":"What's new"} · ${_pname()} v${esc(_pv(j))}</h3>${c?`<p class="note" style="margin:6px 0 0;text-align:start;white-space:pre-line">${esc(c)}</p>`:`<p class="note">${ar?"لا توجد ملاحظات.":"No notes yet."}</p>`}`)}catch(e){updSheet(`<p class="note">${ar?"تعذر التحميل. تأكد من الاتصال وجرب تاني.":"Couldn't load. Check your connection and try again."}</p>`)}}
+async function whatsNew(){if(!window.__wnUser)return;const ar=lang==="ar";updSheet(`<p class="note">${ar?"جاري التحميل...":"Loading..."}</p>`);try{const j=await vjson(true);const c=_pc(j,ar?"ar":"en");updSheet(`<h3 style="margin:0 0 6px">${ar?"ما الجديد":"What's new"} · ${_pname()} v${esc(_pv(j))}</h3>${c?`<p class="note" style="margin:6px 0 0;text-align:start;white-space:pre-line">${esc(c)}</p>`:`<p class="note">${ar?"لا توجد ملاحظات.":"No notes yet."}</p>`}`)}catch(e){updSheet(`<p class="note">${ar?"تعذر التحميل. تأكد من الاتصال وجرب تاني.":"Couldn't load. Check your connection and try again."}</p>`)}}
 function _verLabelRefresh(){try{var t="MYE_N "+buildLabel();var sv=document.getElementById("stampv");if(sv)sv.textContent=t;document.querySelectorAll(".ap-foot").forEach(function(e){e.textContent=t})}catch(e){}}
-async function _verSync(){try{const j=await (await fetch("/version.json?t="+Date.now(),{cache:"no-store"})).json();const wv=String((j&&(j.webver||j.version))||"");if(wv){_VJ=j;_verLabelRefresh()}if(!wv||wv===BUILD_VER)return;const k="mmReload_"+wv,n=Number(sessionStorage.getItem(k)||0);if(n>=2)return;sessionStorage.setItem(k,String(n+1));try{if(navigator.serviceWorker&&navigator.serviceWorker.getRegistration){const r=await navigator.serviceWorker.getRegistration();if(r)await r.update()}}catch(e){}/* A shell/build mismatch used to navigate the page with a cache-buster (location.replace),
+async function _verSync(){try{/* only the site can act on a newer web build; inside the app shell this check never resolved and must keep not firing. */if(location.hostname!=="mye-med.pages.dev")return;const j=await vjson();const wv=String((j&&(j.webver||j.version))||"");if(wv){_VJ=j;_verLabelRefresh()}if(!wv||wv===BUILD_VER)return;const k="mmReload_"+wv,n=Number(sessionStorage.getItem(k)||0);if(n>=2)return;sessionStorage.setItem(k,String(n+1));try{if(navigator.serviceWorker&&navigator.serviceWorker.getRegistration){const r=await navigator.serviceWorker.getRegistration();if(r)await r.update()}}catch(e){}/* A shell/build mismatch used to navigate the page with a cache-buster (location.replace),
    which reset whatever the student was doing and re-downloaded the whole document. The
    update still happens - the service worker is refreshed above - and the pill offers it;
    the next deliberate reload or visit picks it up. Nothing the student did not ask for
    navigates this page. */
 try{sessionStorage.setItem("mmUpdPending","1")}catch(e){}try{if(window.mmUpdatePill)window.mmUpdatePill()}catch(e){}}catch(e){}}
 setTimeout(_verSync,700);window.addEventListener("load",()=>setTimeout(_verSync,700));
-window.addEventListener("load",()=>setTimeout(()=>{try{if(localStorage.getItem("mmSeenVer")===APP_VER)return;fetch("https://mye-med.pages.dev/version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{if(!(_pc(j,"ar")||_pc(j,"en")))return;if(document.getElementById("updsheet")||document.getElementById("updbar"))return;try{localStorage.setItem("mmSeenVer",APP_VER)}catch(e){}}).catch(()=>{})}catch(e){}},4500));
+window.addEventListener("load",()=>setTimeout(()=>{try{if(localStorage.getItem("mmSeenVer")===APP_VER)return;vjson().then(j=>{if(!(_pc(j,"ar")||_pc(j,"en")))return;if(document.getElementById("updsheet")||document.getElementById("updbar"))return;try{localStorage.setItem("mmSeenVer",APP_VER)}catch(e){}}).catch(()=>{})}catch(e){}},4500));
 /* ---- الامتياز / Internship year: general guidance, rules vary by country and university ---- */
 const INTK="mmIntern",INTP=[{"id":"ov","ar":"نظرة على سنة الامتياز","en":"The internship year at a glance","lessons":[{"id":"ov1","ar":"ما هي سنة الامتياز","en":"What the internship year is"},{"id":"ov2","ar":"المدة وترتيب الأقسام","en":"Duration and order of rotations"},{"id":"ov3","ar":"الهدف العام من السنة","en":"The overall aim of the year"}]},{"id":"med","lessons":[{},{},{},{}]},{"id":"surg","lessons":[{},{},{},{}]},{"id":"peds","lessons":[{},{},{},{}]},{"id":"obgyn","lessons":[{},{},{},{}]},{"id":"emt","lessons":[{},{},{},{}]},{"id":"icu","lessons":[{},{},{},{}]},{"id":"anes","lessons":[{},{},{},{}]},{"id":"ortho","lessons":[{},{},{},{}]},{"id":"ent","lessons":[{},{},{},{}]},{"id":"eye","lessons":[{},{},{},{}]},{"id":"derm","lessons":[{},{},{},{}]},{"id":"psych","lessons":[{},{},{},{}]},{"id":"uro","lessons":[{},{},{},{}]},{"id":"rad","lessons":[{"ar":"أساسيات التصوير: كيف تتكون الصورة والسلامة الإشعاعية والقراءة المنهجية","en":"Imaging Basics: how images are made, radiation safety, and systematic reading"},{"ar":"تصوير الصدر والبطن","en":"Chest and abdomen imaging"},{"ar":"تصوير الجهاز العصبي","en":"Neuroimaging"},{"ar":"تصوير الجهاز العضلي الهيكلي","en":"Musculoskeletal imaging"},{"ar":"تصوير القلب والأوعية والثدي","en":"Cardiovascular and breast imaging"},{"ar":"الأشعة التداخلية وأشعة الأطفال","en":"Interventional and pediatric radiology"}]},{"id":"ph","lessons":[{"ar":"علم الأوبئة التطبيقي: تصميم الدراسات ومقاييس المرض","en":"Applied epidemiology: study design and measures of disease"},{"ar":"علم الأوبئة التطبيقي: التحيز والسببية والفحص والتقييم","en":"Applied epidemiology: bias, causality, screening and evaluation"},{"ar":"الوقاية من العدوى ومكافحتها: العدوى المرتبطة بالرعاية والاحتياطات","en":"Infection prevention and control: health-care associated infection and precautions"},{"ar":"الوقاية من العدوى ومكافحتها: التفشيات والتعقيم وترشيد المضادات","en":"Infection prevention and control: outbreaks, sterilization and stewardship"},{"ar":"تنظيم الأسرة والإرشاد حول وسائل منع الحمل","en":"Family planning and contraceptive counselling"},{"ar":"التغذية في الصحة العامة: التقييم والنقص والوقاية","en":"Nutrition in public health: assessment, deficiency and prevention"}]}];
 function intGet(){try{return JSON.parse(localStorage.getItem(INTK)||"{}")}catch(e){return {}}}
@@ -5838,7 +5925,7 @@ function bindIntern(){try{intFull()}catch(e){}try{intBank()}catch(e){}try{egpBin
 async function updManual(){const ar=lang==="ar",nat=location.protocol==="file:"||/Electron/i.test(navigator.userAgent),win=/Electron/i.test(navigator.userAgent);
  const apk=_DL.apk||"https://mye-med.pages.dev/apk/mye-med-android-9.0.89.apk",exe=_DL.exe||"https://mye-med.pages.dev/exe/mye-med-windows-setup.exe";
  const dl=(u,tx)=>`<a class="btn" href="${u}" style="display:inline-block;text-decoration:none;margin-top:8px">${tx}</a>`;
- if(!nat){const _wb=o=>`<h3 style="margin:0 0 6px">${ar?"الموقع":"Website"} · v${APP_VER}</h3><p class="note" style="margin:0">${ar?"الموقع بيتحدث تلقائيًا ومش محتاج تنزّل حاجة.":"The website updates automatically; there is nothing to download."}</p><p class="note" style="margin:6px 0 0;text-align:start;white-space:pre-line">${esc(_pc(o,"ar")||_pc(o,"en"))}</p>`;updSheet(_wb(window.UPD_META||{}));try{fetch("https://mye-med.pages.dev/version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{window.UPD_META=j;updSheet(_wb(j))}).catch(()=>{})}catch(e){}return}
+ if(!nat){const _wb=o=>`<h3 style="margin:0 0 6px">${ar?"الموقع":"Website"} · v${APP_VER}</h3><p class="note" style="margin:0">${ar?"الموقع بيتحدث تلقائيًا ومش محتاج تنزّل حاجة.":"The website updates automatically; there is nothing to download."}</p><p class="note" style="margin:6px 0 0;text-align:start;white-space:pre-line">${esc(_pc(o,"ar")||_pc(o,"en"))}</p>`;updSheet(_wb(window.UPD_META||{}));try{vjson().then(j=>{window.UPD_META=j;updSheet(_wb(j))}).catch(()=>{})}catch(e){}return}
  updSheet(`<p class="note">${ar?"جاري التحقق...":"Checking..."}</p>`);
  try{const tag=win?await winLatest():await latestVer(),curV=win?(winCur()||"9.0.0"):APP_VER;
   if(win&&curV&&verCmp(curV,"9.0.4")>=0){const _newer=verCmp(tag,curV)>0;updSheet(`<h3 style="margin:0 0 6px">${_newer?"🔔 "+(ar?"يوجد تحديث جديد":"Update available"):"✅ "+(ar?"أنت على أحدث نسخة":"You are on the latest version")}</h3><p class="note" style="margin:0">${ar?"نسخة التطبيق":"App"}: v${winCur()||APP_VER} · ${ar?"أحدث نسخة ويندوز":"latest Windows build"}: v${tag}</p><p class="note">${ar?"بينزل التحديث في الخلفية وبيتثبت لما تقفل التطبيق.":"Updates download in the background and install when you close the app."}</p>${verCmp(tag,winCur()||"9.0.0")>0?`<p class="note"><b>${ar?"تحديث جديد متاح":"New update available"}: v${tag}</b> ${ar?"(لو التنزيل ما بدأش خلال 5 دقايق، اقفل التطبيق وافتحه تاني)":"(if the download has not started within 5 minutes, close and reopen the app)"}</p>`:""}`);return}
