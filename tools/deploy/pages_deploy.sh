@@ -173,6 +173,18 @@ fi
 # No switch lifts the page floor from here. It was tried once (MYE_ALLOW_THIN) for rebuilding a
 # part document whose lessons are stubs, and removed the same day: a variable that turns a gate
 # off is a hole, and holes get left set. Those parts wait until their lessons are rebuilt.
+# 16 Dec 2026: this used to run at the END of the gates, so it rewrote data/dl-map.json in the
+# tree AFTER the checks and BEFORE the seal hashed it - the seal then fingerprinted a tree the
+# gates never judged and the deploy refused with "content changed since the gate ran". A gate
+# that writes to the thing it judges cannot judge it. It runs first now, as an input.
+# The /dl/ door: a file in dl/ that data/dl-map.json does not name answers 404 while the
+# deploy looks healthy. Eleven files shipped that way in one deploy on 13 Dec 2026, because
+# the map was maintained by hand. It is now derived from the index rows on every deploy, and
+# this step refuses rather than let a published file be unreachable.
+if ! python3 "$HERE/gen_dl_map.py" --tree . --snapshot "$DLSNAP" --probe-out "$DLPROBE"; then
+  echo "PUBLISH REFUSED: data/dl-map.json and the files in dl/ disagree (see above)"; exit 29
+fi
+
 if ! python3 "$HERE/check_new_parts.py" --tree . --manifest "$MANIFEST"; then
   echo "PUBLISH REFUSED: a pack that is new in this deploy is not whole or has no SPARTM row"; exit 25
 fi
@@ -226,14 +238,6 @@ fi
 if ! python3 "$HERE/check_img_assets.py" --tree . --cache /tmp/mye/img-check-cache.json; then
     echo "DEPLOY REFUSED: a practical card advertises an image that does not resolve (see the ids above)"; exit 26
   fi
-fi
-
-# The /dl/ door: a file in dl/ that data/dl-map.json does not name answers 404 while the
-# deploy looks healthy. Eleven files shipped that way in one deploy on 13 Dec 2026, because
-# the map was maintained by hand. It is now derived from the index rows on every deploy, and
-# this step refuses rather than let a published file be unreachable.
-if ! python3 "$HERE/gen_dl_map.py" --tree . --snapshot "$DLSNAP" --probe-out "$DLPROBE"; then
-  echo "PUBLISH REFUSED: data/dl-map.json and the files in dl/ disagree (see above)"; exit 29
 fi
 
 }
@@ -361,7 +365,11 @@ probe() { # path, expected-code-regex, min-bytes, label
   fi
   if [[ ! "$code" =~ $want ]]; then echo "SMOKE FAIL: $label ($path) answered $code"; fail=1; return; fi
   local total
-  total=$(curl -s -I "$BASE$path" | awk 'tolower($1)=="content-length:"{print $2}' | tr -d '\r')
+  # 17 Dec 2026: the status probe above cache-busts, this size read did not. A cached copy
+  # answers the HEAD with the old content-length, so a min-bytes assertion could pass on a body
+  # the origin no longer has - the same shape as /lessons.json answering 200 from a 7-day edge
+  # copy while the origin returned 404.
+  total=$(curl -s -I "$BASE$path?cb=$RANDOM" | awk 'tolower($1)=="content-length:"{print $2}' | tr -d '\r')
   if [ -n "$total" ] && [ "$total" -lt "$min" ]; then echo "SMOKE FAIL: $label ($path) is $total bytes, expected at least $min"; fail=1; return; fi
   echo "smoke ok: $label ($code, ${total:-?} bytes)"
 }
