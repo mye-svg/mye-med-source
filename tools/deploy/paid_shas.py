@@ -37,27 +37,66 @@ def sha(b):
     return hashlib.sha256(b).hexdigest()
 
 
-def build(tree):
+def build(tree, problems=None):
+    if problems is None:
+        problems = []
     packs = {}
     pdir = os.path.join(tree, "paid-packs")
-    if os.path.isdir(pdir):
+    if not os.path.isdir(pdir):
+        problems.append("no paid-packs/ directory in the tree")
+        pdir = None
+    if pdir:
         for name in sorted(os.listdir(pdir)):
             if not name.endswith(".zip"):
                 continue
             path = os.path.join(pdir, name)
-            raw = open(path, "rb").read()
+            try:
+                raw = open(path, "rb").read()
+            except OSError as e:
+                problems.append("%s is unreadable (%s)" % (name, e))
+                continue
             members = {}
-            with zipfile.ZipFile(path) as z:
-                for info in z.infolist():
-                    if info.filename.endswith("/"):
-                        continue
-                    data = z.read(info.filename)
-                    members[info.filename] = {
-                        "bytes": len(data),
-                        "sha256": sha(data),
-                        "method": info.compress_type,
-                    }
+            try:
+                with zipfile.ZipFile(path) as z:
+                    for info in z.infolist():
+                        if info.filename.endswith("/"):
+                            continue
+                        try:
+                            data = z.read(info.filename)
+                        except (zipfile.BadZipFile, RuntimeError, OSError) as e:
+                            problems.append("%s: member %s unreadable (%s)" % (name, info.filename, e))
+                            continue
+                        members[info.filename] = {
+                            "bytes": len(data),
+                            "sha256": sha(data),
+                            "method": info.compress_type,
+                        }
+            except zipfile.BadZipFile as e:
+                problems.append("%s is not a readable zip (%s)" % (name, e))
+                continue
+            if not members:
+                problems.append("%s has no readable members" % name)
+                continue
             packs[name] = {"bytes": len(raw), "sha256": sha(raw), "members": members}
+    # Every part the site declares paid must have its pack in this tree. A manifest that
+    # quietly omits one makes that pack unverifiable while looking verified.
+    pp = os.path.join(tree, "data", "paid-parts.json")
+    try:
+        declared = json.load(open(pp, encoding="utf-8")).get("parts") or []
+    except (OSError, ValueError) as e:
+        declared = []
+        problems.append("data/paid-parts.json is unreadable (%s)" % e)
+    missing = []
+    for part in declared:
+        bits = part.split("/")
+        if len(bits) != 3:
+            continue          # a subject-wide entry, not a part pack
+        want = "%s-ch%s-p%s.zip" % (bits[0], bits[1], bits[2])
+        if want not in packs:
+            missing.append(want)
+    for w in missing:
+        problems.append("declared paid but no pack in the tree: %s" % w)
+
     indexes = {}
     idir = os.path.join(tree, "packs", "index")
     if os.path.isdir(idir):
@@ -80,8 +119,17 @@ def main():
     ap.add_argument("--tree", required=True)
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args()
-    want = build(a.tree)
+    problems = []
+    want = build(a.tree, problems)
     out = os.path.join(a.tree, OUT)
+    if problems:
+        print("PAID SHAS REFUSED: %d problem(s) - no manifest written, because a manifest that"
+              " omits a pack makes it unverifiable while looking verified:" % len(problems))
+        for p in problems[:40]:
+            print("  " + p)
+        if len(problems) > 40:
+            print("  ... and %d more" % (len(problems) - 40))
+        return 1
     if a.check:
         if not os.path.isfile(out):
             print("PAID SHAS: no manifest at %s" % out)
