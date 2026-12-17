@@ -1,0 +1,76 @@
+/* MYE_N skin — Atlas 3D viewer and its sibling viewers (fem, hra-f, hra-m).
+   The viewer paints its own navy chrome with hard-coded hex values and no custom
+   properties, so this sheet restates each surface on the shared tokens. The WebGL
+   canvas is untouched: only the chrome around it changes. */
+
+html:root:root:root:root body{background:var(--k-bg)!important;color:var(--k-text)!important}
+
+/* side rail */
+html:root:root:root:root #side{
+  background:rgba(14,16,17,.92)!important;
+  border-right:1px solid var(--k-line)!important;
+  backdrop-filter:blur(10px)!important;
+}
+html:root:root:root:root #side input[type=search]{
+  background:var(--k-surface-2)!important;color:var(--k-text)!important;
+  border:1px solid var(--k-line-strong)!important;border-radius:var(--k-r-sm)!important;
+  padding:var(--k-s2) var(--k-s3)!important;
+}
+html:root:root:root:root #side input[type=search]::placeholder{color:var(--k-mute)!important}
+html:root:root:root:root .it:hover,
+html:root:root:root:root .it.sel{
+  background:var(--k-acc-soft)!important;color:var(--k-text)!important;
+  box-shadow:inset 2px 0 0 var(--k-acc)!important;
+}
+
+/* floating panels */
+html:root:root:root:root #info,
+html:root:root:root:root #bar,
+html:root:root:root:root #qb,
+html:root:root:root:root #mtog,
+html:root:root:root:root #cred div{
+  background:rgba(14,16,17,.94)!important;
+  border:1px solid var(--k-line)!important;
+  border-radius:var(--k-r-md)!important;
+  box-shadow:var(--k-shadow)!important;
+  color:var(--k-text)!important;
+}
+html:root:root:root:root #mtog{color:var(--k-text)!important}
+
+/* controls */
+html:root:root:root:root button{
+  background:var(--k-surface-2)!important;color:var(--k-text)!important;
+  border:1px solid var(--k-line-strong)!important;border-radius:var(--k-r-sm)!important;
+  padding:var(--k-s2) var(--k-s3)!important;font-weight:600!important;
+  transition:box-shadow var(--k-dur) var(--k-ease),background var(--k-dur) var(--k-ease)!important;
+}
+html:root:root:root:root button:hover{box-shadow:var(--k-glow)!important}
+html:root:root:root:root button:focus-visible{outline:none!important;box-shadow:var(--k-glow-strong)!important}
+html:root:root:root:root .chip{
+  background:var(--k-surface-2)!important;color:var(--k-mute)!important;
+  border:1px solid var(--k-line)!important;border-radius:var(--k-r-pill)!important;
+}
+html:root:root:root:root .chip.sel,
+html:root:root:root:root .chip:hover{
+  background:var(--k-acc-soft)!important;color:var(--k-acc)!important;
+  border-color:var(--k-acc-edge)!important;
+}
+html:root:root:root:root a{color:var(--k-acc)!important}
+
+/* native controls follow the accent, not the platform blue */
+html:root:root:root:root input[type=range],
+html:root:root:root:root input[type=checkbox],
+html:root:root:root:root input[type=radio]{accent-color:var(--k-acc)!important}
+html:root:root:root:root input[type=range]{
+  -webkit-appearance:none;appearance:none;height:4px;border-radius:var(--k-r-pill)!important;
+  background:var(--k-surface-2)!important;border:1px solid var(--k-line)!important;outline:none;
+}
+html:root:root:root:root input[type=range]::-webkit-slider-thumb{
+  -webkit-appearance:none;appearance:none;width:14px;height:14px;border-radius:50%;
+  background:var(--k-acc);box-shadow:0 0 10px rgba(201,249,78,.5);cursor:pointer;
+}
+html:root:root:root:root input[type=range]::-moz-range-thumb{
+  width:14px;height:14px;border:0;border-radius:50%;background:var(--k-acc);
+  box-shadow:0 0 10px rgba(201,249,78,.5);cursor:pointer;
+}
+html:root:root:root:root ::selection{background:var(--k-acc-soft);color:var(--k-text)}
