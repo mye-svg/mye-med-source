@@ -303,6 +303,15 @@ fi
 # The same artifact on the surfaces outside the card stores. Report only, so it cannot block a
 # deploy on a surface that has not been fixed yet, but nobody can ship one without seeing it.
 python3 "$HERE/check_credit_doubling.py" --tree "$TREE" --all | sed -n '/--all, other surfaces/,$p' || true
+# 17 Dec 2026: the paid-pack verification route answers from a manifest the deployment carries,
+# so the manifest has to describe THIS upload. It is written here, immediately before the
+# upload, and nowhere else - a stale manifest would answer a confident sha for bytes the
+# deployment no longer has, which is worse than no answer. Free files are verified by fetching
+# them; /paid-packs/* cannot be (see functions/verify/[[path]].js).
+if ! python3 "$HERE/paid_shas.py" --tree "$TREE"; then
+  echo "DEPLOY FAILED: data/paid-shas.json could not be written (tools/deploy/paid_shas.py)"
+  exit 26
+fi
 OUT=$("$WR" pages deploy . --project-name="$PROJ" --branch main --commit-dirty=true 2>&1)
 RC=$?
 echo "$OUT" | tail -12
