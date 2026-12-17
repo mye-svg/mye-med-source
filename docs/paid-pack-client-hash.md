@@ -56,6 +56,20 @@ Four steps, each observed rather than asserted:
    member rather than only the pack;
 4. with no network, an installed pack still opens and the check does not block it.
 
+## What this proves, and what it must never be called
+
+The app fetches the expected shas from the same host that serves the packs, so anyone able to
+substitute a pack could substitute the manifest with it. The check therefore proves that a
+download is **whole and is the one we shipped**. It does not prove the server is honest, and it
+must never be described as protection against a compromised server. What it does protect
+against is the fault that actually happens: a truncated download, a corrupted one, or a stale
+pack mixed with a newer index.
+
+The stronger statement needs a sha that travels with the app build rather than from the host.
+That is a bigger change with a rotation cost on every content release. Not now — and until it
+exists, tonight's version must not borrow the stronger claim in any report, panel line or
+message.
+
 ## Revert
 
 One line: remove the call to the hash check inside `packInstall`, leaving the download path
