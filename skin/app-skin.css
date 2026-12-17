@@ -207,6 +207,19 @@ html:root:root:root:root body #appRail .ar-item{ border:0 !important; flex-direc
 html:root:root:root:root body #appRail .ar-item .ar-ic{ order:0 !important; }
 html:root:root:root:root body #appRail .ar-item .ar-lbl{ order:1 !important; }
 html:root:root:root:root body #appRail .ar-item .ar-badge{ order:2 !important; }
-html:root:root:root:root body.hasRail .myer-fab,html:root:root:root:root body.hasRail .mye-art-fab,html:root:root:root:root body.hasRail #adhkarBtn,html:root:root:root:root body.hasRail #mmNetBn{ right:262px !important; }
-html:root:root:root:root body.hasRail.railmini .myer-fab,html:root:root:root:root body.hasRail.railmini .mye-art-fab,html:root:root:root:root body.hasRail.railmini #adhkarBtn,html:root:root:root:root body.hasRail.railmini #mmNetBn{ right:90px !important; }
+/* With the rail present the three round shortcuts are not floated at all: they move into
+   the rail as the "الأدوات" group (see toolItems() in app-skin.js). #mmNetBn is a connection
+   status pill rather than a shortcut, so it keeps floating, clear of the rail. */
+html:root:root:root:root body.hasRail .myer-fab,
+html:root:root:root:root body.hasRail .mye-art-fab,
+html:root:root:root:root body.hasRail #adhkarBtn{ display:none !important; }
+html:root:root:root:root body.hasRail #mmNetBn{ right:262px !important; }
+html:root:root:root:root body.hasRail.railmini #mmNetBn{ right:90px !important; }
 html:root:root:root:root body #appRail.mini .ar-item .ar-badge{ position:absolute !important; top:5px !important; inset-inline-start:6px !important; transform:none !important; }
+
+/* The old left indent on the home cards existed to clear the floating shortcuts. With those
+   in the rail there is nothing to clear, so the cards take the width back. */
+@media (min-width:980px){
+  html:root:root:root:root body.hasRail #app{padding-bottom:40px!important}
+  html:root:root:root:root body.hasRail[data-page="home"] #app>.card{padding-inline-start:16px!important}
+}

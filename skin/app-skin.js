@@ -36,7 +36,7 @@
   function sig(){
     var secs=document.querySelectorAll('.home-shortcut-action').length;
     var fams=[].slice.call(document.querySelectorAll('.fchips .chip')).map(function(c){return label(c)+'='+c.getAttribute('data-count')}).join('|');
-    return secs+'#'+fams;
+    return secs+'#'+fams+'#'+TOOL_SEL.map(function(p){return document.querySelector(p[0])?1:0}).join('');
   }
 
   function item(orig, badgeText){
@@ -49,6 +49,23 @@
     b.title=label(orig);
     b.addEventListener('click',function(){ orig.click(); });
     return b;
+  }
+
+  var TOOL_SEL=[['#adhkarBtn','\u0627\u0644\u0623\u0630\u0643\u0627\u0631 \u0648\u0627\u0644\u0623\u062f\u0639\u064a\u0629'],['.mye-art-fab','\u0627\u0644\u0645\u0642\u0627\u0644\u0627\u062a'],['.myer-fab','\u0627\u0644\u062a\u0630\u0643\u064a\u0631\u0627\u062a']];
+  function toolItems(){
+    var out=[];
+    TOOL_SEL.forEach(function(pair){
+      var el=document.querySelector(pair[0]); if(!el) return;
+      var b=document.createElement('button');
+      b.type='button'; b.className='ar-item ar-tool';
+      var ic=el.querySelector('svg');
+      b.innerHTML='<span class="ar-ic">'+(ic?ic.outerHTML:'')+'</span><span class="ar-lbl"></span>';
+      var lbl=(el.getAttribute('aria-label')||el.getAttribute('title')||pair[1]).trim();
+      b.querySelector('.ar-lbl').textContent=lbl; b.title=lbl;
+      b.addEventListener('click',function(){ el.click(); });
+      out.push(b);
+    });
+    return out;
   }
 
   function rail(){
@@ -68,6 +85,12 @@
     a.appendChild(top);
 
     var sc=document.createElement('div'); sc.className='ar-scroll';
+    /* the three shortcuts that used to float on the home screen sit at the top of the rail. */
+    var tools=toolItems();
+    if(tools.length){
+      var h3=document.createElement('div'); h3.className='ar-h'; h3.textContent='\u0627\u0644\u0623\u062f\u0648\u0627\u062a'; sc.appendChild(h3);
+      tools.forEach(function(t){ sc.appendChild(t); });
+    }
     if(secs.length){
       var h1=document.createElement('div'); h1.className='ar-h'; h1.textContent='الأقسام'; sc.appendChild(h1);
       secs.forEach(function(x){ sc.appendChild(item(x)); });
@@ -100,11 +123,16 @@
 
   function fabs(){
     var w = document.body.classList.contains('railmini')? 90 : 262;
-    ['.myer-fab','.mye-art-fab','#adhkarBtn','#mmNetBn','#mutFab'].forEach(function(sel){
+    /* the three round shortcuts are shown inside the rail while it exists, so any offset a
+       previous version left on them is cleared rather than moved. */
+    ['.myer-fab','.mye-art-fab','#adhkarBtn'].forEach(function(sel){
       [].slice.call(document.querySelectorAll(sel)).forEach(function(f){
-        if(!document.body.classList.contains('hasRail')){ f.style.removeProperty('right'); return; }
-        f.style.setProperty('right', w+'px','important');
+        if(f.style.getPropertyValue('right')) f.style.removeProperty('right');
       });
+    });
+    [].slice.call(document.querySelectorAll('#mmNetBn')).forEach(function(f){
+      if(!document.body.classList.contains('hasRail')){ f.style.removeProperty('right'); return; }
+      f.style.setProperty('right', w+'px','important');
     });
   }
 
