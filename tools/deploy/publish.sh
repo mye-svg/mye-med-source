@@ -257,6 +257,15 @@ else
   else
     echo "SERVED BASELINE: none at $SERVED_BASELINE - every finding counts as new"
   fi
+  # 17 Dec 2026: the debt may only go down. check_served refuses findings absent from the
+  # baseline, which stops a new fault shipping; it cannot stop the other way of silencing one,
+  # which is adding a line to the baseline. The ceiling is a separate dated record, and a longer
+  # baseline is refused before check_served reads it.
+  DEBT_CEILING="${MYE_DEBT_CEILING:-/tmp/mye/served-debt-ceiling.json}"
+  if ! python3 "$HERE/../index/check_debt_ceiling.py" --baseline "$SERVED_BASELINE" --record "$DEBT_CEILING"; then
+    echo "PUBLISH REFUSED: the served-catalogue debt list grew or lost its ceiling record"
+    exit 19
+  fi
   # 16 Dec 2026: a part whose lessons this deploy changed is MEANT to differ from the document
   # production still serves until the upload lands, so the size comparison could never pass for
   # a lesson placement and every placement went through --manual. merge_lessons already rebuilt
