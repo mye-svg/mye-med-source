@@ -1,0 +1,26 @@
+{
+ "file": "tools/deploy/debt/served-debt-20261217.json",
+ "ceiling": 81,
+ "set_at": "2026-12-17",
+ "sha256": "a2fc9de2edaa509da8c98a38c22dbc4f95fb79cd6df3d576c1fd35ed7bc9d15b",
+ "by_subject": {
+  "parasit": 14,
+  "phys": 14,
+  "pall": 13,
+  "cvs": 7,
+  "micro": 6,
+  "pgpediatricsurgery": 6,
+  "pgdiagnosticradiology": 5,
+  "pgneurosurgery": 5,
+  "pat": 4,
+  "forensic": 2,
+  "hist": 2,
+  "pgneo": 2,
+  "anat": 1
+ },
+ "by_class": {
+  "count": 47,
+  "title": 34
+ },
+ "note": "served-catalogue findings carried on 17 Dec 2026. The debt may only go down: a new fault is fixed, not listed. Raising the ceiling means a new dated file and a record that says why."
+}
