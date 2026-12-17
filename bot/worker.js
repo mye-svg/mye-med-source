@@ -3969,7 +3969,17 @@ var worker_default = {
       return J3({ ok: true });
     }
     if (_url.pathname.startsWith("/admin")) return panelHandle(req, env, _url);
-    if (req.method !== "POST") return new Response("MedMaster bot OK");
+    if (req.method !== "POST") {
+      /* 17 Dec 2026: this line answered every GET to every unknown path with the same 16-byte
+         "MedMaster bot OK", so a mistyped endpoint looked healthy to any client and to any
+         monitor, and /api/version could not report a version. An endpoint that says OK to
+         everything is the same fault as a gate that passes everything. Real routes above are
+         untouched; an unknown GET now says it is unknown. */
+      const _J0 = (o, st) => new Response(JSON.stringify(o), { status: st || 200, headers: { "content-type": "application/json; charset=utf-8", "access-control-allow-origin": __ORI, "cache-control": "no-store" } });
+      if (_url.pathname === "/health" || _url.pathname === "/api/version") return _J0({ ok: true, service: "medmaster-bot", version: "2026-12-17", ts: Date.now() });
+      if (_url.pathname === "/") return new Response("MedMaster bot OK");
+      return _J0({ ok: false, error: "not_found", path: _url.pathname }, 404);
+    }
     { const _sa = String(req.headers.get("x-telegram-bot-api-secret-token") || ""), _sb = String(env.WEBHOOK_SECRET || ""); let _d = _sa.length ^ _sb.length; for (let _i = 0; _i < Math.max(_sa.length, _sb.length); _i++) _d |= (_sa.charCodeAt(_i) || 0) ^ (_sb.charCodeAt(_i) || 0); if (_d !== 0 || !_sb) return new Response("forbidden", { status: 403 }); }
     if ((+req.headers.get("content-length") || 0) > 1048576) return new Response("big", { status: 413 });
     let u;
