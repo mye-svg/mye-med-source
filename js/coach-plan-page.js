@@ -254,6 +254,12 @@
     var node = box.firstChild;
     node.dataset.sig = sig;
 
+    /* the hub keeps the scroll offset it had when the student tapped the tile, which leaves the
+       screen's own title tucked under the top bar. Opening a screen should start at its top. */
+    if (!document.getElementById('cplBlock') && window.scrollY > 0 && window.scrollY < 400) {
+      window.scrollTo(0, 0);
+    }
+
     var sub = host.querySelector('.mzk-sub');
     if (sub && sub.parentNode === host) sub.parentNode.insertBefore(node, sub.nextSibling);
     else host.insertBefore(node, host.firstChild);
