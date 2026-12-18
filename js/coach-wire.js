@@ -70,9 +70,9 @@
     var d = null;
     (p.days || []).forEach(function (x) { if (x && x.date === iso) d = x; });
     var scope = (p.scope && p.scope.lessons) || 0;
-    if (!d) return 'خطتك ' + (scope ? scope + ' درسًا' : '') + (p.exam ? ' لحد ' + p.exam : '') + ' — افتح المشرف تشوف الأيام.';
-    if (d.rev) return 'النهاردة مراجعة · ' + (d.questions || 0) + ' سؤال.';
-    return 'النهاردة ' + dayItems(d).length + ' دروس · ' + (d.questions || 0) + ' سؤال.';
+    if (!d) return 'خطتك ' + (scope ? f(scope) + ' درسًا' : '') + (p.exam ? ' لحد ' + p.exam : '') + ' — افتح المشرف تشوف الأيام.';
+    if (d.rev) return 'النهاردة مراجعة · ' + f(d.questions || 0) + ' سؤال.';
+    return 'النهاردة ' + f(dayItems(d).length) + ' دروس · ' + f(d.questions || 0) + ' سؤال.';
   }
 
   function homeCard() {
