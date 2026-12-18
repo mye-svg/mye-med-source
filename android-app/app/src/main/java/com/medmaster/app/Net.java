@@ -35,6 +35,24 @@ final class Net {
         }
     }
 
+    /**
+     * Hex sha256 of a file on disk. Both update paths (ApkUpdater for the package, ContentUpdater
+     * for the content zip) verify what they downloaded against the hash in version.json before
+     * trusting it, and this is the one implementation they share. It was called but missing, so
+     * the tree did not compile; adding it here keeps one hash routine rather than two.
+     */
+    static String sha256Hex(File f) throws Exception {
+        java.security.MessageDigest md = java.security.MessageDigest.getInstance("SHA-256");
+        try (java.io.InputStream in = new java.io.FileInputStream(f)) {
+            byte[] buf = new byte[65536];
+            int n;
+            while ((n = in.read(buf)) > 0) md.update(buf, 0, n);
+        }
+        StringBuilder sb = new StringBuilder(64);
+        for (byte b : md.digest()) sb.append(String.format("%02x", b));
+        return sb.toString();
+    }
+
     static void download(String url, File dest, int timeoutMs) throws Exception {
         File parent = dest.getParentFile();
         if (parent != null && !parent.exists()) parent.mkdirs();
