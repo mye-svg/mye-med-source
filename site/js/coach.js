@@ -436,7 +436,8 @@
         error: 'indexLoading', reason: 'index-loading', subjectId: o.subjectId, chapters: stats.chapters,
         declared: stats.declaredLessons, loaded: stats.loadedLessons,
         hint: 'المنهج لسه بيحمّل في التطبيق (' + arLessons(stats.declaredLessons) + ' في الفصول دي، '
-          + 'المحمّل منهم ' + arLessons(stats.loadedLessons) + '). مش هبني خطة على رقم لسه بيكبر. جرّب تاني بعد لحظة.'
+          + (stats.loadedLessons ? 'المحمّل منهم ' + arLessons(stats.loadedLessons) : 'ولا درس محمّل بعد')
+          + '). مش هبني خطة على رقم لسه بيكبر. جرّب تاني بعد لحظة.'
       };
     }
     var scopeLessons = o.scopeLessons != null ? o.scopeLessons : stats.lessons;
