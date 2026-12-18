@@ -3809,9 +3809,16 @@ window.__setAuthCookie=function(){try{var a=auth&&auth();if(a&&a.token){document
     return true;
   }
   window.mmPayGate = function (k, fn) { if (window.__pgPass) return false;
-    /* A healthy worker answering paid:[] means nothing is paid - that is a legitimate answer.
-       A failed fetch is not the same thing, and until now both produced an open product. */
-    if (cfg.ok === false) { gate(k, function () { window.__pgPass = 1; try { fn() } finally { window.__pgPass = 0 } }); return true; }
+    /* 18 Dec 2026: a config that could not be read used to gate EVERY section - so a phone with no
+       signal, or a packaged build whose config file is not bundled, showed "paid section" on the
+       free 3D atlas and refused the notes and drama. That failure mode charges for what was never
+       put on sale, which is the worst way for a gate to be wrong. An unreadable config now means
+       "nothing is known to be paid", and the real enforcement stays where it already is: the /pf
+       and /dl functions refuse paid bytes to a caller without a subscription (verified on every
+       deploy: "3 paid path(s) refuse an anonymous caller"). */
+    if (cfg.ok === false) return false;
+    /* a config that parsed but carried no paid array is as unreadable as one that failed */
+    if (!Array.isArray(cfg.paid)) return false;
     if (cfg.paid.indexOf(k) < 0) return false; gate(k, function () { window.__pgPass = 1; try { fn() } finally { window.__pgPass = 0 } }); return true };
   window.mmEntOK = function(){ try { return !!entOK() } catch(e){ return false } };
   window.mmPaidOpen = async function (u) {

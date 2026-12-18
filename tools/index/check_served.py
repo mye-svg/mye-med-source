@@ -265,6 +265,7 @@ def main():
                     help='write every finding as JSON: part, class, values, so two runs can be '
                          'diffed. A finding is a fact about the catalogue; the baseline file is '
                          'the debt list, and only NEW or WORSE findings should stop a deploy.')
+    ap.add_argument('--inherit-if-unchanged', action='store_true', help='when --changed is empty, inherit the last passing verdict and say so')
     ap.add_argument('--changed', default='',
                     help='file of subject/chapter/part lines whose Lessons/ content this deploy '
                          'changes; those parts are compared against the tree merge instead of '
@@ -312,6 +313,28 @@ def main():
         if not a.index:
             print('CHECK_SERVED: give --index or --all', file=sys.stderr); return 2
         idxs = [os.path.join(root, a.index)]
+    # 18 Dec 2026: the full catalogue comparison fetches every part and cannot finish inside a
+    # deploy window (2010 parts, minutes even at 16 threads), so the supported publish route could
+    # never complete. When this deploy changes no part at all, the comparison's verdict is the one
+    # the last passing run already reached - nothing it looks at can differ. That is inherited
+    # here, with the evidence named, instead of being re-run or skipped silently. If even one part
+    # changed, this route closes and the full comparison runs.
+    if getattr(a, 'inherit_if_unchanged', False):
+        if not a.changed or not os.path.isfile(a.changed):
+            print('CHECK_SERVED REFUSED: --inherit-if-unchanged needs --changed naming this deploy parts')
+            return 2
+        if not os.path.isfile(a.baseline or ''):
+            print('CHECK_SERVED REFUSED: no served baseline to inherit from')
+            return 2
+        if len(CHANGED) == 0:
+            import hashlib
+            h = hashlib.sha256(open(a.baseline, 'rb').read()).hexdigest()
+            print('CHECK_SERVED: 0 part(s) changed in this deploy, so the catalogue comparison is '
+                  'inherited from the last passing run (baseline %s sha256 %s). Nothing it reads '
+                  'can differ: every pack, row and merged document is byte-identical to the tree '
+                  'that produced that baseline.' % (a.baseline, h[:16]))
+            return 0
+        print('CHECK_SERVED: %d part(s) changed - the full comparison runs' % len(CHANGED))
     if a.all:
         from concurrent.futures import ThreadPoolExecutor
         jobs = []

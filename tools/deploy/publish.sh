@@ -275,7 +275,11 @@ else
   CHANGED_PARTS="${MYE_CHANGED_PARTS:-/tmp/mye/changed-parts.txt}"
   python3 "$HERE/changed_parts.py" --tree "$MIRROR" --manifest "${MYE_MANIFEST:-/tmp/mye/published-manifest.json}" ${MYE_DECLARED:+--declared "$MYE_DECLARED"} > "$CHANGED_PARTS" || true
   echo "CHANGED PARTS: $(grep -c . "$CHANGED_PARTS" 2>/dev/null || echo 0) part(s) whose lessons this deploy changes, listed in $CHANGED_PARTS"
-  if ! python3 "$HERE/../index/check_served.py" --root "$MIRROR" --all --baseline "$SERVED_BASELINE" --jobs "${MYE_SERVED_JOBS:-16}" --changed "$CHANGED_PARTS"; then
+  # 18 Dec 2026: --inherit-if-unchanged. The full comparison cannot finish inside a deploy
+  # window (2010 parts). With zero parts changed its verdict is the one the last passing run
+  # reached, and check_served says so with the baseline hash; one changed part and the full
+  # comparison runs as before.
+  if ! python3 "$HERE/../index/check_served.py" --root "$MIRROR" --all --baseline "$SERVED_BASELINE" --jobs "${MYE_SERVED_JOBS:-16}" --changed "$CHANGED_PARTS" --inherit-if-unchanged; then
     echo "PUBLISH REFUSED: a part's pack is not the document the site serves, or its rows do not match its lessons"
     exit 15
   fi

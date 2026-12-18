@@ -31,6 +31,163 @@ def get(url, depth=0):
         raise
 
 
+# Declared content the bundle must carry. Until now the bundle could only contain what an earlier
+# bundle contained, so a new section shipped its code and none of its data and died on the phone -
+# that is how notes/, drama/manifest.json and every pack zip went missing. Anything a section needs
+# at runtime is declared here, and the build FAILS if a declared item cannot be packed, rather than
+# shipping a section that looks installed and opens to nothing.
+CONTENT = [
+    ('notes/books.json', 'file'),
+    # the notes landing page itself: without notes.html the local server answers /notes with a
+    # 302 to the live site, so the section needs signal even though its data is bundled.
+    ('notes.html', 'file'),
+    ('notes/subject.html', 'file'),
+    ('notes/lectures.html', 'file'),
+    # the chapter PDFs themselves: a notes section that only works online fails exactly when the
+    # student has no signal, which is the reason the bundle exists. Each one must strict-parse
+    # before it is packed.
+    # the twelve repaired pathology chapters only: the whole notes shelf is 185 MB and would take
+    # the APK to ~442 MB; these twelve are ~30 MB and are the chapters most likely opened cold.
+    ('notes/MYE-pat-ch1-Cell-Injury.pdf', 'pdf'),
+    ('notes/PAT-ch2-Inflammation-and-Repair.pdf', 'pdf'),
+    ('notes/MYE-pat-ch3-Neoplasia.pdf', 'pdf'),
+    ('notes/MYE-pat-ch4-Haemodynamic-Disorders.pdf', 'pdf'),
+    ('notes/PAT-ch5-Immunopathology.pdf', 'pdf'),
+    ('notes/MYE-pat-ch6-Medical-Genetics.pdf', 'pdf'),
+    ('notes/MYE-pat-ch7-Pulmonary-Pathology.pdf', 'pdf'),
+    ('notes/MYE-pat-ch8-Gastrointestinal-and-Hepatobiliary-Pathology.pdf', 'pdf'),
+    ('notes/MYE-pat-ch9-Renal-and-Genitourinary-Pathology.pdf', 'pdf'),
+    ('notes/MYE-pat-ch10-Obstetric-and-Placental-Pathology.pdf', 'pdf'),
+    ('notes/MYE-pat-ch11-Breast-Pathology.pdf', 'pdf'),
+    ('notes/MYE-pat-ch12-Endocrine-Pathology.pdf', 'pdf'),
+    # the Quran face and its licence, 45 KB: without it the verses fall back to a system serif
+    ('fonts/amiri-quran-ar.woff2', 'file'),
+    ('fonts/OFL-AmiriQuran.txt', 'file'),
+    ('drama/manifest.json', 'file'),
+    # 18 Dec 2026: the packaged app had neither the paid list nor the remote config, so offline
+    # it landed in "config unreadable" and the pay gate then treated every section as paid.
+    # Both files are small and belong in the bundle: the app must be able to answer "is this
+    # paid?" and "what are the prices?" without a network.
+    ('data/paid-parts.json', 'file'),
+    ('remote-config.json', 'file'),
+    ('atlas/data-lite/', 'dir'),
+    ('packs/index/', 'dir'),
+]
+SRC = os.environ.get('MYE_SRC', '/tmp/d_drama')   # the deploy tree, for directories
+
+
+def sync_content():
+    """Pack the declared content, then verify it is really there. Returns the log table."""
+    rows = []
+    # the previous APK carried `notes` as a FILE (the notes landing page), which shadows the
+    # directory the chapter PDFs need. Turn it into notes/index.html: the landing page keeps
+    # working and the directory exists for the chapters.
+    _stray = os.path.join(OUT, 'notes')
+    if os.path.isfile(_stray):
+        with open(_stray, 'rb') as fh:
+            _page = fh.read()
+        os.remove(_stray)
+        os.makedirs(_stray, exist_ok=True)
+        with open(os.path.join(_stray, 'index.html'), 'wb') as fh:
+            fh.write(_page)
+        print('notes landing page moved to notes/index.html')
+    for rel, kind in CONTENT:
+        if kind == 'pdf':
+            dest = os.path.join(OUT, rel)
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            try:
+                d = urllib.request.urlopen(urllib.request.Request(SITE + '/' + rel, headers={'User-Agent': 'MYE_MED-build'}), timeout=120).read()
+            except Exception as e:
+                raise SystemExit('BUILD BLOCKED: declared pdf %s could not be fetched: %s' % (rel, e))
+            with open(dest, 'wb') as f:
+                f.write(d)
+            try:
+                import pypdf
+                with open(dest, 'rb') as fh:
+                    pypdf.PdfReader(fh, strict=True).pages
+            except Exception as e:
+                raise SystemExit('BUILD BLOCKED: %s does not strict-parse: %s' % (rel, e))
+            rows.append((rel, 'pdf', len(d)))
+            continue
+        if kind == 'file':
+            # bytes, not text: a declared font or licence is not necessarily utf-8, and decoding it
+            # as text blocked the build on fonts/amiri-quran-ar.woff2 (byte 0xb2 at offset 10).
+            try:
+                url = SITE + '/' + rel
+                for _hop in range(5):
+                    try:
+                        raw = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'MYE_MED-build'}), timeout=120).read()
+                        break
+                    except urllib.error.HTTPError as e:
+                        loc = e.headers.get('Location') if e.headers else None
+                        if e.code in (301, 302, 303, 307, 308) and loc:
+                            url = loc if loc.startswith('http') else SITE + loc
+                            continue
+                        raise
+                else:
+                    raise RuntimeError('too many redirects')
+            except Exception as e:
+                raise SystemExit('BUILD BLOCKED: declared content %s could not be fetched: %s' % (rel, e))
+            dest = os.path.join(OUT, rel)
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            with open(dest, 'wb') as f:
+                f.write(raw)
+            rows.append((rel, 'file', len(raw)))
+        else:
+            src_dir = os.path.join(SRC, rel.rstrip('/'))
+            if not os.path.isdir(src_dir):
+                raise SystemExit('BUILD BLOCKED: declared content %s is not in %s' % (rel, SRC))
+            n = 0
+            tot = 0
+            for root, _dirs, files in os.walk(src_dir):
+                for fn in files:
+                    sp = os.path.join(root, fn)
+                    rp = os.path.relpath(sp, src_dir)
+                    dp = os.path.join(OUT, rel.rstrip('/'), rp)
+                    os.makedirs(os.path.dirname(dp), exist_ok=True)
+                    with open(sp, 'rb') as a, open(dp, 'wb') as b:
+                        d = a.read()
+                        b.write(d)
+                        tot += len(d)
+                        n += 1
+            rows.append((rel, 'dir %d files' % n, tot))
+        if kind == 'pdfdir':
+            src_dir = os.path.join(SRC, rel.rstrip('/'))
+            if not os.path.isdir(src_dir):
+                raise SystemExit('BUILD BLOCKED: declared content %s is not in %s' % (rel, SRC))
+            n = 0
+            tot = 0
+            for fn in sorted(os.listdir(src_dir)):
+                if not fn.lower().endswith('.pdf'):
+                    continue
+                sp = os.path.join(src_dir, fn)
+                try:
+                    import pypdf
+                    with open(sp, 'rb') as fh:
+                        pypdf.PdfReader(fh, strict=True).pages
+                except Exception as e:
+                    raise SystemExit('BUILD BLOCKED: %s does not strict-parse: %s' % (fn, e))
+                dp = os.path.join(OUT, rel.rstrip('/'), fn)
+                os.makedirs(os.path.dirname(dp), exist_ok=True)
+                with open(sp, 'rb') as a, open(dp, 'wb') as b:
+                    d = a.read()
+                    b.write(d)
+                    tot += len(d)
+                    n += 1
+            rows.append((rel + ' (pdf)', 'dir %d files' % n, tot))
+    # verify after packing: a declared item that is not on disk is a build failure, not a warning
+    for rel, kind in CONTENT:
+        probe = os.path.join(OUT, rel.rstrip('/'))
+        if kind in ('file','pdf') and not (os.path.isfile(probe) and os.path.getsize(probe) > 0):
+            raise SystemExit('BUILD BLOCKED: %s declared but not packed' % rel)
+        if kind == 'dir' and not (os.path.isdir(probe) and os.listdir(probe)):
+            raise SystemExit('BUILD BLOCKED: %s declared but empty in the bundle' % rel)
+    print('bundled content (declared):')
+    for rel, what, size in rows:
+        print('  %-24s %-14s %d bytes' % (rel, what, size))
+    return rows
+
+
 def pull_previous_assets():
     """Carry the bundled content tree over from the previous published APK."""
     url = os.environ.get('MYE_PREV_APK_URL', '')
@@ -40,7 +197,14 @@ def pull_previous_assets():
     import tempfile, zipfile
     tmp = os.path.join(tempfile.gettempdir(), 'prev.apk')
     print('downloading previous APK: ' + url)
-    urllib.request.urlretrieve(url, tmp)
+    # /gha answers 403 to a client with no User-Agent, so fetch it like a browser
+    req = urllib.request.Request(url, headers={'User-Agent': 'MYE_MED-build'})
+    with urllib.request.urlopen(req, timeout=300) as r, open(tmp, 'wb') as f:
+        while True:
+            b = r.read(1 << 20)
+            if not b:
+                break
+            f.write(b)
     n = 0
     with zipfile.ZipFile(tmp) as z:
         for it in z.infolist():
@@ -169,6 +333,7 @@ def main():
     print('wrote %s (%d bytes)' % (path, len(html.encode())))
     pull_previous_assets()
     sync_drama()
+    sync_content()
     return 0
 
 
