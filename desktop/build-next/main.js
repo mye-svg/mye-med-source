@@ -128,15 +128,15 @@ function setupUpdater(win) {
 // that file we can prove we did not write, so an unverifiable manifest is refused.
 const MANIFEST_PUBKEY_PEM = [
   '-----BEGIN PUBLIC KEY-----\n',
-  'MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEA1SZr49i+ECqi4HHluTzE\n',
-  'ZDadfyp/UPCYl65zgTMykGfTdEhe5fekNGdOZxW2fPQvfp1Nf4/oJ4D+t2tm1Nzi\n',
-  '/fprieDEBu34T5j1zvVupRRjeC9NQTxYTcqwW1VC/MwHNjCtHZe/VUi600HvdGl6\n',
-  'YUgWuhAQuWgHnYAGqbrxap5khu76UVohrD7DLt1u+RWi1s1U4b9D7kMtMoJm7qby\n',
-  'Mm0NxTMJWY5cIKdH0oywAPVFum6MHC7aTvEX8LE5uNHthRGQazKShZ8Iq7uHC3KR\n',
-  'buzi7gHPEBwM94YFCjWvxcKbelfRVwYebOitY6jW5vXkmSuiuh8v5D6w+vOFCk0K\n',
-  'g2tpP6Ex0RbXe1UzlifOPe0TfHtSYzKTqFEJlFCcg2ZrtDwQo/7mB9nzdxKJiMwa\n',
-  '48SnjmsBzbIc2iO14LMOQZJxk5yHZc9qJTGe197hm8RuDynQvV52O8DbyO4EPU/d\n',
-  'lpaOEWW6HpEUSf9DIs3fVgPJkrREKq6uBlZ/RLbzFGBFAgMBAAE=\n',
+  'MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEA0FM72X3Jp8bz/aN12/ff\n',
+  'gUvCDltE7gZc6gPmBmeoUs0G/eOaOCS1SBIkptE1ik/Y1rdcfaYtiCFzlR3qgP3C\n',
+  '6ZM5B93WjGNcfuDiwQqVkQLkFh/oZYnduvxVoKv9OcvZgptJriAoPayicu5wd4dw\n',
+  '18bZnfQ+iKP1B4xd6s3mlcy5FXLdK8O84paZ8PkTcZpVTDxhybNhvVYLUDGFznrU\n',
+  'crun4zc3Kmo4746ZodLxmF+Ks86aUB22H0ZPGX3zSToJWaVTDIpJbDKOJCexYcQ7\n',
+  'XI5TsoPzGrDTCWlQ/gNAK8NYkqOPRouKB6LiVNdaIQZ3S1In7RTuRNVgGVRgNCdF\n',
+  'F6X39uzutwQ0J96oCTeYAYeJ5ev9WY7RmZ0kGyykWl56X4anCKbI6UI1p/pAzHhF\n',
+  '9Rs7kcyGvuo1J4NWchbwYW1+IrGLZs+rJl4XOWo6kqj68beAxxHwQNYep+9nCOLR\n',
+  'ocXHcbyFKa447JbgNovjGbjzZ4KFsvvLGktPGtiDliVNAgMBAAE=\n',
   '-----END PUBLIC KEY-----\n'].join('\n');
 // Ed25519 key shipped since 9.0.85. Kept only as a fallback so an install that
 // still carries it can verify a manifest signed during the transition.

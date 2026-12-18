@@ -36,7 +36,7 @@ final class ContentUpdater {
 
     /** RSA-3072 SPKI of the manifest signing key: the same key the Windows build verifies. */
     private static final String MANIFEST_PUBKEY_B64 =
-        "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEA1SZr49i+ECqi4HHluTzEZDadfyp/UPCYl65zgTMykGfTdEhe5fekNGdOZxW2fPQvfp1Nf4/oJ4D+t2tm1Nzi/fprieDEBu34T5j1zvVupRRjeC9NQTxYTcqwW1VC/MwHNjCtHZe/VUi600HvdGl6YUgWuhAQuWgHnYAGqbrxap5khu76UVohrD7DLt1u+RWi1s1U4b9D7kMtMoJm7qbyMm0NxTMJWY5cIKdH0oywAPVFum6MHC7aTvEX8LE5uNHthRGQazKShZ8Iq7uHC3KRbuzi7gHPEBwM94YFCjWvxcKbelfRVwYebOitY6jW5vXkmSuiuh8v5D6w+vOFCk0Kg2tpP6Ex0RbXe1UzlifOPe0TfHtSYzKTqFEJlFCcg2ZrtDwQo/7mB9nzdxKJiMwa48SnjmsBzbIc2iO14LMOQZJxk5yHZc9qJTGe197hm8RuDynQvV52O8DbyO4EPU/dlpaOEWW6HpEUSf9DIs3fVgPJkrREKq6uBlZ/RLbzFGBFAgMBAAE=";
+        "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEA0FM72X3Jp8bz/aN12/ffgUvCDltE7gZc6gPmBmeoUs0G/eOaOCS1SBIkptE1ik/Y1rdcfaYtiCFzlR3qgP3C6ZM5B93WjGNcfuDiwQqVkQLkFh/oZYnduvxVoKv9OcvZgptJriAoPayicu5wd4dw18bZnfQ+iKP1B4xd6s3mlcy5FXLdK8O84paZ8PkTcZpVTDxhybNhvVYLUDGFznrUcrun4zc3Kmo4746ZodLxmF+Ks86aUB22H0ZPGX3zSToJWaVTDIpJbDKOJCexYcQ7XI5TsoPzGrDTCWlQ/gNAK8NYkqOPRouKB6LiVNdaIQZ3S1In7RTuRNVgGVRgNCdFF6X39uzutwQ0J96oCTeYAYeJ5ev9WY7RmZ0kGyykWl56X4anCKbI6UI1p/pAzHhF9Rs7kcyGvuo1J4NWchbwYW1+IrGLZs+rJl4XOWo6kqj68beAxxHwQNYep+9nCOLRocXHcbyFKa447JbgNovjGbjzZ4KFsvvLGktPGtiDliVNAgMBAAE=";
 
     /** The RSA signature of version.json. version.json.sig is the Ed25519 one the Windows build uses. */
     static final String MANIFEST_SIG_URL = Net.VERSION_URL + ".rsa.sig";
