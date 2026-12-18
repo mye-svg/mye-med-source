@@ -16,6 +16,7 @@ const PAY_ME = 'https://medmaster-bot.mye-med.workers.dev/pay/me';
 const TTL = 60000;
 const PAY_CONFIG = 'https://medmaster-bot.mye-med.workers.dev/pay/config';
 let PAID_SEC_CACHE = null;
+let PAID_PARTS_CACHE = null;
 
 function u16(b, o) { return b[o] | (b[o + 1] << 8); }
 function u32(b, o) { return (b[o] | (b[o + 1] << 8) | (b[o + 2] << 16) | (b[o + 3] << 24)) >>> 0; }
@@ -86,23 +87,30 @@ function zipMain(list, lang) {
   return null;
 }
 
+const MAX_ZIP_BYTES = 48 * 1024 * 1024;
 async function inflateRaw(bytes) {
   const ds = new DecompressionStream('deflate-raw');
   const stream = new Blob([bytes]).stream().pipeThrough(ds);
-  return new Uint8Array(await new Response(stream).arrayBuffer());
+  const out = new Uint8Array(await new Response(stream).arrayBuffer());
+  if (out.length > MAX_ZIP_BYTES) throw new Error('zip member too large');
+  return out;
 }
 
 // ---- paywall ----
 // The list of paid parts lives in the deploy tree so it is testable on a preview and
 // revertible by editing one file. No list (or an unreadable one) means nothing is paid.
 async function paidParts(context, url) {
+  const now = Date.now();
+  if (PAID_PARTS_CACHE && now - PAID_PARTS_CACHE.at < TTL) return PAID_PARTS_CACHE.set;
   try {
     const r = await context.env.ASSETS.fetch(new URL('/data/paid-parts.json', url.origin).toString());
-    if (!r || !r.ok) return null;
+    if (!r || !r.ok) return PAID_PARTS_CACHE ? PAID_PARTS_CACHE.set : null;
     const j = await r.json();
     const parts = Array.isArray(j && j.parts) ? j.parts : [];
-    return new Set(parts.map((s) => String(s).toLowerCase()));
-  } catch (e) { return null; }
+    const set = new Set(parts.map((s) => String(s).toLowerCase()));
+    PAID_PARTS_CACHE = { at: now, set };
+    return set;
+  } catch (e) { return PAID_PARTS_CACHE ? PAID_PARTS_CACHE.set : null; }
 }
 
 function callerToken(request, url) {
@@ -276,13 +284,13 @@ async function paidSections(env) {
   if (PAID_SEC_CACHE && now - PAID_SEC_CACHE.at < TTL) return PAID_SEC_CACHE.set;
   try {
     const r = await fetch(PAY_CONFIG, { headers: { accept: 'application/json', 'user-agent': 'mye-gate' } });
-    if (!r || !r.ok) return null;
+    if (!r || !r.ok) return PAID_SEC_CACHE ? PAID_SEC_CACHE.set : null;
     const j = await r.json();
     const list = Array.isArray(j && j.paid) ? j.paid : [];
     const set = new Set(list.map(sectionSubject).filter(Boolean));
     PAID_SEC_CACHE = { at: now, set };
     return set;
-  } catch (e) { return null; }
+  } catch (e) { return PAID_SEC_CACHE ? PAID_SEC_CACHE.set : null; }
 }
 
 async function onRequestInner(context) {
@@ -316,8 +324,12 @@ async function onRequestInner(context) {
   // showed the switch as on. Both shapes count now, the same way /dl/ counts them.
   const paidKey = (subj + '/' + ch + '/' + p).toLowerCase();
   const secs = await paidSections(context.env);
-  const paidHit = !!((paid && (paid.has(paidKey) || paid.has(subj.toLowerCase()))) ||
-                     (secs && secs.has(subj.toLowerCase())));
+  if (!paid || !secs) {
+    return new Response(JSON.stringify({ ok: false, error: 'gate_unavailable' }), {
+      status: 503, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'retry-after': '60' }
+    });
+  }
+  const paidHit = !!(paid.has(paidKey) || paid.has(subj.toLowerCase()) || secs.has(subj.toLowerCase()));
   if (paidHit && !(await isActive(callerToken(context.request, url)))) return paywallDenied();
 
   // An index row may carry an absolute path ("/dl/msk-ch1-p1-L1.pdf") instead of an entry
@@ -326,6 +338,9 @@ async function onRequestInner(context) {
   // same file was one link away. An absolute path is served as itself, after the paid check
   // above, so the gate still decides.
   if (wanted && wanted.charAt(0) === '/') {
+    if (!/^\/dl\/[A-Za-z0-9._-]+$/.test(wanted) || wanted.includes('..')) {
+      return new Response('not found', { status: 404, headers: { 'cache-control': 'no-store' } });
+    }
     try {
       const r = await context.env.ASSETS.fetch(new URL(wanted, url.origin).toString());
       if (r && r.ok) {
@@ -457,7 +472,9 @@ async function onRequestInner(context) {
     return missingPage(subj, ch, p, wanted, langMode);
   }
 
+  if (found.localOff < 0 || found.localOff + 30 > buf.length) return new Response('corrupt archive', { status: 500 });
   const dataStart = found.localOff + 30 + u16(buf, found.localOff + 26) + u16(buf, found.localOff + 28);
+  if (dataStart < 0 || dataStart + found.compSize > buf.length) return new Response('corrupt archive', { status: 500 });
   const raw = buf.subarray(dataStart, dataStart + found.compSize);
   let out;
   try {

@@ -93,7 +93,7 @@ const SHELL = "<h1>\u0641\u062d\u0635 \u0648\u0625\u0635\u0644\u0627\u062d \u201
   "<div id=\"out\"></div>" +
   "<script>(function(){function el(i){return document.getElementById(i)}function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}" +
   "function kpi(n,l){return '<div class=\"kpi\"><b>'+n+'</b><span>'+l+'</span></div>'}" +
-  "function table(rows,cols,head){if(!rows.length)return '<div class=\"sub ok\">\u0645\u0641\u064a\u0634 \u0645\u0634\u0627\u0643\u0644 \u0647\u0646\u0627 \u2714</div>';var h='<table><tr>';for(var i=0;i<head.length;i++)h+='<th>'+head[i]+'</th>';h+='</tr>';for(var r=0;r<Math.min(rows.length,200);r++){h+='<tr>';for(var c=0;c<cols.length;c++)h+='<td>'+rows[r][cols[c]]+'</td>';h+='</tr>'}h+='</table>';if(rows.length>200)h+='<div class=\"sub\">\u0648'+(rows.length-200)+' \u063a\u064a\u0631\u0647\u0627 \u0645\u0634 \u0645\u0639\u0631\u0648\u0636\u0629</div>';return h}" +
+  "function table(rows,cols,head){if(!rows.length)return '<div class=\"sub ok\">\u0645\u0641\u064a\u0634 \u0645\u0634\u0627\u0643\u0644 \u0647\u0646\u0627 \u2714</div>';var h='<table><tr>';for(var i=0;i<head.length;i++)h+='<th>'+head[i]+'</th>';h+='</tr>';for(var r=0;r<Math.min(rows.length,200);r++){h+='<tr>';for(var c=0;c<cols.length;c++)h+='<td>'+esc(rows[r][cols[c]])+'</td>';h+='</tr>'}h+='</table>';if(rows.length>200)h+='<div class=\"sub\">\u0648'+(rows.length-200)+' \u063a\u064a\u0631\u0647\u0627 \u0645\u0634 \u0645\u0639\u0631\u0648\u0636\u0629</div>';return h}" +
   "fetch('/tools-audit/api/scan',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){" +
   "if(!j.ok){el('sum').innerHTML='<span class=\"bad\">\u0641\u0634\u0644 \u0627\u0644\u0641\u062d\u0635: '+esc(j.error||'')+'</span>';return}" +
   "var c=j.counts,t=j.totals;el('sum').innerHTML='<div class=\"grid\">'+kpi(c.cards,'\u0643\u0627\u0631\u062a')+kpi(c.parts,'\u062c\u0632\u0621')+kpi(c.with_image,'\u0628\u0635\u0648\u0631\u0629')+kpi(c.images_on_assets,'\u0635\u0648\u0631\u0629 \u0639\u0644\u0649 \u0627\u0644\u0623\u0635\u0648\u0644')+" +
@@ -109,18 +109,24 @@ const SHELL = "<h1>\u0641\u062d\u0635 \u0648\u0625\u0635\u0644\u0627\u062d \u201
   "fetch('/tools-audit/api/fix',{method:'POST',headers:{'content-type':'application/json'},body:'{}'}).then(function(r){return r.json()}).then(function(j){" +
   "if(!j.ok){el('fixmsg').textContent='\u0641\u0634\u0644: '+(j.error||'');return}" +
   "var b=new Blob([JSON.stringify(j.patch,null,1)],{type:'application/json'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='repair.json';a.textContent='\u2b07 \u062a\u0646\u0632\u064a\u0644 repair.json';" +
-  "el('fixmsg').innerHTML='\u0627\u0644\u062e\u0637\u0629 \u062c\u0627\u0647\u0632\u0629: '+j.summary+' \u2014 ';el('fixmsg').appendChild(a);" +
+  "el('fixmsg').textContent='\u0627\u0644\u062e\u0637\u0629 \u062c\u0627\u0647\u0632\u0629: '+String(j.summary||'')+' \u2014 ';el('fixmsg').appendChild(a);" +
   "}).catch(function(e){el('fixmsg').textContent='\u062e\u0637\u0623: '+e})}" +
   "})();</script>";
+
+function timingSafeEq(a, b) {
+  const x = new TextEncoder().encode(String(a || ""));
+  const y = new TextEncoder().encode(String(b || ""));
+  const len = Math.max(x.length, y.length);
+  let diff = x.length ^ y.length;
+  for (let i = 0; i < len; i++) diff |= (x[i] || 0) ^ (y[i] || 0);
+  return diff === 0;
+}
 
 export async function onRequest(context) {
   const _h = String(context.request.headers.get("x-ctl-auth") || "");
   const _k1 = String((context.env && context.env.AUDIT_PROXY_KEY) || "");
-  /* 18 Dec 2026: the hardcoded fallback key that used to sit beside the env binding is gone.
-     It was a working credential in source: the only caller we hold (the panel proxy) sends
-     c.env.AUDIT_PROXY_KEY, so no caller ever needed it. With AUDIT_PROXY_KEY unset this now
-     refuses everyone rather than falling open. */
-  if (!_h || !_k1 || _h !== _k1) return new Response("not found", { status: 404, headers: { "cache-control": "no-store" } });
+  if (!_k1) return new Response("not configured", { status: 503, headers: { "cache-control": "no-store" } });
+  if (!_h || !timingSafeEq(_h, _k1)) return new Response("not found", { status: 404, headers: { "cache-control": "no-store" } });
   const req = context.request, u = new URL(req.url), p = u.pathname.replace(/\/+$/, "");
   const origin = u.origin;
   if (p === "/tools-audit/api/scan") {

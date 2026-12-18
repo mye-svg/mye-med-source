@@ -64,12 +64,20 @@ export async function onRequestPost({ request, env }) {
   catch (e) { return json({ ok: false, error: "write_failed" }, 503); }
   return json({ ok: true, id: rec.id });
 }
+function timingSafeEq(a, b) {
+  const x = new TextEncoder().encode(String(a || ""));
+  const y = new TextEncoder().encode(String(b || ""));
+  const len = Math.max(x.length, y.length);
+  let diff = x.length ^ y.length;
+  for (let i = 0; i < len; i++) diff |= (x[i] || 0) ^ (y[i] || 0);
+  return diff === 0;
+}
 export async function onRequestGet({ request, env }) {
   const kv = env && (env.QREP || env.AUDIT_KV || env.KV);
-  const u = new URL(request.url);
-  const key = u.searchParams.get("key") || "";
+  const key = request.headers.get("x-ctl-auth") || "";
   const want = env && env.AUDIT_PROXY_KEY;
-  if (!want || key !== want) return json({ ok: false, error: "forbidden" }, 403);
+  if (!want) return json({ ok: false, error: "not_configured" }, 503);
+  if (!key || !timingSafeEq(key, want)) return json({ ok: false, error: "forbidden" }, 403);
   if (!kv) return json({ ok: false, error: "storage_unavailable" }, 503);
   const l = await kv.list({ prefix: "qrep:", limit: 200 });
   const items = [];

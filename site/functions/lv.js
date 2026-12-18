@@ -29,7 +29,16 @@ async function assetMap(tag,tok,idx){
   const r=await fetch("https://api.github.com/repos/"+REPO+"/releases/tags/"+tag,{headers:{authorization:"Bearer "+tok,accept:"application/vnd.github+json","user-agent":"mye-med"}});
   if(!r.ok) return null;
   const j=await r.json();
-  const m=new Map((j.assets||[]).map(a=>[a.name,a.id]));
+  const m=new Map();
+  for(let page=1;page<=20;page++){
+    const pr=await fetch("https://api.github.com/repos/"+REPO+"/releases/"+j.id+"/assets?per_page=100&page="+page,
+      {headers:{authorization:"Bearer "+tok,accept:"application/vnd.github+json","user-agent":"mye-med"}});
+    if(!pr.ok) break;
+    const list=await pr.json();
+    if(!Array.isArray(list)||!list.length) break;
+    for(const a of list) m.set(a.name,a.id);
+    if(list.length<100) break;
+  }
   cache.set(key,{at:Date.now(),map:m});
   return m;
 }
@@ -38,7 +47,7 @@ export async function onRequest({request,env}){
   const t=u.searchParams.get("t")||u.searchParams.get("r")||"";
   const f=u.searchParams.get("f")||"";
   if(!TAGS.has(t)||!(await isAuthed(request))) return new Response(JSON.stringify({error:"signin"}),{status:401,headers:{"content-type":"application/json","cache-control":"no-store","www-authenticate":"Bearer","x-content-type-options":"nosniff"}});
-  if(!/^[A-Za-z0-9._-]+$/.test(f)) return new Response("bad",{status:400});
+  if(!/^[A-Za-z0-9._-]+$/.test(f)||f.includes("..")) return new Response("bad",{status:400});
   const rng=request.headers.get("range");
   const toks=[env&&env.GH_MEDIA_TOKEN,env&&env.GH_MED_TOKEN].filter(Boolean);
   let order=toks.map((_,i)=>i);

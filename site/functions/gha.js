@@ -50,7 +50,7 @@ export async function onRequest({request,env}){
   const t=u.searchParams.get("t")||"";
   const f=u.searchParams.get("f")||"";
   if(!TAGS.has(t)||!(await isAuthed(request))) return new Response(JSON.stringify({error:"signin"}),{status:401,headers:{"content-type":"application/json","cache-control":"no-store","www-authenticate":"Bearer","x-content-type-options":"nosniff"}});
-  if(!/^[A-Za-z0-9._-]+$/.test(f)) return new Response("bad",{status:400});
+  if(!/^[A-Za-z0-9._-]+$/.test(f)||f.includes("..")) return new Response("bad",{status:400});
   const rng=request.headers.get("range");
   const toks=[env&&env.GH_MEDIA_TOKEN,env&&env.GH_MED_TOKEN].filter(Boolean);
   let order=toks.map((_,i)=>i);

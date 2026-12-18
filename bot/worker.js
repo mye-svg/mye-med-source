@@ -1,5 +1,31 @@
 import { trialHandle } from "./trial.js";
 var __ORI = "https://mye-med.pages.dev";
+function timingSafeEq(a, b) {
+  const x = new TextEncoder().encode(String(a || ""));
+  const y = new TextEncoder().encode(String(b || ""));
+  const len = Math.max(x.length, y.length);
+  let diff = x.length ^ y.length;
+  for (let i = 0; i < len; i++) diff |= (x[i] || 0) ^ (y[i] || 0);
+  return diff === 0;
+}
+function isAllowedFetchHost(rawUrl, hosts) {
+  try {
+    const u = new URL(String(rawUrl || ""));
+    if (u.protocol !== "https:") return false;
+    return hosts.includes(u.hostname.toLowerCase());
+  } catch (e) { return false; }
+}
+const ALLOWED_MEDIA_HOSTS = ["mye-med.pages.dev", "github.com", "objects.githubusercontent.com", "release-assets.githubusercontent.com"];
+function okReceiptMagic(mime, b64) {
+  try {
+    const head = atob(b64.slice(0, 24));
+    const b = (i) => head.charCodeAt(i);
+    if (mime === "png") return b(0) === 0x89 && b(1) === 0x50 && b(2) === 0x4E && b(3) === 0x47;
+    if (mime === "jpeg" || mime === "jpg") return b(0) === 0xFF && b(1) === 0xD8 && b(2) === 0xFF;
+    if (mime === "webp") return head.slice(0, 4) === "RIFF" && head.slice(8, 12) === "WEBP";
+    return false;
+  } catch (e) { return false; }
+}
 
 const fcmSendTopic = (() => {
 // FCM HTTP v1 sender for a Cloudflare Worker (free). Needs only WebCrypto + fetch.
@@ -1406,7 +1432,7 @@ async function studioCmd(env, chat, arg) {
 __name(studioCmd, "studioCmd");
 var STUDIO_BG = {"i": ["nature1", "nature2", "nature3", "nature4", "nature5", "nature6", "nature7", "nature8", "nature9", "nature10", "nature11", "nature12", "nature13", "nature14", "nature15", "nature16", "nature17", "sky1", "sky2", "sky3", "sky4", "sky5", "sky6", "sky7", "sky8", "sky9", "sky10", "sky11", "sky12", "sky13", "sky14", "sky15", "sky16", "sky17", "sky18", "sky19", "space1", "space2", "space3", "space4", "space5", "space6", "space7", "space8", "abstract1", "abstract2", "abstract3", "abstract4", "abstract5", "abstract6", "abstract7", "abstract8", "abstract9", "abstract10", "abstract11", "abstract12", "abstract13", "abstract14", "abstract15", "abstract16", "abstract17", "abstract18", "abstract19", "abstract20", "mosque1", "mosque2", "mosque3", "mosque4", "mosque5", "mosque6", "mosque7", "mosque8", "mosque9", "mosque10", "mosque11", "mosque12", "mosque13", "mosque14", "mosque15", "mosque16", "mosque17", "mosque18", "mosque19", "mosque20", "mosque21", "mosque22", "mosque23", "mosque24", "mosque25", "desert1", "desert2", "desert3", "desert4", "desert5", "desert6", "desert7", "desert8", "desert9", "desert10", "desert11", "desert12", "desert13", "desert14", "desert15", "desert16", "forest1", "forest2", "forest3", "forest4", "forest5", "forest6", "forest7", "forest8", "forest9", "forest10", "forest11", "forest12", "forest13", "forest14", "forest15", "forest16", "forest17", "forest18", "sea1", "sea2", "sea3", "sea4", "sea5", "sea6", "sea7", "sea8", "sea9", "sea10", "sea11", "sea12", "sea13", "sea14", "sea15", "sea16", "sea17", "sea18", "sea19", "mountain1", "mountain2", "mountain3", "mountain4", "mountain5", "mountain6", "mountain7", "mountain8", "mountain9", "mountain10", "mountain11", "mountain12", "mountain13", "night1", "night2", "night3", "night4", "night5", "night6", "night7", "night8", "night9", "night10", "night11", "night12", "night13", "night14", "pattern1", "pattern2", "pattern3", "pattern4", "pattern5", "pattern6", "pattern7", "pattern8", "pattern9", "pattern10", "pattern11", "nature166", "nature167", "nature168", "nature170", "nature171", "nature172", "sky181", "sky182", "sky183", "space120", "space121", "space122", "mosque152", "mosque154", "mosque157", "desert132", "desert133", "desert134", "desert135", "desert136", "desert137", "sea100", "sea101", "sea102", "sea103", "sea104", "sea105", "sea106", "sea107", "mountain108", "mountain109", "mountain110", "mountain112", "mountain113", "mountain114", "mountain115", "night147", "night148", "night149", "night151", "sunset124", "sunset125", "sunset126", "sunset127", "sunset128", "sunset129", "sunset130", "sunset131", "snow138", "snow141", "snow145", "water158", "water161", "water162", "water163", "water164", "clouds175", "clouds176", "clouds177", "clouds178", "clouds179"], "ic": [["\u0637\u0628\u064a\u0639\u0629", 0, 17], ["\u0633\u0645\u0627\u0621", 17, 19], ["\u0641\u0636\u0627\u0621", 36, 8], ["\u062a\u062c\u0631\u064a\u062f\u064a", 44, 20], ["\u0639\u0645\u0627\u0631\u0629 \u0627\u0644\u0645\u0633\u0627\u062c\u062f", 64, 25], ["\u0635\u062d\u0631\u0627\u0621", 89, 16], ["\u063a\u0627\u0628\u0627\u062a", 105, 18], ["\u0628\u062d\u0631 \u0648\u0634\u0627\u0637\u0626", 123, 19], ["\u062c\u0628\u0627\u0644", 142, 13], ["\u0634\u0641\u0642 \u0648\u0644\u064a\u0644", 155, 14], ["\u0632\u062e\u0627\u0631\u0641 \u0625\u0633\u0644\u0627\u0645\u064a\u0629", 169, 11], ["\u0637\u0628\u064a\u0639\u0629 (\u062c\u062f\u064a\u062f)", 180, 6], ["\u0633\u0645\u0627\u0621 (\u062c\u062f\u064a\u062f)", 186, 3], ["\u0641\u0636\u0627\u0621 (\u062c\u062f\u064a\u062f)", 189, 3], ["\u0639\u0645\u0627\u0631\u0629 \u0627\u0644\u0645\u0633\u0627\u062c\u062f (\u062c\u062f\u064a\u062f)", 192, 3], ["\u0635\u062d\u0631\u0627\u0621 (\u062c\u062f\u064a\u062f)", 195, 6], ["\u0628\u062d\u0631 \u0648\u0634\u0627\u0637\u0626 (\u062c\u062f\u064a\u062f)", 201, 8], ["\u062c\u0628\u0627\u0644 (\u062c\u062f\u064a\u062f)", 209, 7], ["\u0634\u0641\u0642 \u0648\u0644\u064a\u0644 (\u062c\u062f\u064a\u062f)", 216, 4], ["\u063a\u0631\u0648\u0628", 220, 8], ["\u062b\u0644\u062c \u0648\u0634\u062a\u0627\u0621", 228, 3], ["\u0645\u0627\u0621", 231, 5], ["\u063a\u064a\u0648\u0645", 236, 5]], "v": ["v_aurora1", "v_aurora2", "v_aurora3", "v_aurora4", "v_aurora5", "v_aurora6", "v_moon1", "v_bluesky", "v_clouds1", "v_clouds2", "v_cumulus", "v_waves2", "v_wave1", "v_wave2", "v_wave3", "v_wave4"], "vc": [["\u0634\u0641\u0642 \u0648\u0644\u064a\u0644", 0, 7], ["\u0633\u0645\u0627\u0621", 7, 4], ["\u0645\u0627\u0621", 11, 5]]};
 async function upSig(env, chat, exp) {
-  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode("vup:" + env.WEBHOOK_SECRET), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode("vup:" + (env.UPLOAD_SIGN_SECRET || env.WEBHOOK_SECRET)), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
   const s = await crypto.subtle.sign("HMAC", key, new TextEncoder().encode("up:" + chat + ":" + exp));
   return [...new Uint8Array(s)].map((x) => x.toString(16).padStart(2, "0")).join("").slice(0, 32);
 }
@@ -1439,7 +1465,7 @@ async function vstHandle(req, env) {
   let b;
   try { b = JSON.parse(await req.text()); } catch (e) { return J({ ok: false, err: "json" }, 400); }
   const c = String(b.c || ""), e = +b.e || 0;
-  if (!/^-?\d{1,15}$/.test(c) || e < Date.now() / 1000 || String(b.g || "") !== await upSig(env, c, e)) return J({ ok: false, err: "sig" }, 403);
+  if (!/^-?\d{1,15}$/.test(c) || e < Date.now() / 1000 || !timingSafeEq(String(b.g || ""), await upSig(env, c, e))) return J({ ok: false, err: "sig" }, 403);
   const p = Math.max(0, Math.min(100, Math.round(+b.p || 0)));
   const bar = (n) => "\u2593".repeat(Math.round(n / 10)) + "\u2591".repeat(10 - Math.round(n / 10));
   const s = String(b.s || "");
@@ -1460,9 +1486,9 @@ async function vupHandle(req, env) {
   if (req.method !== "POST") return J({ ok: false, err: "method" }, 405);
   const u = new URL(req.url), c = u.searchParams.get("c") || "", e = +u.searchParams.get("e") || 0, g = u.searchParams.get("g") || "";
   if (!/^-?\d{1,15}$/.test(c) || e < Date.now() / 1000) return J({ ok: false, err: "expired" }, 403);
-  if (g !== await upSig(env, c, e)) return J({ ok: false, err: "sig" }, 403);
+  if (!timingSafeEq(g, await upSig(env, c, e))) return J({ ok: false, err: "sig" }, 403);
   const len = +req.headers.get("content-length") || 0;
-  if (len > 49.5 * 1048576) return J({ ok: false, err: "big" }, 413);
+  if (len <= 0 || len > 49.5 * 1048576) return J({ ok: false, err: "big" }, 413);
   const rk = "vup:" + c;
   const n = +(await env.KV.get(rk) || 0);
   if (n >= (u.searchParams.get("k") === "doc" ? 60 : 40)) return J({ ok: false, err: "limit" }, 429);
@@ -2073,6 +2099,7 @@ async function sakinaCb(env, cb) {
     const back = [[B_("\u{1F4F2} \u0641\u064A\u062F\u064A\u0648\u0647\u0627\u062A \u0623\u062E\u0631\u0649", "sk:l:" + Math.floor(parseInt(parts[2], 10) / 6))], [{ text: "\u{1F310} \u0627\u0644\u0645\u0648\u0642\u0639", url: SK_SITE }]];
     const link = async () => tg(env, "sendMessage", { chat_id: chat, text: "\u{1F3AC} " + v.title + "\n" + v.src, reply_markup: { inline_keyboard: back } });
     try {
+      if (!isAllowedFetchHost(v.src, ALLOWED_MEDIA_HOSTS)) { await link(); return; }
       const r = await fetch(v.src);
       const len = parseInt(r.headers.get("content-length") || "0", 10);
       if (!r.ok || len > 49 * 1024 * 1024) { await link(); return; }
@@ -2378,20 +2405,38 @@ async function pwCheck(env, pass) {
     for (let i = 0; i < h.length; i++) d |= h.charCodeAt(i) ^ r.h.charCodeAt(i);
     return d === 0 && h.length === r.h.length;
   }
-  return !!env.PANEL_SECRET && pass === env.PANEL_SECRET;
+  return !!env.PANEL_SECRET && timingSafeEq(pass, env.PANEL_SECRET);
 }
 __name(pwCheck, "pwCheck");
-async function panelTok(env) {
-  const r = await pwRec(env);
-  if (r) return sha256hex(r.h + "|panel-v2|" + r.s);
-  return env.PANEL_SECRET ? sha256hex(env.PANEL_SECRET + "|panel-v1") : "";
-}
-__name(panelTok, "panelTok");
-function panelCookieOk(req, tok) {
+function readPtok(req) {
   const c = req.headers.get("cookie") || "";
-  return tok && c.split(/;\s*/).some((p) => p === "ptok=" + tok);
+  for (const p of c.split(/;\s*/)) {
+    if (p.startsWith("ptok=")) return p.slice(5);
+  }
+  return "";
 }
-__name(panelCookieOk, "panelCookieOk");
+async function newPanelSess(env) {
+  const raw = crypto.getRandomValues(new Uint8Array(32));
+  const tok = [...raw].map((x) => x.toString(16).padStart(2, "0")).join("");
+  const h = await sha256hex(tok);
+  await env.KV.put("psess:" + h, JSON.stringify({ t: Date.now() }), { expirationTtl: 604800 });
+  return tok;
+}
+async function panelSessOk(req, env) {
+  const tok = readPtok(req);
+  if (!tok || tok.length < 32) return false;
+  const h = await sha256hex(tok);
+  try {
+    const v = await env.KV.get("psess:" + h);
+    if (v) return true;
+  } catch (e) {}
+  return false;
+}
+async function delPanelSess(req, env) {
+  const tok = readPtok(req);
+  if (!tok || tok.length < 32) return;
+  try { await env.KV.delete("psess:" + await sha256hex(tok)); } catch (e) {}
+}
 async function panelRateOk(env, ip, kind) {
   // Read-only: is there room in this bucket? The caller bumps only on a FAILED attempt,
   // and clears on success, so a correct password never spends the budget and one person's
@@ -2843,18 +2888,7 @@ async function payHandle(req, env, url) {
         } else if (await PK(env).cas(ekey, prev, val)) saved = true;
       } catch (e) {}
     }
-    if (!saved) {
-      mode = "fallback";
-      try {
-        const ekey = "ent:" + email;
-        const prev = await PK(env).get(ekey);
-        let cur = null; try { cur = prev ? JSON.parse(prev) : null; } catch (e) { cur = null; }
-        const base = Math.max(Date.now(), (cur && cur.until) || 0);
-        until = base + rec.days * 864e5;
-        await PK(env).put(ekey, JSON.stringify({ until, plan: rec.plan, code: rec.id, price: rec.price || 0, ts: Date.now() }));
-        saved = true;
-      } catch (e) {}
-    }
+    /* Unconditional put fallback removed to prevent lost entitlement updates under concurrency. */
     try { console.log(JSON.stringify({ t: "pay_redeem", r: saved ? "ok" : "fail", mode, tries, email, code: rec.id, days: rec.days, until, plan: rec.plan, ts: Date.now() })); } catch (e) {}
     if (!saved) { try { await PK(env).cas(key, JSON.stringify(claimed), raw); } catch (e) {} return J({ ok: false, error: "server", msg: "حصل خطأ مؤقت. الكود لسه ما اتفعّلش، جرّب تاني بعد دقيقة." }, 503); }
     try { await PK(env).delete("dl:" + String(email || "").trim().toLowerCase()); } catch (e) {}
@@ -2896,7 +2930,8 @@ async function payHandle(req, env, url) {
     let hasImg = false;
     const img = typeof b.img === "string" ? b.img.trim() : "";
     if (img) {
-      if (!/^data:image\/(png|jpe?g|webp);base64,[A-Za-z0-9+/=]+$/.test(img)) return J({ ok: false, error: "bad_img", msg: "الملف لازم يكون صورة (PNG أو JPG أو WebP)." }, 400);
+      const _im = /^data:image\/(png|jpe?g|webp);base64,([A-Za-z0-9+/=]+)$/.exec(img);
+      if (!_im || !okReceiptMagic(_im[1], _im[2])) return J({ ok: false, error: "bad_img", msg: "الملف لازم يكون صورة (PNG أو JPG أو WebP)." }, 400);
       if (img.length > 700000) return J({ ok: false, error: "big_img", msg: "الصورة كبيرة — صوّرها تاني بجودة أقل." }, 413);
       await PK(env).put("prqi:" + id, img, { expirationTtl: 90 * 86400 });
       hasImg = true;
@@ -3126,10 +3161,10 @@ async function payAdmin(req, env, url, J) {
     if (!id) return J({ ok: false, error: "bad_id" }, 400);
     const img = await PK(env).get("prqi:" + id);
     if (!img) return J({ ok: false, error: "nf" }, 404);
-    const m = /^data:(image\/[a-z+]+);base64,(.*)$/i.exec(img);
+    const m = /^data:(image\/(?:png|jpeg|jpg|webp));base64,(.*)$/i.exec(img);
     if (!m) return J({ ok: false, error: "bad_img" }, 500);
     const bin = Uint8Array.from(atob(m[2]), (ch) => ch.charCodeAt(0));
-    return new Response(bin, { headers: { "content-type": m[1], "cache-control": "no-store", "access-control-allow-origin": __ORI } });
+    return new Response(bin, { headers: { "content-type": m[1], "x-content-type-options": "nosniff", "cache-control": "no-store", "access-control-allow-origin": __ORI } });
   }
   if (p === "/approve" && req.method === "POST") {
     // Same function the Telegram button uses, so the panel and the phone cannot disagree
@@ -3190,7 +3225,8 @@ async function panelHandle(req, env, url) {
     await panelRateClear(env, ip, "rl:");
     const _adm = await env.KV.get("admin");
     if (_adm) {
-      const _code = String(Math.floor(100000 + Math.random() * 900000));
+      const _rnd = crypto.getRandomValues(new Uint32Array(1))[0] % 900000;
+      const _code = String(100000 + _rnd);
       const _tk = Array.from(crypto.getRandomValues(new Uint8Array(16))).map((x) => x.toString(16).padStart(2, "0")).join("");
       // The ticket lives in the pay store (D1), not in KV. KV on the free plan allows 1000
       // writes a day for the whole namespace, and this handler is the one that hit the wall:
@@ -3204,15 +3240,14 @@ async function panelHandle(req, env, url) {
       if (!_sent) { try { await PK(env).delete("t2:" + _tk); } catch (e) {} return J({ ok: false, error: "2fa_send" }, 502); }
       return J({ ok: true, need2fa: true, ticket: _tk });
     }
-    const tok2 = await panelTok(env);
+    const tok2 = await newPanelSess(env);
     return new Response(JSON.stringify({ ok: true }), { headers: { "content-type": "application/json", "set-cookie": "ptok=" + tok2 + "; Path=/admin; HttpOnly; Secure; SameSite=Strict; Max-Age=604800" } });
   }
   if (url.pathname === "/admin/api/reauth" && req.method === "POST") {
     // "sudo mode" for the panel's own write actions: the caller must already hold the panel
     // session AND retype the admin password. Same password source as the login (panel:pw),
     // no ticket and no Telegram code - re-typing a password is not a second sign-in.
-    const tokR = await panelTok(env);
-    if (!panelCookieOk(req, tokR)) return J({ ok: false, error: "auth" }, 401);
+    if (!(await panelSessOk(req, env))) return J({ ok: false, error: "auth" }, 401);
     let bR;
     try {
       bR = await req.json();
@@ -3238,13 +3273,16 @@ async function panelHandle(req, env, url) {
     const _r = await PK(env).get(_k, "json");
     if (!_r || _r.exp < Date.now()) return J({ ok: false, error: "expired" }, 400);
     if (_r.n >= 5) { try { await PK(env).delete(_k); } catch (e) {} return J({ ok: false, error: "too_many" }, 429); }
-    if (String(b2.code || "").trim() !== _r.c) { _r.n++; try { await PK(env).put(_k, JSON.stringify(_r), { expirationTtl: 600 }); } catch (e) {} return J({ ok: false, error: "code" }, 403); }
+    if (!timingSafeEq(String(b2.code || "").trim(), _r.c)) { _r.n++; try { await PK(env).put(_k, JSON.stringify(_r), { expirationTtl: 600 }); } catch (e) {} return J({ ok: false, error: "code" }, 403); }
     try { await PK(env).delete(_k); } catch (e) {}
-    const tok3 = await panelTok(env);
+    const tok3 = await newPanelSess(env);
     return new Response(JSON.stringify({ ok: true }), { headers: { "content-type": "application/json", "set-cookie": "ptok=" + tok3 + "; Path=/admin; HttpOnly; Secure; SameSite=Strict; Max-Age=604800" } });
   }
-  const tok = await panelTok(env);
-  if (!panelCookieOk(req, tok)) return J({ ok: false }, 401);
+  if (url.pathname === "/admin/api/logout" && req.method === "POST") {
+    await delPanelSess(req, env);
+    return new Response(JSON.stringify({ ok: true }), { headers: { "content-type": "application/json", "set-cookie": "ptok=; Path=/admin; HttpOnly; Secure; SameSite=Strict; Max-Age=0" } });
+  }
+  if (!(await panelSessOk(req, env))) return J({ ok: false }, 401);
   if (url.pathname === "/admin/api/passwd" && req.method === "POST") {
     const ip2 = req.headers.get("cf-connecting-ip") || "?";
     const rk = "rlp:" + ip2, rn = Date.now();
@@ -3264,7 +3302,8 @@ async function panelHandle(req, env, url) {
     const rec = { s: sHex, i: 100000, h: await pwHash(np, sHex, 100000), t: Date.now() };
     await env.KV.put("panel:pw", JSON.stringify(rec));
     await env.KV.delete(rk);
-    const nt = await panelTok(env);
+    await delPanelSess(req, env);
+    const nt = await newPanelSess(env);
     return new Response(JSON.stringify({ ok: true }), { headers: { "content-type": "application/json", "set-cookie": "ptok=" + nt + "; Path=/admin; HttpOnly; Secure; SameSite=Strict; Max-Age=604800" } });
   }
   if (url.pathname.startsWith("/admin/api/pay/")) return await payAdmin(req, env, url, J);
@@ -3322,7 +3361,7 @@ async function panelHandle(req, env, url) {
     if (!gf || !gf.ok || !gf.result || !gf.result.file_path) return J({ ok: false, error: "telegram getFile failed" }, 502);
     const fr = await fetch(`https://api.telegram.org/file/bot${env.BOT_TOKEN}/${gf.result.file_path}`);
     if (!fr.ok) return J({ ok: false, error: "telegram download " + fr.status }, 502);
-    return new Response(fr.body, { status: 200, headers: { "content-type": it.mime || "application/octet-stream", "cache-control": "no-store" } });
+    return new Response(fr.body, { status: 200, headers: { "content-type": "application/octet-stream", "content-disposition": "attachment; filename=\"inbox-file\"", "x-content-type-options": "nosniff", "cache-control": "no-store" } });
   }
   if (url.pathname === "/admin/api/lb" && req.method === "GET") {
     const cd = cairoNow().date, dt = new Date(cd + "T00:00:00Z"), mon = new Date(dt.getTime() - ((dt.getUTCDay() + 6) % 7) * 864e5).toISOString().slice(0, 10);
@@ -3431,7 +3470,9 @@ async function panelHandle(req, env, url) {
     await chk("horror-videos", async () => { const r = await fetch(SITE + "/data/horror-videos.json", { headers: { origin: "https://localhost" } }); const j = await r.json(); return { ok: r.ok, d: (j.videos || []).length + " videos" }; });
     await chk("drug reports worker", async () => { const r = await fetch("https://mye-drug-reports.mye-med.workers.dev/approved"); return { ok: r.ok, d: "HTTP " + r.status }; });
     await chk("KV", async () => { const l = await env.KV.list({ prefix: "u:", limit: 1 }); return { ok: true, d: "readable" }; });
-    await chk("download links", async () => { const L = (await panelCfg(env)).links || {}; const a = L.apk || APK_URL, e = L.exe || EXE_URL; const ra = await fetch(a, { method: "HEAD", redirect: "follow" }), re = await fetch(e, { method: "HEAD", redirect: "follow" }); const v = (u) => (String(u).match(/download\/(v[\d.]+)\//) || [])[1] || "?"; return { ok: ra.ok && re.ok, d: "APK " + v(a) + " " + ra.status + " · EXE " + v(e) + " " + re.status }; });
+    await chk("download links", async () => { const L = (await panelCfg(env)).links || {}; const a = L.apk || APK_URL, e = L.exe || EXE_URL; const okDl = (u) => { const s2 = String(u || ""); return s2.startsWith("https://github.com/mye-svg/mye-med/releases/download/") || s2.startsWith("https://mye-med.pages.dev/apk/") || s2.startsWith("https://mye-med.pages.dev/exe/"); };
+    if (!okDl(a) || !okDl(e)) return { ok: false, d: "disallowed download URL" };
+    const ra = await fetch(a, { method: "HEAD", redirect: "follow" }), re = await fetch(e, { method: "HEAD", redirect: "follow" }); const v = (u) => (String(u).match(/download\/(v[\d.]+)\//) || [])[1] || "?"; return { ok: ra.ok && re.ok, d: "APK " + v(a) + " " + ra.status + " · EXE " + v(e) + " " + re.status }; });
     const cfg = await panelCfg(env);
     H.maint = !!(cfg.maint && cfg.maint.on);
     H.botOff = (cfg.ext && cfg.ext.botOff || []).length;
@@ -3795,12 +3836,12 @@ var worker_default = {
     }
     { const _ip = String(req.headers.get("cf-connecting-ip") || "x"), _p = _url.pathname, _m = req.method;
       if (_m !== "OPTIONS") {
-        const _sens = ["/pay/redeem", "/pay/request", "/rate", "/admin/api/login", "/push/sub", "/lb/submit", "/signup"].includes(_p) && _m === "POST";
+        const _sens = ["/pay/redeem", "/pay/request", "/rate", "/admin/api/login", "/admin/api/2fa", "/admin/api/passwd", "/admin/api/reauth", "/push/sub", "/lb/submit", "/signup"].includes(_p) && _m === "POST";
         if (_sens && await __rl("s", _ip, 20, env)) return __rl429();
-        if (_p !== "/pay/me" && !_p.startsWith("/admin/api/pay/") && _p !== "/hv" && await __rl("g", _ip, 300, env)) return __rl429();
+        if (_p !== "/pay/me" && _p !== "/hv" && await __rl("g", _ip, 300, env)) return __rl429();
         if (_m === "POST" && _p !== "/vup" && !_p.startsWith("/admin") && (+req.headers.get("content-length") || 0) > 1048576) return new Response("payload too large", { status: 413 });
       } }
-    { const _o = req.headers.get("Origin") || ""; __ORI = (["https://mye-med.pages.dev", "https://mye-ctl-02372ecdc6cf.pages.dev", "https://localhost", "http://localhost", "capacitor://localhost", "https://appassets.androidplatform.net", "null"].includes(_o) || /^https:\/\/[a-z0-9-]+\.(mye-med|mye-ctl-02372ecdc6cf)\.pages\.dev$/.test(_o)) ? _o : "https://mye-med.pages.dev"; }
+    { const _o = req.headers.get("Origin") || ""; __ORI = (["https://mye-med.pages.dev", "https://mye-ctl-02372ecdc6cf.pages.dev", "https://localhost", "http://localhost", "capacitor://localhost", "https://appassets.androidplatform.net"].includes(_o) || /^https:\/\/[a-z0-9-]+\.(mye-med|mye-ctl-02372ecdc6cf)\.pages\.dev$/.test(_o)) ? _o : "https://mye-med.pages.dev"; }
     await ovLoad(env);
     if (_url.pathname.startsWith("/trial/")) {
       const _te = await payEmail(req, env);
@@ -3836,7 +3877,8 @@ var worker_default = {
       return JR({ ok: true });
     }
     if (_url.pathname === "/rate/summary" && req.method === "GET") {
-      if (!env.ADMIN_CODE || _url.searchParams.get("code") !== env.ADMIN_CODE) return new Response("forbidden", { status: 403 });
+      if (!env.ADMIN_CODE) return new Response("not configured", { status: 503 });
+      if (!timingSafeEq(req.headers.get("x-ctl-auth") || "", env.ADMIN_CODE)) return new Response("forbidden", { status: 403 });
       const out = { count: 0, avg: 0, by: { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 }, latest: [] };
       let cur, all = [];
       do {
@@ -3964,7 +4006,10 @@ var worker_default = {
       if (b.consent !== true) return J3({ ok: false, error: "consent" }, 400);
       const name = String(b.name || "").trim().slice(0, 60);
       if (!name) return J3({ ok: false, error: "name" }, 400);
+      const existingSu = await env.KV.getWithMetadata("su:" + id, "text");
+      if (existingSu && existingSu.metadata && existingSu.metadata.c) return J3({ ok: true, dup: true });
       const phone = String(b.phone || "").replace(/[^0-9+]/g, "").slice(0, 20), email = String(b.email || "").trim().slice(0, 80);
+      if (email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return J3({ ok: false, error: "email" }, 400);
       await env.KV.put("su:" + id, "", { metadata: { n: name, p: phone, e: email, k: ["site", "app", "win"].includes(b.k) ? b.k : "site", t: day, c: 1 } });
       return J3({ ok: true });
     }
