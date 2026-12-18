@@ -1,4 +1,4 @@
-const C='mye-med-offlinefix-1';
+const C='mye-med-f736677552';
 // 18 Dec 2026 (register CL-offline): the /js/ branch cached a response only when content-length was
 // above 0. The live app.js is served with content-encoding: br and NO content-length header, so every
 // script failed that gate and the cache held zero /js/ keys while the page loaded 33 of them - offline
@@ -19,7 +19,9 @@ self.addEventListener('install',e=>{e.waitUntil((async()=>{try{const c=await cac
 self.addEventListener('activate',e=>{e.waitUntil((async()=>{const ks=await caches.keys();/* Clean the app's own old caches only. Deleting every cache that is not the current app
    cache also deleted the student's saved hadith library (mm-hadith-lib) and their saved PDFs
    (mye-med-pdf) on every deploy, while the UI still claimed they were saved offline. */
-await Promise.all(ks.filter(k=>k!==C&&k.indexOf('mye-med-')===0).map(k=>caches.delete(k)));await self.clients.claim();try{const cs=await self.clients.matchAll({type:'window',includeUncontrolled:true});cs.forEach(function(x){try{x.postMessage({mmUpdate:1})}catch(_){}})}catch(_){}})())});
+await Promise.all(ks.filter(k=>k!==C&&k.indexOf('mye-med-')===0).map(k=>caches.delete(k)));/* 18 Dec 2026: a profile can also hold a zero-entry cache literally named 'undefined' - a leftover
+   from an older worker that passed no name to caches.open. It belongs to nobody, so sweep it too. */
+await Promise.all(ks.filter(k=>k==='undefined'||k==='').map(k=>caches.delete(k)));await self.clients.claim();try{const cs=await self.clients.matchAll({type:'window',includeUncontrolled:true});cs.forEach(function(x){try{x.postMessage({mmUpdate:1})}catch(_){}})}catch(_){}})())});
 self.addEventListener('fetch',e=>{
  const u=new URL(e.request.url);
  if(u.origin!==location.origin)return;
