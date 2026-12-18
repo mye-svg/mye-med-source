@@ -1,4 +1,20 @@
-const C='mye-med-8d093ec652';
+const C='mye-med-offlinefix-1';
+// 18 Dec 2026 (register CL-offline): the /js/ branch cached a response only when content-length was
+// above 0. The live app.js is served with content-encoding: br and NO content-length header, so every
+// script failed that gate and the cache held zero /js/ keys while the page loaded 33 of them - offline
+// reload gave the shell and none of the application. Size the clone instead of trusting a header the
+// edge does not always send.
+async function putC(c,req,r){
+  try{
+    const L=+r.headers.get('content-length')||0;
+    if(L>=31457280) return false;
+    const b=await r.clone().blob();
+    if(!b.size||b.size>=31457280) return false;
+    await c.put(req,new Response(b,{status:r.status,statusText:r.statusText,headers:r.headers}));
+    return true;
+  }catch(e){return false}
+}
+
 self.addEventListener('install',e=>{e.waitUntil((async()=>{try{const c=await caches.open(C);await c.addAll(['/vendor/pdf-lib.min.js','/adhkar/data.js','/adhkar/ui.js','/atlas/','/atlas/atlas-viewer.js','/atlas/data/manifest.json','/atlas/data/content.json'])}catch(_){}})().then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil((async()=>{const ks=await caches.keys();/* Clean the app's own old caches only. Deleting every cache that is not the current app
    cache also deleted the student's saved hadith library (mm-hadith-lib) and their saved PDFs
@@ -17,7 +33,7 @@ self.addEventListener('fetch',e=>{
  if(/^\/js\//.test(u.pathname)){
   e.respondWith((async()=>{const c=await caches.open(C);
    try{const r=await fetch(e.request,{cache:'no-store'});
-    if(r&&r.ok&&!r.redirected){const L=+r.headers.get('content-length')||0;if(L>0&&L<30*1048576)await c.put(e.request,r.clone());return r}
+    if(r&&r.ok&&!r.redirected){await putC(c,e.request,r);return r}
     const m=await c.match(e.request);return (m&&m.ok&&m.type!=='opaque')?m:r}catch(err){
     const m=await c.match(e.request);return (m&&m.ok&&m.type!=='opaque')?m:Response.error()}})());
   return;
