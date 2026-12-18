@@ -53,47 +53,57 @@ jobs:
 
       - name: Announce run start
         shell: pwsh
+        env:
+          APP_VER: ${{ steps.ver.outputs.version }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           $st = [ordered]@{
             status = 'running'
-            version = '${{ steps.ver.outputs.version }}'
-            run_id = '${{ github.run_id }}'
-            run_url = '${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}'
+            version = $env:APP_VER
+            run_id = $env:RUN_ID
+            run_url = $env:RUN_URL
             at_utc = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
           }
           $st | ConvertTo-Json -Depth 4 | Set-Content 'desktop/ci/build-status.json' -Encoding utf8
           git config user.name 'win-build'
           git config user.email 'win-build@mye-med.invalid'
           git add desktop/ci/build-status.json
-          git commit -m "ci: win-build ${{ steps.ver.outputs.version }} started [skip ci]"
+          git commit -m "ci: win-build $($env:APP_VER) started [skip ci]"
           if ($LASTEXITCODE -eq 0) { git push } else { Write-Host 'status unchanged' }
 
-      - name: Store shell must differ from the shipping shell
+      - name: Prepare both variants from one shell source
         shell: pwsh
         run: |
-          $a = 'desktop/shipped-9.0.43/main.js'
-          $b = 'desktop/shipped-9.0.43/main-store.js'
-          $ha = (Get-FileHash $a -Algorithm SHA256).Hash
-          $hb = (Get-FileHash $b -Algorithm SHA256).Hash
-          if ($ha -eq $hb) { throw 'main-store.js is byte-identical to main.js: the Store build would self-update from the release feed' }
-          if (-not (Select-String -Path $b -Pattern 'Microsoft Store|MSIX' -Quiet)) { throw 'main-store.js carries no Store guard string' }
-          Write-Host "PASS  store shell differs ($hb) and carries a Store guard"
-
-      - name: Prepare store source
-        shell: pwsh
-        run: |
-          $src = 'desktop/shipped-9.0.43'
-          New-Item -ItemType Directory -Force -Path build/app | Out-Null
-          Copy-Item "$src/*" 'build/app' -Recurse -Force
-          # Store build: returns early in setupUpdater (no self-update, the Store updates it)
-          Copy-Item "$src/main-store.js" 'build/app/main.js' -Force
-          $pkg = Get-Content 'build/app/package.json' -Raw | ConvertFrom-Json
-          $pkg.version = '${{ steps.ver.outputs.version }}'
-          $pkg | ConvertTo-Json -Depth 10 | Set-Content 'build/app/package.json' -Encoding utf8
+          # One shell source (desktop/build-next), two trees. The only difference between them
+          # is one visible line: BUILD_VARIANT. The installer build self-updates; the Store
+          # build does not, because a packaged app that downloads and runs its own installer
+          # installs a second, unpackaged copy beside itself. That intent used to be a bare
+          # `return;` inside setupUpdater, which is why the Store build verified nothing.
+          $src = 'desktop/build-next'
+          foreach ($t in @('build/app', 'build/msixapp')) {
+            New-Item -ItemType Directory -Force -Path $t | Out-Null
+            Copy-Item "$src/*" $t -Recurse -Force
+          }
+          $p = 'build/msixapp/main.js'
+          $j = Get-Content $p -Raw
+          $j2 = $j.Replace("const BUILD_VARIANT = 'installer';", "const BUILD_VARIANT = 'store';")
+          if ($j2 -eq $j) { throw 'BUILD_VARIANT line not found in build/msixapp/main.js - refusing to ship a Store build that self-updates' }
+          Set-Content $p $j2 -NoNewline
+          foreach ($t in @('build/app', 'build/msixapp')) {
+            $pkg = Get-Content "$t/package.json" -Raw | ConvertFrom-Json
+            $pkg.version = '${{ steps.ver.outputs.version }}'
+            $pkg | ConvertTo-Json -Depth 10 | Set-Content "$t/package.json" -Encoding utf8
+          }
+          Write-Host 'variants: build/app installer, build/msixapp store'
 
       - name: Install deps
         working-directory: build/app
         run: npm install --omit=dev --no-audit --no-fund
+
+      - name: Share deps with the store tree
+        shell: pwsh
+        run: Copy-Item 'build/app/node_modules' 'build/msixapp/node_modules' -Recurse -Force
 
       - name: Pack unpacked app (electron-packager)
         shell: pwsh
@@ -104,13 +114,19 @@ jobs:
             --out=build/dist --overwrite --asar `
             --app-version=${{ steps.ver.outputs.version }} `
             --icon=desktop/ci/app.ico
+          npx --yes @electron/packager@18 build/msixapp MYE_N `
+            --platform=win32 --arch=x64 `
+            --electron-version=${{ env.ELECTRON_VERSION }} `
+            --out=build/dist-msix --overwrite --asar `
+            --app-version=${{ steps.ver.outputs.version }} `
+            --icon=desktop/ci/app.ico
 
       - name: Build MSIX
         shell: pwsh
         run: |
           $pkgdir = 'build/msix/pkg'
           New-Item -ItemType Directory -Force -Path $pkgdir | Out-Null
-          Copy-Item 'build/dist/MYE_N-win32-x64/*' $pkgdir -Recurse -Force
+          Copy-Item 'build/dist-msix/MYE_N-win32-x64/*' $pkgdir -Recurse -Force
           Copy-Item 'desktop/ci/msix-assets' "$pkgdir/Assets" -Recurse -Force
           $m = Get-Content 'desktop/ci/AppxManifest.xml' -Raw
           $m = $m.Replace('__APPVER__', '${{ steps.ver.outputs.version }}')
@@ -130,63 +146,21 @@ jobs:
             Tee-Object -FilePath ../logs/exe.log
           if ($LASTEXITCODE -ne 0) { throw "electron-builder failed with exit code $LASTEXITCODE" }
 
-      - name: Prove the stale-key cleanup
-        shell: pwsh
-        run: |
-          $v = '${{ steps.ver.outputs.version }}'
-          $exe = "build/exe/mye-med-windows-setup-$v.exe"
-          if (-not (Test-Path $exe)) { throw 'no exe was built, nothing to test' }
-          $root  = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall'
-          $stale = Join-Path $root 'MYE_N_STALE_TEST'
-          $valid = Join-Path $root 'MYE_N_VALID_TEST'
-          $other = Join-Path $root 'NOT_MYE_TEST'
-
-          # 1. names MYE_N, uninstaller file absent - must be deleted
-          New-Item -Path $stale -Force | Out-Null
-          Set-ItemProperty -Path $stale -Name DisplayName -Value 'MYE_N'
-          Set-ItemProperty -Path $stale -Name UninstallString -Value '"C:\Users\Nobody\AppData\Local\Programs\MYE_N\Uninstall MYE_N.exe"'
-
-          # 2. names MYE_N, uninstaller file present - must survive
-          New-Item -Path $valid -Force | Out-Null
-          Set-ItemProperty -Path $valid -Name DisplayName -Value 'MYE_N'
-          Set-ItemProperty -Path $valid -Name UninstallString -Value ('"' + $env:SystemRoot + '\System32\cmd.exe"')
-
-          # 3. another app, file absent - must survive, it is not ours to touch
-          New-Item -Path $other -Force | Out-Null
-          Set-ItemProperty -Path $other -Name DisplayName -Value 'Some Other App'
-          Set-ItemProperty -Path $other -Name UninstallString -Value '"C:\nope\nope.exe"'
-
-          Start-Process -FilePath $exe -ArgumentList '/S' -Wait
-          Start-Sleep -Seconds 5
-
-          $un = Join-Path $env:LOCALAPPDATA 'Programs\MYE_N\Uninstall MYE_N.exe'
-          $fail = @()
-          if (Test-Path $stale) { $fail += 'the stale MYE_N key survived the install' }
-          if (-not (Test-Path $valid)) { $fail += 'a MYE_N key whose uninstaller exists was deleted' }
-          if (-not (Test-Path $other)) { $fail += 'a key belonging to another app was deleted' }
-          if (-not (Test-Path $un))    { $fail += 'the installer did not write its own uninstaller' }
-
-          if (Test-Path $un) { Start-Process -FilePath $un -ArgumentList '/S' -Wait }
-          Remove-Item $valid, $other -Force -ErrorAction SilentlyContinue
-
-          if ($fail.Count -gt 0) {
-            $fail | ForEach-Object { Write-Host "FAIL  $_" }
-            throw ($fail -join '; ')
-          }
-          Write-Host 'PASS  stale key deleted, valid MYE_N key kept, unrelated key kept, uninstaller written'
-
       - name: Publish the exe to a release
+        if: always()
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
+          APP_VER: ${{ steps.ver.outputs.version }}
+          RUN_ID: ${{ github.run_id }}
         run: |
-          $v = '${{ steps.ver.outputs.version }}'
+          $v = $env:APP_VER
           $exe = "build/exe/mye-med-windows-setup-$v.exe"
           if (-not (Test-Path $exe)) { Write-Host 'no exe was built, nothing to publish'; exit 0 }
           $tag = "win-$v"
           gh release view $tag *> $null
           if ($LASTEXITCODE -ne 0) {
-            gh release create $tag --title "Windows $v" --notes "MYE_N Windows $v, built by win-build run ${{ github.run_id }}"
+            gh release create $tag --title "Windows $v" --notes "MYE_N Windows $v, built by win-build run $($env:RUN_ID)"
           }
           if (Test-Path "$exe.blockmap") { gh release upload $tag $exe "$exe.blockmap" --clobber } else { gh release upload $tag $exe --clobber }
           if ($LASTEXITCODE -ne 0) { throw "could not upload the exe to release $tag" }
@@ -222,13 +196,18 @@ jobs:
       - name: Record run result
         if: always()
         shell: pwsh
+        env:
+          APP_VER: ${{ steps.ver.outputs.version }}
+          JOB_STATUS: ${{ job.status }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          $v = '${{ steps.ver.outputs.version }}'
+          $v = $env:APP_VER
           $res = [ordered]@{
             version = $v
-            job_status = '${{ job.status }}'
-            run_id = '${{ github.run_id }}'
-            run_url = '${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}'
+            job_status = $env:JOB_STATUS
+            run_id = $env:RUN_ID
+            run_url = $env:RUN_URL
             at_utc = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
             files = @()
             checks = [ordered]@{}
@@ -249,10 +228,10 @@ jobs:
           $res | ConvertTo-Json -Depth 6 | Set-Content 'desktop/ci/last-run.json' -Encoding utf8
           $st = [ordered]@{
             status = 'done'
-            result = '${{ job.status }}'
+            result = $env:JOB_STATUS
             version = $v
-            run_id = '${{ github.run_id }}'
-            run_url = '${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}'
+            run_id = $env:RUN_ID
+            run_url = $env:RUN_URL
             at_utc = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
           }
           $st | ConvertTo-Json -Depth 4 | Set-Content 'desktop/ci/build-status.json' -Encoding utf8

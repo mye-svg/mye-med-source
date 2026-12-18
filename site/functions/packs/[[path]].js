@@ -89,10 +89,18 @@ export async function onRequest(context) {
   const url = new URL(request.url);
   let path = url.pathname;
   try { path = decodeURIComponent(path); } catch (e) {}
+  if (path.includes('..') || path.includes('\\')) {
+    return new Response('not found', { status: 404, headers: { 'cache-control': 'no-store' } });
+  }
   // Union of the two lists: the file list and the panel's switched-on sections. Either one
   // marks a subject paid here, so the door cannot be open while the panel says it is sold.
   const base = await paidList(env);
   const secs = await paidSections();
+  if (!CACHE.list && !secs) {
+    return new Response(JSON.stringify({ ok: false, error: 'gate_unavailable' }), {
+      status: 503, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'retry-after': '60' }
+    });
+  }
   const list = secs ? Array.from(new Set(base.concat(Array.from(secs)))) : base;
   if (isPaid(path, list)) {
     return new Response(JSON.stringify({ ok: false, error: 'paid', msg: 'الجزء ده مدفوع — سجّل دخول من التطبيق.' }), {

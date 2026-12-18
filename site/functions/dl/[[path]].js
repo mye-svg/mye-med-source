@@ -114,7 +114,6 @@ function denied(request) {
   const headers = {
     'cache-control': 'no-store',
     'www-authenticate': 'Bearer',
-    'access-control-allow-origin': '*'
   };
   if (wantsHtml) {
     headers['content-type'] = 'text/html; charset=utf-8';
@@ -177,7 +176,7 @@ export async function onRequest(context) {
   const { request, env } = context;
   const url = new URL(request.url);
   const name = url.pathname.replace(/^\/dl\/?/, '');
-  if (name === '' || /^index\.html?$/i.test(name) || name.indexOf('/') >= 0) {
+  if (name === '' || /^index\.html?$/i.test(name) || name.indexOf('/') >= 0 || name.indexOf('\\') >= 0 || name.indexOf('..') >= 0) {
     return new Response('Not found', {
       status: 404,
       headers: { 'content-type': 'text/plain;charset=UTF-8', 'x-robots-tag': 'noindex, nofollow', 'cache-control': 'no-store' }
@@ -246,6 +245,11 @@ export async function onRequest(context) {
 
   const paidSet = await paidParts(env, url);
   const secs = await paidSections(env);
+  if (!paidSet && !secs) {
+    return new Response(JSON.stringify({ ok: false, error: 'gate_unavailable' }), {
+      status: 503, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'retry-after': '60' }
+    });
+  }
   const paidHit = isPaid(paidSet, part) ||
     !!(secs && secs.has(String(part).split('/')[0].toLowerCase()));
   if (paidHit) {

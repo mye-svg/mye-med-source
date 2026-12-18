@@ -102,7 +102,7 @@ export async function onRequest(context) {
     const r = await hashAsset(env, url, '/paid-packs/' + pack);
     if (r.error) return bad(r.status === 404 ? 404 : 502, r.error);
     // Minimal zip reader: locate the member in the central directory and hash its bytes.
-    const m = memberSha(r.buf, member);
+    const m = await memberSha(r.buf, member);
     if (!m) return bad(404, 'no such member');
     return new Response(JSON.stringify({
       ok: true, path: '/paid-packs/' + pack + '#' + member,
@@ -147,7 +147,9 @@ async function memberSha(buf, name) {
       if (method === 8) {
         const ds = new DecompressionStream('deflate-raw');
         const stream = new Blob([raw]).stream().pipeThrough(ds);
+        if (usize > MAX_BYTES) return null;
         const out = new Uint8Array(await new Response(stream).arrayBuffer());
+        if (out.length > MAX_BYTES) return null;
         return { bytes: out.length, sha256: await sha256(out), compressed: csize, declared: usize };
       }
       return null;

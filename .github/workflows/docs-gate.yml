@@ -1,0 +1,35 @@
+# Active as of commit 6d7c1bd (14 Dec 2026). Its first CI run has not been observed: the token
+# that can write workflows cannot read Actions, so nothing here claims the run is green.
+# The gate itself is proven locally - it fails a tools/deploy change with no document
+# change, passes the same change with the Docs-Reviewed trailer, and currently does NOT
+# see site/js, site/css, site/index.html or site/functions, because its source patterns
+# are written relative to the site root rather than the repo root.
+name: docs-gate
+
+# The two documents a lane is supposed to read before writing code: docs/ARCHITECTURE.md and
+# docs/DESIGN-SYSTEM.md. Nothing made a lane read them until this job existed, and a document nobody
+# is required to open is a hope.
+#
+# This is the gate, not the courtesy: a local hook can be skipped by anyone's setup, CI cannot.
+# A push that changes how the app behaves must also touch a document, or its head commit must carry
+#   Docs-Reviewed: ARCHITECTURE DESIGN-SYSTEM
+# which leaves a line in the log saying someone claimed to have read them.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Every behaviour change touches a document, or says it was reviewed
+        run: python3 tools/deploy/check_docs_gate.py

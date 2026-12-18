@@ -87,5 +87,6 @@ export async function onRequest(context) {
   const h = new Headers(asset.headers);
   h.set('cache-control', 'private, max-age=86400');
   h.set('vary', 'authorization');
+  h.set('x-content-type-options', 'nosniff');
   return new Response(asset.body, { status: 200, headers: h });
 }
