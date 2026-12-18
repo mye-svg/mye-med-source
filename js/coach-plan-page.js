@@ -58,17 +58,21 @@
 
   /* ---------- lesson names, from the app's own index ---------- */
   var titleCache = {};
+  var partCache = {};
   function chapterTitles(sid, ch) {
     var key = sid + '/' + ch;
     if (titleCache[key]) return titleCache[key];
-    var out = [], e = env();
+    var out = [], pids = [], e = env();
     try {
       var parts = ((e.index.subjects || {})[sid] || {}).chapters[ch].parts || {};
       Object.keys(parts).map(Number).sort(function (a, b) { return a - b; }).forEach(function (pid) {
-        (parts[pid].lessons || []).forEach(function (l) { out.push(l.title_ar || l.title_en || ('درس ' + l.n)); });
+        (parts[pid].lessons || []).forEach(function (l) {
+          out.push(l.title_ar || l.title_en || ('جزء ' + pid + ' · درس ' + l.n));
+          pids.push(pid);
+        });
       });
     } catch (err) { out = []; }
-    if (out.length) titleCache[key] = out;   /* never cache an empty read: the app fills titles late */
+    if (out.length) { titleCache[key] = out; partCache[key] = pids; }
     return out;
   }
   function itemName(it) {
@@ -79,7 +83,10 @@
     if (byKey && byKey.t) return byKey.t.ar || byKey.t.en;
     var list = chapterTitles(it.s, it.ch);
     if (list[it.i]) return list[it.i];
-    return 'درس ' + f((it.i || 0) + 1);
+    /* no title from the app: name the chapter and part, never a bare lesson number */
+    var pids = partCache[(it.s || '') + '/' + it.ch] || [];
+    var pid = pids[it.i];
+    return 'الفصل ' + f(it.ch || 0) + (pid != null ? ' · جزء ' + f(pid) : '') + ' · درس ' + f((it.i || 0) + 1);
   }
 
   /* ---------- styles, in the app's own clothes ---------- */
