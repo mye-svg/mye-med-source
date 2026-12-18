@@ -402,3 +402,14 @@ if ! MYE_PUBLISH_RUN=1 bash "$HERE/pages_deploy.sh" "$MIRROR" mye-med $([ "$STAG
 fi
 mv "$VERDICT" "$VERDICT.used.$(date +%s)"
 python3 "$HERE/tree_manifest.py" record --tree "$MIRROR" --manifest "$MANIFEST"
+# 18 Dec 2026: the shell manifest drifted because it was refreshed by hand, and a drift check that
+# always fails is a drift check nobody reads. Stamp it from what production serves in the same step
+# that uploads the change, so the next check starts from the truth. Loud, but it does not fail a
+# deploy that already succeeded - the upload is done and the served bytes are read back above.
+if [ -f "$HERE/check_shell_drift.py" ]; then
+  if MYE_SHELL_ROOT="$MIRROR" python3 "$HERE/check_shell_drift.py" --write >/tmp/shell-stamp.log 2>&1; then
+    echo "SHELL STAMP: live-shell.sha256 refreshed from production"
+  else
+    echo "SHELL STAMP FAILED: live-shell.sha256 is stale - see /tmp/shell-stamp.log"
+  fi
+fi
