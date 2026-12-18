@@ -4237,6 +4237,16 @@ function srAuto(hkey,q){try{
  if(cc[dk].some(x=>x.fe===c.fe))return;
  cc[dk].push(c);cardsSave(cc)}catch(e){}}
 let SRSess=null;
+// 18 Dec 2026 (register SCR-cards / CL-placeholder): decks created automatically from missed quiz
+// questions are keyed internally as ":les:<module>/<subject>/<chapter>", and the key was printed as
+// the deck title. The key still identifies the deck for data-rev; only the label is humanised.
+function deckLabel(d){
+  const k=String(d||"");
+  const m=k.match(/^:les:([^/]+)\/([^/]+)\/(.+)$/);
+  if(!m) return k;
+  try{const f=findCh(ck(m[1],m[2],m[3]));const nm=f&&f.ch&&(f.ch[li(lang)]||f.ch.ar||f.ch.en);
+    return (nm?nm+" · ":"")+(lang==="ar"?"شباتر ":"ch ")+m[3];}catch(e){return k}
+}
 function cardsHTML(){
  const ar=lang==="ar";
  const decks=srDecks(),st=srStats();
@@ -4247,7 +4257,7 @@ function cardsHTML(){
  const names=Object.keys(decks).sort();
  if(!names.length)h+=`<div class="card"><p style="color:var(--muted)">${ar?"لا بطاقات بعد — أنشئ أول مجموعة بالأسفل، أو أجب على اختبارات وستُحفظ أخطاؤك تلقائيًا هنا.":"No cards yet - create your first deck below, or take quizzes and your mistakes will be saved here automatically."}</p></div>`;
  h+=names.map(d=>{const cards=decks[d];cards.forEach(c=>c.deck=d);const {due,nw}=srCounts(cards);
-  return `<div class="card"><h3>🗂 ${esc(d)} <small style="color:var(--muted)">(${cards.length})</small></h3>
+  return `<div class="card"><h3>🗂 ${esc(deckLabel(d))} <small style="color:var(--muted)">(${cards.length})</small></h3>
   <p style="font-size:13.5px;color:var(--muted)">${ar?"مستحقة الآن":"Due now"}: <b style="color:#f472b6">${due}</b> · ${ar?"جديدة":"New"}: <b style="color:#22d3ee">${nw}</b></p>
   <div class="row" style="gap:6px;flex-wrap:wrap"><button class="btn" data-rev="${esc(d)}" ${(due+nw)?"":"disabled"}>▶ ${ar?"مراجعة":"Review"}</button>
   <details style="flex:1;min-width:120px"><summary style="cursor:pointer;font-size:13px;color:#7dd3fc">${ar?"تصفح البطاقات":"Browse cards"}</summary>${cards.map((c,i)=>`<div style="font-size:13px;padding:6px 0;border-top:1px solid #1e293b"><b>${esc(cardF(c))}</b><br><span style="color:var(--muted)">${esc(cardB(c))}</span></div>`).join("")}</details></div></div>`}).join("");
