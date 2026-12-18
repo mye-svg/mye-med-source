@@ -100,9 +100,13 @@
      When the two disagree about a part, the array wins (it lists the lessons a student actually opens)
      and the disagreement is reported rather than hidden. */
   function partLessons(p) {
-    if (p && Array.isArray(p.lessons)) return { n: p.lessons.length, src: 'lessons' };
-    if (p && typeof p.l === 'number') return { n: p.l, src: 'l' };
-    return { n: 0, src: 'none' };
+    var loaded = (p && Array.isArray(p.lessons)) ? p.lessons.length : null;
+    var declared = (p && typeof p.l === 'number') ? p.l : null;
+    /* the app's own declared count wins when the two disagree: it is the number the student
+       sees in the curriculum. the loaded list is reported, never silently preferred. */
+    if (declared != null) return { n: declared, src: 'l', declared: declared, loaded: loaded };
+    if (loaded != null) return { n: loaded, src: 'lessons', declared: null, loaded: loaded };
+    return { n: 0, src: 'none', declared: null, loaded: null };
   }
   function partQuestions(p) {
     if (!p) return 0;
@@ -120,6 +124,7 @@
     var out = {
       ok: false, subjectId: sid, chapters: ids.slice(), parts: 0, lessons: 0, questions: 0,
       partsWithBank: 0, perChapter: [], lessonsSource: 'none', disagreement: 0, missingParts: 0,
+      declaredLessons: 0, loadedLessons: 0, partsWithoutLessons: 0, complete: false,
       reason: null
     };
     if (!idx.subjects) { out.reason = 'no-index'; return out; }
@@ -135,7 +140,10 @@
         row.parts++;
         row.lessons += L.n;
         if (L.src !== 'none') out.lessonsSource = L.src;
-        if (typeof p.l === 'number' && Array.isArray(p.lessons) && p.l !== p.lessons.length) out.disagreement++;
+        if (L.declared != null) out.declaredLessons += L.declared;
+        if (L.loaded != null) out.loadedLessons += L.loaded;
+        if (L.loaded == null) out.partsWithoutLessons++;
+        if (L.declared != null && L.loaded != null && L.declared !== L.loaded) out.disagreement++;
         row.questions += partQuestions(p);
         if (partQuestions(p)) out.partsWithBank++;
       });
@@ -143,8 +151,12 @@
       out.perChapter.push(row);
     });
     out.ok = out.parts > 0 && out.lessons > 0;
+    /* complete = every part has actually loaded its lessons. a count without a list means the
+       index is still filling in, and a plan built on it would be built on a number that grows. */
+    out.complete = out.ok && out.partsWithoutLessons === 0;
     if (!out.parts) out.reason = 'no-parts';
     else if (!out.lessons) out.reason = 'no-lessons';
+    else if (!out.complete) out.reason = 'index-loading';
     return out;
   }
 
@@ -417,6 +429,16 @@
             : 'مش لاقي دروس في الفصول المختارة.'
       };
     }
+    /* the index is still filling in: planning now would place a number that is about to grow.
+       refuse, and say why, instead of quietly planning on the smaller number. */
+    if (stats.reason === 'index-loading' && o.scopeLessons == null) {
+      return {
+        error: 'indexLoading', reason: 'index-loading', subjectId: o.subjectId, chapters: stats.chapters,
+        declared: stats.declaredLessons, loaded: stats.loadedLessons,
+        hint: 'المنهج لسه بيحمّل في التطبيق (' + arLessons(stats.declaredLessons) + ' في الفصول دي، '
+          + 'المحمّل منهم ' + arLessons(stats.loadedLessons) + '). مش هبني خطة على رقم لسه بيكبر. جرّب تاني بعد لحظة.'
+      };
+    }
     var scopeLessons = o.scopeLessons != null ? o.scopeLessons : stats.lessons;
     var cap = capacity({ lessons: scopeLessons, days: days, minutesPerDay: o.minutesPerDay, minutesPerLesson: o.minutesPerLesson });
 
@@ -461,7 +483,11 @@
       unplaced: Math.max(0, scopeLessons - items.length),
       scope: {
         lessons: scopeLessons, questions: stats.questions, parts: stats.parts,
-        chapters: stats.chapters.length, lessonsSource: stats.lessonsSource, disagreement: stats.disagreement
+        chapters: stats.chapters.length, lessonsSource: stats.lessonsSource, disagreement: stats.disagreement,
+        declared: stats.declaredLessons, loaded: stats.loadedLessons,
+        note: (stats.declaredLessons && stats.loadedLessons && stats.declaredLessons !== stats.loadedLessons)
+          ? 'التطبيق بيعدّ ' + arLessons(stats.declaredLessons) + ' في الفصول دي، والمحمّل منه ' + arLessons(stats.loadedLessons) + '. الخطة مبنية على العدد المعلن.'
+          : null
       },
       perDay: { lessons: perDayTarget, questions: qPerDay, cards: cardsPerDay },
       verdict: verdict(cap),
