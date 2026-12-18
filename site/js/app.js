@@ -3958,6 +3958,16 @@ function srchWarmRest(){
 }
 try{if(document.readyState==="complete")setTimeout(srchWarm,1500);else window.addEventListener("load",function(){setTimeout(srchWarm,1500)},{once:true})}catch(e){}
 function srchCut(x,n){x=String(x||"").replace(/\s+/g," ").trim();return x.length>n?x.slice(0,n)+"…":x}
+/* 18 Dec 2026: search rows were divs with an onclick only, so a keyboard or a screen reader could
+   not open a pack from search even though a finger could. One binder gives every row a button role,
+   a tab stop and Enter/Space activation, and every place that paints rows calls it. */
+function bindSR(root){
+  (root||document).querySelectorAll("[data-sa]").forEach(e=>{
+    const act=()=>{const it=(window.__SA||[])[+e.dataset.sa]; if(it&&typeof it.act==="function") it.act()};
+    e.onclick=act;
+    e.onkeydown=ev=>{ if(ev.key==="Enter"||ev.key===" "||ev.key==="Spacebar"){ ev.preventDefault(); act(); } };
+  });
+}
 async function searchUnified(q0){const q=q0.trim().toLowerCase(),G=[];if(!q)return G;const has=x=>String(x||"").toLowerCase().includes(q);
  const base=searchAll(q0).filter(x=>x.go&&["mod","sub","ch"].includes(x.go.p));if(base.length)G.push({t:T2("Lessons and chapters","الدروس والشباتر"),ic:"📚",items:base.map(x=>({l:x.label,sub:x.sub,act:()=>go(x.go)}))});
  const other=searchAll(q0).filter(x=>x.go&&!["mod","sub","ch"].includes(x.go.p));
@@ -4001,11 +4011,11 @@ async function semSearch(q,max){try{const S=await semBuild();const qt=semExpand(
 async function renderSearch2(){try{window.__sLast=performance.now()}catch(e){}const r=document.getElementById("sres");if(!r)return;const q=(view.q||"").trim(),tok=++SRCH_TOK;
  if(!q){const ks=Object.keys(meta.notes).filter(k=>meta.notes[k]&&String(meta.notes[k]).trim());if(!ks.length){r.innerHTML="";return}
   const A=ks.map(k=>{const n=noteLabel(k);return {l:n.l,sub:"My note: "+srchCut(meta.notes[k],80),act:n.act}});window.__SA=A;
-  r.innerHTML=`<h3 style="margin:14px 0 6px">📝 ${T2("My notes","ملاحظاتي")} (${A.length})</h3>`+A.map((x,i)=>`<div class="sr" data-sa="${i}">${esc(x.l)}<br><small>${esc(x.sub)}</small></div>`).join("");r.querySelectorAll("[data-sa]").forEach(e=>e.onclick=()=>window.__SA[+e.dataset.sa].act());return}
+  r.innerHTML=`<h3 style="margin:14px 0 6px">📝 ${T2("My notes","ملاحظاتي")} (${A.length})</h3>`+A.map((x,i)=>`<div class="sr" role="button" tabindex="0" data-sa="${i}">${esc(x.l)}<br><small>${esc(x.sub)}</small></div>`).join("");bindSR(r);return}
  r.innerHTML=`<p class="note">${T2("Searching…","جارٍ البحث…")}</p>`;const G=await searchUnified(q);if(tok!==SRCH_TOK)return;
  const paint=()=>{const A=[];window.__SA=A;
- r.innerHTML=G.length?G.map(g=>`<h3 style="margin:16px 0 6px">${g.ic} ${g.t} <small style="opacity:.6">(${g.items.length})</small></h3>`+g.items.slice(0,12).map(x=>{A.push(x);return `<div class="sr" data-sa="${A.length-1}">${esc(x.l)}<br><small>${esc(x.sub)}</small></div>`}).join("")+(g.items.length>12?`<p class="note">+${g.items.length-12} more. Type more letters to narrow.</p>`:"")).join(""):`<div class="note">${t("nores")}</div>`;
- r.querySelectorAll("[data-sa]").forEach(e=>e.onclick=()=>window.__SA[+e.dataset.sa].act());try{bidiFix(r)}catch(e){}};
+ r.innerHTML=G.length?G.map(g=>`<h3 style="margin:16px 0 6px">${g.ic} ${g.t} <small style="opacity:.6">(${g.items.length})</small></h3>`+g.items.slice(0,12).map(x=>{A.push(x);return `<div class="sr" role="button" tabindex="0" data-sa="${A.length-1}">${esc(x.l)}<br><small>${esc(x.sub)}</small></div>`}).join("")+(g.items.length>12?`<p class="note">+${g.items.length-12} more. Type more letters to narrow.</p>`:"")).join(""):`<div class="note">${t("nores")}</div>`;
+ bindSR(r);try{bidiFix(r)}catch(e){}};
  /* paint the main results first, then add the semantic group when it is ready:
     the semantic pass builds a TF-IDF index on first use and used to hold the
     whole result list back by ~600 ms. */
@@ -6254,4 +6264,42 @@ document.addEventListener("click",function(e){
    surface it gets, and only js/coach-wire.js calls them, only when the flag is on. */
 window.__coachEnv=function(){try{return {store:localStorage,now:new Date(),index:PACKIDX,modules:ALL_MODULES,lessons:LESSONS}}catch(e){return null}};
 window.__coachView=function(){try{return view}catch(e){return null}};
+})();
+
+/* 18 Dec 2026: rows that open something must be reachable without a mouse. The search rows get a
+   real role in bindSR; the pack sheet builds its rows from templates that carry only an onclick, so
+   this pass upgrades any row that has a handler: a button role, a tab stop, and Enter/Space
+   activation that calls the same handler a finger calls. Behaviour is unchanged, only access. */
+(function(){
+  if (window.__mmA11yRows) return; window.__mmA11yRows = 1;
+  var SEL = '.prow[data-packf],.prow[data-packh],.prow[data-card],.prow[data-pr],div.sr[data-sa]';
+  function upgrade(root){
+    var list = (root || document).querySelectorAll(SEL);
+    for (var i = 0; i < list.length; i++) {
+      var e = list[i];
+      if (e.__a11y) continue;
+      e.__a11y = 1;
+      if (!e.getAttribute('role')) e.setAttribute('role', 'button');
+      if (!e.hasAttribute('tabindex')) e.setAttribute('tabindex', '0');
+      e.addEventListener('keydown', function(ev){
+        if (ev.key !== 'Enter' && ev.key !== ' ' && ev.key !== 'Spacebar') return;
+        ev.preventDefault();
+        try { if (typeof this.onclick === 'function') this.onclick(ev); } catch (err) {}
+      });
+    }
+  }
+  function boot(){
+    upgrade(document);
+    try {
+      new MutationObserver(function(muts){
+        for (var i = 0; i < muts.length; i++) {
+          var added = muts[i].addedNodes;
+          for (var k = 0; k < added.length; k++) {
+            if (added[k].nodeType === 1) upgrade(added[k].parentNode || document);
+          }
+        }
+      }).observe(document.body, { childList: true, subtree: true });
+    } catch (e) {}
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();
