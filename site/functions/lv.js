@@ -1,4 +1,24 @@
 const TAGS=new Set(["lesson-videos-split720-v1","lesson-videos-paramicro-v1","lesson-videos-pharm-v1","lesson-videos-patcomm-v1","lesson-videos-forgen-v1","lesson-videos-pg-v1"]);
+const PAY_ME="https://medmaster-bot.mye-med.workers.dev/pay/me";
+/* 18 Dec 2026: media on this route was served to anyone who knew a tag and a file name.
+   The caller must now present a Bearer token that the bot's /pay/me accepts as active.
+   Taken from the third-party patch set reviewed on that date; the tag allowlist and the
+   rest of this file are unchanged from HEAD. */
+function bearer(req){
+  const h=(req.headers.get("authorization")||"").trim();
+  const m=/^Bearer\s+(\S.*)$/i.exec(h);
+  return m?m[1].trim():"";
+}
+async function isAuthed(req){
+  const tok=bearer(req);
+  if(!tok) return false;
+  try{
+    const r=await fetch(PAY_ME,{headers:{authorization:"Bearer "+tok,accept:"application/json","user-agent":"mye-media-gate"}});
+    if(!r.ok) return false;
+    const j=await r.json();
+    return !!(j&&j.ok&&j.active===true);
+  }catch(e){return false;}
+}
 const REPO="mye-svg/mye-med";
 const cache=new Map();
 let preferred=null;
@@ -17,7 +37,7 @@ export async function onRequest({request,env}){
   const u=new URL(request.url);
   const t=u.searchParams.get("t")||u.searchParams.get("r")||"";
   const f=u.searchParams.get("f")||"";
-  if(!TAGS.has(t)) return new Response(JSON.stringify({error:"signin"}),{status:401,headers:{"content-type":"application/json","cache-control":"no-store"}});
+  if(!TAGS.has(t)||!(await isAuthed(request))) return new Response(JSON.stringify({error:"signin"}),{status:401,headers:{"content-type":"application/json","cache-control":"no-store","www-authenticate":"Bearer","x-content-type-options":"nosniff"}});
   if(!/^[A-Za-z0-9._-]+$/.test(f)) return new Response("bad",{status:400});
   const rng=request.headers.get("range");
   const toks=[env&&env.GH_MEDIA_TOKEN,env&&env.GH_MED_TOKEN].filter(Boolean);

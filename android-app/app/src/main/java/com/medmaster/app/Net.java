@@ -14,6 +14,25 @@ final class Net {
 
     private Net() {}
 
+    /**
+     * An update may only be fetched from a host we control or from GitHub's own asset hosts.
+     * 18 Dec 2026: taken from the third-party patch set reviewed on that date; the URL in
+     * version.json is data, so a manifest that names any other host is not an update offer.
+     */
+    static boolean isAllowedUpdateUrl(String raw) {
+        if (raw == null || raw.isEmpty()) return false;
+        try {
+            URL u = new URL(raw);
+            if (!"https".equalsIgnoreCase(u.getProtocol())) return false;
+            String h = u.getHost() == null ? "" : u.getHost().toLowerCase();
+            return "mye-med.pages.dev".equals(h)
+                    || "github.com".equals(h)
+                    || "objects.githubusercontent.com".equals(h);
+        } catch (Throwable t) {
+            return false;
+        }
+    }
+
     static String getString(String url, int timeoutMs) throws Exception {
         HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
         c.setConnectTimeout(timeoutMs);
