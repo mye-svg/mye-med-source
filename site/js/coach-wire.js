@@ -63,6 +63,18 @@
 
   function dropCard() { var c = $('coachCard'); if (c) c.remove(); }
 
+  /* what the card says when nothing needed repairing: today's share of the plan */
+  function todayLine(p) {
+    var t = new Date();
+    var iso = t.getFullYear() + '-' + String(t.getMonth() + 1).padStart(2, '0') + '-' + String(t.getDate()).padStart(2, '0');
+    var d = null;
+    (p.days || []).forEach(function (x) { if (x && x.date === iso) d = x; });
+    var scope = (p.scope && p.scope.lessons) || 0;
+    if (!d) return 'خطتك ' + (scope ? scope + ' درسًا' : '') + (p.exam ? ' لحد ' + p.exam : '') + ' — افتح المشرف تشوف الأيام.';
+    if (d.rev) return 'النهاردة مراجعة · ' + (d.questions || 0) + ' سؤال.';
+    return 'النهاردة ' + dayItems(d).length + ' دروس · ' + (d.questions || 0) + ' سؤال.';
+  }
+
   function homeCard() {
     if (!view() || view().p !== 'home') { dropCard(); return; }
     var p = coachPlan();
@@ -78,6 +90,7 @@
           line = r.line || '';
         }
       } catch (e) { line = ''; }
+      if (!line && p) line = todayLine(p);
     }
     var card = $('coachCard');
     if (!card) {
@@ -229,7 +242,11 @@
     if (!e || !k) return renderForm('المشرف مش محمّل.');
     var idx = e.index || {};
     var subj = (idx.subjects || {})[got.subjectId] || {};
-    var chs = got.chapter ? [Number(got.chapter)] : Object.keys(subj.chapters || {}).map(Number).sort(function (a, b) { return a - b; });
+    /* the sentence can name several chapters (فصل ٤ و٥): use all of them */
+    var chs = (got.chapters && got.chapters.length)
+      ? got.chapters.slice()
+      : got.chapter ? [Number(got.chapter)]
+      : Object.keys(subj.chapters || {}).map(Number).sort(function (a, b) { return a - b; });
     var p;
     try {
       p = k.plan({
@@ -260,7 +277,7 @@
     savePlans(all);
     screen(head('المشرف · خطة') + surveyBlock(sv) + planBlock(p) +
       '<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn sec" id="cAgain">خطة تانية</button></div>' +
-      '<div class="note" style="font-size:12px;opacity:.6;margin-top:12px">الخطة محفوظة في نفس مكان «مذاكرتي». معدل السرعة مش معروض هنا لأنه تقدير.</div>');
+      '<div class="note" style="font-size:12px;opacity:.6;margin-top:12px">الخطة محفوظة في المشرف، وهتلاقيها هنا كل مرة تفتحه. معدل السرعة مش معروض هنا لأنه تقدير.</div>');
     bindBack();
     $('cAgain').onclick = function () { renderForm(''); };
   }
@@ -280,12 +297,22 @@
     renderForm('');
   };
 
+  /* the plan screen inside مذاكرتي: a separate file so it can be read on its own */
+  function loadPlanPage() {
+    if (document.getElementById('coachPlanPage')) return;
+    var s = document.createElement('script');
+    s.id = 'coachPlanPage';
+    s.src = '/js/coach-plan-page.js?v=1';
+    document.head.appendChild(s);
+  }
+
   /* start watching once the app has a root */
   function boot() {
     var app = $('app');
     if (!app) return setTimeout(boot, 400);
     mo.observe(app, { childList: true, subtree: false });
     homeCard();
+    loadPlanPage();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();

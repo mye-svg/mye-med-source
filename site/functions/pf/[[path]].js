@@ -227,9 +227,13 @@ function missingPage(subj, ch, p, wanted, lang) {
 
 async function staticTry(context, url, subj, ch, p, wanted, langMode, root) {
   const dir = (root || '/packs/') + subj + '/ch' + ch + '/p' + p + '/';
-  const cands = wanted ? [wanted] : (langMode === 'ar'
-    ? ['merged_AR_EN.pdf', 'merged_AR.pdf']
-    : ['merged_EN.pdf']);
+  /* 18 Dec 2026: an Arabic request used to be served merged_AR_EN.pdf first, which in the paid msk
+     packs is a 4-to-5 page Arabic SUMMARY of a part whose English merge is 200 to 440 pages. A
+     student asking in Arabic got 4 pages where the part is hundreds - the worst content fault found
+     that day. The summary is not a translation and nothing should pretend it is, so every language
+     now gets the real merged document, and x-pf-lang says which language it is actually in so the
+     app can label it honestly rather than implying a translation that does not exist. */
+  const cands = wanted ? [wanted] : ['merged_EN.pdf', 'merged_AR_EN.pdf', 'merged_AR.pdf'];
   for (const c of cands) {
     try {
       const r = await context.env.ASSETS.fetch(new URL(dir + c.split('/').map(encodeURIComponent).join('/'), url.origin).toString());
@@ -242,6 +246,7 @@ async function staticTry(context, url, subj, ch, p, wanted, langMode, root) {
             'x-content-type-options': 'nosniff',
       'content-security-policy': "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob: https://accounts.google.com https://accounts.google.com/gsi/client https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https: data: blob:; media-src 'self' https: blob: data:; connect-src 'self' https: wss: blob: data:; frame-ancestors 'self'",
             'x-pf-file': encodeURIComponent(c),
+            'x-pf-lang': /merged_AR/i.test(c) ? 'ar-summary' : 'en',
             'access-control-allow-origin': '*'
           }});
         }
