@@ -68,7 +68,7 @@
         (parts[pid].lessons || []).forEach(function (l) { out.push(l.title_ar || l.title_en || ('درس ' + l.n)); });
       });
     } catch (err) { out = []; }
-    titleCache[key] = out;
+    if (out.length) titleCache[key] = out;   /* never cache an empty read: the app fills titles late */
     return out;
   }
   function itemName(it) {
