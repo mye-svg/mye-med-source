@@ -1,0 +1,177 @@
+<!doctype html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>التحقق — MYE_N</title>
+<style>
+  :root{
+    --bg:#050605; --bg2:#080b06;
+    --glow1:rgba(180,240,60,.20); --glow2:rgba(90,140,40,.22);
+    --text:#f2f6ec; --muted:#9fae92; --dim:#78856d;
+    --acc:#c9f94e; --acc2:#9ede2b; --onAcc:#0b1204;
+    --stroke:rgba(201,249,78,.16);
+    --glass:rgba(255,255,255,.085); --glass2:rgba(255,255,255,.10);
+    --boxBg:rgba(255,255,255,.05); --boxBorder:rgba(255,255,255,.13);
+    --err:#ff7a6b; --accText:#c9f94e;
+  }
+  body.day{
+    --bg:#eef1e7; --bg2:#fbfcf6;
+    --glow1:rgba(158,222,43,.30); --glow2:rgba(120,170,40,.16);
+    --text:#0e1208; --muted:#5f6b55; --dim:#8a9481;
+    --acc:#c9f94e; --acc2:#9ede2b; --onAcc:#0b1204;
+    --stroke:rgba(14,18,8,.10);
+    --glass:rgba(255,255,255,.72); --glass2:rgba(255,255,255,.55);
+    --boxBg:rgba(255,255,255,.85); --boxBorder:rgba(14,18,8,.12);
+    --err:#c0392b; --accText:#6f9412;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-font-smoothing:antialiased}
+  html{width:390px;height:844px;overflow:hidden}
+  body{
+    width:390px;height:844px;overflow:hidden;position:relative;
+    font-family:'Noto Sans Arabic','Carlito',sans-serif;color:var(--text);
+    background:linear-gradient(170deg,var(--bg2),var(--bg) 62%);
+  }
+  /* soft colour fields so the glass has something to blur */
+  .blob{position:absolute;border-radius:50%;filter:blur(46px);opacity:.9;z-index:0}
+  .b1{width:280px;height:280px;top:120px;right:-90px;background:var(--glow1)}
+  .b2{width:240px;height:240px;top:430px;left:-110px;background:var(--glow2)}
+  .b3{width:180px;height:180px;top:600px;right:-40px;background:rgba(201,249,78,.10)}
+  .grid{position:absolute;inset:0;z-index:0;
+    background-image:radial-gradient(rgba(255,255,255,.05) .6px, transparent .7px);background-size:24px 24px;opacity:.4}
+  body.day .grid{background-image:radial-gradient(rgba(14,18,8,.07) .6px, transparent .7px);opacity:.5}
+
+  .status{position:absolute;top:0;left:0;right:0;height:44px;display:flex;align-items:center;
+    justify-content:space-between;padding:0 22px;font-size:12.5px;font-weight:600;z-index:4}
+  .status .sig{display:flex;gap:5px;align-items:center;opacity:.85}
+  .status i{display:block;width:15px;height:9px;border-radius:2px;border:1.2px solid currentColor;opacity:.7}
+  .bar{position:absolute;top:44px;left:0;right:0;height:52px;display:flex;align-items:center;gap:10px;padding:0 16px;z-index:4}
+  .ico-btn{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;
+    background:var(--glass);border:1px solid var(--stroke);backdrop-filter:blur(12px)}
+  .ico-btn svg{width:17px;height:17px;stroke:var(--text);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .bar b{font-size:15px;font-weight:700}
+
+  
+  h1{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;font-size:27px;font-weight:700;line-height:1.35;letter-spacing:.2px}
+  .sub{margin-top:7px;font-size:12.6px;color:var(--muted);line-height:1.6}
+  .sub b{color:var(--text);font-weight:600;letter-spacing:.4px}
+
+  .card{margin-top:22px;border-radius:26px;padding:20px 18px 18px;position:relative;
+    background:var(--glass);border:1px solid rgba(255,255,255,.15);
+    backdrop-filter:blur(22px) saturate(120%);
+    box-shadow:0 26px 60px -30px rgba(0,0,0,.85), 0 1px 0 rgba(255,255,255,.10) inset}
+  body.day .card{border-color:rgba(255,255,255,.9);box-shadow:0 24px 50px -26px rgba(30,40,20,.35), 0 1px 0 rgba(255,255,255,.9) inset}
+  .card:before{content:"";position:absolute;inset:0;border-radius:26px;pointer-events:none;
+    background:linear-gradient(160deg, rgba(255,255,255,.16), transparent 42%)}
+  .badge{width:44px;height:44px;border-radius:15px;display:grid;place-items:center;margin-bottom:14px;
+    background:rgba(201,249,78,.14);border:1px solid rgba(201,249,78,.34)}
+  .badge svg{width:21px;height:21px;stroke:var(--acc);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  body.day .badge{background:rgba(201,249,78,.55);border-color:rgba(120,170,40,.4)}
+  body.day .badge svg{stroke:#0b1204}
+  .card h2{font-size:14.5px;font-weight:700;letter-spacing:.1px}
+  .card p{margin-top:5px;font-size:11.4px;color:var(--muted);line-height:1.65}
+
+  .boxes{margin:18px 0 4px;display:flex;gap:7px;direction:ltr;justify-content:center}
+  .bx{width:42px;height:54px;border-radius:13px;display:grid;place-items:center;
+    background:var(--boxBg);border:1px solid var(--boxBorder);
+    font-size:20px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.5px}
+  .bx.on{border-color:var(--acc);background:rgba(201,249,78,.13);box-shadow:0 0 0 3px rgba(201,249,78,.12)}
+  body.day .bx.on{background:rgba(201,249,78,.34);box-shadow:0 0 0 3px rgba(158,222,43,.22)}
+  .bx .caret{width:1.6px;height:22px;background:var(--acc);animation:none}
+  .bx.err{border-color:rgba(255,122,107,.55);background:rgba(255,122,107,.10)}
+  body.day .bx.err{border-color:rgba(192,57,43,.45);background:rgba(192,57,43,.07)}
+
+  .errline{display:none;margin-top:10px;font-size:11.4px;color:var(--err);align-items:center;gap:6px}
+  body.error .errline{display:flex}
+  body.error .bx{border-color:rgba(255,122,107,.45);background:rgba(255,122,107,.08)}
+  body.day.error .bx{border-color:rgba(192,57,43,.38);background:rgba(192,57,43,.06)}
+  .errline svg{width:13px;height:13px;stroke:var(--err);fill:none;stroke-width:2;stroke-linecap:round}
+
+  .btn{margin-top:16px;height:50px;border-radius:16px;display:grid;place-items:center;
+    background:linear-gradient(180deg,var(--acc),var(--acc2));color:var(--onAcc);
+    font-size:14.5px;font-weight:700;letter-spacing:.2px;
+    box-shadow:0 12px 26px -12px rgba(201,249,78,.55), 0 1px 0 rgba(255,255,255,.35) inset}
+  .resend{margin-top:13px;text-align:center;font-size:11.4px;color:var(--muted)}
+  .resend b{color:var(--accText);font-weight:700;font-variant-numeric:tabular-nums}
+  .foot{margin-top:18px;text-align:center;font-size:11px;color:var(--dim)}
+  .note{position:absolute;left:24px;right:24px;bottom:96px;display:flex;align-items:center;justify-content:center;gap:7px;font-size:10.6px;color:var(--dim);z-index:3}
+  .note svg{width:13px;height:13px;stroke:var(--dim);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .foot span{color:var(--accText);font-weight:600}
+  .home{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);width:118px;height:4px;border-radius:3px;background:var(--text);opacity:.35;z-index:4}
+
+body{display:flex;flex-direction:column;align-items:center}
+.bar{position:static !important;height:52px;width:100%;max-width:520px}
+.wrap{position:static !important;padding:8px 20px 0 !important;width:100%;max-width:520px;box-sizing:border-box;flex:1}
+.note{position:static !important;margin:18px 24px 26px;width:auto}
+.home,.status{display:none}
+
+#mmCode{position:absolute !important;left:-9999px;top:0;width:1px;height:1px;opacity:0;border:0;background:transparent}
+.bx{user-select:none;-webkit-tap-highlight-color:transparent}
+.bx.filled{color:var(--text)}
+.bx.shake{animation:shk .32s ease}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.btn.off{opacity:.45}
+.btn.on{cursor:pointer}
+</style></head>
+<body class="night">
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="grid"></div>
+<div class="bar"><div class="ico-btn" id="mmBack"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></div><b>التحقق</b></div>
+<div class="wrap">
+  <h1>أدخل كود التحقق</h1>
+  <div class="sub">بعتنا 6 أرقام على رقمك المنتهي بـ <b>9577</b> — الكود صالح 10 دقايق.</div>
+  <div class="card">
+    <div class="badge"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></div>
+    <h2>كود مكوّن من 6 أرقام</h2>
+    <p>افتح الرسالة وحط الكود هنا. لو الكود مش واصلك، استنى العدّاد واطلب واحد جديد.</p>
+    <div class="boxes" id="mmBoxes">
+      <input id="mmCode" inputmode="numeric" autocomplete="one-time-code" maxlength="6" aria-label="كود التحقق">
+      <div class="bx"></div><div class="bx"></div><div class="bx"></div><div class="bx"></div><div class="bx"></div><div class="bx"></div>
+    </div>
+    <div class="errline" id="mmErr"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg> الكود غلط. جرّب تاني أو اطلب كود جديد.</div>
+    <div class="btn off" id="mmOk">تأكيد</div>
+    <div class="resend" id="mmResend">مستلمتش الكود؟ إعادة الإرسال خلال <b>0:34</b></div>
+  </div>
+  <div class="foot">رقم غلط؟ <span>غيّر الرقم</span></div>
+</div>
+<div class="note"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="3"/><path d="M8 10V8a4 4 0 0 1 8 0v2"/></svg> الكود بيتغيّر كل 10 دقايق لحماية حسابك</div>
+<script>
+(function(){
+  var inp=document.getElementById('mmCode'), boxes=[].slice.call(document.querySelectorAll('.bx')),
+      ok=document.getElementById('mmOk'), err=document.getElementById('mmErr'),
+      rs=document.getElementById('mmResend'), left=34, timer=null;
+  function paint(){
+    var v=(inp.value||'').replace(/\D/g,'').slice(0,6);
+    inp.value=v;
+    boxes.forEach(function(b,i){
+      b.classList.toggle('filled', i<v.length);
+      b.textContent = i<v.length ? v[i] : '';
+      b.classList.toggle('on', i===v.length && v.length<6);
+    });
+    ok.classList.toggle('off', v.length!==6);
+    ok.classList.toggle('on', v.length===6);
+    if(v.length===6) err.classList.remove('show');
+  }
+  document.getElementById('mmBoxes').addEventListener('click',function(){ inp.focus(); });
+  inp.addEventListener('input',paint);
+  inp.addEventListener('keydown',function(e){ if(e.key==='Backspace' && !inp.value){ e.preventDefault(); } });
+  ok.addEventListener('click',function(){
+    if(inp.value.length!==6) return;
+    /* no auth logic here: this surface hands the six digits to whatever flow owns them */
+    if(window.mmOnCode){ window.mmOnCode(inp.value); return; }
+    err.classList.add('show'); boxes.forEach(function(b){ b.classList.add('shake'); });
+    setTimeout(function(){ boxes.forEach(function(b){ b.classList.remove('shake'); }); },340);
+  });
+  function tick(){
+    left--; if(left<0){ left=0; }
+    rs.innerHTML = left>0 ? 'مستلمتش الكود؟ إعادة الإرسال خلال <b>0:'+(left<10?'0':'')+left+'</b>'
+                          : '<span style="color:var(--acc);cursor:pointer" id="mmAgain">إعادة إرسال الكود</span>';
+    if(left>0) timer=setTimeout(tick,1000);
+  }
+  timer=setTimeout(tick,1000);
+  /* day / night follows the app: body.night by default, ?day or the device theme switches it */
+  try{
+    var q=location.search;
+    if(/day=1/.test(q) || (!/night=1/.test(q) && matchMedia('(prefers-color-scheme: light)').matches)){
+      document.body.classList.remove('night'); document.body.classList.add('day');
+    }
+  }catch(e){}
+  paint();
+})();
+</script></body></html>
