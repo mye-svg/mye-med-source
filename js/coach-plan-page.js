@@ -95,6 +95,7 @@
     '.cpl h4{margin:0 0 6px;font-size:16px;color:#c8fc3c;font-weight:700}' +
     '.cpl .pills{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 10px}' +
     '.cpl .pill{border:1px solid #232026;border-radius:999px;padding:3px 9px;font-size:12px;color:#cfcfca;background:#0f0e12}' +
+    '.cpl .nt{font-size:12.5px;line-height:1.8;color:#f4d97a;margin:-4px 0 10px}' +
     '.cpl .vd{font-size:13px;line-height:1.8;color:#c8fc3c}' +
     '.cpl .sv{border:1px solid #1b1a20;border-radius:10px;padding:10px 12px;margin:10px 0}' +
     '.cpl .sv b{font-size:12px;color:#9d9a94;display:block;margin-bottom:6px;font-weight:600}' +
@@ -201,6 +202,7 @@
       '<h4>خطتك · ' + esc(p.title || '') + (p.chapters && p.chapters.length ? ' · الفصل ' + p.chapters.map(f).join(' و') : '') + '</h4>' +
       (chips.length ? '<div class="pills">' + chips.map(function (c) { return '<span class="pill">' + esc(c) + '</span>'; }).join('') + '</div>' : '') +
       (verdict ? '<div class="vd">' + esc(verdict) + '</div>' : '') +
+      (p.scope && p.scope.note ? '<div class="nt">' + esc(p.scope.note) + '</div>' : '') +
       sv + fix + rows.join('') + more + log +
       '<div class="acts"><button class="b3" data-cpl="open">افتح المشرف</button><button class="b2" data-cpl="new">خطة جديدة</button></div>' +
       '</div>';
