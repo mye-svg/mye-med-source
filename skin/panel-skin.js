@@ -137,3 +137,26 @@
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',go); else go();
 })();
+
+/* phone drawer: one menu button in the top bar, the rail slides in from the inline start edge. */
+(function(){
+  if(window.__myeSbMob) return; window.__myeSbMob=1;
+  function addBtn(){
+    var bar=document.querySelector('.topbar'); if(!bar||document.getElementById('sbMobBtn')) return;
+    var b=document.createElement('button');
+    b.id='sbMobBtn'; b.type='button'; b.setAttribute('aria-label','القائمة');
+    b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>';
+    b.addEventListener('click',function(e){ e.stopPropagation(); document.body.classList.toggle('sbmob-open'); });
+    bar.insertBefore(b, bar.firstChild);
+  }
+  document.addEventListener('click', function(e){
+    if(!document.body.classList.contains('sbmob-open')) return;
+    var t=e.target;
+    if(t.closest && t.closest('aside#sb')) return;
+    if(t.id==='sbMobBtn') return;
+    document.body.classList.remove('sbmob-open');
+  }, true);
+  window.addEventListener('resize', function(){ if(window.innerWidth>980) document.body.classList.remove('sbmob-open'); });
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', addBtn); else addBtn();
+  setInterval(addBtn, 1500);
+})();

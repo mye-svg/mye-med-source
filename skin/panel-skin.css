@@ -402,3 +402,41 @@ aside.sb.mini .r .ic{ opacity:1 }
 .gaugewrap{ display:flex;align-items:center;justify-content:center;padding:6px 0 2px }
 .dial{ width:180px;height:108px }
 .dialtxt{ fill:var(--text);font-size:20px;font-weight:700;font-family:inherit }
+
+/* ---------- phone layout ----------
+   Below 980px the rail stops being a column: it becomes an off-canvas drawer behind a menu
+   button, and the main column takes the whole viewport. These rules come last and use the
+   element's id where the old ones did, because #sb (an id) was beating the class-based hide
+   rule and keeping the rail on top of the content on a phone. */
+#sbMobBtn{ display:none; align-items:center; justify-content:center; width:38px; height:38px; flex:0 0 38px;
+  border-radius:12px; border:1px solid var(--btnBorder); background:var(--card); color:var(--acc); cursor:pointer; }
+#sbMobBtn svg{ width:18px; height:18px; }
+@media (max-width:980px){
+  body.hasSb{ padding-right:0 !important; padding-left:0 !important; }
+  main#main{ width:100% !important; margin-inline-start:0 !important; margin-inline-end:0 !important;
+    padding:0 12px 90px !important; }
+  main#main .wrap, #main .content{ width:100% !important; max-width:100% !important; }
+  aside#sb, aside.sb{
+    display:flex !important; position:fixed !important; inset-inline-start:0 !important;
+    top:0 !important; bottom:0 !important; height:auto !important; max-height:100vh !important;
+    width:min(84vw,300px) !important; border-radius:0 20px 20px 0 !important; z-index:60 !important;
+    overflow-y:auto !important; box-shadow:0 0 48px rgba(0,0,0,.6) !important;
+    transform:translateX(-102%) !important; transition:transform .2s ease !important;
+  }
+  html[dir="rtl"] aside#sb, html[dir="rtl"] aside.sb{ transform:translateX(102%) !important; }
+  body.sbmob-open aside#sb, body.sbmob-open aside.sb{ transform:none !important; }
+  body.sbmob-open::after{ content:''; position:fixed; inset:0; background:rgba(0,0,0,.55); z-index:55; }
+  #sbMobBtn{ display:inline-flex !important; }
+  .topbar{ flex-wrap:wrap !important; gap:8px !important; padding:12px 0 4px !important; }
+  .topsearch{ flex:1 1 100% !important; order:5; }
+  .head{ flex-direction:column !important; align-items:flex-start !important; gap:10px !important; padding:12px 0 14px !important; }
+  .head h1{ font-size:21px !important; line-height:1.3 !important; margin:4px 0 4px !important; }
+  .head .sub{ font-size:12px !important; }
+  .content .row1, .content .row2{ grid-template-columns:1fr !important; gap:12px !important; }
+  #panel[style*="block"]{ grid-template-columns:1fr !important; gap:12px !important; }
+  .content .card, #panel .card{ padding:14px !important; }
+  .content .big{ font-size:26px !important; }
+  .content .knum{ font-size:21px !important; }
+  /* the top bar's date pill is cut at this width and the hero already prints the date */
+  .datepill{ display:none !important; }
+}
