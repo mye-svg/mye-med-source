@@ -156,6 +156,94 @@ def build(tree, current):
             out_chs[c] = dict(cv); out_chs[c]['parts'] = out_parts
         out_subs[sid] = {'chapters': out_chs}
 
+    # ---- final normalisation, independent of which branch produced a row (18 Dec 2026) ----
+    # Three invariants, applied to the finished index rather than to each branch:
+    #   1. no row may name an Arabic member in the English catalogue (the user ruled Arabic
+    #      medical content out on 6 Dec); the files stay in the packs, only the listing goes.
+    #   2. no row may name a Lessons/ file the pack does not carry. Old-style names
+    #      (Lessons/anat-ch1-p1-L1.pdf) resolve to the pack's L-numbered member, English
+    #      preferred; if the pack has no English member for that lesson the row is dropped.
+    #   3. a part that exists only in the pack gets a row set, so a lesson a student can open
+    #      is never invisible for want of a shard entry (derm ch1-4 parts 21-23).
+    ar_dropped, unresolved, pack_only = [], [], []
+    mem_cache = {}
+
+    def memof(sid, c, p):
+        k = (sid, str(c), str(p))
+        if k not in mem_cache:
+            mem_cache[k] = pack_members(tree, sid, str(c), str(p))
+        return mem_cache[k]
+
+    def pick(mem, n, used):
+        en_hit = None
+        for m in sorted(mem):
+            b = os.path.basename(m)
+            if not b.lower().endswith('.pdf') or lnum(b) != n or m in used:
+                continue
+            if re.search(r'_(AR|ar)\.pdf$', b):
+                continue
+            en_hit = m
+            break
+        return en_hit
+
+    for sid, sv in out_subs.items():
+        for c, cv in sv['chapters'].items():
+            for p, pv in (cv.get('parts') or {}).items():
+                mem = memof(sid, c, p)
+                used = set(r.get('en') for r in (pv.get('lessons') or []))
+                keep = []
+                for r in (pv.get('lessons') or []):
+                    en = str(r.get('en') or '')
+                    if re.search(r'_(AR|ar)\.pdf$', en):
+                        ar_dropped.append([sid, c, p, en, r.get('title_en') or ''])
+                        continue
+                    if not en.startswith('Lessons/') or mem is None or en in mem:
+                        keep.append(r)
+                        continue
+                    n = lnum(os.path.basename(en))
+                    hit = pick(mem, n, set()) if n is not None else None
+                    if hit:
+                        r['en'] = hit
+                        keep.append(r)
+                    else:
+                        unresolved.append([sid, c, p, en, r.get('title_en') or ''])
+                pv['lessons'] = keep
+                # 3. pack-only parts of a chapter we already list
+                pass
+
+    # pack-only parts, chapter by chapter, from the packs themselves
+    for sid, sv in out_subs.items():
+        for c, cv in sv['chapters'].items():
+            parts = cv.setdefault('parts', {})
+            seen = set(parts.keys())
+            for f in sorted(glob.glob(os.path.join(tree, 'packs', '%s-ch%s-p*.zip' % (sid, c)))) + \
+                     sorted(glob.glob(os.path.join(tree, 'paid-packs', '%s-ch%s-p*.zip' % (sid, c)))):
+                m = re.match(r'^%s-ch%s-p(\d+)' % (re.escape(sid), re.escape(str(c))), os.path.basename(f))
+                if not m:
+                    continue
+                pn = m.group(1)
+                if pn in seen:
+                    continue
+                try:
+                    mem = set(zipfile.ZipFile(f).namelist())
+                except Exception:
+                    continue
+                rows = []
+                for mm in sorted(mem):
+                    b = os.path.basename(mm)
+                    if not b.lower().endswith('.pdf') or not mm.startswith('Lessons/'):
+                        continue
+                    if re.search(r'_(AR|ar)\.pdf$', b) or not lnum(b):
+                        continue
+                    rows.append({'n': lnum(b), 'title_en': title_from_member(mm), 'title_ar': '',
+                                 'en': mm, 'ar': ''})
+                if not rows:
+                    continue
+                rows.sort(key=lambda r: (r.get('n') is None, r.get('n') or 0))
+                parts[pn] = {'lessons': rows}
+                pack_only.append([sid, c, pn, len(rows)])
+                seen.add(pn)
+
     idx = dict(current or {})
     idx['subjects'] = out_subs
     rep = {'subjects': len(out_subs),
@@ -165,7 +253,10 @@ def build(tree, current):
                              for cv in sv['chapters'].values() for p in cv['parts'].values()),
            'renamed_to_pack_member': renamed, 'dropped_no_document': dropped,
            'added_from_pack': added, 'unverified_no_pack': nopack,
-           'kept_from_index_resolved_in_pack': kept_from_index}
+           'kept_from_index_resolved_in_pack': kept_from_index,
+           'arabic_rows_removed': ar_dropped,
+           'unresolved_rows_dropped': unresolved,
+           'pack_only_parts_added': pack_only}
     return idx, rep
 
 
