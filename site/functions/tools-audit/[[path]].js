@@ -116,8 +116,11 @@ const SHELL = "<h1>\u0641\u062d\u0635 \u0648\u0625\u0635\u0644\u0627\u062d \u201
 export async function onRequest(context) {
   const _h = String(context.request.headers.get("x-ctl-auth") || "");
   const _k1 = String((context.env && context.env.AUDIT_PROXY_KEY) || "");
-  const _k2 = "f86bb789529e2aa7c7ac9c6ae4f23c650e6d5212b0be26c7";
-  if (!_h || (_h !== _k1 && _h !== _k2)) return new Response("not found", { status: 404, headers: { "cache-control": "no-store" } });
+  /* 18 Dec 2026: the hardcoded fallback key that used to sit beside the env binding is gone.
+     It was a working credential in source: the only caller we hold (the panel proxy) sends
+     c.env.AUDIT_PROXY_KEY, so no caller ever needed it. With AUDIT_PROXY_KEY unset this now
+     refuses everyone rather than falling open. */
+  if (!_h || !_k1 || _h !== _k1) return new Response("not found", { status: 404, headers: { "cache-control": "no-store" } });
   const req = context.request, u = new URL(req.url), p = u.pathname.replace(/\/+$/, "");
   const origin = u.origin;
   if (p === "/tools-audit/api/scan") {
