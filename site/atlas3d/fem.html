@@ -1,0 +1,222 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D Anatomy Atlas - Female reference</title><link rel="stylesheet" href="../css/skin-tokens.css"><link rel="stylesheet" href="../css/skin-atlas3d.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1020;color:#e8ecf5;font:14px system-ui,sans-serif;overflow:hidden}
+#c{position:fixed;inset:0}
+#side{position:fixed;left:0;top:0;bottom:0;width:260px;background:#10172acc;backdrop-filter:blur(8px);padding:10px;overflow:auto}
+#side input[type=search]{width:100%;padding:8px;border-radius:8px;border:1px solid #2a3558;background:#0b1020;color:#fff}
+.it{display:flex;align-items:center;gap:8px;padding:6px;border-radius:8px;cursor:pointer}.it:hover,.it.sel{background:#22305a}
+.dot{width:10px;height:10px;border-radius:50%}.it small{opacity:.6;display:block;font-style:italic}
+#info{position:fixed;right:12px;top:12px;width:250px;background:#10172acc;padding:12px;border-radius:12px}
+#info h2{margin:0 0 4px;font-size:17px}#info i{opacity:.8}
+#bar{position:fixed;right:12px;bottom:12px;background:#10172acc;padding:10px;border-radius:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+button{background:#2a3a73;color:#fff;border:0;border-radius:8px;padding:7px 10px}
+#layers label{display:block;padding:3px 0}#layers small{opacity:.6}#chips{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0}.chip{padding:4px 8px;border-radius:12px;background:#22305a;font-size:12px;cursor:pointer}.chip.off{opacity:.35}#qb{position:fixed;left:276px;top:12px;background:#10172acc;padding:10px 14px;border-radius:12px;display:none}
+#cred{position:fixed;inset:0;background:#000b;display:none;align-items:center;justify-content:center}#cred div{background:#10172a;padding:18px;border-radius:12px;max-width:420px}
+</style>
+<canvas id="c"></canvas>
+<style>#mtog{display:none}@media(max-width:700px){#side{width:min(82vw,300px);transform:translateX(-102%);transition:transform .2s;z-index:6}body.so #side{transform:none}#mtog{display:block;position:fixed;left:10px;top:10px;z-index:7;background:#10172aee;color:#fff;border:1px solid #2a3558;border-radius:12px;padding:10px 14px;font-size:14px}#info{left:10px;right:10px;top:58px;width:auto;padding:8px 12px}#bar{left:8px;right:8px;bottom:8px;gap:6px;font-size:12px}#bar input[type=range]{width:90px}#qb{left:8px;right:8px;top:auto;bottom:104px;max-width:calc(100vw - 16px)}}</style><button id="mtog" onclick="document.body.classList.toggle('so')">&#9776; Layers</button><div id="side"><input type="search" id="q" placeholder="Search EN / Latin"><div id="layers"></div><div id="chips"></div><div id="list"></div></div>
+<div id="info"><h2 id="n">Female reference model</h2><i id="l">Corpus femininum</i><div id="m" style="margin-top:6px;opacity:.7;font-size:12px">Tap a structure</div></div>
+<div id="bar"><label>Explode <input type="range" id="ex" min="0" max="100" value="0"></label><label>Opacity <input type="range" id="op" min="20" max="100" value="100"></label><button id="iso">Isolate</button><button id="sv">Save view</button><button id="vv">Views</button><button id="cut">Cut / Peel</button><div id="cutbox" style="display:none;position:fixed;right:12px;bottom:64px;background:#10172af2;padding:10px;border-radius:12px;z-index:9;min-width:210px;font-size:12px"><b>Cross-section</b><br><select id="secmode" style="width:100%;margin:4px 0;padding:6px;border-radius:8px;background:#0b1020;color:#fff;border:1px solid #2a3558"><option value="">Off</option><option value="axial">Axial (top to bottom)</option><option value="coronal">Coronal (front to back)</option><option value="sagittal">Sagittal (side to side)</option></select><input type="range" id="secpos" min="0" max="100" value="50" style="width:100%"><b>Peel away</b><br><input type="range" id="peel" min="0" max="100" value="0" style="width:100%"><div style="opacity:.6;margin-top:4px">Peel removes layers from the surface inward: skin, fasciae, muscles, vessels, nerves, viscera, then bone.</div><div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap"><button id="an1">Explode demo</button><button id="an2">Peel demo</button><button id="an3">Cut sweep</button></div></div><div id="vbox" style="display:none;position:fixed;right:12px;bottom:64px;background:#10172af2;padding:10px;border-radius:12px;max-height:50vh;overflow:auto;z-index:9;min-width:200px"></div><button id="show">Show all</button><button id="pn">Pins</button><button id="qz">Quiz</button><button id="sw" onclick="location.href='index.html'">Male model</button><button onclick="location.href='mhra.html'">Male organ set</button><button id="cr">Credits</button></div>
+<div id="qb"></div><div id="cred"><div><b>Credits and licence</b><p>Female 3D models and structure names: Human Reference Atlas (HuBMAP) 3D Reference Object Library, "3D Reference Organ Set for Female v1.10", Kristen Browne and Heidi Schlehlein, built on the Visible Human Project female data (U.S. National Library of Medicine). Licensed CC BY 4.0 (creativecommons.org/licenses/by/4.0). Source: humanatlas.io/3d-reference-library. Meshes were simplified and compressed for the app. This is a reference set of one 59-year-old female body, not a complete atlas: it has no full muscle or bone set. The male model uses a different source (Z-Anatomy).</p><p>Separately sourced layers (switch on under Layers): lower-body bones, cartilage, knee ligaments and 38 muscles per side from the University of Denver Visible Human Female dataset (Visible Human Female, Univ. of Denver Digital Commons, doi 10.56902/COB.vh.2022.1; paper doi 10.1038/s41597-022-01905-2), licensed CC BY 4.0. It is the same Visible Human woman as the HRA set. The Denver meshes were moved into the HRA frame by rigid registration, one transform per bone segment (pelvis, thigh, lower leg and patella, 1 to 2 mm median bone fit), so the hip, knee and ankle joints stay intact. Muscles and ligaments that cross a joint are blended between the segment transforms. This changes their shape slightly; they are not exact scan geometry. The foot follows the lower-leg transform because HRA has no foot bones to check it against. When a Denver layer is on, the matching HRA bone, ligament or rectus femoris mesh is hidden to avoid duplicates. </p><p>Full-skeleton layers (switch on under Layers): 143 individually labeled bones of the same Visible Human woman (skull, spine, ribs, sternum, shoulder girdle, arms, hands, pelvis, legs, feet) from the BoneHub dataset 'Visible Human Full-Skeleton 3D Bone Models' (huggingface.co/datasets/BoneHub/visible-human-3d-models, doi 10.57967/hf/10464), licensed CC BY 4.0, derived from the University of Denver aligned CT. The meshes were segmented with deep-learning assistance and reviewed by human annotators (the dataset card says so; no accuracy figures are published). They were moved into the HRA frame by rigid registration (spine, sacrum and sternum: 1 to 4 mm median; legs: one transform per segment, about 3 mm). Dataset limits: the elbow region is incomplete in the source CT, so the distal humerus and the proximal radius and ulna are truncated; the cranium and maxilla are one mesh; sacrum and coccyx are one mesh; the sternum is one mesh; phalanges are one mesh per digit; no hyoid, sesamoids or costal cartilages. The female subject has six lumbar vertebrae. When these layers are on, the matching HRA bones and the Denver bones are hidden to avoid duplicates. Muscles above the pelvis are not available from a verified female source. Vessels, nerves and organs come from the HRA layers.</p><p>Latin names: Terminologia Anatomica 2 (TA2) as distributed with Z-Anatomy (CC BY-SA 4.0, github.com/Z-Anatomy/Models-of-human-anatomy), used only where a TA2 term matches the English structure name; no Latin names were invented. Structures without a verified match are labeled 'Latin name n/a'.</p><p>Not included: the pericardium and the anal canal are not in the models because no free source exists for them.</p><button onclick="cred.style.display='none'">Close</button></div></div>
+<script type="importmap">{"imports":{"three":"./three.module.js"}}</script>
+<script type="module">
+import * as T from 'three';import {GLTFLoader} from './jsm/GLTFLoader.js';import {MeshoptDecoder} from './jsm/meshopt_decoder.module.js';import {OrbitControls} from './jsm/OrbitControls.js';
+const cv=document.getElementById('c'),r=new T.WebGLRenderer({canvas:cv,antialias:true,powerPreference:'high-performance'});r.setPixelRatio(Math.min(devicePixelRatio||1,2));r.localClippingEnabled=true;
+const sc=new T.Scene();sc.background=new T.Color(0x0b1020);
+const cam=new T.PerspectiveCamera(35,1,0.01,30);
+sc.add(new T.HemisphereLight(0xdfe8ff,0x1a1020,0.9));const k=new T.DirectionalLight(0xfff2e0,2.2);k.position.set(1,1.5,2);sc.add(k);const rim=new T.DirectionalLight(0x6a8cff,1.2);rim.position.set(-2,0.5,-2);sc.add(rim);
+const ctl=new OrbitControls(cam,cv);ctl.enableDamping=true;
+function rs(){r.setSize(innerWidth,innerHeight);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()}rs();addEventListener('resize',rs);
+const $=id=>document.getElementById(id);
+const LAYERS=[{key:'integumentary_system',name:'Skin, breast and fat',on:true,alpha:0.25, col:m=>m.en=='Skin of body'?'#d8ad92':m.col?`rgb(${m.col.map(c=>Math.round(c*255)).join(',')})`:'#c9b8a8'},
+{key:'reproductive_system',name:'Reproductive system',on:true, col:m=>m.col?`rgb(${m.col.map(c=>Math.round(c*255)).join(',')})`:'#c9b8a8'},
+{key:'urinary_system',name:'Urinary system', col:m=>m.col?`rgb(${m.col.map(c=>Math.round(c*255)).join(',')})`:'#c9b8a8'},
+{key:'digestive_system',name:'Digestive system', col:m=>m.col?`rgb(${m.col.map(c=>Math.round(c*255)).join(',')})`:'#c9b8a8'},
+{key:'circulatory_system',name:'Circulatory system (heart and vessels)', col:m=>m.col?`rgb(${m.col.map(c=>Math.round(c*255)).join(',')})`:'#c9b8a8'},
+{key:'respiratory_system',name:'Respiratory system', col:m=>m.col?`rgb(${m.col.map(c=>Math.round(c*255)).join(',')})`:'#c9b8a8'},
+{key:'nervous_system',name:'Nervous system and sense organs', col:m=>m.col?`rgb(${m.col.map(c=>Math.round(c*255)).join(',')})`:'#c9b8a8'},
+{key:'lymphatic_system',name:'Lymphatic system', col:m=>m.col?`rgb(${m.col.map(c=>Math.round(c*255)).join(',')})`:'#c9b8a8'},
+{key:'skeletal_system',name:'Skeleton (pelvis, spine, selected bones)', col:m=>m.col?`rgb(${m.col.map(c=>Math.round(c*255)).join(',')})`:'#c9b8a8'},
+{key:'muscular_system',name:'Muscular system (partial)', col:m=>m.col?`rgb(${m.col.map(c=>Math.round(c*255)).join(',')})`:'#c9b8a8'},
+{key:'lower_limb',name:'Lower limb (knee structures)', col:m=>m.col?`rgb(${m.col.map(c=>Math.round(c*255)).join(',')})`:'#c9b8a8'},
+{key:'bh_axial',name:'Skull, spine, ribs, sternum (separate source: BoneHub CT)',col:m=>`rgb(${m.col.map(c=>Math.round(c*255)).join(',')})`},
+{key:'bh_upper',name:'Shoulder girdle, arms, hands (separate source: BoneHub CT)',col:m=>`rgb(${m.col.map(c=>Math.round(c*255)).join(',')})`},
+{key:'bh_lower',name:'Hips, legs, feet (separate source: BoneHub CT)',col:m=>`rgb(${m.col.map(c=>Math.round(c*255)).join(',')})`},
+{key:'den_bones',name:'Bones: hip, sacrum, leg, foot (separate source: Univ. of Denver)',col:m=>`rgb(${m.col.map(c=>Math.round(c*255)).join(',')})`},
+{key:'den_cartlig',name:'Cartilage and knee ligaments (separate source: Univ. of Denver)',col:m=>`rgb(${m.col.map(c=>Math.round(c*255)).join(',')})`},
+{key:'den_muscles',name:'Hip, thigh and leg muscles (separate source: Univ. of Denver)',col:m=>`rgb(${m.col.map(c=>Math.round(c*255)).join(',')})`}];
+const DUP=/^VH_F_(ilium_|sacrum|coccyx|femur_|tibia_|fibula_|patella_|anterior_cruciate_ligament|posterior_cruciate_ligament|fibular_collateral|left_tibial_collateral|right_tibial_collateral|articular_cartilage_of_knee|rectus_femoris_)/;
+const DUPAX=/^VH_F_(sacrum|coccyx|sternum|manubrium|thoracic_vertebra_\d+#|lumbar_vertebra_\d+#|cervical_vertebra_\d+#)/,DUPLO=/^VH_F_(ilium_|femur_|tibia_|fibula_|patella_)/;
+function dupSync(){const on=k=>{const l=LAYERS.find(x=>x.key==k);return l&&l.cb&&l.cb.checked};const hideBones=on('den_bones'),hideCL=on('den_cartlig'),hideMu=on('den_muscles'),bax=on('bh_axial'),blo=on('bh_lower');
+ all.forEach(o=>{const id=o.userData.m.id;if(id.startsWith('BH_'))return;let d=false;
+  if(id.startsWith('DEN_')){d=o.userData.m.region=='Skeleton'&&blo}
+  else if(DUP.test(id)){const bone=/^VH_F_(ilium_|sacrum|coccyx|femur_|tibia_|fibula_|patella_)/.test(id),mu=/^VH_F_rectus_femoris_/.test(id);d=mu?hideMu:bone?hideBones:hideCL}
+  if(!d&&DUPAX.test(id)&&bax)d=true;if(!d&&DUPLO.test(id)&&blo)d=true;
+  o.userData.dup=d;o.visible=!d&&!off.has(o.userData.m.region)})}
+function hsl(reg,pal,id){const [h,s,l]=pal[reg]||[0,0,80];return `hsl(${h},${s}%,${Math.min(90,l+(id.length*7%9)*1.5)}%)`}
+const side=m=>m.side?' ('+(m.side=='left'?'sinister':'dexter')+')':'';
+const all=[];const state={};let ctr=new T.Vector3(0,1,0),sz=2.5,framed=false;
+const loader=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+async function loadLayer(L){if(state[L.key])return state[L.key];
+ const st=state[L.key]={meshes:[],group:new T.Group(),by:{},loaded:false};
+ const meta=(await (await fetch('hra-f/'+L.key+'.json')).json()).filter(x=>!x.junk);meta.forEach(x=>st.by[x.id]=x);
+ const gl=await new Promise((res,rej)=>loader.load('hra-f/'+L.key+'.glb',res,undefined,rej));
+ st.group=gl.scene;sc.add(st.group);
+ st.group.traverse(o=>{if(o.isMesh){if(!o.geometry.attributes.normal)o.geometry.computeVertexNormals();const m=st.by[o.userData.k];if(!m){o.visible=false;return}o.userData.m=m;o.userData.L=L;
+  o.material=new T.MeshStandardMaterial({color:L.col(m),roughness:.55,metalness:0,transparent:true,opacity:L.alpha||1,side:T.DoubleSide,depthWrite:!L.alpha});
+  o.userData.alpha=L.alpha||1;st.meshes.push(o);all.push(o)}});
+ if(!framed){const b=new T.Box3().setFromObject(st.group);b.getCenter(ctr);sz=Math.min(b.getSize(new T.Vector3()).length(),2.2);ctl.target.copy(ctr);cam.position.set(ctr.x,ctr.y,ctr.z+sz*1.75);framed=true}
+ st.meshes.forEach(o=>{o.userData.dir=new T.Box3().setFromObject(o).getCenter(new T.Vector3()).sub(ctr).multiplyScalar(0.8);o.userData.base=o.position.clone()});
+ if(L.key=='skeleton')await loadPins(st);
+ st.loaded=true;try{if(typeof applyClip==='function')applyClip()}catch(e){}try{if(typeof applyNotes==='function')applyNotes()}catch(e){}dupSync();render();return st}
+const pinG=new T.Group();sc.add(pinG);let pins=[],selPin=null,allPins=false;pinG.visible=false;
+async function loadPins(st){const lms=await (await fetch('hra-f/none.json')).json();const geo=new T.SphereGeometry(1,10,8);
+ lms.forEach(l=>{const p=new T.Mesh(geo,new T.MeshBasicMaterial({color:0xffd24a,depthTest:false,transparent:true,opacity:.95}));p.position.set(...l.pos);p.renderOrder=5;p.userData.l=l;p.visible=false;pinG.add(p);pins.push(p)})}
+const lay=$('layers');LAYERS.forEach(L=>{const lb=document.createElement('label');lb.innerHTML=`<input type=checkbox ${L.on?'checked':''}> ${L.name} <small></small>`;const cb=lb.querySelector('input'),sm=lb.querySelector('small');
+ cb.onchange=async()=>{if(cb.checked){sm.textContent='loading...';try{const st=await loadLayer(L);st.group.visible=true;sm.textContent=st.meshes.length+''}catch(e){sm.textContent='failed';cb.checked=false}}else if(state[L.key])state[L.key].group.visible=false;dupSync();render()};L.cb=cb;L.sm=sm;lay.append(lb)});
+const list=$('list'),chips=$('chips');let sel=null;const off=new Set();
+const visibleMeshes=()=>all.filter(o=>o.parent&&layerOn(o)&&!off.has(o.userData.m.region)&&o.visible!==false);
+function layerOn(o){return o.userData.L.cb.checked&&!o.userData.dup}
+function render(){const q=$('q').value.toLowerCase();list.innerHTML='';let n=0,cnt=0;
+ chips.innerHTML='';const regs=new Set();all.forEach(o=>{if(layerOn(o))regs.add(o.userData.m.region)});[...regs].sort().forEach(g=>{const c=document.createElement('span');c.className='chip'+(off.has(g)?' off':'');c.textContent=g;c.onclick=()=>{off.has(g)?off.delete(g):off.add(g);all.forEach(o=>o.visible=!off.has(o.userData.m.region));render()};chips.append(c)});
+ for(const o of all){const m=o.userData.m;if(!layerOn(o)||off.has(m.region))continue;const hay=(m.en+' '+(m.latin||'')+' '+(m.bone||'')).toLowerCase();if(q&&!hay.includes(q))continue;if(++cnt>250)break;
+  const d=document.createElement('div');d.className='it'+(sel===o?' sel':'');d.innerHTML=`<span class=dot style="background:#${o.material.color.getHexString()}"></span><div>${m.en}${m.kind?' - '+m.kind+' '+(m.num>1?m.num:''):''}<small>${m.latin||'Latin name n/a'}${side(m)}</small></div>`;d.onclick=()=>pick(o);list.append(d)}
+ if(q.length>2)pins.forEach(p=>{const l=p.userData.l;if(n>60||!(l.en+' '+l.latin).toLowerCase().includes(q))return;n++;const d=document.createElement('div');d.className='it';d.innerHTML=`<span class=dot style="background:#ffd24a"></span><div>${l.en}<small>${l.latin} (landmark${l.bone.endsWith('.l')?', left':l.bone.endsWith('.r')?', right':''})</small></div>`;d.onclick=()=>pickPin(p);list.append(d)})}
+const n_=$('n'),l_=$('l'),m_=$('m');
+function resetOp(){all.forEach(x=>{x.material.opacity=x.userData.alpha*op.value/100;x.material.depthWrite=!x.userData.L.alpha})}
+let pick=function(o){sel=o;resetOp();const m=o.userData.m;n_.textContent=m.en;l_.textContent=(m.latin||'Latin name n/a')+side(m);m_.textContent=o.userData.L.name+' | '+m.region+(m.latin_src?' | '+m.latin_src:'')+(m.onto&&m.onto!='-'?' | '+m.onto:'')+(m.kind?' | '+m.kind+' on '+(m.bone||'').replace(/\.(l|r)$/,''):'');if(m.note){const d=document.createElement('div');d.style.cssText='margin-top:8px;padding-top:6px;border-top:1px solid #2a3558;font-size:12px;line-height:1.45';const p1=document.createElement('div');p1.textContent=m.note;const p2=document.createElement('div');p2.style.cssText='opacity:.6;margin-top:4px;font-size:11px';p2.textContent=m.note_src||'';d.append(p1,p2);m_.appendChild(d)}
+ parent.postMessage({atlas:'select',layer:o.userData.L.key,id:m.id,en:m.en,latin:m.latin},'*');all.forEach(x=>x.material.emissive.setHex(x===o?0x335577:0));render()};
+function pickPin(p){const l=p.userData.l;pinG.visible=true;selPin=p;pins.forEach(x=>x.visible=allPins||x===p);const sk=state.skeleton;
+ all.forEach(o=>{const isb=o.userData.L.key=='skeleton'&&o.userData.m.id==l.bone;o.material.opacity=isb?1:0.07;o.material.depthWrite=isb});
+ n_.textContent=l.en;l_.textContent=l.latin;m_.textContent='landmark on '+l.bone.replace(/\.(l|r)$/,'')+(l.bone.endsWith('.l')?' (left)':l.bone.endsWith('.r')?' (right)':'')+' | TA2 '+l.ta2;
+ ctl.target.copy(p.position);const bm=sk.meshes.find(o=>o.userData.m.id==l.bone);let d=0.2;if(bm){const sb=new T.Box3().setFromObject(bm).getSize(new T.Vector3());d=Math.max(0.03,Math.max(sb.x,sb.y,sb.z)*2.2)}cam.position.copy(p.position).add(new T.Vector3(0,d*0.1,d))}
+const _render0=render;render=function(){_render0();try{globalResults()}catch(e){}try{need()}catch(e){}};
+let GIDX=null,IDXBUSY=false;
+async function ensureIdx(){if(GIDX||IDXBUSY)return;IDXBUSY=true;const out=[];
+ for(const L of LAYERS){try{const j=await (await fetch('layers/'+L.key+'.json')).json();j.filter(x=>!x.junk).forEach(m=>out.push({k:L.key,L,m}))}catch(e){}}
+ GIDX=out;IDXBUSY=false;try{render()}catch(e){}}
+function globalResults(){const q=($('q').value||'').toLowerCase().trim();if(q.length<2||!GIDX)return;
+ const have=new Set();all.forEach(o=>have.add(o.userData.L.key+'|'+o.userData.m.id));
+ const LS=$('list');let n=0;
+ for(const e of GIDX){if(n>=50)break;const m=e.m;if(have.has(e.k+'|'+m.id))continue;const hay=(m.en+' '+(m.latin||'')+' '+(m.bone||'')).toLowerCase();if(!hay.includes(q))continue;n++;
+  const d=document.createElement('div');d.className='it';d.innerHTML=`<span class="dot" style="background:#44507a"></span><div>${m.en}<small>${m.latin||''} · ${e.L.name} · tap to load</small></div>`;
+  d.onclick=async()=>{try{const st=await loadLayer(e.L);e.L.cb.checked=true;st.group.visible=true;const o=st.meshes.find(x=>x.userData.m.id===m.id);if(o)pick(o);render()}catch(err){}};
+  LS.append(d)}
+ if(n){const h=document.createElement('div');h.className='it';h.style.opacity='.55';h.style.fontSize='11px';h.textContent=n+' more in layers not loaded yet';LS.prepend(h)}}
+$('q').oninput=()=>{render();ensureIdx()};$('q').onfocus=ensureIdx;
+if(window.requestIdleCallback)requestIdleCallback(()=>ensureIdx());else setTimeout(ensureIdx,4000);
+const VKEY='atlasViews:'+location.pathname;
+function vlist(){try{return JSON.parse(localStorage.getItem(VKEY)||'[]')}catch(e){return[]}}
+function vset(a){try{localStorage.setItem(VKEY,JSON.stringify(a.slice(0,20)))}catch(e){}}
+function vboxHTML(){const b=$('vbox');if(!b)return;const a=vlist();
+ b.innerHTML='<b style="font-size:12px">Saved views</b>'+(a.length?'':'<p style="opacity:.6;font-size:12px;margin:6px 0">None yet. Set the model, then Save view.</p>')+a.map((v,i)=>`<div style="display:flex;gap:6px;align-items:center;margin:6px 0"><button data-vg="${i}" style="flex:1;text-align:start;font-size:12px">${String(v.n).replace(/[<>&]/g,'')}</button><button data-vd="${i}" style="background:#7a2530;font-size:12px">✕</button></div>`).join('');
+ b.querySelectorAll('[data-vg]').forEach(x=>x.onclick=()=>{vgo(vlist()[+x.dataset.vg]);b.style.display='none'});
+ b.querySelectorAll('[data-vd]').forEach(x=>x.onclick=()=>{const a2=vlist();a2.splice(+x.dataset.vd,1);vset(a2);vboxHTML()})}
+function vsave(){const n=prompt('Name this view','View '+(vlist().length+1));if(!n)return;const vis={};LAYERS.forEach(L=>vis[L.key]=!!(L.cb&&L.cb.checked));
+ const a=vlist();a.unshift({n:String(n).slice(0,40),c:cam.position.toArray(),t:ctl.target.toArray(),vis,off:[...off],ts:Date.now()});vset(a);vboxHTML();$('vbox').style.display='block'}
+async function vgo(v){if(!v)return;for(const L of LAYERS){const on=!!(v.vis||{})[L.key];
+  if(on&&!state[L.key]){try{const st=await loadLayer(L);L.cb.checked=true;st.group.visible=true}catch(e){}}
+  else if(state[L.key]){L.cb.checked=on;state[L.key].group.visible=on}}
+ off.clear();(v.off||[]).forEach(x=>off.add(x));cam.position.fromArray(v.c);ctl.target.fromArray(v.t);ctl.update();need();render()}
+$('sv').onclick=vsave;$('vv').onclick=()=>{const b=$('vbox');b.style.display=b.style.display==='none'?'block':'none';vboxHTML()};
+const clipPlane=new T.Plane(new T.Vector3(0,-1,0),0);let clipOn=false,clipAxis='axial';
+function applyClip(){all.forEach(o=>{const m=o.material;if(!m)return;const want=clipOn?[clipPlane]:null;if(m.clippingPlanes!==want){m.clippingPlanes=want;m.needsUpdate=true}})}
+function modelBox(){const b=new T.Box3();all.forEach(o=>{if(o.parent&&o.userData.L.cb.checked)b.expandByObject(o)});if(b.isEmpty())b.setFromCenterAndSize(ctr,new T.Vector3(sz,sz,sz));return b}
+function setSection(){const md=$('secmode').value;clipOn=!!md;if(!clipOn){applyClip();need();return}
+ const b=modelBox();const v=+($('secpos').value)/100;
+ const ax=md==='axial'?['y',new T.Vector3(0,-1,0)]:md==='coronal'?['z',new T.Vector3(0,0,-1)]:['x',new T.Vector3(-1,0,0)];
+ const mn=b.min[ax[0]],mx=b.max[ax[0]];const pos=mx-(mx-mn)*v;
+ clipPlane.normal.copy(ax[1]);clipPlane.constant=pos;
+ applyClip();need()}
+const PEEL={'regions':1,'fasciae':2,'muscles':3,'veins':4,'arteries':5,'nerves':6,'viscera':7,'lymph':8,'attach':9,'joints':10,'skeleton':11};
+function applyPeel(){const v=+($('peel').value);const t=v/100*11.001;
+ LAYERS.forEach(L=>{const rk=PEEL[L.key]||0;const hide=v>0&&rk<=t;if(state[L.key])state[L.key].group.visible=!!(L.cb&&L.cb.checked)&&!hide});
+ need()}
+$('cut').onclick=()=>{const b=$('cutbox');const open=b.style.display==='none';b.style.display=open?'block':'none';const v=$('vbox');if(v&&open)v.style.display='none'};
+$('secmode').onchange=setSection;$('secpos').oninput=setSection;$('peel').oninput=applyPeel;
+let ANIM=null;
+function animTo(fn,dur,from,to,cb){if(ANIM){cancelAnimationFrame(ANIM);ANIM=null}const t0=performance.now();
+ const step=t=>{const k=Math.min(1,Math.max(0,(t-t0)/dur));const e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;fn(from+(to-from)*e);need();if(k<1){ANIM=requestAnimationFrame(step)}else{ANIM=null;if(cb)cb()}};
+ fn(from);ANIM=requestAnimationFrame(step)}
+$('an1').onclick=()=>{animTo(v=>{ex.value=v;setEx()},1500,0,100,()=>setTimeout(()=>animTo(v=>{ex.value=v;setEx()},1500,100,0),400))};
+$('an2').onclick=()=>{const back=()=>setTimeout(()=>animTo(v=>{$('peel').value=v;applyPeel()},1600,100,0),500);animTo(v=>{$('peel').value=v;applyPeel()},2400,0,100,back)};
+$('an3').onclick=()=>{if(!$('secmode').value)$('secmode').value='axial';const back=()=>setTimeout(()=>animTo(v=>{$('secpos').value=v;setSection()},2600,100,0),600);animTo(v=>{$('secpos').value=v;setSection()},3200,0,100,back)};
+window.atlasAnimate=k=>{if(k==='explode')$('an1').click();else if(k==='peel')$('an2').click();else if(k==='cut')$('an3').click()};
+window.atlasSection=(m,p)=>{$('secmode').value=m||'';if(p!=null)$('secpos').value=p;setSection()};
+window.atlasPeel=v=>{$('peel').value=v;applyPeel()};
+let NOTES={};
+function applyNotes(){all.forEach(o=>{const m=o.userData.m;const n=NOTES[m.id]||NOTES[String(m.id).replace(/\.(l|r)$/,'')]||NOTES[m.en];if(n){m.note=n.t;m.note_src=n.src_line}})}
+fetch('notes.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.notes){NOTES=j.notes;applyNotes();try{render()}catch(e){}}}).catch(()=>{});
+window.atlasNote=id=>{const n=NOTES[id];return n?n.t:null};
+window.atlasViews=vlist;window.__quiz=()=>quiz;window.__pool=quizPool;window.atlasSaveView=vsave;window.atlasGoView=vgo;
+const ray=new T.Raycaster(),mv=new T.Vector2();let dn=null;cv.addEventListener('pointerdown',e=>dn=[e.clientX,e.clientY]);
+cv.addEventListener('pointerup',e=>{if(!dn||Math.hypot(e.clientX-dn[0],e.clientY-dn[1])>5)return;mv.set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);ray.setFromCamera(mv,cam);
+ if(pinG.visible){const hp=ray.intersectObjects(pins.filter(x=>x.visible))[0];if(hp){pickPin(hp.object);return}}
+ const h=ray.intersectObjects(all.filter(o=>o.visible&&layerOn(o)&&o.userData.L.alpha===undefined))[0]||ray.intersectObjects(all.filter(o=>o.visible&&layerOn(o)))[0];if(h)pick(h.object)});
+function setEx(){const v=ex.value/100;all.forEach(o=>o.position.copy(o.userData.base).addScaledVector(o.userData.dir,v))}ex.oninput=setEx;
+op.oninput=resetOp;
+iso.onclick=()=>{if(sel)all.forEach(o=>o.visible=o===sel)};show.onclick=()=>{all.forEach(o=>o.visible=!off.has(o.userData.m.region));resetOp()};cr.onclick=()=>cred.style.display='flex';
+pn.onclick=()=>{allPins=!allPins;pinG.visible=allPins||!!selPin;pins.forEach(x=>x.visible=allPins||x===selPin)};
+let quiz=null,score=0,tot=0;const qb=$('qb');
+function quizPool(){const v=visibleMeshes().filter(o=>o.userData.m.latin);const p=new T.Vector3(),rc=new T.Raycaster(),dir=new T.Vector3();
+ const front=v.filter(o=>{o.getWorldPosition(p);p.project(cam);return p.z<1&&p.z>-1&&Math.abs(p.x)<0.95&&Math.abs(p.y)<0.95});
+ const out=[];
+ for(const o of front){o.getWorldPosition(p);dir.copy(p).sub(cam.position).normalize();rc.set(cam.position,dir);
+  const h=rc.intersectObjects(v,false)[0];
+  if(!h||h.object===o||(h.object.userData.m.latin&&h.object.userData.m.latin===o.userData.m.latin))out.push(o);
+  if(out.length>=60)break}
+ return out.length?out:front}
+function nextQ(){const v=quizPool();if(!v.length){qb.innerHTML='No labelled structure is visible. Turn on a layer or press Show all.';quiz=null;return}
+ quiz=v[Math.floor(Math.random()*v.length)];qb.innerHTML=`Tap: <b>${quiz.userData.m.latin}</b>${side(quiz.userData.m)} &nbsp; ${score}/${tot}`}
+qz.onclick=()=>{if(quiz||qb.style.display==='block'){quiz=null;qb.style.display='none';return}score=0;tot=0;qb.style.display='block';nextQ()};
+const _p=pick;pick=function(o){if(quiz){tot++;const ok=o===quiz||(o.userData.m.latin&&o.userData.m.latin===quiz.userData.m.latin);if(ok)score++;qb.style.background=ok?'#1d6b3acc':'#7a2530cc';setTimeout(()=>qb.style.background='#10172acc',600);_p(o);nextQ();return}_p(o)};
+window.loadLayer=async k=>{const L=LAYERS.find(l=>l.key==k);L.cb.checked=true;const st=await loadLayer(L);st.group.visible=true;render()};
+window.setEx=v=>{ex.value=v;setEx()};window.pickByName=s=>pick(all.find(o=>o.userData.m.en==s&&layerOn(o)));window.dbg=()=>JSON.stringify({c:cam.position.toArray(),t:ctl.target.toArray(),n:all.length});
+await loadLayer(LAYERS[0]);
+let _dirty=true;const need=()=>{_dirty=true};ctl.addEventListener('change',need);addEventListener('resize',need);
+(function a(){requestAnimationFrame(a);ctl.update();if(pinG.visible)pins.forEach(p=>{p.scale.setScalar(cam.position.distanceTo(p.position)*(p===selPin?0.012:0.0055))});if(_dirty){_dirty=false;r.render(sc,cam)}})();window.ready=true;
+</script><style>@media(max-width:700px){#info.empty{display:none}}</style><script>(function(){var i=document.getElementById('info'),n=document.getElementById('n');if(!i||!n)return;var d=n.textContent;function f(){i.classList.toggle('empty',n.textContent===d)}new MutationObserver(f).observe(n,{childList:true,characterData:true,subtree:true});f()})()</script></html>
+<style>
+/* Pro viewer chrome: a floating glass bar that always shows what is selected, in English, and
+   gives the two actions a student needs at that moment. It mirrors the existing #n / #l / #m
+   elements rather than owning any state, so nothing about the viewer's logic changes. */
+#mmProBar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:10px;
+ max-width:min(680px,calc(100vw - 24px));padding:10px 12px;border-radius:18px;
+ background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.05));
+ border:1px solid rgba(201,249,78,.20);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+ box-shadow:0 18px 40px rgba(0,0,0,.45);direction:ltr}
+#mmProBar .t{min-width:0;flex:1}
+#mmProBar .en{font:600 13.5px/1.25 system-ui,sans-serif;color:#eef2e6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#mmProBar .la{font:italic 11px/1.3 system-ui,sans-serif;color:#9fae92;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#mmProBar button{flex:none;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);color:#eef2e6;
+ font:600 11.5px/1 system-ui,sans-serif;padding:8px 11px;border-radius:11px;cursor:pointer}
+#mmProBar button.on{background:#c9f94e;color:#0b1204;border-color:#c9f94e}
+@media(max-width:520px){#mmProBar{bottom:10px;padding:9px 10px;gap:7px}#mmProBar .en{font-size:12.5px}}
+</style>
+<script>
+(function(){
+  function go(){
+    if(document.getElementById('mmProBar')) return;
+    var n=document.getElementById('n'), l=document.getElementById('l');
+    var bar=document.createElement('div'); bar.id='mmProBar';
+    bar.innerHTML='<div class="t"><div class="en"></div><div class="la"></div></div>'+
+      '<button id="mmPbIso" type="button">Isolate</button><button id="mmPbReset" type="button">Reset</button>';
+    document.body.appendChild(bar);
+    var en=bar.querySelector('.en'), la=bar.querySelector('.la');
+    function sync(){ en.textContent=(n&&n.textContent||'Female reference model'); la.textContent=(l&&l.textContent||''); }
+    sync();
+    try{ new MutationObserver(sync).observe(n,{childList:true,subtree:true,characterData:true}); }catch(e){}
+    bar.querySelector('#mmPbReset').onclick=function(){
+      var r=[].slice.call(document.querySelectorAll('button,input[type=button],a')).find(function(b){return /reset/i.test(b.textContent||b.id||'')});
+      if(r) r.click();
+    };
+    bar.querySelector('#mmPbIso').onclick=function(){
+      this.classList.toggle('on');
+      var r=[].slice.call(document.querySelectorAll('button,input[type=button]')).find(function(b){return /isolat|dim/i.test(b.textContent||b.id||'')});
+      if(r) r.click();
+    };
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',go); else go();
+})();
+</script>
