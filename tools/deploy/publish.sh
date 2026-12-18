@@ -217,6 +217,11 @@ fi
 # 15 Dec 2026: the merge is its own stage, run before any check, so every check below reads a
 # tree that no check will change. The gates then run with MYE_NO_MERGE=1 and write nothing.
 if [ "$STAGE" = "merge" ] || [ "$STAGE" = "all" ]; then
+  # 18 Dec 2026: content-index.json is going to be generated at publish time from the packs/index
+  # shards. Until the generator is in place the merge step still maintains the index, so it is the
+  # one caller allowed to write it - the four tools that used to write it directly now refuse
+  # without this flag (tools/index/guard.py).
+  export MYE_INDEX_WRITE=1
   if ! MYE_PUBLISH_RUN=1 bash "$HERE/pages_deploy.sh" "$MIRROR" mye-med --merge-only; then
     echo "PUBLISH REFUSED: a changed pack's merged document could not be rebuilt"; exit 27
   fi

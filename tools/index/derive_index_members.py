@@ -24,6 +24,9 @@ Without --write it prints the report and changes nothing. The same tree gives th
 every run: no timestamps in the data, every list sorted.
 """
 import argparse, collections, json, os, re, sys, zipfile
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from index.guard import require_index_write
 
 AUX = re.compile(r'merged|explanation|quiz|exam|spot|bank|atlas|index|contents|cover|part[_\-]?doc', re.I)
 
@@ -221,6 +224,7 @@ def derive(tree, index_path, write=False, add_missing_rows=False):
                 else:
                     part['files'] = keep_nonmember + want_files
     if write:
+        require_index_write('derive_index_members.py', index_path)
         tmp = index_path + '.derived'
         with open(tmp, 'w', encoding='utf-8') as f:
             json.dump(idx, f, ensure_ascii=False, separators=(',', ':'))

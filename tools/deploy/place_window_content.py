@@ -13,6 +13,9 @@ edited as rows, and notes/books.json rows carry the new file, page count and siz
     tools/deploy/place_window_content.py --doc docs/window-content-20261214.md --tree /tmp/msk22 [--apply]
 """
 import argparse, hashlib, json, os, re, shutil, sys, tempfile, zipfile
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from index.guard import require_index_write
 
 SUBJ = {'path': 'pat', 'clin': 'pgclinicalpathology', 'pgclin': 'pgclinicalpathology',
         'chest': 'pgchest', 'fami': 'pgfamilymedicine',
@@ -296,6 +299,7 @@ def main():
             for row in part.get('lessons', []):
                 if row.get('n') == o['pos']:
                     row['en'] = o['member']
+    require_index_write('place_window_content.py', idx_path)
     json.dump(idx, open(idx_path, 'w', encoding='utf-8'), ensure_ascii=False)
     print('applied %d operations (%d book chapter(s) copied and linked)' % (len(ops), placed_books))
     return 0

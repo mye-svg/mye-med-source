@@ -26,6 +26,9 @@ merged, the older EN merged documents, the bank, the lessons themselves - is lef
 as it is, and nothing is deleted.
 """
 import argparse
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from index.guard import require_index_write
 import glob
 import hashlib
 import zipfile
@@ -325,6 +328,7 @@ def write_index_pages(tree, subj, ch, part, n, target="merged_EN.pdf"):
             return None
         rec = {"file": where, "pages": n, "part_en": part_title(tree, subj, ch, part), "part_ar": ""}
         parts[key] = rec
+        require_index_write("merge_lessons.py", p)
         with open(p, "w", encoding="utf-8") as f:
             json.dump(ci, f, ensure_ascii=False, separators=(",", ":"))
         return "created"
@@ -353,6 +357,7 @@ def write_index_pages(tree, subj, ch, part, n, target="merged_EN.pdf"):
         rec["file"] = ""
         rec["pages_source"] = "sum of the lesson members (the part carries no single document)"
         rec.setdefault("reason", "the document this entry named is no longer in the tree")
+    require_index_write("merge_lessons.py", p)
     with open(p, "w", encoding="utf-8") as f:
         json.dump(ci, f, ensure_ascii=False, separators=(",", ":"))
     return was

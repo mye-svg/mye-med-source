@@ -1,4 +1,7 @@
 import os,tempfile
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from index.guard import require_index_write
 W=os.environ.get('MYE_WORK') or os.path.join(tempfile.gettempdir(),'mye')
 import json,zipfile,os,shutil,subprocess,sys,re
 sid,ch,p,H,PDF=sys.argv[1:6];N=f'{sid}-ch{ch}-p{p}.zip'
@@ -40,5 +43,5 @@ subprocess.check_call(['zip','-qr',out,'.'],cwd=w+'/live')
 f=f'{W}/cvsw12/dist/content-index.json';idx=json.load(open(f));shutil.copy(f,f'{W}/idx_backup_pre_bank_{sid}{ch}{p}_v3.json')
 pt=idx['subjects'][sid]['chapters'][ch]['parts'][p]
 pt['bank']['items']=q['total'];pt['bank']['exams']=2;pt['bank']['files']=sorted(os.listdir(B))
-json.dump(idx,open(f,'w'),ensure_ascii=False,separators=(',',':'))
+require_index_write('hist_add3.py', f);json.dump(idx,open(f,'w'),ensure_ascii=False,separators=(',',':'))
 print('ok',n0,q['total'],q['mcq'],len(e1),len(e2),os.path.getsize(out))
