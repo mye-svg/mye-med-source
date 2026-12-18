@@ -13,10 +13,12 @@
   "/pf/*",
   "/pv",
   "/report",
-  "/tools-audit/*"
+  "/tools-audit/*",
+  "/verify/*"
  ],
  "exclude": [
   "/exe/latest.yml",
-  "/packs/index/*"
+  "/packs/index/*",
+  "/packs/index-core.json"
  ]
 }

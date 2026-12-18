@@ -1,4 +1,4 @@
-const C='mye-med-5490b0ffcb';
+const C='mye-med-8d093ec652';
 self.addEventListener('install',e=>{e.waitUntil((async()=>{try{const c=await caches.open(C);await c.addAll(['/vendor/pdf-lib.min.js','/adhkar/data.js','/adhkar/ui.js','/atlas/','/atlas/atlas-viewer.js','/atlas/data/manifest.json','/atlas/data/content.json'])}catch(_){}})().then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil((async()=>{const ks=await caches.keys();/* Clean the app's own old caches only. Deleting every cache that is not the current app
    cache also deleted the student's saved hadith library (mm-hadith-lib) and their saved PDFs
