@@ -5796,10 +5796,11 @@ function mePing(){ /* 18 Dec 2026: the daily device ping is telemetry, so it wai
      whichever comes first. A quick open-and-close then costs no Worker call at all. */
   var fired=false, once=function(){ if(fired) return; fired=true; run();
     window.removeEventListener('pointerdown',once); window.removeEventListener('keydown',once); window.removeEventListener('touchstart',once); };
-  setTimeout(once,20000);
+  /* no timer at all: an idle cold open must not spend a Worker request */
   window.addEventListener('pointerdown',once,{passive:true});
   window.addEventListener('keydown',once,{passive:true});
   window.addEventListener('touchstart',once,{passive:true});
+  try{ window.__mePing=once; }catch(e){}
 }
 function signupHTML(){const ar=lang==="ar";const done=localStorage.mye_signup;
  return `<div class="row"><button class="btn sec" id="back">← ${t("back")}</button></div>`+crumbs([[t("home"),{p:"home"}],[ar?"تسجيل بياناتك (اختياري)":"Sign up (optional)"]])+`<h2>📝 ${ar?"تسجيل بياناتك (اختياري)":"Sign up (optional)"}</h2>
@@ -5994,7 +5995,8 @@ pwaManifest();apply();openDB().then(d=>{db=d;authFromUrl();render();
        if(!subs[x.id]){try{one=await subjIndex(x.id)}catch(e){}}
        if(syncChapters(x.id, one?{subjects:(function(){var o={};o[x.id]=one;return o})()}:idx))ch=true;
      }}
- }catch(e){}if(ch)try{render()}catch(e){}}).catch(function(){})}catch(e){}rcfgFetch();mePing();try{var _nk=localStorage.getItem("myeNotesOpen");if(_nk){localStorage.removeItem("myeNotesOpen");setTimeout(function(){try{go({p:"spdf",k:_nk})}catch(e){}},60)}}catch(e){}}).catch(()=>{db={transaction:()=>({objectStore:()=>({getAll:()=>({}),add:()=>({}),delete:()=>({}),get:()=>({})})})};authFromUrl();render();rcfgFetch()});document.addEventListener("DOMContentLoaded",()=>{sweepStale()});
+ }catch(e){}if(ch)try{render()}catch(e){}}).catch(function(){})}catch(e){}rcfgFetch();/* 18 Dec 2026: mePing() only registers the interaction listener here; it fires no request
+ until the student actually touches the page, so a cold open costs nothing for it. */mePing();try{var _nk=localStorage.getItem("myeNotesOpen");if(_nk){localStorage.removeItem("myeNotesOpen");setTimeout(function(){try{go({p:"spdf",k:_nk})}catch(e){}},60)}}catch(e){}}).catch(()=>{db={transaction:()=>({objectStore:()=>({getAll:()=>({}),add:()=>({}),delete:()=>({}),get:()=>({})})})};authFromUrl();render();rcfgFetch()});document.addEventListener("DOMContentLoaded",()=>{sweepStale()});
 ;const _renderPk=render;render=async function(){await _renderPk.apply(this,arguments);try{iconifyBtns()}catch(e){}};
 
 function ytIdOf(u){try{const s2=String(u||"");let m=s2.match(/[?&]v=([\w-]{6,})/)||s2.match(/youtu\.be\/([\w-]{6,})/)||s2.match(/\/embed\/([\w-]{6,})/)||s2.match(/\/shorts\/([\w-]{6,})/);return m?m[1]:""}catch(e){return""}}
