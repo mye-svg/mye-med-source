@@ -231,6 +231,25 @@ if [ "$STAGE" = "merge" ] || [ "$STAGE" = "all" ]; then
       python3 "$HERE/sync_rows.py" --tree "$MIRROR" --parts "$PARTS" | sed 's/^/ROWS: /'
     fi
   fi
+  # 18 Dec 2026: the service worker's cache name was hardcoded ('mye-med-v771'), so every deploy
+  # wrote into one cache that never rotated and an old worker could keep an old shell alive. The
+  # name is now stamped from the content it caches - the page and the bundle - so a deploy that
+  # changes either installs a new worker whose activate deletes the old cache. Stamped in the merge
+  # stage, before the gate fingerprints anything, so the gate and the seal cover the stamped tree.
+  if [ -f "$MIRROR/sw.js" ]; then
+    STAMP=$( { cat "$MIRROR/index.html" "$MIRROR/js/app.js" 2>/dev/null; } | sha256sum | cut -c1-10)
+    python3 - "$MIRROR/sw.js" "$STAMP" <<'STAMPY'
+import re, sys
+p, stamp = sys.argv[1], sys.argv[2]
+s = open(p, encoding='utf-8').read()
+new, n = re.subn(r"const C='mye-med-[^']*';", "const C='mye-med-%s';" % stamp, s, count=1)
+if n:
+    open(p, 'w', encoding='utf-8').write(new)
+    print('SW STAMP: cache name mye-med-%s' % stamp)
+else:
+    print('SW STAMP: no cache-name constant found in sw.js - not stamped')
+STAMPY
+  fi
   if [ "$STAGE" = "merge" ]; then echo "STAGE merge complete: run --stage gates."; exit 0; fi
 fi
 
