@@ -65,7 +65,10 @@ def main():
                     if zf and os.path.isdir(zf):
                         n = lnum(os.path.basename(en))
                         cands = []
-                        for root, _, files in os.walk(zf):
+                        if n is None:
+                            pass  # a /dl name with no lesson number (chest-ch5-p2-01.pdf) has no
+                                  # member to compare against: it must not fall through to merged_EN
+                        for root, _, files in (os.walk(zf) if n is not None else []):
                             for fn in files:
                                 full = os.path.join(root, fn)
                                 if fn.lower().endswith('.pdf') and lnum(fn) == n \
@@ -82,7 +85,7 @@ def main():
                             zips[key] = zipfile.ZipFile(zf)
                         z = zips[key]
                         n = lnum(os.path.basename(en))
-                        cands = [m for m in z.namelist()
+                        cands = [] if n is None else [m for m in z.namelist()
                                  if m.startswith('Lessons/') and m.lower().endswith('.pdf')
                                  and lnum(os.path.basename(m)) == n
                                  and not re.search(r'_(AR|ar)\.pdf$', os.path.basename(m))]
@@ -96,12 +99,17 @@ def main():
                             os.unlink(tmp)
                     else:
                         nopack.append([sid, c, p, en])
+                    # A part whose pack carries no per-lesson file (a merged-only pack) has nothing
+                    # to diverge from: the /dl file is the only lesson document. That is its own
+                    # class, not a mismatch, so it does not inflate the divergent count.
+                    no_member = (member is None and zf is not None)
                     match = (dl_b is not None and pb is not None and dl_b == pb and dl_p == pp)
                     rows.append({'subject': sid, 'chapter': c, 'part': p, 'lesson_no': l.get('n'),
                                  'row': en, 'dl_pages': dl_p, 'dl_bytes': dl_b,
                                  'pack_member': member, 'pack_pages': pp, 'pack_bytes': pb,
+                                 'pack_has_lesson_member': member is not None,
                                  'match': match})
-                    if not match:
+                    if not match and not no_member:
                         mism.append(rows[-1])
                     # the row's own metadata against the two documents it sits between
                     rp, rb = l.get('pages'), l.get('bytes')
