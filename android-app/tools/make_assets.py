@@ -64,6 +64,13 @@ CONTENT = [
     ('fonts/amiri-quran-ar.woff2', 'file'),
     ('fonts/OFL-AmiriQuran.txt', 'file'),
     ('drama/manifest.json', 'file'),
+    # 18 Dec 2026: the six footer rows. Two of the four legal pages were never declared, so the
+    # bundle inherited a partial set from an older build and /refund and /cookies had nothing to
+    # open under file://. Declared here so check_assets proves they are carried.
+    ('privacy.html', 'file'),
+    ('terms.html', 'file'),
+    ('refund.html', 'file'),
+    ('cookies.html', 'file'),
     # 18 Dec 2026: the packaged app had neither the paid list nor the remote config, so offline
     # it landed in "config unreadable" and the pay gate then treated every section as paid.
     # Both files are small and belong in the bundle: the app must be able to answer "is this
@@ -218,6 +225,12 @@ def pull_previous_assets():
             d = os.path.dirname(dest)
             if d and not os.path.isdir(d):
                 os.makedirs(d, exist_ok=True)
+            # 18 Dec 2026: an earlier bundle carried `notes` as a FILE (the landing page) while
+            # this tree needs `notes` as a DIRECTORY for the chapter PDFs. Writing the file over
+            # the directory raised IsADirectoryError and the whole asset build died. The landing
+            # page belongs at notes/index.html, which is what the comment above always meant.
+            if os.path.isdir(dest):
+                dest = os.path.join(dest, 'index.html')
             with z.open(it) as src, open(dest, 'wb') as dst:
                 dst.write(src.read())
             n += 1
@@ -311,12 +324,23 @@ def main():
 
     data = get(SITE + '/practical/data.json')
     cat = get(SITE + '/practical/catalog.json')
-    shim = ('<script>window.__OFF={"/practical/data.json":' + data + ',"/practical/catalog.json":' + cat + '};'
+    # 18 Dec 2026: the two files the app needs before it can answer "is this free?" and "what are
+    # the prices?". Under file:// fetch() is refused outright, so a packaged build without them
+    # inline had no config at all - which is how the pay gate came to treat every section as paid.
+    rcfg = get(SITE + '/remote-config.json')
+    pparts = get(SITE + '/data/paid-parts.json')
+    shim = ('<script>window.__OFF={"/practical/data.json":' + data + ',"/practical/catalog.json":' + cat
+            + ',"/remote-config.json":' + rcfg + ',"/data/paid-parts.json":' + pparts + '};'
             '(function(){if(!/^file:/.test(location.protocol))return;var of=window.fetch;'
             'window.fetch=function(u,o){try{var s=String((u&&u.url)||u).replace(/^https?:\\/\\/[^\\/]+/,"");'
             'var k="/"+s.replace(/^\\.?\\//,"");var q=k.split("?")[0];'
             'if(Object.prototype.hasOwnProperty.call(window.__OFF,q))return Promise.resolve(new Response(JSON.stringify(window.__OFF[q]),{status:200,headers:{"Content-Type":"application/json"}}))}catch(e){}'
-            'return of.apply(this,arguments)};})();</script>')
+            'return of.apply(this,arguments)};'
+            'document.addEventListener("click",function(e){try{var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(!a)return;'
+            'var h=a.getAttribute("href")||"";if(h.charAt(0)!=="/")return;if(h.slice(0,2)==="//")return;'
+            'e.preventDefault();var t=h.slice(1);if(!t)t="index.html";else if(t.slice(-1)==="/")t+="index.html";'
+            'else if(!/\.[a-z0-9]{2,5}$/i.test(t))t+=".html";'
+            'location.href=t}catch(x){}},true);})();</script>')
     j = html.find('</head>')
     html = html[:j] + shim + html[j:]
 
