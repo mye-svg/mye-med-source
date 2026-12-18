@@ -154,7 +154,7 @@
     } catch (e) { sv = ''; }
 
     var fix = '';
-    if (rep && (rep.changed || rep.needsDecision) && rep.line) {
+    if (rep && (rep.changed || rep.needsDecision) && rep.line && (p.log || []).length !== acked) {
       fix = '<div class="fix"><div class="fixt">المشرف عدّل الخطة</div><div class="fixtxt">' + esc(rep.line) + '</div>' +
         '<div class="acts">' + (rep.changed ? '<button class="b1" data-cpl="keep">تمام</button><button class="b2" data-cpl="undo">رجّع زي ما كانت</button>' : '<button class="b2" data-cpl="new">اختار نطاق أصغر</button>') + '</div></div>';
     }
@@ -217,14 +217,15 @@
   }
 
   var busy = false;
+  var acked = 0;   /* how many log entries the student has already seen and accepted */
+
   function mount() {
     var host = planScreen();
     if (!host) return;
-    var old = document.getElementById('cplBlock');
-    if (old) old.parentNode.removeChild(old);
 
     var p = coachPlan();
-    if (!p) return;                      /* nothing saved: leave مذاكرتي exactly as it is */
+    if (!p) { var gone = document.getElementById('cplBlock'); if (gone) gone.remove(); return; }
+
     ensureCss();
 
     var html, rep = null;
@@ -235,13 +236,31 @@
       html = blockHTML(p, rep);
     }
 
+    /* the signature is taken AFTER the repair, so the render that carries the banner is the
+       same state the next tick sees; otherwise the banner would vanish on the next mutation. */
+    var sig = p.id + '|' + (p.days || []).length + '|' + JSON.stringify(p.done || {}) + '|' +
+      (p.log || []).length + '|' + readable(p) + '|' + acked;
+    /* a repair that just happened must be drawn even when the stored state now matches what is
+       on screen: the banner is the whole point of that draw. */
+    var force = !!(rep && rep.changed);
+    var old = document.getElementById('cplBlock');
+    /* same plan, same state, same place: nothing to redraw. This is what stops the observer
+       from waking itself on its own insert. */
+    if (!force && old && old.dataset.sig === sig && old.parentNode === host) return;
+    if (old) old.remove();
+
     var box = document.createElement('div');
     box.innerHTML = html;
     var node = box.firstChild;
+    node.dataset.sig = sig;
 
     var sub = host.querySelector('.mzk-sub');
     if (sub && sub.parentNode === host) sub.parentNode.insertBefore(node, sub.nextSibling);
     else host.insertBefore(node, host.firstChild);
+
+    /* the hub's own empty block says "ارفع ملف الأول"; with a plan on screen that is wrong */
+    var empty = host.querySelector('.mzk-empty');
+    if (empty) empty.style.display = 'none';
 
     node.addEventListener('click', function (ev) {
       var b = ev.target.closest ? ev.target.closest('[data-cpl]') : null;
@@ -252,7 +271,7 @@
       try {
         if (act === 'open' && typeof window.go === 'function') window.go({ p: 'coach' });
         else if (act === 'new' && typeof window.go === 'function') window.go({ p: 'coach' });
-        else if (act === 'keep') { mount(); }
+        else if (act === 'keep') { acked = (cur && cur.log ? cur.log.length : acked); mount(); }
         else if (act === 'undo' && cur) { C().undoRepair(cur); savePlan(cur); mount(); }
         else if (act === 'done' && cur) {
           var i = +b.getAttribute('data-day');
