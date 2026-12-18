@@ -21,15 +21,33 @@ export async function onRequest({request,env}){
   const u=new URL(request.url);
   let f=u.searchParams.get("f")||"";
   if(!f){ const p=u.pathname.replace(/^\/exe\/?/,""); if(p) f=decodeURIComponent(p.split("/").pop()); }
-  if(!/^[A-Za-z0-9._-]+$/.test(f)) return new Response("bad",{status:400});
+  /* 18 Dec 2026: a bare /exe answered 400 "bad" because an empty name failed the check below.
+     It now means "the current installer", resolved from version.json just like an unversioned name. */
+  const bare = !f;
+  if(bare) f="mye-med-windows-setup.exe";
+  if(!/^[A-Za-z0-9._-]+$/.test(f)) return new Response("not found",{status:404});
+  /* 17 Dec 2026: the unversioned path served whatever asset named it happened to exist on the
+     newest release that carried one - /exe/mye-med-windows-setup.exe answered 200 with the
+     9.0.85 build at 159,232,345 bytes while version.json pointed at 9.0.86, so a bookmark or
+     an old message installed the older build. An unversioned name now follows version.json's
+     exe field, the same way /dl/ follows books.json, so there is one answer to "the current
+     installer" and it is the pointer. A versioned name is served exactly as asked. */
+  let serve=f;
+  if(!/\d+\.\d+\.\d+/.test(f)){
+    try{
+      const vr=await env.ASSETS.fetch(new URL('/version.json',u.origin).toString());
+      if(vr.ok){ const vj=await vr.json(); const cur=String((vj&&vj.exe)||"").split("/").pop();
+        if(cur && /^[A-Za-z0-9._-]+$/.test(cur)) serve=cur; }
+    }catch(e){}
+  }
   const rng=request.headers.get("range");
   const toks=[env&&env.GH_MEDIA_TOKEN,env&&env.GH_MED_TOKEN].filter(Boolean);
   let up=null;
   for(const tk of toks){
-    const vm=/(\d+\.\d+\.\d+)/.exec(f);
+    const vm=/(\d+\.\d+\.\d+)/.exec(serve);
     let id=null;
-    if(vm){ const m=await relByTag("v"+vm[1],tk); if(m) id=m.get(f)||null; }
-    if(!id) id=await latestWith(f,tk);
+    if(vm){ const m=await relByTag("v"+vm[1],tk); if(m) id=m.get(serve)||null; }
+    if(!id) id=await latestWith(serve,tk);
     if(!id) continue;
     const h=new Headers({authorization:"Bearer "+tk,accept:"application/octet-stream","user-agent":"mye-med"});
     if(rng) h.set("range",rng);
@@ -43,7 +61,7 @@ export async function onRequest({request,env}){
   const o=new Headers();
   for(const k of ["content-length","content-range","etag","last-modified"]){const v=up.headers.get(k);if(v)o.set(k,v)}
   o.set("content-type","application/octet-stream");
-  o.set("content-disposition",'attachment; filename="'+f+'"');
+  o.set("content-disposition",'attachment; filename="'+serve+'"');
   o.set("accept-ranges","bytes");
   o.set("cache-control","public, max-age=3600");
   o.set("x-robots-tag","noindex, noarchive");

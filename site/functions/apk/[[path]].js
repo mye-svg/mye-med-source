@@ -37,8 +37,21 @@ export async function onRequest({request,env}){
   const u=new URL(request.url);
   let f=u.searchParams.get("f")||"";
   if(!f){ const p=u.pathname.replace(/^\/apk\/?/,""); if(p) f=decodeURIComponent(p.split("/").pop()); }
-  if(!/^[A-Za-z0-9._-]+$/.test(f)) return new Response("bad",{status:400});
+  /* 18 Dec 2026: a bare /apk or /apk/ answered 400 "bad", because an empty file name failed the
+     name check below. The bare path now means "the current build", the same rule /exe follows:
+     version.json's apk field is the one answer, and the newest release asset is the fallback. */
+  const bare = !f;
+  if(bare) f="mye-med-android.apk";
+  if(!/^[A-Za-z0-9._-]+$/.test(f)) return new Response("not found",{status:404});
   const alias=f==="mye-med-android.apk";
+  let pointed=null;
+  if(bare){
+    try{
+      const vr=await env.ASSETS.fetch(new URL('/version.json',u.origin).toString());
+      if(vr.ok){ const vj=await vr.json(); const cur=String((vj&&vj.apk)||"").split("/").pop();
+        if(cur && /^[A-Za-z0-9._-]+$/.test(cur)) pointed=cur; }
+    }catch(e){}
+  }
   const rng=request.headers.get("range");
   const toks=[env&&env.GH_MEDIA_TOKEN,env&&env.GH_MED_TOKEN].filter(Boolean);
   let up=null;
@@ -48,7 +61,12 @@ export async function onRequest({request,env}){
     const tk=toks[ti];
     const vm=/(\d+\.\d+\.\d+)/.exec(f);
     let id=null;
-    if(alias){ const a=await latestApk(tk); if(a) id=a.id; }
+    if(pointed){
+      const vm2=/(\d+\.\d+\.\d+)/.exec(pointed);
+      if(vm2){ for(const tag of ["android-v"+vm2[1],"v"+vm2[1]]){ const m=await relByTag(tag,tk); if(m){ id=m.get(pointed)||null; if(id) break } } }
+      if(!id) id=await latestWith(pointed,tk);
+    }
+    if(!id && alias){ const a=await latestApk(tk); if(a) id=a.id; }
     else {
       if(vm){
         // the android workflow publishes on its own tag (android-v<ver>), the windows build on v<ver>;
@@ -77,18 +95,21 @@ export async function onRequest({request,env}){
   if(!up||[401,404].includes(up.status)){
     // the repository is private, so a public github.com redirect cannot serve these bytes;
     // instead the failure names itself so a route-wide break never looks like a missing file
+    /* 18 Dec 2026: the x-apk-diag header shipped internal detail to every caller. The same
+       line is logged, where a deploy or a tail can read it, and the caller sees only "not found". */
+    console.error("apk: no asset for " + f + " (" + (diag.join(",")||"none") + ")");
     const o=new Headers();
-    o.set("x-apk-diag",diag.join(",")||"none");
     o.set("cache-control","no-store");
     return new Response("Not found",{status:404,headers:o});
   }
   const o=new Headers();
   for(const k of ["content-length","content-range","etag","last-modified"]){const v=up.headers.get(k);if(v)o.set(k,v)}
   o.set("content-type","application/vnd.android.package-archive");
-  o.set("content-disposition",'attachment; filename="'+f+'"');
+  /* a bare /apk saves under the name of the build it actually served, so two downloads can be told apart */
+  o.set("content-disposition",'attachment; filename="'+(bare&&pointed?pointed:f)+'"');
   o.set("accept-ranges","bytes");
   o.set("cache-control","public, max-age=3600");
   o.set("x-robots-tag","noindex, noarchive");
-  if(diag.length) o.set("x-apk-diag",diag.join(","));
+  if(diag.length) console.error("apk: served " + f + " via " + diag.join(","));
   return new Response(request.method==="HEAD"?null:up.body,{status:up.status,headers:o});
 }
