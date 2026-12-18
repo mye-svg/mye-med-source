@@ -23,7 +23,6 @@
     } catch (e) { return false; }
   };
   window.__coachOn = ON;
-  if (!ON()) return;
 
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (s) {
