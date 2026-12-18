@@ -72,6 +72,10 @@ def main():
     ap.add_argument('--base', default=BASE)
     ap.add_argument('--manifest', default=MANIFEST)
     ap.add_argument('--write', action='store_true')
+    # 18 Dec 2026: in the publish path the tree being stamped is the deploy tree, and writing the
+    # live bytes back over it reverted an unpublished edit - the counts fix was clobbered that way.
+    # --manifest-only refreshes the manifest from live and leaves the tree alone.
+    ap.add_argument('--manifest-only', action='store_true')
     a = ap.parse_args()
 
     if not os.path.exists(a.manifest):
@@ -99,10 +103,11 @@ def main():
         live_sha = sha(live)
         local_sha = sha(open(local, 'rb').read()) if os.path.exists(local) else None
         checked += 1
-        if a.write:
-            os.makedirs(os.path.dirname(local) or ROOT, exist_ok=True)
-            with open(local, 'wb') as f:
-                f.write(live)
+        if a.write or a.manifest_only:
+            if a.write:
+                os.makedirs(os.path.dirname(local) or ROOT, exist_ok=True)
+                with open(local, 'wb') as f:
+                    f.write(live)
             new_rows.append((live_sha, served))
             if live_sha != digest:
                 print('updated %s  %s -> %s' % (served, digest[:12], live_sha[:12]))
@@ -114,7 +119,7 @@ def main():
         elif local_sha != digest:
             drift.append('%s: repo file is %s, live is %s' % (served, local_sha[:12], live_sha[:12]))
 
-    if a.write:
+    if a.write or a.manifest_only:
         with open(a.manifest, 'w', encoding='utf-8') as f:
             f.write('# production shell: sha256  <path as the site serves it>\n')
             f.write('# refresh with: tools/deploy/check_shell_drift.py --write\n')
