@@ -973,7 +973,7 @@ function tjwMushafHTML(si){const ar=lang==="ar";si=si|0;if(si<0||si>113)si=0;con
  '<div class="card" style="cursor:default"><div class="row"><select id="tjwsurah" style="flex:1">'+opts+'</select></div>'+
  '<details style="margin-top:8px"><summary>'+(ar?"مفتاح الألوان":"Colour key")+'</summary><div style="margin-top:8px">'+legend+'</div></details></div>'+
  mshTB(mst)+
- '<div class="card ayah mwrap msh hafs18'+(mst.night?" night":"")+(mst.pr?" print":"")+(mst.mem?" mem":"")+'" style="cursor:default;line-height:2.7;font-size:'+(23+mst.fs*2)+'px;font-family:hafs18,"Amiri Quran","Traditional Arabic",serif" id="tjwbody">'+(ar?"جارٍ التحميل…":"Loading…")+'</div>'+
+ '<div class="card ayah mwrap msh hafs18'+(mst.night?" night":"")+(mst.pr?" print":"")+(mst.mem?" mem":"")+'" style="cursor:default;line-height:2.7;font-size:'+(23+mst.fs*2)+'px;font-family:"Amiri Quran","Traditional Arabic",serif" id="tjwbody">'+(ar?"جارٍ التحميل…":"Loading…")+'</div>'+
  '<p class="note">'+(ar?"مواضع التلوين من بيانات quran-tajweed (cpfair) برخصة CC BY 4.0، مطابَقة آليًا على نص Tanzil الموثق المدمج دون أي تغيير في النص (٦٢٣٦/٦٢٣٦ آية تطابقت حرفًا بحرف). التلوين وسيلة تعلّم ولا يغني عن التلقي عن شيخ مجاز.":"Rule positions from the quran-tajweed dataset (cpfair), CC BY 4.0, machine-aligned onto the bundled verified Tanzil text with zero text changes (6,236/6,236 ayahs matched letter for letter). Colouring is a study aid, not a substitute for a qualified teacher.")+' <a href="https://github.com/cpfair/quran-tajweed" target="_blank" rel="noopener" style="color:var(--accent)">github.com/cpfair/quran-tajweed</a></p>';
  setTimeout(async()=>{const el=document.getElementById("tjwbody");if(!el)return;
   const sel=document.getElementById("tjwsurah");if(sel)sel.onchange=()=>go({p:"tjwmushaf",s:+sel.value});
@@ -1023,7 +1023,7 @@ function ayahImage(i,a,cb){
  g.fillStyle="#d4a64a";g.textAlign="center";g.font="bold 42px system-ui,sans-serif";g.fillText("MYE_N",W/2,140);
  g.fillStyle="rgba(255,255,255,.85)";g.font="30px system-ui,sans-serif";g.fillText(s.ar+" \u00b7 "+toArN(a),W/2,196);
  var words=txt.split(" ");var lines=[],cur="";
- g.font="bold 46px 'hafs18',system-ui,sans-serif";
+ g.font="bold 46px 'Amiri Quran',system-ui,sans-serif";
  for(var k=0;k<words.length;k++){var t=cur?cur+" "+words[k]:words[k];if(g.measureText(t).width>W-180&&cur){lines.push(cur);cur=words[k]}else cur=t}
  if(cur)lines.push(cur);
  var lh=78;var total=lines.length*lh;var y=Math.max(300,(H-total)/2);
@@ -3529,8 +3529,13 @@ async function render(){
    h+=`<div class="q" style="margin:8px 0"><b>${esc(label)}</b><br>`+meta.hist[k].slice(-5).reverse().map(r=>`<span class="hist" dir="ltr">📅 ${new Date(r.d).toLocaleDateString(lang==="ar"?"ar-EG":"en-GB")} — ${r.sc} / ${r.n}</span>`).join("<br>")+`</div>`});
   h+=`<div class="row"><button class="btn sec" id="exp">${t("expB")}</button><button class="btn sec" id="imp">${t("impB")}</button></div>`}
  if(v.p==="flash"){const f=findCh(ck(v.m,v.s,v.c))||{ch:{ar:"",en:""}},k=ck(v.m,v.s,v.c),fl=meta.flash[k]||[];
-  h=crumbs([[t("home"),{p:"home"}],[f.ch[li(lang)],{p:"ch",m:v.m,s:v.s,c:v.c}],[t("flash")]])+
-  `<h2>🃏 ${t("flash")} · ${esc(f.ch[li(lang)])}</h2>
+  // 18 Dec 2026 (register SCR-flash / CL-placeholder): the chapter name reached the breadcrumb and
+  // the title as the literal string "undefined" whenever the record had no name for the current
+  // language. Fall through to the other language, then to nothing - a missing name is a missing
+  // name, not a word the student should read.
+  const chName=(f&&f.ch&&(f.ch[li(lang)]||f.ch.ar||f.ch.en))||"";
+  h=crumbs([[t("home"),{p:"home"}],[chName,{p:"ch",m:v.m,s:v.s,c:v.c}],[t("flash")]])+
+  `<h2>🃏 ${t("flash")}${chName?" · "+esc(chName):""}</h2>
   <div class="row">${fl.length?`<button class="btn" data-go='${JSON.stringify({p:"flashrev",m:v.m,s:v.s,c:v.c,i:0,flip:false})}'>${t("review")}</button>`:""}<button class="btn sec" id="addfl">${t("addFlash")}</button></div>
   <div id="flform" style="display:${v.add?"block":"none"}" class="q"><p><b>${t("front")}</b></p><input type="text" id="ff"><p><b>${t("backF")}</b></p><input type="text" id="fb"><div class="row"><button class="btn" id="savefl">${t("save")}</button><button class="btn sec" id="cancelfl">${t("cancel")}</button></div></div>
   `+(fl.length?fl.map((c,i)=>`<div class="file">🃏<b>${esc(c.f)}</b><span class="tag">${esc(c.b)}</span><button class="btn del" data-dfl="${i}">${t("del")}</button></div>`).join(""):`<div class="note">${t("noflash")}</div>`)}
