@@ -130,6 +130,7 @@
     '.cch-field span{font-size:11.5px;color:#8d8b86}' +
     '.cch-go{border:1px solid #c8fc3c !important;color:#c8fc3c !important;background:transparent !important;border-radius:999px;padding:10px 20px;font-size:14px;font-weight:600;font-family:inherit;cursor:pointer}' +
     '.cch-cta{border:1px solid #c8fc3c !important;background:#c8fc3c !important;color:#0b0b0d !important;border-radius:999px;padding:9px 18px;font-size:13.5px;font-weight:700;font-family:inherit;cursor:pointer;line-height:1.3}' +
+    '.cch-note2{font-size:12.5px;line-height:1.8;color:#f4d97a;margin:-4px 0 10px}' +
     '.cch-msg{margin-top:10px;font-size:13px;color:#f4d97a;line-height:1.7}' +
     '.cch-verdict{font-size:14px;line-height:1.8;color:#c8fc3c;margin-bottom:10px}' +
     '.cch-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px}' +
@@ -257,6 +258,7 @@
       (verdict
         ? '<div class="cch-verdict">' + esc(verdict) + '</div>'
         : '<div class="cch-hint">الخطة دي فيها ' + f(placed) + ' دروس متوزعة. مفيش حكم على الطاقة هنا.</div>') +
+      (p.scope && p.scope.note ? '<div class="cch-note2">' + esc(p.scope.note) + '</div>' : '') +
       (facts.length ? '<div class="cch-chips">' + facts.map(function (x) { return '<span class="cch-chip">' + esc(x) + '</span>'; }).join('') + '</div>' : '') +
       '<div style="margin-top:12px">' + days + '</div></div>';
   }
@@ -331,6 +333,16 @@
     /* coach.js returns, rather than throws, when the scope holds no lessons. Nothing is saved in
        that case: a stored empty plan would put a coach card on the home screen with no plan behind
        it, and the student would be looking at a plan that is not there. */
+    /* the index is still filling in: nothing is saved, and the student is told why. */
+    if (p && p.error === 'indexLoading') {
+      if (idxTries < 2) {
+        idxTries++;
+        renderForm(p.hint || 'المنهج لسه بيحمّل. جرّب تاني بعد لحظة.');
+        waitForIndex(function (ready) { if (ready) buildPlan(got, min); });
+        return;
+      }
+      return renderForm(p.hint || 'المنهج لسه بيحمّل. جرّب تاني بعد لحظة.');
+    }
     if (p && p.error === 'scopeEmpty') {
       if (p.reason === 'no-index' && idxTries < 1) {
         idxTries++;

@@ -58,17 +58,21 @@
 
   /* ---------- lesson names, from the app's own index ---------- */
   var titleCache = {};
+  var partCache = {};
   function chapterTitles(sid, ch) {
     var key = sid + '/' + ch;
     if (titleCache[key]) return titleCache[key];
-    var out = [], e = env();
+    var out = [], pids = [], e = env();
     try {
       var parts = ((e.index.subjects || {})[sid] || {}).chapters[ch].parts || {};
       Object.keys(parts).map(Number).sort(function (a, b) { return a - b; }).forEach(function (pid) {
-        (parts[pid].lessons || []).forEach(function (l) { out.push(l.title_ar || l.title_en || ('درس ' + l.n)); });
+        (parts[pid].lessons || []).forEach(function (l) {
+          out.push(l.title_ar || l.title_en || ('جزء ' + pid + ' · درس ' + l.n));
+          pids.push(pid);
+        });
       });
     } catch (err) { out = []; }
-    titleCache[key] = out;
+    if (out.length) { titleCache[key] = out; partCache[key] = pids; }
     return out;
   }
   function itemName(it) {
@@ -79,7 +83,10 @@
     if (byKey && byKey.t) return byKey.t.ar || byKey.t.en;
     var list = chapterTitles(it.s, it.ch);
     if (list[it.i]) return list[it.i];
-    return 'درس ' + f((it.i || 0) + 1);
+    /* no title from the app: name the chapter and part, never a bare lesson number */
+    var pids = partCache[(it.s || '') + '/' + it.ch] || [];
+    var pid = pids[it.i];
+    return 'الفصل ' + f(it.ch || 0) + (pid != null ? ' · جزء ' + f(pid) : '') + ' · درس ' + f((it.i || 0) + 1);
   }
 
   /* ---------- styles, in the app's own clothes ---------- */
@@ -88,6 +95,7 @@
     '.cpl h4{margin:0 0 6px;font-size:16px;color:#c8fc3c;font-weight:700}' +
     '.cpl .pills{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 10px}' +
     '.cpl .pill{border:1px solid #232026;border-radius:999px;padding:3px 9px;font-size:12px;color:#cfcfca;background:#0f0e12}' +
+    '.cpl .nt{font-size:12.5px;line-height:1.8;color:#f4d97a;margin:-4px 0 10px}' +
     '.cpl .vd{font-size:13px;line-height:1.8;color:#c8fc3c}' +
     '.cpl .sv{border:1px solid #1b1a20;border-radius:10px;padding:10px 12px;margin:10px 0}' +
     '.cpl .sv b{font-size:12px;color:#9d9a94;display:block;margin-bottom:6px;font-weight:600}' +
@@ -194,6 +202,7 @@
       '<h4>خطتك · ' + esc(p.title || '') + (p.chapters && p.chapters.length ? ' · الفصل ' + p.chapters.map(f).join(' و') : '') + '</h4>' +
       (chips.length ? '<div class="pills">' + chips.map(function (c) { return '<span class="pill">' + esc(c) + '</span>'; }).join('') + '</div>' : '') +
       (verdict ? '<div class="vd">' + esc(verdict) + '</div>' : '') +
+      (p.scope && p.scope.note ? '<div class="nt">' + esc(p.scope.note) + '</div>' : '') +
       sv + fix + rows.join('') + more + log +
       '<div class="acts"><button class="b3" data-cpl="open">افتح المشرف</button><button class="b2" data-cpl="new">خطة جديدة</button></div>' +
       '</div>';
@@ -253,6 +262,12 @@
     box.innerHTML = html;
     var node = box.firstChild;
     node.dataset.sig = sig;
+
+    /* the hub keeps the scroll offset it had when the student tapped the tile, which leaves the
+       screen's own title tucked under the top bar. Opening a screen should start at its top. */
+    if (!document.getElementById('cplBlock') && window.scrollY > 0 && window.scrollY < 400) {
+      window.scrollTo(0, 0);
+    }
 
     var sub = host.querySelector('.mzk-sub');
     if (sub && sub.parentNode === host) sub.parentNode.insertBefore(node, sub.nextSibling);
