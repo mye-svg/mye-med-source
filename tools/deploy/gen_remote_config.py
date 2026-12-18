@@ -36,13 +36,25 @@ def main():
         except Exception:
             prev = {}
     got, failed = {}, []
+    prev_fail = prev.get('_fail') or {}
+    fail_counts = {}
     for name, url in SOURCES.items():
         try:
             got[name] = get(url)
+            fail_counts[name] = 0
         except Exception as e:
             failed.append('%s (%s)' % (name, type(e).__name__))
+            fail_counts[name] = int(prev_fail.get(name) or 0) + 1
+    # A source that has been unreachable across two deploys is not "stale but fine": the snapshot
+    # is then a lie about the live state, so the deploy refuses instead of shipping it silently.
+    stuck = [n for n, c in fail_counts.items() if c >= 2]
+    if stuck:
+        print('REMOTE CONFIG REFUSED: unreachable on two deploys in a row: %s (previous snapshot kept, '
+              'nothing shipped)' % ', '.join(stuck))
+        return 3
     snap = {
         'ts': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
+        '_fail': fail_counts,
         'bc': (got.get('bot') or {}).get('bc', prev.get('bc')),
         'banner': (got.get('bot') or {}).get('banner', prev.get('banner')),
         'toggles': (got.get('bot') or {}).get('toggles', prev.get('toggles')),

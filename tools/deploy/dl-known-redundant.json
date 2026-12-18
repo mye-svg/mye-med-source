@@ -1,0 +1,167 @@
+{
+ "note": "Files in paid-packs/dl/ with no map entry. Each is byte-identical to a pack member its part already serves, so each is a redundant copy and can be removed with a revert. Verified 2026-12-17; the generator prints one line for these instead of 23 warnings.",
+ "verified": "2026-12-17",
+ "copies": [
+  {
+   "name": "msk-ch1-p2-L9.pdf",
+   "pack": "paid-packs/msk-ch1-p2.zip",
+   "member": "Lessons/L09_Forearm_and_Wrist_Fractures_EN.pdf",
+   "bytes": 2183816,
+   "sha256": "cc527db8fb1f1bc114ba5e7d4002a2fb032f7c9731c514bb9b658f2c50e078e1"
+  },
+  {
+   "name": "msk-ch1-p2-L10.pdf",
+   "pack": "paid-packs/msk-ch1-p2.zip",
+   "member": "Lessons/L10_Thenar_and_Hypothenar_Muscles_EN.pdf",
+   "bytes": 2424332,
+   "sha256": "21161f5800aeefc1e06d7d636bb92fa07a96e571e6787eb92233c3ea774b51d5"
+  },
+  {
+   "name": "msk-ch1-p2-L11.pdf",
+   "pack": "paid-packs/msk-ch1-p2.zip",
+   "member": "Lessons/L11_Hand_Deformities_and_Tendon_Injuries_EN.pdf",
+   "bytes": 2285432,
+   "sha256": "85389988959b22dae236d86f47e1b5a6fe82ff885af04a290132e4be954930f8"
+  },
+  {
+   "name": "msk-ch1-p2-L12.pdf",
+   "pack": "paid-packs/msk-ch1-p2.zip",
+   "member": "Lessons/L12_Carpal_Bones_and_Hand_Fractures_EN.pdf",
+   "bytes": 2984328,
+   "sha256": "8675811232b83375f00f1fd93e9947d2f190ba3af1a935e8509bcba13497fe45"
+  },
+  {
+   "name": "msk-ch1-p2-L13.pdf",
+   "pack": "paid-packs/msk-ch1-p2.zip",
+   "member": "Lessons/L13_Structure_of_the_Brachial_Plexus_EN.pdf",
+   "bytes": 2816612,
+   "sha256": "a1171119df02a5a0c6ca9a26fe2e53f251063a7427e8db06f1fd458e9330382e"
+  },
+  {
+   "name": "msk-ch2-p1-01.pdf",
+   "pack": "paid-packs/msk-ch2-p1.zip",
+   "member": "Lessons/L01_Bone_Cells_and_Matrix_EN.pdf",
+   "bytes": 1618088,
+   "sha256": "1431e6d35e9a419980ed21f7e082068ad95c7ab75067b4a45228a82ece62bfd5"
+  },
+  {
+   "name": "msk-ch2-p1-02.pdf",
+   "pack": "paid-packs/msk-ch2-p1.zip",
+   "member": "Lessons/L02_Bone_Structure_and_Blood_Supply_EN.pdf",
+   "bytes": 670662,
+   "sha256": "42d75c119733e434fddbee40f3663fa9f9ca8d891706056ea0a2085008df9666"
+  },
+  {
+   "name": "msk-ch2-p1-03.pdf",
+   "pack": "paid-packs/msk-ch2-p1.zip",
+   "member": "Lessons/L03_RANK_Signalling_and_Growth_Factors_EN.pdf",
+   "bytes": 355644,
+   "sha256": "fb515c075892492c56eea4240f69df5883caca884a6ce4db01990fb9aa67d9af"
+  },
+  {
+   "name": "msk-ch2-p1-04.pdf",
+   "pack": "paid-packs/msk-ch2-p1.zip",
+   "member": "Lessons/L04_Plasma_Calcium_and_PTH_EN.pdf",
+   "bytes": 1057485,
+   "sha256": "9a656e1f7918f88647727e8fcd85db38b81f45ce0472203c2092dad1d9927344"
+  },
+  {
+   "name": "msk-ch2-p1-05.pdf",
+   "pack": "paid-packs/msk-ch2-p1.zip",
+   "member": "Lessons/L05_Vitamin_D_and_the_Gut_EN.pdf",
+   "bytes": 944445,
+   "sha256": "2a7e70d65d22e0661ab66b5508cd04638fdbc29b86fd084f0e698b4a0bce4f93"
+  },
+  {
+   "name": "msk-ch2-p1-06.pdf",
+   "pack": "paid-packs/msk-ch2-p1.zip",
+   "member": "Lessons/L06_Phosphate_Kidney_and_Set_Points_EN.pdf",
+   "bytes": 535293,
+   "sha256": "69ad4c27ebb8f3882a4e4aef3af3f24ce49a0de6c3136512da2b28bf9302efb2"
+  },
+  {
+   "name": "msk-ch2-p1-07.pdf",
+   "pack": "paid-packs/msk-ch2-p1.zip",
+   "member": "Lessons/L07_The_Remodelling_Cycle_EN.pdf",
+   "bytes": 494942,
+   "sha256": "08ac258187fd3c7dfd1336fea45a2be7760e164c31d1ce3f817228fbe0ba3d43"
+  },
+  {
+   "name": "msk-ch2-p1-08.pdf",
+   "pack": "paid-packs/msk-ch2-p1.zip",
+   "member": "Lessons/L08_Loading_and_Adaptation_EN.pdf",
+   "bytes": 692229,
+   "sha256": "4f7f670bc35e52c22f1655ef00a2b28294cb94b626b52fc82ffcc6685fd6d3a2"
+  },
+  {
+   "name": "msk-ch2-p1-09.pdf",
+   "pack": "paid-packs/msk-ch2-p1.zip",
+   "member": "Lessons/L09_Growth_Hormones_Across_Life_EN.pdf",
+   "bytes": 864464,
+   "sha256": "df3b7b18fa26a670d4392f2bd4317797c70ecef044de4cc3bd5c12d9d0ff8e9a"
+  },
+  {
+   "name": "msk-ch2-p1-10.pdf",
+   "pack": "paid-packs/msk-ch2-p1.zip",
+   "member": "Lessons/L10_Ossification_and_Growth_Plate_EN.pdf",
+   "bytes": 789637,
+   "sha256": "5e22557073dd4222203380c0fccc10b50142d2d597697aa858cc16f605ee02a8"
+  },
+  {
+   "name": "msk-ch2-p1-11.pdf",
+   "pack": "paid-packs/msk-ch2-p1.zip",
+   "member": "Lessons/L11_Fracture_Healing_EN.pdf",
+   "bytes": 560559,
+   "sha256": "a31be4a940e791be113d5e61bf6776aece3f64e9212391ec20bff2d043dfdf11"
+  },
+  {
+   "name": "msk-ch2-p1-12.pdf",
+   "pack": "paid-packs/msk-ch2-p1.zip",
+   "member": "Lessons/L12_Hormonal_States_and_Bone_EN.pdf",
+   "bytes": 444428,
+   "sha256": "36ef76fc8d947daa774eb5e00bff0729255a6018fcd4cdd1b407532e6c22399b"
+  },
+  {
+   "name": "msk-ch2-p1-13.pdf",
+   "pack": "paid-packs/msk-ch2-p1.zip",
+   "member": "Lessons/L13_Calcium_Signalling_EN.pdf",
+   "bytes": 596724,
+   "sha256": "373b781008c99d3a8b39e638ee8379f843cdbcbfa80d66af5fb16907b39a49ab"
+  },
+  {
+   "name": "msk-ch2-p1-14.pdf",
+   "pack": "paid-packs/msk-ch2-p1.zip",
+   "member": "Lessons/L14_Low_and_High_Calcium_EN.pdf",
+   "bytes": 539819,
+   "sha256": "65650b93bf10f3e1f85b321e6828e3c11d5041ff9690b6fac2a6719b7249f7ac"
+  },
+  {
+   "name": "msk-ch2-p1-15.pdf",
+   "pack": "paid-packs/msk-ch2-p1.zip",
+   "member": "Lessons/L15_Feedback_and_Integration_EN.pdf",
+   "bytes": 452268,
+   "sha256": "d4ad473809b3548be5504ebd7646f385c77a9bf71ede227aa2d134ddfdaa7462"
+  },
+  {
+   "name": "msk-ch2-p1-16.pdf",
+   "pack": "paid-packs/msk-ch2-p1.zip",
+   "member": "Lessons/L16_Marrow_and_Bone_as_an_Organ_EN.pdf",
+   "bytes": 456852,
+   "sha256": "70ad5ebb8232abc274491e84fc084e0f343817c5e600ffae28e358e5970dcf7a"
+  },
+  {
+   "name": "msk-ch2-p1-17.pdf",
+   "pack": "paid-packs/msk-ch2-p1.zip",
+   "member": "Lessons/L17_Measuring_Bone_EN.pdf",
+   "bytes": 314869,
+   "sha256": "01499fc07a5da7ffb3e7a366c35848e910a6600fe76199272550b701577da3a0"
+  },
+  {
+   "name": "msk-ch2-p1-18.pdf",
+   "pack": "paid-packs/msk-ch2-p1.zip",
+   "member": "Lessons/L18_Teeth_Ear_and_Other_Calcified_Tissues_EN.pdf",
+   "bytes": 626898,
+   "sha256": "0edd1530fd7dbcbf3dbcfee299e778790e33d11cd95a110d5e6f7b1f3f276fce"
+  }
+ ]
+}

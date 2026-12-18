@@ -217,6 +217,11 @@ def main():
                     e["en"] = written[pos]
                     e["words_en"] = st[pos]["words"]
                     e.setdefault("words_ar", 0)
+                    # pages and bytes are part of the record too: on 17 Dec 2026 every pack
+                    # assembled before this line carried rows with no page count, so the
+                    # catalogue and the pack disagreed about how long a lesson was.
+                    e["pages"] = st[pos]["pages"]
+                    e["bytes"] = os.path.getsize(rows[pos - 1][1])
                     new.append(e)
                 data = json.dumps(new, ensure_ascii=False, indent=1).encode("utf-8")
             elif name == "manifest.json":
