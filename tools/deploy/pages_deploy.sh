@@ -222,6 +222,15 @@ if ! python3 "$HERE/check_merged_identity.py" --tree . --known "${MYE_KNOWN:-$(c
   echo "PUBLISH REFUSED: a part's merged_EN.pdf is not a merge of its own lessons (see the FAIL lines above)"; exit 31
 fi
 
+# 18 Dec 2026: the app used to call four Workers endpoints on every cold open (bot /config.json,
+# bot /ping, bot /pay/config, auth /api/pay/public). Three of them carry data that is the same for
+# every visitor, so this writes it into a static file the app reads from the HTTP cache. It fails
+# soft on a single unreachable source and refuses only when every source failed with nothing to
+# fall back on.
+if ! python3 "$HERE/gen_remote_config.py" --tree .; then
+  echo "PUBLISH REFUSED: remote-config.json could not be written (every source failed)"; exit 32
+fi
+
 if ! python3 "$HERE/check_practical_parity.py" --tree .; then
   echo "PUBLISH REFUSED: practical/d/*.json and practical/data.json disagree on a field a student sees"; exit 30
 fi

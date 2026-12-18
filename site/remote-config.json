@@ -1,0 +1,99 @@
+{
+ "ts": "2026-12-18T05:35:11Z",
+ "bc": null,
+ "banner": {
+  "show": false,
+  "ar": "",
+  "en": "",
+  "id": 1795670661935
+ },
+ "toggles": {
+  "games": true,
+  "boards": true,
+  "tajweed": true,
+  "webbot": true,
+  "calc": true,
+  "atlas": true,
+  "studio": true,
+  "prophets": true,
+  "horror": true,
+  "sakina": true,
+  "ctab": true,
+  "pgm": true
+ },
+ "links": {
+  "apk": "https://mye-med.pages.dev/apk/mye-med-android-9.0.93.apk",
+  "exe": "https://mye-med.pages.dev/exe/mye-med-windows-setup-9.0.86.exe"
+ },
+ "ext": {
+  "bannerSurf": [],
+  "maintSurf": [],
+  "tgx": {
+   "drugs": true,
+   "ecg": true,
+   "quran": true,
+   "aichat": true,
+   "dis": true,
+   "pg": true,
+   "qaudio": true,
+   "prayer": true
+  },
+  "tgxSurf": [],
+  "priceOff": false,
+  "drugNote": {
+   "ar": "",
+   "en": ""
+  },
+  "defFont": {
+   "ar": "",
+   "en": ""
+  },
+  "defLang": "",
+  "botOff": [],
+  "botOffMsg": "",
+  "minvS": {
+   "android": {
+    "ver": "",
+    "hard": false,
+    "url": ""
+   },
+   "windows": {
+    "ver": "",
+    "hard": false,
+    "url": ""
+   }
+  },
+  "feat": {
+   "on": true,
+   "ar": "المصحف والقراءات والاستماع وحلقات التحفيظ",
+   "en": "Mushaf, readings, listening and memorisation circles",
+   "tAr": "القرآن الكريم",
+   "tEn": "The Quran",
+   "url": "",
+   "go": "quran",
+   "surf": []
+  },
+  "sched": []
+ },
+ "paid": [],
+ "plans": {
+  "month": {
+   "price": 75,
+   "days": 30,
+   "ar": "شهر"
+  },
+  "term": {
+   "price": 350,
+   "days": 180,
+   "ar": "ترم"
+  },
+  "year": {
+   "price": 700,
+   "days": 365,
+   "ar": "سنة"
+  }
+ },
+ "note": "حوّل المبلغ على فودافون كاش ثم اضغط \"دفعت\" واكتب رقمك. بعد مراجعة التحويل يوصلك كود التفعيل.",
+ "wallet": "01554979577",
+ "instapay": ""
+}

@@ -3233,7 +3233,31 @@ function u8FromB64u(x){x=String(x).replace(/-/g,"+").replace(/_/g,"/");while(x.l
 const BELL_ON=`<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>`,BELL_OFF=`<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/><path d="M3 3l18 18" stroke="#ff2bd6"/></svg>`;
 function bcMode(){return !("serviceWorker" in navigator)||!("PushManager" in window)||!("Notification" in window)||!/^https?:$/.test(location.protocol)||/Electron|; wv\)/i.test(navigator.userAgent)}
 function bcBanner(txt){const old=document.getElementById("bc-ban");if(old)old.remove();const d=document.createElement("div");d.id="bc-ban";d.className="card";d.style.cssText="position:fixed;top:64px;inset-inline:12px;z-index:3000;padding:12px 14px;border:1px solid var(--accent);display:flex;gap:10px;align-items:center;justify-content:space-between;box-shadow:0 12px 40px rgba(0,0,0,.45)";d.innerHTML='<span style="font-size:14px;line-height:1.5">🔔 '+esc(txt)+'</span><button class="btn sec" style="padding:3px 10px">✕</button>';d.querySelector("button").onclick=()=>d.remove();document.body.appendChild(d);}
-async function bcCheck(){if(localStorage.mmBc==="0")return;try{const c=new AbortController();const tm=setTimeout(()=>c.abort(),5000);const r=await fetch("https://medmaster-bot.mye-med.workers.dev/config.json",{cache:"no-store",signal:c.signal});clearTimeout(tm);if(!r.ok)return;const j=await r.json();const bc=j&&j.bc;if(!bc||!bc.id)return;const seen=+localStorage.mmBcSeen||0;if(!seen&&Date.now()-bc.id>864e5){localStorage.mmBcSeen=bc.id;return}if(bc.id>seen){localStorage.mmBcSeen=bc.id;bcBanner(bc.text);try{if("Notification" in window&&Notification.permission==="granted")new Notification("MYE_N",{body:bc.text})}catch(e){}}}catch(e){}}
+/* 18 Dec 2026: /config.json was fetched twice per cold open (broadcast + remote config) with
+   cache:'no-store', two Worker calls for the same rarely-changing document. The deploy now
+   writes that document into the static snapshot at /data/remote-config.json, which Pages serves
+   with a long cache and stale-while-revalidate, so a cold open reads it from the HTTP cache and
+   a returning visitor pays nothing. One in-memory promise per page load, one localStorage copy
+   with a 10 minute freshness window, and the Worker stays the fallback if the file is missing. */
+var _rcfgP=null;
+function rcfgLoad(){
+  if(_rcfgP) return _rcfgP;
+  var KEY='mmRemoteCfg', now=Date.now();
+  try{ var st=JSON.parse(localStorage.getItem(KEY)||'null'); if(st&&st.ts&&now-st.ts<600000) return _rcfgP=Promise.resolve(st.v||{}); }catch(e){}
+  /* one promise for the parsed body: the page script may already have started it, and a
+     Response can only be read once, so the shared value is the JSON, not the response. */
+  var p0 = window.__mmRemoteP || (window.__mmRemoteP = fetch('/remote-config.json',{cache:'default'}).then(function(r){ if(!r.ok) throw 0; return r.json() }));
+  _rcfgP=p0.then(function(j){
+    try{ localStorage.setItem(KEY, JSON.stringify({ts:Date.now(),v:j})) }catch(e){}
+    return j;
+  }).catch(function(){
+    var c=new AbortController(); var t=setTimeout(function(){c.abort()},3500);
+    return fetch("https://medmaster-bot.mye-med.workers.dev/config.json",{signal:c.signal,cache:'no-store'})
+      .then(function(r){ clearTimeout(t); return r.ok?r.json():{} }).catch(function(){ clearTimeout(t); return {} });
+  });
+  return _rcfgP;
+}
+async function bcCheck(){if(localStorage.mmBc==="0")return;try{const c=new AbortController();const tm=setTimeout(()=>c.abort(),5000);const j=await rcfgLoad();clearTimeout(tm);const bc=j&&j.bc;if(!bc||!bc.id)return;const seen=+localStorage.mmBcSeen||0;if(!seen&&Date.now()-bc.id>864e5){localStorage.mmBcSeen=bc.id;return}if(bc.id>seen){localStorage.mmBcSeen=bc.id;bcBanner(bc.text);try{if("Notification" in window&&Notification.permission==="granted")new Notification("MYE_N",{body:bc.text})}catch(e){}}}catch(e){}}
 function bcStart(){if(window._bcT)return;window._bcT=setInterval(bcCheck,45000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)bcCheck()});window.addEventListener("focus",bcCheck);setTimeout(bcCheck,4000)}
 async function pushInit(){
  const b=document.getElementById("pushb");if(!b)return;
@@ -3351,7 +3375,7 @@ function ovrPartList(sid,chn,pkeys){
 function ovrPName(sid,chn,p){const po=ovrGet()["p:"+sid+"/"+chn+"/"+p]||{};return (lang==="ar"?(po.ar||po.en):(po.en||po.ar))||null}
 // ===== v8.7 remote config (admin panel) =====
 let RCFG=null;
-async function rcfgFetch(){try{const c=new AbortController();const t=setTimeout(()=>c.abort(),3500);const r=await fetch("https://medmaster-bot.mye-med.workers.dev/config.json",{signal:c.signal,cache:"no-store"});clearTimeout(t);if(r.ok)RCFG=await r.json()}catch(e){}try{const dl=RCFG&&RCFG.ext&&RCFG.ext.defLang;if(dl==="ar"||dl==="en")localStorage.mmDefLang=dl;else if(RCFG)localStorage.removeItem("mmDefLang");if(!localStorage.mmUiLang){const nl=ARV.has(view&&view.p)?"ar":uiLang();if(nl!==lang){lang=nl;apply()}}}catch(e){}try{ovrApply()}catch(e){}rcfgApply();if(typeof view!=="undefined"&&view&&view.p)try{render()}catch(e){}}
+async function rcfgFetch(){try{const j=await rcfgLoad();if(j&&Object.keys(j).length)RCFG=j}catch(e){}try{const dl=RCFG&&RCFG.ext&&RCFG.ext.defLang;if(dl==="ar"||dl==="en")localStorage.mmDefLang=dl;else if(RCFG)localStorage.removeItem("mmDefLang");if(!localStorage.mmUiLang){const nl=ARV.has(view&&view.p)?"ar":uiLang();if(nl!==lang){lang=nl;apply()}}}catch(e){}try{ovrApply()}catch(e){}rcfgApply();if(typeof view!=="undefined"&&view&&view.p)try{render()}catch(e){}}
 
 function rcfgVerLt(a,b){const x=String(a).split(".").map(Number),y=String(b).split(".").map(Number);for(let i=0;i<3;i++){if((x[i]||0)!==(y[i]||0))return(x[i]||0)<(y[i]||0)}return false}
 function rcfgVer(){var m=/mye-med\/(\d+\.\d+\.\d+)/i.exec(navigator.userAgent||"");return m?m[1]:APP_VER}
@@ -3403,6 +3427,9 @@ function bidiFix(root){try{var SEL="p,div,small,li,h3,h4,span,td,b,section,dd,dt
 window.__bidiFix=bidiFix;
 function syncPageClass(){try{var v=(typeof view!=="undefined")?view:null;var q=v&&v.p;document.body.classList.toggle("searchpage",q==="search");document.body.classList.toggle("chpage",q==="ch");document.body.classList.toggle("subpage",q==="sub");document.body.classList.toggle("quranpage",q==="quran");document.body.classList.toggle("aisetpage",q==="aiset")}catch(e){}}
 async function render(){
+ /* 17 Dec 2026: the coach module is wired behind the mmCoach flag; with the flag off this
+    line costs one property lookup and nothing else. */
+ if(view&&view.p==="coach"&&window.__coachUI){try{window.__coachUI();return}catch(e){}}
  try{packSheetClose();document.querySelectorAll(".qsheet,.psheet,#prSheet,#dsh").forEach(e=>e.remove());document.body.style.overflow=""}catch(e){}
  try{window.MYEPractical&&window.MYEPractical.close&&window.MYEPractical.close()}catch(e){}
  try{syncPageClass()}catch(e){}
@@ -5762,7 +5789,18 @@ async function _siteVer(){try{const j=await vjson();return String(j.version||"")
 /*MESTATS*/const ME_BOT="https://medmaster-bot.mye-med.workers.dev";
 function meKind(){const u=navigator.userAgent||"";return (window.Capacitor||window.MyeAndroid)?"app":/Electron/i.test(u)?"win":"site"}
 function meDid(){let id=localStorage.mye_did;if(!id){id=[...crypto.getRandomValues(new Uint8Array(12))].map(b=>b.toString(16).padStart(2,"0")).join("");localStorage.mye_did=id}return id}
-function mePing(){try{if(navigator.webdriver)return;const day=new Date().toISOString().slice(0,10);if(localStorage.mye_ping===day+meKind())return;fetch(ME_BOT+"/ping",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({id:meDid(),k:meKind(),v:typeof APP_VER!=="undefined"?APP_VER:"",l:lang})}).then(r=>{if(r.ok)localStorage.mye_ping=day+meKind()}).catch(()=>{})}catch(e){}}
+function mePing(){ /* 18 Dec 2026: the daily device ping is telemetry, so it waits until the app is
+   interactive instead of competing with the first paint for a Worker slot. */
+  var run=function(){try{if(navigator.webdriver)return;const day=new Date().toISOString().slice(0,10);if(localStorage.mye_ping===day+meKind())return;fetch(ME_BOT+"/ping",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({id:meDid(),k:meKind(),v:typeof APP_VER!=="undefined"?APP_VER:"",l:lang})}).then(r=>{if(r.ok)localStorage.mye_ping=day+meKind()}).catch(()=>{})}catch(e){}};
+  /* never during a cold open: 20 seconds of idle, or the first thing the student touches,
+     whichever comes first. A quick open-and-close then costs no Worker call at all. */
+  var fired=false, once=function(){ if(fired) return; fired=true; run();
+    window.removeEventListener('pointerdown',once); window.removeEventListener('keydown',once); window.removeEventListener('touchstart',once); };
+  setTimeout(once,20000);
+  window.addEventListener('pointerdown',once,{passive:true});
+  window.addEventListener('keydown',once,{passive:true});
+  window.addEventListener('touchstart',once,{passive:true});
+}
 function signupHTML(){const ar=lang==="ar";const done=localStorage.mye_signup;
  return `<div class="row"><button class="btn sec" id="back">← ${t("back")}</button></div>`+crumbs([[t("home"),{p:"home"}],[ar?"تسجيل بياناتك (اختياري)":"Sign up (optional)"]])+`<h2>📝 ${ar?"تسجيل بياناتك (اختياري)":"Sign up (optional)"}</h2>
  <p class="note">${ar?"التسجيل اختياري تمامًا، والتطبيق يعمل كامل بدونه. بنحفظ فقط ما تكتبه هنا: الاسم، وتليفون أو إيميل لو حبيت. نستخدمها للتواصل معك بخصوص التطبيق فقط ولا نبيعها ولا نشاركها. تقدر تطلب حذفها في أي وقت من المطور. بيانات الاستخدام الأخرى مجهولة (رقم عشوائي للجهاز ونسخة التطبيق واللغة، مرة في اليوم) ولا تحتوي أي اسم أو تليفون.":"Signing up is fully optional and the app works the same without it. We only store what you type here: your name, and a phone or email if you choose. We use it only to contact you about the app and never sell or share it. You can ask the developer to delete it at any time. Other usage data is anonymous (a random device number, app version and language, once a day) and contains no name or phone."}</p>
@@ -6208,4 +6246,9 @@ document.addEventListener("click",function(e){
   }
   window.__mmDLVerify=verify;
   try{ if(document.readyState==="complete") setTimeout(verify,600); else window.addEventListener("load",function(){ setTimeout(verify,600) }); }catch(e){}
+/* 17 Dec 2026: the coach module (js/coach.js) needs the app's own index, module and lesson
+   tables, which are top-level bindings and not on window. These two accessors are the whole
+   surface it gets, and only js/coach-wire.js calls them, only when the flag is on. */
+window.__coachEnv=function(){try{return {store:localStorage,now:new Date(),index:PACKIDX,modules:ALL_MODULES,lessons:LESSONS}}catch(e){return null}};
+window.__coachView=function(){try{return view}catch(e){return null}};
 })();

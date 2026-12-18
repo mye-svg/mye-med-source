@@ -832,7 +832,7 @@ const QLINKS={5:[["خلاد عن حمزة","https://archive.org/details/khalaad-
    sync. If the app is running, the pill is the way an update is offered. */
 if(sb&&b&&sb!==b&&typeof saveMeta!=="function"){var t=+(sessionStorage.getItem("mmHeal")||0);if(Date.now()-t>60000){sessionStorage.setItem("mmHeal",String(Date.now()));location.replace(location.pathname+"?b="+encodeURIComponent(B)+location.hash);}}}catch(e){}},1500);}catch(e){}})();</script>
 <script src="/js/trial.js?v=6"></script>
-<script src="/js/map-panel.js?v=1"></script><script src="/js/app.js?v=72030033" onerror="window.__bundleFail=1"></script><script src="/js/player-ui.js?v=1"></script>
+<script src="/js/map-panel.js?v=1"></script><script src="/js/app.js?v=72030033" onerror="window.__bundleFail=1"></script><script>/* coach: loaded only when the mmCoach flag is on, so a flag that is off costs zero bytes. */(function(){try{var on=localStorage.getItem("mmCoach")==="1"||/[?&]coach=1\b/.test(location.search);if(!on)return;var a=document.createElement("script");a.src="/js/coach.js?v=2";a.onload=function(){var b=document.createElement("script");b.src="/js/coach-wire.js?v=3";document.head.appendChild(b)};a.onerror=function(){};document.head.appendChild(a)}catch(e){}})();</script><script src="/js/player-ui.js?v=1"></script>
 <script id="mmBootGuard">(function(){var K="mmboot:"+location.pathname,T0K="mmboot0:"+location.pathname,t0=0;try{t0=+sessionStorage.getItem(T0K)||0;if(!t0){t0=Date.now();sessionStorage.setItem(T0K,String(t0))}}catch(_){t0=Date.now()}function show(){var b=document.getElementById("mmBootB"),t=document.getElementById("mmBootT");if(b)b.style.display="inline-block";if(t)t.innerHTML="مش قادر أحمّل التطبيق (شبكة ضعيفة). دوس إعادة تحميل / Tap Reload"}function arm(){if(typeof saveMeta==="function")return;var ms=8000-(Date.now()-t0);if(ms<0)ms=0;setTimeout(function(){if(typeof saveMeta!=="function")show()},ms)}function fix(){var tried=false;try{tried=!!sessionStorage.getItem(K);sessionStorage.setItem(K,"1")}catch(_){}if(tried)return;var s=document.createElement("script");s.src="js/app.js";s.onload=function(){setTimeout(function(){if(typeof saveMeta!=="function")show()},4000)};s.onerror=function(){show()};document.head.appendChild(s)}setTimeout(function(){if(typeof saveMeta==="function")return;if(window.__bundleFail)fix()},2000);arm();setTimeout(function(){if(typeof saveMeta==="function"){try{sessionStorage.removeItem(K);sessionStorage.removeItem(T0K)}catch(_){}}},9000);window.addEventListener("error",function(){if(typeof saveMeta!=="function")arm()},true)})();</script><div class="dov" id="dov"></div><div class="drawer" id="drawer"><div class="dhead"><b>☰ MYE_N</b><button class="ib" id="dclose">✕</button></div><div id="mlist"></div></div><script>
 
 
@@ -3627,6 +3627,23 @@ function hzNext(){
   try{window.__mmPaid=(cfg.paid||[]).slice()}catch(e){}
   try{cfg.paid=(cfg.paid||[])}catch(e){}
   function fetchCfg() {
+    /* 18 Dec 2026: paid sections, plans and the wallet number are the same for every visitor, so
+       they come from the static snapshot the deploy writes (/data/remote-config.json, cached with
+       stale-while-revalidate) instead of two Worker calls on every cold open. The live Worker is
+       asked only when the answer can differ per student - a signed-in caller's own access - which
+       happens at sign-in or when a paid part is opened, not here. */
+    var st = jget(K1);
+    if (st && st.ts && (Date.now() - st.ts) < 5 * 60 * 1000) { cfg = st; try { window.__mmPaid = (cfg.paid || []).slice() } catch (e) { } return Promise.resolve(cfg); }
+    return (window.__mmRemoteP = window.__mmRemoteP || fetch('/remote-config.json', { cache: 'default' }).then(function (r) { if (!r.ok) throw 0; return r.json() })).then(function (j) {
+      if (j && (j.paid || j.plans)) {
+        cfg = { paid: (j.paid || []), plans: j.plans || null, wallet: j.wallet || '', instapay: j.instapay || '', note: j.note || '', ts: Date.now(), ok: true };
+        jset(K1, cfg);
+        try { window.__mmPaid = (cfg.paid || []).slice() } catch (e) { }
+      }
+      return cfg;
+    }).catch(function () { return legacyCfg(); });
+  }
+  function legacyCfg() {
     var _a = auth(); return fetch(API + '/pay/config', { cache: 'no-store', headers: _a ? { Authorization: 'Bearer ' + _a.token } : {} }).then(function (r) { return r.json() }).then(function (j) { if (j && j.ok) { cfg = { paid: (j.paid||[]), plans: j.plans, wallet: '', instapay: '', note: j.note, ts: Date.now(), ok: true }; jset(K1, Object.assign({}, cfg, { wallet: '', instapay: '' })); try{window.__mmPaid=(cfg.paid||[]).slice()}catch(e){} } return cfg }).then(function (c) {
       return fetch('https://mye-med-auth.mye-med.workers.dev/api/pay/public', { cache: 'no-store' }).then(function (r) { return r.json() }).then(function (p) { if (p && p.wallet) { cfg.wallet = p.wallet; cfg.instapay = p.instapay || cfg.instapay || ''; if (p.note && !cfg.note) cfg.note = p.note } return cfg }).catch(function () { return c });
     }).catch(function () { cfg.ok = false; return cfg });
@@ -4663,7 +4680,7 @@ else window.addEventListener("load",function(){setTimeout(prefetch,300)},{once:t
  setInterval(fix,1500);setTimeout(fix,900);
 })();
 </script>
-<script>(function(){try{var h=(location.hash||'').toLowerCase(),q=(location.search||'').toLowerCase();if(h==='#home'||q.indexOf('home=1')>=0){localStorage.removeItem('mmResume');localStorage.removeItem('mmLast');addEventListener('load',function(){setTimeout(function(){try{window.go({p:'home'})}catch(e){}},300)})}}catch(e){}})();</script><script>try{if(new URLSearchParams(location.search).get("p")==="auth"){var _n=0,_iv=setInterval(function(){try{if(typeof go==="function"){go({p:"auth"});clearInterval(_iv)}}catch(e){}if(++_n>40)clearInterval(_iv)},250)}}catch(e){}</script>
+<script>(function(){try{var h=(location.hash||'').toLowerCase(),q=(location.search||'').toLowerCase();if(h==='#home'||q.indexOf('home=1')>=0){localStorage.removeItem('mmResume');localStorage.removeItem('mmLast');addEventListener('load',function(){setTimeout(function(){try{window.go({p:'home'})}catch(e){}},300)})}}catch(e){}})();</script><script>try{if(new URLSearchParams(location.search).get("pay")==="1"){location.replace("/sub")}}catch(e){}</script><script>try{if(new URLSearchParams(location.search).get("p")==="auth"){var _n=0,_iv=setInterval(function(){try{if(typeof go==="function"){go({p:"auth"});clearInterval(_iv)}}catch(e){}if(++_n>40)clearInterval(_iv)},250)}}catch(e){}</script>
 
 <script id="mmBadge">
 (function(){
@@ -4830,4 +4847,31 @@ window.addEventListener("load",function(){setTimeout(num,500)});
 
 
 <script src="/js/err.js" defer></script>
-</body></html>
+<style>/* 17 Dec 2026: the top bar holds nine controls; on a phone they add up to 448px inside a 360px screen, so in RTL the menu and the bell were cut off at the right edge and the wordmark sat entirely off screen. The owner asked for one row and for the two reader-preference buttons (text size and font) to come off the header, which frees 88px. Nothing wraps: the wordmark is dropped, #fzp and #fnt are hidden on phones only, the remaining seven keep their full 44px targets, and everything stays inside the viewport at 360 and 390. */
+@media (max-width:480px){html:root:root body header{flex-wrap:nowrap!important;gap:3px!important;padding:6px!important}html:root:root body header .brand{display:none!important}html:root:root body header #fzp,html:root:root body header #fnt{display:none!important}}</style>
+<style id="hdrArr3">/* 17 Dec 2026: the owner picked this arrangement of the seven controls the phone header shows. Order only - the icons, the colours, the chip and the 44px targets are untouched. Everything else (menu, check-for-updates, language) sits at one end, navigation (layout, tabs) in the middle, and his own state and what is waiting for him (streak chip, bell) at the end his thumb rests on. The header keeps a left-to-right flow in Arabic too - it does not mirror - so the same physical order is used in both languages, which is what keeps the chip and the bell on the thumb side when the app is in Arabic. Phone only: 480px and below, one row, seven 44px targets inside 360px and 390px with nothing clipped. */
+@media (max-width:480px){
+html:root:root:root:root body header{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;
+  height:58px!important;min-height:58px!important;box-sizing:border-box!important;padding:0 4px!important;gap:2px!important}
+html:root:root:root:root body header>#lyb,html:root:root:root:root body header>#mtabb,
+html:root:root:root:root body header>#updb,html:root:root:root:root body header>#lang,
+html:root:root:root:root body header>#pushb,html:root:root:root:root body header>#menub{
+  flex:0 0 44px!important;width:44px!important;min-width:44px!important;max-width:44px!important;
+  height:44px!important;min-height:44px!important;padding:0!important;margin:0!important;
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important}
+html:root:root:root:root body header>#gchip{flex:0 0 auto!important;width:auto!important;height:44px!important;
+  min-height:44px!important;padding:0 8px!important;margin:0 2px!important;display:inline-flex!important;
+  align-items:center!important;justify-content:center!important;gap:4px!important;box-sizing:border-box!important}
+html:root:root:root:root body header>#menub{order:1;margin-right:2px!important}
+html:root:root:root:root body header>#updb{order:2}
+html:root:root:root:root body header>#lang{order:3;margin-right:2px!important}
+html:root:root:root:root body header>#lyb{order:4}
+html:root:root:root:root body header>#mtabb{order:5;margin-right:2px!important}
+html:root:root:root:root body header>#gchip{order:6}
+html:root:root:root:root body header>#pushb{order:7;margin-left:auto!important}
+}
+</style>
+<script>/* 17 Dec 2026: text size and font came off the phone header at the owner's request to get the bar onto one row. Both controls still exist in the DOM; these two rows in the menu open the same popovers the header buttons opened, because #fzpop positions itself from the header, not from the button, so a synthetic click lands in the right place. */
+(function(){function lang(){return (document.documentElement.dir==="rtl")||(document.documentElement.lang||"").indexOf("ar")===0}function fire(id){var b=document.getElementById(id);if(!b)return false;b.click();return true}function add(){ var l=document.getElementById("mlist");if(!l||!l.children.length)return; if(l.querySelector("[data-mmtools]"))return; var ar=lang(); var d=document.createElement("div");d.className="mdl";d.setAttribute("data-mmtools","1"); d.innerHTML='<div class="mt">'+(ar?"القراءة":"Reading")+'</div>'  +'<button class="mpill" data-mmtool="size" type="button"><span class="mi">Aa</span><span>'+(ar?"حجم الخط":"Text size")+'</span></button>'  +'<button class="mpill" data-mmtool="font" type="button"><span class="mi">Aع</span><span>'+(ar?"الخط":"Font")+'</span></button>'; l.appendChild(d); d.querySelector('[data-mmtool="size"]').onclick=function(e){e.preventDefault();fire("fzp")}; d.querySelector('[data-mmtool="font"]').onclick=function(e){e.preventDefault();fire("fnt")};}function boot(){var l=document.getElementById("mlist");if(!l)return setTimeout(boot,300); new MutationObserver(add).observe(l,{childList:true});add()}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot);else boot();})();</script>
+<script>/* 17 Dec 2026: the /sub link sits in the page flow as the last child of #app, so it never floats over a lesson row. It is re-placed after each render because the app replaces #app children on navigation. */
+(function(){function place(){var app=document.getElementById("app");if(!app)return;var a=document.getElementById("sublink");if(!a){a=document.createElement("a");a.id="sublink";a.href="/sub";a.textContent="الاشتراك";a.style.cssText="display:block;margin:18px auto 10px;width:max-content;background:#141a24;border:1px solid rgba(200,252,60,.45);color:#e8edf5;font:600 13px/1 -apple-system,system-ui,sans-serif;padding:10px 18px;border-radius:999px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.35)";}if(app.lastElementChild!==a)app.appendChild(a);}if(document.readyState!=="loading")place();else addEventListener("DOMContentLoaded",place);try{new MutationObserver(function(){place()}).observe(document.getElementById("app")||document.body,{childList:true});}catch(e){}})();</script></body></html>
