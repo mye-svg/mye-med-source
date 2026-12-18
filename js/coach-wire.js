@@ -99,7 +99,7 @@
       card.className = 'card';
       card.style.cssText = 'margin:14px;border-radius:0';
       card.innerHTML = '<h3 style="margin:0 0 6px">المشرف</h3>' +
-        '<div class="note" data-cline style="margin:0 0 10px;font-size:13px;line-height:1.5"></div>' +
+        '<div class="cch-hint" data-cline style="margin:0 0 10px"></div>' +
         '<button class="cch-cta" data-copen>اسأله عن خطتك</button>';
       var app = $('app');
       if (!app) return;
@@ -385,6 +385,7 @@
     var app = $('app');
     if (!app) return setTimeout(boot, 400);
     mo.observe(app, { childList: true, subtree: false });
+    ensureCss();
     homeCard();
     loadPlanPage();
   }
