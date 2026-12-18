@@ -3345,6 +3345,16 @@ function ovrApply(){
  fix(DATA,_SRC.DATA);fix(ROUNDS,_SRC.ROUNDS);
  ALL_MODULES.length=0;DATA.concat(ROUNDS).forEach(m=>ALL_MODULES.push(m));
 }
+function applyChCache(){
+  try{
+    const c=JSON.parse(localStorage.mmChExtra||"{}");
+    (ALL_MODULES||[]).forEach(m=>(m.s||[]).forEach(x=>{
+      const a=c[x.id];if(!a||!a.length)return;
+      for(let i=x.c.length;i<a.length;i++)x.c.push([a[i][0],a[i][1]]);
+    }));
+    return true;
+  }catch(e){return false}
+}
 function syncChapters(sid, idx){
   // A subject's chapter list used to be a hand-written array (CH_CHEST has four entries),
   // so a published fifth chapter existed, served, had rows and could not be tapped: the
@@ -3364,6 +3374,10 @@ function syncChapters(sid, idx){
       const t=String(ch.title_en||ch.title||ch.name||"").trim();
       sub.c.push([t||("Chapter "+n), t||("Chapter "+n)]);
     }
+    // 18 Dec 2026: the heal used to land AFTER the first paint, so a student saw the literal's
+    // count until the index resolved - the 55 that is really 56. Keep what the index taught us and
+    // re-apply it at boot before render(), so no screen ever paints a pre-heal number again.
+    try{const c=JSON.parse(localStorage.mmChExtra||"{}");c[sid]=sub.c.map(x=>[x[0],x[1]]);localStorage.mmChExtra=JSON.stringify(c)}catch(e){}
     return true;
   }catch(e){return false}
 }
@@ -6013,7 +6027,7 @@ document.getElementById("dov").onclick=closeMenu;
 document.getElementById("menub").setAttribute("aria-label","menu");
 document.getElementById("lang").addEventListener("click",()=>setTimeout(buildMenu,0))});
 
-pwaManifest();apply();openDB().then(d=>{db=d;authFromUrl();render();
+pwaManifest();apply();openDB().then(d=>{db=d;authFromUrl();try{applyChCache()}catch(e){}render();
  // A module tile printed a chapter count from the hand-written array, so chest advertised
  // four while the subject view, which now derives its list from the served index, showed five.
  // Heal every subject's list once at boot, before anything counts it.
