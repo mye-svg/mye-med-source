@@ -55,6 +55,16 @@ The order matters: the apps must be able to accept the new key **before** the si
 with it. Until the new builds are installed, the old apps refuse a new-key manifest — which is the
 state they are already in, so nothing regresses while it waits.
 
+Two decisions taken on 18 Dec 2026, both forced by the four pins:
+
+- **versionCode goes past whatever is installed** (9.0.96 at the time of writing), so the manual
+  install is the only tap: a build that then offers an update on top of itself is a second tap for
+  no reason.
+- **Windows ships in the same release.** The toast that started this was the Android app, but that
+  only says where it was noticed: once the manifest is signed with the new key, any surface still
+  pinning `27df86af…` rejects it, so Windows with the old pin stops updating the moment the
+  manifest is re-signed.
+
 ```bash
 # 1. new key, passphrase-encrypted, passphrase straight into the vault
 openssl genpkey -algorithm RSA -pkeyopt rsa_keygen_bits:3072 -out /tmp/nk.pem
