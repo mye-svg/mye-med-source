@@ -98,9 +98,9 @@
       card.id = 'coachCard';
       card.className = 'card';
       card.style.cssText = 'margin:14px;border-radius:0';
-      card.innerHTML = '<h3 style="margin:0 0 6px">المشرف · Coach</h3>' +
+      card.innerHTML = '<h3 style="margin:0 0 6px">المشرف</h3>' +
         '<div class="note" data-cline style="margin:0 0 10px;font-size:13px;line-height:1.5"></div>' +
-        '<button class="btn" data-copen>افتح المشرف</button>';
+        '<button class="cch-cta" data-copen>اسأله عن خطتك</button>';
       var app = $('app');
       if (!app) return;
       app.appendChild(card);
@@ -120,7 +120,7 @@
   var CSS = '' +
     '.cch{max-width:760px;margin:0 auto;padding:6px 2px 24px}' +
     '.cch-top{display:flex;align-items:center;gap:10px;margin:0 0 14px}' +
-    '.cch-back{border:1px solid #1b1a20;border-radius:999px;padding:7px 14px;font-size:13px;background:transparent;color:#f3f3f2;font-family:inherit;cursor:pointer}' +
+    '.cch-back{border:1px solid #2a2830 !important;border-radius:999px;padding:7px 14px;font-size:13px;background:#141319 !important;color:#f3f3f2 !important;font-family:inherit;cursor:pointer;line-height:1.2}' +
     '.cch-title{font-size:19px;font-weight:700;color:#c8fc3c}' +
     '.cch-card{border:1px solid #1b1a20;border-radius:12px;padding:14px 15px;margin:0 0 12px;background:rgba(255,255,255,.012)}' +
     '.cch-hint{font-size:12.5px;color:#8d8b86;line-height:1.8;margin-bottom:10px}' +
@@ -129,7 +129,8 @@
     '.cch-row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end;margin-top:10px}' +
     '.cch-field{display:flex;flex-direction:column;gap:5px;flex:1;min-width:150px}' +
     '.cch-field span{font-size:11.5px;color:#8d8b86}' +
-    '.cch-go{border:1px solid #c8fc3c;color:#c8fc3c;background:transparent;border-radius:999px;padding:10px 20px;font-size:14px;font-weight:600;font-family:inherit;cursor:pointer}' +
+    '.cch-go{border:1px solid #c8fc3c !important;color:#c8fc3c !important;background:transparent !important;border-radius:999px;padding:10px 20px;font-size:14px;font-weight:600;font-family:inherit;cursor:pointer}' +
+    '.cch-cta{border:1px solid #c8fc3c !important;background:#c8fc3c !important;color:#0b0b0d !important;border-radius:999px;padding:9px 18px;font-size:13.5px;font-weight:700;font-family:inherit;cursor:pointer;line-height:1.3}' +
     '.cch-msg{margin-top:10px;font-size:13px;color:#f4d97a;line-height:1.7}' +
     '.cch-verdict{font-size:14px;line-height:1.8;color:#c8fc3c;margin-bottom:10px}' +
     '.cch-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px}' +
@@ -201,9 +202,9 @@
   }
 
   function head(title) {
-    return '<div style="display:flex;align-items:center;gap:10px;margin:0 0 12px">' +
-      '<button class="btn sec" id="cBack">← رجوع</button>' +
-      '<h2 style="margin:0;font-size:19px">' + esc(title) + '</h2></div>';
+    return '<div class="cch-top">' +
+      '<button class="cch-back" id="cBack">← رجوع</button>' +
+      '<div class="cch-title">' + esc(title) + '</div></div>';
   }
 
   function bindBack() {
@@ -349,7 +350,7 @@
     all.push(p);
     savePlans(all);
     screen(head('المشرف · خطة') + surveyBlock(sv) + planBlock(p) +
-      '<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn sec" id="cAgain">خطة تانية</button></div>' +
+      '<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="cch-back" id="cAgain">خطة تانية</button></div>' +
       '<div class="note" style="font-size:12px;opacity:.6;margin-top:12px">الخطة محفوظة في المشرف، وهتلاقيها هنا كل مرة تفتحه. معدل السرعة مش معروض هنا لأنه تقدير.</div>');
     bindBack();
     $('cAgain').onclick = function () { renderForm(''); };
@@ -362,7 +363,7 @@
       var sv = {};
       try { sv = C().survey(env()) || {}; } catch (e) { sv = {}; }
       screen(head('المشرف · خطة') + surveyBlock(sv) + planBlock(p) +
-        '<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn sec" id="cAgain">خطة جديدة</button></div>');
+        '<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="cch-back" id="cAgain">خطة جديدة</button></div>');
       bindBack();
       $('cAgain').onclick = function () { renderForm(''); };
       return;
