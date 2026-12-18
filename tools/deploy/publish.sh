@@ -221,6 +221,10 @@ if [ "$STAGE" = "merge" ] || [ "$STAGE" = "all" ]; then
   # shards. Until the generator is in place the merge step still maintains the index, so it is the
   # one caller allowed to write it - the four tools that used to write it directly now refuse
   # without this flag (tools/index/guard.py).
+  # EXPIRES WHEN THE GENERATOR LANDS: this export is the one allowance for a tool to write
+  # content-index.json. Delete this line in the same change that lands the generator, and say so
+  # to main - do not leave it behind, or the writer and the generator will fight with a flag in
+  # front of it. See tools/index/guard.py for the same note.
   export MYE_INDEX_WRITE=1
   if ! MYE_PUBLISH_RUN=1 bash "$HERE/pages_deploy.sh" "$MIRROR" mye-med --merge-only; then
     echo "PUBLISH REFUSED: a changed pack's merged document could not be rebuilt"; exit 27

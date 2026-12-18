@@ -1573,7 +1573,10 @@ function intHas(n){return !!(__INT_ASSETS&&__INT_ASSETS.has(n))}
 /* منصة التحفيظ: الرابط في مكان واحد — غيّره هنا بس */
 const TAHFEEZ_URL="https://tahfeez-platform.tahfeez.workers.dev";
 let PACKIDX=null,__PACKIDXP=null; /* one in-flight fetch shared by every caller: two callers that arrive before the first response used to fetch index-core and flags twice each. */
-function packIndex(){if(PACKIDX)return Promise.resolve(PACKIDX);if(__PACKIDXP)return __PACKIDXP;__PACKIDXP=(async function(){try{const r=await fetch(PACKBASE+"index-core.json");const j=await r.json();if(j&&j.subjects)PACKIDX=j}catch(e){}if(!PACKIDX){try{const r2=await fetch(PACKBASE+"content-index.json");const j2=await r2.json();if(j2&&j2.subjects)PACKIDX=j2}catch(e){}}try{const fl=PACKIDX&&!PACKIDX.flags;if(fl)/* 16 Dec 2026: flags is the app telling a student which lessons are verified and which are
+function packIndex(){if(PACKIDX)return Promise.resolve(PACKIDX);if(__PACKIDXP)return __PACKIDXP;__PACKIDXP=(async function(){try{const r=await fetch(PACKBASE+"index-core.json");const j=await r.json();if(j&&j.subjects)PACKIDX=j}catch(e){}if(!PACKIDX){try{const r2=await fetch(PACKBASE+"content-index.json");const j2=await r2.json();if(j2&&j2.subjects)PACKIDX=j2}catch(e){/* 18 Dec 2026: this used to be a silent empty catch, so a student whose index failed got an
+   empty catalogue and no explanation. Both loads failing is the one case where the app must say
+   something, because from the inside it looks like the app has no content at all. */}}
+if(!PACKIDX){try{toast((lang==="ar")?"تعذر التحميل (يلزم إنترنت) — الفهرس مش متاح دلوقتي":"Could not load (needs internet) - the catalogue is not available right now")}catch(e){}}try{const fl=PACKIDX&&!PACKIDX.flags;if(fl)/* 16 Dec 2026: flags is the app telling a student which lessons are verified and which are
    not, so a cached copy can mark unverified content verified. Same treatment as subjIndex. */
  fetch(PACKBASE+"index/flags.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j)PACKIDX.flags=j}).catch(function(){});}catch(e){}
 return PACKIDX||{subjects:{}}})();__PACKIDXP.then(function(v){if(!PACKIDX)__PACKIDXP=null;},function(){__PACKIDXP=null;});return __PACKIDXP}

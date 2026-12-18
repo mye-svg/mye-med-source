@@ -22,3 +22,14 @@ def require_index_write(tool, path):
         return True
     sys.stderr.write(MSG % (tool, path) + "\n")
     raise SystemExit(3)
+
+# ---------------------------------------------------------------------------------------------
+# EXPIRES WHEN THE GENERATOR LANDS. One allowance is outstanding and it is deliberate:
+#   tools/deploy/publish.sh exports MYE_INDEX_WRITE=1 around the merge stage, because
+#   merge_lessons.py still maintains content-index.json and there is no generator yet to do it.
+#   That is the ONLY place the flag is set. The moment a generator writes the index at publish
+#   time, that line in publish.sh must be DELETED, not left in place - a writer plus a generator
+#   with a flag in front of it is the same fight as a writer plus a generator, only harder to see.
+# Who removes it: whoever lands the generator, in the same change, and they report it to main
+# rather than assuming it happened. This note and the note in publish.sh are the two reminders.
+# ---------------------------------------------------------------------------------------------
