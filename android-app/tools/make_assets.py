@@ -110,9 +110,21 @@ def pull_previous_assets(apk):
                  if it.filename.startswith('assets/www/') and not it.is_dir()]
         if not names:
             die('the base APK carries no assets/www tree - wrong APK')
+        # A name can be both a file and a directory in the same zip: the shipped APKs carry a
+        # 4.8 KB page at assets/www/notes AND sixteen PDFs under assets/www/notes/. Writing both
+        # fails with FileExistsError, so the directory wins - the files inside it are the content,
+        # and the stray page is regenerated from the site anyway.
+        prefixes = set()
+        for it in names:
+            parts = it.filename.split('/')
+            for i in range(1, len(parts)):
+                prefixes.add('/'.join(parts[:i]))
         for it in names:
             rel = it.filename[len('assets/www/'):]
             if rel == 'index.html':
+                continue
+            if it.filename in prefixes:
+                print('base: skipped %s - a directory of that name carries the real files' % it.filename)
                 continue
             dest = os.path.join(OUT, rel)
             d = os.path.dirname(dest)
@@ -405,7 +417,14 @@ def main():
     pull_referenced(html, css_seen)
     pull_runtime_files()
     pull_check_list()
-    move_archive_payload_out()
+    # The payload normally rides the content archive instead of the APK. It may only leave the APK
+    # once the archive that ships actually carries it: measured on 18 Dec 2026 the live archive was
+    # 12 entries / 5.8 MB and carried none of these files, so a build made with the default would
+    # drop 7 files the site's own pages fetch. MYE_KEEP_ARCHIVE_PAYLOAD=1 keeps them in the APK.
+    if os.environ.get('MYE_KEEP_ARCHIVE_PAYLOAD') == '1':
+        print('archive: payload kept in the APK (MYE_KEEP_ARCHIVE_PAYLOAD=1); the live content archive does not carry it yet')
+    else:
+        move_archive_payload_out()
 
     payload = 0
     payload += write_payload('/practical/data.json', 'practical/data.json')
