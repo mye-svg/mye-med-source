@@ -2879,7 +2879,11 @@ function authDesk(ar){const g=document.getElementById("gsign");if(!g)return;
   if(_authPoll)clearInterval(_authPoll);let tries=0;
   _authPoll=setInterval(async()=>{tries++;if(!document.getElementById("g-ext-m")||tries>100){clearInterval(_authPoll);_authPoll=null;if(tries>100){const e=document.getElementById("g-ext-m");if(e)e.textContent=ar?"انتهت المهلة. جرّب تاني أو استخدم البريد الإلكتروني.":"Timed out. Try again or use email."}return}
    try{const r=await fetch(AUTH_BASE+"/api/auth/relay?n="+n);const j=await r.json();if(j&&j.ok&&j.token){clearInterval(_authPoll);_authPoll=null;authSave(j)}}catch(e){}},3000)}}
-function crumbs(a){return `<div class="crumbs">`+a.map(x=>x[1]?`<a data-go='${JSON.stringify(x[1])}'>${esc(x[0])}</a>`:esc(x[0])).join(" › ")+`</div>`}
+function crumbs(a){
+  // 18 Dec 2026 (register SCR-flash): an empty label still drew its separator, so a screen with no
+  // chapter name read "Home > > Flashcards". Drop the segment instead of printing a bare chevron.
+  const seg=a.filter(x=>x&&String(x[0]||"").trim()!=="");
+  return `<div class="crumbs">`+seg.map(x=>x[1]?`<a data-go='${JSON.stringify(x[1])}'>${esc(x[0])}</a>`:esc(x[0])).join(" › ")+`</div>`}
 function starBtn(k){return `<button class="star" data-fav="${esc(k)}" title="${t("fav")}">${meta.fav[k]?"⭐":"☆"}</button>`}
 function subProg(s,mid){const d=s.c.filter((c,i)=>meta.done[ck(mid,s.id,i)]).length;return d+` / ${s.c.length} ✓`}
 // ---- render ----
