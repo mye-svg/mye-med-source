@@ -47,6 +47,29 @@ def lesson_no(name):
     return int(m.group(1)) if m else None
 
 
+def member_title(z, member):
+    """A kept lesson's own title, so the line reads as a topic and not just a number."""
+    import fitz
+    try:
+        d = fitz.open(stream=z.read(member), filetype='pdf')
+        lines = [l.strip() for l in d[0].get_text('text').splitlines() if l.strip()]
+        d.close()
+    except Exception:
+        return '(title unreadable)'
+    keep = []
+    for l in lines[:5]:
+        low = l.lower()
+        if OLD_BRAND.lower() in low or NEW_BRAND.lower() in low or low.startswith('educational use'):
+            continue
+        if low.startswith('mye'):
+            continue
+        keep.append(l)
+    for l in keep:
+        if l.lower().startswith('lesson'):
+            return l[:110]
+    return ' '.join(keep)[:110] or '(no title on page 1)'
+
+
 def num_set(spec):
     out = set()
     for bit in (spec or '').replace(' ', '').split(','):
@@ -174,8 +197,10 @@ def main():
                         'pass as a full one'
                         % (len(built_nums), len(live_nums), fmt_set(kept), fmt_set(kept)))
     if kept:
-        print('KEEP %s left untouched: %s' % (fmt_set(kept), ', '.join(
-            'L%02d (%d pp)' % (n, live_lessons[n]['pages']) for n in sorted(kept))))
+        print('KEEP %s left untouched:' % fmt_set(kept))
+        for n in sorted(kept):
+            print('  L%02d  %2d pp  %s' % (n, live_lessons[n]['pages'],
+                                          member_title(z, live_lessons[n]['member'])))
         stale = [n for n in sorted(kept) if live_lessons[n]['old']]
         if stale:
             print('  WARNING: kept lesson(s) still carry "%s": %s' % (OLD_BRAND, fmt_set(stale)))
