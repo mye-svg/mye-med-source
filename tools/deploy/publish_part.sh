@@ -274,6 +274,12 @@ print("index     : row present (%d lessons, %d files)"
       % (len(e.get("lessons") or []), len(e.get("files") or [])))
 PY
 
+# 4c. the catalogue surfaces the pack alone does not update. A published pack with a stale
+# shard is a half-published part: pat ch3 p3 served 526 pages while the app's own row said 19,
+# every lesson row said 1 page and 2,841 bytes, and the two copies of content-index disagreed.
+python3 /tmp/src/tools/deploy/finish_part.py --tree "$TREE" --subject "$SUBJ" --chapter "$CH" \
+  --part "$PART" $APPLY | tail -4 || die "the catalogue could not be finished for $SUBJ/$CH/$PART"
+
 if [ "$PUBLISH" != "--publish" ]; then
   say ""
   say "REHEARSAL ONLY - nothing uploaded. Re-run with --publish to deploy."
