@@ -123,28 +123,51 @@ def main():
     for i, a in enumerate(sys.argv[1:]):
         if a == '--baseline':
             try:
-                baseline = set(json.load(open(sys.argv[i + 2])))
+                _b = json.load(open(sys.argv[i + 2]))
+                baseline = set(_b)
             except Exception as e:
                 print('publish_gate: --baseline could not be read (%s); refusing rather than guessing' % e)
                 return 2
     args = [a for a in sys.argv[1:] if not a.startswith('--') and not a.endswith('.json')]
     targets = []
+    prev_skipped = False
     for a in args:
         if os.path.isdir(a):
             for root, _, files in os.walk(a):
+                # 19 Dec 2026: packs/_prev-<date>/ holds a PREVIOUS deployment's copies. They are not
+                # live packs, and keying the baseline by filename made an old copy of int-med ch1 p1
+                # trip the ratchet for the live one that passes. They are skipped and counted, not
+                # judged - whether they belong in a deploy tree at all is a separate question.
+                if os.sep + '_prev' in root:
+                    prev_skipped = True
+                    continue
                 targets += [os.path.join(root, f) for f in sorted(files) if f.endswith('.zip')]
         else:
             targets.append(a)
     res = [gate(p) for p in targets]
     known = []
+    ratchet = []
     if baseline is not None:
-        known = [r for r in res if r['fail'] and os.path.basename(r['pack']) in baseline]
+        def bkey(path):
+            q = path.replace('\\', '/')
+            i = q.find('packs/')
+            return q[i + 6:] if i >= 0 else q
+        known = [r for r in res if r['fail'] and bkey(r['pack']) in baseline]
+        # THE RATCHET (19 Dec, from main): the baseline may only shrink. A baselined pack that now
+        # PASSES refuses the deploy until its name is removed - otherwise the list becomes a standing
+        # permission nobody revisits, and in three months nobody knows which entries are still true.
+        ratchet = [{'pack': r['pack'],
+                    'fail': [{'check': 'RATCHET',
+                              'why': 'baselined pack now PASSES - remove it from publish_gate_baseline.json'}]}
+                   for r in res if not r['fail'] and r.get('verdict') != 'skipped'
+                   and bkey(r['pack']) in baseline]
         res = [r for r in res if r not in known]
-    fails = [r for r in res if r['fail']]
+    fails = [r for r in res if r['fail']] + ratchet
     reports = [r for r in res if r['report'] and not r['fail']]
     skipped = [r for r in res if r.get('verdict') == 'skipped']
     summary = {
         'known_from_baseline': len(known),
+        'prev_dirs_skipped': prev_skipped,
         'packs_checked': len(res),
         'refused_lesson_copy': sum(1 for r in fails if any(f['check'] == 'A' for f in r['fail'])),
         'refused_abridged': sum(1 for r in fails if any(f['check'] == 'B' for f in r['fail'])),
@@ -153,6 +176,7 @@ def main():
         'publishable': len(res) - len(fails) - len(reports) - len(skipped),
         'skipped_not_a_part_pack': len(skipped),
         'failed_packs': [{'pack': r['pack'], 'why': r['fail']} for r in fails],
+        'baseline_entries_now_passing': len(ratchet),
         'verdict': 'REFUSE TREE' if fails else 'tree publishable',
     }
     print(json.dumps({'summary': summary, 'packs': res if len(res) <= 3 else None}, indent=1))
