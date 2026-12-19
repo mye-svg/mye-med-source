@@ -7,8 +7,9 @@ list stays true by staying small.
 
 ## 1. There is exactly one deployable tree, and it is /tmp/msk22
 
-A checkout of the repo has no `functions/`, so deploying from one removes every Pages
-Function: `/exe`, `/apk`, `/dl`, `/pf` all answer 404 while the deploy reports success.
+A checkout of the repo carried no `functions/` until 19 Dec 2026, so deploying from one
+removed every Pages Function. (A backup copy now lives in the repo - commit 46b7ae3 - but
+a checkout is still not a deployable tree, and the deploy path still ships the tree.) `/exe`, `/apk`, `/dl`, `/pf` all answer 404 while the deploy reports success.
 This nearly happened on 13 Dec. `tools/deploy/pages_deploy.sh` now refuses to run unless
 `functions/dl` and `_middleware.js` are present, and it cd's into the tree so wrangler
 resolves `functions/` from there.
@@ -139,3 +140,18 @@ never a change to an existing one. A client that validates size or file count to
 exactly those values; a new field cannot break an old client, a changed existing field can. And what
 the Android updater actually validates has to be read out of the APK before the field is added -
 "it probably checks the hash" is not a fact.
+
+## 13. Reading the shape of a result instead of the thing it measured
+
+Two failures in one night, opposite directions, one mistake.
+
+A check that had resolved nothing printed a passing line: "0 bad" was read as "0 checked",
+so a gate that never looked was reported as a gate that passed. Hours later,
+/packs/index/msk.json answering 302 to /dl/_blocked sat on a fault list as though it were a
+404 - the paid gate working exactly as designed, carried as a defect because the list could
+not tell "refused on purpose" from "missing".
+
+Before a result is called good or bad, say what it measured. Zero checked is not zero found.
+A 3xx on a paid path is the gate; a 404 is a hole. A count with no unit and no source is not
+evidence. When the number cannot be tied to a thing, the honest line is "not established",
+which is a place an answer is allowed to stay.
