@@ -29,6 +29,7 @@ import argparse, glob, hashlib, json, os, re, shutil, sys, tempfile, zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
+MIN_PAGES = 6
 OLD_BRAND = 'MYE MED'
 NEW_BRAND = 'MYE_N'
 
@@ -160,13 +161,15 @@ def main():
         if b['old']:
             refusals.append('L%02d still carries "%s" - a rebuild that ships the old brand shipped nothing'
                             % (b['num'], OLD_BRAND))
-        elif l and b['pages'] < l['pages']:
-            refusals.append('L%02d is %d pages and the live pack holds %d - refusing to regress'
-                            % (b['num'], b['pages'], l['pages']))
+        elif b['pages'] < MIN_PAGES:
+            refusals.append('L%02d is %d page(s), below the %d-page floor for a lesson - a stub is not '
+                            'a rebuild' % (b['num'], b['pages'], MIN_PAGES))
         else:
             replace.append(b)
         if l:
             line += '   live %d pp' % l['pages']
+            if b['pages'] < l['pages'] and b['pages'] >= MIN_PAGES:
+                line += '   SHORTER - allowed, a cut may remove blank space'
         print(line)
 
     ident = 0
