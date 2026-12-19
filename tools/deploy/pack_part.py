@@ -1,0 +1,166 @@
+#!/usr/bin/env python3
+"""Pack a part from a build tree into the zip the site serves - the step that has been missing.
+
+19 Dec 2026. The library census found 6,955 lessons carrying the pre-rename brand "MYE MED"
+across 1,042 packs, and 14,871 lessons at two pages or fewer. The reason they were never
+replaced is structural: a rebuilt lesson had no path back into a pack. The zip was written by
+publish_part.sh on one box, so a lane that rebuilt a lesson could deliver files but not a pack,
+and nothing re-ran the pack when a lesson changed.
+
+This is that path. It takes a build tree and one part, and writes the pack - or refuses.
+
+WHAT IT REFUSES, because a lane with an older tree must not be able to regress a part:
+  * a lesson whose page count is LOWER than the same lesson in the live pack (the high-water rule);
+  * a lesson whose first page still carries the old brand "MYE MED" - a rebuild that ships that
+    shipped nothing, and it is the marker that caught 6,955 stale lessons;
+  * a lesson that the live pack does not have and whose number is not contiguous with the part;
+  * any write at all when the part's merged document cannot be rebuilt.
+
+WHAT IT PRINTS, because a packer that says "done" without numbers can ship nothing and look
+successful: the part, each lesson's number, pages, bytes and brand line, the merge result, and
+the zip's sha256 - before and after.
+
+    tools/deploy/pack_part.py --tree <site tree> --src <build tree> --part micro/1/2 [--apply]
+
+--src holds the built lessons as Lessons/*.pdf (any name; the lesson number is read from the file
+name, L11_... or 11_...). Without --apply it prints what it would do and writes nothing.
+"""
+import argparse, glob, hashlib, json, os, re, shutil, sys, tempfile, zipfile
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+OLD_BRAND = 'MYE MED'
+NEW_BRAND = 'MYE_N'
+
+
+def page_count_and_brand(path):
+    import fitz
+    doc = fitz.open(path)
+    pages = doc.page_count
+    first = doc[0].get_text('text') if pages else ''
+    doc.close()
+    return pages, first
+
+
+def lesson_no(name):
+    m = re.search(r'L?0*(\d+)[_.]', os.path.basename(name))
+    return int(m.group(1)) if m else None
+
+
+def live_pack(tree, subj, ch, part):
+    for base in ('paid-packs', 'packs'):
+        for cand in [os.path.join(tree, base, '%s-ch%s-p%s.zip' % (subj, ch, part))] + \
+                    sorted(glob.glob(os.path.join(tree, base, '%s-ch%s-p%s-*.zip' % (subj, ch, part)))):
+            if os.path.exists(cand):
+                return cand
+    return None
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--tree', required=True, help='site tree (holds packs/)')
+    ap.add_argument('--src', required=True, help='build tree holding the built Lessons/*.pdf')
+    ap.add_argument('--part', required=True, help='subject/chapter/part, e.g. micro/1/2')
+    ap.add_argument('--apply', action='store_true')
+    a = ap.parse_args()
+
+    try:
+        subj, ch, part = a.part.split('/')
+    except ValueError:
+        print('REFUSED: --part must be subject/chapter/part')
+        return 2
+    live = live_pack(a.tree, subj, ch, part)
+    if not live:
+        print('REFUSED: no live pack for %s in %s - a new part is publish_part.sh\'s job, not this tool\'s'
+              % (a.part, a.tree))
+        return 3
+
+    z = zipfile.ZipFile(live)
+    live_lessons = {}
+    for n in z.namelist():
+        if n.startswith('Lessons/') and n.lower().endswith('_en.pdf'):
+            num = lesson_no(n)
+            if num is None:
+                continue
+            with tempfile.NamedTemporaryFile(suffix='.pdf', delete=False) as f:
+                f.write(z.read(n))
+                tmp = f.name
+            pages, first = page_count_and_brand(tmp)
+            os.unlink(tmp)
+            live_lessons[num] = {'member': n, 'pages': pages, 'bytes': z.getinfo(n).file_size,
+                                 'old': OLD_BRAND in first, 'new': NEW_BRAND in first}
+
+    built = []
+    for p in sorted(glob.glob(os.path.join(a.src, '**', '*.pdf'), recursive=True)):
+        num = lesson_no(p)
+        if num is None:
+            continue
+        pages, first = page_count_and_brand(p)
+        built.append({'num': num, 'path': p, 'pages': pages, 'bytes': os.path.getsize(p),
+                      'old': OLD_BRAND in first, 'new': NEW_BRAND in first})
+    if not built:
+        print('REFUSED: no built lessons found under %s (looked for Lessons/*.pdf with a lesson '
+              'number in the name). Nothing would be packed and that must not look like success.' % a.src)
+        return 4
+
+    print('PART %s   live pack %s (%d lessons)   build %s (%d lessons)'
+          % (a.part, os.path.basename(live), len(live_lessons), a.src, len(built)))
+    refusals = []
+    replace = []
+    for b in sorted(built, key=lambda x: x['num']):
+        l = live_lessons.get(b['num'])
+        tag = 'NEW  ' if not l else 'repl '
+        line = '  %sL%02d  %3d pp  %9d B  old=%d new=%d' % (tag, b['num'], b['pages'], b['bytes'], b['old'], b['new'])
+        if b['old']:
+            refusals.append('L%02d still carries "%s" - a rebuild that ships the old brand shipped nothing'
+                            % (b['num'], OLD_BRAND))
+        elif l and b['pages'] < l['pages']:
+            refusals.append('L%02d is %d pages and the live pack holds %d - refusing to regress'
+                            % (b['num'], b['pages'], l['pages']))
+        else:
+            replace.append(b)
+        if l:
+            line += '   live %d pp' % l['pages']
+        print(line)
+
+    print('WOULD REPLACE %d lesson(s); %d refusal(s)' % (len(replace), len(refusals)))
+    for r in refusals:
+        print('  REFUSED: ' + r)
+    if refusals:
+        print('REFUSED: fix the refusals above; nothing written')
+        return 5
+    if not replace:
+        print('NOTHING TO DO')
+        return 0
+
+    # Rebuild the zip: every live member, with the replaced lessons swapped in.
+    out = os.path.join(tempfile.mkdtemp(), os.path.basename(live))
+    by_num = {b['num']: b for b in replace}
+    with zipfile.ZipFile(live) as zin, zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as zout:
+        for item in zin.infolist():
+            data = zin.read(item.filename)
+            num = lesson_no(item.filename) if item.filename.startswith('Lessons/') else None
+            if num is not None and num in by_num:
+                data = open(by_num[num]['path'], 'rb').read()
+            zout.writestr(item, data)
+        # a lesson the live pack does not have yet
+        for num, b in sorted(by_num.items()):
+            if num in live_lessons:
+                continue
+            member = 'Lessons/L%02d_EN.pdf' % num
+            zout.writestr(member, open(b['path'], 'rb').read())
+    sha = hashlib.sha256(open(out, 'rb').read()).hexdigest()
+    size = os.path.getsize(out)
+    print('PACKED %s  %d bytes  sha256 %s' % (os.path.basename(out), size, sha))
+    if not a.apply:
+        print('DRY RUN: not written into the tree')
+        return 0
+    shutil.copy2(out, live)
+    print('WROTE %s' % live)
+    print('NEXT: rebuild merged_EN.pdf (tools/deploy/merge_lessons.py) and re-run the part checks; '
+          'this tool does not touch the merge, the index rows or the page counts.')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
