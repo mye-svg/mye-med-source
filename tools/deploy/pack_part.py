@@ -47,6 +47,23 @@ def lesson_no(name):
     return int(m.group(1)) if m else None
 
 
+def num_set(spec):
+    out = set()
+    for bit in (spec or '').replace(' ', '').split(','):
+        if not bit:
+            continue
+        if '-' in bit:
+            lo, hi = bit.split('-', 1)
+            out |= set(range(int(lo), int(hi) + 1))
+        else:
+            out.add(int(bit))
+    return out
+
+
+def fmt_set(nums):
+    return ','.join(str(n) for n in sorted(nums)) if nums else '(none)'
+
+
 def live_pack(tree, subj, ch, part):
     for base in ('paid-packs', 'packs'):
         for cand in [os.path.join(tree, base, '%s-ch%s-p%s.zip' % (subj, ch, part))] + \
@@ -62,6 +79,12 @@ def main():
     ap.add_argument('--src', required=True, help='build tree holding the built Lessons/*.pdf')
     ap.add_argument('--part', required=True, help='subject/chapter/part, e.g. micro/1/2')
     ap.add_argument('--apply', action='store_true')
+    ap.add_argument('--replace', default='',
+                    help='the lessons this build replaces, e.g. 1-7 or 1,2,3. Required when the build is '
+                         'shorter than the live pack, so a short build cannot pass as a full one.')
+    ap.add_argument('--keep', default='',
+                    help='the live lessons left exactly as they are, e.g. 8,9,10. Must name the complement '
+                         'of the build exactly.')
     a = ap.parse_args()
 
     try:
@@ -123,6 +146,40 @@ def main():
             line += '   live %d pp' % l['pages']
         print(line)
 
+    ident = 0
+    for b in replace:
+        l = live_lessons.get(b['num'])
+        if not l:
+            continue
+        if hashlib.sha256(open(b['path'], 'rb').read()).hexdigest() == \
+                hashlib.sha256(z.read(l['member'])).hexdigest():
+            ident += 1
+    print('IDENTICAL %d of %d replaced lesson(s) are byte-for-byte what the live pack already holds'
+          % (ident, len(replace)))
+
+    built_nums = {b['num'] for b in built}
+    live_nums = set(live_lessons)
+    kept = live_nums - built_nums
+    want_replace = num_set(a.replace)
+    want_keep = num_set(a.keep)
+    if want_replace and want_replace != built_nums:
+        refusals.append('--replace names %s but the build holds %s'
+                        % (fmt_set(want_replace), fmt_set(built_nums)))
+    if want_keep and want_keep != kept:
+        refusals.append('--keep names %s but the live lessons this build leaves alone are %s'
+                        % (fmt_set(want_keep), fmt_set(kept)))
+    if kept and not want_keep:
+        refusals.append('the build holds %d lesson(s) and the live pack holds %d: %s would be left exactly '
+                        'as they are. Name them with --keep %s if that is intended - a short build must not '
+                        'pass as a full one'
+                        % (len(built_nums), len(live_nums), fmt_set(kept), fmt_set(kept)))
+    if kept:
+        print('KEEP %s left untouched: %s' % (fmt_set(kept), ', '.join(
+            'L%02d (%d pp)' % (n, live_lessons[n]['pages']) for n in sorted(kept))))
+        stale = [n for n in sorted(kept) if live_lessons[n]['old']]
+        if stale:
+            print('  WARNING: kept lesson(s) still carry "%s": %s' % (OLD_BRAND, fmt_set(stale)))
+
     print('WOULD REPLACE %d lesson(s); %d refusal(s)' % (len(replace), len(refusals)))
     for r in refusals:
         print('  REFUSED: ' + r)
@@ -151,7 +208,8 @@ def main():
             zout.writestr(member, open(b['path'], 'rb').read())
     sha = hashlib.sha256(open(out, 'rb').read()).hexdigest()
     size = os.path.getsize(out)
-    print('PACKED %s  %d bytes  sha256 %s' % (os.path.basename(out), size, sha))
+    print('PACKED %s  %d bytes  sha256 %s  (identical to live: %d of %d)'
+          % (os.path.basename(out), size, sha, ident, len(replace)))
     if not a.apply:
         print('DRY RUN: not written into the tree')
         return 0

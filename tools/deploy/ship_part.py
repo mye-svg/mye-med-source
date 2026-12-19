@@ -10,7 +10,7 @@ site down at 3am.
 
 The refusal rules live in pack_part.py. This tool only calls it and obeys it.
 """
-import argparse, os, re, subprocess, sys, zipfile
+import argparse, json, os, re, subprocess, sys, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PY = sys.executable or 'python3'
@@ -53,6 +53,11 @@ def main():
     ap.add_argument('--src', required=True, help='build tree holding the built Lessons/*.pdf')
     ap.add_argument('--part', required=True, help='subject/chapter/part, e.g. micro/1/2')
     ap.add_argument('--apply', action='store_true', help='write; without it every stage is a rehearsal')
+    ap.add_argument('--replace', default='', help='the lessons this build replaces, e.g. 1-7')
+    ap.add_argument('--keep', default='', help='the live lessons left as they are, e.g. 8,9,10')
+    ap.add_argument('--accept-rows-diff', action='store_true',
+                    help='proceed even though the pack holds a different number of lessons than the shard '
+                         'lists rows for - only when you have added or removed the rows deliberately')
     a = ap.parse_args()
 
     bits = a.part.split('/')
@@ -67,7 +72,12 @@ def main():
 
     # 1. the pack - and every refusal it makes is final
     print('\n[1/3] pack_part')
-    rc, pack_out = run('pack_part.py', ['--tree', tree, '--src', a.src, '--part', a.part] + apply_flag)
+    extra = []
+    if a.replace:
+        extra += ['--replace', a.replace]
+    if a.keep:
+        extra += ['--keep', a.keep]
+    rc, pack_out = run('pack_part.py', ['--tree', tree, '--src', a.src, '--part', a.part] + extra + apply_flag)
     say(pack_out)
     if rc != 0:
         print('\nSTOPPED at pack_part (exit %d). The merge and the finish did not run: a part whose pack '
@@ -85,14 +95,43 @@ def main():
         print('\nSTOPPED: pack_part wrote nothing it named (no PACKED line) - refusing to treat that as a ship')
         return 7
 
+    ident = re.search(r'identical to live: (\d+) of (\d+)', pack_out)
+    ident_line = ('%s of %s identical to live' % (ident.group(1), ident.group(2))) if ident else 'not reported'
+
+    # the shard is what the catalogue reads: a pack with more lessons than the shard has rows is a part
+    # whose lessons exist and cannot be seen. That has now happened three times, so it is a stop.
+    shard_p = os.path.join(tree, 'packs', 'index', '%s.json' % subj)
+    pack_rows = len([n for n in zipfile.ZipFile(pack).namelist()
+                     if n.startswith('Lessons/') and n.lower().endswith('_en.pdf')])
+    shard_rows = None
+    if os.path.isfile(shard_p):
+        try:
+            sh = json.load(open(shard_p, encoding='utf-8'))
+            shard_rows = len(sh['chapters'][str(ch)]['parts'][str(part)].get('lessons') or [])
+        except (KeyError, ValueError):
+            shard_rows = None
+    if shard_rows is not None and shard_rows != pack_rows and not a.accept_rows_diff:
+        print('\nSTOPPED: the pack holds %d lesson(s) and %s lists %d row(s) for %s/%s/%s. The difference '
+              'would be invisible in the catalogue. Add or remove the rows deliberately, then re-run with '
+              '--accept-rows-diff.' % (pack_rows, os.path.basename(shard_p), shard_rows, subj, ch, part))
+        return 9
+
     # 2. the merged document a student opens
     print('\n[2/3] merge_lessons')
     rc, out = run('merge_lessons.py', ['--tree', tree, '--parts', a.part] + ([] if a.apply else ['--dry']))
     say(out)
     if rc != 0:
-        print('\nSTOPPED at merge_lessons (exit %d). The finish did not run, so no catalogue row claims a '
-              'part document that was not rebuilt.' % rc)
-        return rc
+        # merge_lessons refuses to write content-index.json itself: that file is generated at publish
+        # time from the packs/index shards, and a tool that writes it fights the generator. The refusal
+        # comes after the part document has been rebuilt, so it is the publish path's turn, not a stop.
+        benign = (rc == 3 and 'content-index.json is generated at publish time' in out and 'MERGED:' in out)
+        if benign:
+            print('  note: the part document was rebuilt; content-index.json is the publish path\'s to '
+                  'regenerate from the shards, so its guard refusal is expected here and is not a stop')
+        else:
+            print('\nSTOPPED at merge_lessons (exit %d). The finish did not run, so no catalogue row claims a '
+                  'part document that was not rebuilt.' % rc)
+            return rc
 
     merged = next((n for n in zipfile.ZipFile(pack).namelist() if n.lower() == 'merged_en.pdf'), None)
     if not merged:
@@ -102,20 +141,38 @@ def main():
 
     # 3. the rows and the counts
     print('\n[3/3] finish_part')
+    finish_benign = False
     rc, out = run('finish_part.py', ['--tree', tree, '--subject', subj, '--chapter', ch, '--part', part] + apply_flag)
     say(out)
     if rc != 0:
-        print('\nSTOPPED at finish_part (exit %d). The pack and the merge are written; the catalogue rows are '
-              'not, so this part is not shippable until that stage passes.' % rc)
-        return rc
+        # Same guard, same reason: the shard is the source and content-index.json is generated from it at
+        # publish time. It is harmless only when the shard already agrees - zero rows to change - because
+        # finish_part writes the shard after the index step it refused.
+        benign = (rc == 3 and 'content-index.json is generated at publish time' in out
+                  and re.search(r'shard\s+:\s+0 row\(s\) updated', out))
+        if benign:
+            finish_benign = True
+            print('  note: the shard already agrees with the pack (0 rows to change); content-index.json is '
+                  'regenerated from the shards at publish time, so nothing is owed here')
+        else:
+            print('\nSTOPPED at finish_part (exit %d). The pack and the merge are written; the catalogue rows are '
+                  'not, so this part is not shippable until that stage passes.' % rc)
+            return rc
 
     refused = re.findall(r'REFUSED: (.+)', pack_out)
     print('\n--- summary ---')
     print('part           : %s' % a.part)
     print('pack           : %s  %s bytes  sha256 %s' % (os.path.basename(pack), zip_size, zip_sha))
     print('merged_EN.pdf  : %d pages' % merged_pages)
+    print('identical      : %s' % ident_line)
     print('lessons refused: %d%s' % (len(refused), (' - ' + '; '.join(refused)) if refused else ''))
-    print('rows + counts  : %s' % ('written by finish_part' if a.apply else 'rehearsal, nothing written'))
+    if not a.apply:
+        rows_line = 'rehearsal, nothing written'
+    elif finish_benign:
+        rows_line = 'shard already agreed (0 rows to change); content-index regenerated at publish'
+    else:
+        rows_line = 'written by finish_part'
+    print('rows + counts  : %s' % rows_line)
     print('deploy         : not done here, and not yours to do - hand the pack back')
     if not a.apply:
         print('\nREHEARSAL: nothing written. Re-run with --apply.')

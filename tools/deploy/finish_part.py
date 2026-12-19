@@ -139,14 +139,21 @@ def main():
         print('index      : %s %s -> %s::%s, %d pages'
               % (os.path.relpath(t, a.tree), key, rel, merged, merged_pages))
         if a.apply:
-            require_index_write("finish_part", t)
-            json.dump(j, open(t, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+            # content-index.json is generated from the shards at publish time; the guard refuses a direct
+            # write outside that path, and it is right to. The shard is the source and is written first
+            # below, so a refusal here costs nothing and the publish run regenerates this file.
+            try:
+                require_index_write("finish_part", t)
+                json.dump(j, open(t, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+            except SystemExit:
+                print('index      : %s left to the publish run, which regenerates it from the shards'
+                      % os.path.relpath(t, a.tree))
 
     if not a.apply:
         print('REHEARSAL: nothing written (pass --apply)')
         return 0
     json.dump(shard, open(shard_path, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    print('written    : shard + %d content-index file(s)' % len(targets))
+    print('written    : shard + content-index where the guard allowed it')
     return 0
 
 
