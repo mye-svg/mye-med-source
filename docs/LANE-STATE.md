@@ -557,3 +557,43 @@ Commit it with the live bytes.
 
 MORNING ORDER AGREED WITH MAIN: live bytes + refreshed manifest committed; overlay_shell.sh wired as a
 preview; the git-vs-served comparison; then the 404 retry.
+
+## THE TWELVE ARE NOW IN GIT (20 Dec 00:18, commit 297a2ed)
+
+The Group B files from docs/audits/shell-drift-20261220.md were copied byte for byte from the deploy
+mirror and committed as a photograph of what production serves, not as a review. Verified after the
+copy: 12 of 12 identical to the mirror. Marker scan found three files whose text contains "XXX"
+(index.html, a.html, boot.html) and all three are false positives: base64 blobs and the activation
+code placeholder "XXXX-XXXX-XXXX". Nothing looked half-written.
+
+## ghaSrc() PUTS THE SESSION CREDENTIAL IN A URL, AND /gha NEVER READS IT
+
+index.html's ghaSrc() appends the app's session token as ?token= to /gha media URLs (the horror, TJ and
+sakina players). The token is the app's session credential: the same value the app sends elsewhere as
+authorization: Bearer, taken from the auth response (resp.credential / j.token).
+
+functions/gha.js reads only "t" and "f" from searchParams. There is no ?token= path in the handler; it
+authenticates with the Authorization header and nothing else. PAID_TAGS is empty, so no tag requires
+auth today either. Net: the query parameter authenticates nothing and puts a live credential in URLs,
+which land in Cloudflare's request logs and in browser history. referrer-policy is
+strict-origin-when-cross-origin, so a cross-origin Referer carries only the origin, but same-origin
+requests carry the full URL.
+
+Not changed: it is live and uncommitted-as-code-review. If it is fixed, the fix is to drop the token
+append and keep the header path; a media element that cannot send a header wants a short-lived signed
+URL, not the session token in a query string.
+
+## A COMMITTED HEADER THAT NEVER DEPLOYED IS A FIX THAT DOES NOT EXIST
+
+functions/media/manifest.js: HEAD sets x-content-type-options: nosniff inline, the deployed file does
+not. It is harmless TODAY only because functions/_middleware.js sets that header on every Function
+response. If the middleware changes, whoever changes it needs to know a second line was supposed to be
+there and was not. Same reasoning as the 'undefined' sweep: harmless until someone needed it.
+
+## remote-config.json SERVES THE OWNER'S OWN MOBILE NUMBER
+
+https://mye-med.pages.dev/remote-config.json carries "wallet" set to his own number (the digits of his
+verified number, local format) and an empty "instapay". It was already in HEAD before this commit, so
+it is a deliberate configuration rather than tonight's drift. It is public at a guessable URL and
+readable by anyone. Worth one question to the owner: intended for payments, or should it be empty?
+Nothing changed.
