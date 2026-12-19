@@ -363,6 +363,11 @@ if ! python3 "$HERE/tree_manifest.py" check --tree "$MIRROR" --manifest "$MANIFE
 fi
 
 if [ "$STAGE" = "gates" ]; then
+  # The web build's version literal is stamped from version.json before anything is measured.
+  # It used to be written only inside the APK build, so the served page said webver 9.0.93 while
+  # its own app.js said BUILD_VER="9.0.89": _verSync compares the two, never matched, and the
+  # update pill fired on every visit with a reload that changed nothing.
+  python3 "$HERE/../stamp_webver.py" --tree "$MIRROR" --apply | sed 's/^/  /'
   # The pre-gate pass: anything a step after the merge changed is measured again here, so a row
   # cannot reach the gates with a number that no file on disk supports.
   if [ -s "${MYE_CHANGED_PARTS:-/tmp/mye/changed-parts.txt}" ]; then
