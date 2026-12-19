@@ -420,3 +420,32 @@ number and belongs in the residue beside the 216.
 That also sharpens the residue entry: community ch3 p3 is not 216 stray questions, it is a WHOLE PART
 that was built and never indexed - 18 lessons and 216 questions, missing from the catalogue. Index it
 or take it out; it is a build decision, not a data repair.
+
+## The part-document door (19 Dec 23:37, deployment path)
+
+tools/deploy/publish_gate.py runs in pages_deploy.sh after the backup-file check and before the
+gates and the upload. It takes the packs directory, walks every pack and refuses the tree on a
+failure. Three checks, after main corrected the first version:
+
+- A lesson copy: the part document (merged_EN.pdf) byte-identical to a LESSON (L<digits>). The FIRST
+  version compared it to every member and counted 1_Explanation_EN.pdf - the same document under two
+  names - and refused 1,392 innocent packs. An alias proves nothing.
+- Abridged: the part document below two thirds of the pages its lessons hold. This is the defect that
+  is real (anat ch2 p2: one 48-page document where the lessons total 663), measured in pages.
+- No part document at all in a pack that otherwise looks like a part pack.
+Single-lesson parts are excluded (their document IS the lesson by construction). Lessons are read
+from Lessons/ and PerLesson/, AR counterparts out of the denominator.
+
+THE BASELINE IS A RATCHET: publish_gate_baseline.json names known debt with its reason, a baselined
+pack that now PASSES refuses the deploy until its name is removed, and entries are keyed by the path
+under packs/ so a same-named copy cannot stand in. On the real tree: 1,972 checked, 38 known, 0
+now-passing, 0 new, exit 0, 23 seconds.
+
+packs/_prev-20261210/ is SKIPPED and counted, not judged: it holds a previous deployment's copies, and
+with filename keys an old int-med ch1 p1 tripped the ratchet for the live one that passes. Whether a
+previous deployment's copies belong inside a deploy tree at all is a finding for the lane that owns
+the tree - an old document one path away from being served again is the same shape as the
+backup-file finding. Nothing deleted.
+
+Cost measured, so the next person knows: 23 seconds for 2,013 zips, reading and hashing every member.
+Deploy only, never a pre-commit hook.
