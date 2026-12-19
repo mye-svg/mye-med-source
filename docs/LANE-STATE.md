@@ -406,3 +406,17 @@ micro's eleven unmeasured parts are a measurement gap and no number is quoted fo
 
 Banks live at 23:25, deployment 13d65011: phys 5,897 | anat 4,990 | bio 4,359 | micro 3,503 |
 community 2,669 | imed 2,716 | pharm 2,770 | ctsurg 1,730 | derm 1,392.
+
+## community: 135 and 150 are both right, and the difference is one part (19 Dec 23:27)
+
+Per part: the five p1 parts are fully covered (70 lessons, 0 uncovered). The ten p2/p3 parts carry 18
+lessons each and the bank asks about lessons 1-3 only, so 15 uncovered each.
+  135 = nine parts = lessons a student can open with no questions (the parts the catalogue serves).
+  150 = ten parts = the same counting community ch3 p3, which exists as a pack (18 lessons, 216
+        questions in the bank) and is absent from the catalogue entirely - catalogue l = none.
+So the qbank lane's 135 is the student-facing number and the one to quote; 150 is the pack-level
+number and belongs in the residue beside the 216.
+
+That also sharpens the residue entry: community ch3 p3 is not 216 stray questions, it is a WHOLE PART
+that was built and never indexed - 18 lessons and 216 questions, missing from the catalogue. Index it
+or take it out; it is a build decision, not a data repair.
