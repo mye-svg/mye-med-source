@@ -221,12 +221,12 @@ if [ "$STAGE" = "merge" ] || [ "$STAGE" = "all" ]; then
   # shards. Until the generator is in place the merge step still maintains the index, so it is the
   # one caller allowed to write it - the four tools that used to write it directly now refuse
   # without this flag (tools/index/guard.py).
-  # EXPIRES WHEN THE GENERATOR LANDS: this export is the one allowance for a tool to write
-  # content-index.json. Delete this line in the same change that lands the generator, and say so
-  # to main - do not leave it behind, or the writer and the generator will fight with a flag in
-  # front of it. See tools/index/guard.py for the same note.
-  export MYE_INDEX_WRITE=1
-  if ! MYE_PUBLISH_RUN=1 bash "$HERE/pages_deploy.sh" "$MIRROR" mye-med --merge-only; then
+  # 19 Dec 2026: THE GENERATOR LANDED, so the exported allowance is gone. MYE_INDEX_WRITE is now
+  # set on the individual commands that must write the index, never exported into the rest of the
+  # stage - a flag in front of a writer plus a generator is the fight tools/index/guard.py warns
+  # about, and a flag inherited by everything in the stage is how a tool starts writing a file
+  # nobody meant it to touch.
+  if ! MYE_INDEX_WRITE=1 MYE_PUBLISH_RUN=1 bash "$HERE/pages_deploy.sh" "$MIRROR" mye-med --merge-only; then
     echo "PUBLISH REFUSED: a changed pack's merged document could not be rebuilt"; exit 27
   fi
   # Rows must carry numbers nobody measured by hand: every changed part's per-lesson
@@ -239,6 +239,16 @@ if [ "$STAGE" = "merge" ] || [ "$STAGE" = "all" ]; then
     if [ -n "$PARTS" ]; then
       python3 "$HERE/sync_rows.py" --tree "$MIRROR" --parts "$PARTS" | sed 's/^/ROWS: /'
     fi
+  fi
+  # 19 Dec 2026: the index is GENERATED at publish time, after the merge, so the generator is the
+  # last writer. Before this the index was maintained by whoever remembered, and on 19 Dec a title
+  # batch wrote 184 titles into packs/index/<subject>.json and none of them reached the file the
+  # app reads - the work went to the copy nobody reads.
+  if [ "${MYE_NO_INDEX_GEN:-0}" != "1" ]; then
+    MYE_INDEX_WRITE=1 python3 "$HERE/../index/gen_content_index.py" --tree "$MIRROR" --write \
+      | sed 's/^/INDEX: /' || { echo "PUBLISH REFUSED: the content index could not be generated"; exit 28; }
+    python3 "$HERE/../index/sync_core_index.py" --tree "$MIRROR" --apply \
+      | sed 's/^/CORE: /' || { echo "PUBLISH REFUSED: the core index could not be synced from the shards"; exit 29; }
   fi
   # 18 Dec 2026: the service worker's cache name was hardcoded ('mye-med-v771'), so every deploy
   # wrote into one cache that never rotated and an old worker could keep an old shell alive. The
