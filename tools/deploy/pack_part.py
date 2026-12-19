@@ -197,6 +197,26 @@ def main():
                 line += '   SHORTER - allowed, a cut may remove blank space'
         print(line)
 
+    # 19 Dec 2026: a placeholder lesson must not be placed as a finished one. 329 packs hold 2,856
+    # lessons whose whole text is template filler and the smallest real lesson anywhere is 22,574
+    # bytes, so a build member under 10 KB was never written. The refusal is on the BUILD, not on
+    # the pack: a kept live stub is the backfill queue and blocking it would block the only route
+    # that removes it. Kept stubs are named and counted instead.
+    STUB_FLOOR = 10000
+    examined = 0
+    stub_build = []
+    for b in replace:
+        examined += 1
+        size = os.path.getsize(b['path'])
+        if size < STUB_FLOOR:
+            stub_build.append('L%02d (%d bytes)' % (b['num'], size))
+    print('STUB CHECK: %d build member(s) examined against the %d-byte floor; %d stub(s) in the build'
+          % (examined, STUB_FLOOR, len(stub_build)))
+    if stub_build:
+        refusals.append('the build carries a placeholder lesson - %s - a stub is a lesson that was '
+                        'announced and never written, and it must not be placed as a finished one'
+                        % ', '.join(stub_build))
+
     ident = 0
     for b in replace:
         l = live_lessons.get(mapping.get(b['num'], b['num']))
@@ -226,6 +246,14 @@ def main():
                         'pass as a full one'
                         % (len(built_nums), len(live_nums), fmt_set(kept), fmt_set(kept)))
     if kept:
+        kept_stubs = []
+        for n in sorted(kept):
+            info = z.getinfo(live_lessons[n]['member'])
+            if info.file_size < STUB_FLOOR:
+                kept_stubs.append('L%02d (%d bytes)' % (n, info.file_size))
+        if kept_stubs:
+            print('STUB CHECK: %d kept live stub(s), the backfill queue and not this tool\'s to '
+                  'remove: %s' % (len(kept_stubs), ', '.join(kept_stubs)))
         print('KEEP %s left untouched:' % fmt_set(kept))
         for n in sorted(kept):
             print('  L%02d  %2d pp  %s' % (n, live_lessons[n]['pages'],
