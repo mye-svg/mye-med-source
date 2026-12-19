@@ -449,3 +449,19 @@ backup-file finding. Nothing deleted.
 
 Cost measured, so the next person knows: 23 seconds for 2,013 zips, reading and hashing every member.
 Deploy only, never a pre-commit hook.
+
+## READ THIS BEFORE APPLYING THE CARRIER RULE TO THE EXISTING LIBRARY (19 Dec 23:42)
+
+The carrier rule is for what the REBUILD WRITES FROM HERE. It is NOT a retrospective audit and it does
+not put 16,000 existing lessons out of compliance.
+
+Why: the repo tracks lesson sources under trees/<subject>/<ch>/<part>/<lesson>/ for FOUR subjects only
+- msk, anat, peds, pgfamilymedicine. trees/ holds nothing else but _superseded. For the other 86
+subjects the library exists only as built packs: no lesson.json, no sources.json, no corpus, no source
+text anywhere we can read, only the PDF. That single fact explains the surgery ch1 p1 L7 loss (its
+sources died with a lane's workspace and were never in the repo), the parasit corpus problem (a lesson
+cannot pass the corpus gates because there is no text to put in corpus/), and why the rule has to be
+forward-looking.
+
+So: a part gets its carriers as it is rebuilt, part by part. A lesson built before 19 Dec 2026 that
+cites standard works without a corpus is the norm, not a defect to be swept.
