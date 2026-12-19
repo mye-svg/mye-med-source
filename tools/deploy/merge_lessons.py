@@ -548,18 +548,29 @@ def main():
                     print("MERGED: %s %s %d -> %d pages (%s, %d lessons)"
                           % (os.path.basename(zpath), target, was, got, why, len(names)))
                     stamp_pack_provenance(zpath, target, len(names), got, why)
-                    # 1_Explanation_EN.pdf is a byte-identical twin of merged_EN in the packs that
-                    # carry one (pgclinicalinfectiousdiseases ch5 p3: 290 pages, same text page for
-                    # page). Nothing in the deploy built it - it comes from the writer lane - so it
-                    # could only ever lag: after the L15 correction the merged carried the new
-                    # wording and the Explanation still carried the old New York attribution.
-                    # Writing the same bytes to it keeps the pair identical by construction.
+                    # 1_Explanation_EN.pdf is a byte-identical twin of merged_EN in SOME packs
+                    # (pgclinicalinfectiousdiseases ch5 p3: 290 pages, same text page for page), and
+                    # in those it could only ever lag the merge. But in others it is a document in
+                    # its own right - msk ch1 p1 carries an 82,270 B five-page explanation built from
+                    # its own 18 lesson titles - and writing the merge over it replaced a document
+                    # students read with a second copy of the part. 19 Dec 2026: the sync is now
+                    # conditional on the pair already being identical, so a twin stays in step and a
+                    # real explanation is never touched.
                     expname = next((e.filename for e in zf.infolist()
                                     if e.filename.split("/")[-1] == "1_Explanation_EN.pdf"), None)
                     if expname:
-                        replace_entry(zpath, expname, data)
-                        print("EXPLANATION SYNCED: %s now the same bytes as %s"
-                              % (os.path.basename(zpath), target))
+                        try:
+                            old_merged = zf.read(target)
+                            was_twin = zf.read(expname) == old_merged
+                        except Exception:
+                            was_twin = False
+                        if was_twin:
+                            replace_entry(zpath, expname, data)
+                            print("EXPLANATION SYNCED: %s was already a copy of %s, kept in step"
+                                  % (os.path.basename(zpath), target))
+                        else:
+                            print("EXPLANATION LEFT ALONE: %s carries its own document, not a copy "
+                                  "of %s" % (os.path.basename(zpath), target))
         if not a.dry:
             was_pages = write_index_pages(tree, subj, ch, part, want, target)
             lo = sync_loose(tree, subj, ch, part, zpath, target)

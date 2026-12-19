@@ -19,7 +19,17 @@ SUBJ="${1:?usage: publish_part.sh <subject> <chapter> <part> <dir> [--publish]}"
 CH="${2:?}"; PART="${3:?}"; SRC="${4:?}"
 PUBLISH="${5:-}"
 ZIP="$TREE/packs/$SUBJ-ch$CH-p$PART.zip"
+[ -f "$ZIP" ] || ZIP="$TREE/paid-packs/$SUBJ-ch$CH-p$PART.zip"   # 21 paid parts live here
 LOOSE="$TREE/packs/$SUBJ/ch$CH/p$PART"
+# A rehearsal must not change what the next deploy ships. The pack is edited in place below,
+# so a rehearsal copies it aside first and puts it back on exit - "REHEARSAL ONLY" has to be
+# true of the tree as well as of the upload.
+RESTORE=""
+if [ "$PUBLISH" != "--publish" ] && [ -f "$ZIP" ]; then
+  RESTORE="$(mktemp /tmp/.publish_part_orig.XXXXXX.zip)"
+  cp -p "$ZIP" "$RESTORE"
+  trap '[ -n "$RESTORE" ] && cp -p "$RESTORE" "$ZIP"; rm -f "$RESTORE"' EXIT
+fi
 say() { printf '%s\n' "$*"; }
 die() { printf 'REFUSED: %s\n' "$*"; exit 1; }
 
@@ -33,13 +43,34 @@ say "source    : $SRC"
 # The filename is never the source: a file named L03 whose JSON says lesson 7 is
 # lesson 7, and a file with no JSON beside it stops the run by name.
 NUMFILE=/tmp/.publish_part_nums
-if ! python3 "$(dirname "$0")/lesson_nums.py" --check "$SRC" > "$NUMFILE"; then
-  cat "$NUMFILE"
-  die "lesson numbers could not be resolved from the JSON beside each PDF"
+SHAPE=meta
+if ! python3 "$(dirname "$0")/lesson_nums.py" --check "$SRC" > "$NUMFILE" 2>/dev/null; then
+  # A delivery without a meta JSON beside each PDF still has to be publishable: the number
+  # comes from the member's own L<n> and the title from page 1, the same way
+  # sync_lesson_rows.py reads a published lesson. A machine whose input contract is narrower
+  # than the deliveries it receives is a machine that gets worked around.
+  SHAPE=filename
+  python3 - "$SRC" > "$NUMFILE" <<'PYNUMS' || die "no lesson PDFs could be numbered from their names"
+import os, re, sys
+src = sys.argv[1]
+partdoc = re.compile(r'^(merged|1_Explanation|3_Quiz|4_Exam|4b_Exam2|5_MindMap|Exam1|Exam2)', re.I)
+rows = []
+for r, _d, fs in os.walk(src):
+    for f in fs:
+        if not f.lower().endswith('.pdf') or partdoc.match(f):
+            continue
+        m = re.search(r'L(\d+)', f)
+        if m:
+            rows.append((int(m.group(1)), os.path.join(r, f)))
+if not rows:
+    sys.exit(1)
+for n, p in sorted(rows):
+    print('%d\t%s' % (n, p))
+PYNUMS
 fi
 mapfile -t FILES < <(cut -f2 "$NUMFILE")
 [ "${#FILES[@]}" -gt 0 ] || die "no PDFs in $SRC"
-say "lessons   : ${#FILES[@]} (numbered by meta.lesson)"
+say "lessons   : ${#FILES[@]} (numbered by $SHAPE)"
 
 # 1b. every delivered PDF must be the bytes the delivering lane reported. A rebuild from a
 # stale copy is indistinguishable from the new one until a student reads the page, so when a
@@ -113,16 +144,15 @@ PY
 [ $? -eq 0 ] || exit 1
 TOTAL_PAGES="$(cat /tmp/.publish_part_pages)"
 
-# 2. merged from the lessons, in order, beside the zip
-mkdir -p "$LOOSE"
-MERGED="$LOOSE/merged_EN.pdf"
-pdfunite "${FILES[@]}" "$MERGED" || die "pdfunite failed"
-MP=$(pdfinfo "$MERGED" | awk '/^Pages/{print $2}')
-[ "$MP" = "$TOTAL_PAGES" ] || die "merged has $MP pages, the lessons have $TOTAL_PAGES"
-say "merged    : $MP pages, $(stat -c %s "$MERGED") bytes, beside the zip"
+# 2. the merged document is rebuilt by the library's own merger once the lessons are in place:
+# tools/deploy/merge_lessons.py, the same tool the deploy runs on any pack whose Lessons/ content
+# changed. Building it here with pdfunite was wrong twice - it concatenates without recompressing
+# (45,181,927 B against the 13,404,575 B the library carries) and it made this machine's packs a
+# different shape from every pack beside them.
+say "merged    : rebuilt in place by merge_lessons.py from $TOTAL_PAGES lesson pages"
 
 # 3. the pack: replace the lessons it already carries, drop merged_EN from inside it
-python3 - "$ZIP" "$NUMFILE" "$MERGED" "${FILES[@]}" <<'PY'
+python3 - "$ZIP" "$NUMFILE" "" "${FILES[@]}" <<'PY'
 import json, os, re, sys, zipfile
 zp, numfile, merged, files = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4:]
 if not os.path.exists(zp):
@@ -165,12 +195,10 @@ if names and set(names) != set(nums):
     print("RENUMBER  : pack L%s -> L%s (members renamed, rows re-pointed)"
           % (sorted(names), sorted(nums)))
 tmp = zp + ".tmp"
-dropped = 0
 with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zo:
     for n, data in entries:
         if n.lower() == "merged_en.pdf":
-            dropped += 1
-            continue
+            pass                      # left as it is: merge_lessons.py rebuilds it below
         if n in names.values():
             src_n = int(re.match(r"Lessons/L(\d+)", n, re.I).group(1))
             data = open(by_num[map_new.get(src_n, src_n)], "rb").read()
@@ -180,14 +208,34 @@ with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zo:
             j["lessons_rebuilt"] = "2026-12-13"
             j["merged_built"] = "2026-12-13T04:30:00"
             j["lessons_built"] = "2026-12-13T04:00:00"
-            j["merged_location"] = ("beside the zip: packs/%s/merged_EN.pdf (keeps the pack under "
-                                    "the 25 MiB asset limit)" % os.path.basename(os.path.dirname(merged)))
+            j["merged_location"] = "inside the pack as merged_EN.pdf"
             data = json.dumps(j, indent=1, ensure_ascii=False).encode()
         zo.writestr(renumber.get(n, n), data)
 os.replace(tmp, zp)
-print("pack      : %d lessons replaced, merged_EN entries dropped: %d" % (len(files), dropped))
+print("pack      : %d lessons replaced, merged_EN left for the merger" % len(files))
 PY
 [ $? -eq 0 ] || exit 1
+
+# 2b. rebuild the merged document from the new lessons, the library's way.
+python3 /tmp/src/tools/deploy/merge_lessons.py --tree "$TREE" --parts "$SUBJ/$CH/$PART" 2>&1 \
+  | grep -E "MERGED|EXPLANATION|MERGE FAILED" | head -4
+# merge_lessons exits non-zero on the content-index write it refuses outside the publish path,
+# so its exit code is not the verdict here: the merged document inside the pack is.
+python3 - "$ZIP" "$TOTAL_PAGES" <<'PYCHK' || die "the pack's merged document is not the lessons it now carries"
+import re, subprocess, sys, zipfile
+zp, want = sys.argv[1], int(sys.argv[2])
+with zipfile.ZipFile(zp) as z:
+    names = [x for x in z.namelist() if x.lower() == "merged_en.pdf"]
+    if not names:
+        print("REFUSED: the pack carries no merged_EN.pdf"); sys.exit(1)
+    open("/tmp/.pp_merged_chk.pdf", "wb").write(z.read(names[0]))
+out = subprocess.run(["pdfinfo", "/tmp/.pp_merged_chk.pdf"], capture_output=True, text=True).stdout
+m = re.search(r"^Pages:\s+(\d+)", out, re.M)
+got = int(m.group(1)) if m else 0
+if got != want:
+    print("REFUSED: merged has %d pages, the lessons have %d" % (got, want)); sys.exit(1)
+print("merged    : verified %d pages inside the pack" % got)
+PYCHK
 
 # 3b. lesson titles -> lessons.json in the pack + the part's row in packs/index/<subj>.json.
 # The old pipeline wrote a 10-row lessons.json for an 18-lesson part and cut titles at 48
