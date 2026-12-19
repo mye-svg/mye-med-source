@@ -217,16 +217,14 @@ fi
 # 15 Dec 2026: the merge is its own stage, run before any check, so every check below reads a
 # tree that no check will change. The gates then run with MYE_NO_MERGE=1 and write nothing.
 if [ "$STAGE" = "merge" ] || [ "$STAGE" = "all" ]; then
-  # 18 Dec 2026: content-index.json is going to be generated at publish time from the packs/index
-  # shards. Until the generator is in place the merge step still maintains the index, so it is the
-  # one caller allowed to write it - the four tools that used to write it directly now refuse
-  # without this flag (tools/index/guard.py).
-  # EXPIRES WHEN THE GENERATOR LANDS: this export is the one allowance for a tool to write
-  # content-index.json. Delete this line in the same change that lands the generator, and say so
-  # to main - do not leave it behind, or the writer and the generator will fight with a flag in
-  # front of it. See tools/index/guard.py for the same note.
-  export MYE_INDEX_WRITE=1
-  if ! MYE_PUBLISH_RUN=1 bash "$HERE/pages_deploy.sh" "$MIRROR" mye-med --merge-only; then
+  # 19 Dec 2026: the generator landed, so the stage-wide export is gone. What remains is one
+  # scoped allowance: merge_lessons.py writes content-index partpdfs - the page count of a merged
+  # document, a property no shard carries - and the generator below carries partpdfs forward
+  # rather than re-deriving them by opening every merged document. The flag is now set inline on
+  # exactly the two commands that write the index during a publish (this one and the generator)
+  # and on nothing else. A stage-wide export let anything in the stage write it; two named calls
+  # cannot. See tools/index/guard.py for the same note.
+  if ! MYE_INDEX_WRITE=1 MYE_PUBLISH_RUN=1 bash "$HERE/pages_deploy.sh" "$MIRROR" mye-med --merge-only; then
     echo "PUBLISH REFUSED: a changed pack's merged document could not be rebuilt"; exit 27
   fi
   # Rows must carry numbers nobody measured by hand: every changed part's per-lesson
@@ -239,6 +237,18 @@ if [ "$STAGE" = "merge" ] || [ "$STAGE" = "all" ]; then
     if [ -n "$PARTS" ]; then
       python3 "$HERE/sync_rows.py" --tree "$MIRROR" --parts "$PARTS" | sed 's/^/ROWS: /'
     fi
+  fi
+  # 19 Dec 2026: the index is GENERATED here, from the shards, on every publish - not only for the
+  # parts this deploy happens to touch. Until now the rows moved only where a part was detected as
+  # changed, so a part whose rows had drifted kept its old numbers and shipped them: msk ch1 p1 on
+  # 19 Dec reported "0 part(s) changed in this deploy" and its rows would have claimed 20 pages
+  # against 48-53-page files. It runs after sync_rows on purpose - sync_rows writes pages, bytes
+  # and words into the SHARDS, and the generator rebuilds rows from those shards, so the numbers
+  # survive. partpdfs are carried forward, so the merge above stays the only thing that measures a
+  # merged document.
+  if ! MYE_INDEX_WRITE=1 python3 "$HERE/../index/gen_content_index.py" --tree "$MIRROR" --write \
+       --report "${MYE_INDEX_REPORT:-/tmp/mye/index-gen-report.json}"; then
+    echo "PUBLISH REFUSED: content-index.json could not be regenerated from the packs/index shards"; exit 28
   fi
   # 18 Dec 2026: the service worker's cache name was hardcoded ('mye-med-v771'), so every deploy
   # wrote into one cache that never rotated and an old worker could keep an old shell alive. The

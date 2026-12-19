@@ -6,9 +6,10 @@ still wrote the index directly, and a generator plus a writer on the same file i
 nobody wants: the last one to run wins and the result is a state no one designed.
 
 So every direct write now goes through here. It refuses unless MYE_INDEX_WRITE=1 is set in the
-environment, which only the publish path sets while the generator is not yet in place. The refusal
-is loud and names the alternative, because a tool that silently stops working is worse than one that
-says why.
+environment, which only the publish path sets - inline, on the two commands that write the index
+during a publish (the merge that measures partpdfs, and the generator itself). The refusal is loud
+and names the alternative, because a tool that silently stops working is worse than one that says
+why.
 """
 import os, sys
 
@@ -24,12 +25,15 @@ def require_index_write(tool, path):
     raise SystemExit(3)
 
 # ---------------------------------------------------------------------------------------------
-# EXPIRES WHEN THE GENERATOR LANDS. One allowance is outstanding and it is deliberate:
-#   tools/deploy/publish.sh exports MYE_INDEX_WRITE=1 around the merge stage, because
-#   merge_lessons.py still maintains content-index.json and there is no generator yet to do it.
-#   That is the ONLY place the flag is set. The moment a generator writes the index at publish
-#   time, that line in publish.sh must be DELETED, not left in place - a writer plus a generator
-#   with a flag in front of it is the same fight as a writer plus a generator, only harder to see.
-# Who removes it: whoever lands the generator, in the same change, and they report it to main
-# rather than assuming it happened. This note and the note in publish.sh are the two reminders.
+# 19 Dec 2026: THE GENERATOR LANDED. tools/index/gen_content_index.py runs in publish.sh's merge
+# stage on every publish and is the only writer of content-index.json's subjects and lesson rows.
+# The stage-wide export of MYE_INDEX_WRITE around that stage is gone.
+#
+# One allowance remains, and it is scoped to a single command rather than to a stage:
+# merge_lessons.py writes content-index partpdfs, the page count of a merged document, which no
+# shard carries and which the generator carries forward instead of re-deriving (re-deriving means
+# opening ~2010 merged documents). publish.sh therefore sets the flag inline on the merge-only
+# call and nowhere else. A tool that is not that call needing this flag is a new decision, not an
+# extension of this one - and a flag that covers a whole stage is how a writer and a generator end
+# up fighting where nobody can see it.
 # ---------------------------------------------------------------------------------------------
