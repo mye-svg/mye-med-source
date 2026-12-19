@@ -5,7 +5,7 @@
 // restores were no-ops because the bundle was byte-identical. This constant is the bundle's identity:
 // it changes the uploaded bytes AND is sent on every Function response as x-mye-functions, so the
 // restore can be proved from outside with one curl instead of being assumed.
-const MYE_FUNCTIONS_BUILD = '2026-12-17-restore-2';
+const MYE_FUNCTIONS_BUILD = '2026-12-19-gha-open';
 const H = {
   "strict-transport-security": "max-age=31536000; includeSubDomains",
   "x-content-type-options": "nosniff",

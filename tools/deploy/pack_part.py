@@ -106,6 +106,11 @@ def main():
     ap.add_argument('--replace', default='',
                     help='the lessons this build replaces, e.g. 1-7 or 1,2,3. Required when the build is '
                          'shorter than the live pack, so a short build cannot pass as a full one.')
+    ap.add_argument('--map', default='',
+                    help='build lesson = live member it replaces, e.g. 1=13,2=14. For a part whose '
+                         'member files are numbered differently from its catalogue rows: the build '
+                         'lesson on the left is the lesson number, the live number on the right is '
+                         'the file it stands in for. A part shipped with this says so in its manifest.')
     ap.add_argument('--keep', default='',
                     help='the live lessons left exactly as they are, e.g. 8,9,10. Must name the complement '
                          'of the build exactly.')
@@ -154,8 +159,28 @@ def main():
           % (a.part, os.path.basename(live), len(live_lessons), a.src, len(built)))
     refusals = []
     replace = []
+    mapping = {}
+    for bit in (a.map or '').replace(' ', '').split(','):
+        if not bit:
+            continue
+        if '=' not in bit:
+            refusals.append('--map takes pairs like 1=13, got %r' % bit)
+            continue
+        l_, r_ = bit.split('=', 1)
+        try:
+            mapping[int(l_)] = int(r_)
+        except ValueError:
+            refusals.append('--map pair %r is not two numbers' % bit)
+    for bn, ln in mapping.items():
+        if ln not in live_lessons:
+            refusals.append('--map sends build L%02d onto live L%02d, which the live pack does not hold'
+                            % (bn, ln))
+    if len(set(mapping.values())) != len(mapping):
+        refusals.append('--map sends two build lessons onto the same live member')
+    if mapping:
+        print('MAP build -> live: %s' % ', '.join('L%02d->L%02d' % (k, v) for k, v in sorted(mapping.items())))
     for b in sorted(built, key=lambda x: x['num']):
-        l = live_lessons.get(b['num'])
+        l = live_lessons.get(mapping.get(b['num'], b['num']))
         tag = 'NEW  ' if not l else 'repl '
         line = '  %sL%02d  %3d pp  %9d B  old=%d new=%d' % (tag, b['num'], b['pages'], b['bytes'], b['old'], b['new'])
         if b['old']:
@@ -174,7 +199,7 @@ def main():
 
     ident = 0
     for b in replace:
-        l = live_lessons.get(b['num'])
+        l = live_lessons.get(mapping.get(b['num'], b['num']))
         if not l:
             continue
         if hashlib.sha256(open(b['path'], 'rb').read()).hexdigest() == \
@@ -185,7 +210,8 @@ def main():
 
     built_nums = {b['num'] for b in built}
     live_nums = set(live_lessons)
-    kept = live_nums - built_nums
+    targets = {mapping.get(b['num'], b['num']) for b in built}
+    kept = live_nums - targets
     want_replace = num_set(a.replace)
     want_keep = num_set(a.keep)
     if want_replace and want_replace != built_nums:
@@ -220,7 +246,7 @@ def main():
 
     # Rebuild the zip: every live member, with the replaced lessons swapped in.
     out = os.path.join(tempfile.mkdtemp(), os.path.basename(live))
-    by_num = {b['num']: b for b in replace}
+    by_num = {mapping.get(b['num'], b['num']): b for b in replace}
     with zipfile.ZipFile(live) as zin, zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as zout:
         for item in zin.infolist():
             data = zin.read(item.filename)

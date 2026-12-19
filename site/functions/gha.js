@@ -1,4 +1,11 @@
 const TAGS=new Set(["stories-v1","sakina-v1","lesson-videos-drama-v1","tajweed-v1","horror-v1","prophets-v1","lesson-videos-shebl-v1"]);
+/* 19 Dec 2026: which tags are PAID content. Empty, and that is a finding rather than a default:
+   /data/paid-parts.json lists 23 entries and every one of them is a part id (msk, pgnutrition) -
+   no video tag is a paid part, so the 18 Dec Bearer requirement was put on a route that carries
+   nothing to protect, and it closed seven free tags including Sakina, which returned 206 to an
+   anonymous caller the day before. A tag that is later sold goes in this set and gets the gate
+   back; the Bearer and ?token= paths stay in place for it, unchanged. */
+const PAID_TAGS=new Set([]);
 const PAY_ME="https://medmaster-bot.mye-med.workers.dev/pay/me";
 /* 18 Dec 2026: media on this route was served to anyone who knew a tag and a file name.
    The caller must now present a Bearer token that the bot's /pay/me accepts as active.
@@ -49,7 +56,9 @@ export async function onRequest({request,env}){
   const u=new URL(request.url);
   const t=u.searchParams.get("t")||"";
   const f=u.searchParams.get("f")||"";
-  if(!TAGS.has(t)||!(await isAuthed(request))) return new Response(JSON.stringify({error:"signin"}),{status:401,headers:{"content-type":"application/json","cache-control":"no-store","www-authenticate":"Bearer","x-content-type-options":"nosniff"}});
+  if(!TAGS.has(t)) return new Response(JSON.stringify({error:"signin"}),{status:401,headers:{"content-type":"application/json","cache-control":"no-store","www-authenticate":"Bearer","x-content-type-options":"nosniff"}});
+  /* An unknown tag and an unpaid tag are different answers and used to be the same 401. */
+  if(PAID_TAGS.has(t)&&!(await isAuthed(request))) return new Response(JSON.stringify({error:"signin"}),{status:401,headers:{"content-type":"application/json","cache-control":"no-store","www-authenticate":"Bearer","x-content-type-options":"nosniff"}});
   if(!/^[A-Za-z0-9._-]+$/.test(f)||f.includes("..")) return new Response("bad",{status:400});
   const rng=request.headers.get("range");
   const toks=[env&&env.GH_MEDIA_TOKEN,env&&env.GH_MED_TOKEN].filter(Boolean);
