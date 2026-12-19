@@ -10,7 +10,7 @@ site down at 3am.
 
 The refusal rules live in pack_part.py. This tool only calls it and obeys it.
 """
-import argparse, json, os, re, subprocess, sys, zipfile
+import argparse, json, os, re, subprocess, sys, tempfile, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PY = sys.executable or 'python3'
@@ -50,7 +50,9 @@ def find_pack(tree, subj, ch, part):
 def main():
     ap = argparse.ArgumentParser(description='pack, merge and finish one part, stopping at the first refusal')
     ap.add_argument('--tree', required=True, help='site tree (holds packs/)')
-    ap.add_argument('--src', required=True, help='build tree holding the built Lessons/*.pdf')
+    ap.add_argument('--src', help='build tree holding the built Lessons/*.pdf')
+    ap.add_argument('--delivery', help='the delivery zip a lane sent; checked for its kit line and '
+                                       'extracted, so the cut travels with the file it describes')
     ap.add_argument('--part', required=True, help='subject/chapter/part, e.g. micro/1/2')
     ap.add_argument('--apply', action='store_true', help='write; without it every stage is a rehearsal')
     ap.add_argument('--replace', default='', help='the lessons this build replaces, e.g. 1-7')
@@ -59,6 +61,24 @@ def main():
                     help='proceed even though the pack holds a different number of lessons than the shard '
                          'lists rows for - only when you have added or removed the rows deliberately')
     a = ap.parse_args()
+
+    if bool(a.src) == bool(a.delivery):
+        print('STOPPED: give exactly one of --src (an unpacked build tree) or --delivery (the zip a lane sent)')
+        return 2
+    cut = None
+    if a.delivery:
+        sys.path.insert(0, HERE)
+        from check_delivery import check as _check
+        cut, why = _check(a.delivery)
+        if not cut:
+            print('STOPPED: %s - %s' % (os.path.basename(a.delivery), why))
+            print('A delivery without its cut cannot be re-checked against a regression later. Ask the '
+                  'lane for one line in its MANIFEST: "kit: 6.814 sha256 c4c54a9006624019".')
+            return 10
+        tmp = tempfile.mkdtemp(prefix='delivery-')
+        zipfile.ZipFile(a.delivery).extractall(tmp)
+        a.src = tmp
+        print('DELIVERY %s  kit %s  (extracted to %s)' % (os.path.basename(a.delivery), cut, tmp))
 
     bits = a.part.split('/')
     if len(bits) != 3:
@@ -164,6 +184,7 @@ def main():
     print('part           : %s' % a.part)
     print('pack           : %s  %s bytes  sha256 %s' % (os.path.basename(pack), zip_size, zip_sha))
     print('merged_EN.pdf  : %d pages' % merged_pages)
+    print('kit            : %s' % (cut or 'not declared by the delivery'))
     print('identical      : %s' % ident_line)
     print('lessons refused: %d%s' % (len(refused), (' - ' + '; '.join(refused)) if refused else ''))
     if not a.apply:
