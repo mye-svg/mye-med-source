@@ -1,0 +1,255 @@
+# Lane state - MYE MED app lane
+
+Written 19 Dec 2026, 22:26 Cairo, at the end of a long night. A morning lane should read this
+before running anything, so it inherits the state instead of rediscovering it.
+
+## What is live (proved by fetching the served path, not by a deploy log)
+
+Site https://mye-med.pages.dev, last deployment 45fd1e52.
+
+- Question banks closed: phys 5,897, anat 4,990, bio 4,359. Each has its packs/qbank/index.json row
+  in the same push as its file, and each served sha matches the file that was meant to ship.
+- Notes live: anat ch1 109b8769, ch2 5d823ff2, ch3 5017cd4f, ch4 1b1e4a0e (Abdomen re-cut),
+  pat ch3 Neoplasia f43d6a36. books.json carries those shas.
+- pat ch3 p2 and pat ch4 p1 packs served with their delivered members (merged_EN 487 and 506 pages).
+- Plates: 1,936 of 17,050 img values on the plates host, 1,239 cards.
+- /gha free media restored on the PAID_TAGS split; /cns/ is a 404 by design.
+- version.json unchanged all night (sha b389a379...). Do not touch its published pointer.
+
+## Instruments, and what each one can and cannot see
+
+- `tools/index/drop_stub_rows.py` - filler classifier. The signature is the generator's own header
+  ("The word", "The sorts", "The two ways") followed by "The set ..." bullets. The old phrase rule
+  is GONE: it produced false positives in the same direction twice (physiology's "set point", then
+  five real lessons in endo and nerv on 19 Dec). A three-hit threshold cannot tell the body's
+  thermostat from a broken template.
+- `tools/notes/check_contents.py` - contents-page gate. Every part carries an entry, entries sum to
+  the cover total, no section under two parts, numbering stays in sequence. It understands the
+  current front-matter design only: 18 of the 50 served notes pass, the other 32 fail on layout
+  (no cover total, or a contents page listing only major divisions), not on content.
+- `tools/deploy/check_delivery.py`, `check_backup_files.py`, `kit_census.py`, `build_soon_map.py`,
+  `merge_plates.py` - all pushed on branch signing-gate.
+
+## "Clean" must name its surface
+
+pat is clean in the CATALOGUE (no filler rows, no part advertising filler) and NOT clean in its
+ZIPS: 13 parts with l=0 still ship 173 stub PDFs, all one page, publicly downloadable. They stay
+until those parts are rebuilt - nothing gets deleted without the owner's OK.
+
+## The rewrite queue (in priority order)
+
+Rule that governs all of it: every lesson is at least twenty pages. One to three pages among
+twenty-page lessons is the thinness the owner keeps finding, so these do NOT get listed at full
+catalogue status until they are written at length.
+
+Biggest clusters first - the same lesson numbers repeat across parts, so each is written once and
+dropped in every part that wants it.
+
+1. parasit, 28 lesson PDFs across all seven parts (L15-L18 in each), 1-2 pages each.
+2. micro, 38 across six parts, 2-3 pages each.
+3. cvs, 16 across ch1p1 and ch1p3, 1 page each.
+4. forensic 4, phys 2, pat 4 (ch1p1 L17/L18 and ch2p1 L17/L18).
+
+Every one of these is real prose (2,500-5,400 characters, proper header), not filler. They are
+shipped and unreachable: the pack's own lessons.json does not list them, so the app never offers
+them.
+
+### Not a rewrite: the hist duplicate names
+
+hist ch4p2 and ch4p3 carry 28 PDFs that are byte-identical to a listed lesson under a second
+filename (same 3,869 characters, different name). That is a naming defect, not thin content. Keep
+one name, drop the alias - but flag it to main first: a rename inside a pack is exactly the change
+that breaks a served link quietly.
+
+### Stale shards (data repair, no user impact)
+
+surg ch1p1 has 6 catalogue rows against 10 lessons in its pack; anat ch4p1 has 10 against 16. The
+app reads the pack, so nothing is unreachable - the shard is just behind. Fix as data, then re-run
+the census: if two shards are stale in that direction, others may be stale the other way and the
+census read them as clean.
+
+pgnutrition ch1p1 answers 401 (paid) and is unmeasured. It stays blocked.
+
+## The census, so it can be re-run
+
+Compare each part's catalogue rows against index-core l (2,009 populated parts, 25 disagreements),
+then pull the served zip and compare its own lessons.json against the lesson PDFs inside it. The
+pack's list is what the app shows. Result on 19 Dec: 21 parts, 120 lesson PDFs not listed, 28 of
+them duplicates, so 92 unique.
+
+## Detail per part
+
+### hist-ch4-p2  (catalogue rows 28, index-core l 14, pack lists 14, 56 lesson PDFs)
+- `Histology_Ch04_Part2_L01_EN.pdf` - 3 page(s), 3869 chars , DUPLICATE text
+- `Histology_Ch04_Part2_L02_EN.pdf` - 2 page(s), 3402 chars , DUPLICATE text
+- `Histology_Ch04_Part2_L03_EN.pdf` - 3 page(s), 3916 chars , DUPLICATE text
+- `Histology_Ch04_Part2_L04_EN.pdf` - 2 page(s), 3595 chars , DUPLICATE text
+- `Histology_Ch04_Part2_L05_EN.pdf` - 2 page(s), 3170 chars , DUPLICATE text
+- `Histology_Ch04_Part2_L06_EN.pdf` - 2 page(s), 3363 chars , DUPLICATE text
+- `Histology_Ch04_Part2_L07_EN.pdf` - 2 page(s), 4028 chars , DUPLICATE text
+- `Histology_Ch04_Part2_L08_EN.pdf` - 2 page(s), 3066 chars , DUPLICATE text
+- `Histology_Ch04_Part2_L09_EN.pdf` - 2 page(s), 3563 chars , DUPLICATE text
+- `Histology_Ch04_Part2_L10_EN.pdf` - 2 page(s), 3192 chars , DUPLICATE text
+- `Histology_Ch04_Part2_L11_EN.pdf` - 3 page(s), 3956 chars , DUPLICATE text
+- `Histology_Ch04_Part2_L12_EN.pdf` - 3 page(s), 3903 chars , DUPLICATE text
+- `Histology_Ch04_Part2_L13_EN.pdf` - 2 page(s), 3696 chars , DUPLICATE text
+- `Histology_Ch04_Part2_L14_EN.pdf` - 3 page(s), 4308 chars , DUPLICATE text
+
+### hist-ch4-p3  (catalogue rows 28, index-core l 14, pack lists 14, 56 lesson PDFs)
+- `Histology_Ch04_Part3_L01_EN.pdf` - 2 page(s), 3551 chars , DUPLICATE text
+- `Histology_Ch04_Part3_L02_EN.pdf` - 3 page(s), 3846 chars , DUPLICATE text
+- `Histology_Ch04_Part3_L03_EN.pdf` - 3 page(s), 3568 chars , DUPLICATE text
+- `Histology_Ch04_Part3_L04_EN.pdf` - 3 page(s), 3721 chars , DUPLICATE text
+- `Histology_Ch04_Part3_L05_EN.pdf` - 2 page(s), 3126 chars , DUPLICATE text
+- `Histology_Ch04_Part3_L06_EN.pdf` - 3 page(s), 3807 chars , DUPLICATE text
+- `Histology_Ch04_Part3_L07_EN.pdf` - 3 page(s), 3687 chars , DUPLICATE text
+- `Histology_Ch04_Part3_L08_EN.pdf` - 3 page(s), 3791 chars , DUPLICATE text
+- `Histology_Ch04_Part3_L09_EN.pdf` - 3 page(s), 3822 chars , DUPLICATE text
+- `Histology_Ch04_Part3_L10_EN.pdf` - 2 page(s), 3324 chars , DUPLICATE text
+- `Histology_Ch04_Part3_L11_EN.pdf` - 3 page(s), 3711 chars , DUPLICATE text
+- `Histology_Ch04_Part3_L12_EN.pdf` - 2 page(s), 3314 chars , DUPLICATE text
+- `Histology_Ch04_Part3_L13_EN.pdf` - 2 page(s), 3312 chars , DUPLICATE text
+- `Histology_Ch04_Part3_L14_EN.pdf` - 2 page(s), 3751 chars , DUPLICATE text
+
+### cvs-ch1-p3  (catalogue rows 26, index-core l 27, pack lists 18, 27 lesson PDFs)
+- `L02_Surface_Anatomy_of_the_Heart_and_Auscultation_Ar_EN.pdf` - 1 page(s), 2701 chars
+- `L03_Coronary_Arteries_II_Dominance_Territories_and_M_EN.pdf` - 1 page(s), 2795 chars
+- `L05_Innervation_of_the_Heart_and_Referred_Cardiac_Pa_EN.pdf` - 1 page(s), 2536 chars
+- `L07_Development_of_the_Heart_Tube_Looping_and_Septat_EN.pdf` - 1 page(s), 2522 chars
+- `L08_Congenital_Heart_Defects_I_Left_to_Right_Shunts_EN.pdf` - 1 page(s), 2509 chars
+- `L12_The_Fibrous_Skeleton_of_the_Heart_and_Age_Relate_EN.pdf` - 1 page(s), 2532 chars
+- `L13_Integrated_Anatomy_Myocardial_Ischemia_and_Infar_EN.pdf` - 1 page(s), 2597 chars
+- `L16_Integrated_Anatomy_Vascular_Emergencies_Dissecti_EN.pdf` - 1 page(s), 2503 chars
+- `L18_Whole_System_Review_Heart_Vessels_Nerves_and_Lym_EN.pdf` - 1 page(s), 2604 chars
+
+### micro-ch3-p1  (catalogue rows 32, index-core l 16, pack lists 16, 32 lesson PDFs)
+- `L01_Sterilization_disinfection_and_antisepsis_the_voca_EN.pdf` - 2 page(s), 5143 chars
+- `L03_Physical_control_radiation_filtration_and_other_me_EN.pdf` - 2 page(s), 4740 chars
+- `L05_Evaluating_disinfectants_and_hospital_infection_co_EN.pdf` - 3 page(s), 5356 chars
+- `L08_Antibacterials_III_nucleic_acid_folate_and_other_a_EN.pdf` - 2 page(s), 5332 chars
+- `L09_Susceptibility_testing_and_interpreting_the_labora_EN.pdf` - 3 page(s), 5385 chars
+- `L10_Mechanisms_and_spread_of_antibacterial_resistance_EN.pdf` - 3 page(s), 5423 chars
+- `L12_Pathogenicity_virulence_and_the_stages_of_infectio_EN.pdf` - 2 page(s), 5297 chars
+- `L14_Nosocomial_infections_and_the_grammar_of_epidemiol_EN.pdf` - 2 page(s), 5147 chars
+- `L15_Laboratory_biosafety_and_safe_handling_of_pathogen_EN.pdf` - 2 page(s), 5161 chars
+
+### micro-ch6-p1  (catalogue rows 32, index-core l 16, pack lists 16, 32 lesson PDFs)
+- `L01_Innate_immunity_I_barriers_pattern_recognition_and_EN.pdf` - 2 page(s), 4952 chars
+- `L02_Innate_immunity_II_phagocytes_inflammation_and_fev_EN.pdf` - 2 page(s), 4907 chars
+- `L04_B_cells_humoral_responses_and_the_two_kinds_of_hel_EN.pdf` - 2 page(s), 4776 chars
+- `L06_T_cells_thymic_education_activation_and_the_CD4_CD_EN.pdf` - 2 page(s), 4544 chars
+- `L07_Cytokines_and_immune_regulation_the_signaling_econ_EN.pdf` - 2 page(s), 4771 chars
+- `L08_Cell_mediated_immunity_Th1_cytotoxic_T_cells_and_N_EN.pdf` - 2 page(s), 4868 chars
+- `L09_Hypersensitivity_I_and_II_immediate_and_cytotoxic_EN.pdf` - 2 page(s), 4670 chars
+- `L12_Immunodeficiency_primary_defects_and_acquired_coll_EN.pdf` - 2 page(s), 4780 chars
+- `L15_Immunodiagnostics_reading_immunity_in_the_laborato_EN.pdf` - 2 page(s), 4858 chars
+
+### micro-ch5-p1  (catalogue rows 32, index-core l 16, pack lists 16, 32 lesson PDFs)
+- `L01_Introduction_to_the_fungi_yeasts_molds_and_the_dim_EN.pdf` - 2 page(s), 5026 chars
+- `L02_Fungal_cell_structure_and_the_diagnostic_bench_KOH_EN.pdf` - 2 page(s), 4953 chars
+- `L03_Antifungal_drugs_polyenes_azoles_echinocandins_and_EN.pdf` - 2 page(s), 5035 chars
+- `L07_Pneumocystis_the_fungus_that_reads_like_a_protozoa_EN.pdf` - 2 page(s), 5153 chars
+- `L10_Histoplasma_and_Blastomyces_the_systemic_dimorphs_EN.pdf` - 2 page(s), 4942 chars
+- `L11_Coccidioides_and_Paracoccidioides_desert_and_jungl_EN.pdf` - 2 page(s), 4908 chars
+- `L13_The_opportunistic_and_emerging_molds_Fusarium_Sced_EN.pdf` - 2 page(s), 4764 chars
+- `L15_Laboratory_diagnosis_and_antifungal_susceptibility_EN.pdf` - 2 page(s), 5143 chars
+
+### cvs-ch1-p1  (catalogue rows 18, index-core l 25, pack lists 18, 25 lesson PDFs)
+- `L01_Overview_of_the_Cardiovascular_System_the_Medias_EN.pdf` - 1 page(s), 2899 chars
+- `L04_External_Anatomy_of_the_Heart_Surfaces_Borders_a_EN.pdf` - 1 page(s), 2549 chars
+- `L11_Coronary_Arteries_I_Origin_Course_and_the_Right_EN.pdf` - 1 page(s), 2609 chars
+- `L12_Coronary_Arteries_II_Left_Coronary_Artery_Domina_EN.pdf` - 1 page(s), 2611 chars
+- `L15_Innervation_of_the_Heart_and_Cardiac_Referred_Pa_EN.pdf` - 1 page(s), 2712 chars
+- `L16_Surface_Anatomy_of_the_Heart_and_Auscultation_Ar_EN.pdf` - 1 page(s), 2653 chars
+- `L18_Fetal_Circulation_and_Common_Congenital_Heart_De_EN.pdf` - 1 page(s), 2569 chars
+
+### micro-ch4-p1  (catalogue rows 32, index-core l 16, pack lists 16, 32 lesson PDFs)
+- `L02_Coagulase_negative_staphylococci_and_the_coccus_wo_EN.pdf` - 2 page(s), 4717 chars
+- `L07_Corynebacterium_Listeria_Nocardia_and_Actinomyces_EN.pdf` - 2 page(s), 4622 chars
+- `L08_Mycobacteria_tuberculosis_leprosy_and_the_atypical_EN.pdf` - 2 page(s), 5404 chars
+- `L10_Enterobacterales_I_E_coli_Klebsiella_Proteus_and_r_EN.pdf` - 2 page(s), 4989 chars
+- `L11_Enterobacterales_II_Salmonella_Shigella_and_Yersin_EN.pdf` - 2 page(s), 4649 chars
+- `L12_Vibrio_Campylobacter_and_Helicobacter_the_curved_r_EN.pdf` - 2 page(s), 4769 chars
+- `L14_Haemophilus_Bordetella_Brucella_and_the_small_fast_EN.pdf` - 2 page(s), 5110 chars
+
+### forensic-ch1-p1  (catalogue rows 18, index-core l 14, pack lists 14, 32 lesson PDFs)
+- `L15_Sexual_Offences_Examination_Evidence_and_the_Rep_EN.pdf` - 2 page(s), 4860 chars
+- `L16_Torture_and_Custodial_Deaths_Documentation_and_t_EN.pdf` - 2 page(s), 4955 chars
+- `L17_Forensic_Toxicology_Poisons_Samples_and_Common_A_EN.pdf` - 2 page(s), 4831 chars
+- `L18_Forensic_Pathology_Clinical_Cases_and_Revision_EN.pdf` - 1 page(s), 4654 chars
+
+### parasit-ch1-p1  (catalogue rows 18, index-core l 14, pack lists 14, 32 lesson PDFs)
+- `L15_Blastocystis_Microsporidia_and_the_Other_Gut_Org_EN.pdf` - 2 page(s), 4811 chars
+- `L16_Comparative_Morphology_Identifying_Intestinal_Pr_EN.pdf` - 2 page(s), 4884 chars
+- `L17_Trichomoniasis_in_Depth_Sexual_Health_Pregnancy_EN.pdf` - 1 page(s), 4140 chars
+- `L18_Intestinal_and_Urogenital_Protozoa_Case_Based_In_EN.pdf` - 1 page(s), 4121 chars
+
+### parasit-ch1-p2  (catalogue rows 18, index-core l 14, pack lists 14, 32 lesson PDFs)
+- `L15_Malaria_in_Special_Hosts_Pregnancy_Children_Trav_EN.pdf` - 2 page(s), 4675 chars
+- `L16_The_Haemoflagellates_Compared_Leishmania_and_Try_EN.pdf` - 2 page(s), 4573 chars
+- `L17_Antiprotozoal_Drugs_for_Blood_and_Tissue_Infecti_EN.pdf` - 1 page(s), 4219 chars
+- `L18_Malaria_Vaccines_Epidemiology_and_Integrated_Con_EN.pdf` - 1 page(s), 4107 chars
+
+### parasit-ch2-p1  (catalogue rows 18, index-core l 14, pack lists 14, 32 lesson PDFs)
+- `L15_Laboratory_Diagnosis_of_Intestinal_Nematodes_Egg_EN.pdf` - 1 page(s), 4287 chars
+- `L16_Anthelmintic_Drugs_Mechanisms_Choices_and_Safety_EN.pdf` - 1 page(s), 4092 chars
+- `L17_Intestinal_Nematodes_in_Children_Pregnancy_and_M_EN.pdf` - 1 page(s), 3878 chars
+- `L18_Intestinal_Nematodes_Clinical_Cases_and_Exam_Int_EN.pdf` - 1 page(s), 3919 chars
+
+### parasit-ch2-p2  (catalogue rows 18, index-core l 14, pack lists 14, 32 lesson PDFs)
+- `L15_Laboratory_Diagnosis_of_Filarial_and_Tissue_Nema_EN.pdf` - 1 page(s), 4206 chars
+- `L16_Treatment_and_Control_of_Filariasis_and_Onchocer_EN.pdf` - 1 page(s), 4176 chars
+- `L17_Lymphatic_Filariasis_Pathology_Lymphoedema_Hydro_EN.pdf` - 1 page(s), 4127 chars
+- `L18_Filarial_and_Tissue_Nematodes_Clinical_Cases_and_EN.pdf` - 1 page(s), 3605 chars
+
+### parasit-ch3-p1  (catalogue rows 18, index-core l 14, pack lists 14, 32 lesson PDFs)
+- `L15_Cystic_Echinococcosis_Imaging_Serology_and_Manag_EN.pdf` - 1 page(s), 4124 chars
+- `L16_Neurocysticercosis_Diagnosis_Treatment_and_Epile_EN.pdf` - 1 page(s), 3952 chars
+- `L17_Cestode_Life_Cycles_Compared_Hosts_Larvae_and_In_EN.pdf` - 1 page(s), 3778 chars
+- `L18_Cestodes_Clinical_Cases_and_Revision_EN.pdf` - 1 page(s), 3525 chars
+
+### parasit-ch3-p2  (catalogue rows 18, index-core l 14, pack lists 14, 32 lesson PDFs)
+- `L15_Schistosomiasis_Pathology_Granulomas_Fibrosis_an_EN.pdf` - 2 page(s), 4371 chars
+- `L16_Ectopic_and_Unusual_Trematode_Infections_EN.pdf` - 1 page(s), 4244 chars
+- `L17_Diagnosing_the_Trematodes_Serology_Antigen_Tests_EN.pdf` - 1 page(s), 4312 chars
+- `L18_Trematodes_Clinical_Cases_and_Exam_Revision_EN.pdf` - 1 page(s), 4297 chars
+
+### parasit-ch4-p1  (catalogue rows 18, index-core l 14, pack lists 14, 32 lesson PDFs)
+- `L15_Mosquito_Borne_Transmission_Vectorial_Capacity_i_EN.pdf` - 2 page(s), 4484 chars
+- `L16_Insecticide_Resistance_and_Integrated_Vector_Man_EN.pdf` - 2 page(s), 4518 chars
+- `L17_Insect_Bites_and_Stings_The_Clinical_Approach_EN.pdf` - 1 page(s), 4527 chars
+- `L18_Entomology_Clinical_Cases_and_Exam_Revision_EN.pdf` - 1 page(s), 4411 chars
+
+### micro-ch2-p1  (catalogue rows 32, index-core l 16, pack lists 16, 32 lesson PDFs)
+- `L02_Virion_structure_capsid_nucleocapsid_and_envelope_EN.pdf` - 2 page(s), 5223 chars
+- `L04_Replication_I_attachment_penetration_and_uncoating_EN.pdf` - 2 page(s), 4444 chars
+- `L09_Virus_host_interactions_cytopathic_effects_and_inc_EN.pdf` - 2 page(s), 5024 chars
+
+### micro-ch1-p1  (catalogue rows 32, index-core l 16, pack lists 16, 32 lesson PDFs)
+- `L03_Cytoplasmic_membrane_and_intracellular_structures_EN.pdf` - 2 page(s), 4965 chars
+- `L12_Gene_transfer_transformation_transduction_and_conj_EN.pdf` - 2 page(s), 4972 chars
+
+### pat-ch1-p1  (catalogue rows 18, index-core l 16, pack lists 16, 34 lesson PDFs)
+- `L17_Ischaemia_Reperfusion_Injury_and_Oxidative_Stres_EN.pdf` - 1 page(s), 4646 chars
+- `L18_Cell_Injury_Clinical_Cases_and_Revision_EN.pdf` - 1 page(s), 4505 chars
+
+### pat-ch2-p1  (catalogue rows 18, index-core l 16, pack lists 16, 34 lesson PDFs)
+- `L17_Fibrosis_Cirrhosis_and_the_Failure_of_Repair_EN.pdf` - 1 page(s), 4605 chars
+- `L18_Inflammation_and_Repair_Clinical_Cases_and_Revis_EN.pdf` - 1 page(s), 4525 chars
+
+### phys-ch2-p1  (catalogue rows 18, index-core l 16, pack lists 16, 28 lesson PDFs)
+- `L11_Dead_Space_and_Gas_Mixing_in_the_Lung_EN.pdf` - 1 page(s), 3977 chars
+- `L14_The_Respiratory_System_in_the_Newborn_EN.pdf` - 1 page(s), 4059 chars
+
+## Standing rules a new lane must not relearn the hard way
+
+- No deletions without the owner's approval, ever.
+- Nothing deploys without main seeing it first, and the revert is named in the same message as the
+  change.
+- After a deploy reports success, fetch the served path and compare its hash to the file meant to
+  ship. A static path answering 200 is not evidence that Functions are back.
+- A packer rebuilds the container from the live pack, so a served zip's sha never equals the
+  delivered zip's sha. Hash the members, never the container.
+- version.json's published pointer, prices and paid flags are not touched by this lane.
+- English only for medical content; the EN/AR pair is the lesson design.
+- msk and pgnutrition stay blocked.
