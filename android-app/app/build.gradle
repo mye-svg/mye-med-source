@@ -49,3 +49,25 @@ android {
 dependencies {
     implementation 'androidx.core:core:1.13.1'
 }
+
+// 19 Dec 2026: MANIFEST_PUBKEY_B64 and MANIFEST_PUBKEY_FP are two records of one fact, and on
+// 19 Dec they disagreed - the fingerprint guard rejected the key it was guarding, so any build
+// cut from that source would have refused every update on every device. The check now runs in
+// the build and fails it, so the mismatch cannot reach a device.
+tasks.register('assertManifestPin') {
+    doLast {
+        def src = file('src/main/java/com/medmaster/app/ContentUpdater.java').text
+        def b64 = (src =~ /MANIFEST_PUBKEY_B64\s*=\s*"([^"]+)"/)
+        def fp  = (src =~ /MANIFEST_PUBKEY_FP\s*=\s*"([0-9a-f]+)"/)
+        if (!b64.find() || !fp.find()) {
+            throw new GradleException('assertManifestPin: could not read MANIFEST_PUBKEY_B64 / MANIFEST_PUBKEY_FP out of ContentUpdater.java')
+        }
+        def der = java.util.Base64.getDecoder().decode(b64.group(1).replaceAll('\\s+', ''))
+        def got = java.security.MessageDigest.getInstance('SHA-256').digest(der).encodeHex().toString()
+        if (got != fp.group(1)) {
+            throw new GradleException("assertManifestPin: MANIFEST_PUBKEY_FP says ${fp.group(1)} but the key it guards hashes to ${got}. Every update would be refused. Fix the fingerprint.")
+        }
+        logger.lifecycle("assertManifestPin ok: ${got}")
+    }
+}
+tasks.matching { it.name == 'preBuild' }.configureEach { dependsOn 'assertManifestPin' }

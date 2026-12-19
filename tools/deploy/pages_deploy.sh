@@ -154,6 +154,25 @@ if [ -f version.json.pub ]; then
   echo "pre-deploy ok: version.json.pub is the key the app pins"
 fi
 
+# 19 Dec 2026: the check above verifies the KEY and never a SIGNATURE over the bytes. That is how
+# the site served a version.json written at 00:26 beside an Ed25519 signature from two days
+# earlier while every gate stayed green - a gate that answers a neighbouring question. Both
+# signatures are verified here, over version.json's exact bytes, and a failure refuses the
+# upload instead of warning about it.
+if [ -f version.json ]; then
+  python3 "$HERE/manifest_sign.py" --tree . --verify
+  SIGRC=$?
+  if [ "$SIGRC" -ne 0 ]; then
+    case "$SIGRC" in
+      25) echo "DEPLOY REFUSED: version.json.sig does not verify over version.json (Ed25519 - the desktop build refuses every update on this)" ;;
+      26) echo "DEPLOY REFUSED: version.json.rsa.sig does not verify over version.json (RSA-3072 - the Android build refuses every update on this)" ;;
+      *)  echo "DEPLOY REFUSED: signature verification could not run (exit $SIGRC)" ;;
+    esac
+    echo "  repair: tools/stamp_content.py --tree . --apply re-signs what is there; a release goes through release_android.py"
+    exit "$SIGRC"
+  fi
+fi
+
 # Parts: a pack that is NEW in this deploy must be whole (its merged PDF matches its
 # lessons) and visible (a SPARTM row for every language it carries). The rest of the
 # tree's debt is counted on every run so it stays visible without stopping work.

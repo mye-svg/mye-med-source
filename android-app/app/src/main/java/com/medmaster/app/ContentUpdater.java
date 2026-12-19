@@ -54,9 +54,16 @@ final class ContentUpdater {
     private static final String MANIFEST_PUBKEY_B64 =
         "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEA0FM72X3Jp8bz/aN12/ffgUvCDltE7gZc6gPmBmeoUs0G/eOaOCS1SBIkptE1ik/Y1rdcfaYtiCFzlR3qgP3C6ZM5B93WjGNcfuDiwQqVkQLkFh/oZYnduvxVoKv9OcvZgptJriAoPayicu5wd4dw18bZnfQ+iKP1B4xd6s3mlcy5FXLdK8O84paZ8PkTcZpVTDxhybNhvVYLUDGFznrUcrun4zc3Kmo4746ZodLxmF+Ks86aUB22H0ZPGX3zSToJWaVTDIpJbDKOJCexYcQ7XI5TsoPzGrDTCWlQ/gNAK8NYkqOPRouKB6LiVNdaIQZ3S1In7RTuRNVgGVRgNCdFF6X39uzutwQ0J96oCTeYAYeJ5ev9WY7RmZ0kGyykWl56X4anCKbI6UI1p/pAzHhF9Rs7kcyGvuo1J4NWchbwYW1+IrGLZs+rJl4XOWo6kqj68beAxxHwQNYep+9nCOLRocXHcbyFKa447JbgNovjGbjzZ4KFsvvLGktPGtiDliVNAgMBAAE=";
 
-    /** SHA-256 of the SPKI DER of the key above, so swapping the constant is caught as well. */
+    /**
+     * SHA-256 of the SPKI DER of the key above, so swapping the constant is caught as well.
+     * This is the trust anchor and it is deliberately a separate record from the key it checks.
+     * It said 27df86af... against a key that hashes to 845c0267... from 19 Dec 2026: the guard
+     * rejected its own key, and any build cut from that source would have refused every update
+     * on every device. app/build.gradle now asserts the two agree at build time, so a mismatch
+     * fails the build instead of shipping.
+     */
     private static final String MANIFEST_PUBKEY_FP =
-        "27df86af73ebd9a0ac1f674814212d07773d9668e6d419b9fab59154c80d6159";
+        "845c0267ee7b52fe4aa3ba3deca1752bc898ba4b805c3eff75df0deec9c1b983";
 
     /**
      * The RSA signature the site publishes beside the manifest. NOT version.json.sig: that file

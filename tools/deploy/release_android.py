@@ -19,6 +19,8 @@ changes nothing.
 """
 import argparse, base64, hashlib, json, os, subprocess, sys, tempfile, urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
 ED_PRIV = '/home/sandbox/.mye/ed25519-private.pem'
 RSA_PRIV = '/home/sandbox/.mye/manifest-rsa3072-private.pem'
 RELEASE_REPO = 'mye-svg/mye-med'
@@ -68,50 +70,25 @@ def digests(path):
 
 
 def sign(tree, apply):
-    """Sign version.json's exact bytes with both keys and export the matching public keys."""
-    vj = os.path.join(tree, 'version.json')
-    data = open(vj, 'rb').read()
-    ed_sig = os.path.join(tree, 'version.json.sig')
-    rsa_sig = os.path.join(tree, 'version.json.rsa.sig')
-    tmp = tempfile.mkdtemp()
-    raw_ed = os.path.join(tmp, 'ed.sig')
-    raw_rsa = os.path.join(tmp, 'rsa.sig')
-    subprocess.run(['openssl', 'pkeyutl', '-sign', '-inkey', ED_PRIV, '-rawin',
-                    '-in', vj, '-out', raw_ed], check=True)
-    subprocess.run(['openssl', 'dgst', '-sha256', '-sign', RSA_PRIV,
-                    '-out', raw_rsa, vj], check=True)
-    out_ed = base64.b64encode(open(raw_ed, 'rb').read())
-    out_rsa = base64.b64encode(open(raw_rsa, 'rb').read())
-    pubs = {}
-    for src, name in ((ED_PRIV, 'version.json.pub'), (RSA_PRIV, 'version.json.rsa.pub')):
-        pem = subprocess.run(['openssl', 'pkey', '-in', src, '-pubout'],
-                             capture_output=True, check=True).stdout
-        pubs[name] = pem
-    if apply:
-        open(ed_sig, 'wb').write(out_ed)
-        open(rsa_sig, 'wb').write(out_rsa)
-        for name, pem in pubs.items():
-            open(os.path.join(tree, name), 'wb').write(pem)
-    # verify from the bytes on disk, with the public keys that will be published
-    ed_pub = os.path.join(tmp, 'ed.pub'); open(ed_pub, 'wb').write(pubs['version.json.pub'])
-    rsa_pub = os.path.join(tmp, 'rsa.pub'); open(rsa_pub, 'wb').write(pubs['version.json.rsa.pub'])
-    raw_ed2 = os.path.join(tmp, 'ed.raw'); open(raw_ed2, 'wb').write(base64.b64decode(out_ed))
-    raw_rsa2 = os.path.join(tmp, 'rsa.raw'); open(raw_rsa2, 'wb').write(base64.b64decode(out_rsa))
-    v1 = subprocess.run(['openssl', 'pkeyutl', '-verify', '-pubin', '-inkey', ed_pub, '-rawin',
-                         '-in', vj, '-sigfile', raw_ed2], capture_output=True, text=True)
-    v2 = subprocess.run(['openssl', 'dgst', '-sha256', '-verify', rsa_pub,
-                         '-signature', raw_rsa2, vj], capture_output=True, text=True)
-    def spki(pem_bytes):
-        b = b''.join(l for l in pem_bytes.splitlines() if not l.startswith(b'-----'))
-        return hashlib.sha256(base64.b64decode(b)).hexdigest()
-    return {
-        'ed25519_verify': v1.returncode == 0,
-        'rsa_verify': v2.returncode == 0,
-        'ed25519_spki': spki(pubs['version.json.pub']),
-        'rsa_spki': spki(pubs['version.json.rsa.pub']),
-        'ed_sig_bytes': len(base64.b64decode(out_ed)),
-        'rsa_sig_bytes': len(base64.b64decode(out_rsa)),
-    }
+    """Sign version.json's exact bytes with both keys and publish the matching public keys.
+
+    The signing itself lives in tools/deploy/manifest_sign.py. A second copy of it is how the
+    site came to serve a signature that did not match its own manifest: this file was one of
+    two places that knew how to sign, and the other (a throwaway in /tmp) wrote the manifest
+    without calling it.
+    """
+    import manifest_sign
+    if not apply:
+        # Dry run: sign a copy, so the report is true but the tree is untouched.
+        import shutil, tempfile
+        tmp = tempfile.mkdtemp()
+        for name in manifest_sign.FILES:
+            src = os.path.join(tree, name)
+            if os.path.exists(src):
+                shutil.copy2(src, os.path.join(tmp, name))
+        manifest_sign.sign_version_json(tmp)
+        return manifest_sign.verify_version_json(tmp)
+    return manifest_sign.sign_version_json(tree)
 
 
 def main():

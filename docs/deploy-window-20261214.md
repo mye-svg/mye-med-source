@@ -182,8 +182,14 @@ Order matters. Nothing here starts until /apk/mye-med-android-9.0.86.apk answers
 1. The packages are signed with the SAME certificate, measured by extracting the v2 signer from
    both: sha256 B3:5EB2:52:F8:8C:24:8E:18:1A:E1:3F:0D:BD:AF:56:80:8B:4B:CE:D9:E2:3E:F2:6E:63:80:86:73:2B:0D:01,
    CN "MOHAMMED YOUSSEF", issued 27 Nov 2026. So the update installs over the installed app and
-   needs no rebuild. 845c0267 is not a signing key - it is the stale Ed25519 public key the site
-   serves as version.json.pub, which cannot verify anything and is replaced below.
+   needs no rebuild. 845c0267 is not a stale key at all: it is the SHA-256 of the SPKI of the RSA-3072
+   manifest key, i.e. the key the site serves as version.json.rsa.pub and the key the
+   published Android build pins in ContentUpdater.MANIFEST_PUBKEY_FP. It verifies the
+   served version.json.rsa.sig over version.json's exact bytes (checked 19 Dec 2026).
+   The Ed25519 key the site serves as version.json.pub is 209159e3, and on 19 Dec 2026
+   its signature was stale - version.json was rewritten at 00:26 and the Ed25519 pair
+   was still from 17 Dec 21:44. Signing now lives in tools/deploy/manifest_sign.py and
+   pages_deploy.sh refuses to upload when either signature does not verify.
 2. Publish the fields and sign, in one command, never by hand:
      python3 tools/deploy/release_android.py --tree /tmp/msk22 --version 9.0.89 --version-code 106 --apply
    It computes sha256/md5/size from the release asset, refuses a versionCode that is not above the
