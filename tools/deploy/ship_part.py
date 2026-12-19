@@ -185,7 +185,8 @@ def main():
     print('pack           : %s  %s bytes  sha256 %s' % (os.path.basename(pack), zip_size, zip_sha))
     print('merged_EN.pdf  : %d pages' % merged_pages)
     print('kit            : %s' % (cut or 'not declared by the delivery'))
-    print('identical      : %s' % ident_line)
+    print('packaging      : %s  (member bytes against the live pack - a PACKAGING check, never a proof)'
+          % ident_line)
     print('lessons refused: %d%s' % (len(refused), (' - ' + '; '.join(refused)) if refused else ''))
     if not a.apply:
         rows_line = 'rehearsal, nothing written'
@@ -195,6 +196,9 @@ def main():
         rows_line = 'written by finish_part'
     print('rows + counts  : %s' % rows_line)
     print('deploy         : not done here, and not yours to do - hand the pack back')
+    print('proof          : NOT PROVEN until the served bytes are fetched from the public URL and their')
+    print('                 sha256 equals the source hash the manifest recorded. A member that matches')
+    print('                 its own source inside the zip has proved only that it was packaged.')
     if not a.apply:
         print('\nREHEARSAL: nothing written. Re-run with --apply.')
         print('SHIPPED-REHEARSAL %s' % a.part)
