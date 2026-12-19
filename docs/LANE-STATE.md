@@ -253,3 +253,42 @@ them duplicates, so 92 unique.
 - version.json's published pointer, prices and paid flags are not touched by this lane.
 - English only for medical content; the EN/AR pair is the lesson design.
 - msk and pgnutrition stay blocked.
+
+## Question-bank label census (19 Dec 2026, 22:40) - recorded, not acted on
+
+The app's lesson filter compares q.l and nothing else (js/app.js, qbFilter line 2631-2637). q.p is read
+only by qbChapKey (line 2623) to print a chapter label, and it accepts three shapes -
+<sub><digits>p<digits>, <sub>/<digits>/<digits>, <sub>-ch<digits>-p<digits>. Anything else resolves
+to chapter "0" and prints no label, which is why nobody noticed.
+
+Three families, counted:
+1. REPAIRABLE - 2,841 items. phys 1,198 (ids of the form Ph6P1-M001 with p="1", so the part is in the
+   id) and anat 1,643 (p="an1".."an14", a running part number, ids of the form "an1|<question>"). Each
+   resolves to a part the catalogue lists. Awaiting main's approval of a before/after preview.
+2. ONE PART THAT DOES NOT EXIST - community3p3, 216 items, every one with an l. The p matches an
+   accepted shape and names a part the catalogue does not list. This is a decision (build the part or
+   take the questions out), not a data fix.
+3. BUCKET LABELS WITH NO LESSON - 6,177 items carrying p like "pat/new/b1", "pharm/new/b1",
+   "phys/new/b1" and no l at all. The lesson filter drops them; a subject-wide quiz still serves them.
+   They are servable but unfilterable, and mapping them to a part and a lesson number is a job across
+   every subject. Main decides in daylight.
+
+## Arabic explanations: the two slots are different documents
+
+1_Explanation_AR.pdf is a FULL Arabic explanation where it exists - 31 to 51 pages in five anatomy
+parts, longer than the English in every one. 2_Explanation_AR.pdf is a 4-5 page outline of the whole
+part (112 words for an 18-lesson part in micro-ch1-p2). The app used to label both "شرح" / "Explanation";
+since deployment ffd7d2f2 (19 Dec 22:43) it says:
+  1_Explanation_AR.pdf  شرح عربي / Explanation AR
+  2_Explanation_AR.pdf  ملخص عربي مختصر (مش النسخة الكاملة) / Arabic summary (short, not the full document)
+  merged_AR_EN.pdf      نسخة عربية مدمجة / Merged Arabic PDF
+Rows are filtered against the pack's own file list, so a part without a file shows no row for it.
+
+48 parts are lopsided (EN >= 3x AR). Six are new-shape and would ship looking finished while being an
+outline in Arabic: phys-ch3-p3 (576/5), micro-ch1-p2 (227/4), metab-ch1-p1 (550/11), phys-ch4-p2
+(346/21), pat-ch4-p1 (506/32), phys-ch4-p1 (311/24). pat-ch4-p1 is one this lane shipped on 19 Dec.
+The other 42 are old-shape parts, thin in both languages.
+
+REBUILD STANDARD FROM 19 DEC: a rebuilt part ships BOTH languages at the twenty-page floor, written as
+its own lesson set in each, not translated. A 26-page English part with a 4-page Arabic outline is
+half rebuilt and does not count as done.
