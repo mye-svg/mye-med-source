@@ -57,6 +57,9 @@ def main():
     ap.add_argument('--apply', action='store_true', help='write; without it every stage is a rehearsal')
     ap.add_argument('--replace', default='', help='the lessons this build replaces, e.g. 1-7')
     ap.add_argument('--keep', default='', help='the live lessons left as they are, e.g. 8,9,10')
+    ap.add_argument('--map', default='',
+                    help='build lesson = live member it replaces, e.g. 1=13,2=14, for a part whose '
+                         'member files are numbered differently from its catalogue rows')
     ap.add_argument('--accept-rows-diff', action='store_true',
                     help='proceed even though the pack holds a different number of lessons than the shard '
                          'lists rows for - only when you have added or removed the rows deliberately')
@@ -97,6 +100,8 @@ def main():
         extra += ['--replace', a.replace]
     if a.keep:
         extra += ['--keep', a.keep]
+    if a.map:
+        extra += ['--map', a.map]
     rc, pack_out = run('pack_part.py', ['--tree', tree, '--src', a.src, '--part', a.part] + extra + apply_flag)
     say(pack_out)
     if rc != 0:
