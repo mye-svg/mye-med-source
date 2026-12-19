@@ -306,6 +306,17 @@ if ! python3 "$HERE/check_err_reporter.py" --tree .; then
   exit 34
 fi
 
+# /dl/ serves a named file only when data/dl-map.json names it, so a lesson sitting in dl/
+# without an entry is a 404 behind a deploy that looks perfectly healthy - that happened on
+# 13 Dec to eleven files, and again on 19 Dec to a brand-new part whose merged document
+# answered 200 while both of its lessons answered "Not found". Derive the map from the rows
+# in the gates stage, so the gate sees the map the deploy will ship. gen_dl_map.py itself
+# refuses when a *.pdf in dl/ has no row naming it.
+if [ "$STAGE" != "deploy" ]; then
+  python3 "$HERE/gen_dl_map.py" --tree "$TREE" || {
+    echo "DEPLOY REFUSED: data/dl-map.json could not be derived from the rows (see above)"; exit 35; }
+fi
+
 if [ "$STAGE" = "gates" ]; then
   run_gates
   echo "STAGE gates: every check in pages_deploy.sh passed, nothing uploaded"

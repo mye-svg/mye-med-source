@@ -249,6 +249,9 @@ python3 /tmp/src/tools/deploy/merge_lessons.py --tree "$TREE" --parts "$SUBJ/$CH
   | grep -E "MERGED|EXPLANATION|MERGE FAILED" | head -4
 # merge_lessons exits non-zero on the content-index write it refuses outside the publish path,
 # so its exit code is not the verdict here: the merged document inside the pack is.
+if [ ! -f "$ZIP" ]; then
+  die "no pack at $ZIP: this part does not exist yet, and building a new one is not a step this tool has. A new part needs its loose directory, its /dl/ files and a shard row before a pack exists. Refusing rather than half-building it."
+fi
 python3 - "$ZIP" <<'PYCHK' || die "the pack's merged document is not the lessons it now carries"
 import os, re, subprocess, sys, tempfile, zipfile
 zp = sys.argv[1]
