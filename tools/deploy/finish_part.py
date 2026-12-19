@@ -61,6 +61,9 @@ def main():
     ap.add_argument('--tree', required=True)
     ap.add_argument('--subject', required=True)
     ap.add_argument('--chapter', type=int, required=True)
+    ap.add_argument('--map', default='',
+                    help='shard row = pack member it reads, e.g. 1=13,2=14, for a part whose pack '
+                         'members are numbered differently from its catalogue rows')
     ap.add_argument('--part', type=int, required=True)
     ap.add_argument('--apply', action='store_true')
     a = ap.parse_args()
@@ -100,6 +103,18 @@ def main():
         print('REFUSED: %s has no row for %s/%d/%d - a catalogue row is not this tool\'s to invent'
               % (os.path.basename(shard_path), a.subject, a.chapter, a.part))
         return 1
+    mapping = {}
+    for bit in (getattr(a, 'map', '') or '').replace(' ', '').split(','):
+        if not bit:
+            continue
+        if '=' not in bit:
+            print('REFUSED: --map takes pairs like 1=13, got %r' % bit)
+            return 1
+        l_, r_ = bit.split('=', 1)
+        mapping[int(l_)] = int(r_)
+    if mapping:
+        print('map        : shard row -> pack member  %s'
+              % ', '.join('L%d->L%d' % (k, v) for k, v in sorted(mapping.items())))
     rows = part_row.get('lessons') or []
     if not rows:
         print('REFUSED: the shard row for %s/%d/%d lists no lessons' % (a.subject, a.chapter, a.part))
@@ -107,7 +122,7 @@ def main():
     changed = 0
     for r in rows:
         n = int(r.get('n') or 0)
-        got = lessons.get(n)
+        got = lessons.get(mapping.get(n, n))
         if not got:
             print('REFUSED: shard row L%d names a lesson the pack does not carry' % n)
             return 1

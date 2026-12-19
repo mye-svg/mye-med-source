@@ -167,7 +167,8 @@ def main():
     # 3. the rows and the counts
     print('\n[3/3] finish_part')
     finish_benign = False
-    rc, out = run('finish_part.py', ['--tree', tree, '--subject', subj, '--chapter', ch, '--part', part] + apply_flag)
+    fin_extra = (['--map', a.map] if getattr(a, 'map', '') else [])
+    rc, out = run('finish_part.py', ['--tree', tree, '--subject', subj, '--chapter', ch, '--part', part] + fin_extra + apply_flag)
     say(out)
     if rc != 0:
         # Same guard, same reason: the shard is the source and content-index.json is generated from it at
