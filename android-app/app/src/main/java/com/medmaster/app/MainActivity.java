@@ -44,10 +44,10 @@ public class MainActivity extends Activity {
     @SuppressLint({"SetJavaScriptEnabled", "SetJavaScriptCanOpenWindowsAutomatically"})
     @Override protected void onCreate(Bundle state) {
         super.onCreate(state);
-        // A fresh install has no archive: eight large content files now come from the network
-        // instead of the APK. Until every one of them is on disk, nothing is started - no local
-        // server, no page, and so no error page either. The student sees the download and its
-        // progress, never a page that cannot draw itself.
+        // The eight large content files ship inside the APK, so a fresh install is complete and
+        // goes straight to the page with no network at all. This gate is the floor, not the normal
+        // path: if a build ever ships without one of them, the student sees the download and its
+        // progress instead of a page that cannot draw itself.
         if (!ArchiveGate.complete(this)) {
             Log.i(TAG, "archive incomplete, gate closed: " + ArchiveGate.missing(this));
             gate = new GateView(this);

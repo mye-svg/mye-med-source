@@ -5,10 +5,11 @@ import android.content.Context;
 import java.io.File;
 
 /**
- * The archive is the part of the content that is no longer shipped inside the APK: eight large
- * files that a fresh install has to download before the page can render. Until every one of them
- * is on disk at its full size, the app shows the download screen and nothing else - no local
- * server, no page, no error page. A student must never land on a page that cannot draw itself.
+ * The archive is the eight large content files. They ship inside the APK, so a fresh install works
+ * with no network at all, and this gate is the floor under that: a required path counts as present
+ * when it is inside the APK or on disk with real bytes. Only a build that dropped one closes the
+ * gate - and then the app shows the download screen and nothing else, no local server, no page, no
+ * error page. A student must never land on a page that cannot draw itself.
  */
 final class ArchiveGate {
 
