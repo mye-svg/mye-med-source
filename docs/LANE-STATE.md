@@ -348,3 +348,28 @@ that runs the payment chain and has no readable source is a bigger finding than 
 - The six new-shape parts stay lopsided in Arabic BY THE OWNER'S RULE: no Arabic medical content
   («متتعملش اي محتوي طبي بالعربي», restated four times, and «فكك من العربي» on 8 Dec killed the anatomy
   translation). The label fix is the whole remedy. Do not write Arabic lesson sets.
+
+## Correction, 19 Dec 23:12: the pharm "1,512 out-of-range lessons" was not a finding
+
+The qbank lane's merged gate printed "l N is not a lesson of part pharm<1-7>p3" for 1,512 items. It
+was wrong: all seven p3 parts list 18 lessons, each part's bank holds 216 items at l 1-18, twelve per
+lesson, highest l 18 - which I confirmed independently against index-core before deploying pharm.
+The gate had fetched no lesson list into its workspace, so it had nothing to check against.
+
+THE RULE THIS TEACHES, and it belongs in every instrument we write: a gate that cannot measure must
+say so in a DIFFERENT WORD from the one it uses when it has measured and found a fault. "NO CORPUS"
+at least names its missing input; "l N is not a lesson of part X" accuses the data. The shape to use
+is "UNMEASURED: no lesson list for part X, N items not checked", and those items must not be counted
+as findings at all.
+
+That gate is the qbank lane's instrument, not this lane's, so the message fix goes to them; it is
+recorded here so it is not lost.
+
+The anat single held item stays as it is - that one is real (an1|The anatomical snuffbox, l=16, in a
+15-lesson part).
+
+## Banks live at 23:14, deployment 76151532
+
+phys 5,897 | anat 4,990 | bio 4,359 | micro 3,503 | community 2,669 | imed 2,716 | pharm 2,770.
+Every one placed with its index row in the same push and its served sha checked against the file that
+was meant to ship.
