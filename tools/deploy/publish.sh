@@ -363,6 +363,11 @@ if ! python3 "$HERE/tree_manifest.py" check --tree "$MIRROR" --manifest "$MANIFE
 fi
 
 if [ "$STAGE" = "gates" ]; then
+  # The web build's version literal is stamped from version.json before anything is measured.
+  # It used to be written only inside the APK build, so the served page said webver 9.0.93 while
+  # its own app.js said BUILD_VER="9.0.89": _verSync compares the two, never matched, and the
+  # update pill fired on every visit with a reload that changed nothing.
+  python3 "$HERE/../stamp_webver.py" --tree "$MIRROR" --apply | sed 's/^/  /'
   # The pre-gate pass: anything a step after the merge changed is measured again here, so a row
   # cannot reach the gates with a number that no file on disk supports.
   if [ -s "${MYE_CHANGED_PARTS:-/tmp/mye/changed-parts.txt}" ]; then
@@ -402,3 +407,14 @@ if ! MYE_PUBLISH_RUN=1 bash "$HERE/pages_deploy.sh" "$MIRROR" mye-med $([ "$STAG
 fi
 mv "$VERDICT" "$VERDICT.used.$(date +%s)"
 python3 "$HERE/tree_manifest.py" record --tree "$MIRROR" --manifest "$MANIFEST"
+# 18 Dec 2026: the shell manifest drifted because it was refreshed by hand, and a drift check that
+# always fails is a drift check nobody reads. Stamp it from what production serves in the same step
+# that uploads the change, so the next check starts from the truth. Loud, but it does not fail a
+# deploy that already succeeded - the upload is done and the served bytes are read back above.
+if [ -f "$HERE/check_shell_drift.py" ]; then
+  if MYE_SHELL_ROOT="$MIRROR" python3 "$HERE/check_shell_drift.py" --manifest-only >/tmp/shell-stamp.log 2>&1; then
+    echo "SHELL STAMP: live-shell.sha256 refreshed from production"
+  else
+    echo "SHELL STAMP FAILED: live-shell.sha256 is stale - see /tmp/shell-stamp.log"
+  fi
+fi

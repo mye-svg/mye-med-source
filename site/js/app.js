@@ -973,7 +973,7 @@ function tjwMushafHTML(si){const ar=lang==="ar";si=si|0;if(si<0||si>113)si=0;con
  '<div class="card" style="cursor:default"><div class="row"><select id="tjwsurah" style="flex:1">'+opts+'</select></div>'+
  '<details style="margin-top:8px"><summary>'+(ar?"مفتاح الألوان":"Colour key")+'</summary><div style="margin-top:8px">'+legend+'</div></details></div>'+
  mshTB(mst)+
- '<div class="card ayah mwrap msh hafs18'+(mst.night?" night":"")+(mst.pr?" print":"")+(mst.mem?" mem":"")+'" style="cursor:default;line-height:2.7;font-size:'+(23+mst.fs*2)+'px;font-family:hafs18,"Amiri Quran","Traditional Arabic",serif" id="tjwbody">'+(ar?"جارٍ التحميل…":"Loading…")+'</div>'+
+ '<div class="card ayah mwrap msh hafs18'+(mst.night?" night":"")+(mst.pr?" print":"")+(mst.mem?" mem":"")+'" style="cursor:default;line-height:2.7;font-size:'+(23+mst.fs*2)+'px;font-family:"Amiri Quran","Traditional Arabic",serif" id="tjwbody">'+(ar?"جارٍ التحميل…":"Loading…")+'</div>'+
  '<p class="note">'+(ar?"مواضع التلوين من بيانات quran-tajweed (cpfair) برخصة CC BY 4.0، مطابَقة آليًا على نص Tanzil الموثق المدمج دون أي تغيير في النص (٦٢٣٦/٦٢٣٦ آية تطابقت حرفًا بحرف). التلوين وسيلة تعلّم ولا يغني عن التلقي عن شيخ مجاز.":"Rule positions from the quran-tajweed dataset (cpfair), CC BY 4.0, machine-aligned onto the bundled verified Tanzil text with zero text changes (6,236/6,236 ayahs matched letter for letter). Colouring is a study aid, not a substitute for a qualified teacher.")+' <a href="https://github.com/cpfair/quran-tajweed" target="_blank" rel="noopener" style="color:var(--accent)">github.com/cpfair/quran-tajweed</a></p>';
  setTimeout(async()=>{const el=document.getElementById("tjwbody");if(!el)return;
   const sel=document.getElementById("tjwsurah");if(sel)sel.onchange=()=>go({p:"tjwmushaf",s:+sel.value});
@@ -1023,7 +1023,7 @@ function ayahImage(i,a,cb){
  g.fillStyle="#d4a64a";g.textAlign="center";g.font="bold 42px system-ui,sans-serif";g.fillText("MYE_N",W/2,140);
  g.fillStyle="rgba(255,255,255,.85)";g.font="30px system-ui,sans-serif";g.fillText(s.ar+" \u00b7 "+toArN(a),W/2,196);
  var words=txt.split(" ");var lines=[],cur="";
- g.font="bold 46px 'hafs18',system-ui,sans-serif";
+ g.font="bold 46px 'Amiri Quran',system-ui,sans-serif";
  for(var k=0;k<words.length;k++){var t=cur?cur+" "+words[k]:words[k];if(g.measureText(t).width>W-180&&cur){lines.push(cur);cur=words[k]}else cur=t}
  if(cur)lines.push(cur);
  var lh=78;var total=lines.length*lh;var y=Math.max(300,(H-total)/2);
@@ -2879,7 +2879,11 @@ function authDesk(ar){const g=document.getElementById("gsign");if(!g)return;
   if(_authPoll)clearInterval(_authPoll);let tries=0;
   _authPoll=setInterval(async()=>{tries++;if(!document.getElementById("g-ext-m")||tries>100){clearInterval(_authPoll);_authPoll=null;if(tries>100){const e=document.getElementById("g-ext-m");if(e)e.textContent=ar?"انتهت المهلة. جرّب تاني أو استخدم البريد الإلكتروني.":"Timed out. Try again or use email."}return}
    try{const r=await fetch(AUTH_BASE+"/api/auth/relay?n="+n);const j=await r.json();if(j&&j.ok&&j.token){clearInterval(_authPoll);_authPoll=null;authSave(j)}}catch(e){}},3000)}}
-function crumbs(a){return `<div class="crumbs">`+a.map(x=>x[1]?`<a data-go='${JSON.stringify(x[1])}'>${esc(x[0])}</a>`:esc(x[0])).join(" › ")+`</div>`}
+function crumbs(a){
+  // 18 Dec 2026 (register SCR-flash): an empty label still drew its separator, so a screen with no
+  // chapter name read "Home > > Flashcards". Drop the segment instead of printing a bare chevron.
+  const seg=a.filter(x=>x&&String(x[0]||"").trim()!=="");
+  return `<div class="crumbs">`+seg.map(x=>x[1]?`<a data-go='${JSON.stringify(x[1])}'>${esc(x[0])}</a>`:esc(x[0])).join(" › ")+`</div>`}
 function starBtn(k){return `<button class="star" data-fav="${esc(k)}" title="${t("fav")}">${meta.fav[k]?"⭐":"☆"}</button>`}
 function subProg(s,mid){const d=s.c.filter((c,i)=>meta.done[ck(mid,s.id,i)]).length;return d+` / ${s.c.length} ✓`}
 // ---- render ----
@@ -3341,6 +3345,16 @@ function ovrApply(){
  fix(DATA,_SRC.DATA);fix(ROUNDS,_SRC.ROUNDS);
  ALL_MODULES.length=0;DATA.concat(ROUNDS).forEach(m=>ALL_MODULES.push(m));
 }
+function applyChCache(){
+  try{
+    const c=JSON.parse(localStorage.mmChExtra||"{}");
+    (ALL_MODULES||[]).forEach(m=>(m.s||[]).forEach(x=>{
+      const a=c[x.id];if(!a||!a.length)return;
+      for(let i=x.c.length;i<a.length;i++)x.c.push([a[i][0],a[i][1]]);
+    }));
+    return true;
+  }catch(e){return false}
+}
 function syncChapters(sid, idx){
   // A subject's chapter list used to be a hand-written array (CH_CHEST has four entries),
   // so a published fifth chapter existed, served, had rows and could not be tapped: the
@@ -3360,6 +3374,10 @@ function syncChapters(sid, idx){
       const t=String(ch.title_en||ch.title||ch.name||"").trim();
       sub.c.push([t||("Chapter "+n), t||("Chapter "+n)]);
     }
+    // 18 Dec 2026: the heal used to land AFTER the first paint, so a student saw the literal's
+    // count until the index resolved - the 55 that is really 56. Keep what the index taught us and
+    // re-apply it at boot before render(), so no screen ever paints a pre-heal number again.
+    try{const c=JSON.parse(localStorage.mmChExtra||"{}");c[sid]=sub.c.map(x=>[x[0],x[1]]);localStorage.mmChExtra=JSON.stringify(c)}catch(e){}
     return true;
   }catch(e){return false}
 }
@@ -3529,8 +3547,13 @@ async function render(){
    h+=`<div class="q" style="margin:8px 0"><b>${esc(label)}</b><br>`+meta.hist[k].slice(-5).reverse().map(r=>`<span class="hist" dir="ltr">📅 ${new Date(r.d).toLocaleDateString(lang==="ar"?"ar-EG":"en-GB")} — ${r.sc} / ${r.n}</span>`).join("<br>")+`</div>`});
   h+=`<div class="row"><button class="btn sec" id="exp">${t("expB")}</button><button class="btn sec" id="imp">${t("impB")}</button></div>`}
  if(v.p==="flash"){const f=findCh(ck(v.m,v.s,v.c))||{ch:{ar:"",en:""}},k=ck(v.m,v.s,v.c),fl=meta.flash[k]||[];
-  h=crumbs([[t("home"),{p:"home"}],[f.ch[li(lang)],{p:"ch",m:v.m,s:v.s,c:v.c}],[t("flash")]])+
-  `<h2>🃏 ${t("flash")} · ${esc(f.ch[li(lang)])}</h2>
+  // 18 Dec 2026 (register SCR-flash / CL-placeholder): the chapter name reached the breadcrumb and
+  // the title as the literal string "undefined" whenever the record had no name for the current
+  // language. Fall through to the other language, then to nothing - a missing name is a missing
+  // name, not a word the student should read.
+  const chName=(f&&f.ch&&(f.ch[li(lang)]||f.ch.ar||f.ch.en))||"";
+  h=crumbs([[t("home"),{p:"home"}],[chName,{p:"ch",m:v.m,s:v.s,c:v.c}],[t("flash")]])+
+  `<h2>🃏 ${t("flash")}${chName?" · "+esc(chName):""}</h2>
   <div class="row">${fl.length?`<button class="btn" data-go='${JSON.stringify({p:"flashrev",m:v.m,s:v.s,c:v.c,i:0,flip:false})}'>${t("review")}</button>`:""}<button class="btn sec" id="addfl">${t("addFlash")}</button></div>
   <div id="flform" style="display:${v.add?"block":"none"}" class="q"><p><b>${t("front")}</b></p><input type="text" id="ff"><p><b>${t("backF")}</b></p><input type="text" id="fb"><div class="row"><button class="btn" id="savefl">${t("save")}</button><button class="btn sec" id="cancelfl">${t("cancel")}</button></div></div>
   `+(fl.length?fl.map((c,i)=>`<div class="file">🃏<b>${esc(c.f)}</b><span class="tag">${esc(c.b)}</span><button class="btn del" data-dfl="${i}">${t("del")}</button></div>`).join(""):`<div class="note">${t("noflash")}</div>`)}
@@ -3770,7 +3793,7 @@ async function qhubHTML(v){const ar=lang==="ar",tab=v.tab||"today";
   return h}
  const tabs=[["today",ar?"اليوم":"Today"],["ranges",ar?"المقاطع":"Ranges"],["plan",ar?"الخطة":"Plan"]];
  h+=`<div class="hchips" style="margin:6px 0 10px">`+tabs.map(x=>`<button class="hchip" data-go='${JSON.stringify({p:"qhub",tab:x[0]})}'${x[0]===tab?` style="outline:2px solid var(--accent)"`:""}>${x[1]}</button>`).join("")+`</div>`;
- h+=`<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(110px,1fr));margin-bottom:10px"><div class="card" style="cursor:default;text-align:center"><b style="font-size:22px">${toArN(streak)}</b><small style="display:block">🔥 ${ar?"أيام متتالية":"day streak"}</small></div><div class="card" style="cursor:default;text-align:center"><b style="font-size:22px">${toArN(q.items.length)}</b><small style="display:block">${ar?"مقاطع":"ranges"}</small></div><div class="card" style="cursor:default;text-align:center"><b style="font-size:22px">${toArN(ayat)}</b><small style="display:block">${ar?"آية":"ayat"}</small></div><div class="card" style="cursor:default;text-align:center"><b style="font-size:22px">${toArN(due.length)}</b><small style="display:block">${ar?"مستحقة اليوم":"due today"}</small></div></div>`;
+ h+=`<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(110px,1fr));margin-bottom:10px"><div class="card" style="cursor:default;text-align:center"><b style="font-size:22px">${ar?toArN(streak):streak}</b><small style="display:block">🔥 ${ar?"أيام متتالية":"day streak"}</small></div><div class="card" style="cursor:default;text-align:center"><b style="font-size:22px">${ar?toArN(q.items.length):q.items.length}</b><small style="display:block">${ar?"مقاطع":"ranges"}</small></div><div class="card" style="cursor:default;text-align:center"><b style="font-size:22px">${ar?toArN(ayat):ayat}</b><small style="display:block">${ar?"آية":"ayat"}</small></div><div class="card" style="cursor:default;text-align:center"><b style="font-size:22px">${ar?toArN(due.length):due.length}</b><small style="display:block">${ar?"مستحقة اليوم":"due today"}</small></div></div>`;
  const row=it=>{const nx=it.due<=qhToday()?(ar?"مستحق الآن":"due now"):(ar?"المراجعة القادمة: ":"Next review: ")+it.due;
   return `<div class="card" style="cursor:default"><h3 style="margin:0">${esc(qhLabel(it))}</h3><small>${nx}${it.box<0?" · "+(ar?"جديد":"new"):""}</small><div class="row" style="margin-top:8px;flex-wrap:wrap;gap:6px"><button class="btn" data-go='${JSON.stringify({p:"qhub",tab:"test",id:it.id,lvl:1})}'>${ar?"اختبرني":"Test me"}</button><button class="btn sec" data-go='${JSON.stringify({p:"mushaf",r:"hafs",s:it.s})}'>${ar?"اقرأ":"Read"}</button>${tab==="ranges"?`<button class="btn sec" data-qhdel="${it.id}">🗑</button>`:""}</div></div>`};
  if(tab==="today"){
@@ -4047,7 +4070,7 @@ function pracHTML(pr,ar){
  if(pr.ospe&&pr.ospe.length)h+=`<h4 style="margin:12px 0 4px">${ar?"🩺 محطات عملية (OSPE)":"🩺 OSPE stations"}</h4>`+pr.ospe.map(x=>`<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">🩺 ${esc(ar?(x.t||x.te||""):(x.te||x.t||""))}</summary><ol style="margin:6px 0;padding-inline-start:22px">${(x.tasks||[]).map(tk=>`<li style="margin:3px 0">${esc(tk)}</li>`).join("")}</ol>${x.ans?`<details><summary style="cursor:pointer;color:var(--muted)">${ar?"الإجابة النموذجية":"Model answer"}</summary><p style="margin:6px 0">${esc(x.ans)}</p></details>`:""}</details>`).join("");
  return h}
 function lessonHTML(v){setTimeout(function(){try{pfMarkEnOnly()}catch(e){}},0);
- const key=v.s+"/"+v.c+"/"+v.part,L=LESSONS[key];if(!L){const mm=ALL_MODULES.find(x=>(x.s||[]).some(y=>y.id===v.s));const ss=mm&&mm.s.find(y=>y.id===v.s);const cn=(ss&&ss.c&&ss.c[v.c-1])?(ss.c[v.c-1][li(lang)]||ss.c[v.c-1][0]):"";return crumbs([[t("home"),{p:"home"}],[mm?(()=>{const g=dispGrp(mm,ss);const nm=g&&g.n;return typeof nm==="string"?nm:(nm&&(nm[lang]||nm.ar||nm.en))||""})():v.s,{p:"mod",m:mm?mm.id:"bms"}],[ss?(()=>{const nm=ss.n;return typeof nm==="string"?nm:(nm&&(nm[lang]||nm.ar||nm.en))||""})():v.s,{p:"sub",m:mm?mm.id:"bms",s:v.s}],[cn]])+`<h2>📄 ${esc(cn)}</h2><div id="pkpart"></div>`}
+ const key=v.s+"/"+v.c+"/"+v.part,L=LESSONS[key];if(!L){const mm=ALL_MODULES.find(x=>(x.s||[]).some(y=>y.id===v.s));const ss=mm&&mm.s.find(y=>y.id===v.s);const cn=(ss&&ss.c&&ss.c[v.c-1])?(ss.c[v.c-1][li(lang)]||ss.c[v.c-1][0]):"";return crumbs([[t("home"),{p:"home"}],[mm?(()=>{const g=dispGrp(mm,ss);const nm=g&&g.n;return typeof nm==="string"?nm:(nm&&(nm[lang]||nm.ar||nm.en))||""})():v.s,{p:"mod",m:mm?mm.id:"bms"}],[ss?(()=>{const nm=ss.n;return typeof nm==="string"?nm:(nm&&(nm[lang]||nm.ar||nm.en))||""})():v.s,{p:"sub",m:mm?mm.id:"bms",s:v.s}],[cn||(lang==="ar"?"الدرس":"Lesson")]])+`<h2>📄 ${esc(cn||(lang==="ar"?"الدرس":"Lesson"))}</h2><div id="pkpart"></div>`}
  if(view.i===undefined){view.i=0;view.sc=0;view.ans=null}
  const ar=lang==="ar";
  const qs=(typeof LESSONQ!=="undefined"&&LESSONQ[key])||[];
@@ -4232,6 +4255,16 @@ function srAuto(hkey,q){try{
  if(cc[dk].some(x=>x.fe===c.fe))return;
  cc[dk].push(c);cardsSave(cc)}catch(e){}}
 let SRSess=null;
+// 18 Dec 2026 (register SCR-cards / CL-placeholder): decks created automatically from missed quiz
+// questions are keyed internally as ":les:<module>/<subject>/<chapter>", and the key was printed as
+// the deck title. The key still identifies the deck for data-rev; only the label is humanised.
+function deckLabel(d){
+  const k=String(d||"");
+  const m=k.match(/^:les:([^/]+)\/([^/]+)\/(.+)$/);
+  if(!m) return k;
+  try{const f=findCh(ck(m[1],m[2],m[3]));const nm=f&&f.ch&&(f.ch[li(lang)]||f.ch.ar||f.ch.en);
+    return (nm?nm+" · ":"")+(lang==="ar"?"شباتر ":"ch ")+m[3];}catch(e){return k}
+}
 function cardsHTML(){
  const ar=lang==="ar";
  const decks=srDecks(),st=srStats();
@@ -4242,7 +4275,7 @@ function cardsHTML(){
  const names=Object.keys(decks).sort();
  if(!names.length)h+=`<div class="card"><p style="color:var(--muted)">${ar?"لا بطاقات بعد — أنشئ أول مجموعة بالأسفل، أو أجب على اختبارات وستُحفظ أخطاؤك تلقائيًا هنا.":"No cards yet - create your first deck below, or take quizzes and your mistakes will be saved here automatically."}</p></div>`;
  h+=names.map(d=>{const cards=decks[d];cards.forEach(c=>c.deck=d);const {due,nw}=srCounts(cards);
-  return `<div class="card"><h3>🗂 ${esc(d)} <small style="color:var(--muted)">(${cards.length})</small></h3>
+  return `<div class="card"><h3>🗂 ${esc(deckLabel(d))} <small style="color:var(--muted)">(${cards.length})</small></h3>
   <p style="font-size:13.5px;color:var(--muted)">${ar?"مستحقة الآن":"Due now"}: <b style="color:#f472b6">${due}</b> · ${ar?"جديدة":"New"}: <b style="color:#22d3ee">${nw}</b></p>
   <div class="row" style="gap:6px;flex-wrap:wrap"><button class="btn" data-rev="${esc(d)}" ${(due+nw)?"":"disabled"}>▶ ${ar?"مراجعة":"Review"}</button>
   <details style="flex:1;min-width:120px"><summary style="cursor:pointer;font-size:13px;color:#7dd3fc">${ar?"تصفح البطاقات":"Browse cards"}</summary>${cards.map((c,i)=>`<div style="font-size:13px;padding:6px 0;border-top:1px solid #1e293b"><b>${esc(cardF(c))}</b><br><span style="color:var(--muted)">${esc(cardB(c))}</span></div>`).join("")}</details></div></div>`}).join("");
@@ -5994,7 +6027,7 @@ document.getElementById("dov").onclick=closeMenu;
 document.getElementById("menub").setAttribute("aria-label","menu");
 document.getElementById("lang").addEventListener("click",()=>setTimeout(buildMenu,0))});
 
-pwaManifest();apply();openDB().then(d=>{db=d;authFromUrl();render();
+pwaManifest();apply();openDB().then(d=>{db=d;authFromUrl();try{applyChCache()}catch(e){}render();
  // A module tile printed a chapter count from the hand-written array, so chest advertised
  // four while the subject view, which now derives its list from the served index, showed five.
  // Heal every subject's list once at boot, before anything counts it.
