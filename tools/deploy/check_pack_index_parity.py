@@ -103,8 +103,16 @@ def main():
     if len(unknown) > a.show:
         print('  ... and %d more' % (len(unknown) - a.show))
     if unknown:
-        print('PARITY REFUSED: %d part(s) list lessons that differ from the pack. Re-sync the row '
-              '(tools/index/sync_part_titles.py) or record the drift in %s with a reason.' % (len(unknown), kp))
+        # 19 Dec 2026: this used to prescribe the remedy - "re-sync the row". That advice is
+        # right in only one direction. When the PACK is the wrong side (pgaudiovest ch3 p2
+        # arrived with every title read as "M Y E _ N", a page header), following it would have
+        # written the junk into the catalogue and turned this gate green while making the
+        # product worse. A gate may say what disagrees; it may not say what to do unless it
+        # knows which side is wrong, and it does not.
+        print('PARITY REFUSED: %d part(s) where the catalogue row and the pack disagree about '
+              'their lessons. Neither side is known to be correct: compare the two before '
+              'syncing either. If the drift is deliberate, record it in %s with a reason.'
+              % (len(unknown), kp))
         return 29
     # 17 Dec 2026, the owner's ruling: data/index-parity-known.json is a work queue, not a waiver.
     # It may only shrink. If drift grows past the recorded ceiling, the gate refuses.
