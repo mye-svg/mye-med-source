@@ -27,7 +27,7 @@ A part is emptied only when EVERY row in it is a stub. A part with one real less
 because dropping the stubs there would leave a numbering gap that reads as a bug; those parts are
 listed for the mixed pass.
 """
-import argparse, json, os, shutil, subprocess, sys, time
+import argparse, json, os, re, shutil, subprocess, sys, time
 
 FLOOR = 10000      # an early warning only: a one-page lesson of 3.7 KB of real prose is below it
 PHRASE = 'the set '   # the filler generator's tell: "The set gene of the brake holds the cell..."
@@ -56,13 +56,24 @@ def member_text(tree, subject, chapter, part, member):
     return None
 
 
+# The generator leaves a header line and then bullets whose subject is a slot: "The word", "The
+# sorts", "The two ways", "The set gene...". A real one-pager has "Definition / The picture / The
+# plan / The signs" and concrete clinical content. Neither size nor a bare "the set" count separates
+# them - physiology says "the set point" and a 3.7 KB summary is real - so the signature is the stub
+# header followed by a bullet that starts with "The set".
+STUB_HEADER = re.compile(r'(?m)^\s*(The word|The sorts|The two ways)\s*$')
+SET_BULLET = re.compile(r'(?m)^\s*[-•]?\s*The set \w+')
+
+
 def is_stub(row, text=None):
     """FILLER only. Size is not a signature: 19 Dec 2026, 432 respiratory rows of one page of real
     prose were dropped on a byte floor and had to be restored. The phrase is the signature."""
     if text is None:
         b = row.get('bytes')
         return isinstance(b, int) and b < FLOOR   # fallback, warns only
-    return text.lower().count(PHRASE) >= HITS
+    if STUB_HEADER.search(text) and len(SET_BULLET.findall(text)) >= 2:
+        return True
+    return text.lower().count(PHRASE) >= HITS and len(SET_BULLET.findall(text)) >= 3
 
 
 def main():
