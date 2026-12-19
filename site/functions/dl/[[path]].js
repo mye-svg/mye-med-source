@@ -211,6 +211,7 @@ export async function onRequest(context) {
   const ALIAS = {
     'MYE-pharm-ch1-v2.pdf': ['pharm', 1],
     'MYE-pharm-ch1-v3.pdf': ['pharm', 1],
+    'MYE-pharm-ch1-v4.pdf': ['pharm', 1],
     'MYE-pharm-ch2.pdf': ['pharm', 2],
     'PAT-ch1-Cell-Injury-and-Cell-Death.pdf': ['pat', 1],
     'PAT-ch3-Neoplasia.pdf': ['pat', 3],
@@ -237,6 +238,30 @@ export async function onRequest(context) {
 
   const part = map[name];
   if (!part) {
+    /* 19 Dec 2026: /notes redirects superseded chapter names and /dl 404'd on the same names, so a
+       student holding an old /dl link was told "not found" instead of being given the book. On a
+       map miss, resolve the chapter through books.json with any -vN suffix stripped and 308 to the
+       current name. Nothing is served on this pass, so the paid check runs on the re-request,
+       exactly as the ALIAS redirect above does. A failed lookup falls through to the 404. */
+    try {
+      const br = await env.ASSETS.fetch(new URL('/notes/books.json', url.origin).toString());
+      if (br.ok) {
+        const bj = await br.json();
+        const strip = (x) => String(x).replace(/-v\d+(\.pdf)$/i, '$1').toLowerCase();
+        const want = strip(name);
+        for (const s of (bj.subjects || [])) {
+          for (const c of (s.chapters || [])) {
+            const cur = c && c.f ? String(c.f).split('/').pop() : '';
+            if (cur && cur !== name && strip(cur) === want) {
+              return new Response(null, {
+                status: 308,
+                headers: { location: '/notes/' + encodeURIComponent(cur), 'cache-control': 'public, max-age=300', 'x-robots-tag': 'noindex, nofollow' },
+              });
+            }
+          }
+        }
+      }
+    } catch (e) { /* fall through to the 404: an unreadable catalogue must not invent a redirect */ }
     return new Response('Not found', {
       status: 404,
       headers: { 'content-type': 'text/plain;charset=UTF-8', 'x-robots-tag': 'noindex, nofollow', 'cache-control': 'no-store' }

@@ -220,13 +220,56 @@
     return null;
   }
 
+
+  /* 18 Dec 2026: the paid list the gate reads is a static snapshot written by the deploy, so a
+     section marked paid in the panel reaches a student at the next deploy, not at once. The hook
+     below closes that gap without putting a Worker call back on the open path: when the snapshot
+     says a section is free, the first time the student opens it we ask the Worker once, keep the
+     answer for that section for ten minutes, and refuse if the live answer says paid. A cold
+     open still makes no Worker call; opening a section costs at most one, once. */
+  var _liveP = null;
+  function livePaid() {
+    if (_liveP) return _liveP;
+    _liveP = fetch(API + '/pay/config', { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) { return (j && Array.isArray(j.paid)) ? j.paid : null; })
+      .catch(function () { return null; });   // null means "could not ask", never "nothing is paid"
+    return _liveP;
+  }
+  function liveKey(keys) { return 'myeLive:' + keys.slice().sort().join(','); }
+  function liveKnown(keys) {
+    try { var v = JSON.parse(sessionStorage.getItem(liveKey(keys)) || 'null');
+      if (v && v.ts && (Date.now() - v.ts) < 600000) return v.v; } catch (e) {}
+    return null;
+  }
+  function liveRemember(keys, v) {
+    try { sessionStorage.setItem(liveKey(keys), JSON.stringify({ ts: Date.now(), v: v })); } catch (e) {}
+  }
+
   // One answer for every way a part can be opened: 'free', 'open' or 'blocked'.
   // The server is still the only judge; if it cannot be reached the answer is 'blocked'.
   function gateAny(keys, retry) {
     if (!keys || !keys.length) return Promise.resolve('free');
     return loadPaid().then(function (list) {
       var hit = paidIn(list, keys);
-      if (!hit) return 'free';
+      if (!hit) {
+        var known = liveKnown(keys);
+        if (known === 'paid') hit = 'live';
+        else if (known === 'free') return 'free';
+        else return livePaid().then(function (live) {
+          if (!live) return 'free';                 // could not ask: keep the snapshot's answer
+          var h2 = paidIn(live, keys);
+          liveRemember(keys, h2 ? 'paid' : 'free');
+          if (!h2) return 'free';
+          return gatePaid(keys, retry);
+        });
+      }
+      return gatePaid(keys, retry);
+    });
+  }
+
+  function gatePaid(keys, retry) {
+    return Promise.resolve().then(function () {
       var t = token();
       if (!t) return config().then(function (cfg) { priceScreen(cfg, null, 'part', retry); return 'blocked'; });
       return fetch(API + '/trial/start', {
@@ -251,7 +294,7 @@
           });
         })
         .catch(function () { priceScreen(null, '\u0645\u0634 \u0642\u0627\u062f\u0631\u064a\u0646 \u0646\u062a\u0623\u0643\u062f \u0645\u0646 \u0627\u0644\u0627\u0634\u062a\u0631\u0627\u0643 \u062f\u0644\u0648\u0642\u062a\u064a.'); return 'blocked'; });
-    });
+        });
   }
 
   function gate(key, retry) { return gateAny([key], retry); }

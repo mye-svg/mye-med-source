@@ -78,6 +78,14 @@ function isPaid(path, list, secs) {
   // everywhere else, so the loose tree is covered by the same rule as the zips.
   m = /^\/packs\/lessons\/([a-z0-9_-]+)(?:\/(ch\d+)\/(p\d+))?\//.exec(p);
   if (m && (list.indexOf(m[1]) >= 0 || (m[2] && m[3] && partKey(list, m[1], m[2], m[3])))) return true;
+  // 19 Dec 2026: the per-subject JSON files one directory down - qbank, index, les, video-links.
+  // They sat outside every rule above, which is why nine _redirects lines were written for them on
+  // 14 Dec. A _redirects rule cannot be conditional, so those lines answered 404 to a paying
+  // student exactly as readily as to a stranger: the block was right and its mechanism could never
+  // serve the people who paid. The list is the same one every other rule here uses - paidList(env)
+  // - so there is still exactly one record of what is paid.
+  m = /^\/packs\/(?:qbank|index|les|video-links)\/([a-z0-9_-]+)(?:\.json|\.json\.bak\.rows)$/.exec(p);
+  if (m && list.indexOf(m[1]) >= 0) return true;
   // /packs/pgnutrition-ch1-p1/ ... a subject whose whole root is paid
   m = /^\/packs\/([a-z0-9_-]+?)(?:-ch\d+-p\d+)?\//.exec(p);
   if (m && list.indexOf(m[1]) >= 0) return true;

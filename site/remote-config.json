@@ -1,5 +1,10 @@
 {
- "ts": "2026-12-18T05:35:11Z",
+ "ts": "2026-12-19T11:23:16Z",
+ "_fail": {
+  "bot": 0,
+  "pay": 0,
+  "auth": 0
+ },
  "bc": null,
  "banner": {
   "show": false,
@@ -22,7 +27,7 @@
   "pgm": true
  },
  "links": {
-  "apk": "https://mye-med.pages.dev/apk/mye-med-android-9.0.93.apk",
+  "apk": "https://mye-med.pages.dev/apk/mye-med-android-9.0.97.apk",
   "exe": "https://mye-med.pages.dev/exe/mye-med-windows-setup-9.0.86.exe"
  },
  "ext": {

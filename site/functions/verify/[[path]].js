@@ -64,10 +64,33 @@ async function hashAsset(env, url, assetPath) {
   } catch (e) {
     return { error: 'asset fetch failed' };
   }
-  if (!res || !res.ok) return { error: 'not found', status: res ? res.status : 0 };
+  if (!res) return { error: 'not found', status: 0 };
+  // A 3xx is not "missing": a _redirects rule owns that path and points it somewhere else
+  // (/packs/index/msk.json -> /dl/_blocked 302). It means "this is not the root the file
+  // lives under", so the caller tries its next root instead of reporting a hard failure.
+  if (res.status >= 300 && res.status < 400) {
+    return { error: 'redirected', status: res.status, location: res.headers.get('location') || '' };
+  }
+  if (!res.ok) return { error: 'not found', status: res.status };
   const buf = await res.arrayBuffer();
   if (buf.byteLength > MAX_BYTES) return { error: 'asset over the hash cap', bytes: buf.byteLength };
   return { bytes: buf.byteLength, sha256: await sha256(buf), buf };
+}
+
+// Read the way /pf does: a name is not a path, and a name does not say which root it lives
+// under. Paid packs sit in /paid-packs/, free packs in /packs/, and a paid path under
+// /packs/ is redirected to /dl/_blocked by a rule - so a redirect means "wrong root, try
+// the next one", never "the file is gone". This used to read /paid-packs/ alone, which is
+// why every free pack answered 404 from here on 19 Dec 2026.
+async function findAsset(env, url, roots, name) {
+  const tried = [];
+  for (const root of roots) {
+    const assetPath = root + name;
+    const r = await hashAsset(env, url, assetPath);
+    if (!r.error) return Object.assign({ path: assetPath }, r);
+    tried.push({ path: assetPath, status: r.status, error: r.error, location: r.location });
+  }
+  return { tried };
 }
 
 export async function onRequest(context) {
@@ -87,11 +110,18 @@ export async function onRequest(context) {
   if (kind === 'pack' || kind === 'index') {
     const name = safeName(parts[2] || '');
     if (!name) return bad(400, 'bad name');
-    const assetPath = kind === 'pack' ? '/paid-packs/' + name : '/packs/index/' + name;
-    const r = await hashAsset(env, url, assetPath);
-    if (r.error) return bad(r.status === 404 ? 404 : 502, r.error);
+    const roots = kind === 'pack'
+      ? ['/paid-packs/', '/packs/']
+      : ['/packs/index/', '/paid-packs/index/'];
+    const r = await findAsset(env, url, roots, name);
+    if (!r.sha256) {
+      const where = roots.join(' or ');
+      return new Response(JSON.stringify({
+        ok: false, error: 'not found under ' + where, tried: r.tried
+      }), { status: 404, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
+    }
     return new Response(JSON.stringify({
-      ok: true, path: assetPath, bytes: r.bytes, sha256: r.sha256
+      ok: true, path: r.path, bytes: r.bytes, sha256: r.sha256
     }), { headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
   }
 
@@ -99,13 +129,13 @@ export async function onRequest(context) {
     const pack = safeName(parts[2] || '');
     const member = parts.slice(3).join('/');       // a zip member path may contain '/'
     if (!pack || !member || member.includes('..')) return bad(400, 'bad member');
-    const r = await hashAsset(env, url, '/paid-packs/' + pack);
-    if (r.error) return bad(r.status === 404 ? 404 : 502, r.error);
+    const r = await findAsset(env, url, ['/paid-packs/', '/packs/'], pack);
+    if (!r.sha256) return bad(404, 'pack not found');
     // Minimal zip reader: locate the member in the central directory and hash its bytes.
     const m = await memberSha(r.buf, member);
     if (!m) return bad(404, 'no such member');
     return new Response(JSON.stringify({
-      ok: true, path: '/paid-packs/' + pack + '#' + member,
+      ok: true, path: r.path + '#' + member,
       packBytes: r.bytes, packSha256: r.sha256, memberBytes: m.bytes, memberSha256: m.sha256
     }), { headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
   }

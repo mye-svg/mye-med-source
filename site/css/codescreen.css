@@ -14,3 +14,13 @@ html:root:root:root:root body #em-step2.mmcs-card, #em-step2.mmcs-card, .mmcs-ca
   box-shadow:0 0 0 1px rgba(201,249,78,.55),0 0 22px rgba(201,249,78,.40) !important}
 body.day .mmcs-card{background:rgba(255,255,255,.72);border-color:rgba(14,18,8,.10)}
 body.day .mmcs-boxes .bx{background:rgba(255,255,255,.85);border-color:rgba(14,18,8,.12);color:#0e1208}
+
+/* the mock's glass reads because colour sits behind it; the app's sign-in step is a flat dark
+   card, so the same glass looked like a plain panel. Two soft fields inside the step give the
+   blur something to work with, and they are inert. */
+#em-step2.mmcs-card{overflow:hidden}
+#em-step2.mmcs-card::before,#em-step2.mmcs-card::after{content:'';position:absolute;border-radius:50%;
+  filter:blur(42px);pointer-events:none;z-index:0}
+#em-step2.mmcs-card::before{width:230px;height:230px;top:-90px;inset-inline-end:-70px;background:rgba(180,240,60,.20)}
+#em-step2.mmcs-card::after{width:200px;height:200px;bottom:-90px;inset-inline-start:-80px;background:rgba(90,140,40,.22)}
+#em-step2.mmcs-card>*{position:relative;z-index:1}
