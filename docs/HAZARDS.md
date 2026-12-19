@@ -155,3 +155,20 @@ Before a result is called good or bad, say what it measured. Zero checked is not
 A 3xx on a paid path is the gate; a 404 is a hole. A count with no unit and no source is not
 evidence. When the number cannot be tied to a thing, the honest line is "not established",
 which is a place an answer is allowed to stay.
+
+## 14. Key a lesson by its entry or its heading, never by its file name
+
+These packs number their filenames globally and their lessons.json entries per part, so a
+rebuild keyed on a filename writes lesson 8's content under lesson 1's title. Every gate
+passes, because both exist, and only a student finds out.
+
+197 parts looked like they had a numbering fault until 230 documents were opened and every
+first-page heading matched its own entry. Zero were wrong: the packs were right and the
+filename convention differed.
+
+The sharper half of the same lesson: length is not evidence of provenance. A lane found 85
+shelf PDFs longer than the members they would have replaced and nearly treated that as a
+gated upgrade - a third-party lecture series that would have put someone else's copyrighted
+lectures inside the product. Longer, denser or better-looking says nothing about whether it
+is the same document or whether it may be served. Only the document's own identity answers
+that.
