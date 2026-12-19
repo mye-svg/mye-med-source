@@ -597,3 +597,11 @@ verified number, local format) and an empty "instapay". It was already in HEAD b
 it is a deliberate configuration rather than tonight's drift. It is public at a guessable URL and
 readable by anyone. Worth one question to the owner: intended for payments, or should it be empty?
 Nothing changed.
+
+## remote-config.json IS A SNAPSHOT WITH ITS OWN TIMESTAMP, AND A DEPLOY OVERWRITES IT
+
+It carries "ts": "2026-12-19T11:23:16Z" inside the file. The copy committed in 297a2ed is that
+snapshot; the live URL has already moved on (its links block advertises apk 9.0.97). Editing the served
+URL directly does not persist: the next deploy uploads whatever the mirror holds and replaces it. So a
+change to this file is made in the source and deployed, never in the live copy. Same shape as Group A:
+an edit that looks done because the served bytes changed for a while.
