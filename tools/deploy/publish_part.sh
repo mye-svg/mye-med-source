@@ -184,16 +184,42 @@ if names and set(names) != set(nums):
     # to match a broken pack would move the defect into the lessons. Members are renamed by
     # position, and sync_part_titles.py then writes each row's `en` from the member that actually
     # carries the lesson, so the row and the file cannot disagree.
-    if len(names) != len(nums):
+    # A PARTIAL delivery: the lane has built some of this part's lessons and the rest are still what
+    # the pack carries (msk ch3 p2: 14 built, L15-L18 still one-page sheets). Nothing is removed and
+    # nothing is renumbered - the members the source does not cover keep their bytes - so the part
+    # publishes what exists instead of refusing the whole thing. What is NOT allowed is the other
+    # direction: a source lesson the pack does not carry would be an invented row.
+    extra_nums = [n for n in sorted(names) if n not in nums]
+    unknown = [n for n in sorted(nums) if n not in names]
+    if unknown:
+        print("REFUSED: the source carries lessons the pack does not (L%s) - that is a renumber or a "
+              "different part, and it needs a person" % unknown)
+        sys.exit(1)
+    if extra_nums:
+        print("PARTIAL    : %d of %d lessons replaced; L%s left exactly as they are"
+              % (len(nums), len(names), extra_nums))
+    elif len(names) != len(nums):
         print("REFUSED: the pack carries %d lessons (L%s) and the source has %d (L%s) - a count "
               "change is not a renumber, so this part needs a person"
               % (len(names), sorted(names), len(nums), sorted(nums)))
         sys.exit(1)
-    for old_n, new_n in zip(sorted(names), sorted(nums)):
-        renumber[names[old_n]] = re.sub(r"L\d+", "L%d" % new_n, names[old_n], count=1)
-        map_new[old_n] = new_n
-    print("RENUMBER  : pack L%s -> L%s (members renamed, rows re-pointed)"
-          % (sorted(names), sorted(nums)))
+    if extra_nums:
+        # A partial delivery: the numbers are the lessons' own numbers and every one of them is
+        # already a member, so nothing is renamed. Renaming here is what turned msk ch3 p2's
+        # L01_..L09_ into L1_..L9_ on 19 Dec 2026 while the shard's `files` list still named the
+        # padded members - a paying student's lesson row pointing at a name the pack no longer
+        # carries. The width of the pack's own names is the pack's convention and is kept.
+        renumber = {}
+        map_new = {}
+        print("PARTIAL    : members keep their own names, nothing renumbered")
+    else:
+        for old_n, new_n in zip(sorted(names), sorted(nums)):
+            old = names[old_n]
+            width = len(re.search(r"L(\d+)", old).group(1))
+            renumber[old] = re.sub(r"L\d+", "L" + str(new_n).zfill(width), old, count=1)
+            map_new[old_n] = new_n
+        print("RENUMBER  : pack L%s -> L%s (members renamed, rows re-pointed)"
+              % (sorted(names), sorted(nums)))
 tmp = zp + ".tmp"
 with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zo:
     for n, data in entries:
@@ -201,7 +227,9 @@ with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zo:
             pass                      # left as it is: merge_lessons.py rebuilds it below
         if n in names.values():
             src_n = int(re.match(r"Lessons/L(\d+)", n, re.I).group(1))
-            data = open(by_num[map_new.get(src_n, src_n)], "rb").read()
+            key_n = map_new.get(src_n, src_n)
+            if key_n in by_num:          # a partial delivery leaves the rest of the pack alone
+                data = open(by_num[key_n], "rb").read()
         if n == "manifest.json":
             j = json.loads(data)
             j["lessons"] = len(files)
@@ -221,20 +249,33 @@ python3 /tmp/src/tools/deploy/merge_lessons.py --tree "$TREE" --parts "$SUBJ/$CH
   | grep -E "MERGED|EXPLANATION|MERGE FAILED" | head -4
 # merge_lessons exits non-zero on the content-index write it refuses outside the publish path,
 # so its exit code is not the verdict here: the merged document inside the pack is.
-python3 - "$ZIP" "$TOTAL_PAGES" <<'PYCHK' || die "the pack's merged document is not the lessons it now carries"
-import re, subprocess, sys, zipfile
-zp, want = sys.argv[1], int(sys.argv[2])
+python3 - "$ZIP" <<'PYCHK' || die "the pack's merged document is not the lessons it now carries"
+import os, re, subprocess, sys, tempfile, zipfile
+zp = sys.argv[1]
+
+def pages(data):
+    fd, tmp = tempfile.mkstemp(suffix='.pdf')
+    try:
+        with os.fdopen(fd, 'wb') as f:
+            f.write(data)
+        out = subprocess.run(["pdfinfo", tmp], capture_output=True, text=True).stdout
+        m = re.search(r"^Pages:\s+(\d+)", out, re.M)
+        return int(m.group(1)) if m else 0
+    finally:
+        os.unlink(tmp)
+
 with zipfile.ZipFile(zp) as z:
-    names = [x for x in z.namelist() if x.lower() == "merged_en.pdf"]
-    if not names:
+    names = z.namelist()
+    merged = [x for x in names if x.lower() == "merged_en.pdf"]
+    if not merged:
         print("REFUSED: the pack carries no merged_EN.pdf"); sys.exit(1)
-    open("/tmp/.pp_merged_chk.pdf", "wb").write(z.read(names[0]))
-out = subprocess.run(["pdfinfo", "/tmp/.pp_merged_chk.pdf"], capture_output=True, text=True).stdout
-m = re.search(r"^Pages:\s+(\d+)", out, re.M)
-got = int(m.group(1)) if m else 0
+    les = [x for x in names if re.match(r"Lessons/L\d+", x, re.I) and x.lower().endswith(".pdf")]
+    want = sum(pages(z.read(x)) for x in les)
+    got = pages(z.read(merged[0]))
 if got != want:
-    print("REFUSED: merged has %d pages, the lessons have %d" % (got, want)); sys.exit(1)
-print("merged    : verified %d pages inside the pack" % got)
+    print("REFUSED: merged has %d pages, the pack's %d lesson members have %d" % (got, len(les), want))
+    sys.exit(1)
+print("merged    : verified %d pages inside the pack against %d lesson members" % (got, len(les)))
 PYCHK
 
 # 3b. lesson titles -> lessons.json in the pack + the part's row in packs/index/<subj>.json.
@@ -246,6 +287,12 @@ APPLY=""
 [ "$PUBLISH" = "--publish" ] && APPLY="--apply"
 python3 /tmp/src/tools/index/sync_part_titles.py --tree "$TREE" \
   --subject "$SUBJ" --chapter "$CH" --part "$PART" --src "$SRC" $APPLY | tail -6 || die "lesson titles"
+
+# 3c. the catalogue surfaces the pack alone does not update. A published pack with a stale
+# shard is a half-published part: pat ch3 p3 served 526 pages while the app's own row said 19,
+# every lesson row said 1 page and 2,841 bytes, and the two copies of content-index disagreed.
+MYE_INDEX_WRITE=1 python3 /tmp/src/tools/deploy/finish_part.py --tree "$TREE" --subject "$SUBJ" \
+  --chapter "$CH" --part "$PART" $APPLY | tail -4 || die "the catalogue could not be finished for $SUBJ/$CH/$PART"
 
 # 4. size ceiling and the two gates
 SZ=$(stat -c %s "$ZIP")
@@ -273,12 +320,6 @@ except Exception:
 print("index     : row present (%d lessons, %d files)"
       % (len(e.get("lessons") or []), len(e.get("files") or [])))
 PY
-
-# 4c. the catalogue surfaces the pack alone does not update. A published pack with a stale
-# shard is a half-published part: pat ch3 p3 served 526 pages while the app's own row said 19,
-# every lesson row said 1 page and 2,841 bytes, and the two copies of content-index disagreed.
-python3 /tmp/src/tools/deploy/finish_part.py --tree "$TREE" --subject "$SUBJ" --chapter "$CH" \
-  --part "$PART" $APPLY | tail -4 || die "the catalogue could not be finished for $SUBJ/$CH/$PART"
 
 if [ "$PUBLISH" != "--publish" ]; then
   say ""
