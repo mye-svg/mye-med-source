@@ -465,3 +465,50 @@ forward-looking.
 
 So: a part gets its carriers as it is rebuilt, part by part. A lesson built before 19 Dec 2026 that
 cites standard works without a corpus is the norm, not a defect to be swept.
+
+## THE 404 WINDOW ON /notes/ (20 Dec 00:10) - NOT A DEPLOY, NOT THE TREES
+
+The auditor saw /notes/MYE-anat-ch3-The-Thorax.pdf return the site's own 537-byte error page at
+00:10:00, then 200 at 6,122,512 bytes 34 seconds later, then six more 200s. Re-fetched at 00:12:51:
+200, sha256 5017cd4f..., cf-ray a6c9c04efb9bc36d-PDX. The bytes equal /downloads/
+MYE-anat-ch3-The-Thorax-0087af3f.pdf exactly, so the file shipped intact and nothing was lost.
+
+What the pipeline says, checked rather than assumed:
+
+1. A deploy is atomic. wrangler pages deploy uploads a NEW deployment with its own short id and
+   manifest, and Cloudflare promotes it whole. Nothing is written into the live site file by file, so
+   a path present in both trees cannot 404 because of a deploy.
+2. NO DEPLOY WAS IN FLIGHT. The project's deployment list from the Cloudflare API at 00:12 has
+   64b35292 created 2026-12-19T21:33:55Z (23:33:55 Cairo) as the newest, 36 minutes before the window.
+   Nothing between then and now.
+3. THE TREES ARE SEPARATE. Deploy mirror /tmp/d_drama and build tree /tmp/src are different
+   directories (different inodes) and neither is served. The merge stage's writes on disk cannot reach
+   a student. The bigger finding does not apply.
+4. /notes/* is not in _routes.json's include list, so no Pages Function runs for it. Plain static
+   asset, etag 8ce3fc31e4c8707a219d2306870f9236, cache-control public, max-age=0, must-revalidate. No
+   long-lived edge copy that could serve a negative hit either.
+
+Conclusion: "not us, and not reproducible from here" is honest but it is NOT a cause. The finding
+stays OPEN as DPL-404window. A second instance on a different file is worth more than this one. If it
+recurs, capture the cf-ray of the 404 first: that names the colo and makes it traceable.
+
+## APPROVED, NOT YET BUILT: THE /notes/ AND /pf/ 404 RETRY (20 Dec 00:13)
+
+Main approved a preview with these conditions: sw.js is the place (one fetch layer, every call site
+now and later, instead of chasing fetches); ONE retry on 404 for /notes/ and /pf/ after a delay in the
+low hundreds of milliseconds; a hard ceiling on the whole attempt so a hanging retry cannot be worse
+than the error page; do NOT retry 403, 451 or 402, because a paywall or a refusal must stay a refusal;
+and if the second attempt also 404s the error page must say the file could not be loaded rather than
+spin, so the student knows it is not their connection. Preview first, revert named in the same
+message, nothing deployed before main has seen it.
+
+## THE LIVE sw.js IS NOT IN GIT (found 20 Dec 00:13)
+
+Served https://mye-med.pages.dev/sw.js = sha256 12eda72bce4e500ac8f1428f1155defc252d2a0713737756592271f455bc8dca,
+byte-identical to site/sw.js in the working tree and to /tmp/d_drama/sw.js. HEAD:site/sw.js is
+c1438066b73056f7e49c41eba1034f243ee552b667f6bba74ffc72dca7a87e2f. The working tree carries two
+changes that are live and uncommitted: the cache name is mye-med-c30f6e4be4, and the 18 Dec sweep of
+zero-entry caches literally named 'undefined' is GONE (the served file contains no 'undefined' at all).
+Not mine to judge and not touched tonight; whoever owns the 18 Dec register CL-offline work should say
+whether that sweep was meant to come out. The retry patch will be built on the LIVE bytes so its diff
+is only the retry, and the live bytes get committed first so the change is reviewable.
