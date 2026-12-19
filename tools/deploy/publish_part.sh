@@ -281,7 +281,7 @@ if [ "$PUBLISH" != "--publish" ]; then
 fi
 
 # 5. deploy, record, and read every URL back
-MYE_REBUILT_PARTS="$SUBJ/$CH/$PART" MYE_EXPECT_ROWS=177 MYE_PREV_LESSONS=/tmp/live5.json \
+MYE_REBUILT_PARTS="$SUBJ/$CH/$PART" MYE_INDEX_WRITE=1 \
   bash /tmp/src/tools/deploy/pages_deploy.sh "$TREE" mye-med --manual || die "deploy failed"
 python3 /tmp/src/tools/deploy/tree_manifest.py record --tree "$TREE" --manifest /tmp/mye/published-manifest.json
 B=https://mye-med.pages.dev; CB=$(date +%s)
