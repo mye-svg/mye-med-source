@@ -37,14 +37,35 @@ QB = re.compile(r'^\s*(QB\d{1,2})\s{2,}(\S.*?)\s{2,}(\d{1,3})\s*$')
 COVER = re.compile(r'(\d{1,3})\s+sections\b')
 
 
+END_OF_CONTENTS = re.compile(r'(?m)^\s*Figures and tables\s*$')
+
+
 def contents_page(pdf):
-    """The front-matter contents page: the first page whose text starts the list, within pages 2-4."""
+    """The front-matter contents, which may run onto a second page.
+
+    19 Dec 2026: the first version read ONE page and so called a correct book wrong - pat ch3
+    Neoplasia lists 4.1 on the contents page and continues 4.2, 4.3 onto the next one, which read as
+    "29 listed against a cover of 31". The list ends where the figures and tables list begins.
+    """
+    start = None
     for page in (2, 3, 4):
         t = subprocess.run(['pdftotext', '-f', str(page), '-l', str(page), '-layout', pdf, '-'],
                            capture_output=True, text=True).stdout
         if re.search(r'(?m)^\s*Contents\s*$', t):
-            return page, t
-    return None, ''
+            start = page
+            break
+    if start is None:
+        return None, ''
+    chunks = []
+    for page in range(start, start + 3):
+        t = subprocess.run(['pdftotext', '-f', str(page), '-l', str(page), '-layout', pdf, '-'],
+                           capture_output=True, text=True).stdout
+        m = END_OF_CONTENTS.search(t)
+        if m:
+            chunks.append(t[:m.start()])
+            break
+        chunks.append(t)
+    return start, '\n'.join(chunks)
 
 
 def cover_total(pdf):
