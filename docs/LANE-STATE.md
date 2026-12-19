@@ -292,3 +292,59 @@ The other 42 are old-shape parts, thin in both languages.
 REBUILD STANDARD FROM 19 DEC: a rebuilt part ships BOTH languages at the twenty-page floor, written as
 its own lesson set in each, not translated. A 26-page English part with a 4-page Arabic outline is
 half rebuilt and does not count as done.
+
+## The carrier rule (19 Dec 2026, from main) - this governs every lesson built from here
+
+1. EVERY CLAIM CARRIES A FETCHABLE OPEN-ACCESS CARRIER - a PMC article, a StatPearls entry, OpenStax,
+   a CC BY or public-domain text - and its text goes into corpus/<id>.txt beside sources.json. The
+   corpus gate exists to check that the source says what the lesson says, and it can only do that if
+   we hold the text.
+2. STANDARD WORKS MAY APPEAR AS FURTHER READING, clearly labelled as such, never as the support for a
+   specific sentence. Grey's on a reading list is honest; Grey's cited for "the axillary nerve
+   supplies X" is a citation nobody can verify.
+3. IF A CLAIM HAS NO CARRIER, THE CLAIM IS CUT OR SOFTENED - never carried on a bare reference. That
+   is what keeps the twenty-page floor honest.
+
+pat ch3p2 already does this (four CC BY carriers per lesson, PMC ids in the provenance) and it is the
+pattern to copy. `python3 run_gates.py --lesson DIR --subject S --pdf build/x.pdf` is the real gate:
+29 pass, 5 skip, 1 incomplete, 12 FAIL for a lesson with no corpus, and the twelve are the corpus and
+citation gates. gate.py's four page checks passing is NOT the real gate.
+
+## Parasit ch1p1 L01, built and not published
+
+/tmp/lesson/L01 - 10 parts, 20 sections, one table and two self-tests per part, 25 pages, built with
+kit 6.814 (identity c4c54a90). gate.py: all four page checks PASS. run_gates.py: 29 pass / 5 skip /
+1 incomplete / 12 fail, all twelve because there is no corpus and no citation codes. Next step is
+fetching real open-access carriers, not writing more prose.
+
+## The p label repair, live (deployment 535d0b0b, 19 Dec 22:48)
+
+phys 1,198 and anat 1,642 items rewritten from bare labels ("1"/"2", "an1".."an14") to part ids in the
+accepted shape, after checking each item's l against the target part's lesson count: phys 1,198/1,198
+pass, anat 1,642/1,643. Served counts: phys 5,530 of 5,897 labels resolve (was 4,332), anat 4,670 of
+4,990 (was 3,028). Backups /tmp/qbank-phys.before.json and /tmp/qbank-anat.before.json - a revert is a
+file copy and an index row.
+
+HELD, with the residue: id "an1|The anatomical snuffbox be...", l=16, targets anat-ch1-p1 which has 15
+lessons. Out of range, not mislabelled. One item, no decision needed tonight.
+Residue list: community3p3 (216 items, p names a part the catalogue does not list); 2,080 items whose
+p is neither a shape nor a bucket, of which postgrad is 864 with not one label resolving; 6,177
+bucket-labelled items with no l (servable by a subject-wide quiz, unfilterable by lesson).
+
+## Open: the payment worker has no source in any tree we can read
+
+/pay/config is served by medmaster-bot.mye-med.workers.dev. The site's functions only fetch it
+(functions/dl, /packs, /pf). Live response at 22:48: {"ok":true,"paid":[],"plans":{75/350/700},
+"wallet":"","instapay":"","note":"...فودافون كاش..."} - so the note tells the student to transfer and
+both payment fields are empty. Because "paid":[] nothing is being sold, so it is a latent break.
+DO NOT write the owner's number into that config on inference. Find the worker source first: a worker
+that runs the payment chain and has no readable source is a bigger finding than the empty field.
+
+## Pending
+
+- imed bank /downloads/imed-aadf26bc.json (2,716 items, sha d4a725fd) - deploy with
+  {"s":"imed","n":2716,"b":2032126}; it arrived after the repair preview was built, so it did not ride
+  that push.
+- The six new-shape parts stay lopsided in Arabic BY THE OWNER'S RULE: no Arabic medical content
+  («متتعملش اي محتوي طبي بالعربي», restated four times, and «فكك من العربي» on 8 Dec killed the anatomy
+  translation). The label fix is the whole remedy. Do not write Arabic lesson sets.
