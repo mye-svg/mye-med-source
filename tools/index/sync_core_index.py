@@ -64,6 +64,13 @@ def main():
     ap.add_argument('--with-counts', action='store_true',
                     help='also copy l/f from the shard. OFF by default: the shard and the core '
                          'disagree on 180 lesson counts and nothing here knows which side is right.')
+    ap.add_argument('--subject', default='',
+                    help='only this subject - a row removal in one subject must not drag every '
+                         'other subject\'s shard rows into the core in the same run')
+    ap.add_argument('--with-lessons', action='store_true',
+                    help='also copy each part\'s lessons array from the shard into the core. Needed '
+                         'whenever rows were dropped: the app reads the core, so a row removed from '
+                         'the shard alone stays visible.')
     ap.add_argument('--drop-missing', action='store_true',
                     help='remove core parts whose shard no longer lists them (reports them either way)')
     a = ap.parse_args()
@@ -73,6 +80,7 @@ def main():
     subs = core['subjects']
     shard_dir = os.path.join(a.tree, SHARDS)
     retitled = 0
+    moved = 0
     recounted = 0
     count_report = []
     missing = []
@@ -81,6 +89,8 @@ def main():
             continue
         sid = name[:-5]
         if sid in SKIP or sid not in subs:
+            continue
+        if getattr(a, 'subject', '') and sid != a.subject:
             continue
         sh = json.load(open(os.path.join(shard_dir, name), encoding='utf-8'))
         for c, cv in (sh.get('chapters') or {}).items():
@@ -116,6 +126,18 @@ def main():
                 fl = pv.get('files')
                 if a.with_counts and isinstance(fl, list) and cp.get('f') != len(fl):
                     cp['f'] = len(fl)
+                # 19 Dec 2026: the LESSONS ARRAY itself was never copied, so a row removal stayed
+                # present in the core after it was gone from its shard - the app reads the core.
+                # Same fault the header describes for titles, one level deeper.
+                if getattr(a, 'with_lessons', False) and isinstance(les, list):
+                    before = len(cp.get('lessons') or [])
+                    if before != len(les):
+                        print('  lessons %s ch%s p%s: %d row(s) -> %d' % (sid, c, p, before, len(les)))
+                        cp['lessons'] = les
+                        moved += 1
+                    elif cp.get('lessons') != les:
+                        cp['lessons'] = les
+                        moved += 1
     # core parts with no shard row at all
     for sid, sv in subs.items():
         shardp = os.path.join(shard_dir, sid + '.json')
