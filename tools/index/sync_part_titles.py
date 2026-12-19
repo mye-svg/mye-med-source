@@ -70,6 +70,11 @@ def main():
         return 0
     # lessons.json into the pack
     zp = os.path.join(a.tree, 'packs', f'{a.subject}-ch{a.chapter}-p{a.part}.zip')
+    if not os.path.exists(zp):
+        # 21 parts are paid and live in paid-packs/. Writing lessons.json only into packs/ meant a
+        # paid part never got one, and the new-part gate refuses a pack with no lessons.json - so a
+        # new PAID part could never be published. Same root order as publish_part.sh.
+        zp = os.path.join(a.tree, 'paid-packs', f'{a.subject}-ch{a.chapter}-p{a.part}.zip')
     if os.path.exists(zp):
         tmp = zp + '.tmp'
         with zipfile.ZipFile(zp) as z:
