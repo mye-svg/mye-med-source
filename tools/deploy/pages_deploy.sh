@@ -317,6 +317,15 @@ if [ "$STAGE" != "deploy" ]; then
     echo "DEPLOY REFUSED: data/dl-map.json could not be derived from the rows (see above)"; exit 35; }
 fi
 
+# A backup file in the tree is one guessed suffix away from anyone: the paid gate matches an
+# exact path, so packs/index/msk.json answered 401 while packs/index/msk.json.before-rows
+# answered 200 with the same catalogue inside it. Five such files shipped on 19 Dec and the
+# edge kept serving them for over an hour after they were deleted at origin. A purge cleans
+# that up; this is the door.
+if ! python3 "$HERE/check_backup_files.py" --tree "$TREE"; then
+  echo "DEPLOY REFUSED: a backup-shaped file is in the tree (named above)"; exit 36
+fi
+
 if [ "$STAGE" = "gates" ]; then
   run_gates
   echo "STAGE gates: every check in pages_deploy.sh passed, nothing uploaded"
