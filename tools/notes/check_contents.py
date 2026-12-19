@@ -114,6 +114,32 @@ def check(doc):
         fails.append('section(s) under more than one part: '
                      + ', '.join('%s -> parts %s' % (k, ','.join(str(x) for x in v))
                                  for k, v in sorted(twice.items())))
+    # A section under the WRONG part is invisible to the three checks above - the total still adds
+    # up and no number is listed twice. What betrays it is the numbering: the sections run in one
+    # sequence through the book, so a part holds an unbroken run and the runs follow each other.
+    numbered = [(i, p) for i, p in doc['entries'] if re.match(r'^\d+\.\d+$', i)]
+    def key(ident):
+        a, b = ident.split('.')
+        return (int(a), int(b))
+    seq = [key(i) for i, _ in numbered]
+    out_of_order = [(numbered[n][0], numbered[n - 1][0]) for n in range(1, len(seq)) if seq[n] <= seq[n - 1]]
+    if out_of_order:
+        fails.append('section numbering runs backwards at: '
+                     + ', '.join('%s after %s' % (b, a) for b, a in out_of_order[:6]))
+    for part, p in sorted(doc['parts'].items()):
+        mine = [key(i) for i in p['entries'] if re.match(r'^\d+\.\d+$', i)]
+        if len(mine) < 2:
+            continue
+        if len({m[0] for m in mine}) > 1:
+            fails.append('part %d mixes chapter prefixes %s, so it holds sections from two runs'
+                         % (part, sorted({m[0] for m in mine})))
+            continue
+        lo, hi = min(m[1] for m in mine), max(m[1] for m in mine)
+        span = hi - lo + 1
+        if span != len(mine):
+            gaps = sorted(set(range(lo, hi + 1)) - {m[1] for m in mine})
+            fails.append('part %d holds %d section(s) spanning %d numbers, so its run is broken at %s'
+                         % (part, len(mine), span, ', '.join('%d.%02d' % (mine[0][0], g) for g in gaps[:6])))
     if doc['body_ids']:
         missing = [s for s in doc['body_ids'] if s not in by_id]
         extra = [s for s in by_id if s not in doc['body_ids'] and '.' in s]
@@ -144,6 +170,23 @@ def selftest(pdf):
     order = sorted(base['parts'])
     first, second = order[0], order[1]
     ok = True
+
+    # The case main asked for by name: one section MOVED under a second part. Nothing is listed
+    # twice and the total is unchanged, so only the numbering can betray it - which is why the
+    # ordering and contiguity checks exist.
+    doc = json.loads(json.dumps(base))
+    doc['parts'] = {int(k): v for k, v in doc['parts'].items()}
+    moved = doc['parts'][first]['entries'][2] if len(doc['parts'][first]['entries']) > 2 \
+        else doc['parts'][first]['entries'][0]
+    doc['parts'][first]['entries'].remove(moved)
+    doc['parts'][second]['entries'].insert(0, moved)
+    doc['entries'] = [(i, second if i == moved else p) for i, p in base['entries']]
+    fails, _ = check(doc)
+    print('SELFTEST 0: %s MOVED from part %d to part %d -> %s'
+          % (moved, first, second, 'FAIL as required' if fails else 'PASSED - THE GATE IS BLIND'))
+    for f in fails:
+        print('  FAIL', f)
+    ok = ok and bool(fails)
 
     doc = json.loads(json.dumps(base))
     doc['parts'] = {int(k): v for k, v in doc['parts'].items()}
