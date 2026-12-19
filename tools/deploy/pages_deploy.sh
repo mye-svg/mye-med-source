@@ -337,7 +337,7 @@ if [ ! -f "$HERE/publish_gate.py" ]; then
   echo "DEPLOY REFUSED: tools/deploy/publish_gate.py is missing, so the part-document door cannot run (exit 37)"
   exit 37
 fi
-if ! python3 "$HERE/publish_gate.py" "$TREE/packs"; then
+if ! python3 "$HERE/publish_gate.py" "$TREE/packs" --baseline "$HERE/publish_gate_baseline.json"; then
   echo "DEPLOY REFUSED: publish_gate refused the tree (the pack and member are named above)"; exit 38
 fi
 
