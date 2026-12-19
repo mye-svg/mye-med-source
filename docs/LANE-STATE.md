@@ -512,3 +512,48 @@ zero-entry caches literally named 'undefined' is GONE (the served file contains 
 Not mine to judge and not touched tonight; whoever owns the 18 Dec register CL-offline work should say
 whether that sweep was meant to come out. The retry patch will be built on the LIVE bytes so its diff
 is only the retry, and the live bytes get committed first so the change is reviewable.
+
+## THE SWEEP WAS LIVE FOR 23 MINUTES AND A DEPLOY PUT THE OLD FILE BACK (20 Dec 00:15)
+
+Every deployment keeps its own copy, so sw.js can be read from <short_id>.mye-med.pages.dev after the
+fact. Doing that for the deployments around the commit:
+
+  18 Dec 22:02:20Z  5f8857e9   6,512 B  ed559a5c  no sweep
+  18 Dec 22:03:01Z  commit 7010f5d adds the sweep
+  18 Dec 22:03:51Z  7301d914   6,796 B  c1438066  SWEEP PRESENT
+  18 Dec 22:06:09Z  b87f0519   6,796 B  c1438066  SWEEP PRESENT
+  18 Dec 22:26:52Z  cbdc14a6   6,512 B  ed559a5c  SWEEP GONE
+  through 19 Dec 05:00Z: 6,512 B, ed559a5c, no sweep
+  19 Dec 21:12Z     2b0cee92   6,512 B  12eda72b  same body, stamped name c30f6e4be4
+
+The commit reached production and was served for 23 minutes. A deploy at 00:26:52 Cairo then shipped
+the pre-commit bytes. No commit exists in that hour except 7010f5d, so the reverting deploy carried no
+commit. The failure is "a later deploy put the old file back", not "the commit never deployed".
+
+TWO GUARDS EXIST AND NEITHER IS WIRED.
+
+tools/deploy/overlay_shell.sh is the preventive fix, already written, and its header names this exact
+failure: the mirror is rebuilt from the live deployment, so without the overlay a deploy ships the
+shell that is already live while the repo holds something else. It copies repo -> mirror and asserts
+the copy landed, and it prescribes its own pipeline order: rebuild mirror, overlay, preview, gate,
+publish. IT HAS NO CALLER anywhere in the repo.
+
+publish.sh refreshes tools/deploy/live-shell.sha256 FROM PRODUCTION after each deploy and prints
+"SHELL STAMP: refreshed from production". A manifest written from production cannot disagree with
+production, so it can only catch a hand edit made after a deploy, never a deploy that dropped a
+commit. That is a read-back presented as a check.
+
+WHAT TO BUILD: compare the served sha to `git show HEAD:<path>` for the deploy's changed set. The merge
+stage rewrites sw.js's cache name from index.html + js/app.js and the index generators rewrite their
+own files, so those need the same normalization before comparison or the check cries wolf every deploy.
+
+DEPLOYMENTS ARE ANONYMOUS: every deployment has trigger type ad_hoc and an empty commit hash, so a
+deploy cannot be traced to a commit after the fact. Pass the commit hash into the deploy if wrangler's
+direct-upload path accepts one (confirm the flag, do not assume).
+
+tools/deploy/live-shell.sha256 is modified and uncommitted in the working tree (refreshed from
+production after tonight's deploys: /sw.js 12eda72b, /index.html 95d3c842, /js/app.js d6d5dab3).
+Commit it with the live bytes.
+
+MORNING ORDER AGREED WITH MAIN: live bytes + refreshed manifest committed; overlay_shell.sh wired as a
+preview; the git-vs-served comparison; then the 404 retry.
