@@ -1,0 +1,103 @@
+/* ============================================================
+   ui-part.css  —  صفحة الجزء / part (subject) page
+   Additive only. Scoped to [data-ui="…"], loaded after home2.css.
+   Targets the existing part list markup:
+     .card.lcard > .ltoggle > .ltop(.lnum,.star,.chev2) + h3 + small.lsub
+   No markup change, no JS. Unknown ui value => nothing applies.
+   ============================================================ */
+
+/* ---------- shared: let the toggle lay itself out as a 3-row grid ---------- */
+[data-ui="atlas"] .lcard .ltoggle,
+[data-ui="studio"] .lcard .ltoggle,
+[data-ui="desk"] .lcard .ltoggle{
+  display:grid!important;align-items:center;
+  grid-template-columns:1fr auto auto;
+  column-gap:8px;row-gap:2px}
+[data-ui="atlas"] .lcard .ltoggle .ltop,
+[data-ui="studio"] .lcard .ltoggle .ltop,
+[data-ui="desk"] .lcard .ltoggle .ltop{display:contents!important}
+[data-ui="atlas"] .lcard .lnum,[data-ui="studio"] .lcard .lnum,[data-ui="desk"] .lcard .lnum{
+  grid-column:1;grid-row:1;align-self:center}
+[data-ui="atlas"] .lcard .star,[data-ui="studio"] .lcard .star,[data-ui="desk"] .lcard .star{
+  grid-column:2;grid-row:1;align-self:center}
+[data-ui="atlas"] .lcard .chev2,[data-ui="studio"] .lcard .chev2,[data-ui="desk"] .lcard .chev2{
+  grid-column:3;grid-row:1;align-self:center}
+[data-ui="atlas"] .lcard h3,[data-ui="studio"] .lcard h3,[data-ui="desk"] .lcard h3{
+  grid-column:1/span 3;grid-row:2;margin:0}
+[data-ui="atlas"] .lcard .lsub,[data-ui="studio"] .lcard .lsub,[data-ui="desk"] .lcard .lsub{
+  grid-column:1/span 3;grid-row:3}
+
+/* ---------- ATLAS: ruled editorial index ---------- */
+[data-ui="atlas"] .lcard{
+  background:transparent!important;border:0!important;border-bottom:1px solid #2A3652!important;
+  border-radius:0!important;box-shadow:none!important;margin:0!important}
+[data-ui="atlas"] .lcard .ltoggle{padding:11px 2px!important}
+[data-ui="atlas"] .lcard .lnum{
+  font-family:'IBM Plex Mono',monospace!important;font-size:9.5px!important;
+  letter-spacing:.14em!important;text-transform:uppercase!important;
+  color:#A29E92!important;opacity:1!important}
+[data-ui="atlas"] .lcard h3{
+  font-family:'Newsreader',Georgia,serif!important;font-weight:400!important;
+  font-size:17px!important;line-height:1.25!important;color:#F1F5F9!important;
+  padding:1px 0 0!important}
+[data-ui="atlas"] .lcard .lsub{
+  font-family:'IBM Plex Mono',monospace!important;font-size:10px!important;
+  letter-spacing:.06em!important;text-transform:uppercase!important;
+  color:#9AA6B8!important;opacity:1!important}
+[data-ui="atlas"] .lcard .star,[data-ui="atlas"] .lcard .chev2{opacity:.45!important;color:#F1F5F9!important}
+[data-ui="atlas"] .lcard .lpanel{border-top:1px solid #2A3652!important;background:transparent!important}
+
+/* ---------- STUDIO: dense dark cards ---------- */
+[data-ui="studio"] .lcard{
+  background:#1B1E26!important;border:1px solid #2C313C!important;border-radius:14px!important;
+  box-shadow:none!important;margin:0 0 9px!important;overflow:hidden}
+[data-ui="studio"] .lcard .ltoggle{padding:12px 14px!important}
+[data-ui="studio"] .lcard .lnum{
+  font-family:'IBM Plex Mono',monospace!important;font-size:9.5px!important;
+  letter-spacing:.14em!important;text-transform:uppercase!important;
+  color:#8B7CFF!important;opacity:1!important}
+[data-ui="studio"] .lcard h3{
+  font-family:'Space Grotesk',system-ui,sans-serif!important;font-weight:600!important;
+  font-size:15px!important;line-height:1.25!important;color:#F4F5F7!important}
+[data-ui="studio"] .lcard .lsub{
+  justify-self:start!important;font-family:'IBM Plex Mono',monospace!important;
+  font-size:10px!important;padding:3px 9px!important;border-radius:999px!important;
+  background:#262B36!important;color:#B9C0CE!important;opacity:1!important;
+  border:1px solid #333A47!important;margin-top:3px!important;display:inline-block!important}
+[data-ui="studio"] .lcard .star{color:#8B7CFF!important;opacity:.9!important}
+[data-ui="studio"] .lcard .chev2{color:#A7AEBC!important}
+[data-ui="studio"] .lcard .lpanel{background:#14151B!important;border-top:1px solid #2C313C!important}
+
+/* ---------- DESK: document rows, number column ---------- */
+[data-ui="desk"] .lcard{
+  background:#FFFDF8!important;border:1px solid #DCD3C2!important;border-radius:4px!important;
+  box-shadow:none!important;margin:0 0 7px!important;overflow:hidden}
+[data-ui="desk"] .lcard .ltoggle{
+  grid-template-columns:64px 1fr auto auto!important;
+  column-gap:10px!important;padding:9px 12px!important}
+[data-ui="desk"] .lcard .lnum{
+  grid-column:1!important;grid-row:1/span 2!important;align-self:center!important;
+  font-family:'IBM Plex Mono',monospace!important;font-size:10px!important;
+  color:#A79C89!important;opacity:1!important;letter-spacing:.02em!important;white-space:nowrap!important}
+[data-ui="desk"] .lcard h3{
+  grid-column:2!important;grid-row:1!important;text-align:start!important;
+  font-family:'Source Serif 4',Georgia,serif!important;font-weight:400!important;
+  font-size:15px!important;line-height:1.3!important;color:#2B2622!important}
+[data-ui="desk"] .lcard .lsub{
+  grid-column:2!important;grid-row:2!important;justify-self:start!important;text-align:start!important;
+  font-family:'IBM Plex Mono',monospace!important;font-size:10px!important;
+  color:#8A8175!important;opacity:1!important;white-space:nowrap!important}
+[data-ui="desk"] .lcard .star{grid-column:3!important;grid-row:1/span 2!important;align-self:center!important;color:#B4A992!important}
+[data-ui="desk"] .lcard .chev2{grid-column:4!important;grid-row:1/span 2!important;align-self:center!important;color:#B4A992!important}
+[data-ui="desk"] .lcard .lpanel{background:#FAF6EE!important;border-top:1px solid #E7DFD0!important}
+
+/* ---------- hero (subject title block) ---------- */
+[data-ui="atlas"] .subhero .stt h2{letter-spacing:-.025em!important}
+[data-ui="studio"] .subhero .stt h2{letter-spacing:-.01em!important}
+[data-ui="desk"] .subhero .stt h2{letter-spacing:0!important}
+
+/* ---------- 360px safety ---------- */
+@media (max-width:380px){
+  [data-ui="desk"] .lcard .lsub{font-size:9.5px!important}
+  [data-ui="atlas"] .lcard h3,[data-ui="studio"] .lcard h3{font-size:14.5px!important}
+}

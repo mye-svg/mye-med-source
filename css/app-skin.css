@@ -1,0 +1,225 @@
+/* MYE_N app restyle - high-specificity layer */
+html{
+  --k-acc:#c9f94e !important; --k-acc2:#9ede2f !important; --k-line:rgba(255,255,255,.075) !important; --k-card:#0e1011 !important; --k-card2:#131617 !important; --k-mute:#8b9686 !important;
+}
+body{
+  background:#08090a !important; background-image:
+    radial-gradient(900px 520px at 86% -10%, rgba(201,249,78,.11), transparent 62%),
+    radial-gradient(760px 460px at 2% 2%, rgba(201,249,78,.055), transparent 62%) !important; background-attachment:fixed !important; background-repeat:no-repeat !important;
+}
+::-webkit-scrollbar{
+  width:10px !important; height:10px !important;
+}
+::-webkit-scrollbar-track{
+  background:transparent !important;
+}
+::-webkit-scrollbar-thumb{
+  background:rgba(201,249,78,.22) !important; border-radius:8px !important;
+}
+html:root:root:root:root body header{
+  position:sticky !important; top:0 !important; z-index:60 !important; background:rgba(8,9,10,.74) !important; -webkit-backdrop-filter:blur(16px) saturate(140%) !important; backdrop-filter:blur(16px) saturate(140%) !important; border-bottom:1px solid var(--k-line) !important;
+}
+html:root:root:root:root body header .logo{
+  background:linear-gradient(150deg,var(--k-acc),var(--k-acc2)) !important; color:#0a0a0a !important; border-radius:12px !important; box-shadow:0 0 18px rgba(201,249,78,.35) !important;
+}
+html:root:root:root:root body header .bn{
+  font-weight:800 !important; letter-spacing:.3px !important;
+}
+html:root:root:root:root body header .ib{
+  width:36px !important; height:36px !important; border-radius:12px !important; background:transparent !important; color:var(--d-text,#eef2e6) !important; border:1px solid transparent !important; transition:box-shadow .18s,border-color .18s,color .18s,background .18s !important;
+}
+html:root:root:root:root body header .ib:hover,
+html:root:root:root:root body header .ib.on{
+  border-color:rgba(201,249,78,.45) !important; color:var(--k-acc) !important; box-shadow:0 0 0 1px rgba(201,249,78,.22),0 0 18px rgba(201,249,78,.28) !important;
+}
+html:root:root:root:root body header .ib.on{
+  background:rgba(201,249,78,.10) !important;
+}
+html:root:root:root:root body .myeskin-hero{
+  display:flex !important; align-items:center !important; justify-content:space-between !important; gap:14px !important; margin:14px 12px 4px !important; padding:18px 18px !important; border-radius:20px !important; background:linear-gradient(135deg,rgba(201,249,78,.14),rgba(201,249,78,.03) 46%,transparent),#0d0f10 !important; border:1px solid rgba(201,249,78,.22) !important; box-shadow:0 14px 40px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.04) !important;
+}
+html:root:root:root:root body .myeskin-hero .heyebrow{
+  font-size:12px !important; letter-spacing:.2px !important; color:var(--k-mute) !important; margin-bottom:4px !important;
+}
+html:root:root:root:root body .myeskin-hero h1{
+  margin:0 !important; font-size:22px !important; font-weight:800 !important; color:#eef2e6 !important;
+}
+html:root:root:root:root body .myeskin-hero .hsub{
+  margin-top:6px !important; font-size:13px !important; color:var(--k-mute) !important;
+}
+html:root:root:root:root body .myeskin-hero .hpill{
+  flex:none !important; padding:10px 18px !important; border-radius:999px !important; background:var(--k-acc) !important; color:#0a0a0a !important; font-weight:800 !important; font-size:13.5px !important; box-shadow:0 0 0 1px rgba(201,249,78,.4),0 0 22px rgba(201,249,78,.38) !important; cursor:pointer !important; border:0 !important;
+}
+html:root:root:root:root body .home-shortcut-list{
+  display:flex !important; flex-direction:column !important; gap:10px !important; padding:0 12px 10px !important;
+}
+html:root:root:root:root body .home-shortcut-item{
+  display:flex !important; align-items:center !important; gap:6px !important; background:linear-gradient(180deg,#101314,#0b0d0e) !important; border:1px solid var(--k-line) !important; border-radius:18px !important; padding:5px 8px !important; box-shadow:0 10px 26px rgba(0,0,0,.34) !important; transition:border-color .18s,box-shadow .18s,transform .18s !important;
+}
+html:root:root:root:root body .home-shortcut-item:hover{
+  border-color:rgba(201,249,78,.34) !important; box-shadow:0 12px 30px rgba(0,0,0,.5),0 0 0 1px rgba(201,249,78,.12) !important; transform:translateY(-1px) !important;
+}
+html:root:root:root:root body .home-shortcut-action.hchip{
+  flex:1 !important; justify-content:flex-start !important; gap:12px !important; background:transparent !important; border:0 !important; box-shadow:none !important; font-size:15.5px !important; font-weight:700 !important; padding:11px 8px !important; color:#eef2e6 !important; text-align:right !important;
+}
+html:root:root:root:root body .home-shortcut-action .ic{
+  width:36px !important; height:36px !important; flex:none !important; display:inline-flex !important; align-items:center !important; justify-content:center !important; border-radius:12px !important; background:rgba(201,249,78,.10) !important; color:var(--k-acc) !important; border:1px solid rgba(201,249,78,.20) !important;
+}
+html:root:root:root:root body .home-shortcut-action .ic svg{
+  width:18px !important; height:18px !important;
+}
+html:root:root:root:root body .home-shortcut-link.dd3{
+  width:34px !important; height:34px !important; flex:none !important; border-radius:12px !important; border:1px solid var(--k-line) !important; background:transparent !important; color:var(--k-mute) !important; transition:.18s !important;
+}
+html:root:root:root:root body .home-shortcut-link.dd3:hover{
+  color:var(--k-acc) !important; border-color:rgba(201,249,78,.42) !important; box-shadow:0 0 16px rgba(201,249,78,.22) !important;
+}
+html:root:root:root:root body .card,
+html:root:root:root:root body .hframe,
+html:root:root:root:root body .ccard,
+html:root:root:root:root body .hframe.quran-frame{
+  background:linear-gradient(180deg,#101314,#0c0e0f) !important; border:1px solid var(--k-line) !important; border-radius:18px !important; box-shadow:0 12px 32px rgba(0,0,0,.36) !important;
+}
+html:root:root:root:root body .card.hasdd3c{
+  border-color:rgba(201,249,78,.28) !important;
+}
+html:root:root:root:root body .big,
+html:root:root:root:root body .mi,
+html:root:root:root:root body .mpill{
+  border-radius:16px !important;
+}
+html:root:root:root:root body .big{
+  background:linear-gradient(180deg,#101314,#0b0d0e) !important; border:1px solid var(--k-line) !important; box-shadow:0 10px 26px rgba(0,0,0,.34) !important;
+}
+html:root:root:root:root body .big:hover{
+  border-color:rgba(201,249,78,.34) !important; box-shadow:0 12px 30px rgba(0,0,0,.5),0 0 0 1px rgba(201,249,78,.12) !important;
+}
+html:root:root:root:root body .chip{
+  border-radius:999px !important; border:1px solid var(--k-line) !important; background:#0f1213 !important; color:#e6ecdd !important; padding:9px 15px !important; font-weight:600 !important; transition:.18s !important;
+}
+html:root:root:root:root body .chip:hover{
+  border-color:rgba(201,249,78,.4) !important; box-shadow:0 0 16px rgba(201,249,78,.2) !important;
+}
+html:root:root:root:root body .chip.on{
+  background:var(--k-acc) !important; color:#0a0a0a !important; border-color:transparent !important; box-shadow:0 0 20px rgba(201,249,78,.38) !important;
+}
+html:root:root:root:root body .hchip{
+  border-radius:14px !important; border:1px solid var(--k-line) !important; background:#0f1213 !important; transition:.18s !important;
+}
+html:root:root:root:root body .hchip:hover{
+  border-color:rgba(201,249,78,.4) !important; box-shadow:0 0 16px rgba(201,249,78,.2) !important;
+}
+html:root:root:root:root body .btn{
+  background:#121516 !important; color:#eef2e6 !important; border:1px solid var(--k-line) !important; border-radius:14px !important; transition:box-shadow .18s,border-color .18s,color .18s !important;
+}
+html:root:root:root:root body .btn:hover{
+  border-color:rgba(201,249,78,.45) !important; box-shadow:0 0 18px rgba(201,249,78,.24) !important; color:var(--k-acc) !important;
+}
+html:root:root:root:root body .myer-fab,
+html:root:root:root:root body .mye-art-fab,
+html:root:root:root:root body #adhkarBtn,
+html:root:root:root:root body #mmNetBn,
+html:root:root:root:root body #mutFab{
+  border-radius:50% !important; background:#0f1213 !important; border:1px solid rgba(201,249,78,.30) !important; box-shadow:0 0 0 1px rgba(201,249,78,.12),0 10px 24px rgba(0,0,0,.55) !important; color:var(--k-acc) !important; transition:box-shadow .18s,transform .18s !important;
+}
+html:root:root:root:root body .myer-fab:hover,
+html:root:root:root:root body .mye-art-fab:hover,
+html:root:root:root:root body #adhkarBtn:hover,
+html:root:root:root:root body #mmNetBn:hover{
+  box-shadow:0 0 0 1px rgba(201,249,78,.4),0 0 24px rgba(201,249,78,.35) !important; transform:translateY(-1px) !important;
+}
+html:root:root:root:root body .drawer{
+  background:#0b0d0e !important; border-left:1px solid var(--k-line) !important;
+}
+html:root:root:root:root body .drawer a,
+html:root:root:root:root body .drawer button,
+html:root:root:root:root body .ni{
+  border-radius:12px !important;
+}
+html:root:root:root:root body .ni:hover,
+html:root:root:root:root body .nl:hover{
+  background:rgba(201,249,78,.10) !important; color:var(--k-acc) !important;
+}
+
+/* row direction: icon chip at the right edge, copy-link at the far left */
+html:root:root:root:root body .home-shortcut-item{ flex-direction:row !important; gap:8px !important; }
+html:root:root:root:root body .home-shortcut-item .home-shortcut-action.hchip{ flex-direction:row !important; justify-content:flex-start !important; }
+html:root:root:root:root body .home-shortcut-item .home-shortcut-link.dd3{ margin-inline-start:auto !important; }
+
+/* keep the app's own lime call-to-action inside the Quran frame */
+html:root:root:root:root body .quran-frame .hchip{ background:var(--k-acc) !important; color:#0a0a0a !important; border-color:transparent !important; box-shadow:0 0 20px rgba(201,249,78,.32) !important; }
+html:root:root:root:root body .quran-frame .hchip > span:not(.dd3){ color:#0a0a0a !important; }
+html:root:root:root:root body .quran-frame .hchip svg{ stroke:#0a0a0a !important; }
+html:root:root:root:root body .home-shortcut-item{ direction:rtl !important; }
+html:root:root:root:root body .home-shortcut-item .home-shortcut-action.hchip{ padding:10px 6px !important; }
+
+/* ---------- desktop rail: collapses full width -> icon rail, badges -> dots ---------- */
+html:root:root:root:root body #appRail{
+  position:fixed; top:0; right:0; height:100vh; width:246px; z-index:70;
+  display:flex; flex-direction:column; gap:10px; padding:12px 10px 14px;
+  background:rgba(10,12,12,.92); border-left:1px solid var(--k-line);
+  -webkit-backdrop-filter:blur(18px); backdrop-filter:blur(18px);
+  box-shadow:-18px 0 44px rgba(0,0,0,.45); transition:width .18s ease;
+}
+html:root:root:root:root body #appRail.mini{ width:74px; }
+html:root:root:root:root body #appRail .ar-top{ display:flex; align-items:center; justify-content:space-between; gap:8px; padding:2px 4px 6px; }
+html:root:root:root:root body #appRail .ar-brand{ font-weight:800; font-size:15px; color:#eef2e6; letter-spacing:.3px; }
+html:root:root:root:root body #appRail .ar-brand b{ color:var(--k-acc); }
+html:root:root:root:root body #appRail #arBtn{
+  width:32px;height:32px;flex:none;border-radius:10px;background:transparent;color:#eef2e6;
+  border:1px solid var(--k-line);cursor:pointer;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 0 0 1px rgba(201,249,78,.14),0 0 14px rgba(201,249,78,.14);
+}
+html:root:root:root:root body #appRail #arBtn:hover{ color:var(--k-acc); border-color:rgba(201,249,78,.5); box-shadow:0 0 0 1px rgba(201,249,78,.3),0 0 20px rgba(201,249,78,.3); }
+html:root:root:root:root body #appRail .ar-scroll{ overflow-y:auto; overflow-x:hidden; display:flex; flex-direction:column; gap:12px; padding-bottom:6px; }
+html:root:root:root:root body #appRail .ar-h{ font-size:11px; color:var(--k-mute); letter-spacing:.4px; padding:4px 8px; }
+html:root:root:root:root body #appRail.mini .ar-h{ visibility:hidden; height:6px; padding:0; }
+html:root:root:root:root body #appRail .ar-item{
+  display:flex; align-items:center; gap:10px; width:100%; padding:9px 8px; border-radius:12px;
+  background:transparent; border:1px solid transparent; color:#e6ecdd; cursor:pointer; text-align:right;
+  font:inherit; font-size:13.5px; font-weight:600; transition:background .16s,border-color .16s,color .16s,box-shadow .16s;
+}
+html:root:root:root:root body #appRail .ar-item:hover{ background:rgba(201,249,78,.09); border-color:rgba(201,249,78,.32); color:var(--k-acc); box-shadow:0 0 16px rgba(201,249,78,.16); }
+html:root:root:root:root body #appRail .ar-item .ar-ic{ width:20px; height:20px; flex:none; display:inline-flex; align-items:center; justify-content:center; color:inherit; }
+html:root:root:root:root body #appRail .ar-item .ar-ic svg{ width:18px; height:18px; }
+html:root:root:root:root body #appRail .ar-item .ar-lbl{ flex:1; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+html:root:root:root:root body #appRail .ar-badge{
+  flex:none; min-width:22px; height:20px; padding:0 6px; border-radius:999px; font-size:11px; font-weight:800;
+  display:inline-flex; align-items:center; justify-content:center;
+  background:rgba(201,249,78,.16); color:var(--k-acc); border:1px solid rgba(201,249,78,.32);
+}
+html:root:root:root:root body #appRail.mini .ar-item{ justify-content:center; padding:9px 0; }
+html:root:root:root:root body #appRail.mini .ar-item .ar-lbl{ display:none; }
+html:root:root:root:root body #appRail.mini .ar-badge{
+  min-width:0; width:9px; height:9px; padding:0; border:0; font-size:0; color:transparent;
+  background:var(--k-acc); box-shadow:0 0 10px rgba(201,249,78,.7);
+  position:absolute; margin:0; transform:translate(14px,-14px);
+}
+html:root:root:root:root body #appRail.mini .ar-item{ position:relative; }
+html:root:root:root:root body #appRail .ar-foot{ margin-top:auto; font-size:11px; color:var(--k-mute); padding:6px 8px; }
+html:root:root:root:root body #appRail.mini .ar-foot{ display:none; }
+html:root:root:root:root body #appRail.mini .ar-brand{ display:none; }
+html:root:root:root:root body.hasRail{ padding-right:246px !important; transition:padding-right .18s ease; }
+html:root:root:root:root body.hasRail.railmini{ padding-right:74px !important; }
+
+/* rail polish: no inherited button border, explicit order, fabs clear the rail */
+html:root:root:root:root body #appRail .ar-item{ border:0 !important; flex-direction:row !important; box-shadow:none !important; }
+html:root:root:root:root body #appRail .ar-item .ar-ic{ order:0 !important; }
+html:root:root:root:root body #appRail .ar-item .ar-lbl{ order:1 !important; }
+html:root:root:root:root body #appRail .ar-item .ar-badge{ order:2 !important; }
+/* With the rail present the three round shortcuts are not floated at all: they move into
+   the rail as the "الأدوات" group (see toolItems() in app-skin.js). #mmNetBn is a connection
+   status pill rather than a shortcut, so it keeps floating, clear of the rail. */
+html:root:root:root:root body.hasRail .myer-fab,
+html:root:root:root:root body.hasRail .mye-art-fab,
+html:root:root:root:root body.hasRail #adhkarBtn{ display:none !important; }
+html:root:root:root:root body.hasRail #mmNetBn{ right:262px !important; }
+html:root:root:root:root body.hasRail.railmini #mmNetBn{ right:90px !important; }
+html:root:root:root:root body #appRail.mini .ar-item .ar-badge{ position:absolute !important; top:5px !important; inset-inline-start:6px !important; transform:none !important; }
+
+/* The old left indent on the home cards existed to clear the floating shortcuts. With those
+   in the rail there is nothing to clear, so the cards take the width back. */
+@media (min-width:980px){
+  html:root:root:root:root body.hasRail #app{padding-bottom:40px!important}
+  html:root:root:root:root body.hasRail[data-page="home"] #app>.card{padding-inline-start:16px!important}
+}

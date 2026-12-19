@@ -1,0 +1,53 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<style>html,body{margin:0;height:100%}#v{height:100%}#err{display:none;position:fixed;inset:0;background:#10151f;color:#fff;font:15px/1.5 system-ui;padding:24px;box-sizing:border-box;z-index:99999}</style>
+<div id=v></div><div id=err></div>
+<script nomodule>document.getElementById('err').style.display='block';document.getElementById('err').textContent='This browser is too old for the 3D atlas. Update Android System WebView and Chrome in Google Play.'</script>
+<script>fetch('credits.html').then(function(r){return r.text()}).then(function(h){document.body.insertAdjacentHTML('beforeend',h)})</script>
+<script type=module>
+(async function(){
+  var err=document.getElementById('err');
+  function fail(msg,e){err.style.display='block';err.innerHTML='<b>The 3D atlas could not start.</b><br>'+msg+'<br><br><small>'+String(e&&e.message||e||'')+'<br>'+navigator.userAgent+'<br>memory: '+(navigator.deviceMemory||'?')+' GB</small><br><br><button onclick="location.reload()" style="padding:8px 16px;font-size:15px">Reload</button>';}
+  try{
+    var ua=navigator.userAgent,q=location.search;
+    var lite=/lite=1/.test(q)||(!/lite=0/.test(q)&&/Android/i.test(ua)&&(!navigator.deviceMemory||navigator.deviceMemory<=4));
+    var D=lite?'data-lite/':'data/',F=lite?'data-f-lite/':'data-f/';
+    // offline / slow network: if the chosen data set is not there, fall back to the lite set instead of a blank screen
+    if(!lite){
+      try{
+        var _probe=await fetch(D+'manifest.json',{cache:'no-store'});
+        /* The full data set is not always there - the app bundle carries data-lite/ only, and a
+           device that reports enough memory asks for data/ and got a 404 and a blank viewer. Ask
+           for full, then fall back to lite for real instead of trusting the flag. */
+        if(!_probe.ok && D!=='data-lite/'){
+          var _lite=await fetch('data-lite/manifest.json',{cache:'no-store'});
+          if(_lite.ok){ D='data-lite/'; F='data-f-lite/'; _probe=_lite; }
+        }
+        if(!_probe.ok) throw 0;
+      }catch(e){ lite=true; D='data-lite/'; F='data-f-lite/'; }
+    }
+    var S={manifestUrl:'vh/manifest.json',maleBadge:'Male reference model \u2014 female scan not available at this level',alt:{manifestUrl:'vh-f/manifest.json',label:'Female CT',title:'Cross-section slices (female CT)',note:'CT of one female subject, every 5th slice, downsampled. Not diagnostic. Pelvis to upper chest only: no head, neck, arms or legs.',credit:'TotalSegmentator \u2014 CC BY 4.0 \u2014 Wasserthal et al. 2023.',termsUrl:null,creditUrl:'https://github.com/wasserth/TotalSegmentator',creditLabel:'Source',badge:'Female CT: pelvis to upper chest only',badgeTone:'info',tail:' Axial CT of subject s1380 (whole-body CT dataset). Orientation: anterior up, patient right on the left of the image.',regions:[['Chest',0.70],['Abdomen',0.45],['Pelvis',0.10]],top:'Chest',bottom:'Pelvis',start:0.70,zFrom:'scan-bottom'}};
+    var gl=null;
+    try{ var c=document.createElement('canvas'); gl=c.getContext('webgl2'); }catch(e){}
+    var m=await import('./atlas-viewer.js');
+    if(!gl){
+      await m.mountSlices(document.getElementById('v'),S);
+      var bn=document.createElement('div');
+      bn.id='glnote';
+      bn.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:2147482000;background:rgba(16,21,31,.95);color:#e8eefc;font:12.5px/1.5 system-ui;padding:8px 12px;border-top:1px solid rgba(255,255,255,.14)';
+      bn.textContent='The 3D model needs WebGL, which is off on this device. Cross-section slices still work.';
+      document.body.appendChild(bn);
+      document.title='3D Atlas \u2014 MYE_N';
+      return;
+    }
+    window.atlas=await m.mountAtlas(document.getElementById('v'),{manifestUrl:D+'manifest.json',glbBase:D,contentUrl:D+'content.json',maxLoaded:lite?3:0,
+     genders:{male:{manifestUrl:D+'manifest.json',glbBase:D,contentUrl:D+'content.json'},female:{manifestUrl:F+'manifest.json',glbBase:F,contentUrl:F+'content.json'}},
+     overlays:{jsonUrl:'path/pathology.json'},slices:S,motion:{glbUrl:'motion/ecorche-motion-lite.glb',metaUrl:'motion/motion.json'},
+     onError:function(e){console.error(e)}});
+    document.title='3D Atlas \u2014 MYE_N';
+  }catch(e){fail('Loading the viewer failed.',e);}
+})();
+</script>
+<script>/* back to the app - the atlas is a normal page now */
+(function(){try{var a=document.createElement('a');a.href='/';a.textContent='\u2190';a.setAttribute('aria-label','Back to the app');
+a.style.cssText='position:fixed;left:10px;bottom:74px;z-index:2147483000;width:40px;height:40px;border-radius:50%;background:rgba(10,14,20,.78);color:#c8fc3c;font:700 21px/38px system-ui,sans-serif;text-align:center;text-decoration:none;border:1px solid rgba(200,252,60,.55);box-shadow:0 4px 14px rgba(0,0,0,.35)';
+document.body.appendChild(a)}catch(e){}})();</script>

@@ -1,0 +1,220 @@
+/* uxcheck: shared-shape tap targets, 390 wide, night.
+ *
+ * Rule: grow the area a finger can hit, not the thing he looks at. Every rule
+ * below is a transparent ::after expander, so the glyph, the box and the layout
+ * stay exactly where they are. Where a shape cannot reach 44 without moving
+ * something, the comment says so instead of pretending.
+ *
+ * Measured shape sizes at 390 wide, night: span.dd3 24x24, footer a 26x28,
+ * button.dr-dot 30x30, button.chip 107x34, header .ib 25-31 x 25-28.
+ */
+
+/* 2. bare footer links - 139 instances, 94 routes. 26x28. */
+#mmFoot > div.biz > a { position: relative; }
+#mmFoot > div.biz > a::after {
+  content: ""; position: absolute; left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  width: max(100%, 44px); height: max(100%, 44px);
+}
+
+/* 3. button.dr-dot - 105 instances, one route. 30x30 dots on the drama sheet. */
+button.dr-dot { position: relative; }
+button.dr-dot::after {
+  content: ""; position: absolute; left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  width: max(100%, 44px); height: max(100%, 44px);
+}
+
+/* 4. button.chip - 99 instances, 16 routes. 107x34: only the height is short. */
+button.chip { position: relative; }
+button.chip::after {
+  content: ""; position: absolute; left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%; height: max(100%, 44px);
+}
+
+/* 6. header .ib icons - SHIP THIS. 9 icons, 94 routes, 25-31 wide and 25-28 tall.
+ * Vertical growth only: 44 tall, width unchanged. Nine 44px targets need 396px and
+ * the viewport is 390 before a single gap, so the width cannot be bought without
+ * handing each icon's taps to its neighbour. Approved as 31x44 by Mohammed's lane
+ * on 16 Dec: it is better than the current 25-28 and changes nothing visible. */
+header .ib { position: relative; }
+header .ib::after {
+  content: ""; position: absolute; left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%; height: max(100%, 44px);
+}
+
+/* SHIPPABLE AS WRITTEN: 2 (footer a), 3 (dr-dot), 4 (chip), 6 (header height).
+ * HELD: 1 (dd3) and 5 (checkbox rows).
+ *
+ * MEASURED LIMITS, so nobody re-derives them:
+ * - header .ib: nine icons x 44px = 396px in a 390px viewport, before gaps.
+ *   The width cannot be fixed by CSS without overlapping neighbours, and an
+ *   overlapping expander hands the tap to whichever sibling paints last.
+ * - checkbox rows: a 44px expander on a ~30px row overlaps the next row. mock
+ *   only moved 26 -> 24. This family needs taller rows, which is a layout change.
+ * - span.dd3: the 44px expander sits over the card's own text. Fine for touch,
+ *   but it means taps on that text hit the badge.
+ * Verified 7 routes, 390 wide, night: 656 -> 370 tap-target findings, no new
+ * covered controls.
+ */
+
+/* NOT IN THIS FILE, deliberately: span.dd3 and the checkbox rows. Both are held -
+ * dd3's expander covers the card's text, and a 44px row expander overlaps the next
+ * row. They live in design-fixes-shapes-held.css and must not deploy. */
+
+/* part-state chip: keep the row inside the screen and let a long label ellipsise instead of
+   being cut mid-word; the chip itself must never shrink or slide off the edge. */
+.btn[data-pst]{display:flex!important;align-items:center;gap:6px;max-width:100%;min-width:0;overflow:hidden}
+.btn[data-pst]>span.pstchip{flex:none}
+.btn[data-pst]>span.pstlbl{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:start}
+/* a status line is not a control: it must not be painted as a pill that invites a tap */
+.btn[disabled],.btn[aria-disabled="true"]{background:transparent!important;border-color:transparent!important;color:inherit!important;opacity:.8;pointer-events:none;box-shadow:none!important}
+/* pack sheet: the header line was clipping its first glyph, the state line sits under the part
+   title, and the page behind was showing through instead of dimming. */
+.psheet .pbody{padding-inline:12px;box-sizing:border-box;overflow-x:hidden}
+.psheet .phead{padding-inline:4px;overflow:visible}
+.psheet .ptitle{line-height:1.55;padding-inline-start:2px}
+.psheet .pstline{margin:2px 0 6px;font-size:12px;font-weight:800;color:#b45309}
+body.dark .psheet .pstline{color:#fbbf24}
+.psheet .bdrop{background:rgba(0,0,0,.6)!important;backdrop-filter:blur(2px)}
+
+/* Search results were inheriting a dark-theme ink on a light page: rgb(241,245,249) on white is
+   about 1.06:1, so search worked and nobody could read what it found. */
+#sres .sr{color:#0f172a}
+body.dark #sres .sr{color:#f1f5f9}
+/* The subscription gate's heading was rgb(18,20,15) on rgb(7,19,23) - about 1.05:1 - and its top
+   42px sat under the sticky header. This is the screen that asks for money. */
+#mmPW{padding-top:64px!important}
+#mmPW h2{color:#f5f5f5!important}
+#mmPW p{color:#e5e7eb!important}
+
+/* The trial price screen's title: inline color loses to the stylesheet's h2{color:...!important},
+   so the heading stayed at 1.02:1 on its own background. !important here is what actually wins. */
+#trialScreen h2{color:#e6f1ef!important}
+/* ===== PATCH A — bundle the Quran face =====
+   Evidence: hafs18 is referenced in the verse container's inline font-family but has NO
+   @font-face anywhere; measured at 40px, Arabic renders at exactly the same width (159.42px)
+   for hafs18, "Amiri Quran", Cairo, CairoVar, NEM and a deliberately nonexistent family,
+   i.e. none of them contributes a glyph and every verse is drawn by whatever the device has.
+   Amiri Quran (SIL OFL 1.1) vendored at /fonts/AmiriQuran-Arabic.woff2, 45,680 bytes,
+   sha256 35f4f02bbde81b20118a788f8b212bff385eb499df0746d277b5b478f32e733e.
+   Append to css/design-fixes-shapes.css and bump ?v= to 13. */
+
+@font-face {
+  font-family: "Amiri Quran";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/AmiriQuran-Arabic.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+08E3-08FF, U+200C-200E,
+                 U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+
+[data-verse], .verses, .mushaf .v, #mushaf .v {
+  font-family: "Amiri Quran", "Traditional Arabic", serif !important;
+}
+/* ===== PATCH B — home: stop the FABs covering content, raise header targets =====
+   Evidence: the three fixed FABs sit at x 1209-1250, z-index 9994, over the content column
+   (elementFromPoint(1230,490) returned the FAB's SVG, not the row beneath). Nine header
+   controls measure 30x30; 35 targets on the home screen are under 44px in one dimension.
+   Append to css/design-fixes-shapes.css and bump ?v= to 13 (register row CL-cssver). */
+
+/* 18 Dec 2026: the gutter was written direction-dependent (padding-left for LTR), but the three
+   fixed FABs are direction-INDEPENDENT - they always sit on the right at x 1209-1250. In the LTR
+   state the gutter therefore went to the wrong side: measured 58px on the LEFT in both directions
+   with padding-right 0, 47 elements crossing into the FAB column and elementFromPoint(1229,490)
+   landing on content under the FABs. The gutter belongs on the FAB side, not the text side. */
+html[dir] body { padding-right: 58px; padding-left: 0; }
+@media (max-width: 720px) {
+  html[dir] body { padding-right: 0; }
+  #mye-art-fab, #myer-fab, #adhkarBtn { bottom: 84px !important; }
+}
+
+.ib, #fzp, #fnt, #lang, #gchip, #pushb, #menub, #tbmore, #updb, #mtabb, #lyb {
+  min-width: 44px !important;
+  min-height: 44px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* 18 Dec 2026: two header controls stayed 32x44 and 33x44 because higher-specificity !important
+   rules from another sheet set their min-width to 30px and 0px (html:root:root body header .ib#mtabb
+   and html:root:root body header #lang). Matching that specificity and coming later wins without
+   widening the shared .ib selector. */
+html:root:root body header .ib#mtabb { min-width: 44px !important; }
+html:root:root body header #lang { min-width: 44px !important; }
+
+/* ===== Cairo, the interface face (SIL OFL 1.1), vendored 18 Dec 2026 =====
+   The app shipped no Arabic UI face at all: "IBM Plex Sans Arabic" had no @font-face, and NEM/
+   CairoVar/Cairo were declared against /vendor/noto-emoji.woff2 with emoji ranges only, so every
+   Arabic glyph and every Arabic-Indic digit came from whatever the device had - which is why the
+   qhub counters printed dots on a device without the digits. Subsets from Google Fonts v31. */
+@font-face {
+  font-family: "Cairo";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/cairo-arabic-400.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: "Cairo";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/cairo-latin-400.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Cairo";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/cairo-arabic-600.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: "Cairo";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/cairo-latin-600.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Cairo";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/cairo-arabic-700.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: "Cairo";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/cairo-latin-700.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* 18 Dec 2026: Cairo goes in the body stack immediately AFTER IBM Plex Sans Arabic, not in front of
+   it. Measured on the live page: with the Plex Arabic face forced to load, a 40px Arabic string
+   measures 245.0px in "IBM Plex Sans Arabic" and 245.0px through the body stack - the bundled Plex
+   face IS what draws the body, so the register's CL-fonts row is wrong about that. What Plex does
+   not carry is the Arabic-Indic digits the app prints through toArN() (٠١٢٣٤٥٦٧٨٩), which is why the
+   qhub counters draw a dot on a device without them. Cairo carries them, so putting it right behind
+   Plex fixes the digits without changing a single visible Arabic glyph. */
+body { font-family: "IBM Plex Sans Arabic", "Cairo", "IBM Plex Sans", NEM, CairoVar, system-ui, sans-serif, "Noto Color Emoji", "Apple Color Emoji", "Segoe UI Emoji"; }
+
+/* ===== PATCH D — the touch targets on home that the audit measured under 44px =====
+   Measured on production at 1280x720: the five filter .chip rows at 34px high, the three FABs at
+   40x40, and a handful of bare anchors (Export/Import backup 38px high, «الاشتراك» 95x35, «إيميل»
+   26x28, .mmCt 110x34, .mmPy 81x30). The decorative .dd3 carets are spans inside their button, not
+   targets, and are left alone; the .btn family stays at 38px by decision, and the inline text links
+   stay text rather than being boxed. Sizes only: no colour, spacing or order changes. */
+html:root:root body .chip, html:root:root body .hchip { min-height: 44px !important; height: auto !important; }
+#exp, #imp, #sublink, .mmCt, .mmPy, #adhkarBtn, #myer-fab, #mye-art-fab { min-height: 44px !important; min-width: 44px !important; display: inline-flex !important; align-items: center !important; justify-content: center !important; }

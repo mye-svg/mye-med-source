@@ -1,0 +1,22 @@
+/* MYE_N — Appearance switcher cards (settings > Appearance).
+   Prefixed .ui-* so nothing else can pick these rules up. */
+.uirow{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.uicard{flex:1 1 96px;min-width:96px;min-height:96px;border:1px solid rgba(128,128,128,.35);border-radius:10px;padding:8px;background:transparent;cursor:pointer;display:flex;flex-direction:column;gap:6px;align-items:flex-start;text-align:start}
+.uicard.on{border-color:#2f7d63;box-shadow:0 0 0 2px rgba(47,125,99,.25)}
+.uicard b{font-size:12px;letter-spacing:.06em}
+.uicard small{font-size:10px;opacity:.7;line-height:1.3}
+.uiprev{display:block;width:100%;height:64px;border-radius:6px;overflow:hidden}
+.uiprev i{display:block;height:5px;margin:7px 8px 0;border-radius:2px}
+.ui-atlas{background:#0A1120;border:1px solid #2A3652}
+.ui-atlas i{background:#8CBDB5}
+.ui-atlas i:nth-child(2){background:#2A3652;width:70%}
+.ui-atlas i:nth-child(3){background:#2A3652;width:50%}
+.ui-studio{background:#0B0C0F}
+.ui-studio i{background:#8B7CFF;border-radius:4px}
+.ui-studio i:nth-child(2){background:#20222B;width:70%}
+.ui-studio i:nth-child(3){background:#20222B;width:50%}
+.ui-desk{background:#FAF7F0;border:1px solid #DCD3C2}
+.ui-desk i{background:#B06A4A;height:4px}
+.ui-desk i:nth-child(2){background:#DCD3C2;width:70%}
+.ui-desk i:nth-child(3){background:#DCD3C2;width:50%}
+.mpill.uion{border-color:#2f7d63;box-shadow:0 0 0 2px rgba(47,125,99,.22)}

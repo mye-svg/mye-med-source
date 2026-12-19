@@ -1,0 +1,3356 @@
+{
+ "acromial part of left deltoid": {
+  "c": "Supplied by the axillary nerve, like the whole muscle.",
+  "f": "It is the part that lifts the arm straight out to the side.",
+  "l": "On the outer shoulder, above the other two parts.",
+  "s": "The middle part of the deltoid, starting from the acromion."
+ },
+ "acromial part of right deltoid": {
+  "c": "Supplied by the axillary nerve, like the whole muscle.",
+  "f": "It is the part that lifts the arm straight out to the side.",
+  "l": "On the outer shoulder, above the other two parts.",
+  "s": "The middle part of the deltoid, starting from the acromion."
+ },
+ "anterior cusp of aortic valve": {
+  "c": "Behind it sits the origin of the right coronary artery in most hearts.",
+  "f": "It opens to let blood out of the left ventricle and closes to stop it running back.",
+  "l": "At the outlet of the left ventricle, at the root of the aorta.",
+  "s": "One of the three cusps of the aortic valve, at the front."
+ },
+ "anterior leaflet of mitral valve": {
+  "c": "It is the leaflet most often affected in mitral valve prolapse.",
+  "f": "It closes with the posterior leaflet to stop blood going back into the left atrium when the ventricle squeezes.",
+  "l": "Between the left atrium and left ventricle.",
+  "s": "The larger, sail-like leaflet of the mitral valve, on the aortic side."
+ },
+ "anterior leaflet of tricuspid valve": {
+  "f": "It closes with the other two leaflets to stop blood going back into the right atrium.",
+  "l": "Between the right atrium and right ventricle.",
+  "s": "One of the three leaflets of the tricuspid valve, lying towards the front of the heart."
+ },
+ "appendix": {
+  "c": "Its inflammation, appendicitis, is the commonest reason for emergency abdominal surgery, and its position varies, which is why the pain can be felt in different places.",
+  "f": "It has no digestive job that anyone has established; it carries a rich band of lymphoid tissue in its wall.",
+  "l": "In the lower right of the abdomen, hanging from the caecum.",
+  "s": "A narrow blind tube opening off the first part of the large bowel."
+ },
+ "cavity of left atrium": {
+  "c": "It is where a clot can form in atrial fibrillation and then travel to the brain.",
+  "f": "It holds oxygenated blood from the pulmonary veins until the mitral valve opens.",
+  "l": "In the upper left of the heart.",
+  "s": "The blood-filled space inside the left atrium."
+ },
+ "cavity of left ventricle": {
+  "c": "Its wall is the thickest chamber wall in the heart, which is why the left ventricle is the one that fails in most heart disease.",
+  "f": "It holds the blood that will be pumped into the aorta and out to the whole body.",
+  "l": "In the lower left of the heart.",
+  "s": "The blood-filled space inside the left ventricle."
+ },
+ "cavity of right atrium": {
+  "c": "The openings of the venae cavae and the coronary sinus are in its wall.",
+  "f": "It collects blood from the superior and inferior vena cava and passes it to the right ventricle.",
+  "l": "In the upper right of the heart.",
+  "s": "The blood-filled space inside the right atrium."
+ },
+ "cavity of right ventricle": {
+  "f": "It holds the blood that will be pumped through the pulmonary valve to the lungs.",
+  "l": "In the lower right of the heart, in front of the left ventricle.",
+  "s": "The blood-filled space inside the right ventricle."
+ },
+ "check ligament of left lateral rectus": {
+  "f": "It limits how far the eye can turn outward and keeps the muscle in line.",
+  "l": "On the left side of the left eye socket.",
+  "s": "A band of fibrous tissue joining the sheath of the lateral rectus muscle to the orbit."
+ },
+ "check ligament of left medial rectus": {
+  "f": "It limits how far the eye can turn inward and keeps the muscle in line.",
+  "l": "On the inner side of the left eye socket.",
+  "s": "A band of fibrous tissue joining the sheath of the medial rectus muscle to the orbit."
+ },
+ "check ligament of right lateral rectus": {
+  "f": "It limits how far the eye can turn outward and keeps the muscle in line.",
+  "l": "On the right side of the right eye socket.",
+  "s": "A band of fibrous tissue joining the sheath of the lateral rectus muscle to the orbit."
+ },
+ "check ligament of right medial rectus": {
+  "f": "It limits how far the eye can turn inward and keeps the muscle in line.",
+  "l": "On the inner side of the right eye socket.",
+  "s": "A band of fibrous tissue joining the sheath of the medial rectus muscle to the orbit."
+ },
+ "clavicular part of left deltoid": {
+  "c": "Supplied by the axillary nerve.",
+  "f": "It carries the arm forward and turns it inward.",
+  "l": "At the front of the shoulder.",
+  "s": "The front part of the deltoid, starting from the clavicle."
+ },
+ "clavicular part of right deltoid": {
+  "c": "Supplied by the axillary nerve.",
+  "f": "It carries the arm forward and turns it inward.",
+  "l": "At the front of the shoulder.",
+  "s": "The front part of the deltoid, starting from the clavicle."
+ },
+ "descending part of left trapezius": {
+  "c": "The trapezius is supplied by the accessory nerve, so its wasting shows as a sloping shoulder.",
+  "f": "It pulls the shoulder blade down and steadies it against the rib cage.",
+  "l": "At the back, from the neck to the mid back, on the left side.",
+  "s": "The lower part of the trapezius, running down from the neck to the mid back."
+ },
+ "descending part of right trapezius": {
+  "c": "The trapezius is supplied by the accessory nerve, so its wasting shows as a sloping shoulder.",
+  "f": "It pulls the shoulder blade down and steadies it against the rib cage.",
+  "l": "At the back, from the neck to the mid back, on the right side.",
+  "s": "The lower part of the trapezius, running down from the neck to the mid back."
+ },
+ "distal part of ileum": {
+  "c": "Because the terminal ileum absorbs bile salts, its removal can cause diarrhoea that persists.",
+  "f": "It absorbs vitamin B12 and bile salts, and it is where the bowel narrows before the ileocaecal valve.",
+  "l": "In the abdomen, in the loops of small bowel.",
+  "s": "A segment of the last part of the ileum, just before the large bowel."
+ },
+ "distal part of jejunum": {
+  "c": "Because the terminal ileum absorbs bile salts, its removal can cause diarrhoea that persists.",
+  "f": "It passes the remaining contents on to the ileum, with most nutrients already taken up.",
+  "l": "In the abdomen, in the loops of small bowel.",
+  "s": "A segment of the last part of the jejunum, before the ileum begins."
+ },
+ "distal phalanx of left big toe": {
+  "f": "It carries the nail and the pad that takes the push-off at the end of each step.",
+  "l": "At the tip of the left big toe.",
+  "s": "The short bone at the tip of the left big toe."
+ },
+ "distal phalanx of left fourth toe": {
+  "f": "It carries the nail and helps the toe grip the ground.",
+  "l": "At the tip of the fourth toe in the left foot.",
+  "s": "The tiny bone at the tip of the fourth toe of the left foot."
+ },
+ "distal phalanx of left index finger": {
+  "f": "It carries the nail and the fingertip pulp, which is why the sense of touch is finest here.",
+  "l": "At the end of the index finger.",
+  "s": "The small bone at the tip of the index finger."
+ },
+ "distal phalanx of left little finger": {
+  "f": "It carries the nail and the fingertip pulp, which is why the sense of touch is finest here.",
+  "l": "At the end of the little finger.",
+  "s": "The small bone at the tip of the little finger."
+ },
+ "distal phalanx of left little toe": {
+  "f": "It carries the nail and helps the toe grip the ground.",
+  "l": "At the tip of the little toe in the left foot.",
+  "s": "The tiny bone at the tip of the little toe of the left foot."
+ },
+ "distal phalanx of left middle finger": {
+  "f": "It carries the nail and the fingertip pulp, which is why the sense of touch is finest here.",
+  "l": "At the end of the middle finger.",
+  "s": "The small bone at the tip of the middle finger."
+ },
+ "distal phalanx of left ring finger": {
+  "f": "It carries the nail and the fingertip pulp, which is why the sense of touch is finest here.",
+  "l": "At the end of the ring finger.",
+  "s": "The small bone at the tip of the ring finger."
+ },
+ "distal phalanx of left second toe": {
+  "f": "It carries the nail and helps the toe grip the ground.",
+  "l": "At the tip of the second toe in the left foot.",
+  "s": "The tiny bone at the tip of the second toe of the left foot."
+ },
+ "distal phalanx of left third toe": {
+  "f": "It carries the nail and helps the toe grip the ground.",
+  "l": "At the tip of the third toe in the left foot.",
+  "s": "The tiny bone at the tip of the third toe of the left foot."
+ },
+ "distal phalanx of left thumb": {
+  "f": "It carries the nail and the pad of the thumb, the surface used for pinching and gripping.",
+  "l": "At the end of the thumb.",
+  "s": "The short bone at the tip of the thumb."
+ },
+ "distal phalanx of right big toe": {
+  "f": "It carries the nail and the pad that takes the push-off at the end of each step.",
+  "l": "At the tip of the right big toe.",
+  "s": "The short bone at the tip of the right big toe."
+ },
+ "distal phalanx of right fourth toe": {
+  "f": "It carries the nail and helps the toe grip the ground.",
+  "l": "At the tip of the fourth toe in the right foot.",
+  "s": "The tiny bone at the tip of the fourth toe of the right foot."
+ },
+ "distal phalanx of right index finger": {
+  "f": "It carries the nail and the fingertip pulp, which is why the sense of touch is finest here.",
+  "l": "At the end of the index finger.",
+  "s": "The small bone at the tip of the index finger."
+ },
+ "distal phalanx of right little finger": {
+  "f": "It carries the nail and the fingertip pulp, which is why the sense of touch is finest here.",
+  "l": "At the end of the little finger.",
+  "s": "The small bone at the tip of the little finger."
+ },
+ "distal phalanx of right little toe": {
+  "f": "It carries the nail and helps the toe grip the ground.",
+  "l": "At the tip of the little toe in the right foot.",
+  "s": "The tiny bone at the tip of the little toe of the right foot."
+ },
+ "distal phalanx of right middle finger": {
+  "f": "It carries the nail and the fingertip pulp, which is why the sense of touch is finest here.",
+  "l": "At the end of the middle finger.",
+  "s": "The small bone at the tip of the middle finger."
+ },
+ "distal phalanx of right ring finger": {
+  "f": "It carries the nail and the fingertip pulp, which is why the sense of touch is finest here.",
+  "l": "At the end of the ring finger.",
+  "s": "The small bone at the tip of the ring finger."
+ },
+ "distal phalanx of right second toe": {
+  "f": "It carries the nail and helps the toe grip the ground.",
+  "l": "At the tip of the second toe in the right foot.",
+  "s": "The tiny bone at the tip of the second toe of the right foot."
+ },
+ "distal phalanx of right third toe": {
+  "f": "It carries the nail and helps the toe grip the ground.",
+  "l": "At the tip of the third toe in the right foot.",
+  "s": "The tiny bone at the tip of the third toe of the right foot."
+ },
+ "distal phalanx of right thumb": {
+  "f": "It carries the nail and the pad of the thumb, the surface used for pinching and gripping.",
+  "l": "At the end of the thumb.",
+  "s": "The short bone at the tip of the thumb."
+ },
+ "eighth thoracic vertebra": {
+  "f": "It supports the weight of the trunk above it, gives the ribs a fixed point to move on, and encloses the spinal cord.",
+  "l": "In the chest wall, between T7 above and T9 below.",
+  "s": "The eighth thoracic vertebra. It carries the eighth pair of ribs on its body and transverse processes."
+ },
+ "eleventh thoracic vertebra": {
+  "f": "It supports the weight of the trunk above it, gives the ribs a fixed point to move on, and encloses the spinal cord.",
+  "l": "In the chest wall, between T10 above and T12 below.",
+  "s": "The eleventh thoracic vertebra. It carries the eleventh pair of ribs on its body and transverse processes."
+ },
+ "ethmoid": {
+  "c": "A fracture through the cribriform plate can let cerebrospinal fluid leak into the nose.",
+  "f": "The holes in its cribriform plate let the fibres of the olfactory nerve pass from the nose to the brain.",
+  "l": "At the roof of the nasal cavity, between the eyes.",
+  "s": "A light, box-like bone between the two orbits, with a perforated plate at its top."
+ },
+ "fifth cervical vertebra": {
+  "f": "It carries the head and lets the neck bend, turn and extend, and it protects the spinal cord as it leaves the skull.",
+  "l": "In the neck, the third to the seventh below the axis.",
+  "s": "The fifth cervical vertebra, one of the small vertebrae of the neck."
+ },
+ "fifth lumbar vertebra": {
+  "c": "It takes the greatest load of the spine, which is why the disc below it is a common site of trouble.",
+  "f": "It carries the weight of the upper body and allows the trunk to bend and twist.",
+  "l": "In the lumbar spine, below the twelfth thoracic vertebra.",
+  "s": "The fifth lumbar vertebra, the lowest lumbar vertebra, which sits on the sacrum."
+ },
+ "fifth thoracic vertebra": {
+  "f": "It supports the weight of the trunk above it, gives the ribs a fixed point to move on, and encloses the spinal cord.",
+  "l": "In the chest wall, between T4 above and T6 below.",
+  "s": "The fifth thoracic vertebra. It carries the fifth pair of ribs on its body and transverse processes."
+ },
+ "first lumbar vertebra": {
+  "f": "It carries the weight of the upper body and allows the trunk to bend and twist.",
+  "l": "In the lumbar spine, below the twelfth thoracic vertebra.",
+  "s": "The first lumbar vertebra, one of the five large vertebrae of the lower back."
+ },
+ "first lumbrical of left foot": {
+  "c": "The first is supplied by the medial plantar nerve and the rest by the lateral plantar nerve.",
+  "f": "It straightens the toe at its middle and tip joints as the toe lifts in walking.",
+  "l": "On the sole, in the left foot.",
+  "s": "One of the four small muscles on the sole that start on the long flexor tendons."
+ },
+ "first lumbrical of right foot": {
+  "c": "The first is supplied by the medial plantar nerve and the rest by the lateral plantar nerve.",
+  "f": "It straightens the toe at its middle and tip joints as the toe lifts in walking.",
+  "l": "On the sole, in the right foot.",
+  "s": "One of the four small muscles on the sole that start on the long flexor tendons."
+ },
+ "first plantar interosseous of left foot": {
+  "c": "It is supplied by the lateral plantar nerve.",
+  "f": "It draws the toe towards the second toe and helps the toe push off.",
+  "l": "On the sole of the left foot.",
+  "s": "One of the three muscles between the metatarsals on the sole side."
+ },
+ "first plantar interosseous of right foot": {
+  "c": "It is supplied by the lateral plantar nerve.",
+  "f": "It draws the toe towards the second toe and helps the toe push off.",
+  "l": "On the sole of the right foot.",
+  "s": "One of the three muscles between the metatarsals on the sole side."
+ },
+ "first thoracic vertebra": {
+  "c": "It is a guide for counting ribs on a chest radiograph: the first rib marks T1 and the last rib marks T12.",
+  "f": "It supports the weight of the trunk above it, gives the ribs a fixed point to move on, and encloses the spinal cord.",
+  "l": "In the chest wall, between C7 above and T2 below.",
+  "s": "The first thoracic vertebra. It carries the first pair of ribs on its body and transverse processes."
+ },
+ "flexor digiti minimi brevis of left foot": {
+  "c": "It is supplied by the lateral plantar nerve.",
+  "f": "It bends the little toe.",
+  "l": "Along the fifth metatarsal.",
+  "s": "A small muscle on the outer side of the sole."
+ },
+ "flexor digiti minimi brevis of left hand": {
+  "c": "It is supplied by the deep branch of the ulnar nerve.",
+  "f": "It bends the little finger at its base joint.",
+  "l": "Along the fifth metacarpal, on the ulnar side.",
+  "s": "A small muscle on the little-finger side of the palm."
+ },
+ "flexor digiti minimi brevis of right foot": {
+  "c": "It is supplied by the lateral plantar nerve.",
+  "f": "It bends the little toe.",
+  "l": "Along the fifth metatarsal.",
+  "s": "A small muscle on the outer side of the sole."
+ },
+ "flexor digiti minimi brevis of right hand": {
+  "c": "It is supplied by the deep branch of the ulnar nerve.",
+  "f": "It bends the little finger at its base joint.",
+  "l": "Along the fifth metacarpal, on the ulnar side.",
+  "s": "A small muscle on the little-finger side of the palm."
+ },
+ "fourth cervical vertebra": {
+  "f": "It carries the head and lets the neck bend, turn and extend, and it protects the spinal cord as it leaves the skull.",
+  "l": "In the neck, the third to the seventh below the axis.",
+  "s": "The fourth cervical vertebra, one of the small vertebrae of the neck."
+ },
+ "fourth lumbar vertebra": {
+  "f": "It carries the weight of the upper body and allows the trunk to bend and twist.",
+  "l": "In the lumbar spine, below the twelfth thoracic vertebra.",
+  "s": "The fourth lumbar vertebra, one of the five large vertebrae of the lower back."
+ },
+ "fourth lumbrical of left foot": {
+  "c": "The first is supplied by the medial plantar nerve and the rest by the lateral plantar nerve.",
+  "f": "It straightens the toe at its middle and tip joints as the toe lifts in walking.",
+  "l": "On the sole, in the left foot.",
+  "s": "One of the four small muscles on the sole that start on the long flexor tendons."
+ },
+ "fourth lumbrical of right foot": {
+  "c": "The first is supplied by the medial plantar nerve and the rest by the lateral plantar nerve.",
+  "f": "It straightens the toe at its middle and tip joints as the toe lifts in walking.",
+  "l": "On the sole, in the right foot.",
+  "s": "One of the four small muscles on the sole that start on the long flexor tendons."
+ },
+ "fourth thoracic vertebra": {
+  "f": "It supports the weight of the trunk above it, gives the ribs a fixed point to move on, and encloses the spinal cord.",
+  "l": "In the chest wall, between T3 above and T5 below.",
+  "s": "The fourth thoracic vertebra. It carries the fourth pair of ribs on its body and transverse processes."
+ },
+ "humeral head of left pronator teres": {
+  "c": "The median nerve passes between this head and the ulnar head.",
+  "f": "It turns the forearm palm-down and helps bend the elbow.",
+  "l": "At the inner elbow.",
+  "s": "The larger head of pronator teres, starting above the inner elbow."
+ },
+ "humeral head of right pronator teres": {
+  "c": "The median nerve passes between this head and the ulnar head.",
+  "f": "It turns the forearm palm-down and helps bend the elbow.",
+  "l": "At the inner elbow.",
+  "s": "The larger head of pronator teres, starting above the inner elbow."
+ },
+ "hyo-epiglottic ligament": {
+  "f": "It anchors the epiglottis so it can fold back over the airway when swallowing.",
+  "l": "Between the hyoid bone and the epiglottis, at the top of the larynx.",
+  "s": "A band joining the epiglottis to the hyoid bone."
+ },
+ "inferior oblique part of left longus colli": {
+  "f": "It bends the neck forward and to its own side.",
+  "l": "At the front of the lower neck, on the left side.",
+  "s": "The lowest oblique part of the long muscle on the front of the cervical spine."
+ },
+ "intervertebral disk": {
+  "c": "It has a soft centre and a tough ring; the centre can bulge and press on a nerve root.",
+  "f": "It cushions the load between the vertebral bodies and allows the spine to move.",
+  "l": "Between the bodies of adjacent vertebrae, from the neck to the lower back.",
+  "s": "The pad of fibrocartilage between two vertebrae."
+ },
+ "intervertebral disk of axis": {
+  "c": "It is the first disc below the skull.",
+  "f": "It allows the upper neck to turn and cushions the joint between them.",
+  "l": "High in the neck, just below the axis.",
+  "s": "The disc between the second cervical vertebra, the axis, and the third."
+ },
+ "intervertebral disk of eighth thoracic vertebra": {
+  "f": "It allows movement in the lower chest and cushions the vertebral bodies.",
+  "l": "In the lower chest.",
+  "s": "The disc between the eighth and ninth thoracic vertebrae."
+ },
+ "intervertebral disk of eleventh thoracic vertebra": {
+  "f": "It allows movement at the base of the chest and cushions the vertebral bodies.",
+  "l": "At the junction of the chest and the abdomen.",
+  "s": "The disc between the eleventh and twelfth thoracic vertebrae."
+ },
+ "intervertebral disk of fifth cervical vertebra": {
+  "c": "It is one of the commonest cervical discs to degenerate and press on a nerve root.",
+  "f": "It allows movement in the neck and cushions the vertebral bodies.",
+  "l": "In the lower neck.",
+  "s": "The disc between the fifth and sixth cervical vertebrae."
+ },
+ "intervertebral disk of fifth lumbar vertebra": {
+  "c": "It is the lowest and often the thinnest disc in the spine.",
+  "f": "It carries the weight of the whole trunk onto the pelvis and allows the lower back to bend.",
+  "l": "At the base of the spine, between the last lumbar vertebra and the sacrum.",
+  "s": "The disc between the fifth lumbar vertebra and the sacrum."
+ },
+ "intervertebral disk of fifth thoracic vertebra": {
+  "f": "It allows movement in the mid back and cushions the vertebral bodies.",
+  "l": "In the mid chest.",
+  "s": "The disc between the fifth and sixth thoracic vertebrae."
+ },
+ "intervertebral disk of first lumbar vertebra": {
+  "f": "It cushions the load of the lower back and allows the trunk to bend.",
+  "l": "In the upper lumbar spine.",
+  "s": "The disc between the first and second lumbar vertebrae."
+ },
+ "intervertebral disk of first thoracic vertebra": {
+  "f": "It allows movement in the upper back and cushions the vertebral bodies.",
+  "l": "In the upper chest, between the shoulder blades.",
+  "s": "The disc between the first and second thoracic vertebrae."
+ },
+ "intervertebral disk of fourth cervical vertebra": {
+  "f": "It allows movement in the neck and cushions the vertebral bodies.",
+  "l": "In the mid neck.",
+  "s": "The disc between the fourth and fifth cervical vertebrae."
+ },
+ "intervertebral disk of fourth lumbar vertebra": {
+  "c": "It is the commonest disc in the spine to herniate and press on a nerve root.",
+  "f": "It cushions the largest load in the spine and allows the trunk to bend.",
+  "l": "In the lower lumbar spine.",
+  "s": "The disc between the fourth and fifth lumbar vertebrae."
+ },
+ "intervertebral disk of fourth thoracic vertebra": {
+  "f": "It allows movement in the mid back and cushions the vertebral bodies.",
+  "l": "In the mid chest.",
+  "s": "The disc between the fourth and fifth thoracic vertebrae."
+ },
+ "intervertebral disk of ninth thoracic vertebra": {
+  "f": "It allows movement in the lower chest and cushions the vertebral bodies.",
+  "l": "In the lower chest.",
+  "s": "The disc between the ninth and tenth thoracic vertebrae."
+ },
+ "intervertebral disk of second lumbar vertebra": {
+  "f": "It cushions the load of the lower back and allows the trunk to bend.",
+  "l": "In the upper lumbar spine.",
+  "s": "The disc between the second and third lumbar vertebrae."
+ },
+ "intervertebral disk of second thoracic vertebra": {
+  "f": "It allows movement in the upper back and cushions the vertebral bodies.",
+  "l": "In the upper chest.",
+  "s": "The disc between the second and third thoracic vertebrae."
+ },
+ "intervertebral disk of seventh cervical vertebra": {
+  "f": "It allows movement at the base of the neck and cushions the vertebral bodies.",
+  "l": "At the junction of the neck and the chest.",
+  "s": "The disc between the seventh cervical vertebra and the first thoracic."
+ },
+ "intervertebral disk of seventh thoracic vertebra": {
+  "f": "It allows movement in the lower chest and cushions the vertebral bodies.",
+  "l": "In the lower chest.",
+  "s": "The disc between the seventh and eighth thoracic vertebrae."
+ },
+ "intervertebral disk of sixth cervical vertebra": {
+  "f": "It allows movement in the neck and cushions the vertebral bodies.",
+  "l": "In the lower neck.",
+  "s": "The disc between the sixth and seventh cervical vertebrae."
+ },
+ "intervertebral disk of sixth thoracic vertebra": {
+  "f": "It allows movement in the mid back and cushions the vertebral bodies.",
+  "l": "In the mid chest.",
+  "s": "The disc between the sixth and seventh thoracic vertebrae."
+ },
+ "intervertebral disk of tenth thoracic vertebra": {
+  "f": "It allows movement in the lower chest and cushions the vertebral bodies.",
+  "l": "In the lower chest.",
+  "s": "The disc between the tenth and eleventh thoracic vertebrae."
+ },
+ "intervertebral disk of third cervical vertebra": {
+  "f": "It allows movement in the neck and cushions the vertebral bodies.",
+  "l": "In the mid neck.",
+  "s": "The disc between the third and fourth cervical vertebrae."
+ },
+ "intervertebral disk of third lumbar vertebra": {
+  "f": "It cushions the load of the lower back and allows the trunk to bend.",
+  "l": "In the mid lumbar spine.",
+  "s": "The disc between the third and fourth lumbar vertebrae."
+ },
+ "intervertebral disk of third thoracic vertebra": {
+  "f": "It allows movement in the upper back and cushions the vertebral bodies.",
+  "l": "In the upper chest.",
+  "s": "The disc between the third and fourth thoracic vertebrae."
+ },
+ "left anconeus": {
+  "c": "It is supplied by the radial nerve.",
+  "f": "It helps straighten the elbow and steadies the joint.",
+  "l": "Behind the elbow, from the outer humerus to the ulna.",
+  "s": "A small triangular muscle on the back of the elbow."
+ },
+ "left anterior cusp of pulmonary valve": {
+  "f": "It opens to let blood into the pulmonary trunk and closes to stop it falling back into the right ventricle.",
+  "l": "At the outlet of the right ventricle.",
+  "s": "One of the three cusps of the pulmonary valve, at the front on the left."
+ },
+ "left aryepiglotticus": {
+  "f": "It helps close the entrance to the airway in swallowing.",
+  "l": "in the aryepiglottic fold, on the left side.",
+  "s": "A small muscle inside the fold at the entrance to the larynx On the left side."
+ },
+ "left brachialis": {
+  "c": "It is supplied by the musculocutaneous nerve.",
+  "f": "It is the main muscle that bends the elbow, working whatever the forearm is doing.",
+  "l": "From the lower half of the humerus to the ulna.",
+  "s": "A flat muscle under the biceps at the front of the arm."
+ },
+ "left brachioradialis": {
+  "c": "It is supplied by the radial nerve, unusual for a muscle that bends the elbow.",
+  "f": "It bends the elbow, most strongly when the forearm is halfway between palm-up and palm-down.",
+  "l": "From the outer humerus to the lower end of the radius.",
+  "s": "A long muscle running down the outer side of the forearm."
+ },
+ "left capitate": {
+  "c": "It is the keystone of the carpal arch and the first carpal to ossify in childhood.",
+  "f": "It takes part in the small movements between the carpal bones that let the wrist adapt as the hand grips.",
+  "l": "In the left wrist, among the carpal bones.",
+  "s": "The capitate, the largest and most central bone of the wrist."
+ },
+ "left cervical rotator": {
+  "f": "It turns and steadies one vertebra on the next.",
+  "l": "deep in the back of the neck, on the left side.",
+  "s": "One of the small deep muscles between the cervical vertebrae On the left side."
+ },
+ "left coccygeus": {
+  "c": "It is supplied by branches of the sacral plexus.",
+  "f": "It supports the pelvic organs and steadies the coccyx.",
+  "l": "at the back of the pelvis, on the left side.",
+  "s": "A small muscle of the pelvic floor On the left side."
+ },
+ "left conus elasticus": {
+  "f": "Its upper free edge is the vocal ligament, and the whole membrane helps close the larynx when swallowing.",
+  "l": "Inside the left side of the larynx.",
+  "s": "The cone of elastic membrane inside the larynx, running up to the vocal ligament."
+ },
+ "left coracobrachialis": {
+  "c": "The musculocutaneous nerve passes through it.",
+  "f": "It pulls the arm forward and inward and steadies the head of the humerus.",
+  "l": "From the coracoid process of the scapula to the inner humerus.",
+  "s": "A slim muscle high in the inner arm."
+ },
+ "left cuneiform cartilage": {
+  "f": "It stiffens that fold so the airway stays open when swallowing.",
+  "l": "In the left aryepiglottic fold, at the entrance to the larynx.",
+  "s": "A small rod of cartilage in the fold of tissue beside the larynx."
+ },
+ "left deferent duct": {
+  "c": "It is the tube cut in a vasectomy.",
+  "f": "It stores sperm and pushes them forward on ejaculation.",
+  "l": "from the testis through the groin into the pelvis, on the left side.",
+  "s": "The tube that carries sperm from the testis towards the urethra. On the left side."
+ },
+ "left digastric": {
+  "c": "Its two bellies carry different nerves: the trigeminal for the front, the facial for the back.",
+  "f": "It opens the mouth and lifts the hyoid in swallowing.",
+  "l": "under the jaw, from behind the ear to the chin, on the left side.",
+  "s": "A muscle with two bellies joined by a sling tendon at the hyoid On the left side."
+ },
+ "left fibularis brevis": {
+  "c": "It is supplied by the superficial fibular nerve, and the same nerve supplies the skin it lies under.",
+  "f": "It turns the foot outward and steadies the ankle against rolling in.",
+  "l": "From the lower fibula to the base of the fifth metatarsal.",
+  "s": "A muscle on the outer side of the calf below the long one."
+ },
+ "left fibularis longus": {
+  "c": "It is supplied by the superficial fibular nerve.",
+  "f": "It turns the foot outward and holds the arch, and it points the foot down.",
+  "l": "From the outer fibula, its tendon passing under the foot to the inner side.",
+  "s": "A muscle on the outer side of the calf."
+ },
+ "left fibularis tertius": {
+  "c": "It is supplied by the deep fibular nerve.",
+  "f": "It lifts the outer edge of the foot and helps lift the foot up.",
+  "l": "From the lower fibula to the fifth metatarsal.",
+  "s": "A small muscle at the front of the outer calf."
+ },
+ "left fifth costal cartilage": {
+  "f": "It lets the ribs move with breathing and gives the chest wall its spring.",
+  "l": "Between the front end of the fifth rib and the sternum.",
+  "s": "The costal cartilage of the fifth rib, the bar of cartilage that joins the rib to the sternum."
+ },
+ "left first costal cartilage": {
+  "c": "It is short and broad, and it hardens with age.",
+  "f": "It lets the ribs move with breathing and gives the chest wall its spring.",
+  "l": "Between the front end of the first rib and the sternum.",
+  "s": "The costal cartilage of the first rib, the bar of cartilage that joins the rib to the sternum."
+ },
+ "left flexor accessorius": {
+  "c": "It is supplied by the lateral plantar nerve.",
+  "f": "It straightens the pull of the long flexor so the toes bend in line with the foot.",
+  "l": "On the sole, from the heel to the flexor tendons.",
+  "s": "A muscle on the sole that runs across to the deep flexor tendons."
+ },
+ "left fourth costal cartilage": {
+  "f": "It lets the ribs move with breathing and gives the chest wall its spring.",
+  "l": "Between the front end of the fourth rib and the sternum.",
+  "s": "The costal cartilage of the fourth rib, the bar of cartilage that joins the rib to the sternum."
+ },
+ "left gemellus inferior": {
+  "c": "It is supplied by the nerve to quadratus femoris.",
+  "f": "It turns the thigh outward and steadies the hip.",
+  "l": "from the ischial tuberosity to the femur, on the left side.",
+  "s": "A small muscle beside the hip joint, below the superior one On the left side."
+ },
+ "left gemellus superior": {
+  "c": "It is supplied by the nerve to obturator internus.",
+  "f": "It turns the thigh outward and steadies the head of the femur in the socket.",
+  "l": "from the ischial spine to the femur, on the left side.",
+  "s": "A small muscle beside the hip joint On the left side."
+ },
+ "left geniohyoid": {
+  "c": "It is supplied by C1 through the hypoglossal nerve.",
+  "f": "It pulls the hyoid forward and up and helps open the mouth.",
+  "l": "under the chin, from the jaw to the hyoid, on the left side.",
+  "s": "A small muscle above the mylohyoid On the left side."
+ },
+ "left gluteus maximus": {
+  "c": "It is supplied by the inferior gluteal nerve, which is why it is the muscle tested when that nerve is injured.",
+  "f": "It extends the hip, the movement of standing up and climbing, and it steadies the trunk on the legs.",
+  "l": "over the back of the pelvis and the top of the femur, on the left side.",
+  "s": "The largest muscle of the buttock On the left side."
+ },
+ "left gluteus medius": {
+  "c": "Its weakness makes the pelvis drop on the opposite side in walking, the trendelenburg sign.",
+  "f": "It pulls the thigh away from the body and keeps the pelvis level when standing on one leg.",
+  "l": "from the outer surface of the pelvis to the top of the femur, on the left side.",
+  "s": "A fan-shaped muscle on the outer side of the hip On the left side."
+ },
+ "left gluteus minimus": {
+  "c": "It is supplied by the superior gluteal nerve.",
+  "f": "It pulls the thigh away and turns it inward, and it steadies the hip.",
+  "l": "deep in the outer hip, on the left side.",
+  "s": "The smallest of the three gluteal muscles, deep to the medius On the left side."
+ },
+ "left gracilis": {
+  "c": "It is supplied by the obturator nerve, and its tendon is one of the three that make up the pes anserinus at the knee.",
+  "f": "It pulls the thigh inward and bends the knee.",
+  "l": "From the pubis to the inner tibia.",
+  "s": "A long slim muscle down the inner side of the thigh."
+ },
+ "left hamate": {
+  "c": "Its hook is the attachment for the flexor retinaculum and the site where a batsman or golfer can crack it.",
+  "f": "It takes part in the small movements between the carpal bones that let the wrist adapt as the hand grips.",
+  "l": "In the left wrist, among the carpal bones.",
+  "s": "The hamate, a wedge-shaped bone on the little-finger side of the wrist."
+ },
+ "left iliacus": {
+  "c": "It is supplied by the femoral nerve.",
+  "f": "It bends the hip, working with psoas major as iliopsoas.",
+  "l": "inside the pelvis, from the iliac fossa to the femur, on the left side.",
+  "s": "A fan-shaped muscle filling the inner surface of the hip bone On the left side."
+ },
+ "left iliococcygeus": {
+  "f": "It forms the sloping sheet of the pelvic floor behind the pubococcygeus.",
+  "l": "in the floor of the pelvis, on the left side.",
+  "s": "The back part of the levator ani On the left side."
+ },
+ "left iliocostalis cervicis": {
+  "f": "It extends the neck and bends it to its own side.",
+  "l": "from the upper ribs to the cervical vertebrae, on the left side.",
+  "s": "A muscle of the back of the neck, part of the erector spinae On the left side."
+ },
+ "left inferior gluteal vein": {
+  "f": "It carries blood back into the internal iliac vein.",
+  "l": "through the greater sciatic foramen, below the piriformis, on the left side.",
+  "s": "A vein of the buttock draining the lower gluteal muscles. On the left side."
+ },
+ "left inferior nasal concha": {
+  "c": "Its swelling, with the mucosa over it, is what blocks the nose in a common cold.",
+  "f": "It swirls the air as it breathes in, warming, moistening and filtering it before it reaches the lungs.",
+  "l": "On the outer wall of the left side of the nasal cavity.",
+  "s": "A scroll-shaped bone on the side wall of the nasal cavity, below the middle concha."
+ },
+ "left lateral crico-arytenoid": {
+  "c": "It is supplied by the recurrent laryngeal nerve.",
+  "f": "It closes the vocal folds.",
+  "l": "inside the larynx, on the side of the cricoid, on the left side.",
+  "s": "A small muscle of the larynx On the left side."
+ },
+ "left lateral nasal cartilage": {
+  "f": "It keeps the nose open and gives the bridge of the nose its shape.",
+  "l": "On the left side of the nose, above the nostril.",
+  "s": "A triangular plate of cartilage in the side wall of the nose."
+ },
+ "left lateral sacral vein": {
+  "f": "It drains the sacral region into the internal iliac vein.",
+  "l": "on the front of the sacrum, on the left side.",
+  "s": "A small vein beside the sacrum. On the left side."
+ },
+ "left longissimus capitis": {
+  "f": "It extends and turns the head.",
+  "l": "from the upper thoracic vertebrae to the skull behind the ear, on the left side.",
+  "s": "A long thin muscle up the back of the neck On the left side."
+ },
+ "left lower central secondary incisor tooth": {
+  "f": "It cuts food and is the tooth that shapes the front of the smile.",
+  "l": "In the lower jaw, on the left side.",
+  "s": "The central secondary incisor front tooth, the middle one of the row in the lower jaw, one of the permanent teeth."
+ },
+ "left lower first secondary molar tooth": {
+  "f": "It grinds food and is often the first permanent molar to erupt, around the age of six.",
+  "l": "In the lower jaw, on the left side.",
+  "s": "The first secondary molar large grinding tooth at the back of the arch in the lower jaw, one of the permanent teeth."
+ },
+ "left lower first secondary premolar tooth": {
+  "f": "It helps crush food and supports the corner of the mouth.",
+  "l": "In the lower jaw, on the left side.",
+  "s": "The first secondary premolar tooth behind the canine in the lower jaw, one of the permanent teeth."
+ },
+ "left lower lateral secondary incisor tooth": {
+  "f": "It cuts food and helps guide the bite.",
+  "l": "In the lower jaw, on the left side.",
+  "s": "The lateral secondary incisor front tooth beside the central incisor in the lower jaw, one of the permanent teeth."
+ },
+ "left lower second secondary molar tooth": {
+  "f": "It grinds food and is the tooth most often lost to decay in adults.",
+  "l": "In the lower jaw, on the left side.",
+  "s": "The second secondary molar rearmost grinding tooth of the permanent set in the lower jaw, one of the permanent teeth."
+ },
+ "left lower second secondary premolar tooth": {
+  "f": "It crushes food and takes part in the bite.",
+  "l": "In the lower jaw, on the left side.",
+  "s": "The second secondary premolar second tooth behind the canine in the lower jaw, one of the permanent teeth."
+ },
+ "left lower secondary canine tooth": {
+  "f": "It tears food and guides the teeth into the bite; it is the longest-rooted tooth in the mouth.",
+  "l": "In the lower jaw, on the left side.",
+  "s": "The secondary canine pointed tooth at the corner of the arch in the lower jaw, one of the permanent teeth."
+ },
+ "left lunate": {
+  "c": "It is the carpal that most often dislocates, and it can press on the median nerve when it does.",
+  "f": "It takes part in the small movements between the carpal bones that let the wrist adapt as the hand grips.",
+  "l": "In the left wrist, among the carpal bones.",
+  "s": "The lunate, a crescent-shaped bone that forms part of the wrist joint with the radius."
+ },
+ "left mylohyoid": {
+  "c": "The submandibular gland wraps around its back edge.",
+  "f": "It lifts the floor of the mouth and the tongue in swallowing.",
+  "l": "under the jaw, on the left side.",
+  "s": "A flat muscle forming the floor of the mouth On the left side."
+ },
+ "left obturator vein": {
+  "f": "It drains the muscles of the medial thigh into the internal iliac vein.",
+  "l": "through the obturator foramen, on the left side.",
+  "s": "A vein of the inner thigh and pelvis. On the left side."
+ },
+ "left omohyoid": {
+  "c": "Its intermediate tendon is tethered to the clavicle by a slip of fascia.",
+  "f": "It pulls the hyoid down after swallowing.",
+  "l": "from the shoulder blade across the lower neck to the hyoid, on the left side.",
+  "s": "A muscle with two bellies joined by a tendon, crossing the lower neck On the left side."
+ },
+ "left opponens pollicis": {
+  "c": "It is supplied by the recurrent branch of the median nerve, which is why carpal tunnel trouble weakens the pinch.",
+  "f": "It swings the thumb across the palm so it can meet the fingers.",
+  "l": "Over the first metacarpal, under the thenar skin.",
+  "s": "A small muscle at the base of the thumb inside the palm."
+ },
+ "left palatopharyngeus": {
+  "f": "It lifts the throat and helps close the nasopharynx in swallowing.",
+  "l": "from the soft palate down the side of the throat, on the left side.",
+  "s": "A muscle of the soft palate and throat On the left side."
+ },
+ "left palmaris longus": {
+  "c": "It is absent in about one person in seven, and its tendon is the one used to test the wrist.",
+  "f": "It tightens the sheet of fascia in the palm and helps bend the wrist.",
+  "l": "From the inner elbow to the palm, where its tendon fans into the palmar aponeurosis.",
+  "s": "A slender muscle in the front of the forearm with a long flat tendon."
+ },
+ "left pectineus": {
+  "c": "It is supplied by the femoral nerve, sometimes with a branch from the obturator.",
+  "f": "It pulls the thigh inward and bends the hip.",
+  "l": "From the pubis to the back of the femur.",
+  "s": "A flat muscle at the top of the inner thigh."
+ },
+ "left pectoralis minor": {
+  "c": "It is supplied by the medial pectoral nerve.",
+  "f": "It pulls the scapula forward and down, and lifts the ribs when the shoulders are fixed.",
+  "l": "From the third to fifth ribs to the coracoid process.",
+  "s": "A small triangular muscle under the pectoralis major."
+ },
+ "left piriformis": {
+  "c": "The sciatic nerve passes beneath it and can be irritated by a tight piriformis.",
+  "f": "It turns the thigh outward and steadies the hip joint.",
+  "l": "from the front of the sacrum to the top of the femur, on the left side.",
+  "s": "A pear-shaped muscle running from the sacrum through the buttock On the left side."
+ },
+ "left pisiform": {
+  "c": "It is a sesamoid bone rather than a true carpal for weight bearing, and it is the last carpal to ossify.",
+  "f": "It takes part in the small movements between the carpal bones that let the wrist adapt as the hand grips.",
+  "l": "In the left wrist, among the carpal bones.",
+  "s": "The pisiform, a pea-shaped bone that sits inside the tendon of flexor carpi ulnaris."
+ },
+ "left plantaris": {
+  "c": "Its tendon is sometimes used as a graft, and a sudden snap in the calf can be this rather than the Achilles.",
+  "f": "It adds a little to pointing the foot down and to bending the knee.",
+  "l": "From behind the knee down to the heel.",
+  "s": "A small muscle with a very long thin tendon, beside the Achilles."
+ },
+ "left popliteus": {
+  "c": "It is supplied by the tibial nerve.",
+  "f": "It unlocks the straightened knee by turning the tibia inward at the start of bending.",
+  "l": "Behind the knee, from the outer femur to the back of the tibia.",
+  "s": "A small muscle at the back of the knee."
+ },
+ "left posterior crico-arytenoid": {
+  "c": "Paralysis on both sides causes stridor and a dangerous narrowing of the airway.",
+  "f": "It is the only muscle that opens the vocal folds, so it keeps the airway open.",
+  "l": "at the back of the larynx, on the left side.",
+  "s": "A small muscle at the back of the larynx On the left side."
+ },
+ "left posterior cusp of aortic valve": {
+  "c": "Behind the left posterior cusp sits the origin of the left coronary artery.",
+  "f": "It takes part in closing the aortic valve after each beat.",
+  "l": "At the root of the aorta.",
+  "s": "One of the three cusps of the aortic valve, at the back on the left."
+ },
+ "left pubococcygeus": {
+  "c": "Its tone is what pelvic floor exercises train.",
+  "f": "It holds the pelvic organs up and closes the outlet, and it lifts during a cough.",
+  "l": "in the floor of the pelvis, from the pubis to the coccyx, on the left side.",
+  "s": "The main part of the levator ani, the muscle of the pelvic floor On the left side."
+ },
+ "left puborectalis": {
+  "c": "It relaxes in defecation and is deliberately divided in some operations for fissure.",
+  "f": "It holds the anorectal angle closed, which is what keeps continence.",
+  "l": "around the junction of the rectum and the anal canal, on the left side.",
+  "s": "The sling of muscle around the back passage On the left side."
+ },
+ "left quadratus femoris": {
+  "c": "It is supplied by its own small nerve from the sacral plexus.",
+  "f": "It turns the thigh outward and steadies the head of the femur in the socket.",
+  "l": "Between the ischium and the upper femur.",
+  "s": "A short flat muscle deep in the buttock."
+ },
+ "left rectus femoris": {
+  "c": "It is supplied by the femoral nerve.",
+  "f": "It straightens the knee and also bends the hip, since it starts on the pelvis.",
+  "l": "From the front of the pelvis to the kneecap and on to the tibia.",
+  "s": "The long muscle down the front of the thigh, one of the four quadriceps."
+ },
+ "left salpingopharyngeus": {
+  "f": "It lifts the side of the throat and helps open the ear tube on swallowing.",
+  "l": "from the ear tube into the throat, on the left side.",
+  "s": "A small muscle beside the opening of the ear tube On the left side."
+ },
+ "left sartorius": {
+  "c": "It is the longest muscle in the body and is supplied by the femoral nerve.",
+  "f": "It bends, turns out and pulls in the hip, and bends the knee - the movement of sitting cross-legged.",
+  "l": "From the front of the pelvis to the inner tibia.",
+  "s": "The long thin muscle that runs diagonally across the front of the thigh."
+ },
+ "left scalenus anterior": {
+  "c": "The brachial plexus and subclavian artery pass between it and the scalenus medius.",
+  "f": "It bends the neck forward and sideways and lifts the first rib in a deep breath.",
+  "l": "from the cervical vertebrae to the first rib, on the left side.",
+  "s": "A muscle of the side of the neck running down to the first rib On the left side."
+ },
+ "left scalenus medius": {
+  "c": "The brachial plexus passes between the anterior and middle scalene muscles.",
+  "f": "It bends the neck sideways and lifts the first rib.",
+  "l": "from the cervical vertebrae to the first rib, on the left side.",
+  "s": "A muscle of the side of the neck behind the anterior scalene On the left side."
+ },
+ "left scalenus posterior": {
+  "f": "It bends the neck and lifts the second rib.",
+  "l": "from the lower cervical vertebrae to the second rib, on the left side.",
+  "s": "The smallest of the three scalene muscles On the left side."
+ },
+ "left scaphoid": {
+  "c": "It is the most commonly broken carpal bone, and because its blood supply enters at one end the break can fail to heal.",
+  "f": "It takes part in the small movements between the carpal bones that let the wrist adapt as the hand grips.",
+  "l": "In the left wrist, among the carpal bones.",
+  "s": "The scaphoid, a boat-shaped bone on the thumb side of the wrist."
+ },
+ "left second costal cartilage": {
+  "f": "It lets the ribs move with breathing and gives the chest wall its spring.",
+  "l": "Between the front end of the second rib and the sternum.",
+  "s": "The costal cartilage of the second rib, the bar of cartilage that joins the rib to the sternum."
+ },
+ "left semimembranosus": {
+  "c": "It is supplied by the tibial part of the sciatic nerve.",
+  "f": "It bends the knee, turns the leg inward and extends the hip.",
+  "l": "From the ischium to the back of the inner tibia.",
+  "s": "A muscle at the back of the thigh, one of the hamstrings."
+ },
+ "left seminal vesicle": {
+  "c": "It is often involved when prostate cancer spreads.",
+  "f": "It makes most of the fluid of semen, which nourishes and carries the sperm.",
+  "l": "behind the bladder, above the prostate, on the left side.",
+  "s": "A coiled gland behind the bladder. On the left side."
+ },
+ "left semispinalis capitis": {
+  "c": "It forms the ridge felt at the back of the neck.",
+  "f": "It extends the head and turns it slightly.",
+  "l": "from the upper thoracic and lower cervical vertebrae to the skull, on the left side.",
+  "s": "A thick muscle at the back of the neck On the left side."
+ },
+ "left semispinalis cervicis": {
+  "f": "It extends the cervical spine.",
+  "l": "from the upper thoracic vertebrae to the cervical spine, on the left side.",
+  "s": "A muscle of the back of the neck On the left side."
+ },
+ "left semitendinosus": {
+  "c": "Its tendon is used to rebuild a torn anterior cruciate ligament.",
+  "f": "It bends the knee, turns the leg inward and extends the hip.",
+  "l": "From the ischium to the inner tibia.",
+  "s": "A muscle at the back of the thigh with a long cord-like tendon."
+ },
+ "left seventh costal cartilage": {
+  "f": "It lets the ribs move with breathing and gives the chest wall its spring.",
+  "l": "Between the front end of the seventh rib and the sternum.",
+  "s": "The costal cartilage of the seventh rib, the bar of cartilage that joins the rib to the sternum."
+ },
+ "left sixth costal cartilage": {
+  "f": "It lets the ribs move with breathing and gives the chest wall its spring.",
+  "l": "Between the front end of the sixth rib and the sternum.",
+  "s": "The costal cartilage of the sixth rib, the bar of cartilage that joins the rib to the sternum."
+ },
+ "left soleus": {
+  "c": "It is supplied by the tibial nerve.",
+  "f": "It points the foot down and is the main muscle that holds the body upright when standing, because it keeps the shin from tipping forward.",
+  "l": "From the back of the tibia and fibula to the heel through the Achilles tendon.",
+  "s": "A broad flat muscle under the calf."
+ },
+ "left splenius capitis": {
+  "c": "It becomes tender in a stiff neck.",
+  "f": "It turns the head to its own side and extends the neck.",
+  "l": "from the upper spine to the base of the skull, on the left side.",
+  "s": "A broad muscle at the back of the neck reaching the skull On the left side."
+ },
+ "left splenius cervicis": {
+  "f": "It turns and extends the neck.",
+  "l": "from the upper thoracic spine to the upper cervical vertebrae, on the left side.",
+  "s": "A muscle at the back of the neck below the capitis On the left side."
+ },
+ "left sternohyoid": {
+  "f": "It pulls the hyoid down after swallowing.",
+  "l": "from the breastbone up to the hyoid, on the left side.",
+  "s": "A thin strap muscle in front of the neck On the left side."
+ },
+ "left sternothyroid": {
+  "f": "It pulls the larynx down after swallowing.",
+  "l": "from the breastbone up to the thyroid cartilage, on the left side.",
+  "s": "A strap muscle below the thyroid cartilage On the left side."
+ },
+ "left stylohyoid": {
+  "c": "The facial nerve passes close to it.",
+  "f": "It pulls the hyoid up and back in swallowing.",
+  "l": "from the styloid process to the hyoid, on the left side.",
+  "s": "A slender muscle beside the hyoid On the left side."
+ },
+ "left stylopharyngeus": {
+  "c": "It is the only pharyngeal muscle supplied by the glossopharyngeal nerve.",
+  "f": "It lifts the throat in swallowing.",
+  "l": "from the styloid process to the side of the pharynx, on the left side.",
+  "s": "A slender muscle from the skull to the throat On the left side."
+ },
+ "left subscapularis": {
+  "c": "It is one of the four rotator cuff muscles and is supplied by the upper and lower subscapular nerves.",
+  "f": "It rotates the arm inward and holds the head of the humerus against the socket.",
+  "l": "On the front surface of the scapula, reaching the upper humerus.",
+  "s": "A broad muscle filling the front of the shoulder blade."
+ },
+ "left superficial cervical artery": {
+  "f": "It supplies the superficial muscles and skin of the neck.",
+  "l": "in the side of the neck near the shoulder, on the left side.",
+  "s": "A small artery of the side of the neck On the left side."
+ },
+ "left superficial dorsal vein of penis": {
+  "f": "It drains the skin and foreskin into the external pudendal veins.",
+  "l": "on the back of the penis, on the left side.",
+  "s": "A vein on the upper surface of the penis, outside the deep fascia. On the left side."
+ },
+ "left superior gluteal vein": {
+  "f": "It carries blood back into the internal iliac vein.",
+  "l": "through the greater sciatic foramen, above the piriformis, on the left side.",
+  "s": "A vein of the buttock draining the gluteal muscles. On the left side."
+ },
+ "left supraspinatus": {
+  "c": "It is the rotator cuff tendon most often torn, and it is supplied by the suprascapular nerve.",
+  "f": "It starts the arm lifting away from the body and holds the humerus into the socket.",
+  "l": "In the fossa above the spine of the scapula, its tendon passing under the acromion.",
+  "s": "A muscle that runs across the top of the shoulder blade."
+ },
+ "left teres major": {
+  "c": "It is supplied by the lower subscapular nerve.",
+  "f": "It turns the arm inward and draws it back and down.",
+  "l": "From the lower angle of the scapula to the inner humerus.",
+  "s": "A thick muscle at the lower outer border of the shoulder blade."
+ },
+ "left teres minor": {
+  "c": "It is part of the rotator cuff and is supplied by the axillary nerve.",
+  "f": "It turns the arm outward and helps hold the humerus in the socket.",
+  "l": "From the outer border of the scapula to the upper humerus.",
+  "s": "A narrow muscle just below the shoulder joint."
+ },
+ "left third costal cartilage": {
+  "f": "It lets the ribs move with breathing and gives the chest wall its spring.",
+  "l": "Between the front end of the third rib and the sternum.",
+  "s": "The costal cartilage of the third rib, the bar of cartilage that joins the rib to the sternum."
+ },
+ "left thyrohyoid": {
+  "c": "It is the only infrahyoid muscle supplied by C1 carried with the hypoglossal nerve.",
+  "f": "It pulls the larynx up towards the hyoid when swallowing.",
+  "l": "at the front of the larynx, on the left side.",
+  "s": "A short muscle between the thyroid cartilage and the hyoid On the left side."
+ },
+ "left thyrohyoid membrane": {
+  "c": "The internal branch of the superior laryngeal nerve and the superior laryngeal artery pass through it.",
+  "f": "It hangs the larynx from the hyoid and lets the larynx rise when swallowing.",
+  "l": "On the left side of the front of the neck.",
+  "s": "The sheet of fibrous tissue between the thyroid cartilage and the hyoid bone."
+ },
+ "left tibialis anterior": {
+  "c": "It is supplied by the deep fibular nerve, and its weakness is what makes the foot drop in a common peroneal palsy.",
+  "f": "It lifts the foot up and turns it inward, which is what keeps the toes clear of the ground in walking.",
+  "l": "From the outer tibia down to the inner midfoot.",
+  "s": "The muscle at the front of the shin beside the shin bone."
+ },
+ "left tibialis posterior": {
+  "c": "Its tendon is the one that fails in adult flat foot, and it is supplied by the tibial nerve.",
+  "f": "It points the foot down and turns it inward, and it holds up the arch of the foot.",
+  "l": "From the back of the tibia and fibula to the inner midfoot.",
+  "s": "A deep muscle at the back of the calf."
+ },
+ "left trapezium": {
+  "c": "It forms the saddle joint with the first metacarpal, the joint where thumb-base osteoarthritis most often starts.",
+  "f": "It takes part in the small movements between the carpal bones that let the wrist adapt as the hand grips.",
+  "l": "In the left wrist, among the carpal bones.",
+  "s": "The trapezium, a bone at the base of the thumb."
+ },
+ "left trapezoid": {
+  "c": "It is the least commonly fractured carpal, wedged between the trapezium and the capitate.",
+  "f": "It takes part in the small movements between the carpal bones that let the wrist adapt as the hand grips.",
+  "l": "In the left wrist, among the carpal bones.",
+  "s": "The trapezoid, a small bone in the second row of the wrist."
+ },
+ "left triquetral": {
+  "c": "It is a common site of a small avulsion fracture seen on the back of the wrist after a fall.",
+  "f": "It takes part in the small movements between the carpal bones that let the wrist adapt as the hand grips.",
+  "l": "In the left wrist, among the carpal bones.",
+  "s": "The triquetral, a small bone on the little-finger side of the wrist."
+ },
+ "left upper central secondary incisor tooth": {
+  "f": "It cuts food and is the tooth that shapes the front of the smile.",
+  "l": "In the upper jaw, on the left side.",
+  "s": "The central secondary incisor front tooth, the middle one of the row in the upper jaw, one of the permanent teeth."
+ },
+ "left upper first secondary molar tooth": {
+  "f": "It grinds food and is often the first permanent molar to erupt, around the age of six.",
+  "l": "In the upper jaw, on the left side.",
+  "s": "The first secondary molar large grinding tooth at the back of the arch in the upper jaw, one of the permanent teeth."
+ },
+ "left upper first secondary premolar tooth": {
+  "f": "It helps crush food and supports the corner of the mouth.",
+  "l": "In the upper jaw, on the left side.",
+  "s": "The first secondary premolar tooth behind the canine in the upper jaw, one of the permanent teeth."
+ },
+ "left upper lateral secondary incisor tooth": {
+  "f": "It cuts food and helps guide the bite.",
+  "l": "In the upper jaw, on the left side.",
+  "s": "The lateral secondary incisor front tooth beside the central incisor in the upper jaw, one of the permanent teeth."
+ },
+ "left upper second secondary molar tooth": {
+  "f": "It grinds food and is the tooth most often lost to decay in adults.",
+  "l": "In the upper jaw, on the left side.",
+  "s": "The second secondary molar rearmost grinding tooth of the permanent set in the upper jaw, one of the permanent teeth."
+ },
+ "left upper second secondary premolar tooth": {
+  "f": "It crushes food and takes part in the bite.",
+  "l": "In the upper jaw, on the left side.",
+  "s": "The second secondary premolar second tooth behind the canine in the upper jaw, one of the permanent teeth."
+ },
+ "left upper secondary canine tooth": {
+  "f": "It tears food and guides the teeth into the bite; it is the longest-rooted tooth in the mouth.",
+  "l": "In the upper jaw, on the left side.",
+  "s": "The secondary canine pointed tooth at the corner of the arch in the upper jaw, one of the permanent teeth."
+ },
+ "left vastus intermedius": {
+  "c": "It is supplied by the femoral nerve.",
+  "f": "It straightens the knee.",
+  "l": "On the front of the femur, under the other quadriceps.",
+  "s": "The deep quadriceps muscle lying under the rectus femoris."
+ },
+ "left vastus lateralis": {
+  "c": "It is supplied by the femoral nerve, and it is the usual site for an intramuscular injection in a baby.",
+  "f": "It straightens the knee.",
+  "l": "From the upper femur down to the kneecap.",
+  "s": "The largest of the quadriceps, on the outer side of the thigh."
+ },
+ "left vastus medialis": {
+  "c": "It is supplied by the femoral nerve.",
+  "f": "It straightens the knee, and its lowest fibres pull the kneecap inward to keep it tracking.",
+  "l": "From the inner femur to the kneecap.",
+  "s": "The quadriceps muscle on the inner side of the thigh."
+ },
+ "left vocal ligament": {
+  "c": "Its tension sets the pitch of the voice, which is why the muscles that stretch it are called the pitch muscles.",
+  "f": "It vibrates as air passes to make the voice, and it closes the airway during swallowing.",
+  "l": "In the left vocal fold, inside the larynx.",
+  "s": "The band of elastic tissue at the free edge of the vocal fold."
+ },
+ "left vocalis": {
+  "c": "Its paralysis leaves the voice weak and breathy.",
+  "f": "It fine-tunes the tension of the fold and thickens its edge, which changes the voice.",
+  "l": "inside the vocal fold, on the left side.",
+  "s": "The muscle inside the vocal fold On the left side."
+ },
+ "manubrium": {
+  "c": "Its junction with the body of the sternum, the sternal angle, is the landmark for counting ribs and for the level of the second costal cartilage.",
+  "f": "It joins the two clavicles and the first ribs, so it takes the force of the shoulder girdle into the chest wall.",
+  "l": "At the top of the breastbone, at the front of the base of the neck.",
+  "s": "The upper, wider part of the sternum, shaped like a tie knot."
+ },
+ "median sacral vein": {
+  "f": "It drains the lower sacrum and coccyx.",
+  "l": "midline, in front of the sacrum, on the left side.",
+  "s": "A small vein running down the midline in front of the sacrum. On the left side."
+ },
+ "middle part of ileum": {
+  "f": "It absorbs bile salts and the last of the digested food.",
+  "l": "In the abdomen, in the loops of small bowel.",
+  "s": "A segment of the middle part of the ileum."
+ },
+ "middle part of jejunum": {
+  "f": "It continues the absorption of nutrients and water.",
+  "l": "In the abdomen, in the loops of small bowel.",
+  "s": "A segment of the middle part of the jejunum."
+ },
+ "middle phalanx of left fourth toe": {
+  "f": "It lets the toe bend at its middle joint as the foot rolls.",
+  "l": "In the left foot, in the fourth toe.",
+  "s": "The small middle bone of the fourth toe of the left foot."
+ },
+ "middle phalanx of left index finger": {
+  "f": "It gives the finger its middle joint and a surface for the flexor tendons to work across.",
+  "l": "In the index finger, between the proximal and distal phalanges.",
+  "s": "The second, shorter bone of the index finger."
+ },
+ "middle phalanx of left little finger": {
+  "f": "It gives the finger its middle joint and a surface for the flexor tendons to work across.",
+  "l": "In the little finger, between the proximal and distal phalanges.",
+  "s": "The second, shorter bone of the little finger."
+ },
+ "middle phalanx of left little toe": {
+  "f": "It lets the toe bend at its middle joint as the foot rolls.",
+  "l": "In the left foot, in the little toe.",
+  "s": "The small middle bone of the little toe of the left foot."
+ },
+ "middle phalanx of left middle finger": {
+  "f": "It gives the finger its middle joint and a surface for the flexor tendons to work across.",
+  "l": "In the middle finger, between the proximal and distal phalanges.",
+  "s": "The second, shorter bone of the middle finger."
+ },
+ "middle phalanx of left ring finger": {
+  "f": "It gives the finger its middle joint and a surface for the flexor tendons to work across.",
+  "l": "In the ring finger, between the proximal and distal phalanges.",
+  "s": "The second, shorter bone of the ring finger."
+ },
+ "middle phalanx of left second toe": {
+  "f": "It lets the toe bend at its middle joint as the foot rolls.",
+  "l": "In the left foot, in the second toe.",
+  "s": "The small middle bone of the second toe of the left foot."
+ },
+ "middle phalanx of left third toe": {
+  "f": "It lets the toe bend at its middle joint as the foot rolls.",
+  "l": "In the left foot, in the third toe.",
+  "s": "The small middle bone of the third toe of the left foot."
+ },
+ "middle phalanx of right fourth toe": {
+  "f": "It lets the toe bend at its middle joint as the foot rolls.",
+  "l": "In the right foot, in the fourth toe.",
+  "s": "The small middle bone of the fourth toe of the right foot."
+ },
+ "middle phalanx of right index finger": {
+  "f": "It gives the finger its middle joint and a surface for the flexor tendons to work across.",
+  "l": "In the index finger, between the proximal and distal phalanges.",
+  "s": "The second, shorter bone of the index finger."
+ },
+ "middle phalanx of right little finger": {
+  "f": "It gives the finger its middle joint and a surface for the flexor tendons to work across.",
+  "l": "In the little finger, between the proximal and distal phalanges.",
+  "s": "The second, shorter bone of the little finger."
+ },
+ "middle phalanx of right little toe": {
+  "f": "It lets the toe bend at its middle joint as the foot rolls.",
+  "l": "In the right foot, in the little toe.",
+  "s": "The small middle bone of the little toe of the right foot."
+ },
+ "middle phalanx of right middle finger": {
+  "f": "It gives the finger its middle joint and a surface for the flexor tendons to work across.",
+  "l": "In the middle finger, between the proximal and distal phalanges.",
+  "s": "The second, shorter bone of the middle finger."
+ },
+ "middle phalanx of right ring finger": {
+  "f": "It gives the finger its middle joint and a surface for the flexor tendons to work across.",
+  "l": "In the ring finger, between the proximal and distal phalanges.",
+  "s": "The second, shorter bone of the ring finger."
+ },
+ "middle phalanx of right second toe": {
+  "f": "It lets the toe bend at its middle joint as the foot rolls.",
+  "l": "In the right foot, in the second toe.",
+  "s": "The small middle bone of the second toe of the right foot."
+ },
+ "middle phalanx of right third toe": {
+  "f": "It lets the toe bend at its middle joint as the foot rolls.",
+  "l": "In the right foot, in the third toe.",
+  "s": "The small middle bone of the third toe of the right foot."
+ },
+ "navicular bone of left foot": {
+  "c": "It is a site of stress fracture in runners and can be slow to heal because part of its blood supply is poor.",
+  "f": "It transmits the weight of the leg into the midfoot and gives the tibialis posterior tendon its main attachment.",
+  "l": "On the inner side of the left midfoot.",
+  "s": "A boat-shaped bone of the midfoot, between the talus and the three cuneiform bones."
+ },
+ "navicular bone of right foot": {
+  "c": "It is a site of stress fracture in runners and can be slow to heal because part of its blood supply is poor.",
+  "f": "It transmits the weight of the leg into the midfoot and gives the tibialis posterior tendon its main attachment.",
+  "l": "On the inner side of the right midfoot.",
+  "s": "A boat-shaped bone of the midfoot, between the talus and the three cuneiform bones."
+ },
+ "ninth thoracic vertebra": {
+  "f": "It supports the weight of the trunk above it, gives the ribs a fixed point to move on, and encloses the spinal cord.",
+  "l": "In the chest wall, between T8 above and T10 below.",
+  "s": "The ninth thoracic vertebra. It carries the ninth pair of ribs on its body and transverse processes."
+ },
+ "oblique part of left cricothyroid": {
+  "f": "It helps stretch the vocal folds and raise the pitch.",
+  "l": "On the front of the larynx, on the left side.",
+  "s": "The upper, oblique part of the cricothyroid muscle."
+ },
+ "oblique part of right cricothyroid": {
+  "f": "It helps stretch the vocal folds and raise the pitch.",
+  "l": "On the front of the larynx, on the right side.",
+  "s": "The upper, oblique part of the cricothyroid muscle."
+ },
+ "opponens digiti minimi of left foot": {
+  "c": "It is supplied by the lateral plantar nerve.",
+  "f": "It pulls the little toe inward to deepen the front of the foot.",
+  "l": "Over the fifth metatarsal.",
+  "s": "A small muscle deep on the outer side of the sole."
+ },
+ "opponens digiti minimi of left hand": {
+  "c": "It is supplied by the deep branch of the ulnar nerve.",
+  "f": "It pulls the little finger across the palm to deepen the grip.",
+  "l": "Over the fifth metacarpal.",
+  "s": "A small muscle deep on the little-finger side of the palm."
+ },
+ "opponens digiti minimi of right foot": {
+  "c": "It is supplied by the lateral plantar nerve.",
+  "f": "It pulls the little toe inward to deepen the front of the foot.",
+  "l": "Over the fifth metatarsal.",
+  "s": "A small muscle deep on the outer side of the sole."
+ },
+ "opponens digiti minimi of right hand": {
+  "c": "It is supplied by the deep branch of the ulnar nerve.",
+  "f": "It pulls the little finger across the palm to deepen the grip.",
+  "l": "Over the fifth metacarpal.",
+  "s": "A small muscle deep on the little-finger side of the palm."
+ },
+ "pharyngeal raphe": {
+  "f": "It is the line where the constrictor muscles of both sides meet.",
+  "l": "Down the back wall of the pharynx.",
+  "s": "The fibrous seam down the midline of the back of the throat."
+ },
+ "posterior cusp of pulmonary valve": {
+  "f": "It takes part in closing the pulmonary valve after each beat.",
+  "l": "At the outlet of the right ventricle, against the aorta.",
+  "s": "One of the three cusps of the pulmonary valve, at the back."
+ },
+ "posterior leaflet of mitral valve": {
+  "f": "It meets the anterior leaflet to seal the valve in systole.",
+  "l": "Between the left atrium and left ventricle.",
+  "s": "The smaller leaflet of the mitral valve, on the outer side."
+ },
+ "posterior leaflet of tricuspid valve": {
+  "f": "It takes part in sealing the valve when the right ventricle contracts.",
+  "l": "Between the right atrium and right ventricle.",
+  "s": "One of the three leaflets of the tricuspid valve, on the lower side."
+ },
+ "proximal part of ileum": {
+  "f": "It absorbs vitamin B12 and bile salts as well as the last of the nutrients.",
+  "l": "In the abdomen, in the loops of small bowel.",
+  "s": "A segment of the first part of the ileum, the lower half of the small intestine."
+ },
+ "proximal part of jejunum": {
+  "f": "It absorbs sugars, amino acids and fats from food that has left the stomach.",
+  "l": "In the abdomen, in the loops of small bowel.",
+  "s": "A segment of the first part of the jejunum, the upper half of the small intestine."
+ },
+ "proximal phalanx of left big toe": {
+  "f": "It forms the joint at the base of the toe that bends as the heel lifts in walking.",
+  "l": "At the base of the left big toe.",
+  "s": "The first bone of the left big toe, between the first metatarsal and the distal phalanx."
+ },
+ "proximal phalanx of left fourth toe": {
+  "f": "It forms the joint at the base of the toe and takes part in the roll of the foot.",
+  "l": "In the left foot, at the base of the fourth toe.",
+  "s": "The first bone of the fourth toe of the left foot."
+ },
+ "proximal phalanx of left index finger": {
+  "f": "It forms the knuckle joint at its base and the first finger joint at its head, and the tendons that bend the finger run along it.",
+  "l": "In the hand, at the base of the index finger.",
+  "s": "The first bone of the index finger, sitting between the metacarpal and the middle phalanx."
+ },
+ "proximal phalanx of left little finger": {
+  "f": "It forms the knuckle joint at its base and the first finger joint at its head, and the tendons that bend the finger run along it.",
+  "l": "In the hand, at the base of the little finger.",
+  "s": "The first bone of the little finger, sitting between the metacarpal and the middle phalanx."
+ },
+ "proximal phalanx of left little toe": {
+  "f": "It forms the joint at the base of the toe and takes part in the roll of the foot.",
+  "l": "In the left foot, at the base of the little toe.",
+  "s": "The first bone of the little toe of the left foot."
+ },
+ "proximal phalanx of left middle finger": {
+  "f": "It forms the knuckle joint at its base and the first finger joint at its head, and the tendons that bend the finger run along it.",
+  "l": "In the hand, at the base of the middle finger.",
+  "s": "The first bone of the middle finger, sitting between the metacarpal and the middle phalanx."
+ },
+ "proximal phalanx of left ring finger": {
+  "f": "It forms the knuckle joint at its base and the first finger joint at its head, and the tendons that bend the finger run along it.",
+  "l": "In the hand, at the base of the ring finger.",
+  "s": "The first bone of the ring finger, sitting between the metacarpal and the middle phalanx."
+ },
+ "proximal phalanx of left second toe": {
+  "f": "It forms the joint at the base of the toe and takes part in the roll of the foot.",
+  "l": "In the left foot, at the base of the second toe.",
+  "s": "The first bone of the second toe of the left foot."
+ },
+ "proximal phalanx of left third toe": {
+  "f": "It forms the joint at the base of the toe and takes part in the roll of the foot.",
+  "l": "In the left foot, at the base of the third toe.",
+  "s": "The first bone of the third toe of the left foot."
+ },
+ "proximal phalanx of left thumb": {
+  "f": "It gives the thumb its main joint and carries the tendons that bend and steady it.",
+  "l": "At the base of the thumb.",
+  "s": "The first of the two bones of the thumb, between the metacarpal and the distal phalanx."
+ },
+ "proximal phalanx of right big toe": {
+  "f": "It forms the joint at the base of the toe that bends as the heel lifts in walking.",
+  "l": "At the base of the right big toe.",
+  "s": "The first bone of the right big toe, between the first metatarsal and the distal phalanx."
+ },
+ "proximal phalanx of right fourth toe": {
+  "f": "It forms the joint at the base of the toe and takes part in the roll of the foot.",
+  "l": "In the right foot, at the base of the fourth toe.",
+  "s": "The first bone of the fourth toe of the right foot."
+ },
+ "proximal phalanx of right index finger": {
+  "f": "It forms the knuckle joint at its base and the first finger joint at its head, and the tendons that bend the finger run along it.",
+  "l": "In the hand, at the base of the index finger.",
+  "s": "The first bone of the index finger, sitting between the metacarpal and the middle phalanx."
+ },
+ "proximal phalanx of right little finger": {
+  "f": "It forms the knuckle joint at its base and the first finger joint at its head, and the tendons that bend the finger run along it.",
+  "l": "In the hand, at the base of the little finger.",
+  "s": "The first bone of the little finger, sitting between the metacarpal and the middle phalanx."
+ },
+ "proximal phalanx of right little toe": {
+  "f": "It forms the joint at the base of the toe and takes part in the roll of the foot.",
+  "l": "In the right foot, at the base of the little toe.",
+  "s": "The first bone of the little toe of the right foot."
+ },
+ "proximal phalanx of right middle finger": {
+  "f": "It forms the knuckle joint at its base and the first finger joint at its head, and the tendons that bend the finger run along it.",
+  "l": "In the hand, at the base of the middle finger.",
+  "s": "The first bone of the middle finger, sitting between the metacarpal and the middle phalanx."
+ },
+ "proximal phalanx of right ring finger": {
+  "f": "It forms the knuckle joint at its base and the first finger joint at its head, and the tendons that bend the finger run along it.",
+  "l": "In the hand, at the base of the ring finger.",
+  "s": "The first bone of the ring finger, sitting between the metacarpal and the middle phalanx."
+ },
+ "proximal phalanx of right second toe": {
+  "f": "It forms the joint at the base of the toe and takes part in the roll of the foot.",
+  "l": "In the right foot, at the base of the second toe.",
+  "s": "The first bone of the second toe of the right foot."
+ },
+ "proximal phalanx of right third toe": {
+  "f": "It forms the joint at the base of the toe and takes part in the roll of the foot.",
+  "l": "In the right foot, at the base of the third toe.",
+  "s": "The first bone of the third toe of the right foot."
+ },
+ "proximal phalanx of right thumb": {
+  "f": "It gives the thumb its main joint and carries the tendons that bend and steady it.",
+  "l": "At the base of the thumb.",
+  "s": "The first of the two bones of the thumb, between the metacarpal and the distal phalanx."
+ },
+ "rectum": {
+  "c": "Its lower part is where rectal cancer most often begins, and it can be felt on a finger examination.",
+  "f": "It stores stool until it is passed and absorbs the last of the water.",
+  "l": "in the back of the pelvis, in front of the sacrum, on the left side.",
+  "s": "The last straight stretch of the large bowel, ending at the anal canal. On the left side."
+ },
+ "right anconeus": {
+  "c": "It is supplied by the radial nerve.",
+  "f": "It helps straighten the elbow and steadies the joint.",
+  "l": "Behind the elbow, from the outer humerus to the ulna.",
+  "s": "A small triangular muscle on the back of the elbow."
+ },
+ "right anterior cusp of pulmonary valve": {
+  "f": "It takes part in closing the pulmonary valve after each beat.",
+  "l": "At the outlet of the right ventricle.",
+  "s": "One of the three cusps of the pulmonary valve, at the front on the right."
+ },
+ "right aryepiglotticus": {
+  "f": "It helps close the entrance to the airway in swallowing.",
+  "l": "in the aryepiglottic fold, on the right side.",
+  "s": "A small muscle inside the fold at the entrance to the larynx On the right side."
+ },
+ "right brachialis": {
+  "c": "It is supplied by the musculocutaneous nerve.",
+  "f": "It is the main muscle that bends the elbow, working whatever the forearm is doing.",
+  "l": "From the lower half of the humerus to the ulna.",
+  "s": "A flat muscle under the biceps at the front of the arm."
+ },
+ "right brachioradialis": {
+  "c": "It is supplied by the radial nerve, unusual for a muscle that bends the elbow.",
+  "f": "It bends the elbow, most strongly when the forearm is halfway between palm-up and palm-down.",
+  "l": "From the outer humerus to the lower end of the radius.",
+  "s": "A long muscle running down the outer side of the forearm."
+ },
+ "right capitate": {
+  "c": "It is the keystone of the carpal arch and the first carpal to ossify in childhood.",
+  "f": "It takes part in the small movements between the carpal bones that let the wrist adapt as the hand grips.",
+  "l": "In the right wrist, among the carpal bones.",
+  "s": "The capitate, the largest and most central bone of the wrist."
+ },
+ "right cervical rotator": {
+  "f": "It turns and steadies one vertebra on the next.",
+  "l": "deep in the back of the neck, on the right side.",
+  "s": "One of the small deep muscles between the cervical vertebrae On the right side."
+ },
+ "right coccygeus": {
+  "c": "It is supplied by branches of the sacral plexus.",
+  "f": "It supports the pelvic organs and steadies the coccyx.",
+  "l": "at the back of the pelvis, on the right side.",
+  "s": "A small muscle of the pelvic floor On the right side."
+ },
+ "right conus elasticus": {
+  "f": "Its upper free edge is the vocal ligament, and the whole membrane helps close the larynx when swallowing.",
+  "l": "Inside the right side of the larynx.",
+  "s": "The cone of elastic membrane inside the larynx, running up to the vocal ligament."
+ },
+ "right coracobrachialis": {
+  "c": "The musculocutaneous nerve passes through it.",
+  "f": "It pulls the arm forward and inward and steadies the head of the humerus.",
+  "l": "From the coracoid process of the scapula to the inner humerus.",
+  "s": "A slim muscle high in the inner arm."
+ },
+ "right cuneiform cartilage": {
+  "f": "It stiffens that fold so the airway stays open when swallowing.",
+  "l": "In the right aryepiglottic fold, at the entrance to the larynx.",
+  "s": "A small rod of cartilage in the fold of tissue beside the larynx."
+ },
+ "right deferent duct": {
+  "c": "It is the tube cut in a vasectomy.",
+  "f": "It stores sperm and pushes them forward on ejaculation.",
+  "l": "from the testis through the groin into the pelvis, on the right side.",
+  "s": "The tube that carries sperm from the testis towards the urethra. On the right side."
+ },
+ "right digastric": {
+  "c": "Its two bellies carry different nerves: the trigeminal for the front, the facial for the back.",
+  "f": "It opens the mouth and lifts the hyoid in swallowing.",
+  "l": "under the jaw, from behind the ear to the chin, on the right side.",
+  "s": "A muscle with two bellies joined by a sling tendon at the hyoid On the right side."
+ },
+ "right fibularis brevis": {
+  "c": "It is supplied by the superficial fibular nerve, and the same nerve supplies the skin it lies under.",
+  "f": "It turns the foot outward and steadies the ankle against rolling in.",
+  "l": "From the lower fibula to the base of the fifth metatarsal.",
+  "s": "A muscle on the outer side of the calf below the long one."
+ },
+ "right fibularis longus": {
+  "c": "It is supplied by the superficial fibular nerve.",
+  "f": "It turns the foot outward and holds the arch, and it points the foot down.",
+  "l": "From the outer fibula, its tendon passing under the foot to the inner side.",
+  "s": "A muscle on the outer side of the calf."
+ },
+ "right fibularis tertius": {
+  "c": "It is supplied by the deep fibular nerve.",
+  "f": "It lifts the outer edge of the foot and helps lift the foot up.",
+  "l": "From the lower fibula to the fifth metatarsal.",
+  "s": "A small muscle at the front of the outer calf."
+ },
+ "right fifth costal cartilage": {
+  "f": "It lets the ribs move with breathing and gives the chest wall its spring.",
+  "l": "Between the front end of the fifth rib and the sternum.",
+  "s": "The costal cartilage of the fifth rib, the bar of cartilage that joins the rib to the sternum."
+ },
+ "right first costal cartilage": {
+  "c": "It is short and broad, and it hardens with age.",
+  "f": "It lets the ribs move with breathing and gives the chest wall its spring.",
+  "l": "Between the front end of the first rib and the sternum.",
+  "s": "The costal cartilage of the first rib, the bar of cartilage that joins the rib to the sternum."
+ },
+ "right flexor accessorius": {
+  "c": "It is supplied by the lateral plantar nerve.",
+  "f": "It straightens the pull of the long flexor so the toes bend in line with the foot.",
+  "l": "On the sole, from the heel to the flexor tendons.",
+  "s": "A muscle on the sole that runs across to the deep flexor tendons."
+ },
+ "right fourth costal cartilage": {
+  "f": "It lets the ribs move with breathing and gives the chest wall its spring.",
+  "l": "Between the front end of the fourth rib and the sternum.",
+  "s": "The costal cartilage of the fourth rib, the bar of cartilage that joins the rib to the sternum."
+ },
+ "right gemellus inferior": {
+  "c": "It is supplied by the nerve to quadratus femoris.",
+  "f": "It turns the thigh outward and steadies the hip.",
+  "l": "from the ischial tuberosity to the femur, on the right side.",
+  "s": "A small muscle beside the hip joint, below the superior one On the right side."
+ },
+ "right gemellus superior": {
+  "c": "It is supplied by the nerve to obturator internus.",
+  "f": "It turns the thigh outward and steadies the head of the femur in the socket.",
+  "l": "from the ischial spine to the femur, on the right side.",
+  "s": "A small muscle beside the hip joint On the right side."
+ },
+ "right geniohyoid": {
+  "c": "It is supplied by C1 through the hypoglossal nerve.",
+  "f": "It pulls the hyoid forward and up and helps open the mouth.",
+  "l": "under the chin, from the jaw to the hyoid, on the right side.",
+  "s": "A small muscle above the mylohyoid On the right side."
+ },
+ "right gluteus maximus": {
+  "c": "It is supplied by the inferior gluteal nerve, which is why it is the muscle tested when that nerve is injured.",
+  "f": "It extends the hip, the movement of standing up and climbing, and it steadies the trunk on the legs.",
+  "l": "over the back of the pelvis and the top of the femur, on the right side.",
+  "s": "The largest muscle of the buttock On the right side."
+ },
+ "right gluteus medius": {
+  "c": "Its weakness makes the pelvis drop on the opposite side in walking, the trendelenburg sign.",
+  "f": "It pulls the thigh away from the body and keeps the pelvis level when standing on one leg.",
+  "l": "from the outer surface of the pelvis to the top of the femur, on the right side.",
+  "s": "A fan-shaped muscle on the outer side of the hip On the right side."
+ },
+ "right gluteus minimus": {
+  "c": "It is supplied by the superior gluteal nerve.",
+  "f": "It pulls the thigh away and turns it inward, and it steadies the hip.",
+  "l": "deep in the outer hip, on the right side.",
+  "s": "The smallest of the three gluteal muscles, deep to the medius On the right side."
+ },
+ "right gracilis": {
+  "c": "It is supplied by the obturator nerve, and its tendon is one of the three that make up the pes anserinus at the knee.",
+  "f": "It pulls the thigh inward and bends the knee.",
+  "l": "From the pubis to the inner tibia.",
+  "s": "A long slim muscle down the inner side of the thigh."
+ },
+ "right hamate": {
+  "c": "Its hook is the attachment for the flexor retinaculum and the site where a batsman or golfer can crack it.",
+  "f": "It takes part in the small movements between the carpal bones that let the wrist adapt as the hand grips.",
+  "l": "In the right wrist, among the carpal bones.",
+  "s": "The hamate, a wedge-shaped bone on the little-finger side of the wrist."
+ },
+ "right iliacus": {
+  "c": "It is supplied by the femoral nerve.",
+  "f": "It bends the hip, working with psoas major as iliopsoas.",
+  "l": "inside the pelvis, from the iliac fossa to the femur, on the right side.",
+  "s": "A fan-shaped muscle filling the inner surface of the hip bone On the right side."
+ },
+ "right iliococcygeus": {
+  "f": "It forms the sloping sheet of the pelvic floor behind the pubococcygeus.",
+  "l": "in the floor of the pelvis, on the right side.",
+  "s": "The back part of the levator ani On the right side."
+ },
+ "right iliocostalis cervicis": {
+  "f": "It extends the neck and bends it to its own side.",
+  "l": "from the upper ribs to the cervical vertebrae, on the right side.",
+  "s": "A muscle of the back of the neck, part of the erector spinae On the right side."
+ },
+ "right inferior gluteal vein": {
+  "f": "It carries blood back into the internal iliac vein.",
+  "l": "through the greater sciatic foramen, below the piriformis, on the right side.",
+  "s": "A vein of the buttock draining the lower gluteal muscles. On the right side."
+ },
+ "right inferior nasal concha": {
+  "c": "Its swelling, with the mucosa over it, is what blocks the nose in a common cold.",
+  "f": "It swirls the air as it breathes in, warming, moistening and filtering it before it reaches the lungs.",
+  "l": "On the outer wall of the right side of the nasal cavity.",
+  "s": "A scroll-shaped bone on the side wall of the nasal cavity, below the middle concha."
+ },
+ "right lateral crico-arytenoid": {
+  "c": "It is supplied by the recurrent laryngeal nerve.",
+  "f": "It closes the vocal folds.",
+  "l": "inside the larynx, on the side of the cricoid, on the right side.",
+  "s": "A small muscle of the larynx On the right side."
+ },
+ "right lateral nasal cartilage": {
+  "f": "It keeps the nose open and gives the bridge of the nose its shape.",
+  "l": "On the right side of the nose, above the nostril.",
+  "s": "A triangular plate of cartilage in the side wall of the nose."
+ },
+ "right lateral sacral vein": {
+  "f": "It drains the sacral region into the internal iliac vein.",
+  "l": "on the front of the sacrum, on the right side.",
+  "s": "A small vein beside the sacrum. On the right side."
+ },
+ "right longissimus capitis": {
+  "f": "It extends and turns the head.",
+  "l": "from the upper thoracic vertebrae to the skull behind the ear, on the right side.",
+  "s": "A long thin muscle up the back of the neck On the right side."
+ },
+ "right lower central secondary incisor tooth": {
+  "f": "It cuts food and is the tooth that shapes the front of the smile.",
+  "l": "In the lower jaw, on the right side.",
+  "s": "The central secondary incisor front tooth, the middle one of the row in the lower jaw, one of the permanent teeth."
+ },
+ "right lower first secondary molar tooth": {
+  "f": "It grinds food and is often the first permanent molar to erupt, around the age of six.",
+  "l": "In the lower jaw, on the right side.",
+  "s": "The first secondary molar large grinding tooth at the back of the arch in the lower jaw, one of the permanent teeth."
+ },
+ "right lower first secondary premolar tooth": {
+  "f": "It helps crush food and supports the corner of the mouth.",
+  "l": "In the lower jaw, on the right side.",
+  "s": "The first secondary premolar tooth behind the canine in the lower jaw, one of the permanent teeth."
+ },
+ "right lower lateral secondary incisor tooth": {
+  "f": "It cuts food and helps guide the bite.",
+  "l": "In the lower jaw, on the right side.",
+  "s": "The lateral secondary incisor front tooth beside the central incisor in the lower jaw, one of the permanent teeth."
+ },
+ "right lower second secondary molar tooth": {
+  "f": "It grinds food and is the tooth most often lost to decay in adults.",
+  "l": "In the lower jaw, on the right side.",
+  "s": "The second secondary molar rearmost grinding tooth of the permanent set in the lower jaw, one of the permanent teeth."
+ },
+ "right lower second secondary premolar tooth": {
+  "f": "It crushes food and takes part in the bite.",
+  "l": "In the lower jaw, on the right side.",
+  "s": "The second secondary premolar second tooth behind the canine in the lower jaw, one of the permanent teeth."
+ },
+ "right lower secondary canine tooth": {
+  "f": "It tears food and guides the teeth into the bite; it is the longest-rooted tooth in the mouth.",
+  "l": "In the lower jaw, on the right side.",
+  "s": "The secondary canine pointed tooth at the corner of the arch in the lower jaw, one of the permanent teeth."
+ },
+ "right lunate": {
+  "c": "It is the carpal that most often dislocates, and it can press on the median nerve when it does.",
+  "f": "It takes part in the small movements between the carpal bones that let the wrist adapt as the hand grips.",
+  "l": "In the right wrist, among the carpal bones.",
+  "s": "The lunate, a crescent-shaped bone that forms part of the wrist joint with the radius."
+ },
+ "right mylohyoid": {
+  "c": "The submandibular gland wraps around its back edge.",
+  "f": "It lifts the floor of the mouth and the tongue in swallowing.",
+  "l": "under the jaw, on the right side.",
+  "s": "A flat muscle forming the floor of the mouth On the right side."
+ },
+ "right obturator vein": {
+  "f": "It drains the muscles of the medial thigh into the internal iliac vein.",
+  "l": "through the obturator foramen, on the right side.",
+  "s": "A vein of the inner thigh and pelvis. On the right side."
+ },
+ "right omohyoid": {
+  "c": "Its intermediate tendon is tethered to the clavicle by a slip of fascia.",
+  "f": "It pulls the hyoid down after swallowing.",
+  "l": "from the shoulder blade across the lower neck to the hyoid, on the right side.",
+  "s": "A muscle with two bellies joined by a tendon, crossing the lower neck On the right side."
+ },
+ "right opponens pollicis": {
+  "c": "It is supplied by the recurrent branch of the median nerve, which is why carpal tunnel trouble weakens the pinch.",
+  "f": "It swings the thumb across the palm so it can meet the fingers.",
+  "l": "Over the first metacarpal, under the thenar skin.",
+  "s": "A small muscle at the base of the thumb inside the palm."
+ },
+ "right palatopharyngeus": {
+  "f": "It lifts the throat and helps close the nasopharynx in swallowing.",
+  "l": "from the soft palate down the side of the throat, on the right side.",
+  "s": "A muscle of the soft palate and throat On the right side."
+ },
+ "right palmaris longus": {
+  "c": "It is absent in about one person in seven, and its tendon is the one used to test the wrist.",
+  "f": "It tightens the sheet of fascia in the palm and helps bend the wrist.",
+  "l": "From the inner elbow to the palm, where its tendon fans into the palmar aponeurosis.",
+  "s": "A slender muscle in the front of the forearm with a long flat tendon."
+ },
+ "right pectineus": {
+  "c": "It is supplied by the femoral nerve, sometimes with a branch from the obturator.",
+  "f": "It pulls the thigh inward and bends the hip.",
+  "l": "From the pubis to the back of the femur.",
+  "s": "A flat muscle at the top of the inner thigh."
+ },
+ "right pectoralis minor": {
+  "c": "It is supplied by the medial pectoral nerve.",
+  "f": "It pulls the scapula forward and down, and lifts the ribs when the shoulders are fixed.",
+  "l": "From the third to fifth ribs to the coracoid process.",
+  "s": "A small triangular muscle under the pectoralis major."
+ },
+ "right piriformis": {
+  "c": "The sciatic nerve passes beneath it and can be irritated by a tight piriformis.",
+  "f": "It turns the thigh outward and steadies the hip joint.",
+  "l": "from the front of the sacrum to the top of the femur, on the right side.",
+  "s": "A pear-shaped muscle running from the sacrum through the buttock On the right side."
+ },
+ "right pisiform": {
+  "c": "It is a sesamoid bone rather than a true carpal for weight bearing, and it is the last carpal to ossify.",
+  "f": "It takes part in the small movements between the carpal bones that let the wrist adapt as the hand grips.",
+  "l": "In the right wrist, among the carpal bones.",
+  "s": "The pisiform, a pea-shaped bone that sits inside the tendon of flexor carpi ulnaris."
+ },
+ "right plantaris": {
+  "c": "Its tendon is sometimes used as a graft, and a sudden snap in the calf can be this rather than the Achilles.",
+  "f": "It adds a little to pointing the foot down and to bending the knee.",
+  "l": "From behind the knee down to the heel.",
+  "s": "A small muscle with a very long thin tendon, beside the Achilles."
+ },
+ "right popliteus": {
+  "c": "It is supplied by the tibial nerve.",
+  "f": "It unlocks the straightened knee by turning the tibia inward at the start of bending.",
+  "l": "Behind the knee, from the outer femur to the back of the tibia.",
+  "s": "A small muscle at the back of the knee."
+ },
+ "right posterior crico-arytenoid": {
+  "c": "Paralysis on both sides causes stridor and a dangerous narrowing of the airway.",
+  "f": "It is the only muscle that opens the vocal folds, so it keeps the airway open.",
+  "l": "at the back of the larynx, on the right side.",
+  "s": "A small muscle at the back of the larynx On the right side."
+ },
+ "right posterior cusp of aortic valve": {
+  "c": "It is the cusp that is not adjacent to a coronary opening, which is why it is called the non-coronary cusp in many texts.",
+  "f": "It takes part in closing the aortic valve after each beat.",
+  "l": "At the root of the aorta.",
+  "s": "One of the three cusps of the aortic valve, at the back on the right."
+ },
+ "right pubococcygeus": {
+  "c": "Its tone is what pelvic floor exercises train.",
+  "f": "It holds the pelvic organs up and closes the outlet, and it lifts during a cough.",
+  "l": "in the floor of the pelvis, from the pubis to the coccyx, on the right side.",
+  "s": "The main part of the levator ani, the muscle of the pelvic floor On the right side."
+ },
+ "right puborectalis": {
+  "c": "It relaxes in defecation and is deliberately divided in some operations for fissure.",
+  "f": "It holds the anorectal angle closed, which is what keeps continence.",
+  "l": "around the junction of the rectum and the anal canal, on the right side.",
+  "s": "The sling of muscle around the back passage On the right side."
+ },
+ "right quadratus femoris": {
+  "c": "It is supplied by its own small nerve from the sacral plexus.",
+  "f": "It turns the thigh outward and steadies the head of the femur in the socket.",
+  "l": "Between the ischium and the upper femur.",
+  "s": "A short flat muscle deep in the buttock."
+ },
+ "right rectus femoris": {
+  "c": "It is supplied by the femoral nerve.",
+  "f": "It straightens the knee and also bends the hip, since it starts on the pelvis.",
+  "l": "From the front of the pelvis to the kneecap and on to the tibia.",
+  "s": "The long muscle down the front of the thigh, one of the four quadriceps."
+ },
+ "right salpingopharyngeus": {
+  "f": "It lifts the side of the throat and helps open the ear tube on swallowing.",
+  "l": "from the ear tube into the throat, on the right side.",
+  "s": "A small muscle beside the opening of the ear tube On the right side."
+ },
+ "right sartorius": {
+  "c": "It is the longest muscle in the body and is supplied by the femoral nerve.",
+  "f": "It bends, turns out and pulls in the hip, and bends the knee - the movement of sitting cross-legged.",
+  "l": "From the front of the pelvis to the inner tibia.",
+  "s": "The long thin muscle that runs diagonally across the front of the thigh."
+ },
+ "right scalenus anterior": {
+  "c": "The brachial plexus and subclavian artery pass between it and the scalenus medius.",
+  "f": "It bends the neck forward and sideways and lifts the first rib in a deep breath.",
+  "l": "from the cervical vertebrae to the first rib, on the right side.",
+  "s": "A muscle of the side of the neck running down to the first rib On the right side."
+ },
+ "right scalenus medius": {
+  "c": "The brachial plexus passes between the anterior and middle scalene muscles.",
+  "f": "It bends the neck sideways and lifts the first rib.",
+  "l": "from the cervical vertebrae to the first rib, on the right side.",
+  "s": "A muscle of the side of the neck behind the anterior scalene On the right side."
+ },
+ "right scalenus posterior": {
+  "f": "It bends the neck and lifts the second rib.",
+  "l": "from the lower cervical vertebrae to the second rib, on the right side.",
+  "s": "The smallest of the three scalene muscles On the right side."
+ },
+ "right scaphoid": {
+  "c": "It is the most commonly broken carpal bone, and because its blood supply enters at one end the break can fail to heal.",
+  "f": "It takes part in the small movements between the carpal bones that let the wrist adapt as the hand grips.",
+  "l": "In the right wrist, among the carpal bones.",
+  "s": "The scaphoid, a boat-shaped bone on the thumb side of the wrist."
+ },
+ "right second costal cartilage": {
+  "f": "It lets the ribs move with breathing and gives the chest wall its spring.",
+  "l": "Between the front end of the second rib and the sternum.",
+  "s": "The costal cartilage of the second rib, the bar of cartilage that joins the rib to the sternum."
+ },
+ "right semimembranosus": {
+  "c": "It is supplied by the tibial part of the sciatic nerve.",
+  "f": "It bends the knee, turns the leg inward and extends the hip.",
+  "l": "From the ischium to the back of the inner tibia.",
+  "s": "A muscle at the back of the thigh, one of the hamstrings."
+ },
+ "right seminal vesicle": {
+  "c": "It is often involved when prostate cancer spreads.",
+  "f": "It makes most of the fluid of semen, which nourishes and carries the sperm.",
+  "l": "behind the bladder, above the prostate, on the right side.",
+  "s": "A coiled gland behind the bladder. On the right side."
+ },
+ "right semispinalis capitis": {
+  "c": "It forms the ridge felt at the back of the neck.",
+  "f": "It extends the head and turns it slightly.",
+  "l": "from the upper thoracic and lower cervical vertebrae to the skull, on the right side.",
+  "s": "A thick muscle at the back of the neck On the right side."
+ },
+ "right semispinalis cervicis": {
+  "f": "It extends the cervical spine.",
+  "l": "from the upper thoracic vertebrae to the cervical spine, on the right side.",
+  "s": "A muscle of the back of the neck On the right side."
+ },
+ "right semitendinosus": {
+  "c": "Its tendon is used to rebuild a torn anterior cruciate ligament.",
+  "f": "It bends the knee, turns the leg inward and extends the hip.",
+  "l": "From the ischium to the inner tibia.",
+  "s": "A muscle at the back of the thigh with a long cord-like tendon."
+ },
+ "right seventh costal cartilage": {
+  "f": "It lets the ribs move with breathing and gives the chest wall its spring.",
+  "l": "Between the front end of the seventh rib and the sternum.",
+  "s": "The costal cartilage of the seventh rib, the bar of cartilage that joins the rib to the sternum."
+ },
+ "right sixth costal cartilage": {
+  "f": "It lets the ribs move with breathing and gives the chest wall its spring.",
+  "l": "Between the front end of the sixth rib and the sternum.",
+  "s": "The costal cartilage of the sixth rib, the bar of cartilage that joins the rib to the sternum."
+ },
+ "right soleus": {
+  "c": "It is supplied by the tibial nerve.",
+  "f": "It points the foot down and is the main muscle that holds the body upright when standing, because it keeps the shin from tipping forward.",
+  "l": "From the back of the tibia and fibula to the heel through the Achilles tendon.",
+  "s": "A broad flat muscle under the calf."
+ },
+ "right splenius capitis": {
+  "c": "It becomes tender in a stiff neck.",
+  "f": "It turns the head to its own side and extends the neck.",
+  "l": "from the upper spine to the base of the skull, on the right side.",
+  "s": "A broad muscle at the back of the neck reaching the skull On the right side."
+ },
+ "right splenius cervicis": {
+  "f": "It turns and extends the neck.",
+  "l": "from the upper thoracic spine to the upper cervical vertebrae, on the right side.",
+  "s": "A muscle at the back of the neck below the capitis On the right side."
+ },
+ "right sternohyoid": {
+  "f": "It pulls the hyoid down after swallowing.",
+  "l": "from the breastbone up to the hyoid, on the right side.",
+  "s": "A thin strap muscle in front of the neck On the right side."
+ },
+ "right sternothyroid": {
+  "f": "It pulls the larynx down after swallowing.",
+  "l": "from the breastbone up to the thyroid cartilage, on the right side.",
+  "s": "A strap muscle below the thyroid cartilage On the right side."
+ },
+ "right stylohyoid": {
+  "c": "The facial nerve passes close to it.",
+  "f": "It pulls the hyoid up and back in swallowing.",
+  "l": "from the styloid process to the hyoid, on the right side.",
+  "s": "A slender muscle beside the hyoid On the right side."
+ },
+ "right stylopharyngeus": {
+  "c": "It is the only pharyngeal muscle supplied by the glossopharyngeal nerve.",
+  "f": "It lifts the throat in swallowing.",
+  "l": "from the styloid process to the side of the pharynx, on the right side.",
+  "s": "A slender muscle from the skull to the throat On the right side."
+ },
+ "right subscapularis": {
+  "c": "It is one of the four rotator cuff muscles and is supplied by the upper and lower subscapular nerves.",
+  "f": "It rotates the arm inward and holds the head of the humerus against the socket.",
+  "l": "On the front surface of the scapula, reaching the upper humerus.",
+  "s": "A broad muscle filling the front of the shoulder blade."
+ },
+ "right superficial cervical artery": {
+  "f": "It supplies the superficial muscles and skin of the neck.",
+  "l": "in the side of the neck near the shoulder, on the right side.",
+  "s": "A small artery of the side of the neck On the right side."
+ },
+ "right superficial dorsal vein of penis": {
+  "f": "It drains the skin and foreskin into the external pudendal veins.",
+  "l": "on the back of the penis, on the right side.",
+  "s": "A vein on the upper surface of the penis, outside the deep fascia. On the right side."
+ },
+ "right superior gluteal vein": {
+  "f": "It carries blood back into the internal iliac vein.",
+  "l": "through the greater sciatic foramen, above the piriformis, on the right side.",
+  "s": "A vein of the buttock draining the gluteal muscles. On the right side."
+ },
+ "right supraspinatus": {
+  "c": "It is the rotator cuff tendon most often torn, and it is supplied by the suprascapular nerve.",
+  "f": "It starts the arm lifting away from the body and holds the humerus into the socket.",
+  "l": "In the fossa above the spine of the scapula, its tendon passing under the acromion.",
+  "s": "A muscle that runs across the top of the shoulder blade."
+ },
+ "right teres major": {
+  "c": "It is supplied by the lower subscapular nerve.",
+  "f": "It turns the arm inward and draws it back and down.",
+  "l": "From the lower angle of the scapula to the inner humerus.",
+  "s": "A thick muscle at the lower outer border of the shoulder blade."
+ },
+ "right teres minor": {
+  "c": "It is part of the rotator cuff and is supplied by the axillary nerve.",
+  "f": "It turns the arm outward and helps hold the humerus in the socket.",
+  "l": "From the outer border of the scapula to the upper humerus.",
+  "s": "A narrow muscle just below the shoulder joint."
+ },
+ "right third costal cartilage": {
+  "f": "It lets the ribs move with breathing and gives the chest wall its spring.",
+  "l": "Between the front end of the third rib and the sternum.",
+  "s": "The costal cartilage of the third rib, the bar of cartilage that joins the rib to the sternum."
+ },
+ "right thyrohyoid": {
+  "c": "It is the only infrahyoid muscle supplied by C1 carried with the hypoglossal nerve.",
+  "f": "It pulls the larynx up towards the hyoid when swallowing.",
+  "l": "at the front of the larynx, on the right side.",
+  "s": "A short muscle between the thyroid cartilage and the hyoid On the right side."
+ },
+ "right thyrohyoid membrane": {
+  "c": "The internal branch of the superior laryngeal nerve and the superior laryngeal artery pass through it.",
+  "f": "It hangs the larynx from the hyoid and lets the larynx rise when swallowing.",
+  "l": "On the right side of the front of the neck.",
+  "s": "The sheet of fibrous tissue between the thyroid cartilage and the hyoid bone."
+ },
+ "right tibialis anterior": {
+  "c": "It is supplied by the deep fibular nerve, and its weakness is what makes the foot drop in a common peroneal palsy.",
+  "f": "It lifts the foot up and turns it inward, which is what keeps the toes clear of the ground in walking.",
+  "l": "From the outer tibia down to the inner midfoot.",
+  "s": "The muscle at the front of the shin beside the shin bone."
+ },
+ "right tibialis posterior": {
+  "c": "Its tendon is the one that fails in adult flat foot, and it is supplied by the tibial nerve.",
+  "f": "It points the foot down and turns it inward, and it holds up the arch of the foot.",
+  "l": "From the back of the tibia and fibula to the inner midfoot.",
+  "s": "A deep muscle at the back of the calf."
+ },
+ "right trapezium": {
+  "c": "It forms the saddle joint with the first metacarpal, the joint where thumb-base osteoarthritis most often starts.",
+  "f": "It takes part in the small movements between the carpal bones that let the wrist adapt as the hand grips.",
+  "l": "In the right wrist, among the carpal bones.",
+  "s": "The trapezium, a bone at the base of the thumb."
+ },
+ "right trapezoid": {
+  "c": "It is the least commonly fractured carpal, wedged between the trapezium and the capitate.",
+  "f": "It takes part in the small movements between the carpal bones that let the wrist adapt as the hand grips.",
+  "l": "In the right wrist, among the carpal bones.",
+  "s": "The trapezoid, a small bone in the second row of the wrist."
+ },
+ "right triquetral": {
+  "c": "It is a common site of a small avulsion fracture seen on the back of the wrist after a fall.",
+  "f": "It takes part in the small movements between the carpal bones that let the wrist adapt as the hand grips.",
+  "l": "In the right wrist, among the carpal bones.",
+  "s": "The triquetral, a small bone on the little-finger side of the wrist."
+ },
+ "right upper central secondary incisor tooth": {
+  "f": "It cuts food and is the tooth that shapes the front of the smile.",
+  "l": "In the upper jaw, on the right side.",
+  "s": "The central secondary incisor front tooth, the middle one of the row in the upper jaw, one of the permanent teeth."
+ },
+ "right upper first secondary molar tooth": {
+  "f": "It grinds food and is often the first permanent molar to erupt, around the age of six.",
+  "l": "In the upper jaw, on the right side.",
+  "s": "The first secondary molar large grinding tooth at the back of the arch in the upper jaw, one of the permanent teeth."
+ },
+ "right upper first secondary premolar tooth": {
+  "f": "It helps crush food and supports the corner of the mouth.",
+  "l": "In the upper jaw, on the right side.",
+  "s": "The first secondary premolar tooth behind the canine in the upper jaw, one of the permanent teeth."
+ },
+ "right upper lateral secondary incisor tooth": {
+  "f": "It cuts food and helps guide the bite.",
+  "l": "In the upper jaw, on the right side.",
+  "s": "The lateral secondary incisor front tooth beside the central incisor in the upper jaw, one of the permanent teeth."
+ },
+ "right upper second secondary molar tooth": {
+  "f": "It grinds food and is the tooth most often lost to decay in adults.",
+  "l": "In the upper jaw, on the right side.",
+  "s": "The second secondary molar rearmost grinding tooth of the permanent set in the upper jaw, one of the permanent teeth."
+ },
+ "right upper second secondary premolar tooth": {
+  "f": "It crushes food and takes part in the bite.",
+  "l": "In the upper jaw, on the right side.",
+  "s": "The second secondary premolar second tooth behind the canine in the upper jaw, one of the permanent teeth."
+ },
+ "right upper secondary canine tooth": {
+  "f": "It tears food and guides the teeth into the bite; it is the longest-rooted tooth in the mouth.",
+  "l": "In the upper jaw, on the right side.",
+  "s": "The secondary canine pointed tooth at the corner of the arch in the upper jaw, one of the permanent teeth."
+ },
+ "right vastus intermedius": {
+  "c": "It is supplied by the femoral nerve.",
+  "f": "It straightens the knee.",
+  "l": "On the front of the femur, under the other quadriceps.",
+  "s": "The deep quadriceps muscle lying under the rectus femoris."
+ },
+ "right vastus lateralis": {
+  "c": "It is supplied by the femoral nerve, and it is the usual site for an intramuscular injection in a baby.",
+  "f": "It straightens the knee.",
+  "l": "From the upper femur down to the kneecap.",
+  "s": "The largest of the quadriceps, on the outer side of the thigh."
+ },
+ "right vastus medialis": {
+  "c": "It is supplied by the femoral nerve.",
+  "f": "It straightens the knee, and its lowest fibres pull the kneecap inward to keep it tracking.",
+  "l": "From the inner femur to the kneecap.",
+  "s": "The quadriceps muscle on the inner side of the thigh."
+ },
+ "right vocal ligament": {
+  "c": "Its tension sets the pitch of the voice, which is why the muscles that stretch it are called the pitch muscles.",
+  "f": "It vibrates as air passes to make the voice, and it closes the airway during swallowing.",
+  "l": "In the right vocal fold, inside the larynx.",
+  "s": "The band of elastic tissue at the free edge of the vocal fold."
+ },
+ "right vocalis": {
+  "c": "Its paralysis leaves the voice weak and breathy.",
+  "f": "It fine-tunes the tension of the fold and thickens its edge, which changes the voice.",
+  "l": "inside the vocal fold, on the right side.",
+  "s": "The muscle inside the vocal fold On the right side."
+ },
+ "second lumbar vertebra": {
+  "f": "It carries the weight of the upper body and allows the trunk to bend and twist.",
+  "l": "In the lumbar spine, below the twelfth thoracic vertebra.",
+  "s": "The second lumbar vertebra, one of the five large vertebrae of the lower back."
+ },
+ "second lumbrical of left foot": {
+  "c": "The first is supplied by the medial plantar nerve and the rest by the lateral plantar nerve.",
+  "f": "It straightens the toe at its middle and tip joints as the toe lifts in walking.",
+  "l": "On the sole, in the left foot.",
+  "s": "One of the four small muscles on the sole that start on the long flexor tendons."
+ },
+ "second lumbrical of right foot": {
+  "c": "The first is supplied by the medial plantar nerve and the rest by the lateral plantar nerve.",
+  "f": "It straightens the toe at its middle and tip joints as the toe lifts in walking.",
+  "l": "On the sole, in the right foot.",
+  "s": "One of the four small muscles on the sole that start on the long flexor tendons."
+ },
+ "second plantar interosseous of left foot": {
+  "c": "It is supplied by the lateral plantar nerve.",
+  "f": "It draws the toe towards the second toe and helps the toe push off.",
+  "l": "On the sole of the left foot.",
+  "s": "One of the three muscles between the metatarsals on the sole side."
+ },
+ "second plantar interosseous of right foot": {
+  "c": "It is supplied by the lateral plantar nerve.",
+  "f": "It draws the toe towards the second toe and helps the toe push off.",
+  "l": "On the sole of the right foot.",
+  "s": "One of the three muscles between the metatarsals on the sole side."
+ },
+ "second thoracic vertebra": {
+  "f": "It supports the weight of the trunk above it, gives the ribs a fixed point to move on, and encloses the spinal cord.",
+  "l": "In the chest wall, between T1 above and T3 below.",
+  "s": "The second thoracic vertebra. It carries the second pair of ribs on its body and transverse processes."
+ },
+ "septal leaflet of tricuspid valve": {
+  "c": "It is the leaflet most often involved when the tricuspid valve leaks because the right ventricle has dilated.",
+  "f": "It seals the inner side of the valve and is anchored by the septal papillary muscle.",
+  "l": "Between the right atrium and right ventricle, against the septum.",
+  "s": "The leaflet of the tricuspid valve attached to the interventricular septum."
+ },
+ "septal nasal cartilage": {
+  "c": "A bend in it is what most people mean by a deviated septum.",
+  "f": "It holds the nostrils apart and keeps the airway open on both sides.",
+  "l": "Down the middle of the nose.",
+  "s": "The flat plate of cartilage that divides the two sides of the nose."
+ },
+ "sesamoid bone of left foot": {
+  "c": "They are the bones that become inflamed in sesamoiditis, a common cause of pain under the big toe.",
+  "f": "They lift the tendon away from the joint so it pulls in a straight line, and they take part of the body weight through the ball of the foot.",
+  "l": "Under the ball of the left foot.",
+  "s": "One of two small oval bones under the head of the first metatarsal, set in the tendon of flexor hallucis brevis."
+ },
+ "sesamoid bone of right foot": {
+  "c": "They are the bones that become inflamed in sesamoiditis, a common cause of pain under the big toe.",
+  "f": "They lift the tendon away from the joint so it pulls in a straight line, and they take part of the body weight through the ball of the foot.",
+  "l": "Under the ball of the right foot.",
+  "s": "One of two small oval bones under the head of the first metatarsal, set in the tendon of flexor hallucis brevis."
+ },
+ "set of anterior cervical intertransversarii": {
+  "f": "They steady the cervical spine and bend it to the side.",
+  "l": "Deep in the neck, between the vertebrae.",
+  "s": "The small muscles between the front parts of neighbouring cervical transverse processes."
+ },
+ "set of dorsal interossei of left hand": {
+  "c": "They are supplied by the deep branch of the ulnar nerve.",
+  "f": "They pull the fingers apart and help the fingers bend at the knuckles while straightening at the joints.",
+  "l": "Between the metacarpals, one on each side of the middle finger.",
+  "s": "The four muscles between the bones of the hand on the back of the web spaces."
+ },
+ "set of dorsal interossei of right hand": {
+  "c": "They are supplied by the deep branch of the ulnar nerve.",
+  "f": "They pull the fingers apart and help the fingers bend at the knuckles while straightening at the joints.",
+  "l": "Between the metacarpals, one on each side of the middle finger.",
+  "s": "The four muscles between the bones of the hand on the back of the web spaces."
+ },
+ "set of interspinales cervicis": {
+  "f": "They steady and extend the cervical spine.",
+  "l": "Deep in the back of the neck.",
+  "s": "The small muscles between the spines of neighbouring cervical vertebrae."
+ },
+ "set of lumbricals of left hand": {
+  "c": "The first two are supplied by the median nerve and the other two by the ulnar, which is why nerve injuries separate them.",
+  "f": "They straighten the fingers at the middle and tip joints while the knuckles bend, the movement of opening the hand.",
+  "l": "In the palm, from the flexor tendons to the backs of the fingers.",
+  "s": "The four small worm-like muscles that start on the tendons of the deep flexor."
+ },
+ "set of lumbricals of right hand": {
+  "c": "The first two are supplied by the median nerve and the other two by the ulnar, which is why nerve injuries separate them.",
+  "f": "They straighten the fingers at the middle and tip joints while the knuckles bend, the movement of opening the hand.",
+  "l": "In the palm, from the flexor tendons to the backs of the fingers.",
+  "s": "The four small worm-like muscles that start on the tendons of the deep flexor."
+ },
+ "set of palmar interossei of left hand": {
+  "c": "They are supplied by the deep branch of the ulnar nerve.",
+  "f": "They draw the fingers together towards the middle finger.",
+  "l": "Between the metacarpals, on the palm side.",
+  "s": "The three muscles between the metacarpals on the palm side."
+ },
+ "set of palmar interossei of right hand": {
+  "c": "They are supplied by the deep branch of the ulnar nerve.",
+  "f": "They draw the fingers together towards the middle finger.",
+  "l": "Between the metacarpals, on the palm side.",
+  "s": "The three muscles between the metacarpals on the palm side."
+ },
+ "set of posterior cervical intertransversarii": {
+  "f": "They steady the cervical spine and help bend it sideways.",
+  "l": "Deep in the back of the neck.",
+  "s": "The small muscles between the back parts of neighbouring cervical transverse processes."
+ },
+ "seventh cervical vertebra": {
+  "c": "Because its spine is the most prominent, it is used to count vertebrae downwards on examination.",
+  "f": "It carries the head and lets the neck bend, turn and extend, and it protects the spinal cord as it leaves the skull.",
+  "l": "In the neck, the third to the seventh below the axis.",
+  "s": "The seventh cervical vertebra, whose long spinous process is felt as the bump at the base of the neck."
+ },
+ "seventh thoracic vertebra": {
+  "f": "It supports the weight of the trunk above it, gives the ribs a fixed point to move on, and encloses the spinal cord.",
+  "l": "In the chest wall, between T6 above and T8 below.",
+  "s": "The seventh thoracic vertebra. It carries the seventh pair of ribs on its body and transverse processes."
+ },
+ "sixth cervical vertebra": {
+  "f": "It carries the head and lets the neck bend, turn and extend, and it protects the spinal cord as it leaves the skull.",
+  "l": "In the neck, the third to the seventh below the axis.",
+  "s": "The sixth cervical vertebra, one of the small vertebrae of the neck."
+ },
+ "sixth thoracic vertebra": {
+  "f": "It supports the weight of the trunk above it, gives the ribs a fixed point to move on, and encloses the spinal cord.",
+  "l": "In the chest wall, between T5 above and T7 below.",
+  "s": "The sixth thoracic vertebra. It carries the sixth pair of ribs on its body and transverse processes."
+ },
+ "spinal part of left deltoid": {
+  "c": "Supplied by the axillary nerve.",
+  "f": "It carries the arm backward and turns it outward.",
+  "l": "At the back of the shoulder.",
+  "s": "The back part of the deltoid, starting from the spine of the scapula."
+ },
+ "spinal part of right deltoid": {
+  "c": "Supplied by the axillary nerve.",
+  "f": "It carries the arm backward and turns it outward.",
+  "l": "At the back of the shoulder.",
+  "s": "The back part of the deltoid, starting from the spine of the scapula."
+ },
+ "spinalis": {
+  "f": "It extends the spine and holds the trunk upright.",
+  "l": "Down the back, beside the vertebral spines.",
+  "s": "The part of the erector spinae closest to the spine."
+ },
+ "straight part of left cricothyroid": {
+  "f": "It tilts the thyroid cartilage forward to stretch the vocal folds.",
+  "l": "On the front of the larynx, on the left side.",
+  "s": "The lower, straighter part of the cricothyroid muscle."
+ },
+ "straight part of right cricothyroid": {
+  "f": "It tilts the thyroid cartilage forward to stretch the vocal folds.",
+  "l": "On the front of the larynx, on the right side.",
+  "s": "The lower, straighter part of the cricothyroid muscle."
+ },
+ "tenth thoracic vertebra": {
+  "f": "It supports the weight of the trunk above it, gives the ribs a fixed point to move on, and encloses the spinal cord.",
+  "l": "In the chest wall, between T9 above and T11 below.",
+  "s": "The tenth thoracic vertebra. It carries the tenth pair of ribs on its body and transverse processes."
+ },
+ "third cervical vertebra": {
+  "f": "It carries the head and lets the neck bend, turn and extend, and it protects the spinal cord as it leaves the skull.",
+  "l": "In the neck, the third to the seventh below the axis.",
+  "s": "The third cervical vertebra, one of the small vertebrae of the neck."
+ },
+ "third lumbar vertebra": {
+  "f": "It carries the weight of the upper body and allows the trunk to bend and twist.",
+  "l": "In the lumbar spine, below the twelfth thoracic vertebra.",
+  "s": "The third lumbar vertebra, one of the five large vertebrae of the lower back."
+ },
+ "third lumbrical of left foot": {
+  "c": "The first is supplied by the medial plantar nerve and the rest by the lateral plantar nerve.",
+  "f": "It straightens the toe at its middle and tip joints as the toe lifts in walking.",
+  "l": "On the sole, in the left foot.",
+  "s": "One of the four small muscles on the sole that start on the long flexor tendons."
+ },
+ "third lumbrical of right foot": {
+  "c": "The first is supplied by the medial plantar nerve and the rest by the lateral plantar nerve.",
+  "f": "It straightens the toe at its middle and tip joints as the toe lifts in walking.",
+  "l": "On the sole, in the right foot.",
+  "s": "One of the four small muscles on the sole that start on the long flexor tendons."
+ },
+ "third plantar interosseous of left foot": {
+  "c": "It is supplied by the lateral plantar nerve.",
+  "f": "It draws the toe towards the second toe and helps the toe push off.",
+  "l": "On the sole of the left foot.",
+  "s": "One of the three muscles between the metatarsals on the sole side."
+ },
+ "third plantar interosseous of right foot": {
+  "c": "It is supplied by the lateral plantar nerve.",
+  "f": "It draws the toe towards the second toe and helps the toe push off.",
+  "l": "On the sole of the right foot.",
+  "s": "One of the three muscles between the metatarsals on the sole side."
+ },
+ "third thoracic vertebra": {
+  "f": "It supports the weight of the trunk above it, gives the ribs a fixed point to move on, and encloses the spinal cord.",
+  "l": "In the chest wall, between T2 above and T4 below.",
+  "s": "The third thoracic vertebra. It carries the third pair of ribs on its body and transverse processes."
+ },
+ "thyro-epiglottic ligament": {
+  "f": "It holds the epiglottis in place over the entrance to the larynx.",
+  "l": "Inside the front of the larynx, above the vocal folds.",
+  "s": "A short band joining the epiglottis to the back of the thyroid cartilage."
+ },
+ "transverse arytenoid": {
+  "f": "It closes the back of the vocal folds.",
+  "l": "At the back of the larynx.",
+  "s": "A muscle that bridges the two arytenoid cartilages."
+ },
+ "twelfth thoracic vertebra": {
+  "c": "It is a guide for counting ribs on a chest radiograph: the first rib marks T1 and the last rib marks T12.",
+  "f": "It supports the weight of the trunk above it, gives the ribs a fixed point to move on, and encloses the spinal cord.",
+  "l": "In the chest wall, between T11 above and L1 below.",
+  "s": "The twelfth thoracic vertebra. It carries the twelfth pair of ribs, which are short and floating on its body and transverse processes."
+ },
+ "ulnar head of left pronator teres": {
+  "c": "The median nerve passes between the two heads.",
+  "f": "It turns the forearm palm-down and helps bend the elbow.",
+  "l": "At the inner elbow, behind the humeral head.",
+  "s": "The smaller head of pronator teres, starting from the ulna."
+ },
+ "ulnar head of right pronator teres": {
+  "c": "The median nerve passes between the two heads.",
+  "f": "It turns the forearm palm-down and helps bend the elbow.",
+  "l": "At the inner elbow, behind the humeral head.",
+  "s": "The smaller head of pronator teres, starting from the ulna."
+ },
+ "vertical intermediate part of left longus colli": {
+  "f": "It steadies the cervical vertebrae and bends the neck forward.",
+  "l": "At the front of the neck, on the left side.",
+  "s": "The vertical part of the long muscle on the front of the cervical spine."
+ },
+ "wall of left atrium": {
+  "c": "It is thinner than the ventricular wall because it only has to fill the ventricle.",
+  "f": "It contracts to push blood through the mitral valve into the left ventricle.",
+  "l": "In the upper left of the heart, behind the aorta.",
+  "s": "The muscular wall of the left atrium, the chamber that receives oxygenated blood from the lungs."
+ },
+ "wall of right atrium": {
+  "c": "The pacemaker of the heart, the sinoatrial node, sits in its wall.",
+  "f": "It contracts to push blood through the tricuspid valve into the right ventricle.",
+  "l": "In the upper right of the heart.",
+  "s": "The muscular wall of the right atrium, the chamber that receives blood from the body."
+ },
+ "wall of ventricle": {
+  "c": "The wall of the left ventricle is about three times thicker than the right, because it pumps to the whole body.",
+  "f": "It contracts to pump blood into the arteries, and its thickness is what generates the pressure.",
+  "l": "In the lower chambers of the heart.",
+  "s": "The muscular wall of a ventricle of the heart, the thick layer that squeezes blood out."
+ },
+ "left anterior ethmoidal nerve": {
+  "s": "A branch of the nasociliary nerve that leaves the orbit through the anterior ethmoidal foramen.",
+  "f": "Carries sensation from the front of the nasal cavity and from the skin at the tip of the nose.",
+  "l": "Runs forward and up along the inner wall of the orbit.",
+  "c": "Its external branch is the nerve that stings when the tip of the nose is hurt."
+ },
+ "right anterior ethmoidal nerve": {
+  "s": "A branch of the nasociliary nerve that leaves the orbit through the anterior ethmoidal foramen.",
+  "f": "Carries sensation from the front of the nasal cavity and from the skin at the tip of the nose.",
+  "l": "Runs forward and up along the inner wall of the orbit.",
+  "c": "Its external branch is the nerve that stings when the tip of the nose is hurt."
+ },
+ "left ciliary ganglion": {
+  "s": "A small parasympathetic ganglion sitting behind the eyeball, between the optic nerve and the lateral rectus.",
+  "f": "Relays the parasympathetic fibres that narrow the pupil and focus the lens.",
+  "l": "About a centimetre behind the globe, in the fatty cone of the orbit.",
+  "c": "Damage to it leaves the pupil fixed and dilated, and the near reflex lost."
+ },
+ "right ciliary ganglion": {
+  "s": "A small parasympathetic ganglion sitting behind the eyeball, between the optic nerve and the lateral rectus.",
+  "f": "Relays the parasympathetic fibres that narrow the pupil and focus the lens.",
+  "l": "About a centimetre behind the globe, in the fatty cone of the orbit.",
+  "c": "Damage to it leaves the pupil fixed and dilated, and the near reflex lost."
+ },
+ "left frontal nerve": {
+  "s": "The largest branch of the ophthalmic division of the trigeminal nerve.",
+  "f": "Carries sensation from the forehead, the upper eyelid and the front of the scalp.",
+  "l": "Runs forward over the levator palpebrae superioris, under the roof of the orbit.",
+  "c": "It splits into the supra-orbital and supratrochlear nerves before it leaves the orbit."
+ },
+ "right frontal nerve": {
+  "s": "The largest branch of the ophthalmic division of the trigeminal nerve.",
+  "f": "Carries sensation from the forehead, the upper eyelid and the front of the scalp.",
+  "l": "Runs forward over the levator palpebrae superioris, under the roof of the orbit.",
+  "c": "It splits into the supra-orbital and supratrochlear nerves before it leaves the orbit."
+ },
+ "inferior branch of left oculomotor nerve": {
+  "s": "The lower division of the oculomotor nerve, the one that carries the parasympathetic fibres.",
+  "f": "Supplies the medial rectus, the inferior rectus and the inferior oblique, and sends fibres to the ciliary ganglion.",
+  "l": "Passes into the orbit inside the muscular cone, below the optic nerve.",
+  "c": "A lesion here turns the eye down and out and leaves the pupil wide."
+ },
+ "inferior branch of right oculomotor nerve": {
+  "s": "The lower division of the oculomotor nerve, the one that carries the parasympathetic fibres.",
+  "f": "Supplies the medial rectus, the inferior rectus and the inferior oblique, and sends fibres to the ciliary ganglion.",
+  "l": "Passes into the orbit inside the muscular cone, below the optic nerve.",
+  "c": "A lesion here turns the eye down and out and leaves the pupil wide."
+ },
+ "left infratrochlear nerve": {
+  "s": "A terminal branch of the nasociliary nerve.",
+  "f": "Carries sensation from the inner eyelids, the side of the nose and the tear sac region.",
+  "l": "Appears below the trochlea at the inner corner of the orbit.",
+  "c": "It is the nerve left numb after surgery near the inner canthus."
+ },
+ "right infratrochlear nerve": {
+  "s": "A terminal branch of the nasociliary nerve.",
+  "f": "Carries sensation from the inner eyelids, the side of the nose and the tear sac region.",
+  "l": "Appears below the trochlea at the inner corner of the orbit.",
+  "c": "It is the nerve left numb after surgery near the inner canthus."
+ },
+ "left lacrimal nerve": {
+  "s": "A small branch of the ophthalmic division of the trigeminal nerve.",
+  "f": "Carries sensation from the lacrimal gland, the upper lid and the outer conjunctiva, and carries secretomotor fibres to the gland.",
+  "l": "Runs along the upper outer wall of the orbit.",
+  "c": "It reaches the gland along the zygomaticotemporal nerve, which is why a blow to the temple can still make the eye water."
+ },
+ "right lacrimal nerve": {
+  "s": "A small branch of the ophthalmic division of the trigeminal nerve.",
+  "f": "Carries sensation from the lacrimal gland, the upper lid and the outer conjunctiva, and carries secretomotor fibres to the gland.",
+  "l": "Runs along the upper outer wall of the orbit.",
+  "c": "It reaches the gland along the zygomaticotemporal nerve, which is why a blow to the temple can still make the eye water."
+ },
+ "left nasociliary nerve": {
+  "s": "The branch of the ophthalmic division that runs through the orbit to the front of the face.",
+  "f": "Carries sensation from the eyeball, the inner nose, the ethmoidal sinuses and the skin of the nose.",
+  "l": "Crosses the optic nerve from outside to inside inside the orbit.",
+  "c": "It gives the long and short ciliary nerves, so it is the nerve that feels the cornea."
+ },
+ "right nasociliary nerve": {
+  "s": "The branch of the ophthalmic division that runs through the orbit to the front of the face.",
+  "f": "Carries sensation from the eyeball, the inner nose, the ethmoidal sinuses and the skin of the nose.",
+  "l": "Crosses the optic nerve from outside to inside inside the orbit.",
+  "c": "It gives the long and short ciliary nerves, so it is the nerve that feels the cornea."
+ },
+ "communicating branch of left nasociliary nerve with left ciliary ganglion": {
+  "s": "The fine bundle that links the nasociliary nerve to the ciliary ganglion.",
+  "f": "Carries sensory fibres from the eyeball through the ganglion to the brain without any relay there.",
+  "l": "A short branch in the back of the orbit.",
+  "c": "It is the sensory root of the ganglion, so pain from the cornea travels along it."
+ },
+ "communicating branch of right nasociliary nerve with right ciliary ganglion": {
+  "s": "The fine bundle that links the nasociliary nerve to the ciliary ganglion.",
+  "f": "Carries sensory fibres from the eyeball through the ganglion to the brain without any relay there.",
+  "l": "A short branch in the back of the orbit.",
+  "c": "It is the sensory root of the ganglion, so pain from the cornea travels along it."
+ },
+ "left posterior ethmoidal nerve": {
+  "s": "A branch of the nasociliary nerve that leaves the orbit through the posterior ethmoidal foramen.",
+  "f": "Carries sensation from the ethmoidal air cells and the sphenoidal sinus.",
+  "l": "Runs back and in along the inner wall of the orbit.",
+  "c": "It is the smallest of the ethmoidal nerves and often missing."
+ },
+ "right posterior ethmoidal nerve": {
+  "s": "A branch of the nasociliary nerve that leaves the orbit through the posterior ethmoidal foramen.",
+  "f": "Carries sensation from the ethmoidal air cells and the sphenoidal sinus.",
+  "l": "Runs back and in along the inner wall of the orbit.",
+  "c": "It is the smallest of the ethmoidal nerves and often missing."
+ },
+ "left long ciliary nerve": {
+  "s": "One of two or three fine nerves that leave the nasociliary nerve and run forward on the outside of the optic nerve.",
+  "f": "Carries sensation from the cornea and iris, and carries the sympathetic fibres that widen the pupil.",
+  "l": "Pierces the sclera just behind the edge of the cornea.",
+  "c": "It is why a scratch on the cornea hurts so sharply."
+ },
+ "right long ciliary nerve": {
+  "s": "One of two or three fine nerves that leave the nasociliary nerve and run forward on the outside of the optic nerve.",
+  "f": "Carries sensation from the cornea and iris, and carries the sympathetic fibres that widen the pupil.",
+  "l": "Pierces the sclera just behind the edge of the cornea.",
+  "c": "It is why a scratch on the cornea hurts so sharply."
+ },
+ "short ciliary nerve": {
+  "s": "A group of fine nerves that pass from the ciliary ganglion to the back of the eyeball.",
+  "f": "Carries the parasympathetic fibres that narrow the pupil and focus the lens, along with sympathetic and sensory fibres.",
+  "l": "They surround the optic nerve as they leave the ganglion and pierce the sclera around it.",
+  "c": "They are the fibres hit in a retrobulbar block, which is why the pupil widens and the eye cannot focus."
+ },
+ "superior branch of left oculomotor nerve": {
+  "s": "The upper division of the oculomotor nerve.",
+  "f": "Supplies the superior rectus and the levator palpebrae superioris.",
+  "l": "Passes into the orbit above the optic nerve, inside the muscular cone.",
+  "c": "A lesion here drops the upper lid and leaves the eye unable to look up."
+ },
+ "superior branch of right oculomotor nerve": {
+  "s": "The upper division of the oculomotor nerve.",
+  "f": "Supplies the superior rectus and the levator palpebrae superioris.",
+  "l": "Passes into the orbit above the optic nerve, inside the muscular cone.",
+  "c": "A lesion here drops the upper lid and leaves the eye unable to look up."
+ },
+ "left supra-orbital nerve": {
+  "s": "The larger terminal branch of the frontal nerve.",
+  "f": "Carries sensation from the forehead, the front of the scalp and the upper eyelid.",
+  "l": "Leaves the orbit through the supra-orbital notch and turns up over the brow.",
+  "c": "It is the nerve pressed by the edge of a tight helmet, and the one blocked for a brow laceration."
+ },
+ "right supra-orbital nerve": {
+  "s": "The larger terminal branch of the frontal nerve.",
+  "f": "Carries sensation from the forehead, the front of the scalp and the upper eyelid.",
+  "l": "Leaves the orbit through the supra-orbital notch and turns up over the brow.",
+  "c": "It is the nerve pressed by the edge of a tight helmet, and the one blocked for a brow laceration."
+ },
+ "left supratrochlear nerve": {
+  "s": "The smaller terminal branch of the frontal nerve.",
+  "f": "Carries sensation from the middle of the forehead and the inner part of the upper eyelid.",
+  "l": "Leaves the orbit above the trochlea, close to the midline of the brow.",
+  "c": "It supplies the skin raised in a brow flap."
+ },
+ "right supratrochlear nerve": {
+  "s": "The smaller terminal branch of the frontal nerve.",
+  "f": "Carries sensation from the middle of the forehead and the inner part of the upper eyelid.",
+  "l": "Leaves the orbit above the trochlea, close to the midline of the brow.",
+  "c": "It supplies the skin raised in a brow flap."
+ },
+ "brachium of left superior colliculus": {
+  "s": "A band of fibres running from the visual pathway back to the superior colliculus.",
+  "f": "Carries visual information used for reflex turning of the eyes and head towards a stimulus.",
+  "l": "Runs over the surface of the midbrain from the lateral geniculate body.",
+  "c": "It is part of the pathway that keeps the eyes on a moving object."
+ },
+ "brachium of right superior colliculus": {
+  "s": "A band of fibres running from the visual pathway back to the superior colliculus.",
+  "f": "Carries visual information used for reflex turning of the eyes and head towards a stimulus.",
+  "l": "Runs over the surface of the midbrain from the lateral geniculate body.",
+  "c": "It is part of the pathway that keeps the eyes on a moving object."
+ },
+ "brachium of left inferior colliculus": {
+  "s": "A band of fibres that leaves the inferior colliculus and runs forward to the medial geniculate body.",
+  "f": "Carries auditory information on its way to the thalamus.",
+  "l": "On the side of the midbrain, below the brachium of the superior colliculus.",
+  "c": "It is part of the last stretch of the hearing pathway before the cortex."
+ },
+ "brachium of right inferior colliculus": {
+  "s": "A band of fibres that leaves the inferior colliculus and runs forward to the medial geniculate body.",
+  "f": "Carries auditory information on its way to the thalamus.",
+  "l": "On the side of the midbrain, below the brachium of the superior colliculus.",
+  "c": "It is part of the last stretch of the hearing pathway before the cortex."
+ },
+ "central canal of spinal cord": {
+  "s": "A narrow channel running down the middle of the spinal cord, lined by ependyma.",
+  "f": "Carries cerebrospinal fluid and is continuous above with the fourth ventricle.",
+  "l": "In the centre of the cord, in the grey commissure between the two halves.",
+  "c": "It closes with age in most people and can widen into a syrinx in syringomyelia."
+ },
+ "cerebral aqueduct": {
+  "s": "A narrow channel through the midbrain, about a millimetre and a half wide.",
+  "f": "Carries cerebrospinal fluid from the third ventricle to the fourth.",
+  "l": "Runs down the middle of the midbrain, behind the tegmentum.",
+  "c": "If it narrows, fluid backs up and the ventricles above it swell."
+ },
+ "commissure of fornix of forebrain": {
+  "s": "The place where the two columns of the fornix cross in front, under the corpus callosum.",
+  "f": "Connects the two hippocampi across the midline.",
+  "l": "Just in front of the third ventricle, behind the septum pellucidum.",
+  "c": "It is the landmark that marks the front edge of the third ventricle on imaging."
+ },
+ "left inferior frontal gyrus": {
+  "s": "The lowest of the frontal gyri, above the orbital surface and in front of the precentral gyrus.",
+  "f": "Takes part in producing speech and in controlling inhibition and planning.",
+  "l": "On the side of the frontal lobe, behind the lateral sulcus.",
+  "c": "Its back part on the left is Broca's area, and damage there leaves speech halting but understood."
+ },
+ "right inferior frontal gyrus": {
+  "s": "The lowest of the frontal gyri, above the orbital surface and in front of the precentral gyrus.",
+  "f": "Takes part in control of inhibition, attention and the melody of speech.",
+  "l": "On the side of the frontal lobe, behind the lateral sulcus.",
+  "c": "Damage on this side leaves speech fluent but flat in tone."
+ },
+ "left internal capsule": {
+  "s": "A compact band of white matter between the thalamus and caudate on one side and the lentiform nucleus on the other.",
+  "f": "Carries the fibres running between the cortex and the brainstem and cord, and between the cortex and the thalamus.",
+  "l": "Deep in the hemisphere, angled like a V opening outwards.",
+  "c": "A small bleed here can paralyse the whole opposite side, because the fibres are packed so tightly."
+ },
+ "right internal capsule": {
+  "s": "A compact band of white matter between the thalamus and caudate on one side and the lentiform nucleus on the other.",
+  "f": "Carries the fibres running between the cortex and the brainstem and cord, and between the cortex and the thalamus.",
+  "l": "Deep in the hemisphere, angled like a V opening outwards.",
+  "c": "A small bleed here can paralyse the whole opposite side, because the fibres are packed so tightly."
+ },
+ "left amygdala": {
+  "s": "An almond-shaped mass of grey matter at the front end of the temporal horn of the lateral ventricle.",
+  "f": "Gives events their emotional weight, especially fear, and ties them to memory.",
+  "l": "In the medial temporal lobe, in front of the hippocampus.",
+  "c": "It is the structure that pairs a neutral sound with a frightening one."
+ },
+ "right amygdala": {
+  "s": "An almond-shaped mass of grey matter at the front end of the temporal horn of the lateral ventricle.",
+  "f": "Gives events their emotional weight, especially fear, and ties them to memory.",
+  "l": "In the medial temporal lobe, in front of the hippocampus.",
+  "c": "It is the structure that pairs a neutral sound with a frightening one."
+ },
+ "choroid plexus of cerebral hemisphere": {
+  "s": "A fringe of vascular tissue hanging inside the lateral ventricles.",
+  "f": "Produces most of the cerebrospinal fluid.",
+  "l": "Along the floor of the body and the roof of the temporal horn of each lateral ventricle.",
+  "c": "It can calcify with age, which is normal and seen on almost every adult scan."
+ },
+ "left fornix of forebrain": {
+  "s": "A C-shaped bundle of white fibres that leaves the hippocampus and arches forward.",
+  "f": "Carries the output of the hippocampus to the mammillary body.",
+  "l": "Runs under the corpus callosum and behind the septum pellucidum.",
+  "c": "It is one of the links broken in the memory circuit damaged by thiamine deficiency."
+ },
+ "right fornix of forebrain": {
+  "s": "A C-shaped bundle of white fibres that leaves the hippocampus and arches forward.",
+  "f": "Carries the output of the hippocampus to the mammillary body.",
+  "l": "Runs under the corpus callosum and behind the septum pellucidum.",
+  "c": "It is one of the links broken in the memory circuit damaged by thiamine deficiency."
+ },
+ "white matter of left cerebral hemisphere": {
+  "s": "The myelinated fibres filling the hemisphere deep to the cortex.",
+  "f": "Connects areas of cortex to each other, to the other hemisphere and to the brainstem and cord.",
+  "l": "Between the cortex and the deep grey matter.",
+  "c": "Its small vessels are the ones that fail in the commonest kind of stroke."
+ },
+ "white matter of right cerebral hemisphere": {
+  "s": "The myelinated fibres filling the hemisphere deep to the cortex.",
+  "f": "Connects areas of cortex to each other, to the other hemisphere and to the brainstem and cord.",
+  "l": "Between the cortex and the deep grey matter.",
+  "c": "Its small vessels are the ones that fail in the commonest kind of stroke."
+ },
+ "lamina terminalis": {
+  "s": "A thin sheet of grey matter forming the front wall of the third ventricle.",
+  "f": "Closes the front of the third ventricle and carries fibres between the two sides.",
+  "l": "Between the optic chiasma below and the corpus callosum above.",
+  "c": "It is the window used in some operations on the third ventricle."
+ },
+ "mammillary body": {
+  "s": "A small round mound of grey matter on the floor of the brain behind the pituitary stalk.",
+  "f": "Receives fibres from the fornix and sends them on to the thalamus, part of the circuit for memory.",
+  "l": "On the underside of the hypothalamus, one on each side of the midline.",
+  "c": "It is the pair of mounds seen on the under-surface of the brain, and a landmark for the memory circuit."
+ },
+ "peduncle of midbrain": {
+  "s": "The large bundle on the front of the midbrain, made of fibres running down from the cortex.",
+  "f": "Carries the motor fibres from the cortex to the brainstem and spinal cord.",
+  "l": "Two thick pillars on the front of the midbrain, either side of the interpeduncular fossa.",
+  "c": "It is the site of the fibres cut in a midbrain stroke, giving weakness on the opposite side."
+ },
+ "left stria medullaris of thalamus": {
+  "s": "A fine band of fibres running along the roof of the third ventricle.",
+  "f": "Carries fibres from the septal area and other regions back to the habenula.",
+  "l": "Along the upper inner edge of the thalamus.",
+  "c": "It is part of the pathway linking smell and emotion to the brainstem."
+ },
+ "right stria medullaris of thalamus": {
+  "s": "A fine band of fibres running along the roof of the third ventricle.",
+  "f": "Carries fibres from the septal area and other regions back to the habenula.",
+  "l": "Along the upper inner edge of the thalamus.",
+  "c": "It is part of the pathway linking smell and emotion to the brainstem."
+ },
+ "tuber cinereum": {
+  "s": "The grey floor of the third ventricle between the optic chiasma and the mammillary bodies.",
+  "f": "Forms the lower part of the hypothalamus and gives rise to the infundibulum.",
+  "l": "On the underside of the brain, in the midline.",
+  "c": "It is where the stalk of the pituitary hangs from the brain."
+ },
+ "left fusiform gyrus": {
+  "s": "A long gyrus on the under-surface of the temporal and occipital lobes.",
+  "f": "Takes part in recognising faces, words and colours.",
+  "l": "Between the parahippocampal gyrus and the inferior temporal gyrus.",
+  "c": "Its loss leaves a person unable to name a familiar face they can still recognise as a face."
+ },
+ "right fusiform gyrus": {
+  "s": "A long gyrus on the under-surface of the temporal and occipital lobes.",
+  "f": "Takes part in recognising faces, words and colours.",
+  "l": "Between the parahippocampal gyrus and the inferior temporal gyrus.",
+  "c": "Its loss leaves a person unable to name a familiar face they can still recognise as a face."
+ },
+ "left parahippocampal gyrus": {
+  "s": "A gyrus on the inner surface of the temporal lobe, wrapped round the hippocampus.",
+  "f": "Takes part in memory and in recognising places and scenes.",
+  "l": "On the medial temporal surface, between the hippocampus and the collateral sulcus.",
+  "c": "It is the cortex most often damaged first in Alzheimer's disease."
+ },
+ "right parahippocampal gyrus": {
+  "s": "A gyrus on the inner surface of the temporal lobe, wrapped round the hippocampus.",
+  "f": "Takes part in memory and in recognising places and scenes.",
+  "l": "On the medial temporal surface, between the hippocampus and the collateral sulcus.",
+  "c": "It is the cortex most often damaged first in Alzheimer's disease."
+ },
+ "orbital gyrus": {
+  "s": "One of the narrow gyri on the flat under-surface of the frontal lobe.",
+  "f": "Part of the prefrontal cortex, involved in judging situations and holding back impulses.",
+  "l": "On the orbital surface of the frontal lobe, above the roof of the orbit.",
+  "c": "Damage here can leave a person tactless and unable to stop themselves, with normal tests of memory and speech."
+ },
+ "pineal body": {
+  "s": "A small cone-shaped gland on the roof of the third ventricle.",
+  "f": "Secretes melatonin and helps set the daily rhythm of sleep.",
+  "l": "In the midline, just behind the thalamus, under the corpus callosum.",
+  "c": "It often calcifies early, which makes it a landmark on every skull x-ray."
+ },
+ "septum of telencephalon": {
+  "s": "A thin double membrane of brain tissue stretched between the corpus callosum and the fornix.",
+  "f": "Separates the two lateral ventricles and carries a few fibres between them.",
+  "l": "In the midline, under the front of the corpus callosum.",
+  "c": "It is the structure missing in the middle of the brain in lobar holoprosencephaly."
+ },
+ "anterior part of left superior temporal gyrus": {
+  "s": "The front stretch of the top gyrus of the temporal lobe.",
+  "f": "Takes part in hearing and in attaching meaning to sound.",
+  "l": "On the side of the temporal lobe, above the lateral sulcus, towards the front.",
+  "c": "It is close to the speech area, which is why a lesion here disturbs understanding."
+ },
+ "anterior part of right superior temporal gyrus": {
+  "s": "The front stretch of the top gyrus of the temporal lobe.",
+  "f": "Takes part in hearing and in the tone of the voice.",
+  "l": "On the side of the temporal lobe, above the lateral sulcus, towards the front.",
+  "c": "Damage on this side can leave speech understood but its emotional tone lost."
+ },
+ "posterior part of left superior temporal gyrus": {
+  "s": "The back stretch of the top gyrus of the temporal lobe.",
+  "f": "Takes part in hearing and in understanding language.",
+  "l": "On the side of the temporal lobe, behind the front part of the same gyrus.",
+  "c": "Its back end on the left is Wernicke's area, and damage there leaves speech fluent but meaningless."
+ },
+ "posterior part of right superior temporal gyrus": {
+  "s": "The back stretch of the top gyrus of the temporal lobe.",
+  "f": "Takes part in hearing and in the melody of speech.",
+  "l": "On the side of the temporal lobe, behind the front part of the same gyrus.",
+  "c": "Damage on this side can flatten the voice and lose the sense of a tune."
+ },
+ "left inferior oblique": {
+  "s": "A short muscle running from the floor of the orbit to the back and outer side of the eyeball.",
+  "f": "Turns the eye up and out, and rolls it outwards.",
+  "l": "Under the eye, from the orbital floor near the nose to the globe.",
+  "c": "It is the muscle most often caught in a blow-out fracture of the orbital floor."
+ },
+ "left inferior rectus": {
+  "s": "One of the four straight muscles of the eye.",
+  "f": "Turns the eye down, and helps roll it inwards.",
+  "l": "From the apex of the orbit forward to the underside of the eyeball.",
+  "c": "It is the muscle tested when a patient is asked to look down and in."
+ },
+ "left lateral rectus": {
+  "s": "The straight muscle on the outer wall of the orbit.",
+  "f": "Turns the eye outwards.",
+  "l": "From the apex of the orbit to the outer side of the eyeball.",
+  "c": "It is the first muscle to fail when the nerve supply to the eye muscles is compressed."
+ },
+ "left medial rectus": {
+  "s": "The straight muscle on the inner wall of the orbit.",
+  "f": "Turns the eye inwards towards the nose.",
+  "l": "From the apex of the orbit to the inner side of the eyeball.",
+  "c": "It is the muscle that turns the eye in when reading, and it is over-tightened in some squint surgery."
+ },
+ "left superior oblique": {
+  "s": "A long thin muscle that runs forward, then turns through a pulley to reach the top of the eyeball.",
+  "f": "Turns the eye down and in, and rolls it inwards.",
+  "l": "From the apex of the orbit forward to the pulley, then back and out to the globe.",
+  "c": "Its weakness leaves a person seeing double when walking downstairs."
+ },
+ "left superior rectus": {
+  "s": "One of the four straight muscles of the eye.",
+  "f": "Turns the eye up, and helps roll it inwards.",
+  "l": "From the apex of the orbit forward over the top of the eyeball.",
+  "c": "It is tested by asking the patient to look up and out."
+ },
+ "trochlea of left superior oblique": {
+  "s": "A small ring of fibrocartilage fixed to the upper inner corner of the orbit.",
+  "f": "Acts as a pulley for the tendon of the superior oblique muscle.",
+  "l": "On the roof of the orbit, just behind the brow at the inner side.",
+  "c": "It is the point the tendon rubs over, and it can wear and snap in older people."
+ },
+ "tendon of right levator palpebrae superioris": {
+  "s": "The flat tendon at the front of the muscle that lifts the upper eyelid.",
+  "f": "Opens the eye by pulling the lid up.",
+  "l": "Runs forward to spread into the skin and tarsal plate of the upper lid.",
+  "c": "Stretching this tendon is part of the operation for a drooping eyelid."
+ },
+ "right inferior oblique": {
+  "s": "A short muscle running from the floor of the orbit to the back and outer side of the eyeball.",
+  "f": "Turns the eye up and out, and rolls it outwards.",
+  "l": "Under the eye, from the orbital floor near the nose to the globe.",
+  "c": "It is the muscle most often caught in a blow-out fracture of the orbital floor."
+ },
+ "right inferior rectus": {
+  "s": "One of the four straight muscles of the eye.",
+  "f": "Turns the eye down, and helps roll it inwards.",
+  "l": "From the apex of the orbit forward to the underside of the eyeball.",
+  "c": "It is the muscle tested when a patient is asked to look down and in."
+ },
+ "right lateral rectus": {
+  "s": "The straight muscle on the outer wall of the orbit.",
+  "f": "Turns the eye outwards.",
+  "l": "From the apex of the orbit to the outer side of the eyeball.",
+  "c": "It is the first muscle to fail when the nerve supply to the eye muscles is compressed."
+ },
+ "right medial rectus": {
+  "s": "The straight muscle on the inner wall of the orbit.",
+  "f": "Turns the eye inwards towards the nose.",
+  "l": "From the apex of the orbit to the inner side of the eyeball.",
+  "c": "It is the muscle that turns the eye in when reading, and it is over-tightened in some squint surgery."
+ },
+ "right superior oblique": {
+  "s": "A long thin muscle that runs forward, then turns through a pulley to reach the top of the eyeball.",
+  "f": "Turns the eye down and in, and rolls it inwards.",
+  "l": "From the apex of the orbit forward to the pulley, then back and out to the globe.",
+  "c": "Its weakness leaves a person seeing double when walking downstairs."
+ },
+ "right superior rectus": {
+  "s": "One of the four straight muscles of the eye.",
+  "f": "Turns the eye up, and helps roll it inwards.",
+  "l": "From the apex of the orbit forward over the top of the eyeball.",
+  "c": "It is tested by asking the patient to look up and out."
+ },
+ "trochlea of right superior oblique": {
+  "s": "A small ring of fibrocartilage fixed to the upper inner corner of the orbit.",
+  "f": "Acts as a pulley for the tendon of the superior oblique muscle.",
+  "l": "On the roof of the orbit, just behind the brow at the inner side.",
+  "c": "It is the point the tendon rubs over, and it can wear and snap in older people."
+ },
+ "abdominal part of right pectoralis major": {
+  "s": "The lowest slip of the great chest muscle, arising from the front of the sheath of the rectus.",
+  "f": "Pulls the arm down and in, and helps in forced breathing.",
+  "l": "From the front of the lower chest wall up to the upper arm.",
+  "c": "It is the part that shows as a fold low on the chest in a muscular person."
+ },
+ "abdominal part of left pectoralis major": {
+  "s": "The lowest slip of the great chest muscle, arising from the front of the sheath of the rectus.",
+  "f": "Pulls the arm down and in, and helps in forced breathing.",
+  "l": "From the front of the lower chest wall up to the upper arm.",
+  "c": "It is the part that shows as a fold low on the chest in a muscular person."
+ },
+ "clavicular part of right pectoralis major": {
+  "s": "The upper slip of the chest muscle, arising from the inner half of the collarbone.",
+  "f": "Pulls the arm forward and up across the body.",
+  "l": "From the collarbone to the front of the upper arm.",
+  "c": "It is the part used in swinging the arm across the chest."
+ },
+ "clavicular part of left pectoralis major": {
+  "s": "The upper slip of the chest muscle, arising from the inner half of the collarbone.",
+  "f": "Pulls the arm forward and up across the body.",
+  "l": "From the collarbone to the front of the upper arm.",
+  "c": "It is the part used in swinging the arm across the chest."
+ },
+ "sternocostal part of right pectoralis major": {
+  "s": "The main body of the chest muscle, arising from the breastbone and the cartilages of the upper ribs.",
+  "f": "Pulls the arm down and in, and turns it inwards.",
+  "l": "From the breastbone out to the front of the upper arm.",
+  "c": "It is the part that forms the front wall of the armpit."
+ },
+ "sternocostal part of left pectoralis major": {
+  "s": "The main body of the chest muscle, arising from the breastbone and the cartilages of the upper ribs.",
+  "f": "Pulls the arm down and in, and turns it inwards.",
+  "l": "From the breastbone out to the front of the upper arm.",
+  "c": "It is the part that forms the front wall of the armpit."
+ },
+ "external intercostal muscle": {
+  "s": "The outer sheet of muscle filling each space between the ribs.",
+  "f": "Lifts the ribs in breathing, and holds the space firm.",
+  "l": "From the back of each space round to the front, ending short of the breastbone.",
+  "c": "Its fibres run down and forward, the direction that tells it apart from the inner sheet."
+ },
+ "innermost intercostal muscle": {
+  "s": "The deepest sheet of muscle in each rib space, inside the inner sheet.",
+  "f": "Holds the rib space firm and takes part in breathing.",
+  "l": "Between the inner intercostal sheet and the lining of the chest.",
+  "c": "The nerve and vessels of the space run outside it, which is why a chest drain goes in above the rib."
+ },
+ "internal intercostal muscle": {
+  "s": "The middle sheet of muscle in each rib space.",
+  "f": "Pulls the ribs down and in during a forced breath out.",
+  "l": "From the front of each space backwards to the angle of the ribs.",
+  "c": "Its fibres run down and back, the opposite way to the outer sheet."
+ },
+ "right serratus anterior": {
+  "s": "A saw-edged sheet of muscle running from the outer surface of the upper ribs to the inner border of the shoulder blade.",
+  "f": "Pulls the shoulder blade forward and holds it flat against the chest.",
+  "l": "On the side of the chest wall, under the arm.",
+  "c": "Its nerve can be injured in the armpit, and the shoulder blade then stands out like a wing."
+ },
+ "left serratus anterior": {
+  "s": "A saw-edged sheet of muscle running from the outer surface of the upper ribs to the inner border of the shoulder blade.",
+  "f": "Pulls the shoulder blade forward and holds it flat against the chest.",
+  "l": "On the side of the chest wall, under the arm.",
+  "c": "Its nerve can be injured in the armpit, and the shoulder blade then stands out like a wing."
+ },
+ "right subclavius": {
+  "s": "A small muscle under the collarbone.",
+  "f": "Pulls the collarbone down and in.",
+  "l": "From the first rib and its cartilage to the underside of the collarbone.",
+  "c": "It protects the vessels beneath the collarbone when the shoulder is pulled down."
+ },
+ "left subclavius": {
+  "s": "A small muscle under the collarbone.",
+  "f": "Pulls the collarbone down and in.",
+  "l": "From the first rib and its cartilage to the underside of the collarbone.",
+  "c": "It protects the vessels beneath the collarbone when the shoulder is pulled down."
+ },
+ "right transversus thoracis": {
+  "s": "A thin sheet of muscle spread across the inner surface of the front chest wall.",
+  "f": "Pulls the rib cartilages down and in during a forced breath out.",
+  "l": "From the lower breastbone fanning out to the cartilages of the second to sixth ribs.",
+  "c": "It is the muscle seen on the inside of the breastbone in a chest dissection."
+ },
+ "left transversus thoracis": {
+  "s": "A thin sheet of muscle spread across the inner surface of the front chest wall.",
+  "f": "Pulls the rib cartilages down and in during a forced breath out.",
+  "l": "From the lower breastbone fanning out to the cartilages of the second to sixth ribs.",
+  "c": "It is the muscle seen on the inside of the breastbone in a chest dissection."
+ },
+ "set of right levatores costarum breves": {
+  "s": "The short muscles of the set, each running from a vertebra to the rib just below it.",
+  "f": "Lifts the rib in breathing and bends the spine to the side.",
+  "l": "In the back, between the transverse processes and the upper ribs.",
+  "c": "They sit in the groove beside the spine that a needle passes on its way to the chest."
+ },
+ "set of left levatores costarum breves": {
+  "s": "The short muscles of the set, each running from a vertebra to the rib just below it.",
+  "f": "Lifts the rib in breathing and bends the spine to the side.",
+  "l": "In the back, between the transverse processes and the upper ribs.",
+  "c": "They sit in the groove beside the spine that a needle passes on its way to the chest."
+ },
+ "set of right levatores costarum longi": {
+  "s": "The longer muscles of the set, each reaching down past one rib to the second below.",
+  "f": "Lifts the rib and bends the spine to the side.",
+  "l": "In the lower back, between the transverse processes and the ribs two levels down.",
+  "c": "They are present only in the lower spaces and can be mistaken for a rib slip."
+ },
+ "set of left levatores costarum longi": {
+  "s": "The longer muscles of the set, each reaching down past one rib to the second below.",
+  "f": "Lifts the rib and bends the spine to the side.",
+  "l": "In the lower back, between the transverse processes and the ribs two levels down.",
+  "c": "They are present only in the lower spaces and can be mistaken for a rib slip."
+ },
+ "ascending part of right trapezius": {
+  "s": "The lower fibres of the wide muscle of the upper back.",
+  "f": "Pulls the shoulder blade down and back.",
+  "l": "From the lower spine up and out to the inner end of the shoulder blade.",
+  "c": "It is the part that works hardest when the arms are held down against resistance."
+ },
+ "ascending part of left trapezius": {
+  "s": "The lower fibres of the wide muscle of the upper back.",
+  "f": "Pulls the shoulder blade down and back.",
+  "l": "From the lower spine up and out to the inner end of the shoulder blade.",
+  "c": "It is the part that works hardest when the arms are held down against resistance."
+ },
+ "transverse part of right trapezius": {
+  "s": "The middle fibres of the wide muscle of the upper back.",
+  "f": "Pulls the shoulder blade back towards the spine.",
+  "l": "Across the upper back, from the spine to the top of the shoulder blade.",
+  "c": "It is the muscle squeezed between the shoulder blades when sitting badly."
+ },
+ "transverse part of left trapezius": {
+  "s": "The middle fibres of the wide muscle of the upper back.",
+  "f": "Pulls the shoulder blade back towards the spine.",
+  "l": "Across the upper back, from the spine to the top of the shoulder blade.",
+  "c": "It is the muscle squeezed between the shoulder blades when sitting badly."
+ },
+ "right rhomboid major": {
+  "s": "A flat band of muscle lying under the trapezius, from the spine to the shoulder blade.",
+  "f": "Pulls the shoulder blade back and holds it against the ribs.",
+  "l": "From the upper thoracic spines down and out to the inner border of the shoulder blade.",
+  "c": "It is the muscle that cramps between the shoulder blades after long hours at a desk."
+ },
+ "left rhomboid major": {
+  "s": "A flat band of muscle lying under the trapezius, from the spine to the shoulder blade.",
+  "f": "Pulls the shoulder blade back and holds it against the ribs.",
+  "l": "From the upper thoracic spines down and out to the inner border of the shoulder blade.",
+  "c": "It is the muscle that cramps between the shoulder blades after long hours at a desk."
+ },
+ "right rhomboid minor": {
+  "s": "A small band of muscle above the rhomboid major, from the base of the neck to the shoulder blade.",
+  "f": "Pulls the shoulder blade back and up.",
+  "l": "From the lower neck spines to the inner end of the spine of the shoulder blade.",
+  "c": "It lies under the trapezius, so it cannot be felt directly."
+ },
+ "left rhomboid minor": {
+  "s": "A small band of muscle above the rhomboid major, from the base of the neck to the shoulder blade.",
+  "f": "Pulls the shoulder blade back and up.",
+  "l": "From the lower neck spines to the inner end of the spine of the shoulder blade.",
+  "c": "It lies under the trapezius, so it cannot be felt directly."
+ },
+ "right serratus posterior inferior": {
+  "s": "A thin sheet of muscle in the lower back, under the muscles of the spine.",
+  "f": "Pulls the lower ribs down and out in breathing.",
+  "l": "From the lower thoracic spines out to the last four ribs.",
+  "c": "It is one of the muscles that hold the lower ribs steady in a strong breath out."
+ },
+ "left serratus posterior inferior": {
+  "s": "A thin sheet of muscle in the lower back, under the muscles of the spine.",
+  "f": "Pulls the lower ribs down and out in breathing.",
+  "l": "From the lower thoracic spines out to the last four ribs.",
+  "c": "It is one of the muscles that hold the lower ribs steady in a strong breath out."
+ },
+ "right serratus posterior superior": {
+  "s": "A thin sheet of muscle in the upper back, under the muscles of the spine.",
+  "f": "Lifts the upper ribs in breathing.",
+  "l": "From the lower neck and upper thoracic spines down to the second to fifth ribs.",
+  "c": "It lies deep in the upper back and is rarely injured."
+ },
+ "left serratus posterior superior": {
+  "s": "A thin sheet of muscle in the upper back, under the muscles of the spine.",
+  "f": "Lifts the upper ribs in breathing.",
+  "l": "From the lower neck and upper thoracic spines down to the second to fifth ribs.",
+  "c": "It lies deep in the upper back and is rarely injured."
+ },
+ "right iliocostalis lumborum": {
+  "s": "The outer column of the erector group in the lower back.",
+  "f": "Straightens the spine and bends it to the side.",
+  "l": "From the lower ribs and the deep fascia of the back down to the pelvis.",
+  "c": "It is the muscle that aches after lifting with a bent back."
+ },
+ "left iliocostalis lumborum": {
+  "s": "The outer column of the erector group in the lower back.",
+  "f": "Straightens the spine and bends it to the side.",
+  "l": "From the lower ribs and the deep fascia of the back down to the pelvis.",
+  "c": "It is the muscle that aches after lifting with a bent back."
+ },
+ "right iliocostalis thoracis": {
+  "s": "The outer column of the erector group in the chest region.",
+  "f": "Straightens the spine and bends it to the side.",
+  "l": "From the upper ribs down to the lower ribs.",
+  "c": "It works with the other columns to keep the trunk upright against gravity."
+ },
+ "left iliocostalis thoracis": {
+  "s": "The outer column of the erector group in the chest region.",
+  "f": "Straightens the spine and bends it to the side.",
+  "l": "From the upper ribs down to the lower ribs.",
+  "c": "It works with the other columns to keep the trunk upright against gravity."
+ },
+ "right longissimus cervicis": {
+  "s": "The middle column of the erector group in the neck.",
+  "f": "Straightens and turns the neck.",
+  "l": "From the upper ribs up to the neck vertebrae.",
+  "c": "It lies beside the longissimus thoracis, in the groove beside the spine."
+ },
+ "left longissimus cervicis": {
+  "s": "The middle column of the erector group in the neck.",
+  "f": "Straightens and turns the neck.",
+  "l": "From the upper ribs up to the neck vertebrae.",
+  "c": "It lies beside the longissimus thoracis, in the groove beside the spine."
+ },
+ "right longissimus thoracis": {
+  "s": "The middle and largest column of the erector group in the back.",
+  "f": "Straightens the spine and bends it to the side.",
+  "l": "From the pelvis and lower back up to the ribs and thoracic vertebrae.",
+  "c": "It is the bulk felt on either side of the spine in the lower back."
+ },
+ "left longissimus thoracis": {
+  "s": "The middle and largest column of the erector group in the back.",
+  "f": "Straightens the spine and bends it to the side.",
+  "l": "From the pelvis and lower back up to the ribs and thoracic vertebrae.",
+  "c": "It is the bulk felt on either side of the spine in the lower back."
+ },
+ "right semispinalis thoracis": {
+  "s": "A deep muscle of the back whose fibres run up and inwards.",
+  "f": "Straightens the spine and turns it to the opposite side.",
+  "l": "From the lower thoracic vertebrae up to the upper thoracic and lower neck spines.",
+  "c": "It lies deep to the erector group, close to the bones."
+ },
+ "left semispinalis thoracis": {
+  "s": "A deep muscle of the back whose fibres run up and inwards.",
+  "f": "Straightens the spine and turns it to the opposite side.",
+  "l": "From the lower thoracic vertebrae up to the upper thoracic and lower neck spines.",
+  "c": "It lies deep to the erector group, close to the bones."
+ },
+ "right spinalis thoracis": {
+  "s": "The innermost column of the erector group, closest to the spines.",
+  "f": "Straightens the spine.",
+  "l": "From the lower thoracic and upper lumbar spines up to the upper thoracic spines.",
+  "c": "It is the narrowest column and sits right against the bones of the spine."
+ },
+ "left spinalis thoracis": {
+  "s": "The innermost column of the erector group, closest to the spines.",
+  "f": "Straightens the spine.",
+  "l": "From the lower thoracic and upper lumbar spines up to the upper thoracic spines.",
+  "c": "It is the narrowest column and sits right against the bones of the spine."
+ },
+ "right lumbar rotator": {
+  "s": "The short muscles that run from one vertebra to the one above, slanting inwards.",
+  "f": "Turn the spine to the opposite side and steady it.",
+  "l": "In the lower back, between the transverse and spinous processes.",
+  "c": "They are among the deepest muscles of the back, close to the joints of the spine."
+ },
+ "left lumbar rotator": {
+  "s": "The short muscles that run from one vertebra to the one above, slanting inwards.",
+  "f": "Turn the spine to the opposite side and steady it.",
+  "l": "In the lower back, between the transverse and spinous processes.",
+  "c": "They are among the deepest muscles of the back, close to the joints of the spine."
+ },
+ "thoracic rotator": {
+  "s": "The short muscles that run from one vertebra to the one above, slanting inwards.",
+  "f": "Turn the spine to the opposite side and steady it.",
+  "l": "In the chest region, between the transverse and spinous processes.",
+  "c": "They are deepest in the back and work in fine adjustments of the spine."
+ },
+ "lateral lumbar intertransversarius": {
+  "s": "Small muscles filling the gap between the outer parts of the transverse processes of neighbouring lumbar vertebrae.",
+  "f": "Bends the spine to the side and steadies it.",
+  "l": "Between the transverse processes in the lower back.",
+  "c": "They are the muscles a needle passes beside the spine on the way to a lumbar puncture."
+ },
+ "medial lumbar intertransversarius": {
+  "s": "Small muscles between the inner parts of the transverse processes of neighbouring lumbar vertebrae.",
+  "f": "Steadies the spine and bends it slightly to the side.",
+  "l": "Close to the bodies of the lumbar vertebrae.",
+  "c": "They lie beside the exits of the nerves from the spine."
+ },
+ "set of interspinales lumborum": {
+  "s": "The short pairs of muscle that run between the spines of neighbouring lumbar vertebrae.",
+  "f": "Steadies the spine and helps straighten it.",
+  "l": "Between the spinous processes in the lower back.",
+  "c": "They are small and often replaced by ligament in the lower back."
+ },
+ "right interspinalis thoracis": {
+  "s": "A short pair of muscle running between the spines of two neighbouring thoracic vertebrae.",
+  "f": "Steadies the spine and helps straighten it.",
+  "l": "Between the spinous processes in the chest region.",
+  "c": "They are among the smallest muscles of the body."
+ },
+ "left interspinalis thoracis": {
+  "s": "A short pair of muscle running between the spines of two neighbouring thoracic vertebrae.",
+  "f": "Steadies the spine and helps straighten it.",
+  "l": "Between the spinous processes in the chest region.",
+  "c": "They are among the smallest muscles of the body."
+ },
+ "left longus capitis": {
+  "s": "A long muscle running up the front of the neck to the base of the skull.",
+  "f": "Bends the neck forward and turns the head to the same side.",
+  "l": "From the neck vertebrae up to the base of the skull, in front of the spine.",
+  "c": "It lies just in front of the joints of the neck, close to the arteries that reach the brain."
+ },
+ "right longus capitis": {
+  "s": "A long muscle running up the front of the neck to the base of the skull.",
+  "f": "Bends the neck forward and turns the head to the same side.",
+  "l": "From the neck vertebrae up to the base of the skull, in front of the spine.",
+  "c": "It lies just in front of the joints of the neck, close to the arteries that reach the brain."
+ },
+ "superior oblique part of left longus colli": {
+  "s": "The upper, slanting part of the long muscle on the front of the neck.",
+  "f": "Bends the neck forward and to the side, and steadies it.",
+  "l": "From the bodies of the upper neck vertebrae up to the front of the first vertebra.",
+  "c": "It lies right against the front of the spine, behind the throat."
+ },
+ "left obliquus capitis inferior": {
+  "s": "The largest of the short muscles at the base of the skull, running from the second vertebra to the first.",
+  "f": "Turns the head to the same side.",
+  "l": "From the spine of the second neck vertebra up and out to the side of the first.",
+  "c": "It is the muscle that does most of the turning of the head."
+ },
+ "right obliquus capitis inferior": {
+  "s": "The largest of the short muscles at the base of the skull, running from the second vertebra to the first.",
+  "f": "Turns the head to the same side.",
+  "l": "From the spine of the second neck vertebra up and out to the side of the first.",
+  "c": "It is the muscle that does most of the turning of the head."
+ },
+ "left obliquus capitis superior": {
+  "s": "A short muscle running from the first neck vertebra up to the skull.",
+  "f": "Bends the head to the same side and back.",
+  "l": "From the side of the first neck vertebra up to the base of the skull.",
+  "c": "It forms the outer edge of the small triangle at the back of the neck."
+ },
+ "right obliquus capitis superior": {
+  "s": "A short muscle running from the first neck vertebra up to the skull.",
+  "f": "Bends the head to the same side and back.",
+  "l": "From the side of the first neck vertebra up to the base of the skull.",
+  "c": "It forms the outer edge of the small triangle at the back of the neck."
+ },
+ "left rectus capitis anterior": {
+  "s": "A short flat muscle from the first neck vertebra to the base of the skull.",
+  "f": "Bends the head forward.",
+  "l": "Behind the throat, from the front of the first vertebra to the base of the skull.",
+  "c": "It works with its partner to nod the head at the top of the neck."
+ },
+ "right rectus capitis anterior": {
+  "s": "A short flat muscle from the first neck vertebra to the base of the skull.",
+  "f": "Bends the head forward.",
+  "l": "Behind the throat, from the front of the first vertebra to the base of the skull.",
+  "c": "It works with its partner to nod the head at the top of the neck."
+ },
+ "left rectus capitis lateralis": {
+  "s": "A short muscle running from the first neck vertebra up to the base of the skull.",
+  "f": "Bends the head to the same side.",
+  "l": "On the side of the joint between the skull and the first vertebra.",
+  "c": "It lies beside the opening where the vein leaves the skull."
+ },
+ "right rectus capitis lateralis": {
+  "s": "A short muscle running from the first neck vertebra up to the base of the skull.",
+  "f": "Bends the head to the same side.",
+  "l": "On the side of the joint between the skull and the first vertebra.",
+  "c": "It lies beside the opening where the vein leaves the skull."
+ },
+ "left rectus capitis posterior major": {
+  "s": "A short muscle at the back of the neck, from the second vertebra to the skull.",
+  "f": "Straightens the head and turns it to the same side.",
+  "l": "From the spine of the second neck vertebra up to the base of the skull.",
+  "c": "It forms the inner border of the triangle at the back of the neck."
+ },
+ "right rectus capitis posterior major": {
+  "s": "A short muscle at the back of the neck, from the second vertebra to the skull.",
+  "f": "Straightens the head and turns it to the same side.",
+  "l": "From the spine of the second neck vertebra up to the base of the skull.",
+  "c": "It forms the inner border of the triangle at the back of the neck."
+ },
+ "left rectus capitis posterior minor": {
+  "s": "A small muscle from the back of the first neck vertebra to the skull.",
+  "f": "Straightens the head.",
+  "l": "In the midline at the back of the neck, under the larger rectus.",
+  "c": "It is often absent on one side and is a landmark in surgery at the back of the neck."
+ },
+ "right rectus capitis posterior minor": {
+  "s": "A small muscle from the back of the first neck vertebra to the skull.",
+  "f": "Straightens the head.",
+  "l": "In the midline at the back of the neck, under the larger rectus.",
+  "c": "It is often absent on one side and is a landmark in surgery at the back of the neck."
+ },
+ "left sternocleidomastoid": {
+  "s": "A thick strap of muscle running diagonally across the side of the neck.",
+  "f": "Turns the face to the opposite side and bends the neck to the same side.",
+  "l": "From behind the ear and the breastbone and collarbone, up to the base of the skull.",
+  "c": "It is the muscle that stands out when the head is turned against resistance."
+ },
+ "right sternocleidomastoid": {
+  "s": "A thick strap of muscle running diagonally across the side of the neck.",
+  "f": "Turns the face to the opposite side and bends the neck to the same side.",
+  "l": "From behind the ear and the breastbone and collarbone, up to the base of the skull.",
+  "c": "It is the muscle that stands out when the head is turned against resistance."
+ },
+ "right intermediate tendon": {
+  "s": "The tendon in the middle of the digastric muscle, held to the hyoid bone by a sling of fascia.",
+  "f": "Lets the two parts of the digastric pull at an angle, so the jaw opens and the hyoid is steadied.",
+  "l": "At the side of the hyoid bone, under the jaw.",
+  "c": "It is the point the muscle changes direction, and it can be felt under the jaw when swallowing."
+ },
+ "anterolateral head of lateral papillary muscle of left ventricle": {
+  "s": "One of the two heads of the papillary muscle on the outer wall of the left ventricle.",
+  "f": "Tightens the valve cords so the mitral valve stays shut as the ventricle squeezes.",
+  "l": "On the outer wall of the left ventricle, below the mitral valve.",
+  "c": "When the blood supply to it fails, the valve can be pulled open and the lung fills with fluid."
+ },
+ "lateral papillary muscle of left ventricle": {
+  "s": "The papillary muscle on the outer wall of the left ventricle.",
+  "f": "Holds the cords of the mitral valve taut so it does not turn inside out.",
+  "l": "On the outer wall of the left ventricle, below the valve.",
+  "c": "Its failure after a heart attack is a cause of sudden breathlessness."
+ },
+ "anterior papillary muscle of right ventricle": {
+  "s": "The largest of the papillary muscles in the right ventricle.",
+  "f": "Holds the cords of the tricuspid valve taut during the squeeze.",
+  "l": "On the front wall of the right ventricle, below the valve.",
+  "c": "It is the muscle that keeps the tricuspid valve from being blown back into the atrium."
+ },
+ "posterior papillary muscle of right ventricle": {
+  "s": "A papillary muscle on the back wall of the right ventricle.",
+  "f": "Holds the cords of the tricuspid valve taut during the squeeze.",
+  "l": "On the back wall of the right ventricle, below the valve.",
+  "c": "It is smaller than the anterior one and has fewer cords."
+ },
+ "septal papillary muscle of right ventricle": {
+  "s": "The papillary muscle on the wall between the two ventricles, in the right ventricle.",
+  "f": "Holds the cords of the tricuspid valve taut during the squeeze.",
+  "l": "On the wall shared with the left ventricle.",
+  "c": "It is the muscle that carries the band of conducting tissue down the wall."
+ },
+ "taenia libera": {
+  "s": "One of the three flat bands of lengthwise muscle on the large bowel, standing out against the thinner wall.",
+  "f": "Shortens the bowel lengthwise and helps move its contents along.",
+  "l": "Along the free front of the colon, away from the attachments.",
+  "c": "It is the band that gives the colon its pouched look, because it is shorter than the wall it lies on."
+ },
+ "taenia mesocolica": {
+  "s": "One of the three lengthwise bands of muscle on the large bowel, the one along the line where the bowel is attached to the back wall.",
+  "f": "Shortens the bowel lengthwise and helps move its contents along.",
+  "l": "Along the back of the colon, where its mesentery is attached.",
+  "c": "Surgeons follow it to find the plane to lift the colon."
+ },
+ "taenia omentalis": {
+  "s": "One of the three lengthwise bands of muscle on the large bowel, the one along the line where the fatty apron hangs.",
+  "f": "Shortens the bowel lengthwise and helps move its contents along.",
+  "l": "Along the front upper line of the colon, where the fatty apron is attached.",
+  "c": "It marks the line the fatty apron hangs from, which is why the apron is never cut away with the bowel."
+ },
+ "left genioglossus": {
+  "s": "The large fan-shaped muscle that makes up most of the tongue.",
+  "f": "Pushes the tongue forward and down, and shapes it for speech and swallowing.",
+  "l": "From the front of the lower jaw back into the tongue.",
+  "c": "It is the muscle that keeps the airway open in sleep; when it relaxes the tongue falls back."
+ },
+ "right genioglossus": {
+  "s": "The large fan-shaped muscle that makes up most of the tongue.",
+  "f": "Pushes the tongue forward and down, and shapes it for speech and swallowing.",
+  "l": "From the front of the lower jaw back into the tongue.",
+  "c": "It is the muscle that keeps the airway open in sleep; when it relaxes the tongue falls back."
+ },
+ "left hyoglossus": {
+  "s": "A thin flat muscle running from the hyoid bone up into the side of the tongue.",
+  "f": "Pulls the side of the tongue down and back.",
+  "l": "From the hyoid bone up to the side of the tongue.",
+  "c": "It lies beside the structures that pass from the neck into the tongue."
+ },
+ "right hyoglossus": {
+  "s": "A thin flat muscle running from the hyoid bone up into the side of the tongue.",
+  "f": "Pulls the side of the tongue down and back.",
+  "l": "From the hyoid bone up to the side of the tongue.",
+  "c": "It lies beside the structures that pass from the neck into the tongue."
+ },
+ "left levator veli palatini": {
+  "s": "A muscle running from the base of the skull down into the soft palate.",
+  "f": "Lifts the soft palate to close the nose off during swallowing.",
+  "l": "From under the skull, beside the opening of the ear tube, down into the palate.",
+  "c": "When it fails, food can come back through the nose when swallowing."
+ },
+ "right levator veli palatini": {
+  "s": "A muscle running from the base of the skull down into the soft palate.",
+  "f": "Lifts the soft palate to close the nose off during swallowing.",
+  "l": "From under the skull, beside the opening of the ear tube, down into the palate.",
+  "c": "When it fails, food can come back through the nose when swallowing."
+ },
+ "left pterygomandibular raphe": {
+  "s": "A narrow band of fibrous tissue in the side wall of the mouth, not a muscle.",
+  "f": "Gives the cheek muscle in front and the upper throat muscle behind a line to pull from.",
+  "l": "From the hook of the inner wing of the jaw bone up to the back of the lower jaw.",
+  "c": "It is the landmark dentists feel before a nerve block in the lower jaw."
+ },
+ "right pterygomandibular raphe": {
+  "s": "A narrow band of fibrous tissue in the side wall of the mouth, not a muscle.",
+  "f": "Gives the cheek muscle in front and the upper throat muscle behind a line to pull from.",
+  "l": "From the hook of the inner wing of the jaw bone up to the back of the lower jaw.",
+  "c": "It is the landmark dentists feel before a nerve block in the lower jaw."
+ },
+ "gingiva of upper jaw": {
+  "s": "The gum of the upper jaw: a layer of mucous membrane bound tightly to the bone under it.",
+  "f": "Covers and protects the bone and the necks of the teeth, and seals the mouth from the tooth socket.",
+  "l": "Round the teeth of the upper jaw, on the outer and inner sides of the arch.",
+  "c": "Where it meets the tooth it is the line that bleeds first when brushing is neglected."
+ },
+ "gingiva of lower jaw": {
+  "s": "The gum of the lower jaw: a layer of mucous membrane bound tightly to the bone under it.",
+  "f": "Covers and protects the bone and the necks of the teeth, and seals the mouth from the tooth socket.",
+  "l": "Round the teeth of the lower jaw, on the outer and inner sides of the arch.",
+  "c": "Its inner surface is where a dentist feels for the floor of the mouth."
+ },
+ "left choroid": {
+  "s": "The dark, blood-rich layer between the retina and the white coat of the eye.",
+  "f": "Supplies the outer layers of the retina with blood and soaks up stray light.",
+  "l": "Wraps the inside of the back of the eyeball, from the optic nerve forward to the ciliary body.",
+  "c": "It is the layer that leaks in the commonest cause of sudden painless loss of vision in older people."
+ },
+ "right choroid": {
+  "s": "The dark, blood-rich layer between the retina and the white coat of the eye.",
+  "f": "Supplies the outer layers of the retina with blood and soaks up stray light.",
+  "l": "Wraps the inside of the back of the eyeball, from the optic nerve forward to the ciliary body.",
+  "c": "It is the layer that leaks in the commonest cause of sudden painless loss of vision in older people."
+ },
+ "left corona ciliaris": {
+  "s": "The ring of about seventy small folds behind the iris, at the front edge of the choroid.",
+  "f": "Produces the fluid that fills the front of the eye.",
+  "l": "A ring just behind the iris, at the edge of the lens.",
+  "c": "This is the tissue that makes the pressure rise in the commonest kind of glaucoma."
+ },
+ "right corona ciliaris": {
+  "s": "The ring of about seventy small folds behind the iris, at the front edge of the choroid.",
+  "f": "Produces the fluid that fills the front of the eye.",
+  "l": "A ring just behind the iris, at the edge of the lens.",
+  "c": "This is the tissue that makes the pressure rise in the commonest kind of glaucoma."
+ },
+ "left lacrimal lake": {
+  "s": "The small pool of tears that collects at the inner corner of the eye between the lids.",
+  "f": "Gathers the tears so they can drain into the tear duct.",
+  "l": "At the inner corner, beside the small pink mound of the caruncle.",
+  "c": "When the drain is blocked, this is the pool that spills over onto the cheek."
+ },
+ "right lacrimal lake": {
+  "s": "The small pool of tears that collects at the inner corner of the eye between the lids.",
+  "f": "Gathers the tears so they can drain into the tear duct.",
+  "l": "At the inner corner, beside the small pink mound of the caruncle.",
+  "c": "When the drain is blocked, this is the pool that spills over onto the cheek."
+ },
+ "optic part of left retina": {
+  "s": "The seeing part of the retina, the thin sheet of nerve tissue lining the back of the eye.",
+  "f": "Turns light into nerve signals and sends them to the brain.",
+  "l": "From the optic disc back to the jagged front edge, where the blind part begins.",
+  "c": "It has no pain fibres, which is why a detached retina is seen rather than felt."
+ },
+ "optic part of right retina": {
+  "s": "The seeing part of the retina, the thin sheet of nerve tissue lining the back of the eye.",
+  "f": "Turns light into nerve signals and sends them to the brain.",
+  "l": "From the optic disc back to the jagged front edge, where the blind part begins.",
+  "c": "It has no pain fibres, which is why a detached retina is seen rather than felt."
+ },
+ "suspensory ligament of left lens": {
+  "s": "A ring of fine fibres that hangs the lens from the ring of muscle around it.",
+  "f": "Holds the lens in place and lets the muscle change its shape for near and far vision.",
+  "l": "From the ciliary body inward to the edge of the lens capsule.",
+  "c": "If the fibres break, the lens wobbles, which is what a dislocated lens looks like."
+ },
+ "suspensory ligament of right lens": {
+  "s": "A ring of fine fibres that hangs the lens from the ring of muscle around it.",
+  "f": "Holds the lens in place and lets the muscle change its shape for near and far vision.",
+  "l": "From the ciliary body inward to the edge of the lens capsule.",
+  "c": "If the fibres break, the lens wobbles, which is what a dislocated lens looks like."
+ },
+ "tarsal plate of left upper eyelid": {
+  "s": "A firm plate of dense fibrous tissue that gives the upper lid its shape.",
+  "f": "Keeps the lid curved to the eye and holds the row of oil glands inside it.",
+  "l": "Inside the upper lid, between the skin and the lining, close to the lid margin.",
+  "c": "Its glands are the ones that block in a stye."
+ },
+ "tarsal plate of right upper eyelid": {
+  "s": "A firm plate of dense fibrous tissue that gives the upper lid its shape.",
+  "f": "Keeps the lid curved to the eye and holds the row of oil glands inside it.",
+  "l": "Inside the upper lid, between the skin and the lining, close to the lid margin.",
+  "c": "Its glands are the ones that block in a stye."
+ },
+ "tarsal plate of left lower eyelid": {
+  "s": "A narrow plate of dense fibrous tissue that gives the lower lid its shape.",
+  "f": "Keeps the lid against the eye and holds the row of oil glands inside it.",
+  "l": "Inside the lower lid, close to the lid margin.",
+  "c": "It is only about half as tall as the plate in the upper lid."
+ },
+ "tarsal plate of right lower eyelid": {
+  "s": "A narrow plate of dense fibrous tissue that gives the lower lid its shape.",
+  "f": "Keeps the lid against the eye and holds the row of oil glands inside it.",
+  "l": "Inside the lower lid, close to the lid margin.",
+  "c": "It is only about half as tall as the plate in the upper lid."
+ },
+ "right adductor minimus": {
+  "s": "The small upper slip of the adductor magnus, often described as a muscle of its own.",
+  "f": "Pulls the thigh in towards the midline.",
+  "l": "From the lower part of the pelvis down to the upper inner thigh bone.",
+  "c": "It lies just below the attachment of the gluteal muscle on the back of the thigh bone."
+ },
+ "left adductor minimus": {
+  "s": "The small upper slip of the adductor magnus, often described as a muscle of its own.",
+  "f": "Pulls the thigh in towards the midline.",
+  "l": "From the lower part of the pelvis down to the upper inner thigh bone.",
+  "c": "It lies just below the attachment of the gluteal muscle on the back of the thigh bone."
+ },
+ "flexor retinaculum of right wrist": {
+  "s": "A strong band of fibrous tissue across the front of the wrist.",
+  "f": "Holds the tendons of the finger flexors in place and forms the tunnel the median nerve passes through.",
+  "l": "From the wrist bone on the thumb side across to the bones on the little finger side.",
+  "c": "Its tunnel is the one that narrows in carpal tunnel syndrome, causing numbness in the thumb and first two fingers."
+ },
+ "flexor retinaculum of left wrist": {
+  "s": "A strong band of fibrous tissue across the front of the wrist.",
+  "f": "Holds the tendons of the finger flexors in place and forms the tunnel the median nerve passes through.",
+  "l": "From the wrist bone on the thumb side across to the bones on the little finger side.",
+  "c": "Its tunnel is the one that narrows in carpal tunnel syndrome, causing numbness in the thumb and first two fingers."
+ }
+}

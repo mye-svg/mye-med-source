@@ -1,0 +1,44 @@
+{
+ "skeletal": {
+  "file": "cand/layers/skeletal.mo.glb",
+  "bytes": 667900,
+  "tris": 181228,
+  "parts": 610
+ },
+ "muscular": {
+  "file": "cand/layers/muscular.mo.glb",
+  "bytes": 785100,
+  "tris": 199716,
+  "parts": 786
+ },
+ "viscera": {
+  "file": "cand/layers/viscera.mo.glb",
+  "bytes": 554476,
+  "tris": 148870,
+  "parts": 622
+ },
+ "cardio": {
+  "file": "cand/layers/cardio.mo.glb",
+  "bytes": 849320,
+  "tris": 118520,
+  "parts": 2091
+ },
+ "nervous": {
+  "file": "cand/layers/nervous.mo.glb",
+  "bytes": 364852,
+  "tris": 90236,
+  "parts": 288
+ },
+ "lymphatic": {
+  "file": "cand/layers/lymphatic.mo.glb",
+  "bytes": 13416,
+  "tris": 3410,
+  "parts": 6
+ },
+ "skin": {
+  "file": "cand/layers/mh-aligned.mo.glb",
+  "bytes": 576016,
+  "tris": 26756,
+  "parts": 2
+ }
+}

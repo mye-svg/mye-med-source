@@ -1,0 +1,48 @@
+/* MYE_N — HOME skin layer (م١).
+   One DOM: the existing home markup, wrapped in .mye[data-screen="home"].
+   Only presentation changes here; no feature is added or removed.
+   Scope: [data-ui="X"] .mye[data-screen="home"] — nothing outside the home screen. */
+
+/* ---------- shared ---------- */
+.mye[data-screen="home"]{display:block;padding-bottom:8px}
+[data-ui] .mye[data-screen="home"] .hero{border-radius:var(--radius);border:var(--border)}
+[data-ui] .mye[data-screen="home"] h2{font-family:var(--font-display);letter-spacing:var(--t-track);font-weight:var(--t-title-w)}
+
+/* ---------- ATLAS: paper, rules, square ---------- */
+[data-ui="atlas"] .mye[data-screen="home"] .hero{background:#14161A;color:#F7F5F0;padding:16px;border:0}
+[data-ui="atlas"] .mye[data-screen="home"] .hero h2{font-family:'Newsreader',Georgia,serif;font-size:27px}
+[data-ui="atlas"] .mye[data-screen="home"] .hchip{border-radius:0;border:1px solid #DCD6C8;background:transparent}
+[data-ui="atlas"] .mye[data-screen="home"] .ccard{border-radius:0;border:1px solid #DCD6C8}
+[data-ui="atlas"] .mye[data-screen="home"] .card{border-radius:0;border:1px solid #DCD6C8;background:#F2EFE6}
+[data-ui="atlas"] .mye[data-screen="home"] h2{font-size:27px;margin:22px 0 10px;padding-bottom:6px;border-bottom:1px solid #DCD6C8}
+[data-ui="atlas"] .mye[data-screen="home"] .note{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.02em}
+
+/* ---------- STUDIO: dark, rounded, shelf ---------- */
+[data-ui="studio"] .mye[data-screen="home"]{background:#0B0C0F;color:#F4F5F7}
+[data-ui="studio"] .mye[data-screen="home"] .hero{background:linear-gradient(160deg,#1B1D26,#14151B);color:#F4F5F7;padding:20px;border-radius:24px;box-shadow:0 18px 40px rgba(0,0,0,.45);border:0}
+[data-ui="studio"] .mye[data-screen="home"] .hero h2{font-family:'Space Grotesk',system-ui,sans-serif;font-size:30px;font-weight:600}
+[data-ui="studio"] .mye[data-screen="home"] .hero .eyebrow{color:#8B7CFF}
+[data-ui="studio"] .mye[data-screen="home"] .ring{background:conic-gradient(#8B7CFF calc(var(--p)*1%),#20222B 0)}
+[data-ui="studio"] .mye[data-screen="home"] .hchips{gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}
+[data-ui="studio"] .mye[data-screen="home"] .hchip{border-radius:999px;background:#191B21;border:1px solid rgba(255,255,255,.09);color:#F4F5F7;scroll-snap-align:start}
+[data-ui="studio"] .mye[data-screen="home"] .cont{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory}
+[data-ui="studio"] .mye[data-screen="home"] .ccard{min-width:220px;border-radius:16px;background:#191B21;border:1px solid rgba(255,255,255,.09);color:#F4F5F7;scroll-snap-align:start}
+[data-ui="studio"] .mye[data-screen="home"] .card{border-radius:24px;background:#191B21;border:0;box-shadow:0 10px 26px rgba(0,0,0,.35);color:#F4F5F7}
+[data-ui="studio"] .mye[data-screen="home"] h2{font-family:'Space Grotesk',system-ui,sans-serif;font-size:22px;font-weight:600;border:0}
+[data-ui="studio"] .mye[data-screen="home"] .bar{background:#20222B}
+[data-ui="studio"] .mye[data-screen="home"] .bar i{background:#8B7CFF}
+[data-ui="studio"] .mye[data-screen="home"] .grid.g2{grid-template-columns:repeat(2,1fr);gap:12px}
+
+/* ---------- DESK: document, dense, bordered ---------- */
+[data-ui="desk"] .mye[data-screen="home"]{background:#FAF7F0;color:#2B2622;padding-inline:14px}
+[data-ui="desk"] .mye[data-screen="home"] .hero{background:#FFFDF8;color:#2B2622;padding:12px 14px;border-radius:10px;border:1px solid #DCD3C2;box-shadow:0 1px 0 rgba(0,0,0,.04)}
+[data-ui="desk"] .mye[data-screen="home"] .hero h2{font-family:'Source Serif 4',Georgia,serif;font-size:24px}
+[data-ui="desk"] .mye[data-screen="home"] .hero .eyebrow{color:#B06A4A}
+[data-ui="desk"] .mye[data-screen="home"] .hchips{gap:6px}
+[data-ui="desk"] .mye[data-screen="home"] .hchip{border-radius:7px;border:1px solid #DCD3C2;background:#FFFDF8;color:#2B2622;font-size:12px}
+[data-ui="desk"] .mye[data-screen="home"] .cont{display:block}
+[data-ui="desk"] .mye[data-screen="home"] .ccard{display:block;width:100%;text-align:start;border-radius:7px;border:1px solid #DCD3C2;background:#FFFDF8;color:#2B2622;margin-bottom:6px;padding:8px 10px}
+[data-ui="desk"] .mye[data-screen="home"] .card{border-radius:10px;background:#FFFDF8;border:1px solid #DCD3C2;box-shadow:none;color:#2B2622}
+[data-ui="desk"] .mye[data-screen="home"] h2{font-family:'Source Serif 4',Georgia,serif;font-size:20px;margin:16px 0 6px;border-bottom:1px solid #DCD3C2;padding-bottom:4px}
+[data-ui="desk"] .mye[data-screen="home"] .grid.g2{grid-template-columns:1fr;gap:6px}
+[data-ui="desk"] .mye[data-screen="home"] .note{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:11px}

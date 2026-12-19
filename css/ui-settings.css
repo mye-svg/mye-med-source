@@ -1,0 +1,89 @@
+/* ============================================================
+   ui-settings.css  —  الإعدادات / appearance & layout sheet
+   Additive only, scoped to [data-ui="…"], loaded after home2.css.
+   Targets the existing sheet opened by the layout button (#lyb):
+     #lysheet.on > .ly-in > button.ly-x + h3 + .ly-grid > button.ly-opt(.pv|.sw)
+   No markup change, no JS. Unknown ui value => nothing applies.
+   ============================================================ */
+
+/* ---------- shared geometry: same grid + same order in every direction ---------- */
+[data-ui="atlas"] #lysheet .ly-grid,
+[data-ui="studio"] #lysheet .ly-grid,
+[data-ui="desk"] #lysheet .ly-grid{
+  display:grid!important;
+  grid-template-columns:repeat(auto-fill,minmax(92px,1fr))!important;
+  gap:8px!important;align-items:stretch!important}
+[data-ui="atlas"] #lysheet .ly-opt,
+[data-ui="studio"] #lysheet .ly-opt,
+[data-ui="desk"] #lysheet .ly-opt{
+  display:flex!important;flex-direction:column!important;align-items:stretch!important;
+  justify-content:flex-start!important;gap:6px!important;
+  box-sizing:border-box!important;min-width:0!important;width:100%!important;
+  font-size:11px!important;line-height:1.25!important;text-align:start!important;
+  padding:8px!important;cursor:pointer!important;transition:none!important}
+
+/* ---------- ATLAS: ruled panel, mono labels, square tiles ---------- */
+[data-ui="atlas"] #lysheet{background:#0A1120!important;color:#F1F5F9!important}
+[data-ui="atlas"] #lysheet .ly-in{padding:18px 16px 24px!important}
+[data-ui="atlas"] #lysheet h3{
+  font-family:'IBM Plex Mono',monospace!important;font-size:10px!important;font-weight:400!important;
+  letter-spacing:.14em!important;text-transform:uppercase!important;color:#9AA6B8!important;
+  border-bottom:1px solid #2A3652!important;padding:0 0 6px!important;margin:0 0 10px!important}
+[data-ui="atlas"] #lysheet .ly-x{
+  background:transparent!important;border:1px solid #2A3652!important;border-radius:0!important;
+  color:#F1F5F9!important;font-family:'IBM Plex Mono',monospace!important;
+  font-size:10px!important;letter-spacing:.08em!important;text-transform:uppercase!important;
+  padding:6px 10px!important}
+[data-ui="atlas"] #lysheet .ly-opt{
+  background:transparent!important;border:1px solid #2A3652!important;border-radius:0!important;
+  color:#F1F5F9!important;font-family:'IBM Plex Mono',monospace!important;letter-spacing:.02em!important}
+[data-ui="atlas"] #lysheet .ly-opt.on{border-color:#F1F5F9!important;box-shadow:inset 0 0 0 1px #F1F5F9!important}
+[data-ui="atlas"] #lysheet .ly-opt .pv{border:1px solid #2A3652!important;border-radius:0!important;background:#FFFDF8!important}
+[data-ui="atlas"] #lysheet .ly-opt .pv i{background:#2A3652!important}
+
+/* ---------- STUDIO: dark sheet, accent selection ---------- */
+[data-ui="studio"] #lysheet{background:#0B0C0F!important;color:#F4F5F7!important}
+[data-ui="studio"] #lysheet .ly-in{padding:18px 14px 24px!important}
+[data-ui="studio"] #lysheet h3{
+  font-family:'Space Grotesk',system-ui,sans-serif!important;font-weight:600!important;
+  font-size:13px!important;color:#F4F5F7!important;margin:0 0 10px!important;letter-spacing:0!important}
+[data-ui="studio"] #lysheet .ly-x{
+  background:#1B1E26!important;border:1px solid #2C313C!important;border-radius:10px!important;
+  color:#E7E9EE!important;font-family:'IBM Plex Sans',system-ui,sans-serif!important;
+  font-size:12px!important;padding:7px 12px!important}
+[data-ui="studio"] #lysheet .ly-opt{
+  background:#1B1E26!important;border:1px solid #2C313C!important;border-radius:12px!important;
+  color:#D6DAE3!important;font-family:'IBM Plex Sans',system-ui,sans-serif!important;font-weight:500!important}
+[data-ui="studio"] #lysheet .ly-opt.on{
+  border-color:#8B7CFF!important;box-shadow:0 0 0 1px #8B7CFF!important;color:#F4F5F7!important}
+[data-ui="studio"] #lysheet .ly-opt .pv{border:1px solid #333A47!important;border-radius:8px!important;background:#14151B!important}
+[data-ui="studio"] #lysheet .ly-opt .pv i{background:#3A4150!important}
+[data-ui="studio"] #lysheet .ly-opt.on .pv i{background:#8B7CFF!important}
+
+/* ---------- DESK: document sheet, ruled tiles ---------- */
+[data-ui="desk"] #lysheet{background:#F4EFE4!important;color:#2B2622!important}
+[data-ui="desk"] #lysheet .ly-in{
+  background:#FFFDF8!important;border:1px solid #DCD3C2!important;border-radius:4px!important;
+  padding:16px 14px 20px!important}
+[data-ui="desk"] #lysheet h3{
+  font-family:'Source Serif 4',Georgia,serif!important;font-weight:400!important;
+  font-size:15px!important;color:#2B2622!important;
+  border-bottom:1px solid #DCD3C2!important;padding:0 0 5px!important;margin:0 0 10px!important}
+[data-ui="desk"] #lysheet .ly-x{
+  background:#FFFDF8!important;border:1px solid #DCD3C2!important;border-radius:4px!important;
+  color:#2B2622!important;font-family:'IBM Plex Mono',monospace!important;
+  font-size:10px!important;padding:6px 10px!important}
+[data-ui="desk"] #lysheet .ly-opt{
+  background:#FFFDF8!important;border:1px solid #DCD3C2!important;border-radius:4px!important;
+  color:#2B2622!important;font-family:'IBM Plex Mono',monospace!important;font-size:10.5px!important}
+[data-ui="desk"] #lysheet .ly-opt.on{border-color:#2B2622!important;box-shadow:inset 0 0 0 1px #2B2622!important}
+[data-ui="desk"] #lysheet .ly-opt .pv{border:1px solid #E7DFD0!important;border-radius:2px!important;background:#FAF6EE!important}
+[data-ui="desk"] #lysheet .ly-opt .pv i{background:#DCD3C2!important}
+
+/* ---------- 360px safety ---------- */
+@media (max-width:380px){
+  [data-ui="atlas"] #lysheet .ly-grid,
+  [data-ui="studio"] #lysheet .ly-grid,
+  [data-ui="desk"] #lysheet .ly-grid{grid-template-columns:repeat(auto-fill,minmax(84px,1fr))!important;gap:7px!important}
+  [data-ui="atlas"] #lysheet .ly-opt,[data-ui="desk"] #lysheet .ly-opt{font-size:10px!important;padding:7px!important}
+}

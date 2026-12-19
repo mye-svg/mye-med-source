@@ -1,0 +1,127 @@
+/* ============================================================
+   ui-lesson.css  —  الدروس / lesson reader (pdf.js page)
+   Additive only, scoped to [data-ui="…"], loaded after home2.css.
+   Targets the existing reader markup:
+     main#app > .row (Back | title | Download)
+     #pdfv > .row (#pvprev | #pvpage | #pvnext | #pvzout | #pvzin)
+     #pvwrap > canvas#pvcv , p.note#pvmsg
+   No markup change, no JS. Unknown ui value => nothing applies.
+   ============================================================ */
+
+/* ---------- ATLAS: ruled document toolbar ---------- */
+[data-ui="atlas"] #app > .row{
+  border-bottom:1.5px solid #F1F5F9;padding:0 0 9px}
+[data-ui="atlas"] #app > .row b{
+  font-family:'Newsreader',Georgia,serif;font-weight:400;font-size:15.5px;
+  letter-spacing:-.01em;color:#F1F5F9}
+[data-ui="atlas"] #pdfv > .row{
+  border-bottom:1px solid #2A3652;padding:0 0 8px;margin:10px 0 0}
+[data-ui="atlas"] #pdfv .btn,
+[data-ui="atlas"] #app > .row .btn{
+  background:transparent!important;border:1px solid #2A3652!important;border-radius:0!important;
+  color:#F1F5F9!important;font-family:'IBM Plex Mono',monospace!important;
+  font-size:10.5px!important;letter-spacing:.06em!important;text-transform:uppercase!important;
+  padding:7px 10px!important;min-height:0!important;box-shadow:none!important}
+[data-ui="atlas"] #pvpage{
+  font-family:'IBM Plex Mono',monospace!important;font-size:11px!important;
+  letter-spacing:.06em!important;color:#9AA6B8!important}
+[data-ui="atlas"] #pvwrap{margin-top:12px!important}
+[data-ui="atlas"] #pvcv{
+  border:1px solid #2A3652!important;border-radius:0!important;
+  box-shadow:0 1px 0 #2A3652!important}
+[data-ui="atlas"] #pvmsg{font-family:'IBM Plex Mono',monospace!important;font-size:10.5px!important;color:#9AA6B8!important}
+
+/* ---------- STUDIO: dark inset viewer ---------- */
+[data-ui="studio"] #app > .row{
+  background:#0B0C0F;border-radius:14px;padding:10px 12px}
+[data-ui="studio"] #app > .row b{
+  font-family:'Space Grotesk',system-ui,sans-serif;font-weight:600;font-size:14px;color:#F4F5F7}
+[data-ui="studio"] #pdfv > .row{margin:10px 0 0}
+[data-ui="studio"] #pdfv .btn,
+[data-ui="studio"] #app > .row .btn{
+  background:#1B1E26!important;border:1px solid #2C313C!important;border-radius:10px!important;
+  color:#E7E9EE!important;font-family:'IBM Plex Sans',system-ui,sans-serif!important;
+  font-size:12px!important;padding:8px 12px!important;min-height:0!important;box-shadow:none!important}
+[data-ui="studio"] #pvpage{
+  font-family:'IBM Plex Mono',monospace!important;font-size:11px!important;
+  color:#B9C0CE!important;background:#1B1E26;border:1px solid #2C313C;
+  border-radius:999px;padding:3px 10px}
+[data-ui="studio"] #pvwrap{
+  margin-top:12px!important;border-radius:16px;overflow:hidden;
+  background:#14151B;padding:8px;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+[data-ui="studio"] #pvcv{border-radius:10px!important;box-shadow:none!important}
+[data-ui="studio"] #pvmsg{font-family:'IBM Plex Mono',monospace!important;font-size:10.5px!important;color:#8E93A0!important}
+
+/* ---------- DESK: paper page inside a sheet ---------- */
+[data-ui="desk"] #app > .row{
+  background:#FFFDF8;border:1px solid #DCD3C2;border-radius:4px;
+  padding:8px 12px}
+[data-ui="desk"] #app > .row b{
+  font-family:'Source Serif 4',Georgia,serif;font-weight:400;font-size:14.5px;color:#2B2622}
+[data-ui="desk"] #pdfv > .row{margin:10px 0 0}
+[data-ui="desk"] #pdfv .btn,
+[data-ui="desk"] #app > .row .btn{
+  background:#FFFDF8!important;border:1px solid #DCD3C2!important;border-radius:4px!important;
+  color:#2B2622!important;font-family:'IBM Plex Mono',monospace!important;
+  font-size:10.5px!important;padding:7px 10px!important;min-height:0!important;box-shadow:none!important}
+[data-ui="desk"] #pvpage{
+  font-family:'IBM Plex Mono',monospace!important;font-size:10.5px!important;
+  color:#8A8175!important}
+[data-ui="desk"] #pvwrap{
+  margin-top:12px!important;border:1px solid #DCD3C2;border-radius:4px;
+  background:#F4EFE4;padding:10px}
+[data-ui="desk"] #pvcv{
+  border-radius:2px!important;border:1px solid #DCD3C2!important;
+  box-shadow:0 2px 6px rgba(43,38,34,.10)!important}
+[data-ui="desk"] #pvmsg{font-family:'IBM Plex Mono',monospace!important;font-size:10.5px!important;color:#8A8175!important}
+
+/* ---------- shared toolbar layout: ONE fixed arrangement in every direction ----------
+   Top row   : [Back] [title, truncated] [Download]
+   Control   : [Prev] [1 / 8] [Next] [-][+]
+   Same grid, same order, no wrapping at 390 or 360.                            */
+[data-ui="atlas"] #app > .row,
+[data-ui="studio"] #app > .row,
+[data-ui="desk"] #app > .row{
+  display:grid!important;
+  grid-template-columns:auto minmax(0,1fr) auto!important;
+  align-items:center!important;column-gap:8px!important;row-gap:0!important;
+  flex-wrap:nowrap!important}
+/* Surah page control bars are icon/select clusters, not the [Back][title][action] toolbar:
+   the three-column grid stretches them to full row width and empties them. Keep them inline. */
+[data-ui] #app:has([id="qf+"]) > .row,
+[data-ui] #app:has(#qspDl) > .row{
+  display:flex!important;flex-wrap:wrap!important;
+  column-gap:8px!important;row-gap:8px!important;justify-content:center!important}
+[data-ui="atlas"] #app > .row > b,
+[data-ui="studio"] #app > .row > b,
+[data-ui="desk"] #app > .row > b{
+  min-width:0!important;overflow:hidden!important;text-overflow:ellipsis!important;
+  white-space:nowrap!important;display:block!important}
+[data-ui="atlas"] #pdfv > .row,
+[data-ui="studio"] #pdfv > .row,
+[data-ui="desk"] #pdfv > .row{
+  display:grid!important;
+  grid-template-columns:auto auto auto auto auto 1fr!important;
+  align-items:center!important;column-gap:6px!important;row-gap:0!important;
+  flex-wrap:nowrap!important}
+[data-ui="atlas"] #pdfv > .row > #pvprev,[data-ui="studio"] #pdfv > .row > #pvprev,[data-ui="desk"] #pdfv > .row > #pvprev{grid-column:1!important}
+[data-ui="atlas"] #pdfv > .row > #pvpage,[data-ui="studio"] #pdfv > .row > #pvpage,[data-ui="desk"] #pdfv > .row > #pvpage{grid-column:2!important;justify-self:center!important;white-space:nowrap!important}
+[data-ui="atlas"] #pdfv > .row > #pvnext,[data-ui="studio"] #pdfv > .row > #pvnext,[data-ui="desk"] #pdfv > .row > #pvnext{grid-column:3!important}
+[data-ui="atlas"] #pdfv > .row > #pvzout,[data-ui="studio"] #pdfv > .row > #pvzout,[data-ui="desk"] #pdfv > .row > #pvzout{grid-column:4!important}
+[data-ui="atlas"] #pdfv > .row > #pvzin,[data-ui="studio"] #pdfv > .row > #pvzin,[data-ui="desk"] #pdfv > .row > #pvzin{grid-column:5!important}
+[data-ui="atlas"] #pdfv > .row > select,[data-ui="studio"] #pdfv > .row > select,[data-ui="desk"] #pdfv > .row > select{grid-column:6!important;width:100%!important;min-width:0!important}
+[data-ui="atlas"] #pdfv .btn,[data-ui="studio"] #pdfv .btn,[data-ui="desk"] #pdfv .btn{
+  white-space:nowrap!important;flex:0 0 auto!important;min-width:0!important}
+
+/* ---------- 360px safety: tighter padding, still one line ---------- */
+@media (max-width:380px){
+  [data-ui="atlas"] #pdfv .btn,
+  [data-ui="desk"] #pdfv .btn{font-size:9.5px!important;padding:6px 7px!important}
+  [data-ui="studio"] #pdfv .btn{font-size:10.5px!important;padding:6px 8px!important}
+  [data-ui="atlas"] #pdfv > .row,
+  [data-ui="studio"] #pdfv > .row,
+  [data-ui="desk"] #pdfv > .row{column-gap:4px!important}
+  [data-ui="atlas"] #app > .row .btn,
+  [data-ui="studio"] #app > .row .btn,
+  [data-ui="desk"] #app > .row .btn{font-size:9.5px!important;padding:6px 8px!important}
+}

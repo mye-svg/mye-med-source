@@ -1,0 +1,557 @@
+{
+ "schema": "atlas_notes_v1",
+ "built": "2026-11-30",
+ "source": {
+  "name": "OpenStax Anatomy and Physiology 2e",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction",
+  "licence": "CC BY-NC-SA 4.0"
+ },
+ "notice": "Organ notes are original summaries written for this atlas from OpenStax Anatomy and Physiology 2e, which is licensed CC BY-NC-SA 4.0. Not clinically verified.",
+ "notes": {
+  "Liver": {
+   "t": "Largest internal organ, in the right upper abdomen under the diaphragm. Four lobes; receives the portal vein and hepatic artery and drains bile through the hepatic ducts. Handles metabolism, detoxification, plasma protein synthesis and bile production.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Stomach": {
+   "t": "J-shaped muscular sac between oesophagus and duodenum, in the left upper abdomen. Regions are cardia, fundus, body and pylorus. Mixes food with acid and enzymes and regulates emptying through the pyloric sphincter.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Duodenum": {
+   "t": "First and shortest part of the small intestine, a C-shaped loop around the pancreatic head. Receives bile and pancreatic juice and is the main site of chemical digestion and iron absorption.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Jejunum": {
+   "t": "Middle part of the small intestine, mostly in the left upper abdomen. Thick wall, long villi and many folds give it the largest absorptive surface per unit length.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Ascending colon": {
+   "t": "Vertical right-sided colon between caecum and hepatic flexure. Absorbs water and electrolytes and moves contents upward by haustral activity.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Transverse colon": {
+   "t": "Mobile segment crossing the abdomen between the hepatic and splenic flexures, suspended on the transverse mesocolon.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Descending colon": {
+   "t": "Left-sided colon running down from the splenic flexure to the sigmoid. Narrower and more fixed than the ascending colon, and stores stool before defecation.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Sigmoid colon": {
+   "t": "S-shaped loop of colon above the rectum in the left iliac fossa. Suspended on the sigmoid mesocolon, so it is the most mobile part of the large bowel.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Vermiform appendix": {
+   "t": "Blind-ended tube attached to the posteromedial caecum at the base of the taeniae. Lymphoid tissue in its wall; its position varies, which is why appendicitis can present atypically.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Gallbladder": {
+   "t": "Pear-shaped sac on the inferior surface of the liver. Stores and concentrates bile and contracts after a fatty meal to deliver it through the cystic duct.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Bile duct": {
+   "t": "Formed by the union of the common hepatic and cystic ducts. Carries bile to the duodenum, usually joining the pancreatic duct at the hepatopancreatic ampulla.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Pancreas": {
+   "t": "Retroperitoneal gland behind the stomach with head, neck, body and tail. Exocrine acini release digestive enzymes; islet cells release insulin and glucagon into the blood.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Pancreatic duct": {
+   "t": "Main duct draining the exocrine pancreas along its length and opening into the duodenum at the major duodenal papilla.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Oesophagus": {
+   "t": "Muscular tube from the pharynx to the stomach through the posterior mediastinum and diaphragm. Peristalsis moves swallowed food; the lower sphincter limits reflux.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Tongue": {
+   "t": "Muscular organ on the floor of the mouth. Moves food, shapes speech and carries most taste buds; its intrinsic and extrinsic muscles give it wide mobility.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Soft palate": {
+   "t": "Muscular fold behind the hard palate. Closes the nasopharynx during swallowing and its muscles shape the pharynx for speech.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Uvula of palate": {
+   "t": "Midline projection from the posterior soft palate. Helps close the nasopharynx in swallowing and contributes to gag reflexes.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Parotid gland": {
+   "t": "Largest salivary gland, in front of the ear and behind the mandible. Serous secretion reaches the mouth through the parotid duct at the upper second molar.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Submandibular gland": {
+   "t": "Gland under the mandible, wrapping the posterior border of mylohyoid. Mixed serous and mucous secretion drains through the submandibular duct beside the frenulum.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Sublingual gland": {
+   "t": "Smallest major salivary gland, under the tongue in the floor of the mouth. Mostly mucous secretion enters through many small ducts.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Thyroid gland": {
+   "t": "Butterfly-shaped gland over the upper trachea, with two lobes joined by an isthmus. Follicles store thyroxine and triiodothyronine; parafollicular cells release calcitonin.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Suprarenal gland": {
+   "t": "Endocrine gland capping the upper pole of the kidney. Cortex makes cortisol, aldosterone and androgens; medulla releases adrenaline and noradrenaline.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Pineal gland": {
+   "t": "Small midline gland on the roof of the third ventricle. Secretes melatonin and helps set circadian rhythm.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Adenohypophysis": {
+   "t": "Anterior lobe of the pituitary. Glandular tissue making growth hormone, prolactin, ACTH, TSH and the gonadotropins.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Neurohypophysis": {
+   "t": "Posterior lobe of the pituitary. Neural tissue that stores and releases oxytocin and vasopressin made in the hypothalamus.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Trachea": {
+   "t": "Cartilage-ringed airway from the larynx to the carina, where it divides into the main bronchi. Lined by ciliated epithelium that moves mucus upward.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Epiglottis": {
+   "t": "Cartilage flap over the laryngeal inlet. Folds down during swallowing to keep food out of the airway.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Left main bronchus": {
+   "t": "Wider, shorter and more vertical than the right, so inhaled foreign bodies lodge here less often than on the right.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Right main bronchus": {
+   "t": "Wider, shorter and more vertical than the left, which is why aspirated material most often enters the right lung.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Superior lobe of right lung": {
+   "t": "Upper lobe above the horizontal fissure. Ventilated by the apical, posterior and anterior segmental bronchi.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Middle lobe of right lung": {
+   "t": "Lobe between the horizontal and oblique fissures, present only on the right. Its medial and lateral segments are reached by the middle lobar bronchus.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Inferior lobe of right lung": {
+   "t": "Lower lobe below the oblique fissure, the largest lobe. Divided into superior and basal segments.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Superior lobe of left lung": {
+   "t": "Upper lobe above the oblique fissure, including the lingula, which corresponds to the right middle lobe.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Inferior lobe of left lung": {
+   "t": "Lower lobe below the oblique fissure. Its basal segments sit over the diaphragm and are easy to miss on auscultation.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Pleura": {
+   "t": "Double serous membrane around each lung: visceral layer on the lung, parietal layer on the chest wall, with a thin fluid film between them.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Kidney": {
+   "t": "Bean-shaped retroperitoneal organ. Cortex and medulla filter blood at the glomeruli, reabsorb in the tubules and produce urine plus renin and erythropoietin.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Renal pelvis": {
+   "t": "Funnel where the major calyces join. Collects urine and continues as the ureter.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Ureter": {
+   "t": "Muscular tube from the renal pelvis to the bladder. Peristalsis moves urine; three narrow points are where stones lodge.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Urinary bladder": {
+   "t": "Muscular reservoir in the pelvis behind the pubis. Detrusor muscle expels urine; transitional epithelium lets it stretch.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Urethra": {
+   "t": "Tube from the bladder to the exterior. Short in the female, long and curved in the male, where it also carries semen.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Prostate": {
+   "t": "Gland below the bladder around the first part of the urethra. Secretes fluid that supports sperm; enlargement narrows the urethra.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Testis": {
+   "t": "Paired gonad in the scrotum. Seminiferous tubules make sperm and interstitial cells make testosterone.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Epididymis": {
+   "t": "Coiled duct on the posterior testis. Sperm mature and are stored here before entering the ductus deferens.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Ductus deferens": {
+   "t": "Muscular duct from the epididymis to the ejaculatory duct. Thick wall moves sperm forward during ejaculation.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Seminal gland": {
+   "t": "Gland behind the bladder above the prostate. Contributes the fructose-rich bulk of semen.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Greater omentum": {
+   "t": "Double fold of peritoneum hanging from the greater curvature of the stomach over the intestines. Fat storage and a mobile barrier to spread of infection.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Lesser omentum": {
+   "t": "Peritoneal fold from the lesser curvature of the stomach and first duodenum to the liver, carrying the portal triad to the liver.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Mesocolon": {
+   "t": "Peritoneal fold suspending parts of the colon, carrying their vessels and nerves.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Mucosa of stomach": {
+   "t": "Inner lining with gastric pits and glands. Secretes acid, pepsinogen and mucus, and is protected by a bicarbonate-rich barrier.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Mucosa of nasal cavity": {
+   "t": "Ciliated respiratory lining over the conchae. Warms, humidifies and filters air, and drains tears through the nasolacrimal duct.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Nasopharynx": {
+   "t": "Upper pharynx behind the nasal cavity, above the soft palate. Contains the pharyngeal tonsil and openings of the auditory tubes.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Oropharynx": {
+   "t": "Middle pharynx behind the mouth, between soft palate and epiglottis. Shared by food and air.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Laryngopharynx": {
+   "t": "Lower pharynx from the epiglottis to the oesophagus, continuous with the larynx in front.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Gingiva": {
+   "t": "Gum tissue covering the alveolar processes around the teeth. Attached and free parts meet at the gingival sulcus.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Frontal bone": {
+   "t": "Forms the forehead, the roof of the orbits and the anterior cranial floor. Contains the frontal sinuses, which drain into the nasal cavity.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Parietal bone": {
+   "t": "Paired bone forming most of the cranial vault and the upper side wall. Joins the frontal, occipital, temporal and sphenoid bones at sutures.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Temporal bone": {
+   "t": "Side wall and base of the skull. Houses the ear structures, the mastoid air cells and the carotid canal, and carries the mandibular fossa for the jaw joint.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Occipital bone": {
+   "t": "Back and base of the skull. The foramen magnum transmits the brainstem and its occipital condyles sit on the atlas.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Sphenoid bone": {
+   "t": "Central skull bone shaped like a bat, with the sella turcica holding the pituitary. Contributes to the orbit, the cranial floor and the sphenoid sinus.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Ethmoid bone": {
+   "t": "Light, porous bone between the orbits. Forms the roof of the nasal cavity, part of the nasal septum and the superior and middle conchae.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Nasal bone": {
+   "t": "Small paired bone forming the bridge of the nose. Joins the frontal bone above and the nasal cartilages below.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Lacrimal bone": {
+   "t": "Small bone at the front of the medial orbital wall. Grooved for the nasolacrimal duct, which carries tears to the nose.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Palatine bone": {
+   "t": "L-shaped bone behind the maxilla. Forms the back of the hard palate, part of the orbital floor and the lateral nasal wall.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Inferior nasal concha bone": {
+   "t": "Separate paired bone on the lateral nasal wall below the middle concha. Its curled shape warms and humidifies inspired air.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Maxilla": {
+   "t": "Upper jaw. Holds the upper teeth, forms the floor of the orbit, the front of the hard palate and most of the roof of the mouth, and contains the maxillary sinus.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Mandible": {
+   "t": "Lower jaw, the only movable skull bone. Its condyle meets the temporal bone at the temporomandibular joint and its body holds the lower teeth.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Hyoid bone": {
+   "t": "U-shaped bone in the front of the neck, not articulated to any other bone. Suspends the larynx and gives attachment to tongue and neck muscles.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Atlas (C1)": {
+   "t": "First cervical vertebra. Ring-shaped with no body; its facets carry the skull and allow nodding.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Axis (C2)": {
+   "t": "Second cervical vertebra. Its dens projects up through the atlas and provides the pivot for turning the head.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Sacrum": {
+   "t": "Five fused vertebrae forming the back of the pelvis. Transmits body weight to the hip bones and carries sacral nerves and vessels.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Coccyx": {
+   "t": "Small tail bone of three to five fused vertebrae. Attachment for pelvic floor muscles and ligaments.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Manubrium of sternum": {
+   "t": "Upper part of the sternum, joined to the clavicles and the first rib. Its upper border carries the jugular notch.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Body of sternum": {
+   "t": "Middle part of the sternum, articulating with ribs two to seven. Its surface gives attachment to the pectoral muscles.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "First rib": {
+   "t": "Shortest, widest and most curved rib. Grooved by the subclavian vessels and forming the ring of the thoracic inlet.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Second rib": {
+   "t": "Longer rib whose angle marks the level of the carina and the upper border of the pleural cavity on imaging.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Fifth rib": {
+   "t": "Typical rib with a shaft, angle and costal groove protecting the intercostal vessels and nerve.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Sixth rib": {
+   "t": "Typical rib articulating with the sternum through its own costal cartilage.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Seventh rib": {
+   "t": "Last rib with a direct sternal cartilage; ribs eight to ten join the cartilage above.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Eighth rib": {
+   "t": "False rib whose cartilage joins the seventh costal cartilage rather than the sternum.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Ninth rib": {
+   "t": "False rib, one of the pair that leaves the costal margin open below.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Tenth rib": {
+   "t": "Shortest false rib, attached only to the cartilage above it and free at its tip.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Eleventh rib": {
+   "t": "Floating rib with no anterior attachment, so it moves freely with the muscles of the abdominal wall.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Clavicle": {
+   "t": "Collarbone, the only bony strut between the upper limb and the trunk. S-shaped and the most commonly fractured bone.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Scapula": {
+   "t": "Flat triangular bone on the back of the chest. Its glenoid cavity takes the humeral head, and its spine and acromion anchor the shoulder muscles.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Humerus": {
+   "t": "Bone of the upper arm. Its head fits the glenoid, its shaft carries the radial nerve groove and its condyles form the elbow with radius and ulna.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Radius": {
+   "t": "Lateral forearm bone. Its head turns in the elbow to allow pronation, and its wide distal end carries most of the wrist joint.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Ulna": {
+   "t": "Medial forearm bone. Its olecranon forms the point of the elbow and its distal head sits beside the wrist without carrying much load.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Scaphoid bone": {
+   "t": "Carpal bone at the base of the thumb. Its blood supply enters distally, so a waist fracture risks avascular necrosis.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Lunate bone": {
+   "t": "Crescent-shaped carpal bone articulating with the radius. Its dislocation can compress the median nerve.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Pisiform bone": {
+   "t": "Small pea-shaped carpal bone inside the flexor carpi ulnaris tendon. A sesamoid, not a load-bearing carpal.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Hamate bone": {
+   "t": "Carpal bone with a hook, on the medial side of the wrist. The hook is a pulley for the flexor tendons.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Capitate bone": {
+   "t": "Largest carpal bone, central in the wrist. It is the keystone of the carpal arch and the first to ossify.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Hip bone": {
+   "t": "Fused ilium, ischium and pubis forming the pelvic girdle. Its acetabulum takes the femoral head and its ring protects the pelvic organs.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Femur": {
+   "t": "Thigh bone and the longest, strongest bone. Its head sits in the acetabulum, its neck is a common fracture site and its condyles form the knee.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Patella": {
+   "t": "Sesamoid bone inside the quadriceps tendon. It increases the lever arm of the knee extensor and protects the front of the joint.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Tibia": {
+   "t": "Main weight-bearing bone of the lower leg. Its plateau carries the knee and its distal end forms the medial ankle.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Fibula": {
+   "t": "Slender lateral bone of the lower leg. Carries little weight, stabilises the ankle and gives attachment to muscles.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Talus": {
+   "t": "Ankle bone linking the leg to the foot. Its dome carries the body weight and its shape allows dorsiflexion and plantarflexion.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Calcaneus": {
+   "t": "Heel bone, the largest tarsal. Takes the body weight at heel strike and carries the Achilles tendon.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Navicular bone": {
+   "t": "Tarsal bone between talus and cuneiforms on the medial side of the foot.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Cuboid bone": {
+   "t": "Tarsal bone on the lateral side of the foot, grooved for the peroneus longus tendon.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Medial cuneiform bone": {
+   "t": "Largest cuneiform, articulating with the first metatarsal and part of the midfoot arch.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Malleus": {
+   "t": "Hammer, the outermost auditory ossicle. Attached to the tympanic membrane and passes vibration to the incus.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Incus": {
+   "t": "Anvil, the middle auditory ossicle. Links malleus to stapes and helps amplify sound across the middle ear.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Stapes": {
+   "t": "Stirrup, the smallest bone. Its footplate sits in the oval window and transmits sound into the inner ear.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Thyroid cartilage": {
+   "t": "Largest laryngeal cartilage, forming the laryngeal prominence. Shields the vocal folds in front.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Cricoid cartilage": {
+   "t": "Complete ring of cartilage below the thyroid cartilage. The only laryngeal cartilage encircling the airway.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Arytenoid cartilage": {
+   "t": "Paired cartilage on the cricoid. Its movement opens, closes and tenses the vocal folds.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  },
+  "Corniculate cartilage": {
+   "t": "Small paired cartilage on the arytenoid apex, inside the aryepiglottic fold.",
+   "s": "openstax",
+   "src_line": "Source: OpenStax Anatomy and Physiology 2e, CC BY-NC-SA 4.0. Original summary written for this atlas."
+  }
+ }
+}

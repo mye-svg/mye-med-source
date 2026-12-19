@@ -1,0 +1,235 @@
+/* MYE_N — design layer v2 (approved frames: matte dark + lime; light with olive accent).
+   Visual only: no markup, strings, routes, data or behaviour. Loaded after the app CSS.
+   Specificity: every rule is prefixed html:root:root body so it beats the app's theme blocks. */
+
+/* ---------- palette (max specificity so the app's own token blocks cannot win) ---------- */
+html:root:root:root:root body{
+  --d-bg:#FFFFFF; --d-card:#FFFFFF; --d-card2:#F5F6F2; --d-line:#E3E4DE; --d-text:#12140F;
+  --d-muted:#5F6357; --d-acc:#3F6B00; --d-fill:#C8FC3C; --d-ink:#0A0A0A; --d-soft:#EFF6DD;
+}
+html:root:root:root:root body.dark{
+  --d-bg:#08070A; --d-card:#100F14; --d-card2:#16151A; --d-line:#1B1A20; --d-text:#F3F3F2;
+  --d-muted:#8A8990; --d-acc:#C8FC3C; --d-fill:#C8FC3C; --d-ink:#0A0A0A; --d-soft:rgba(200,252,60,.14);
+}
+html:root:root:root:root body,html:root:root:root:root body.dark{
+  --bg:var(--d-bg)!important; --bg2:var(--d-card2)!important; --card:var(--d-card)!important;
+  --text:var(--d-text)!important; --muted:var(--d-muted)!important; --line:var(--d-line)!important;
+  --line-h:var(--d-line)!important; --accent:var(--d-acc)!important; --accent-ink:var(--d-ink)!important;
+  --accent-soft:var(--d-soft)!important; --ring:var(--d-acc)!important;
+  --hdr:var(--d-bg)!important; --hdr-t:var(--d-text)!important; --hdr-m:var(--d-muted)!important;
+  --hdr-line:var(--d-line)!important; --nav:var(--d-bg)!important; --nav-line:var(--d-line)!important;
+  --hero:transparent!important; --hero-t:var(--d-text)!important; --hero-in:var(--d-ink)!important;
+  --logo:var(--d-acc)!important; --sh1:none!important; --sh2:none!important; --sh3:none!important;
+  --btn-sh:none!important; --navy:var(--d-bg)!important; --navy-2:var(--d-card)!important;
+  --navy-line:var(--d-line)!important; --paper:var(--d-bg)!important; --paper-2:var(--d-card)!important;
+  --paper-line:var(--d-line)!important; --ink:var(--d-text)!important; --ink-2:var(--d-muted)!important;
+  --green:var(--d-acc)!important; --green-soft:var(--d-soft)!important;
+  --k-bg:var(--d-bg)!important; --k-bg2:var(--d-card)!important; --k-card:var(--d-card)!important;
+  --k-text:var(--d-text)!important; --k-muted:var(--d-muted)!important; --k-line:var(--d-line)!important;
+  --k-line2:var(--d-line)!important; --k-acc:var(--d-acc)!important; --k-ink:var(--d-ink)!important;
+  --k-soft:var(--d-soft)!important; --ok:var(--d-acc)!important; --star:var(--d-acc)!important;
+  --r:12px!important; --r-sm:8px!important;
+}
+
+/* ---------- base ---------- */
+html:root:root body{background:var(--d-bg)!important;color:var(--d-text)!important;font-size:15px;line-height:1.55}
+
+
+html:root:root body h1{font-size:26px!important;font-weight:700!important;line-height:1.3!important}
+html:root:root body h2{font-size:20px!important;font-weight:700!important;line-height:1.35!important}
+html:root:root body h3{font-size:16px!important;font-weight:700!important;line-height:1.4!important}
+html:root:root body a{color:var(--d-acc)}
+
+/* ---------- top bar: palette only, geometry untouched ---------- */
+html:root:root body header{background:var(--d-bg)!important;border-bottom:1px solid var(--d-line)!important}
+html:root:root body header svg{fill:none!important}
+html:root:root body header .ib,html:root:root body header button{color:var(--d-muted)!important}
+html:root:root body header .ib svg,html:root:root body header button svg{stroke:var(--d-muted)!important;fill:none!important}
+html:root:root body header .ib.on svg,html:root:root body header .ib.on{color:var(--d-acc)!important}
+html:root:root body header .logo{background:var(--d-acc)!important;color:var(--d-ink)!important}
+html:root:root body header .logo svg{stroke:var(--d-ink)!important;fill:none!important}
+
+/* decorative pseudo layers the app paints behind cards/hero */
+html:root:root body .hero::before,html:root:root body .hero::after,
+html:root:root body .card::before,html:root:root body .card::after,
+html:root:root body #gstats::before,html:root:root body #gstats::after{
+  content:none!important;background:none!important;background-image:none!important;display:none!important}
+
+/* ---------- home hero (daily goal) ---------- */
+html:root:root body .hero{background:transparent!important;border:0!important;border-radius:0!important;
+  padding:14px 0 6px!important;display:flex!important;align-items:center!important;gap:14px!important;color:var(--d-text)!important}
+html:root:root body .hero .hero-t{flex:1;min-width:0}
+html:root:root body .hero .eyebrow{display:none!important}
+html:root:root body .hero h2{font-size:20px!important;font-weight:700!important;color:var(--d-text)!important;margin:0!important}
+html:root:root body .hero .secnum{color:var(--d-acc)!important;font-size:12.5px!important;font-weight:700!important}
+html:root:root body .hero p{font-size:11.5px!important;color:var(--d-muted)!important;margin:6px 0 0!important}
+html:root:root body .hero p b{color:var(--d-text)!important}
+html:root:root body .bar{background:var(--d-line)!important;border:0!important;height:3px!important;border-radius:999px!important;overflow:hidden}
+html:root:root body .bar i{background:var(--d-acc)!important;display:block;height:100%}
+html:root:root body .ring{width:58px!important;height:58px!important;border:0!important;
+  background:conic-gradient(var(--d-acc) calc(var(--p,0)*1%),var(--d-line) 0)!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;flex:none}
+html:root:root body .ring::after{content:"";position:absolute;inset:6px;border-radius:50%;background:var(--d-bg)}
+html:root:root body .ring span{position:relative;z-index:1;font-size:11px!important;color:var(--d-text)!important}
+
+/* ---------- stats card becomes a bare 3x2 grid ---------- */
+html:root:root body #gstats.card{background:transparent!important;border:0!important;border-radius:0!important;
+  padding:6px 0 10px!important;color:var(--d-text)!important;border-bottom:1px solid var(--d-line)!important}
+html:root:root body #gstats .gtop{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:16px 8px!important;text-align:center}
+html:root:root body #gstats .gst{display:grid!important;grid-template-rows:auto auto!important;justify-items:center!important;gap:2px!important;
+  font-size:0!important;color:var(--d-text)!important}
+html:root:root body #gstats .gst b{grid-row:1;font-size:22px!important;font-weight:700!important;line-height:1.15!important;
+  color:var(--d-text)!important;font-variant-numeric:tabular-nums;white-space:nowrap;max-width:100%}
+html:root:root body #gstats .gst small{grid-row:2;font-size:10.5px!important;color:var(--d-muted)!important;font-weight:500!important;margin-top:3px!important}
+html:root:root body #gstats .bar{margin:14px 0 8px!important}
+html:root:root body #gstats .gnext{font-size:10.5px!important;color:var(--d-muted)!important}
+html:root:root body #gstats .gtg{background:transparent!important;border:1px solid var(--d-line)!important;border-radius:999px!important;
+  color:var(--d-muted)!important;font-size:11.5px!important;padding:6px 12px!important;margin-top:10px!important;min-height:0!important}
+html:root:root body #gstats .gbs .gb{background:transparent!important;border:1px solid var(--d-line)!important;border-radius:999px!important;
+  font-size:10.5px!important;color:var(--d-muted)!important;padding:4px 8px!important}
+
+/* ---------- tool tiles become a scrolling chip row ---------- */
+html:root:root body .hchips{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;gap:8px!important;
+  padding:12px 0!important;scrollbar-width:none}
+html:root:root body .hchips::-webkit-scrollbar{display:none}
+html:root:root body .hchip{flex:0 0 auto!important;display:inline-flex!important;flex-direction:row!important;align-items:center!important;
+  gap:7px!important;background:transparent!important;border:1px solid var(--d-line)!important;border-radius:999px!important;
+  padding:6px 12px!important;min-height:0!important;height:auto!important;color:var(--d-muted)!important;
+  font-size:11.5px!important;font-weight:500!important;box-shadow:none!important}
+html:root:root body .hchip .ic{width:15px!important;height:15px!important;background:transparent!important;border:0!important;
+  border-radius:0!important;padding:0!important;min-width:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important}
+html:root:root body .hchip svg{width:15px!important;height:15px!important;stroke:currentColor!important;fill:none!important}
+html:root:root body .hchip>span:not(.ic):not(.dd3){color:inherit!important;font-size:11.5px!important}
+html:root:root body .hchip .dd3{opacity:.5;width:14px!important;height:14px!important}
+
+/* ---------- search + filter containers bare ---------- */
+html:root:root body .fbar,html:root:root body .fbars,html:root:root body .fbar>*{background:transparent!important;border:0!important;border-radius:0!important}
+
+/* ---------- search field ---------- */
+html:root:root body .fbar{padding:8px 0!important}
+html:root:root body .fbar input{width:100%!important;background:transparent!important;border:1px solid var(--d-line)!important;
+  border-radius:12px!important;color:var(--d-text)!important;font-size:13px!important;padding:11px 14px!important;min-height:0!important}
+html:root:root body .fbar input::placeholder{color:var(--d-muted)!important;opacity:1}
+
+/* ---------- segmented filters ---------- */
+html:root:root body .chip{background:transparent!important;border:1px solid var(--d-line)!important;border-radius:999px!important;
+  color:var(--d-muted)!important;font-size:11.5px!important;font-weight:500!important;padding:6px 12px!important;
+  min-height:0!important;line-height:1.5!important;box-shadow:none!important}
+html:root:root body .chip.on{background:var(--d-fill)!important;border-color:var(--d-fill)!important;color:var(--d-ink)!important;font-weight:700!important}
+html:root:root body .chip.on *{color:var(--d-ink)!important}
+
+/* ---------- section labels ---------- */
+html:root:root body #app>h2,html:root:root body main>h2{display:block!important;background:transparent!important;border:0!important;
+  font-size:12.5px!important;font-weight:700!important;color:var(--d-acc)!important;letter-spacing:.01em!important;
+  padding:22px 0 8px!important;margin:0!important}
+html:root:root body #app>h2::before,html:root:root body main>h2::before{content:none!important}
+html:root:root body #app>h2 .cnt,html:root:root body #app>h2 small{color:var(--d-muted)!important;font-weight:500!important;font-size:11px!important}
+
+/* ---------- list rows (section cards) ---------- */
+html:root:root body .grid.g2{display:block!important;counter-reset:row!important;margin:0!important;padding:0!important;gap:0!important}
+html:root:root body .grid.g2>.card,html:root:root body .grid.g2>.card.big{
+  counter-increment:row;display:grid!important;grid-template-columns:26px minmax(0,1fr) auto!important;
+  align-items:center!important;gap:12px!important;background:transparent!important;border:0!important;
+  border-bottom:1px solid var(--d-line)!important;border-radius:0!important;padding:14px 2px!important;
+  min-height:68px!important;box-shadow:none!important;color:var(--d-text)!important}
+html:root:root body .grid.g2>.card::before{
+  content:counter(row,decimal-leading-zero)!important;grid-column:1;font-size:13px!important;color:var(--d-muted)!important;display:block!important;
+  font-weight:500!important;font-variant-numeric:tabular-nums;text-align:center}
+html:root:root body .grid.g2>.card>.bh{grid-column:2;display:block!important;min-width:0}
+html:root:root body .grid.g2>.card .bd{display:none!important}
+html:root:root body .grid.g2>.card h3{font-size:17px!important;font-weight:700!important;line-height:1.45!important;color:var(--d-text)!important;margin:0!important}
+html:root:root body .grid.g2>.card .bt small{display:block!important;font-size:11.5px!important;color:var(--d-muted)!important;
+  font-weight:400!important;margin-top:6px!important;line-height:1.35!important}
+html:root:root body .grid.g2>.card .bm{grid-column:3;display:flex!important;flex-direction:column!important;align-items:flex-end!important;
+  gap:2px!important;font-size:11.5px!important;color:var(--d-acc)!important;font-weight:700!important;white-space:nowrap!important}
+html:root:root body .grid.g2>.card .bm span{color:var(--d-acc)!important;font-size:11.5px!important}
+html:root:root body .grid.g2>.card .bm i.dot{display:none!important}
+html:root:root body .grid.g2>.card .bb{display:none!important}
+html:root:root body .grid.g2>.card>.dd3{position:absolute;inset-inline-end:0;top:6px;opacity:.35}
+
+/* ---------- buttons: outlined pills; list rows only inside cards ---------- */
+html:root:root body .btn,html:root:root body #app .btn,html:root:root body #app>.row .btn,
+html:root:root body #app .row .btn,html:root:root body #pdfv .btn{
+  background:transparent!important;background-image:none!important;
+  border:1px solid var(--d-line)!important;border-radius:999px!important;
+  color:var(--d-text)!important;box-shadow:none!important;
+  font-size:12.5px!important;font-weight:500!important;line-height:1.4!important;
+  min-height:0!important;height:auto!important;padding:9px 14px!important;
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  gap:6px!important;width:auto!important;text-align:center!important}
+html:root:root body .btn small,html:root:root body .btn .sm{font-size:11px!important;color:var(--d-muted)!important;font-weight:400!important}
+html:root:root body .btn svg,html:root:root body .btn .i{width:16px!important;height:16px!important;stroke:currentColor!important;fill:none!important}
+html:root:root body .btn.pri,html:root:root body .btn.primary,html:root:root body .btn.on,
+html:root:root body span.go,html:root:root body .go{
+  background:var(--d-fill)!important;border:0!important;border-radius:999px!important;
+  color:var(--d-ink)!important;font-weight:700!important;padding:9px 16px!important;min-height:0!important}
+html:root:root body .btn.pri svg,html:root:root body .btn.on svg,html:root:root body .go svg{stroke:var(--d-ink)!important;fill:none!important}
+/* rows: buttons that live inside a list card */
+html:root:root body .card .btn:not(.pri):not(.on){
+  border:0!important;border-bottom:1px solid var(--d-line)!important;border-radius:0!important;
+  padding:14px 2px!important;font-size:15px!important;font-weight:700!important;
+  display:flex!important;width:100%!important;justify-content:flex-start!important;text-align:start!important;min-height:56px!important}
+html:root:root body .card .btn:last-child{border-bottom:0!important}
+
+
+/* ---------- lesson/part cards become rows ---------- */
+html:root:root body .grid:has(>.lcard){display:block!important;margin:0!important;padding:0!important}
+html:root:root body .card.lcard{background:transparent!important;border:0!important;
+  border-bottom:1px solid var(--d-line)!important;border-radius:0!important;padding:14px 2px!important;
+  min-height:68px!important;color:var(--d-text)!important;box-shadow:none!important}
+html:root:root body .card.lcard .ltop{display:flex!important;align-items:center!important;gap:8px!important}
+html:root:root body .card.lcard .lnum{background:transparent!important;border:0!important;padding:0!important;
+  font-size:11px!important;font-weight:500!important;color:var(--d-muted)!important;letter-spacing:.02em!important}
+html:root:root body .card.lcard h3{font-size:17px!important;font-weight:700!important;color:var(--d-text)!important;margin:4px 0 0!important}
+html:root:root body .card.lcard .lsub{display:block!important;font-size:11.5px!important;color:var(--d-muted)!important;margin-top:6px!important;font-weight:400!important}
+html:root:root body .card.lcard .star{color:var(--d-muted)!important}
+html:root:root body .card.lcard .star svg{stroke:var(--d-muted)!important;fill:none!important}
+html:root:root body .card.lcard .chev2{color:var(--d-muted)!important}
+
+/* ---------- generic cards stay as thin containers ---------- */
+html:root:root body .card:not(.big):not(.lcard):not(#gstats),html:root:root body .panel{
+  background:transparent!important;border:1px solid var(--d-line)!important;border-radius:12px!important;color:var(--d-text)!important}
+html:root:root body .card:not(.big):not(.lcard) h3,html:root:root body .card:not(.big):not(.lcard) p{color:var(--d-text)!important}
+
+/* ---------- inputs ---------- */
+html:root:root body input,html:root:root body textarea,html:root:root body select{
+  background:transparent!important;border:1px solid var(--d-line)!important;border-radius:12px!important;
+  color:var(--d-text)!important;font-size:13px!important;padding:10px 12px!important;min-height:0!important}
+
+/* ---------- bottom tabs ---------- */
+html:root:root body #bn{background:var(--d-bg)!important;border-top:1px solid var(--d-line)!important;
+  box-shadow:none!important;border-radius:0!important;padding:8px 0 10px!important}
+html:root:root body #bn button{background:transparent!important;border:0!important;border-radius:0!important;
+  color:var(--d-muted)!important;font-size:11px!important;font-weight:500!important;box-shadow:none!important}
+html:root:root body #bn button.on{background:transparent!important;color:var(--d-acc)!important;font-weight:700!important}
+html:root:root body #bn button.on *,html:root:root body #bn button.on svg{color:var(--d-acc)!important;stroke:var(--d-acc)!important;fill:none!important}
+html:root:root body #bn button svg{stroke:var(--d-muted)!important;fill:none!important}
+
+/* ---------- drawer ---------- */
+html:root:root body #drawer,html:root:root body .drawer{background:var(--d-bg)!important;
+  border-inline-end:1px solid var(--d-line)!important;box-shadow:none!important}
+html:root:root body #drawer .mg,html:root:root body .drawer .mg{color:var(--d-acc)!important;font-size:11.5px!important;
+  font-weight:700!important;padding:16px 0 6px!important}
+html:root:root body #drawer .mpill,html:root:root body .drawer .mpill{
+  background:transparent!important;border:0!important;border-bottom:1px solid var(--d-line)!important;border-radius:0!important;
+  padding:13px 0!important;font-size:14px!important;font-weight:500!important;color:var(--d-text)!important;box-shadow:none!important}
+html:root:root body #drawer .mnew,html:root:root body .drawer .mnew{background:var(--d-fill)!important;color:var(--d-ink)!important;
+  border:0!important;border-radius:999px!important;font-size:10px!important;font-weight:700!important;padding:1px 6px!important}
+
+/* ---------- floating buttons ---------- */
+html:root:root body #myer-fab,html:root:root body #mye-art-fab,html:root:root body #adhkarBtn{
+  background:var(--d-card)!important;border:1px solid var(--d-line)!important;border-radius:999px!important;box-shadow:none!important}
+html:root:root body #myer-fab svg,html:root:root body #mye-art-fab svg,html:root:root body #adhkarBtn svg{
+  stroke:var(--d-acc)!important;fill:none!important}
+@media (max-width:899px){html:root:root body #myer-fab,html:root:root body #mye-art-fab,html:root:root body #adhkarBtn{display:none!important}}
+
+/* ---------- wide ---------- */
+@media (min-width:1100px){
+  html:root:root body #app,html:root:root body main{max-width:1360px;margin-inline:auto;padding-inline:40px}
+  html:root:root body header{padding:14px 40px!important}
+  html:root:root body .grid.g2>.card{padding:18px 2px!important;min-height:76px!important}
+  html:root:root body .grid.g2>.card h3{font-size:19px!important}
+  html:root:root body #app>h2{padding:26px 0 10px!important;font-size:13px!important}
+  html:root:root body .hchips{flex-wrap:wrap!important;overflow:visible!important}
+  html:root:root body #bn{position:static!important;margin-top:26px}
+}

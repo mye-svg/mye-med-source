@@ -1,0 +1,161 @@
+/* MYE MED - USMLE Step 1 original books. Shared stylesheet. */
+:root{
+  --paper:#fbfaf6; --ink:#1d2430; --soft:#55606e; --line:#e4ded0;
+  --accent:#2a4f7a; --accent2:#1f6f5c; --box:#f3f0e6; --pearl:#fdf6e3;
+  --pearl-line:#d9b45a; --warn:#fdf0ec; --warn-line:#c96a4a; --tab:#eef1f5;
+}
+@media (prefers-color-scheme: dark){
+  :root:not(.light){
+    --paper:#14181f; --ink:#e8e4da; --soft:#a8b0bc; --line:#2c3440;
+    --accent:#7fa6d4; --accent2:#5fbf9f; --box:#1c222c; --pearl:#241f14;
+    --pearl-line:#8a6f2f; --warn:#261a16; --warn-line:#a35a40; --tab:#1b212b;
+  }
+}
+:root.dark{
+  --paper:#14181f; --ink:#e8e4da; --soft:#a8b0bc; --line:#2c3440;
+  --accent:#7fa6d4; --accent2:#5fbf9f; --box:#1c222c; --pearl:#241f14;
+  --pearl-line:#8a6f2f; --warn:#261a16; --warn-line:#a35a40; --tab:#1b212b;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font:16px/1.9 "Segoe UI", "Noto Kufi Arabic", Tahoma, Arial, sans-serif;
+  direction:rtl; text-align:start;
+}
+.wrap{max-width:860px; margin:0 auto; padding:0 18px 90px}
+header.cover{
+  padding:56px 0 30px; border-bottom:3px double var(--line); margin-bottom:26px;
+}
+.brand{font-size:13px; letter-spacing:.14em; color:var(--soft); text-transform:uppercase}
+header.cover h1{font-size:34px; margin:10px 0 6px; line-height:1.4; color:var(--accent)}
+header.cover .sub{color:var(--soft); font-size:15px}
+.badge{display:inline-block; border:1px solid var(--accent2); color:var(--accent2); border-radius:20px; padding:2px 12px; font-size:12.5px; margin-top:12px}
+nav.toc{background:var(--box); border:1px solid var(--line); border-radius:10px; padding:16px 20px; margin:22px 0 34px}
+nav.toc b{font-size:14px; color:var(--soft)}
+nav.toc ol{margin:8px 0 0; padding-inline-start:22px; columns:2; column-gap:36px}
+@media(max-width:640px){nav.toc ol{columns:1}}
+nav.toc a{color:var(--ink); text-decoration:none; border-bottom:1px dotted var(--line)}
+nav.toc a:hover{color:var(--accent)}
+h2{
+  font-size:23px; margin:46px 0 14px; padding:8px 14px; color:var(--accent);
+  border-inline-start:6px solid var(--accent); background:var(--tab); border-radius:6px;
+  page-break-after:avoid;
+}
+h3{font-size:19px; margin:30px 0 8px; color:var(--accent2); page-break-after:avoid}
+h4{font-size:16.5px; margin:20px 0 6px; color:var(--ink)}
+p{margin:8px 0}
+ul,ol{margin:8px 0; padding-inline-start:24px}
+li{margin:3px 0}
+.en{direction:ltr; unicode-bidi:embed; font-family:"Segoe UI", Arial, sans-serif}
+.dis{
+  border:1px solid var(--line); border-radius:10px; padding:4px 18px 12px; margin:16px 0;
+  background:color-mix(in srgb, var(--box) 45%, transparent); page-break-inside:avoid;
+}
+.dis>h4{font-size:17px; color:var(--accent); margin:12px 0 4px}
+.dis dl{display:grid; grid-template-columns:110px 1fr; gap:2px 12px; margin:8px 0 0}
+.dis dt{font-weight:700; font-size:13.5px; color:var(--accent2); padding-top:2px}
+.dis dd{margin:0; font-size:15px}
+@media(max-width:560px){.dis dl{grid-template-columns:92px 1fr}}
+.pearl{
+  background:var(--pearl); border-inline-start:5px solid var(--pearl-line);
+  border-radius:6px; padding:10px 16px; margin:14px 0; font-size:15px; page-break-inside:avoid;
+}
+.pearl b.tag{color:var(--pearl-line); font-size:13px; display:block; margin-bottom:2px}
+.warn{
+  background:var(--warn); border-inline-start:5px solid var(--warn-line);
+  border-radius:6px; padding:10px 16px; margin:14px 0; font-size:15px; page-break-inside:avoid;
+}
+.warn b.tag{color:var(--warn-line); font-size:13px; display:block; margin-bottom:2px}
+table{width:100%; border-collapse:collapse; margin:14px 0; font-size:14.5px; page-break-inside:avoid}
+caption{caption-side:top; text-align:start; font-weight:700; font-size:14px; color:var(--soft); padding-bottom:6px}
+th{background:var(--tab); color:var(--accent); font-size:13.5px}
+th,td{border:1px solid var(--line); padding:7px 10px; text-align:start; vertical-align:top}
+tr:nth-child(even) td{background:color-mix(in srgb, var(--box) 40%, transparent)}
+.rx{border:1px solid var(--line); border-radius:10px; padding:10px 18px; margin:14px 0}
+.rx h4{color:var(--accent2); margin:6px 0}
+footer.src{
+  margin-top:60px; border-top:1px solid var(--line); padding-top:18px;
+  font-size:13.5px; color:var(--soft);
+}
+footer.src li{margin:6px 0}
+.toolbar{
+  position:sticky; top:0; z-index:5; display:flex; gap:10px; align-items:center;
+  background:var(--paper); border-bottom:1px solid var(--line); padding:10px 0;
+}
+.toolbar a,.toolbar button{
+  font:inherit; font-size:13.5px; color:var(--soft); background:none; cursor:pointer;
+  border:1px solid var(--line); border-radius:8px; padding:5px 12px; text-decoration:none;
+}
+.toolbar a:hover,.toolbar button:hover{color:var(--accent); border-color:var(--accent)}
+@media print{
+  :root{--paper:#fff; --ink:#111; --soft:#444; --line:#bbb; --accent:#1c3d5f; --accent2:#155e4c; --box:#f5f5f5; --tab:#eee; --pearl:#fffbea; --warn:#fff5f2}
+  @page{size:A4; margin:22mm 20mm}
+  body{font-size:11.5pt; background:#fff}
+  .toolbar{display:none}
+  .wrap{max-width:none; padding:0}
+  header.cover{padding-top:0; page-break-after:always}
+  nav.toc{page-break-after:always}
+  h2{page-break-before:always}
+  a{color:inherit; text-decoration:none}
+}
+
+/* ===== FA: First Aid style (dense, 2 columns in print) ===== */
+body.fa b,body.fa strong{background:linear-gradient(transparent 50%,#fff3a3 50%);color:inherit}
+body.fa .mnem{background:#f1e8fb;border:1px solid #9b6fd0;border-inline-start:5px solid #7b3fc0;border-radius:4px;padding:4px 8px;margin:6px 0;break-inside:avoid;font-size:.95em}
+body.fa .mnem b.tag{display:block;background:none;color:#6a2fb0;font-size:.85em}
+body.fa .pearl b.tag,body.fa .warn b.tag{background:none}
+body.fa h3{color:#fff;background:#1f6f5c;padding:2px 8px;border-radius:3px;font-size:1em;margin:10px 0 4px}
+body.fa td b,body.fa th b{background:none}
+@media screen{body.fa .wrap{max-width:1100px}body.fa .wrap{column-count:1}}
+@media print{
+  @page{size:A4;margin:11mm 9mm 13mm;@bottom-center{content:"MYE_N  \2022  " counter(page);font:7pt Arial;color:#666}}
+  body.fa{font:7.9pt/1.24 "Segoe UI",Arial,sans-serif;direction:ltr}
+  body.fa .wrap{column-count:2;column-gap:5mm;column-rule:.4pt solid #bbb}
+  body.fa header.cover{column-span:all;page-break-after:always;text-align:center;padding:60mm 0 0;border:0}
+  body.fa header.cover h1{font-size:34pt;color:#fff;background:#1c3d5f;padding:12mm 6mm;margin:0}
+  body.fa header.cover .sub{font-size:12pt;margin-top:8mm}
+  body.fa nav.toc{column-span:all;page-break-after:always;border:0;background:none}
+  body.fa nav.toc ol{columns:3;font-size:7.5pt}
+  body.fa nav.toc li{margin:1px 0}
+  body.fa h2{column-span:all;page-break-before:auto;margin:5mm 0 3mm;padding:3mm 4mm;font-size:15pt;color:#fff;background:#1c3d5f;border:0;border-radius:2px}
+  body.fa h3{font-size:8.6pt;margin:3mm 0 1mm;padding:1px 5px;break-after:avoid}
+  body.fa h4{font-size:8.2pt;margin:2mm 0 .5mm;color:#1c3d5f;break-after:avoid}
+  body.fa p{margin:1.2mm 0}
+  body.fa ul,body.fa ol{margin:1mm 0;padding-left:4mm}
+  body.fa li{margin:.3mm 0}
+  body.fa table{font-size:7pt;margin:1.5mm 0;break-inside:auto}
+  body.fa tr{break-inside:avoid}
+  body.fa th{background:#1f6f5c;color:#fff;padding:1px 3px}
+  body.fa td{padding:1px 3px}
+  body.fa tr:nth-child(even) td{background:#eef6f3}
+  body.fa .pearl{font-size:7.6pt;padding:2px 6px;margin:1.5mm 0;background:#fff3cd;border-left:3px solid #e0a800}
+  body.fa .warn{font-size:7.6pt;padding:2px 6px;margin:1.5mm 0;background:#fde4de;border-left:3px solid #d9534f}
+  body.fa .mnem{font-size:7.6pt}
+  body.fa .dis,body.fa .rx{break-inside:auto;border-radius:2px;padding:1px 5px;margin:1.5mm 0}
+  body.fa footer.src{column-span:all}
+}
+
+/* MOBILEFIX */
+@media screen and (max-width:700px){html,body{overflow-x:hidden}.wrap{padding:0 12px 90px;overflow-wrap:anywhere}table{display:block;overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}img,pre{max-width:100%}pre{overflow-x:auto}}
+
+/* LTRFIX */
+@media screen{html[dir=ltr] body,html[dir=ltr] .wrap{direction:ltr;text-align:left}html[dir=ltr] .wrap ol,html[dir=ltr] .wrap ul{padding-inline-start:22px}}
+
+/* TOCFIX */
+@media screen{nav.toc ol{list-style:none;padding-inline-start:4px}}
+
+/* ONECOL: single-column print layout (Neurology, matched to the 283-page PDF) */
+@media print{
+  body.fa.onecol{font:7.25pt/1.24 "Segoe UI",Arial,sans-serif}
+  body.fa.onecol .wrap{column-count:1;column-gap:0;column-rule:0}
+  body.fa.onecol h2{column-span:none;font-size:14pt;margin:7mm 0 3mm;page-break-before:auto;break-after:avoid}
+  body.fa.onecol h3{font-size:11pt;margin:4mm 0 1.5mm}
+  body.fa.onecol h4{font-size:10.5pt;margin:3mm 0 1mm}
+  body.fa.onecol p{margin:2mm 0}
+  body.fa.onecol li{margin:.8mm 0}
+  body.fa.onecol table{font-size:8pt;margin:2mm 0}
+  body.fa.onecol .pearl,body.fa.onecol .warn,body.fa.onecol .mnem{font-size:8.2pt;padding:1.5mm 2mm;margin:2mm 0}
+  body.fa.onecol nav.toc ol{columns:2;font-size:9.5pt}
+  @page{size:A4;margin:16mm 14mm 18mm}
+}

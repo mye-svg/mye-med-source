@@ -1,0 +1,244 @@
+{
+ "note": "All pathology models are procedural illustrations built on the atlas meshes. They show the typical pattern of each condition, not a real patient. The UI must label them \"illustrative\". Positions are world metres in the same frame as the target model.",
+ "items": [
+  {
+   "id": "pathology.emphysema_bullae.l",
+   "glb": "pathology-zanatomy.glb",
+   "frame": "Z-Anatomy (models/zanatomy*)",
+   "target": "viscera.superior_lobe_of_left_lung",
+   "label": "Emphysematous bullae (illustrative)",
+   "note": "9 spheres of 5-13 mm placed on the apical subpleural surface of the upper lobe. Example of the pattern, not a patient finding.",
+   "triangles": 2880,
+   "center": [
+    0.049,
+    1.3828,
+    0.0002
+   ],
+   "size": [
+    0.0751,
+    0.0994,
+    0.1231
+   ],
+   "color": [
+    0.75,
+    0.82,
+    0.9
+   ],
+   "alpha": 0.55,
+   "illustrative": true,
+   "source": {
+    "model": "procedural, MYE_N",
+    "license": "derived from Z-Anatomy CC BY-SA 4.0"
+   },
+   "gender": "male"
+  },
+  {
+   "id": "pathology.emphysema_bullae.r",
+   "glb": "pathology-zanatomy.glb",
+   "frame": "Z-Anatomy (models/zanatomy*)",
+   "target": "viscera.superior_lobe_of_right_lung",
+   "label": "Emphysematous bullae (illustrative)",
+   "note": "9 spheres of 5-13 mm placed on the apical subpleural surface of the upper lobe. Example of the pattern, not a patient finding.",
+   "triangles": 2880,
+   "center": [
+    -0.0577,
+    1.3983,
+    -0.0219
+   ],
+   "size": [
+    0.0984,
+    0.0792,
+    0.1126
+   ],
+   "color": [
+    0.75,
+    0.82,
+    0.9
+   ],
+   "alpha": 0.55,
+   "illustrative": true,
+   "source": {
+    "model": "procedural, MYE_N",
+    "license": "derived from Z-Anatomy CC BY-SA 4.0"
+   },
+   "gender": "male"
+  },
+  {
+   "id": "pathology.plaque_lad",
+   "glb": "pathology-zanatomy.glb",
+   "frame": "Z-Anatomy (models/zanatomy*)",
+   "target": "cardio.anterior_interventricular_artery",
+   "label": "Atherosclerotic plaque, left anterior descending artery (illustrative)",
+   "note": "Eccentric lipid-plaque thickening on a 26 mm segment, up to 6.7 mm thick on a vessel of about 7.4 mm radius.",
+   "triangles": 114,
+   "center": [
+    0.0539,
+    1.3068,
+    0.0553
+   ],
+   "size": [
+    0.0115,
+    0.0167,
+    0.0245
+   ],
+   "color": [
+    0.93,
+    0.78,
+    0.3
+   ],
+   "alpha": 1,
+   "illustrative": true,
+   "source": {
+    "model": "procedural, MYE_N",
+    "license": "derived from Z-Anatomy CC BY-SA 4.0"
+   },
+   "gender": "male"
+  },
+  {
+   "id": "pathology.infarct_left_ventricle",
+   "glb": "pathology-zanatomy.glb",
+   "frame": "Z-Anatomy (models/zanatomy*)",
+   "target": "cardio.left_ventricle",
+   "label": "Anteroapical myocardial infarct, LAD territory (illustrative)",
+   "note": "Circular zone about 6 cm across on the anterior-apical wall, drawn as a 0.6 mm raised darker patch. A real infarct varies in size, depth and shape.",
+   "triangles": 1758,
+   "center": [
+    0.0637,
+    1.2562,
+    0.0501
+   ],
+   "size": [
+    0.0374,
+    0.0393,
+    0.0446
+   ],
+   "color": [
+    0.55,
+    0.2,
+    0.18
+   ],
+   "alpha": 1,
+   "illustrative": true,
+   "source": {
+    "model": "procedural, MYE_N",
+    "license": "derived from Z-Anatomy CC BY-SA 4.0"
+   },
+   "gender": "male"
+  },
+  {
+   "id": "pathology.fracture_femur_shaft.l",
+   "glb": "pathology-zanatomy.glb",
+   "frame": "Z-Anatomy (models/zanatomy*)",
+   "target": "skeletal.femur.l",
+   "label": "Oblique femoral shaft fracture line (illustrative)",
+   "note": "Jagged oblique line drawn around the shaft at 45% of its length, 1.8 mm wide, lying on the bone surface. It marks the line only; bone fragments are not separated or displaced.",
+   "triangles": 864,
+   "center": [
+    0.0972,
+    0.6348,
+    -0.0031
+   ],
+   "size": [
+    0.0299,
+    0.0266,
+    0.0339
+   ],
+   "color": [
+    0.12,
+    0.08,
+    0.07
+   ],
+   "alpha": 1,
+   "illustrative": true,
+   "source": {
+    "model": "procedural, MYE_N",
+    "license": "derived from Z-Anatomy CC BY-SA 4.0"
+   },
+   "gender": "male"
+  },
+  {
+   "id": "pathology.brain_atrophy_ventricles",
+   "glb": "pathology-hra_male.glb",
+   "frame": "HRA male (models/hra_male*)",
+   "target": [
+    "nervous.allen_anterior_horn_of_lateral_ventricle_l.l",
+    "nervous.allen_body_of_lateral_ventricle_l.l",
+    "nervous.allen_posterior_horn_of_lateral_ventricle_l.l",
+    "nervous.allen_inferior_horn_of_lateral_ventricle_l.l",
+    "nervous.allen_atrium_of_lateral_ventricle_l.l",
+    "nervous.allen_anterior_horn_of_lateral_ventricle_r.r",
+    "nervous.allen_body_of_lateral_ventricle_r.r",
+    "nervous.allen_posterior_horn_of_lateral_ventricle_r.r",
+    "nervous.allen_inferior_horn_of_lateral_ventricle_r.r",
+    "nervous.allen_atrium_of_lateral_ventricle_r.r"
+   ],
+   "label": "Brain atrophy: enlarged lateral ventricles (illustrative)",
+   "note": "Lateral ventricles scaled up 45% about their common centre, the ex vacuo enlargement seen with brain atrophy. Cortical thinning and widened sulci are not modelled. Shown over the HRA male brain.",
+   "triangles": 13236,
+   "center": [
+    0.0002,
+    0.8306,
+    0.0041
+   ],
+   "size": [
+    0.1086,
+    0.0804,
+    0.1863
+   ],
+   "color": [
+    0.3,
+    0.55,
+    0.85
+   ],
+   "alpha": 0.6,
+   "illustrative": true,
+   "source": {
+    "model": "procedural, MYE_N",
+    "license": "derived from HRA CC BY 4.0; this derivative CC BY-SA 4.0 not required (CC BY)"
+   },
+   "gender": "male"
+  },
+  {
+   "id": "pathology.brain_atrophy_ventricles_f",
+   "glb": "pathology-hra_female.glb",
+   "frame": "HRA female (models/hra_female*)",
+   "target": [
+    "nervous.allen_anterior_horn_of_lateral_ventricle_l.l",
+    "nervous.allen_body_of_lateral_ventricle_l.l",
+    "nervous.allen_posterior_horn_of_lateral_ventricle_l.l",
+    "nervous.allen_inferior_horn_of_lateral_ventricle_l.l",
+    "nervous.allen_atrium_of_lateral_ventricle_l.l",
+    "nervous.allen_anterior_horn_of_lateral_ventricle_r.r",
+    "nervous.allen_body_of_lateral_ventricle_r.r",
+    "nervous.allen_posterior_horn_of_lateral_ventricle_r.r",
+    "nervous.allen_inferior_horn_of_lateral_ventricle_r.r",
+    "nervous.allen_atrium_of_lateral_ventricle_r.r"
+   ],
+   "label": "Brain atrophy: enlarged lateral ventricles, female (illustrative)",
+   "note": "Lateral ventricles scaled up 45% about their common centre, the ex vacuo enlargement seen with brain atrophy. Cortical thinning and widened sulci are not modelled. Shown over the HRA female brain.",
+   "triangles": 13236,
+   "center": [
+    -0.0062,
+    0.7851,
+    -0.0593
+   ],
+   "size": [
+    0.0749,
+    0.0555,
+    0.1285
+   ],
+   "color": [
+    0.3,
+    0.55,
+    0.85
+   ],
+   "alpha": 0.6,
+   "illustrative": true,
+   "source": {
+    "model": "procedural, MYE_N",
+    "license": "derived from HRA CC BY 4.0; this derivative CC BY-SA 4.0 not required (CC BY)"
+   },
+   "gender": "female"
+  }
+ ]
+}

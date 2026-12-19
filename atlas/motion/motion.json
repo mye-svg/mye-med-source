@@ -1,0 +1,539 @@
+{
+ "model": "ecorche-motion.glb",
+ "lite": "ecorche-motion-lite.glb",
+ "skin": "ecorche-motion",
+ "units": "metres, Y up, faces +Z, patient left = +X",
+ "joints": {
+  "pelvis": {
+   "parent": null,
+   "pivot_world_m": [
+    0.0001,
+    0.8983,
+    -0.0012
+   ],
+   "node": "j.pelvis"
+  },
+  "spine": {
+   "parent": "pelvis",
+   "pivot_world_m": [
+    -0.0007,
+    0.9874,
+    -0.0068
+   ],
+   "node": "j.spine"
+  },
+  "neck": {
+   "parent": "spine",
+   "pivot_world_m": [
+    -0.0006,
+    1.5579,
+    -0.0152
+   ],
+   "node": "j.neck"
+  },
+  "hip_l": {
+   "parent": "pelvis",
+   "pivot_world_m": [
+    0.082,
+    0.8983,
+    -0.0009
+   ],
+   "node": "j.hip_l"
+  },
+  "knee_l": {
+   "parent": "hip_l",
+   "pivot_world_m": [
+    0.0759,
+    0.4501,
+    -0.0044
+   ],
+   "node": "j.knee_l"
+  },
+  "ankle_l": {
+   "parent": "knee_l",
+   "pivot_world_m": [
+    0.0699,
+    0.0761,
+    -0.002
+   ],
+   "node": "j.ankle_l"
+  },
+  "shoulder_l": {
+   "parent": "spine",
+   "pivot_world_m": [
+    0.1527,
+    1.3967,
+    -0.0012
+   ],
+   "node": "j.shoulder_l"
+  },
+  "elbow_l": {
+   "parent": "shoulder_l",
+   "pivot_world_m": [
+    0.2092,
+    1.1216,
+    -0.0097
+   ],
+   "node": "j.elbow_l"
+  },
+  "wrist_l": {
+   "parent": "elbow_l",
+   "pivot_world_m": [
+    0.2446,
+    0.8817,
+    0.0396
+   ],
+   "node": "j.wrist_l"
+  },
+  "hip_r": {
+   "parent": "pelvis",
+   "pivot_world_m": [
+    -0.0817,
+    0.8984,
+    -0.0015
+   ],
+   "node": "j.hip_r"
+  },
+  "knee_r": {
+   "parent": "hip_r",
+   "pivot_world_m": [
+    -0.0747,
+    0.4499,
+    -0.0039
+   ],
+   "node": "j.knee_r"
+  },
+  "ankle_r": {
+   "parent": "knee_r",
+   "pivot_world_m": [
+    -0.0698,
+    0.0761,
+    -0.0022
+   ],
+   "node": "j.ankle_r"
+  },
+  "shoulder_r": {
+   "parent": "spine",
+   "pivot_world_m": [
+    -0.1523,
+    1.3962,
+    -0.0014
+   ],
+   "node": "j.shoulder_r"
+  },
+  "elbow_r": {
+   "parent": "shoulder_r",
+   "pivot_world_m": [
+    -0.2097,
+    1.1213,
+    -0.0097
+   ],
+   "node": "j.elbow_r"
+  },
+  "wrist_r": {
+   "parent": "elbow_r",
+   "pivot_world_m": [
+    -0.2445,
+    0.8817,
+    0.0395
+   ],
+   "node": "j.wrist_r"
+  }
+ },
+ "rotation_axes": "world-aligned at rest. +X: trunk/neck flexion, knee flexion, hip/shoulder extension (negative X = hip/shoulder/elbow flexion). +Z: left limb abduction (right limb negative Z).",
+ "suggested_limits_deg": {
+  "hip": {
+   "x": [
+    -120,
+    20
+   ],
+   "z": [
+    -45,
+    30
+   ]
+  },
+  "knee": {
+   "x": [
+    0,
+    140
+   ]
+  },
+  "ankle": {
+   "x": [
+    -30,
+    45
+   ]
+  },
+  "shoulder": {
+   "x": [
+    -60,
+    180
+   ],
+   "z": [
+    -10,
+    170
+   ]
+  },
+  "elbow": {
+   "x": [
+    -145,
+    0
+   ]
+  },
+  "wrist": {
+   "x": [
+    -70,
+    70
+   ]
+  },
+  "spine": {
+   "x": [
+    -30,
+    90
+   ],
+   "z": [
+    -35,
+    35
+   ],
+   "y": [
+    -40,
+    40
+   ]
+  },
+  "neck": {
+   "x": [
+    -50,
+    60
+   ],
+   "y": [
+    -80,
+    80
+   ],
+   "z": [
+    -40,
+    40
+   ]
+  }
+ },
+ "presets": {
+  "rest": {
+   "euler_deg": {},
+   "root_offset_m": [
+    0,
+    0,
+    0
+   ],
+   "duration_s": 0.8
+  },
+  "arms_raised": {
+   "euler_deg": {
+    "shoulder_l": [
+     0,
+     0,
+     150
+    ],
+    "shoulder_r": [
+     0,
+     0,
+     -150
+    ],
+    "elbow_l": [
+     0,
+     0,
+     0
+    ]
+   },
+   "root_offset_m": [
+    0,
+    0,
+    0
+   ],
+   "duration_s": 0.8
+  },
+  "reach_forward": {
+   "euler_deg": {
+    "shoulder_l": [
+     -90,
+     0,
+     0
+    ],
+    "shoulder_r": [
+     -90,
+     0,
+     0
+    ],
+    "elbow_l": [
+     -10,
+     0,
+     0
+    ],
+    "elbow_r": [
+     -10,
+     0,
+     0
+    ],
+    "spine": [
+     12,
+     0,
+     0
+    ]
+   },
+   "root_offset_m": [
+    0,
+    0,
+    0
+   ],
+   "duration_s": 0.8
+  },
+  "squat": {
+   "euler_deg": {
+    "hip_l": [
+     -105,
+     0,
+     0
+    ],
+    "hip_r": [
+     -105,
+     0,
+     0
+    ],
+    "knee_l": [
+     115,
+     0,
+     0
+    ],
+    "knee_r": [
+     115,
+     0,
+     0
+    ],
+    "ankle_l": [
+     -25,
+     0,
+     0
+    ],
+    "ankle_r": [
+     -25,
+     0,
+     0
+    ],
+    "spine": [
+     25,
+     0,
+     0
+    ],
+    "shoulder_l": [
+     -70,
+     0,
+     0
+    ],
+    "shoulder_r": [
+     -70,
+     0,
+     0
+    ]
+   },
+   "root_offset_m": [
+    0,
+    -0.5661,
+    -0.3718
+   ],
+   "duration_s": 0.8
+  },
+  "sit": {
+   "euler_deg": {
+    "hip_l": [
+     -90,
+     0,
+     0
+    ],
+    "hip_r": [
+     -90,
+     0,
+     0
+    ],
+    "knee_l": [
+     90,
+     0,
+     0
+    ],
+    "knee_r": [
+     90,
+     0,
+     0
+    ],
+    "ankle_l": [
+     0,
+     0,
+     0
+    ],
+    "spine": [
+     8,
+     0,
+     0
+    ]
+   },
+   "root_offset_m": [
+    0,
+    -0.4447,
+    -0.4513
+   ],
+   "duration_s": 0.8
+  },
+  "stride": {
+   "euler_deg": {
+    "hip_l": [
+     -30,
+     0,
+     0
+    ],
+    "knee_l": [
+     8,
+     0,
+     0
+    ],
+    "ankle_l": [
+     -8,
+     0,
+     0
+    ],
+    "hip_r": [
+     15,
+     0,
+     0
+    ],
+    "knee_r": [
+     35,
+     0,
+     0
+    ],
+    "ankle_r": [
+     10,
+     0,
+     0
+    ],
+    "shoulder_l": [
+     20,
+     0,
+     0
+    ],
+    "shoulder_r": [
+     -25,
+     0,
+     0
+    ],
+    "elbow_r": [
+     -25,
+     0,
+     0
+    ],
+    "elbow_l": [
+     -15,
+     0,
+     0
+    ]
+   },
+   "root_offset_m": [
+    0,
+    -0.0865,
+    0.0192
+   ],
+   "duration_s": 0.8
+  },
+  "bend_forward": {
+   "euler_deg": {
+    "spine": [
+     55,
+     0,
+     0
+    ],
+    "hip_l": [
+     -35,
+     0,
+     0
+    ],
+    "hip_r": [
+     -35,
+     0,
+     0
+    ],
+    "neck": [
+     10,
+     0,
+     0
+    ],
+    "shoulder_l": [
+     -10,
+     0,
+     0
+    ],
+    "shoulder_r": [
+     -10,
+     0,
+     0
+    ]
+   },
+   "root_offset_m": [
+    0,
+    -0.1481,
+    -0.4718
+   ],
+   "duration_s": 0.8
+  },
+  "head_turn": {
+   "euler_deg": {
+    "neck": [
+     0,
+     60,
+     0
+    ]
+   },
+   "root_offset_m": [
+    0,
+    0,
+    0
+   ],
+   "duration_s": 0.8
+  },
+  "lateral_bend": {
+   "euler_deg": {
+    "spine": [
+     0,
+     0,
+     -25
+    ]
+   },
+   "root_offset_m": [
+    0,
+    0,
+    0
+   ],
+   "duration_s": 0.8
+  }
+ },
+ "animation_names": [
+  "pose.rest",
+  "pose.arms_raised",
+  "pose.reach_forward",
+  "pose.squat",
+  "pose.sit",
+  "pose.stride",
+  "pose.bend_forward",
+  "pose.head_turn",
+  "pose.lateral_bend"
+ ],
+ "notes": [
+  "Rigid bones, skinned muscles. Bones never deform; muscles blend between segments around each joint. No muscle volume preservation, no collision, no contraction.",
+  "Joint centres are estimated from bone-end geometry, not measured. Hands and feet are single segments (no finger or toe motion). Scapula and clavicle follow the trunk.",
+  "Muscles that cross the hip or shoulder bridge between pelvis, trunk and limb by height and lateral position, so extreme poses (over 120 deg) show stretching."
+ ],
+ "credit": {
+  "text": "Motion mode model: Ecorche by Charleeh (https://github.com/Charleeh/ecorche), CC BY-SA 4.0. Built from BodyParts3D (c) The Database Center for Life Science, CC BY 4.0, and Z-Anatomy by Gauthier Kervyn, CC BY-SA 4.0. Rig, skinning weights and poses added by MYE_N; this derivative is also CC BY-SA 4.0. Not a medical device.",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_files": [
+   "https://raw.githubusercontent.com/Charleeh/ecorche/main/model/ecorche.meshopt.glb"
+  ],
+  "nc_parts": "none (sources are BodyParts3D and Z-Anatomy only)",
+  "full_attribution": "https://github.com/Charleeh/ecorche/blob/main/ATTRIBUTION.md"
+ }
+}
