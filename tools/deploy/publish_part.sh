@@ -41,6 +41,57 @@ mapfile -t FILES < <(cut -f2 "$NUMFILE")
 [ "${#FILES[@]}" -gt 0 ] || die "no PDFs in $SRC"
 say "lessons   : ${#FILES[@]} (numbered by meta.lesson)"
 
+# 1b. every delivered PDF must be the bytes the delivering lane reported. A rebuild from a
+# stale copy is indistinguishable from the new one until a student reads the page, so when a
+# manifest of expected sha256 is present this refuses on any mismatch, any missing entry, and
+# any file the manifest does not name. Sources, in order: $MYE_EXPECT_SHAS, then
+# $SRC/sha256.json, then $SRC/HASHES.txt (the kit's `sha256  name` form). With none of the
+# three, the run says so in one line instead of pretending it checked; MYE_REQUIRE_SHAS=1
+# turns that line into a refusal.
+python3 - "$SRC" "${FILES[@]}" <<'PYSHAS' || die "a delivered lesson is not the bytes the lane reported"
+import hashlib, json, os, re, sys
+src, files = sys.argv[1], sys.argv[2:]
+cand = [os.environ.get("MYE_EXPECT_SHAS"), os.path.join(src, "sha256.json"),
+        os.path.join(src, "HASHES.txt")]
+path = next((c for c in cand if c and os.path.isfile(c)), None)
+if not path:
+    if os.environ.get("MYE_REQUIRE_SHAS") == "1":
+        print("REFUSED: MYE_REQUIRE_SHAS=1 and no sha256 manifest was given"); sys.exit(1)
+    print("shas      : NO MANIFEST - %d file(s) unverified; a stale rebuild would pass this run"
+          % len(files)); sys.exit(0)
+want = {}
+raw = open(path, encoding="utf-8").read()
+if path.endswith(".json"):
+    j = json.loads(raw)
+    if isinstance(j, dict) and "lessons" in j: j = j["lessons"]
+    if isinstance(j, dict):
+        for k, v in j.items():
+            if k and v: want[os.path.basename(str(k))] = str(v).lower()
+    else:
+        for x in j:
+            k = x.get("name") or x.get("file"); v = x.get("sha256")
+            if k and v: want[os.path.basename(str(k))] = str(v).lower()
+else:
+    for ln in raw.splitlines():
+        m = re.match(r"\s*([0-9a-f]{64})\s+\*?(.+?)\s*$", ln, re.I)
+        if m: want[os.path.basename(m.group(2))] = m.group(1).lower()
+if not want:
+    print("REFUSED: %s names no sha256 to check against" % path); sys.exit(1)
+bad = []
+for f in files:
+    b = os.path.basename(f)
+    got = hashlib.sha256(open(f, "rb").read()).hexdigest()
+    w = want.get(b)
+    if not w: bad.append("%s is not named in %s" % (b, os.path.basename(path)))
+    elif w != got: bad.append("%s is %s, the manifest says %s" % (b, got[:12], w[:12]))
+if bad:
+    print("REFUSED: %d of %d delivered file(s) are not what the lane reported:" % (len(bad), len(files)))
+    for x in bad[:20]: print("  " + x)
+    sys.exit(1)
+print("shas      : %d file(s) match %s" % (len(files), os.path.basename(path)))
+PYSHAS
+[ $? -eq 0 ] || exit 1
+
 python3 - "$MIN_PAGES" "${FILES[@]}" <<'PY'
 import re, subprocess, sys
 mn = float(sys.argv[1]); files = sys.argv[2:]
