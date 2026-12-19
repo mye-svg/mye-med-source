@@ -326,6 +326,21 @@ if ! python3 "$HERE/check_backup_files.py" --tree "$TREE"; then
   echo "DEPLOY REFUSED: a backup-shaped file is in the tree (named above)"; exit 36
 fi
 
+# The door for the copy-merged part documents (19 Dec, from main). publish_gate.py takes the packs
+# DIRECTORY, walks every pack under it and refuses the whole tree on one failure: check A, a part
+# document that copied its members from another part, refuses; check B, an abridged member standing
+# beside full ones, reports and does not refuse. It reads and hashes every member, so it belongs
+# here and nowhere else - half a second on 17 packs, minutes on two thousand, which is fine for a
+# deploy and impossible for a pre-commit hook. Until this door exists the 1,366 copy-merged
+# documents can grow and only the next census would say so.
+if [ ! -f "$HERE/publish_gate.py" ]; then
+  echo "DEPLOY REFUSED: tools/deploy/publish_gate.py is missing, so the part-document door cannot run (exit 37)"
+  exit 37
+fi
+if ! python3 "$HERE/publish_gate.py" "$TREE/packs"; then
+  echo "DEPLOY REFUSED: publish_gate refused the tree (the pack and member are named above)"; exit 38
+fi
+
 if [ "$STAGE" = "gates" ]; then
   run_gates
   echo "STAGE gates: every check in pages_deploy.sh passed, nothing uploaded"
