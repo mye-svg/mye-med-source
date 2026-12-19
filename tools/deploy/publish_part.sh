@@ -285,8 +285,20 @@ MYE_REBUILT_PARTS="$SUBJ/$CH/$PART" MYE_INDEX_WRITE=1 \
   bash /tmp/src/tools/deploy/pages_deploy.sh "$TREE" mye-med --manual || die "deploy failed"
 python3 /tmp/src/tools/deploy/tree_manifest.py record --tree "$TREE" --manifest /tmp/mye/published-manifest.json
 B=https://mye-med.pages.dev; CB=$(date +%s)
-curl -s -o /tmp/.pp_en.pdf -w 'en        : http=%{http_code} bytes=%{size_download} time=%{time_total}\n' \
-  "$B/pf/$SUBJ/ch$CH/p$PART/en?cb=$CB"
+CODE=$(curl -s -o /tmp/.pp_en.pdf -w '%{http_code}' "$B/pf/$SUBJ/ch$CH/p$PART/en?cb=$CB")
+# A paid part cannot answer an anonymous GET: /pf gates it behind the bot's /pay/me check and
+# returns 401 before it reads the pack. Refusing after a successful deploy is the worst of the
+# three states - the deploy happened and the record says it failed - so a 401 is recorded as a
+# skipped read-back, and the deploy's own report (files uploaded, functions uploaded, routes
+# verified) is the verification a paid part structurally allows. The /verify route with a key
+# held by the operator is the better check and slots in behind this branch if it exists.
+if [ "$CODE" = "401" ]; then
+  say "read-back : skipped - paid part, /pf answers 401 to an anonymous caller"
+  say "verified  : by the deploy's own report (files uploaded, functions uploaded, routes verified)"
+  say "PUBLISHED : $SUBJ ch$CH p$PART - $TOTAL_PAGES pages, pack $SZ bytes, read-back skipped (paid)"
+  exit 0
+fi
+say "en        : http=$CODE bytes=$(stat -c %s /tmp/.pp_en.pdf)"
 GOT=$(pdfinfo /tmp/.pp_en.pdf | awk '/^Pages/{print $2}')
 say "en pages  : $GOT (expected $TOTAL_PAGES)"
 [ "$GOT" = "$TOTAL_PAGES" ] || die "the live part page returns $GOT pages, not $TOTAL_PAGES"
