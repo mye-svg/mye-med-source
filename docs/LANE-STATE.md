@@ -373,3 +373,36 @@ The anat single held item stays as it is - that one is real (an1|The anatomical 
 phys 5,897 | anat 4,990 | bio 4,359 | micro 3,503 | community 2,669 | imed 2,716 | pharm 2,770.
 Every one placed with its index row in the same push and its served sha checked against the file that
 was meant to ship.
+
+## Bank coverage, restated in lessons (19 Dec 23:26) - THE WORD "COVERED" IS RETIRED
+
+A bank is not covered because its subject has a row. Measured by extracting the lesson PDFs out of
+each part's own pack and comparing them to the l values in its bank:
+
+  subject    lessons covered / exist   items pointing at a lesson that does not exist   parts
+  bio            343 / 343                          1,440                                33 (15 parts)
+  ctsurg         126 / 126                          1,080                                30 (18 parts)
+  pharm          345 / 345                              0                                22
+  micro          154 / 154 measured                     0                                11 measured; 11 packs carry no lessons.json
+  anat           383 / 387                              0                                23
+  phys           395 / 463                              0                                33
+  imed           304 / 446                              0                                40
+  community      100 / 250                              0                                15
+  derm           120 / 318                              0                                30
+
+TWO SHAPES, NOT ONE:
+- UNDER-COVERAGE: lessons exist and the bank asks about a fraction - derm 198, community 150, imed
+  142, phys 68, anat 4. derm's 198 was independently reached by the qbank lane, which is the check
+  that the method is right.
+- OVER-HOLD: the bank's lesson numbers point at lessons the part does not have - bio 1,440 items
+  across 15 parts, ctsurg 1,080 across 18. bio is the worst ratio in the table and nobody had looked.
+
+THE MORNING'S SINGLE QUESTION: for one part, fetch the lesson PDFs, count how many lessons actually
+exist, and compare that to BOTH the catalogue list and the bank's l range. Three numbers, one part.
+The family resolves from that, and it is the same question for all of them rather than four.
+
+THE RULE: report a bank as "live, N items, covering X of Y lessons". Never "covered" on a part count.
+micro's eleven unmeasured parts are a measurement gap and no number is quoted for them.
+
+Banks live at 23:25, deployment 13d65011: phys 5,897 | anat 4,990 | bio 4,359 | micro 3,503 |
+community 2,669 | imed 2,716 | pharm 2,770 | ctsurg 1,730 | derm 1,392.
