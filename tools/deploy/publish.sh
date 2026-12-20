@@ -459,6 +459,10 @@ if [ "$STAGE" = "gates" ]; then
       done
     fi
   fi
+  # 20 Dec 2026: the reader is static-first (/rd before /pf), so the run that writes a pack must
+  # also write that part's /rd file, or a student keeps opening the previous build. This runs
+  # before the gates so the /rd gate checks what this run would ship.
+  gate_run sync_rd_static python3 "$HERE/sync_rd_static.py" --tree "$MIRROR" | sed 's/^/RD: /'
   if ! MYE_NO_MERGE=1 MYE_PUBLISH_RUN=1 bash "$HERE/pages_deploy.sh" "$MIRROR" mye-med --gates-only; then
     echo "PUBLISH REFUSED: a pages_deploy gate failed (see above)"
     exit 20
