@@ -297,6 +297,36 @@ async function onRequestInner(context) {
   const url = new URL(context.request.url);
   const rest = url.pathname.replace(/^\/pf\//, '');
   const parts = rest.split('/');
+  // 20 Dec 2026: a paid subject's lesson index had no door. _redirects sends
+  // /packs/index/<paid>.json to the blocked page for everyone, paying or not, because a
+  // redirect cannot be conditional; and the /packs Function refuses every paid path rather
+  // than admitting a paying caller. This route serves that one JSON through the same paid
+  // check every part PDF already uses below - paidParts(), paidSections() and
+  // isActive(callerToken()) - so there is one implementation of "is this caller paying",
+  // not a second one that might disagree. A free subject is a 404 here: its index is static
+  // and this route is not the way to it.
+  if (parts.length === 2 && String(parts[1]).toLowerCase() === '__index') {
+    const s2 = String(parts[0]).toLowerCase();
+    if (!/^[a-z0-9_-]+$/.test(s2)) return new Response('not found', { status: 404 });
+    const paidIdx = await paidParts(context, url);
+    const secsIdx = await paidSections(context.env);
+    if (!paidIdx || !secsIdx) {
+      return new Response(JSON.stringify({ ok: false, error: 'gate_unavailable' }), {
+        status: 503, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'retry-after': '60' }
+      });
+    }
+    if (!(paidIdx.has(s2) || secsIdx.has(s2))) return new Response('not found', { status: 404, headers: { 'cache-control': 'no-store' } });
+    if (!(await isActive(callerToken(context.request, url)))) return paywallDenied();
+    let ir = null;
+    try { ir = await context.env.ASSETS.fetch(new URL('/packs/index/' + s2 + '.json', url.origin).toString()); } catch (e) { ir = null; }
+    if (!ir || !ir.ok) return new Response('not found', { status: 404, headers: { 'cache-control': 'no-store' } });
+    const ih = new Headers();
+    ih.set('content-type', 'application/json; charset=utf-8');
+    ih.set('cache-control', 'private, max-age=300, must-revalidate');
+    ih.set('vary', 'authorization');
+    ih.set('x-content-type-options', 'nosniff');
+    return new Response(ir.body, { status: 200, headers: ih });
+  }
   if (parts.length < 4) return new Response('not found', { status: 404 });
   const subj = parts[0];
   const ch = parts[1].replace(/^ch/i, '');
