@@ -698,3 +698,29 @@ run by publish.sh's merge stage) is what regenerates it.
 5. Regenerate index-core: 206 "lessons" titles, 1,161 generic part names, null page metadata.
 6. The 25 MiB / /pf capacity question: how many parts need the /pf route, what the daily request cap is,
    and at what number of served parts it is hit.
+
+## DEPLOYED (20 Dec 02:17): 84afe0e7, AND HOW THE UPLOAD GOT THROUGH
+
+Production now serves js/app.js f8e0d924 (was 8f0cb153). Deployment 84afe0e7, wrangler exit 0.
+
+HOW: the first wrangler run was killed at 115 s inside the file transfer. The RETRY exited 0 in 94 s,
+because Cloudflare keeps the blobs the first run already uploaded and the second run sends only the
+remainder. So an 18,000-file upload that cannot fit in one call can be finished by simply running it
+again - no flags, no bypass, no smaller tree. Worth remembering: it looks like a failure and it is
+half a success.
+
+Detached processes do not survive here: nohup/setsid children are killed the moment the bash call
+returns. The upload has to be a foreground call, retried.
+
+LIVE AND PROVED from outside after the deploy:
+  /js/app.js               f8e0d924 (the paywall fallback and the token removal)
+  /kit/lane-starter.zip    200, 5,775,588 bytes
+  /pf/msk/__index          401 {"ok":false,"error":"paid"} - the paid door, refusing anonymous
+  /packs/index/msk.json    302 -> /blocked.html
+  /blocked                 200
+  /packs/index/pgsurgonc.json  200, 27,589 bytes, 10 parts, 91 lesson rows
+
+IN THIS DEPLOY: practical bundle (2,060 parts, 36,898 cards), pat-ch4-p1 (16 lessons), the /kit starter,
+the paywall, the physiology reconciliation, the duplicate removal, /rd/pat/ch4/p1.pdf -> /pf 302.
+NOT in it: phys-ch2-p1 (held on instruction), and the six lane-A packs (metab ch1-p2/p3, metab ch2-p1,
+int-med ch1-p1/p3, pginfcontrol ch1-p1) which are on disk unmerged.
