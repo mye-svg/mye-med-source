@@ -272,8 +272,19 @@ fi
 # every visitor, so this writes it into a static file the app reads from the HTTP cache. It fails
 # soft on a single unreachable source and refuses only when every source failed with nothing to
 # fall back on.
+# 21 Dec 2026: remote-config is a refresh, not a change. When bot, pay and auth are all unreachable
+# from this host - they answer Cloudflare 1027 to it - the refresh cannot be written, and refusing
+# the whole deploy holds back content that has nothing to do with it. MYE_ALLOW_STALE_REMOTE_CONFIG=1
+# keeps the config that is already live, says so with the timestamp, and lets the deploy continue.
+# It cannot be silent: the run prints it, and the deploy notes must record it.
 if ! gate_run gen_remote_config python3 "$HERE/gen_remote_config.py" --tree .; then
-  echo "PUBLISH REFUSED: remote-config.json could not be written (every source failed)"; exit 32
+  if [ "${MYE_ALLOW_STALE_REMOTE_CONFIG:-0}" = "1" ] && [ -f "./remote-config.json" ]; then
+    echo "REMOTE CONFIG NOT REFRESHED (MYE_ALLOW_STALE_REMOTE_CONFIG=1) at $(date -u '+%Y-%m-%dT%H:%M:%SZ'):"
+    echo "  bot, pay and auth were unreachable from this host; the snapshot already live is kept."
+    echo "  This deploy changes no bot, pay or auth configuration. Record this in the deploy notes."
+  else
+    echo "PUBLISH REFUSED: remote-config.json could not be written (every source failed)"; exit 32
+  fi
 fi
 
 # 20 Dec 2026: 500 cards sit in practical/data.json with no shard - a real harm, owned by the
