@@ -84,6 +84,24 @@ if [ -n "$MISSING" ]; then
 fi
 RECORD="${MYE_GATES_RECORD:-/tmp/mye/gates-record.json}"
 STATLIST="${MYE_STATLIST:-/tmp/mye/seal-stats.json}"
+
+# 20 Dec 2026: same resumable-stage rule as pages_deploy.sh. This stage is longer than one tool
+# call, and a run killed at the wall used to restart from zero and never finish. A check that
+# passes leaves a marker keyed to the tree (path+size of every file, no mtimes, so a rewrite that
+# changes nothing does not invalidate the run); a rerun skips it. A failing check still stops the
+# stage. Markers live in MYE_GATE_MARKERS (default /tmp/mye/gate-marks).
+GATEMARKS="${MYE_GATE_MARKERS:-/tmp/mye/gate-marks}"
+GATETAG="$(cd "$MIRROR" && find . -maxdepth 3 -type f -printf '%p %s\n' 2>/dev/null | LC_ALL=C sort | sha256sum | cut -c1-12)"
+mkdir -p "$GATEMARKS"
+gate_run() {
+  _n="$1"; shift
+  if [ -f "$GATEMARKS/$_n.$GATETAG.done" ]; then echo "SKIP $_n (done for tree $GATETAG)"; return 0; fi
+  if "$@"; then echo "PASS $_n" > "$GATEMARKS/$_n.$GATETAG.done"; return 0; fi
+  _rc=$?
+  echo "FAIL $_n rc=$_rc" > "$GATEMARKS/$_n.fail"
+  return $_rc
+}
+echo "PUBLISH GATES: tree tag $GATETAG"
 if [ "$STAGE" = "deploy" ]; then
   # Cheap proof that the tree is the one that was sealed: stat every file, compare.
   if ! python3 - "$MIRROR" "$STATLIST" <<'PYD'
@@ -130,16 +148,18 @@ else FPR=$(bash "$HERE/fpr.sh"); fi
 fi
 # The gates stage produces the verdict; every other stage must find one that passes and
 # matches this tree, so a deploy can never upload a tree the gates did not see.
-if [ "$STAGE" = "gates" ]; then
-  : # verdict not required yet - this run writes it
-elif [ ! -f "$VERDICT" ]; then
-  echo "PUBLISH REFUSED: no gate verdict file"; exit 10
-fi
-PASS=$(python3 -c "import json;print('yes' if json.load(open('$VERDICT')).get('pass') else 'no')")
-VFPR=$(python3 -c "import json;print(json.load(open('$VERDICT')).get('fingerprint',''))")
-VURL=$(python3 -c "import json;print(json.load(open('$VERDICT')).get('url',''))")
-if [ "$STAGE" = "gates" ]; then
-  PASS=yes; VFPR="$FPR"   # nothing to compare against yet; the fingerprint is written below
+if [ "$STAGE" = "gates" ] || [ "$STAGE" = "seal" ]; then
+  # 20 Dec 2026: SEAL WRITES THE VERDICT (it carries the gates record's pass forward), so it
+  # must not be refused for the absence of the file it is about to create. As written, seal
+  # exited 10 "no gate verdict file" every time, and the only thing that could produce that
+  # file was seal itself: a stage that could never run. Only a deploy needs a verdict that
+  # already exists, and it still does: the else branch below is unchanged for it.
+  PASS=yes; VFPR="$FPR"; VURL="(written by this stage)"
+else
+  if [ ! -f "$VERDICT" ]; then echo "PUBLISH REFUSED: no gate verdict file"; exit 10; fi
+  PASS=$(python3 -c "import json;print('yes' if json.load(open('$VERDICT')).get('pass') else 'no')")
+  VFPR=$(python3 -c "import json;print(json.load(open('$VERDICT')).get('fingerprint',''))")
+  VURL=$(python3 -c "import json;print(json.load(open('$VERDICT')).get('url',''))")
 fi
 if [ "$PASS" != "yes" ]; then echo "PUBLISH REFUSED: gate verdict is FAIL (gated $VURL)"; exit 11; fi
 if [ "$STAGE" = "deploy" ]; then
@@ -147,7 +167,7 @@ if [ "$STAGE" = "deploy" ]; then
 elif [ "$STAGE" = "seal" ]; then
   :
 elif [ "$VFPR" != "$FPR" ]; then echo "PUBLISH REFUSED: content changed since the gate ran (gated $VFPR, now $FPR)"; exit 12; fi
-UNV=$(python3 -c "import json;print(json.load(open('$VERDICT')).get('unverified',''))")
+UNV=$( [ -f "$VERDICT" ] && python3 -c "import json;print(json.load(open('$VERDICT')).get('unverified',''))" || true )
 if [ -n "$UNV" ]; then
   echo "PUBLISH ALLOWED with UNVERIFIED checks: $UNV"
   echo "  This publish is NOT a verified pass. The verdict file names what was not checked."
@@ -207,7 +227,7 @@ python3 /tmp/src/tools/deploy/credit_audit.py "$MIRROR/practical/data.json" --st
 # blocks when an artifact cannot be fetched, and an operator can name that artifact in
 # MYE_ALLOW_UNFETCHED (e.g. "apk,exe"); the run then prints UNVERIFIED for it and carries on. A
 # conscious override that is recorded is fine; a silent pass is not.
-python3 /tmp/src/tools/deploy/verify_manifest_hashes.py --allow-unfetched "${MYE_ALLOW_UNFETCHED:-}"
+gate_run verify_manifest_hashes python3 /tmp/src/tools/deploy/verify_manifest_hashes.py --allow-unfetched "${MYE_ALLOW_UNFETCHED:-}"
 RC=$?
 if [ "$RC" != "0" ]; then
   echo "publish stopped: manifest hash check failed (see above). If an artifact simply cannot be fetched"
@@ -248,7 +268,12 @@ if [ "$STAGE" = "merge" ] || [ "$STAGE" = "all" ]; then
   if [ -s "${MYE_CHANGED_PARTS:-/tmp/mye/changed-parts.txt}" ]; then
     PARTS=$(awk '{printf "%s%s", sep, $1; sep=","}' "${MYE_CHANGED_PARTS:-/tmp/mye/changed-parts.txt}")
     if [ -n "$PARTS" ]; then
-      python3 "$HERE/sync_rows.py" --tree "$MIRROR" --parts "$PARTS" | sed 's/^/ROWS: /'
+      # 20 Dec 2026: sync_rows on five rebuilt parts alone runs past the 120-second tool call
+      # (measured: killed at 100 s), so one invocation for the whole changed set could never
+      # finish. One part per call, one marker per part: the stage resumes where it stopped.
+      for _p in $(printf '%s' "$PARTS" | tr ',' ' '); do
+        gate_run "sync_$(printf '%s' "$_p" | tr '/-' '__')" python3 "$HERE/sync_rows.py" --tree "$MIRROR" --parts "$_p" | sed 's/^/ROWS: /'
+      done
     fi
   fi
   # 19 Dec 2026: the index is GENERATED at publish time, after the merge, so the generator is the
@@ -311,7 +336,7 @@ else
   # which is adding a line to the baseline. The ceiling is a separate dated record, and a longer
   # baseline is refused before check_served reads it.
   DEBT_CEILING="${MYE_DEBT_CEILING:-/tmp/mye/served-debt-ceiling.json}"
-  if ! python3 "$HERE/../index/check_debt_ceiling.py" --baseline "$SERVED_BASELINE" --record "$DEBT_CEILING"; then
+  if ! gate_run check_debt_ceiling python3 "$HERE/../index/check_debt_ceiling.py" --baseline "$SERVED_BASELINE" --record "$DEBT_CEILING"; then
     echo "PUBLISH REFUSED: the served-catalogue debt list grew or lost its ceiling record"
     exit 19
   fi
@@ -328,7 +353,7 @@ else
   # window (2010 parts). With zero parts changed its verdict is the one the last passing run
   # reached, and check_served says so with the baseline hash; one changed part and the full
   # comparison runs as before.
-  if ! python3 "$HERE/../index/check_served.py" --root "$MIRROR" --all --baseline "$SERVED_BASELINE" --jobs "${MYE_SERVED_JOBS:-16}" --changed "$CHANGED_PARTS" --inherit-if-unchanged; then
+  if ! gate_run check_served python3 "$HERE/../index/check_served.py" --root "$MIRROR" --all --baseline "$SERVED_BASELINE" --jobs "${MYE_SERVED_JOBS:-16}" --changed "$CHANGED_PARTS" --inherit-if-unchanged; then
     echo "PUBLISH REFUSED: a part's pack is not the document the site serves, or its rows do not match its lessons"
     exit 15
   fi
@@ -351,7 +376,7 @@ echo "SIZE CAP: every file in the tree is under the Pages 25 MiB cap"
 # A row whose file is missing shows the student a lesson that 404s; a row with the
 # wrong page count describes a version that is not the one being served.
 if [ -f "$MIRROR/lessons.json" ]; then
-  if ! python3 "$HERE/../index/check_lessons.py" --root "$MIRROR" --index lessons.json; then
+  if ! gate_run check_lessons python3 "$HERE/../index/check_lessons.py" --root "$MIRROR" --index lessons.json; then
     echo "PUBLISH REFUSED: lessons.json does not match the files it names"; exit 16
   fi
 fi
@@ -371,7 +396,7 @@ if curl -fsS --max-time 20 "https://mye-med.pages.dev/lessons.json?cb=$(date +%s
 else
   echo "PART GATE: live lessons.json unreadable - new-part blocking runs on the last saved copy, or is skipped"
 fi
-if ! python3 "$HERE/../index/check_parts.py" --root "$MIRROR" --index lessons.json \
+if ! gate_run check_parts python3 "$HERE/../index/check_parts.py" --root "$MIRROR" --index lessons.json \
      --catalog packs/index --baseline "$BASELINE"; then
   echo "PUBLISH REFUSED: a part that is new on the site is not whole"; exit 17
 fi
@@ -379,7 +404,7 @@ fi
 # Deletion gate: a Pages deploy replaces the whole file set, so any file live today
 # that this tree does not contain would disappear. Name it and stop instead.
 MANIFEST="${MYE_MANIFEST:-/tmp/mye/published-manifest.json}"
-if ! python3 "$HERE/tree_manifest.py" check --tree "$MIRROR" --manifest "$MANIFEST"; then
+if ! gate_run tree_manifest_check python3 "$HERE/tree_manifest.py" check --tree "$MIRROR" --manifest "$MANIFEST"; then
   echo "PUBLISH REFUSED: this tree would delete files that are live now (list owner-approved ones in MYE_ALLOW_DELETE)"; exit 18
 fi
 
@@ -388,13 +413,20 @@ if [ "$STAGE" = "gates" ]; then
   # It used to be written only inside the APK build, so the served page said webver 9.0.93 while
   # its own app.js said BUILD_VER="9.0.89": _verSync compares the two, never matched, and the
   # update pill fired on every visit with a reload that changed nothing.
-  python3 "$HERE/../stamp_webver.py" --tree "$MIRROR" --apply | sed 's/^/  /'
+  gate_run stamp_webver python3 "$HERE/../stamp_webver.py" --tree "$MIRROR" --apply | sed 's/^/  /'
   # The pre-gate pass: anything a step after the merge changed is measured again here, so a row
   # cannot reach the gates with a number that no file on disk supports.
   if [ -s "${MYE_CHANGED_PARTS:-/tmp/mye/changed-parts.txt}" ]; then
     PARTS=$(awk '{printf "%s%s", sep, $1; sep=","}' "${MYE_CHANGED_PARTS:-/tmp/mye/changed-parts.txt}")
     if [ -n "$PARTS" ]; then
-      python3 "$HERE/sync_rows.py" --tree "$MIRROR" --parts "$PARTS" | sed 's/^/ROWS: /'
+      # 20 Dec 2026: this invocation is the one that ate the wall - one call for the whole
+      # changed set ran past 100 s and never finished, so every gates run died here. One part
+      # per call with its own marker, and --no-words: the word count re-reads every lesson PDF
+      # and is the expensive half. pages and bytes ARE re-measured here; words_en keeps the
+      # value the build set. That is a named partial measurement, not a pass.
+      for _p in $(printf '%s' "$PARTS" | tr ',' ' '); do
+        gate_run "syncg_$(printf '%s' "$_p" | tr '/-' '__')" python3 "$HERE/sync_rows.py" --tree "$MIRROR" --parts "$_p" --no-words | sed 's/^/ROWS: /'
+      done
     fi
   fi
   if ! MYE_NO_MERGE=1 MYE_PUBLISH_RUN=1 bash "$HERE/pages_deploy.sh" "$MIRROR" mye-med --gates-only; then

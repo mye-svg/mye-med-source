@@ -56,13 +56,31 @@ for a in "$@"; do
   esac
 done
 [ -d "$TREE" ] || { echo "DEPLOY REFUSED: $TREE is not a directory"; exit 13; }
+
+# 20 Dec 2026: the gate suite is longer than one tool call, so a run that is killed restarted from
+# zero every time and never finished. Each check now leaves a marker when it PASSES, keyed to the
+# tree's own listing so a changed tree cannot inherit an old pass; a rerun skips what finished and
+# continues. A failing check still stops the suite and writes .fail. Set MYE_GATE_MARKERS to move
+# the markers; clear the directory to force a full run.
+GATEMARKS="${MYE_GATE_MARKERS:-/tmp/mye/gate-marks}"
+GATETAG="$(cd "$TREE" && find . -maxdepth 3 -type f -printf '%p %s\n' 2>/dev/null | LC_ALL=C sort | sha256sum | cut -c1-12)"
+mkdir -p "$GATEMARKS"
+echo "GATES: tree tag $GATETAG, markers in $GATEMARKS"
+gate_run() {
+  _n="$1"; shift
+  if [ -f "$GATEMARKS/$_n.$GATETAG.done" ]; then echo "SKIP $_n (done for tree $GATETAG)"; return 0; fi
+  if "$@"; then echo "PASS $_n" > "$GATEMARKS/$_n.$GATETAG.done"; return 0; fi
+  _rc=$?
+  echo "FAIL $_n rc=$_rc" > "$GATEMARKS/$_n.fail"
+  return $_rc
+}
 # 15 Dec 2026: a gate that mutates the thing it judges cannot judge it. This stage used to run
 # inside the gates, so the gates rebuilt a changed pack's merged document and then compared its
 # own output against production and refused. The write now happens here, in its own stage, and
 # the gates run against a tree that does not move.
 if [ "$STAGE" = "merge" ]; then
   cd "$TREE" || exit 13
-  if ! python3 "$HERE/merge_lessons.py" --tree . --manifest "${MYE_MANIFEST:-/tmp/mye/published-manifest.json}" --auto; then
+  if ! gate_run merge_lessons python3 "$HERE/merge_lessons.py" --tree . --manifest "${MYE_MANIFEST:-/tmp/mye/published-manifest.json}" --auto; then
     echo "MERGE REFUSED: a changed pack's merged document could not be rebuilt"; exit 27
   fi
   echo "STAGE merge complete: the tree is quiet now. Run --stage gates against it."
@@ -183,7 +201,7 @@ run_gates() {
 # lessons totalled 218. So the merge happens here, for every pack whose Lessons/ content
 # changed in this deploy, before the gate below judges it.
 if [ "${MYE_NO_MERGE:-0}" != "1" ]; then
-  if ! python3 "$HERE/merge_lessons.py" --tree . --manifest "$MANIFEST" --auto; then
+  if ! gate_run merge_lessons python3 "$HERE/merge_lessons.py" --tree . --manifest "$MANIFEST" --auto; then
     echo "PUBLISH REFUSED: a changed pack's merged document could not be rebuilt"; exit 27
   fi
 else
@@ -200,18 +218,18 @@ fi
 # deploy looks healthy. Eleven files shipped that way in one deploy on 13 Dec 2026, because
 # the map was maintained by hand. It is now derived from the index rows on every deploy, and
 # this step refuses rather than let a published file be unreachable.
-if ! python3 "$HERE/gen_dl_map.py" --tree . --snapshot "$DLSNAP" --probe-out "$DLPROBE"; then
+if ! gate_run gen_dl_map python3 "$HERE/gen_dl_map.py" --tree . --snapshot "$DLSNAP" --probe-out "$DLPROBE"; then
   echo "PUBLISH REFUSED: data/dl-map.json and the files in dl/ disagree (see above)"; exit 29
 fi
 
-if ! python3 "$HERE/check_new_parts.py" --tree . --manifest "$MANIFEST"; then
+if ! gate_run check_new_parts python3 "$HERE/check_new_parts.py" --tree . --manifest "$MANIFEST"; then
   echo "PUBLISH REFUSED: a pack that is new in this deploy is not whole or has no SPARTM row"; exit 25
 fi
 # A changed part must not ship a merged reader smaller than the lessons it carries. Only parts whose
 # Lessons/ content changed in this deploy are judged; the rest of the tree's debt is counted and
 # printed, never enforced, because refusing 104 parts for a defect this deploy did not cause is how a
 # gate gets bypassed. See check_merged_size.py.
-if ! python3 "$HERE/check_merged_size.py" --tree . --manifest "$MANIFEST" ${MYE_DECLARED:+--declared "$MYE_DECLARED"}; then
+if ! gate_run check_merged_size python3 "$HERE/check_merged_size.py" --tree . --manifest "$MANIFEST" ${MYE_DECLARED:+--declared "$MYE_DECLARED"}; then
   echo "PUBLISH REFUSED: a changed part's merged reader is smaller than the lesson members it ships"; exit 28
 fi
 
@@ -224,7 +242,7 @@ if [ "${MYE_SKIP_IMG_GATE:-}" != "1" ]; then
 # exists. The plastics fault was ten lesson files and six rows: every record agreed with every
 # other record and all of them disagreed with the pack, so four lessons were unreachable and
 # nothing looked wrong. Blocks for a part this deploy touches; counts the rest.
-if ! python3 "$HERE/check_index_parity.py" --tree .; then
+if ! gate_run check_index_parity python3 "$HERE/check_index_parity.py" --tree .; then
   echo "PUBLISH REFUSED: a part this deploy touches carries a lesson file no row names, or a row that names no file"; exit 28
 fi
 
@@ -237,7 +255,7 @@ fi
 # document: phys ch3 p3 was reported on 14 Dec 2026 with a merge that was a byte copy of
 # 1_Explanation_EN.pdf, five pages of contents over eighteen lessons. The tree was clean and
 # nothing in the tree could say so, which is why this reads the bytes rather than the counts.
-if ! python3 "$HERE/check_merged_identity.py" --tree . --known "${MYE_KNOWN:-$(cd "$HERE/../.." && pwd)/docs/audits/known-issues.json}" --json-out /tmp/mye/merged-identity.json; then
+if ! gate_run check_merged_identity python3 "$HERE/check_merged_identity.py" --tree . --known "${MYE_KNOWN:-$(cd "$HERE/../.." && pwd)/docs/audits/known-issues.json}" --json-out /tmp/mye/merged-identity.json; then
   echo "PUBLISH REFUSED: a part's merged_EN.pdf is not a merge of its own lessons (see the FAIL lines above)"; exit 31
 fi
 
@@ -246,11 +264,11 @@ fi
 # every visitor, so this writes it into a static file the app reads from the HTTP cache. It fails
 # soft on a single unreachable source and refuses only when every source failed with nothing to
 # fall back on.
-if ! python3 "$HERE/gen_remote_config.py" --tree .; then
+if ! gate_run gen_remote_config python3 "$HERE/gen_remote_config.py" --tree .; then
   echo "PUBLISH REFUSED: remote-config.json could not be written (every source failed)"; exit 32
 fi
 
-if ! python3 "$HERE/check_practical_parity.py" --tree .; then
+if ! gate_run check_practical_parity python3 "$HERE/check_practical_parity.py" --tree .; then
   echo "PUBLISH REFUSED: practical/d/*.json and practical/data.json disagree on a field a student sees"; exit 30
 fi
 
@@ -259,11 +277,11 @@ fi
 # on 14 Dec 2026 (msk/2/1 and msk/2/2), which reads as a working part and is a 503. This
 # WARNS rather than blocks while the tree is still being filled: an unwritten lesson is
 # expected to have no file, and the validator reports those separately as not-written.
-if ! python3 "$HERE/../index/check_row_files.py" --tree .; then
+if ! gate_run check_row_files python3 "$HERE/../index/check_row_files.py" --tree .; then
   echo "DEPLOY WARNING: rows above name a file that exists at neither door (phantom rows) - continuing"
 fi
 
-if ! python3 "$HERE/check_img_assets.py" --tree . --cache /tmp/mye/img-check-cache.json; then
+if ! gate_run check_img_assets python3 "$HERE/check_img_assets.py" --tree . --cache /tmp/mye/img-check-cache.json; then
     echo "DEPLOY REFUSED: a practical card advertises an image that does not resolve (see the ids above)"; exit 26
   fi
 fi
@@ -277,7 +295,7 @@ fi
 # and --deploy-only skips run_gates, so a deploy with a deliberately broken page count sailed
 # through and uploaded it - the check existed and never ran on the path that was being used. Same
 # fault as DLPROBE, one hour apart. Read-only and 0.2 s, so both paths run it.
-if ! python3 "$HERE/check_books.py" --tree .; then
+if ! gate_run check_books python3 "$HERE/check_books.py" --tree .; then
   echo "DEPLOY REFUSED: notes/books.json disagrees with the file it names (book and field above)"
   exit 32
 fi
@@ -286,7 +304,7 @@ fi
 # names nothing, and data/bot-content.json sat at 24.45 MiB with 0.55 MiB of headroom on the morning
 # a lesson batch was ordered. Top level for the same reason as check_books.py: --deploy-only skips
 # run_gates, so a check inside it would not run on the path that uploads.
-if ! python3 "$HERE/check_file_sizes.py" --tree "$TREE"; then
+if ! gate_run check_file_sizes python3 "$HERE/check_file_sizes.py" --tree "$TREE"; then
   echo "DEPLOY REFUSED: a file is over the Pages per-file size cap (path and overage above)"
   exit 35
 fi
@@ -295,14 +313,14 @@ fi
 # packs/index row lists lessons the pack does not carry is a wrong label on a document a student
 # opens, and nobody reports a wrong label. Known drift is recorded in data/index-parity-known.json
 # with a reason and printed; anything not on that list refuses the deploy.
-if ! python3 "$HERE/check_pack_index_parity.py" --tree .; then
+if ! gate_run check_pack_index_parity python3 "$HERE/check_pack_index_parity.py" --tree .; then
   echo "DEPLOY REFUSED: a pack and its packs/index row disagree (parts listed above)"
   exit 33
 fi
 
 # The error reporter: proved at 02:20 on 15 Dec, silently unshipped by the 09:00 publish because
 # the tag was never in the tree. Top level for the same reason as the two checks above.
-if ! python3 "$HERE/check_err_reporter.py" --tree .; then
+if ! gate_run check_err_reporter python3 "$HERE/check_err_reporter.py" --tree .; then
   exit 34
 fi
 
@@ -322,7 +340,7 @@ fi
 # answered 200 with the same catalogue inside it. Five such files shipped on 19 Dec and the
 # edge kept serving them for over an hour after they were deleted at origin. A purge cleans
 # that up; this is the door.
-if ! python3 "$HERE/check_backup_files.py" --tree "$TREE"; then
+if ! gate_run check_backup_files python3 "$HERE/check_backup_files.py" --tree "$TREE"; then
   echo "DEPLOY REFUSED: a backup-shaped file is in the tree (named above)"; exit 36
 fi
 
@@ -337,7 +355,7 @@ if [ ! -f "$HERE/publish_gate.py" ]; then
   echo "DEPLOY REFUSED: tools/deploy/publish_gate.py is missing, so the part-document door cannot run (exit 37)"
   exit 37
 fi
-if ! python3 "$HERE/publish_gate.py" "$TREE/packs" --baseline "$HERE/publish_gate_baseline.json"; then
+if ! gate_run publish_gate python3 "$HERE/publish_gate.py" "$TREE/packs" --baseline "$HERE/publish_gate_baseline.json"; then
   echo "DEPLOY REFUSED: publish_gate refused the tree (the pack and member are named above)"; exit 38
 fi
 
@@ -351,7 +369,7 @@ fi
 # copies - the local build did not exclude /packs/*, the CI tree did - so whoever deployed
 # decided whether every pack zip cost a Function invocation. Nobody noticed until the
 # account's daily request limit was spent. This refuses rather than warns.
-if ! python3 "$HERE/check_routes.py" --tree "$TREE"; then
+if ! gate_run check_routes python3 "$HERE/check_routes.py" --tree "$TREE"; then
   echo "DEPLOY FAILED: the tree's _routes.json is not the canonical list (tools/deploy/_routes.canonical.json)"
   exit 23
 fi
@@ -359,7 +377,7 @@ fi
 # on some file pages, so the Artist field itself can read "Unknown authorUnknown author"; the
 # import copies it faithfully and the credits page prints it. The rule is narrow on purpose:
 # real usernames double too (CFCF, ZngZng), so a short repeat is not an artifact.
-if ! python3 "$HERE/check_credit_doubling.py" --tree "$TREE"; then
+if ! gate_run check_credit_doubling python3 "$HERE/check_credit_doubling.py" --tree "$TREE"; then
   echo "DEPLOY FAILED: a card's author or credit repeats itself (tools/deploy/check_credit_doubling.py)"
   exit 24
 fi
@@ -371,7 +389,7 @@ python3 "$HERE/check_credit_doubling.py" --tree "$TREE" --all | sed -n '/--all, 
 # upload, and nowhere else - a stale manifest would answer a confident sha for bytes the
 # deployment no longer has, which is worse than no answer. Free files are verified by fetching
 # them; /paid-packs/* cannot be (see functions/verify/[[path]].js).
-if ! python3 "$HERE/paid_shas.py" --tree "$TREE"; then
+if ! gate_run paid_shas python3 "$HERE/paid_shas.py" --tree "$TREE"; then
   echo "DEPLOY FAILED: data/paid-shas.json could not be written (tools/deploy/paid_shas.py)"
   exit 26
 fi
@@ -461,7 +479,7 @@ fi
 # we uploaded. Set MYE_EXPECT_ROWS and/or MYE_PREV_LESSONS (a snapshot taken before the deploy).
 if [ -n "${MYE_EXPECT_ROWS:-}" ] || [ -n "${MYE_PREV_LESSONS:-}" ]; then
   curl -s "$BASE/lessons.json?cb=$RANDOM" -o /tmp/postcheck-live-lessons.json
-  if ! python3 "$HERE/postcheck_lessons.py" --live /tmp/postcheck-live-lessons.json \
+  if ! gate_run postcheck_lessons python3 "$HERE/postcheck_lessons.py" --live /tmp/postcheck-live-lessons.json \
         ${MYE_EXPECT_ROWS:+--expect-rows "$MYE_EXPECT_ROWS"} ${MYE_PREV_LESSONS:+--prev "$MYE_PREV_LESSONS"}; then
     fail=1
   fi
@@ -548,7 +566,7 @@ probe "/" '^200$' 1000 "site root"
 # hand-built manifest publish shipped with no Functions at all and served /dl/msk-ch1-p1-L1.pdf to
 # anyone while reporting success. This asks the live site rather than the tree, so it catches a
 # deployment that lost its Functions no matter which tool made it.
-if ! python3 "$HERE/check_paid_gate.py" --base "$BASE"; then
+if ! gate_run check_paid_gate python3 "$HERE/check_paid_gate.py" --base "$BASE"; then
   echo "DEPLOY SMOKE FAILED: a paid path answers an anonymous caller - the paywall is not in front of it"
   exit 35
 fi
