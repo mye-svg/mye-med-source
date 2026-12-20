@@ -396,6 +396,28 @@ if curl -fsS --max-time 20 "https://mye-med.pages.dev/lessons.json?cb=$(date +%s
 else
   echo "PART GATE: live lessons.json unreadable - new-part blocking runs on the last saved copy, or is skipped"
 fi
+# Member path gate (20 Dec 2026): a served lessons.json row can carry two path keys, `pdf` on the
+# real member and `en` on a path the pack never received, and make_pack resolves `en` first - so a
+# lane can replace zero members, leave every row on the old stub, and pass every structural check.
+# The 8 packs on the allowlist carry an ARABIC member that is named but absent; they are held for
+# the owner's Arabic decision and are printed as KNOWN on every run, with the list size.
+if ! gate_run member_paths python3 "$HERE/../index/check_member_paths.py" \
+     --root "$MIRROR/packs" --root "$MIRROR/paid-packs" \
+     --allowlist "$MIRROR/data/member-paths-known.json"; then
+  echo "PUBLISH REFUSED: a pack names a member its own archive does not contain"; exit 18
+fi
+# The same family, second half: a row's declared page count against pdfinfo on the packed member.
+# Off by default because 16k pdfinfo calls do not fit the deploy window; run it as its own pass
+# with MYE_PAGES_GATE=1, or over a subset with MYE_PAGES_LIMIT=<n packs>.
+if [ "${MYE_PAGES_GATE:-0}" = "1" ]; then
+  if ! gate_run member_pages python3 "$HERE/../index/check_member_paths.py" \
+       --root "$MIRROR/packs" --root "$MIRROR/paid-packs" \
+       --allowlist "$MIRROR/data/member-paths-known.json" \
+       --pages --pages-limit "${MYE_PAGES_LIMIT:-0}" --show 20; then
+    echo "PUBLISH REFUSED: a row declares a page count the member does not have"; exit 19
+  fi
+fi
+
 if ! gate_run check_parts python3 "$HERE/../index/check_parts.py" --root "$MIRROR" --index lessons.json \
      --catalog packs/index --baseline "$BASELINE"; then
   echo "PUBLISH REFUSED: a part that is new on the site is not whole"; exit 17
