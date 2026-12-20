@@ -361,7 +361,7 @@ else
   # window (2010 parts). With zero parts changed its verdict is the one the last passing run
   # reached, and check_served says so with the baseline hash; one changed part and the full
   # comparison runs as before.
-  if ! gate_run check_served python3 "$HERE/../index/check_served.py" --root "$MIRROR" --all --baseline "$SERVED_BASELINE" --jobs "${MYE_SERVED_JOBS:-16}" --changed "$CHANGED_PARTS" --inherit-if-unchanged; then
+  if ! gate_run check_served python3 "$HERE/../index/check_served.py" --root "$MIRROR" --all --baseline "$SERVED_BASELINE" --jobs "${MYE_SERVED_JOBS:-16}" --changed "$CHANGED_PARTS" --inherit-if-unchanged --exempt "${MYE_SERVED_EXEMPT:-$HERE/../index/served-exemptions.json}"; then
     echo "PUBLISH REFUSED: a part's pack is not the document the site serves, or its rows do not match its lessons"
     exit 15
   fi

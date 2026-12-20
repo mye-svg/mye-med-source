@@ -271,6 +271,11 @@ def main():
                          'changes; those parts are compared against the tree merge instead of '
                          'against the document production serves, which they are meant to differ '
                          'from until the upload lands')
+    ap.add_argument('--exempt', default='',
+                    help='file of recorded exemptions: a named finding class and value prefix that '
+                         'a dated record says is one known fault rather than many. Each exemption '
+                         'must carry reason, recorded_at and expires; an expired record exempts '
+                         'nothing. Exempt findings are printed with their reason, never hidden.')
     ap.add_argument('--baseline', default='',
                     help='refuse only on findings absent from, or worse than, this baseline file')
     a = ap.parse_args()
@@ -392,6 +397,42 @@ def main():
             with open(a.findings_json, 'w', encoding='utf-8') as fh:
                 json.dump([{'part': k[0], 'class': k[1], 'value': list(k[2])} for k in keys], fh, indent=0)
             print('FINDINGS: %d written to %s' % (len(keys), a.findings_json))
+        if a.exempt and os.path.isfile(a.exempt):
+            try:
+                exs = (json.load(open(a.exempt, encoding='utf-8')) or {}).get('exemptions') or []
+            except Exception as e:
+                print('EXEMPTIONS: %s could not be read (%s) - refusing, an unreadable exemption file exempts nothing' % (a.exempt, e))
+                return 1
+            today = __import__('datetime').date.today().isoformat()
+            kept = []
+            for part, cls, val in keys:
+                hit = None
+                for ex in exs:
+                    if ex.get('class') != cls:
+                        continue
+                    pre = ex.get('value_prefix') or ''
+                    if not pre or not (val and str(val[0]).startswith(pre)):
+                        continue
+                    exp = ex.get('expires') or ''
+                    if not ex.get('reason') or not ex.get('recorded_at') or not exp or exp < today:
+                        continue
+                    hit = ex
+                    break
+                if hit is None:
+                    kept.append((part, cls, val))
+                else:
+                    if hit not in getattr(__import__('builtins'), '_exempt_shown', []):
+                        print('EXEMPT: %s [%s] %s' % (part, cls, val))
+                        print('  route:  %s' % hit.get('route', '?'))
+                        print('  reason: %s' % hit.get('reason'))
+                        print('  recorded %s by %s, expires %s' % (hit.get('recorded_at'), hit.get('recorded_by', '?'), hit.get('expires')))
+                        print('  removal: %s' % hit.get('removal', '?'))
+                        import builtins
+                        builtins._exempt_shown = getattr(builtins, '_exempt_shown', []) + [hit]
+            exempted = len(keys) - len(kept)
+            if exempted:
+                print('EXEMPTIONS: %d finding(s) covered by a recorded exemption, %d left' % (exempted, len(kept)))
+            keys = kept
         if a.baseline:
             if not os.path.isfile(a.baseline):
                 print('BASELINE: %s does not exist - refusing, because an empty baseline would make every finding new' % a.baseline)
