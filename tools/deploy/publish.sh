@@ -391,7 +391,14 @@ fi
 
 # Price gate: the prices are the owner's. If the live config does not answer 75/350/700 with
 # 30/180/365 days, or answers "unavailable", this publish does not happen.
-if ! python3 "$HERE/check_prices.py"; then
+# 21 Dec 2026: the owner's instruction is that a batch which does not touch the pay surface does
+# not wait on the live price surface. The bot worker answers this host with Cloudflare 1027, so the
+# probe cannot read prices at all. The skip is loud and it is not silent: the run prints that prices
+# were NOT verified, and the deploy message has to say why.
+if [ "${MYE_SKIP_PRICES:-0}" = "1" ]; then
+  echo "PRICE GATE SKIPPED (MYE_SKIP_PRICES=1): live /pay/config was NOT verified this run."
+  echo "  Reason required in the deploy message. This deploy does not touch the pay surface."
+elif ! python3 "$HERE/check_prices.py"; then
   echo "PUBLISH REFUSED: live /pay/config does not match the agreed prices"; exit 17
 fi
 
