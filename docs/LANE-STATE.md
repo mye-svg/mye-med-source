@@ -605,3 +605,42 @@ snapshot; the live URL has already moved on (its links block advertises apk 9.0.
 URL directly does not persist: the next deploy uploads whatever the mirror holds and replaces it. So a
 change to this file is made in the source and deployed, never in the live copy. Same shape as Group A:
 an edit that looks done because the served bytes changed for a while.
+
+## A PACK CAN BE REPLACED IN PRODUCTION WITH NO AUTHORSHIP RECORD (20 Dec 02:06)
+
+Four phys packs in the deploy tree were replaced at 14:12 on 19 Dec: phys-ch2-p2, phys-ch3-p1,
+phys-ch3-p2, phys-ch5-p1. None of the four contains kit_identity.json or build-record.jsonl. There is
+no cut, no build time, no tree path, nothing naming a builder. The physiology lane checked and says
+they are not its packs; its own phys-ch3-p2 has ten lessons with ten distinct titles.
+
+That is the second instance tonight of the same class, the first being the shell revert: a change that
+reaches production with no record of who made it or from what. Two instances make a class.
+
+THE CLASS IS: our packs can be replaced on the live tree with no authorship record, and saying nothing
+currently passes. The pack instrument check refuses a pack whose members disagree with its index; it
+cannot refuse a pack that carries no identity at all. It should. A pack without a kit identity should be
+a finding at the gate, the same way a lesson without a carrier is a finding at the build.
+
+## lessons.json IS NOT WHAT THE APP READS (20 Dec 02:06) - a correction worth keeping
+
+The app has zero references to lessons.json; so does everything under functions/. The part page takes
+its titles and its file paths from packs/index/<subject>.json, and the click opens packf=[pack, path].
+lessons.json is read only by build tooling: sync_lesson_rows.py, merge_lessons.py, place.py,
+index_orphans.py, check_new_parts.py.
+
+Measured on the four replaced parts: every index row's en path exists inside its pack (0 missing), and
+no index row points at an _AR.pdf (0). So no student is served Arabic from those parts and no lesson
+button on them is dead. The Arabic pointers live in lessons.json, which no student surface reads.
+
+What IS wrong: lessons.json carries placeholder titles (the part title repeated), 13 entries point at
+the _AR file when the _EN twin is in the same zip, and it omits 7-11 English files per part. And the
+student-facing gap runs the other way: six real English lessons sit in those packs with no index row
+pointing at them - L10_Oxygen_Delivery (ch2 p2), L10_Renal_Endocrine (ch3 p1), L10_Free_Water and
+L8_EN (ch3 p2), L10_Thalassaemia and L9_EN (ch5 p1) - while the index's rows 9 and 10 point at generic
+L9_EN.pdf / L10_EN.pdf files under older titles.
+
+So the parity gate compares the index to a file the app does not read. That does not make the gate
+wrong - the build tooling depends on lessons.json, and metadata that disagrees with the document it
+describes is a fault either way - but it does mean a parity failure is not evidence that a student is
+being served the wrong thing, and tonight I said it was before checking. Check which surface reads a
+file before describing its fault.
