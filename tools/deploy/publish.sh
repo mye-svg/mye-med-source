@@ -94,12 +94,20 @@ GATEMARKS="${MYE_GATE_MARKERS:-/tmp/mye/gate-marks}"
 GATETAG="$(cd "$MIRROR" && find . -maxdepth 3 -type f -printf '%p %s\n' 2>/dev/null | LC_ALL=C sort | sha256sum | cut -c1-12)"
 mkdir -p "$GATEMARKS"
 gate_run() {
+  # 20 Dec 2026: the old body ended "if \"$@\"; then ...; fi; _rc=$?; return $_rc" - and after a
+  # failed condition with no else, an if statement itself exits 0, so _rc was ALWAYS 0 and gate_run
+  # ALWAYS returned success. Every gate in this chain printed its refusal and the stage recorded
+  # "gates=pass" anyway. A gate that cannot fail is a report. The exit status is now captured from
+  # the command itself, before any echo can overwrite it.
   _n="$1"; shift
   if [ -f "$GATEMARKS/$_n.$GATETAG.done" ]; then echo "SKIP $_n (done for tree $GATETAG)"; return 0; fi
-  if "$@"; then echo "PASS $_n" > "$GATEMARKS/$_n.$GATETAG.done"; return 0; fi
+  set +e
+  "$@"
   _rc=$?
+  set -e
+  if [ "$_rc" -eq 0 ]; then echo "PASS $_n" > "$GATEMARKS/$_n.$GATETAG.done"; return 0; fi
   echo "FAIL $_n rc=$_rc" > "$GATEMARKS/$_n.fail"
-  return $_rc
+  return "$_rc"
 }
 echo "PUBLISH GATES: tree tag $GATETAG"
 if [ "$STAGE" = "deploy" ]; then
