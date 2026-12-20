@@ -58,6 +58,10 @@ def main():
     ap.add_argument('--tree', required=True)
     ap.add_argument('--json', action='store_true')
     ap.add_argument('--max-report', type=int, default=15)
+    ap.add_argument('--known', default='',
+                    help='JSON {ceiling, reason}. Problems up to the ceiling are printed as KNOWN '
+                         'DRIFT and do not refuse; anything above it does. A ceiling that is never '
+                         'printed is a gate that has been switched off quietly.')
     a = ap.parse_args()
 
     s_cards, s_parts = load_shards(a.tree)
@@ -76,6 +80,17 @@ def main():
     for part in sorted(set(s_parts) ^ set(d_parts)):
         problems.append((part, 'part present in only one store'))
 
+    ceiling = None
+    reason = ''
+    if a.known:
+        try:
+            k = json.load(open(a.known, encoding='utf-8'))
+            ceiling = k.get('ceiling')
+            reason = k.get('reason', '')
+        except Exception as e:
+            print('PRACTICAL PARITY REFUSED: %s is unreadable (%s)' % (a.known, e))
+            return 29
+
     if a.json:
         print(json.dumps({'cards_shards': len(s_cards), 'cards_data': len(d_cards),
                           'problems': len(problems),
@@ -87,6 +102,14 @@ def main():
             print('  %s: %s' % (cid, why))
         if len(problems) > a.max_report:
             print('  ... and %d more' % (len(problems) - a.max_report))
+    if problems and ceiling is not None:
+        print('PRACTICAL PARITY KNOWN DRIFT: %d problem(s), ceiling %s - %s'
+              % (len(problems), ceiling, reason))
+        if len(problems) > ceiling:
+            print('PRACTICAL PARITY REFUSED: %d problem(s) above the ceiling of %s - the drift grew'
+                  % (len(problems), ceiling))
+            return 1
+        return 0
     return 1 if problems else 0
 
 

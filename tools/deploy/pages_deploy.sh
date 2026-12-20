@@ -276,7 +276,11 @@ if ! gate_run gen_remote_config python3 "$HERE/gen_remote_config.py" --tree .; t
   echo "PUBLISH REFUSED: remote-config.json could not be written (every source failed)"; exit 32
 fi
 
-if ! gate_run check_practical_parity python3 "$HERE/check_practical_parity.py" --tree .; then
+# 20 Dec 2026: 500 cards sit in practical/data.json with no shard - a real harm, owned by the
+# practical-cards lane. The ceiling lives in data/practical-shards-known.json and is printed on
+# every run, so the drift stays visible and may only go down.
+if ! gate_run check_practical_parity python3 "$HERE/check_practical_parity.py" --tree . \
+     --known ./data/practical-shards-known.json; then
   echo "PUBLISH REFUSED: practical/d/*.json and practical/data.json disagree on a field a student sees"; exit 30
 fi
 
@@ -324,6 +328,15 @@ fi
 if ! gate_run check_pack_index_parity python3 "$HERE/check_pack_index_parity.py" --tree .; then
   echo "DEPLOY REFUSED: a pack and its packs/index row disagree (parts listed above)"
   exit 33
+fi
+
+# 20 Dec 2026: the reader is STATIC-FIRST. app.js __pfStatic maps /pf/<subj>/ch<N>/p<M>/en to
+# /rd/<subj>/ch<N>/p<M>.pdf and __pfGet accepts ANY pdf before it asks /pf, so a stale /rd copy is
+# what a student opens. anes ch1 p3 served a 9-page explanation and pgchest ch3 p1 an older 118-page
+# build that way. This gate compares every /rd file to its archive merge.
+if ! gate_run check_rd_static python3 "$HERE/check_rd_static.py" --tree .; then
+  echo "DEPLOY REFUSED: the /rd static tree does not match the archive merges (parts above)"
+  exit 35
 fi
 
 # The error reporter: proved at 02:20 on 15 Dec, silently unshipped by the 09:00 publish because

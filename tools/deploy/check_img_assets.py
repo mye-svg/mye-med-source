@@ -110,7 +110,11 @@ def main():
     else:
         todo = [u for u in by_url if cache.get(u, {}).get('at', 0) < cutoff]
     if len(todo) > a.max_new:
-        print('IMG CHECK: %d urls need a check, more than --max-new %d; refusing to call this verified'
+        # 20 Dec 2026: this used to refuse with a message the caller rendered as "a practical card
+        # advertises an image that does not resolve" - a content fault this check had not tested
+        # and had not found. It says what it measured now: the cache is short, not the assets.
+        print('IMG CHECK REFUSED: %d URL(s) need checking, above the per-run cap of %d. Raise '
+              '--max-new or run again to extend the cache. NO FAILING URL WAS FOUND in this run.'
               % (len(todo), a.max_new))
         return 3
 
