@@ -409,6 +409,13 @@ fi
 # lane can replace zero members, leave every row on the old stub, and pass every structural check.
 # The 8 packs on the allowlist carry an ARABIC member that is named but absent; they are held for
 # the owner's Arabic decision and are printed as KNOWN on every run, with the list size.
+# Paid-root gate (20 Dec 2026): /rd is a static copy of a part document, and the sync that writes
+# it used to read paid-packs/ as well - 38 files under msk, pgneph and pgnutrition were served 200
+# with no token. The wall goes in before the fix, so a deploy that would reintroduce the leak is
+# refused rather than reported. Paid bytes live in paid-packs/ and are served only by /pf.
+if ! gate_run rd_paid python3 "$HERE/check_rd_paid.py" --tree "$MIRROR"; then
+  echo "PUBLISH REFUSED: a paid subject has a static file under /rd"; exit 20
+fi
 if ! gate_run member_paths python3 "$HERE/../index/check_member_paths.py" \
      --root "$MIRROR/packs" --root "$MIRROR/paid-packs" \
      --allowlist "$MIRROR/data/member-paths-known.json"; then
@@ -463,6 +470,24 @@ if [ "$STAGE" = "gates" ]; then
   # also write that part's /rd file, or a student keeps opening the previous build. This runs
   # before the gates so the /rd gate checks what this run would ship.
   gate_run sync_rd_static python3 "$HERE/sync_rd_static.py" --tree "$MIRROR" | sed 's/^/RD: /'
+  # 20 Dec 2026: MM_BUILD must change on every deploy. It was set by hand once and the stamp sat at
+  # 2026-12-08.456 across two different app.js files, which cost a verifier and me twenty minutes of
+  # disagreeing about which build was live. Stamped here, before the seal, so the fingerprint covers it.
+  python3 - "$MIRROR" <<'PYSTAMP' | sed 's/^/STAMP: /'
+import re, sys, time
+tree = sys.argv[1]
+stamp = time.strftime('%Y-%m-%d.%H%M')
+for rel in ('js/app.js', 'js/app.min.js'):
+    p = tree + '/' + rel
+    try:
+        s = open(p, encoding='utf-8').read()
+    except OSError:
+        continue
+    s2 = re.sub(r'MM_BUILD="[^"]*"', 'MM_BUILD="%s"' % stamp, s, count=1)
+    if s2 != s:
+        open(p, 'w', encoding='utf-8').write(s2)
+print('MM_BUILD', stamp)
+PYSTAMP
   if ! MYE_NO_MERGE=1 MYE_PUBLISH_RUN=1 bash "$HERE/pages_deploy.sh" "$MIRROR" mye-med --gates-only; then
     echo "PUBLISH REFUSED: a pages_deploy gate failed (see above)"
     exit 20

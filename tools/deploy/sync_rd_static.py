@@ -20,6 +20,27 @@ PACK_RE = re.compile(r'(.+)-ch(\d+)-p(\d+)\.zip$')
 CAP = 8 * 1024 * 1024
 
 
+def paid_subjects(tree):
+    """A paid subject's bytes live in paid-packs/ and are served only by the /pf gate.
+    20 Dec 2026: this script wrote them into the free static root anyway, and 38 files under
+    msk, pgneph and pgnutrition served 200 with no token. A static file in front of a paywall
+    is not a gate, so /rd is never written for a subject that is paid."""
+    subs = set()
+    d = os.path.join(tree, 'paid-packs')
+    if os.path.isdir(d):
+        for fn in os.listdir(d):
+            if fn.endswith('.zip') and '-ch' in fn:
+                subs.add(fn.split('-ch')[0].lower())
+    try:
+        import json as _json
+        with open(os.path.join(tree, 'data', 'paid-parts.json')) as fh:
+            for row in (_json.load(fh).get('parts') or []):
+                subs.add(str(row).split('/')[0].lower())
+    except Exception:
+        pass
+    return subs
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--tree', required=True)
@@ -27,7 +48,8 @@ def main():
     a = ap.parse_args()
     tree = a.tree
     rd = os.path.join(tree, 'rd')
-    written = removed = unchanged = nocap = 0
+    written = removed = unchanged = nocap = paid = 0
+    PAID_SUBJECTS = paid_subjects(tree)
     for root in ('packs', 'paid-packs'):
         d = os.path.join(tree, root)
         if not os.path.isdir(d):
@@ -45,6 +67,13 @@ def main():
             except Exception:
                 continue
             out = os.path.join(rd, subj, 'ch%s' % ch, 'p%s.pdf' % pn)
+            if subj.lower() in PAID_SUBJECTS:
+                if os.path.exists(out):
+                    if not a.dry_run:
+                        os.remove(out)
+                    removed += 1
+                paid += 1
+                continue
             if len(data) > CAP:
                 if os.path.exists(out):
                     if not a.dry_run:
@@ -61,8 +90,8 @@ def main():
                 with open(out, 'wb') as fh:
                     fh.write(data)
             written += 1
-    print('RD SYNC: %d written, %d removed (over the 25 MiB cap: %d), %d already current'
-          % (written, removed, nocap, unchanged))
+    print('RD SYNC: %d written, %d removed (over the 25 MiB cap: %d), %d already current, %d paid part(s) kept out of /rd'
+          % (written, removed, nocap, unchanged, paid))
     return 0
 
 
