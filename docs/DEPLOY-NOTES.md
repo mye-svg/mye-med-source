@@ -944,3 +944,32 @@ needs its target path to be free of a static file, or it needs the wildcard to b
 - Two hours after the physiology batch that landed 18:26-18:27 the same evening.
 
 Treat as unattributed. Do not guess a lane.
+
+## Packing a part: there is no "fresh pack" path (recorded 20 Dec 2026)
+
+Asked by the pathology lane, answered twice, so it goes here once.
+
+- **A part that already has a served pack** is rebuilt from the served baseline, never from the catalogue row and never
+  from an empty directory. Take the served `packs/<subj>-ch<N>-p<M>.zip` as the input, replace or add the members, and
+  refresh `lessons.json` pages/bytes from the members themselves. Example: `pat-ch4-p1.zip` 11,191,945 B, sha
+  `9888cd4f9fa86a38` was the baseline for the sixteen-lesson rebuild.
+- **A part with no served pack** has no baseline to copy, so it uses the assemble-and-check_pack route: assemble the
+  members, write `lessons.json`, run `check_pack`, then install the zip. That is the only path for a new part.
+- **Never trust `lessons.json` for pages, bytes or words.** The packer copies the stub's numbers on add-only packs. Read
+  `pdfinfo` / `pdftotext` off the member. Nine of sixteen rows in pat ch4 p1 carried stub page counts.
+- **Manifest counts drift from the archive.** A `MANIFEST.txt` "members: N" line counts the set before any hand
+  removal, and a stray `lessons.json` row can name a chapter explanation that duplicates a root file. Compare the
+  archive listing to the manifest before believing either.
+- Word counts differ by method: `pdftotext | wc -w` on the member read L02/L03 of pat ch4 p1 at 6,446/6,205 where the
+  lane reported 5,865/5,668. State the method when a word count is used as a ship bar.
+
+## A 301 on the canonical path hides every file-level check (recorded 20 Dec 2026)
+
+`/notes/MYE-pharm-ch2.pdf` was replaced in the tree with a 141-page build and the served URL kept returning the old
+142-page file. The tree file was correct the whole time: `_redirects` line 33 maps that exact path to
+`/notes/MYE-pharm-ch2-v2.pdf` with a 301, so the canonical name was never served. Cache-busting, a preview deploy and a
+re-hash of the tree file all agreed with each other and all pointed away from the cause.
+
+Rule: when a served path disagrees with its tree file, fetch `_redirects` for the literal path first, then compare a
+nonexistent sibling's 404 body to prove the origin. Fix the redirect **target**, keep the canonical name so existing
+links keep working, and back up the target's old bytes before replacing them.
