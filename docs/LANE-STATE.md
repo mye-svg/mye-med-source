@@ -644,3 +644,57 @@ wrong - the build tooling depends on lessons.json, and metadata that disagrees w
 describes is a fault either way - but it does mean a parity failure is not evidence that a student is
 being served the wrong thing, and tonight I said it was before checking. Check which surface reads a
 file before describing its fault.
+
+## DEPLOY PENDING: THE TREE IS SEALED AND THE UPLOAD DOES NOT FIT IN A 120-SECOND CALL (20 Dec 02:12)
+
+/tmp/d_drama is sealed at fingerprint 963914c87363, 18,249 files, verdict pass written. NOT DEPLOYED.
+Newest main deployment is still 64b35292; production js/app.js is still 8f0cb153.
+
+In the tree and ready to go out together:
+- practical bundle: 2,060 part keys (+147), 36,898 cards (+294), zero empty parts, zero cards lost.
+- pat-ch4-p1: new pack sha 9888cd4f..., 16 lessons, MANIFEST kit 6.822p20 identity 2599f3ee...; index
+  row 6 title corrected to the pack's wording; /rd/pat/ch4/p1.pdf -> /pf/pat/ch4/p1/en 302 added because
+  its merged document is 27,455,953 bytes, over the 25 MiB cap.
+- /kit/lane-starter.zip, sha bfed8c77..., 5,775,588 bytes; no /kit collision anywhere.
+- the paywall: functions/pf/[[path]].js __index route, js/app.js subjIndex fallback, blocked.html,
+  _redirects targets. Proven on preview d7228549.
+- physiology reconciliation: 6 parts' index rows rebuilt to match their packs; 4 packs' lessons.json
+  repaired (titles, AR pointers to EN twins, bytes); phys/5/2's lessons.json rebuilt from its 20 lesson
+  files because it listed only 10. parity: 1994 checked, 1840 agree, 60 known drift, ceiling 67, OK.
+- 10 duplicate index rows removed across 6 phys parts.
+
+WHY IT DID NOT LAND: publish.sh deploy --stage deploy ran 105 s and was killed inside its gates, before
+the upload. The gates plus an 18,000-file upload need several minutes. The next run must hold the
+process that long, or split gates from upload.
+
+GATE NOTES: check_served refuses a changed pack by comparing PRODUCTION's /pf/<part>/en length to the
+tree's merged entry, so a pack whose merged document changed size can only pass once the deploy lands.
+The supported escape is MYE_DECLARED="pat/4/1", which names the part as changed in this deploy.
+
+## THE APP READS TWO INDEXES, IN THIS ORDER (20 Dec 02:12)
+
+packIndex() loads /packs/index-core.json (falling back to /packs/content-index.json). subjIndex(s)
+returns the aggregate when that subject's first part already carries lessons, and only then fetches
+/packs/index/<subject>.json. So a write into packs/index/<subject>.json is invisible for any part the
+aggregate covers - which is why the renal writes changed nothing. renal/1/1 in content-index.json has
+18 lessons; packs/index/renal.json has 0.
+
+The 206 lessons titled "lessons", the 1,161 parts named "Part 1", and the null page metadata are all in
+the aggregate, and gen_content_index.py --tree <tree> --write (plus sync_core_index.py --apply, both
+run by publish.sh's merge stage) is what regenerates it.
+
+## STILL OPEN
+
+1. Deploy the sealed tree, then prove: practical keys vs index-core, pat pack sha, /pf/msk/__index 401,
+   free index shas byte-identical.
+2. anat/1/1 and anat/1/2 hold no English lesson member at all (15 and 16 _AR.pdf), and lessons.json
+   points "en" at the Arabic document. Test what a signed-out student sees, then either rebuild in
+   English or pull the parts. 31 lessons hang on it.
+3. Build-record stamping in the deploy: every pack gets a record (name, sha, bytes, members, kit cut,
+   identity, lane, timestamp); UNKNOWN provenance deploys and is listed, unreadable pack refuses.
+4. Part-identity check: a pack's own part title vs the index row's part_en, normalised, UNMEASURED when
+   the pack carries none. Pathology's planning index has 45 parts against the live 21, and one of its
+   trees holds an immunology lesson under "Pulmonary Pathology".
+5. Regenerate index-core: 206 "lessons" titles, 1,161 generic part names, null page metadata.
+6. The 25 MiB / /pf capacity question: how many parts need the /pf route, what the daily request cap is,
+   and at what number of served parts it is hit.
