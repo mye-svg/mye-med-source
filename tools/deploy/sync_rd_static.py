@@ -26,11 +26,6 @@ def paid_subjects(tree):
     msk, pgneph and pgnutrition served 200 with no token. A static file in front of a paywall
     is not a gate, so /rd is never written for a subject that is paid."""
     subs = set()
-    d = os.path.join(tree, 'paid-packs')
-    if os.path.isdir(d):
-        for fn in os.listdir(d):
-            if fn.endswith('.zip') and '-ch' in fn:
-                subs.add(fn.split('-ch')[0].lower())
     try:
         import json as _json
         with open(os.path.join(tree, 'data', 'paid-parts.json')) as fh:

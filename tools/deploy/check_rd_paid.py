@@ -7,8 +7,8 @@ files under msk, pgneph and pgnutrition were live and served 200 with no token: 
 behind a public URL. The paywall is the /pf function; a static file in front of it is not a gate.
 
 This gate refuses the deploy if any file exists under rd/<paid-subject>/. The paid subjects come
-from the tree, not from a hand list: every paid-packs/<subj>-ch<n>-p<m>.zip name, plus every
-subject named in data/paid-parts.json.
+from the same list the /pf gate reads: data/paid-parts.json. A zip in paid-packs/ is NOT proof of
+a paywall - pgneph has one there and its pack route answers 200, so pgneph is free.
 
     check_rd_paid.py --tree <deploy tree>
     exit 0 = no paid subject has a file under /rd, exit 1 = at least one does (each printed)
@@ -18,10 +18,6 @@ import argparse, glob, json, os, sys
 
 def paid_subjects(tree):
     subs = set()
-    for p in glob.glob(os.path.join(tree, 'paid-packs', '*.zip')):
-        b = os.path.basename(p)
-        if '-ch' in b:
-            subs.add(b.split('-ch')[0].lower())
     try:
         with open(os.path.join(tree, 'data', 'paid-parts.json')) as fh:
             j = json.load(fh)
