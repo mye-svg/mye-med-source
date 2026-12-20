@@ -438,7 +438,19 @@ async function onRequestInner(context) {
   const buf = kvBuf ? new Uint8Array(kvBuf) : new Uint8Array(await res.arrayBuffer());
   const list = entries(buf);
   if (langsMode) {
-    let arOk = !!pickMain(list, 'ar');
+    /* 20 Dec 2026: this probe answered "is there a MERGED Arabic document", not "are there
+       Arabic lessons". 730 parts told a student there was no Arabic version while their packs
+       held L01_AR.pdf and its siblings - 1,980 files the app never offered. A language is
+       present when the pack holds a lesson member in it; the merged document is a separate
+       question the app asks elsewhere. The merge-identity guard below still applies to the
+       merged-document answer, which is all it was ever about. */
+    const hasMember = (lg) => {
+      const re = new RegExp('L\\d+[^/]*_' + lg.toUpperCase() + '(?:_v\\d+)?\\.pdf$', 'i');
+      return list.some((e) => re.test(e.name));
+    };
+    const arMember = hasMember('ar');
+    const enMember = hasMember('en');
+    let arOk = arMember || !!pickMain(list, 'ar');
     // A pack whose Arabic "merge" is the same stored file as its Arabic explanation has no
     // Arabic lessons behind it: the door opens onto a contents page. 475 of 2,010 packs were
     // like this on 14 Dec 2026, every one of them with zero Arabic lesson members. Such a
@@ -447,7 +459,7 @@ async function onRequestInner(context) {
     // the pack; it is only not offered as the part document. Identity is checked on the
     // central-directory CRC and compressed size, which is what "the same stored file" means
     // inside a zip, and it holds for any future rebuild without a list to maintain.
-    if (arOk) {
+    if (arOk && !arMember) {
       try {
         const base = (n) => n.split('/').pop().toLowerCase();
         const ma = list.find((e) => base(e.name) === 'merged_ar_en.pdf');
@@ -455,7 +467,7 @@ async function onRequestInner(context) {
         if (ma && ex && ma.crc === ex.crc && ma.compSize === ex.compSize) arOk = false;
       } catch (e) {}
     }
-    const enOk = !!pickMain(list, 'en');
+    const enOk = enMember || !!pickMain(list, 'en');
     return new Response(JSON.stringify({ ar: arOk, en: enOk }), {
       status: 200,
       headers: {

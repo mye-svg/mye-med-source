@@ -724,3 +724,29 @@ IN THIS DEPLOY: practical bundle (2,060 parts, 36,898 cards), pat-ch4-p1 (16 les
 the paywall, the physiology reconciliation, the duplicate removal, /rd/pat/ch4/p1.pdf -> /pf 302.
 NOT in it: phys-ch2-p1 (held on instruction), and the six lane-A packs (metab ch1-p2/p3, metab ch2-p1,
 int-med ch1-p1/p3, pginfcontrol ch1-p1) which are on disk unmerged.
+
+## __langs FIXED IN THE TREE, NOT DEPLOYED (20 Dec 02:28)
+
+The probe answered "is there a MERGED Arabic document", not "are there Arabic lessons". 730 parts told a
+student there was no Arabic version while their packs held L01_AR.pdf and siblings (the auditor's count;
+1,980 files is a file-name upper bound, body-checked 19 of them, 17 Arabic).
+
+The change, in functions/pf/[[path]].js: arOk and enOk now come from the lesson members actually present
+- L<digits>..._AR.pdf and the _AR_v<N>.pdf form anat uses - falling back to pickMain for the merged
+document, and the merge-identity guard now only fires when the answer came from the merged document.
+Syntax-checked with node --check. Regex verified against L01_AR.pdf, L01_AR_v2.pdf, L9_EN.pdf,
+L02_Explanation_EN.pdf and merged_AR_EN.pdf.
+
+NOT DEPLOYED. The gates stage needs roughly 180 s (117 s to reach the tree manifest and stamp, then
+pages_deploy --gates-only on top) and no single call here holds more than ~119 s.
+
+THE FIX FOR THAT, for the next run: make the gate runner resumable. Each stage writes <stage>.done with
+its verdict line into the verdict directory before the next begins; a rerun skips the stages that
+finished. Then gates, seal and upload each get their own call and the total wall time stops mattering.
+Second, cheaper: tree_manifest.py hashes all 18,249 files every attempt; cache by (path, size, mtime) so
+a resume re-hashes only what moved. Do not weaken the check - make it remember.
+
+ALSO IN THE TREE AND WAITING: five lane-A packs (metab ch1-p3, ch1-p2, ch2-p1, int-med ch1-p3, ch1-p1),
+parity OK, plus five /rd/ -> /pf redirects because three merged documents are 30-34 MB, over the 25 MiB
+cap. pginfcontrol ch1-p1 is NOT in it: its pack has no merged document, check_served called it [nopack],
+and the served pack was put back so that part ships unchanged.
