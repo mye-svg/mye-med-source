@@ -55,7 +55,21 @@ def main():
     titles = {}
     if 'lessons.json' in z.namelist():
         try:
-            for r in json.loads(z.read('lessons.json')).get('lessons', []):
+            # 20 Dec 2026: two generators are in use and they write two shapes - the object
+            # {"lessons":[...]} and the bare array of the same entries. This installer accepted
+            # only the object, so a well-formed pack from the array generator was refused with
+            # "('list' object has no attribute 'get')" and three packs waited on it at the end of
+            # a long night. Both are normalised here; a genuinely malformed entry still refuses.
+            doc = json.loads(z.read('lessons.json'))
+            entries = doc if isinstance(doc, list) else doc.get('lessons', [])
+            if not isinstance(entries, list):
+                print('REFUSED: lessons.json carries neither a list nor {"lessons":[...]}')
+                return 1
+            bad = [i for i, r in enumerate(entries) if not isinstance(r, dict)]
+            if bad:
+                print('REFUSED: lessons.json entry %d is not an object' % bad[0])
+                return 1
+            for r in entries:
                 n = int(r.get('n') or 0)
                 t = r.get('title_en') or r.get('title') or ''
                 if n:
