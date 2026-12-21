@@ -24,7 +24,22 @@ Usage
 """
 import argparse, io, json, os, re, sys, zipfile
 
-WORD = re.compile(r"[A-Za-z0-9']+")
+# THE COUNTER, NAMED. This was WORD.findall(r"[A-Za-z0-9']+") - a word FINDER, the shape kit 6.825's
+# wordcount.py warns about, because it makes a token at every non-letter and so inflates a document that
+# carries format characters. The kit's definition is the one the corpus was built with and the one every
+# published number now states: NFKC, drop every format/bidi control (category Cf), split on whitespace.
+# Source: kit 6.825 k492-kit29/wordcount.py, count(). Two counters differing by two words is harmless
+# until someone reconciles two reports and cannot tell a counter from a defect.
+WORDS_BASIS = 'kit wordcount.py count (NFKC, category-Cf stripped, whitespace split)'
+
+
+def kit_count(text):
+    """The kit's count, verbatim in behaviour: normalise, remove format characters, split on whitespace."""
+    import unicodedata
+    s = unicodedata.normalize('NFKC', text or '')
+    if any(unicodedata.category(ch) == 'Cf' for ch in s):
+        s = ''.join(ch for ch in s if unicodedata.category(ch) != 'Cf')
+    return len(s.split())
 
 
 def pdf_info(data, want_words=True):
@@ -40,7 +55,7 @@ def pdf_info(data, want_words=True):
     words = 0
     try:
         for pg in r.pages:
-            words += len(WORD.findall(pg.extract_text() or ''))
+            words += kit_count(pg.extract_text() or '')
     except Exception:
         words = None
     return pages, words
@@ -139,6 +154,8 @@ def main():
                             sid, ck, pk, r.get('n'), os.path.basename(en),
                             ', '.join('%s %s->%s' % (k, o, n2) for k, (o, n2) in diff.items())))
                         r.update(nv)
+                        # every part this pass measured states the counter that produced its words_en
+                        pv['words_basis'] = WORDS_BASIS
                         dirty = True
         for zf in zips.values():
             try:
