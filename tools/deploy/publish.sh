@@ -451,6 +451,20 @@ if [ "${MYE_PAGES_GATE:-0}" = "1" ]; then
   fi
 fi
 
+# 21 Dec 2026, main's decision: a pack declares the instrument it was built on, so the kit is not
+# patched to fix a tool - the check sits outside it. make_pack carried an incoming manifest into the
+# new pack and printed "manifest written" while doing so, which is how a pack came to ship a manifest
+# saying 56,694 words beside a lessons.json saying 56,381. This refuses a DECLARED (changed) pack
+# whose manifest disagrees with its own lessons.json, or which carries no manifest at all. The 27
+# stale and 163 manifest-less packs already in the tree are counted and reported, not refused: they
+# are repaired when each pack is re-cut, never by rewriting a packed archive in place.
+if ! gate_run pack_manifest python3 "$HERE/../index/check_pack_manifest.py" \
+     --root "$MIRROR/packs" --root "$MIRROR/paid-packs" --show 5 \
+     --declared "${MYE_DECLARED:-}"; then
+  echo "PUBLISH REFUSED: a declared pack's manifest does not describe its own lessons.json"
+  exit 25
+fi
+
 if ! gate_run check_parts python3 "$HERE/../index/check_parts.py" --root "$MIRROR" --index lessons.json \
      --catalog packs/index --baseline "$BASELINE"; then
   echo "PUBLISH REFUSED: a part that is new on the site is not whole"; exit 17
