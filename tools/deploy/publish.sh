@@ -451,6 +451,14 @@ if [ "${MYE_PAGES_GATE:-0}" = "1" ]; then
   fi
 fi
 
+# 21 Dec 2026: the bank index is derived from the SERVED bank files at publish time, never from the
+# source files and never once-and-remembered. It was wrong for 29 of 94 entries tonight because it was
+# derived once and the banks then moved. Runs before the gates so the gate checks what this run ships.
+if ! gate_run qbindex python3 "$HERE/../index/gen_qbindex.py" --tree "$MIRROR" --write; then
+  echo "PUBLISH REFUSED: the question-bank index could not be re-derived from the served files"
+  exit 26
+fi
+
 # 21 Dec 2026, main's decision: a pack declares the instrument it was built on, so the kit is not
 # patched to fix a tool - the check sits outside it. make_pack carried an incoming manifest into the
 # new pack and printed "manifest written" while doing so, which is how a pack came to ship a manifest
