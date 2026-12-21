@@ -298,6 +298,12 @@ if [ "$STAGE" = "merge" ] || [ "$STAGE" = "all" ]; then
     # new-part gate for want of a row. The array is now generated from the same shards.
     MYE_INDEX_WRITE=1 python3 "$HERE/../index/gen_spdfn.py" --tree "$MIRROR" --write \
       | sed 's/^/SPDFN: /' || { echo "PUBLISH REFUSED: the part catalogue could not be generated"; exit 30; }
+    # 21 Dec 2026: the deploy chain had no length check at all, so a member that never went
+    # through a lane's kit could ship short and nothing here would say so. This prints every
+    # member's whole-document word count on the kit's own unit (MIN_WORDS = 6000, every word on
+    # every page) and never fails a build - reporting only, as instructed; the gate goes in later.
+    python3 "$HERE/report_member_words.py" --tree "$MIRROR" --parts "$(printf '%s' "$PARTS" | tr ',' ' ' | tr ' ' ',')" \
+      | sed 's/^/WORDS: /' || echo "WORDS: report could not run (reporting only, nothing blocked)"
   fi
   # 18 Dec 2026: the service worker's cache name was hardcoded ('mye-med-v771'), so every deploy
   # wrote into one cache that never rotated and an old worker could keep an old shell alive. The
