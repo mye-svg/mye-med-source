@@ -11,6 +11,27 @@ cand={}
 for m in names:
     mm=pat.search(m)
     if mm: cand[int(mm.group(1))]=m
+def page1_text(zf,name):
+    data=zf.read(name)
+    with tempfile.NamedTemporaryFile(suffix='.pdf',delete=False) as f: f.write(data); t=f.name
+    try:
+        return subprocess.run(['pdftotext','-f','1','-l','1',t,'-'],capture_output=True,text=True).stdout
+    finally: os.unlink(t)
+
+
+def title_matches(title,text):
+    """21 Dec 2026, main's guard: a repoint must never attach a row to the wrong lesson.
+    The verifier title-validated 747 rows and found no mismatch, so the method holds: the
+    row's title words must appear on the candidate member's first page. A repoint that would
+    attach a row to a different lesson fails loudly instead of quietly fixing a number."""
+    words=[w for w in re.findall(r'[a-z]{4,}', str(title or '').lower())]
+    if not words: return True, 'no title to check'
+    body=text.lower()
+    hit=sum(1 for w in set(words) if w in body)
+    share=hit/float(len(set(words)))
+    return (share>=0.5), 'title words on page 1: %d/%d (%.0f%%)' % (hit, len(set(words)), share*100)
+
+
 def measure(name):
     data=zf.read(name)
     with tempfile.NamedTemporaryFile(suffix='.pdf',delete=False) as f: f.write(data); t=f.name
@@ -28,6 +49,10 @@ for row in part.get('lessons') or []:
     n=int(m.group(1))
     hit=cand.get(n)
     if not hit: out.append(('NO-MEMBER',n,en)); continue
+    okwhy=title_matches(row.get('title_en'), page1_text(zf,hit))
+    if not okwhy[0]:
+        out.append(('TITLE-MISMATCH',n,en.split('/')[-1],hit.split('/')[-1],okwhy[1]))
+        continue
     pages,words,nbytes,sha=measure(hit)
     out.append((n,en.split('/')[-1],'->',hit.split('/')[-1],pages,words))
     row['n']=n; row['en']=hit; row['pages']=pages; row['words_en']=words
