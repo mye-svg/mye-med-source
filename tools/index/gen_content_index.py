@@ -17,7 +17,7 @@ A pack member with no shard row at all is added, titled from its filename, and a
 partpdfs is carried forward: it records the merged document's page count, a property of the pack
 files rather than of the shards, and deriving it means opening every merged PDF.
 """
-import argparse, glob, json, os, re, sys, zipfile
+import argparse, glob, json, os, re, subprocess, sys, zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from index.guard import require_index_write
@@ -244,8 +244,57 @@ def build(tree, current):
                 pack_only.append([sid, c, pn, len(rows)])
                 seen.add(pn)
 
+    # 21 Dec 2026: partpdfs used to be carried forward untouched. It is a claim about a document,
+    # so carrying it forward meant a NEW part had no entry at all and the new-part gate refused a
+    # clean pack (nutrition ch1 p2: "partpdfs pgnutrition/1/2/EN says None pages, the document has
+    # 265"). It is now derived from the tree: the merged document's real page count when the tree
+    # holds one, else the shard's own page count, which the installer measures off the members.
+    partpdfs = {}
+    for sid, sv in out_subs.items():
+        for c, cv in sv['chapters'].items():
+            for p, pv in (cv.get('parts') or {}).items():
+                for lang in ('EN', 'AR'):
+                    rel = 'packs/%s/ch%s/p%s/merged_%s.pdf' % (sid, c, p, lang)
+                    full = os.path.join(tree, rel)
+                    zrel = ''
+                    for d in ('packs', 'paid-packs'):
+                        cand = '%s/%s-ch%s-p%s.zip' % (d, sid, c, p)
+                        if os.path.isfile(os.path.join(tree, cand)):
+                            zrel = cand
+                            break
+                    pages = None
+                    if os.path.isfile(full):
+                        where = rel
+                        try:
+                            out = subprocess.check_output(['pdfinfo', full], stderr=subprocess.DEVNULL).decode()
+                            pages = int(re.search(r'^Pages:\s*(\d+)', out, re.M).group(1))
+                        except Exception:
+                            pages = None
+                    elif zrel:
+                        where = zrel + '::merged_%s.pdf' % lang
+                    else:
+                        where = rel
+                    if pages is None:
+                        if lang != 'EN':
+                            continue
+                        pages = (pv or {}).get('pages')
+                    # Titles are kept from the entry already in the index when it has them: they
+                    # are curated display names, and the shard's part_en is sometimes a bare
+                    # 'Part1 Mechanics Volumes'. Pages and file are the facts and are refreshed.
+                    prev = ((current or {}).get('partpdfs') or {}).get(
+                        '%s/%s/%s/%s' % (sid, c, p, lang)) or {}
+                    partpdfs['%s/%s/%s/%s' % (sid, c, p, lang)] = {
+                        'file': where, 'pages': pages,
+                        'part_en': prev.get('part_en') or (pv or {}).get('part_en') or '',
+                        'part_ar': prev.get('part_ar') or (pv or {}).get('part_ar') or ''}
+    # entries for parts the shards no longer describe are kept, because they describe documents
+    # the tree still serves; only the keys above are refreshed.
+    for k, v in ((current or {}).get('partpdfs') or {}).items():
+        partpdfs.setdefault(k, v)
+
     idx = dict(current or {})
     idx['subjects'] = out_subs
+    idx['partpdfs'] = partpdfs
     rep = {'subjects': len(out_subs),
            'rows_before': sum(len(p.get('lessons') or []) for sv in (current.get('subjects') or {}).values()
                               for cv in (sv.get('chapters') or {}).values() for p in (cv.get('parts') or {}).values()),
@@ -256,7 +305,8 @@ def build(tree, current):
            'kept_from_index_resolved_in_pack': kept_from_index,
            'arabic_rows_removed': ar_dropped,
            'unresolved_rows_dropped': unresolved,
-           'pack_only_parts_added': pack_only}
+           'pack_only_parts_added': pack_only,
+           'partpdfs': len(partpdfs)}
     return idx, rep
 
 

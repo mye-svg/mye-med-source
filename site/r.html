@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MYE MED · Reader</title>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#0f172a;color:#e5e7eb;font-family:system-ui,-apple-system,Segoe UI,sans-serif}
+header{display:flex;gap:10px;align-items:center;padding:8px 12px;background:#111c33;border-bottom:1px solid #1f2a44;font-size:14px}
+header b{font-weight:600}
+header a{color:#5eead4;text-decoration:none}
+#msg{padding:24px;max-width:640px;margin:40px auto;text-align:center;line-height:1.5}
+#msg a.btn{display:inline-block;margin-top:14px;padding:10px 16px;background:#14b8a6;color:#04231f;border-radius:8px;text-decoration:none;font-weight:600}
+iframe{width:100%;height:calc(100% - 41px);border:0;background:#0b1220}
+.sp{flex:1}
+</style>
+</head>
+<body>
+<header><b id="ttl">MYE MED</b><span class="sp"></span><a id="dl" href="#" target="_blank" rel="noopener">Download</a><a href="/" >App</a></header>
+<div id="msg">Opening the part…</div>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search), p=(q.get('p')||'').trim();
+  var m=/^([^\/]+)\/ch(\d+)\/p(\d+)(?:\/(en|ar))?/.exec(p);
+  var msg=document.getElementById('msg'), ttl=document.getElementById('ttl'), dl=document.getElementById('dl');
+  function fail(t,extra){
+    ttl.textContent='MYE MED · '+p;
+    msg.innerHTML='<div><b>'+t+'</b></div>'+ (extra||'');
+    dl.style.display='none';
+  }
+  if(!m){ fail('No part was named.'); return; }
+  var s=encodeURIComponent(m[1]), c='ch'+m[2], n='p'+m[3];
+  ttl.textContent=m[1]+' · '+c+' · '+n;
+  var cands=[
+    '/packs/'+s+'/'+c+'/'+n+'/merged_EN.pdf',
+    '/rd/'+s+'/'+c+'/'+n+'.pdf',
+    '/pf/'+s+'/'+c+'/'+n+'/merged_EN.pdf'
+  ];
+  var zip='/packs/'+s+'-'+c+'-'+n+'.zip';
+  function ok(u,cb){
+    fetch(u,{method:'HEAD',cache:'no-cache'}).then(function(r){
+      if(r.ok && /pdf/i.test(r.headers.get('content-type')||'')) cb(u); else cb(null);
+    }).catch(function(){cb(null)});
+  }
+  function step(i){
+    if(i>=cands.length){
+      fail('This part does not open in the reader yet.',
+        '<div style="margin-top:10px">The whole part is available as a download with its PDFs inside — the lesson navigation and the reader tools are not available in the download.</div>'+
+        '<a class="btn" href="'+zip+'">Download the part (ZIP)</a>');
+      return;
+    }
+    ok(cands[i],function(u){ if(u) show(u); else step(i+1); });
+  }
+  function show(u){
+    dl.href=u; dl.style.display='';
+    msg.style.display='none';
+    var f=document.createElement('iframe'); f.src=u; f.title='Part document'; document.body.appendChild(f);
+  }
+  step(0);
+})();
+</script>
+</body>
+</html>

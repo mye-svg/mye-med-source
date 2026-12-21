@@ -293,6 +293,11 @@ if [ "$STAGE" = "merge" ] || [ "$STAGE" = "all" ]; then
       | sed 's/^/INDEX: /' || { echo "PUBLISH REFUSED: the content index could not be generated"; exit 28; }
     python3 "$HERE/../index/sync_core_index.py" --tree "$MIRROR" --apply \
       | sed 's/^/CORE: /' || { echo "PUBLISH REFUSED: the core index could not be synced from the shards"; exit 29; }
+    # 21 Dec 2026: SPARTM, the part catalogue data/spdfn.js carries, was hand-maintained, so a
+    # pack could be installed, correct and invisible: nutrition ch1 p2 was refused by the
+    # new-part gate for want of a row. The array is now generated from the same shards.
+    MYE_INDEX_WRITE=1 python3 "$HERE/../index/gen_spdfn.py" --tree "$MIRROR" --write \
+      | sed 's/^/SPDFN: /' || { echo "PUBLISH REFUSED: the part catalogue could not be generated"; exit 30; }
   fi
   # 18 Dec 2026: the service worker's cache name was hardcoded ('mye-med-v771'), so every deploy
   # wrote into one cache that never rotated and an old worker could keep an old shell alive. The
