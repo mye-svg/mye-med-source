@@ -451,6 +451,16 @@ if [ "${MYE_PAGES_GATE:-0}" = "1" ]; then
   fi
 fi
 
+# 21 Dec 2026: lesson page counts are MEASURED off the member each row names, at publish time.
+# A row's declared pages were wrong in 289 rows across 29 of 2,034 packs (245 reading exactly 1),
+# and the app prints that number on the shelf before a student opens anything. The pack's own
+# lessons.json is left alone; this writes the served catalogue, which is what the app reads.
+if ! gate_run row_pages python3 "$HERE/../index/measure_row_pages.py" --tree "$MIRROR" --apply \
+     --cache /tmp/pages-measured.json; then
+  echo "PUBLISH REFUSED: a lesson row's page count could not be measured off its member"
+  exit 27
+fi
+
 # 21 Dec 2026: the bank index is derived from the SERVED bank files at publish time, never from the
 # source files and never once-and-remembered. It was wrong for 29 of 94 entries tonight because it was
 # derived once and the banks then moved. Runs before the gates so the gate checks what this run ships.
