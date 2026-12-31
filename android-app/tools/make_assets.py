@@ -377,10 +377,41 @@ def sync_drama():
     print('drama.js synced from the site (%d bytes, sha256 %s)'
           % (len(body.encode()), __import__('hashlib').sha256(on_disk.encode()).hexdigest()))
 
+PILL_SVG = ('<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" '
+            'stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'
+            '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5z"/>'
+            '<path d="M14 3v5h5"/><circle cx="9.5" cy="13" r="1"/>'
+            '<path d="M8 18l2.5-3 2 2 1.5-2 2 3"/></svg>')
+
+PILL_OLD = '<span class="mi">\U0001F6E0</span>'
+PILL_NEW = '<span class="mi">' + PILL_SVG + '</span>'
+
+
+def patch_pill_icon():
+    """The file-tools menu pill carried a raw emoji, and the app renders emoji as a monochrome
+    webfont in the accent colour: the hammer and wrench came out as a green sunburst, which is what
+    Mohammed pointed at. Every other pill in that menu is an inline SVG. The file lives in the tree
+    unpacked from the base APK, so the patch has to run after that, and it fails the build rather
+    than passing quietly if the markup it targets is no longer there."""
+    path = os.path.join(OUT, 'vendor', 'vstudio.js')
+    if not os.path.isfile(path):
+        print('pill: vendor/vstudio.js is not in the tree, nothing to patch')
+        return
+    with open(path, encoding='utf-8', errors='replace') as f:
+        src = f.read()
+    if PILL_OLD not in src:
+        die('pill: the file-tools pill markup was not found in vendor/vstudio.js, so the icon patch '
+            'did not apply - the site changed that line and this needs updating')
+    with open(path, 'w', encoding='utf-8', newline='') as f:
+        f.write(src.replace(PILL_OLD, PILL_NEW, 1))
+    print('pill: file-tools icon replaced with an inline SVG')
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     apk, ver = fetch_base()
     base_files = pull_previous_assets(apk)
+    patch_pill_icon()
 
     html = get_text(SITE + '/')
     app = get_text(SITE + '/js/app.js')
