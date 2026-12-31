@@ -89,12 +89,19 @@ jobs:
         id: assets
         env:
           MYE_PREV_APK_URL: ${{ steps.prev.outputs.url }}
-        run: python3 tools/make_assets.py 2>&1 | tee assets.log
+        run: |
+          # bash -e alone takes the exit status of the last command in a pipeline, so `| tee`
+          # reported a failing make_assets.py as a green step. pipefail makes the script's own
+          # exit status the step's.
+          set -o pipefail
+          python3 tools/make_assets.py 2>&1 | tee assets.log
 
       # both 3D atlases are normal pages on the site; bundle them so they open with no network
       - name: Bundle the 3D atlases
         id: atlas_fetch
-        run: python3 tools/fetch_atlas.py 2>&1 | tee atlas.log
+        run: |
+          set -o pipefail
+          python3 tools/fetch_atlas.py 2>&1 | tee atlas.log
 
       - name: Report the bundled size
         run: |
@@ -106,7 +113,9 @@ jobs:
       # does not match https://mye-med.pages.dev/drama/drama.js
       - name: Check the drama player matches the live site
         id: drama
-        run: python3 tools/sync_drama.py 2>&1 | tee drama.log
+        run: |
+          set -o pipefail
+          python3 tools/sync_drama.py 2>&1 | tee drama.log
 
       # The bundled page is regenerated from the live site by make_assets.py. If that step did
       # not run (or ran against a stale copy) the APK ships a part list behind the site, the

@@ -333,6 +333,7 @@ def move_archive_payload_out():
             removed += 1
     print('archive: %d file(s) left out of the APK, %.1f MB carried by the content archive instead'
           % (removed, freed / 1048576.0))
+    return removed
 
 def sync_drama():
     """Pull the drama player from the live site.
@@ -423,8 +424,9 @@ def main():
     # drop 7 files the site's own pages fetch. MYE_KEEP_ARCHIVE_PAYLOAD=1 keeps them in the APK.
     if os.environ.get('MYE_KEEP_ARCHIVE_PAYLOAD') == '1':
         print('archive: payload kept in the APK (MYE_KEEP_ARCHIVE_PAYLOAD=1); the live content archive does not carry it yet')
+        moved_out = 0
     else:
-        move_archive_payload_out()
+        moved_out = move_archive_payload_out()
 
     payload = 0
     payload += write_payload('/practical/data.json', 'practical/data.json')
@@ -445,8 +447,20 @@ def main():
     print('index.html   %d bytes' % len(raw))
     print('payload      %d bytes in 2 files (fetched, not inlined)' % payload)
     print('tree         %d files, %.1f MB' % (files, total / 1048576.0))
-    if files <= base_files:
-        die('the assembled tree has no more files than the base (%d) - the payload did not land' % base_files)
+    # The archive step deliberately leaves ARCHIVE_PATHS out of the APK and the payload is written
+    # back afterwards, so the tree can legitimately hold fewer files than the base it was assembled
+    # from: comparing the two counts failed a correct build on 31 Dec 2026 while the payload was
+    # present (practical/data.json, 19.5 MB). Check the payload landed, then compare the count with
+    # what the assembler was told to include - the base, minus what it moved out, plus the payload.
+    for rel in ('practical/data.json', 'practical/catalog.json'):
+        f = os.path.join(OUT, rel)
+        if not os.path.isfile(f) or os.path.getsize(f) == 0:
+            die('the payload did not land: %s is missing or empty in the assembled tree' % rel)
+    expected = base_files - moved_out + 2
+    if files < expected:
+        die('the assembled tree holds %d files, fewer than the %d the assembler was told to include '
+            '(base %d, %d moved to the content archive, 2 payload files) - files went missing'
+            % (files, expected, base_files, moved_out))
     print('make_assets: OK')
     return 0
 
