@@ -1,20 +1,20 @@
 {
  "version": "9.0.97",
- "apk_bytes": 0,
- "apk_mb": 0.0,
- "signed": false,
- "atlas_files": 0,
- "atlas3d_files": 0,
- "atlas_bytes": 0,
+ "apk_bytes": 233041557,
+ "apk_mb": 233.0,
+ "signed": true,
+ "atlas_files": 769,
+ "atlas3d_files": 89,
+ "atlas_bytes": 115920639,
  "steps": {
   "assets": "success",
   "atlas": "success",
   "drama": "success",
-  "build": "skipped",
-  "apk": "skipped"
+  "build": "success",
+  "apk": "success"
  },
- "build_log_tail": "",
- "assets_log_tail": "payload: /practical/data.json -> practical/data.json (19541835 bytes)\npayload: /practical/catalog.json -> practical/catalog.json (359345 bytes)\ndrama.js synced from the site (28676 bytes, sha256 c0fd16346ff93e9cdacafdb8e92623d7588ae4d8d54173a5ebf68a32fa9ed0ee)\n==== assembled from base 9.0.97\nindex.html   2078818 bytes\npayload      19901180 bytes in 2 files (fetched, not inlined)\ntree         2938 files, 345.5 MB\nmake_assets: OK\n",
+ "build_log_tail": "> Task :app:mergeReleaseJavaResource\n> Task :app:lintVitalReportRelease\n> Task :app:collectReleaseDependencies\n> Task :app:lintVitalRelease\n> Task :app:sdkReleaseDependencyData\n> Task :app:validateSigningRelease\n> Task :app:writeReleaseAppMetadata\n> Task :app:writeReleaseSigningConfigVersions\n> Task :app:compressReleaseAssets\n> Task :app:packageRelease\n> Task :app:createReleaseApkListingFileRedirect\n> Task :app:assembleRelease\ngradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1798712371628.json\n\n[Incubating] Problems report is available at: file:///home/runner/work/mye-med-source/mye-med-source/android-app/build/reports/problems/problems-report.html\n\nDeprecated Gradle features were used in this build, making it incompatible with Gradle 10.\n\nYou can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.\n\nFor more on this, please refer to https://docs.gradle.org/9.9.4/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.\n\nBUILD SUCCESSFUL in 1m 1s\n44 actionable tasks: 44 executed\nConsider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.4/userguide/configuration_cache_enabling.html\n",
+ "assets_log_tail": "payload: /practical/catalog.json -> practical/catalog.json (359345 bytes)\nparts: synced from the site (210373 bytes)\ndrama.js synced from the site (28676 bytes, sha256 c0fd16346ff93e9cdacafdb8e92623d7588ae4d8d54173a5ebf68a32fa9ed0ee)\n==== assembled from base 9.0.97\nindex.html   2078818 bytes\npayload      19901180 bytes in 2 files (fetched, not inlined)\ntree         2938 files, 345.5 MB\nmake_assets: OK\n",
  "atlas_log_tail": "atlas: 853 files, 115.7 MB written (0 skipped)\n",
  "drama_log_tail": "drama: synced from https://mye-med.pages.dev (28676 bytes, sha256 c0fd16346ff93e9cdacafdb8e92623d7588ae4d8d54173a5ebf68a32fa9ed0ee)\n"
 }
