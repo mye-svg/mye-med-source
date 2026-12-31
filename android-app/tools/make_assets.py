@@ -335,6 +335,26 @@ def move_archive_payload_out():
           % (removed, freed / 1048576.0))
     return removed
 
+def sync_parts():
+    """Pull the part list from the live site.
+
+    data/spdfn.js holds the SPARTM rows - every part the page offers, with its real title. It is
+    carried over from the previous APK by pull_previous_assets(), and pull_runtime_files() only
+    fetches files that are missing, so the bundled list froze at whatever that APK shipped: on
+    31 Dec 2026 it was 19 parts and 774 titles behind the live site, and the APK check that compares
+    the two copies failed the build. Same shape as sync_drama(): the site is the only source.
+    """
+    url = SITE + '/data/spdfn.js?cb=%d' % int(__import__('time').time() * 1000)
+    body = get_text(url)
+    if not body or 'SPARTM' not in body or body.lstrip().lower().startswith(('<!doctype', '<html')):
+        raise SystemExit('BUILD BLOCKED: %s did not return the part list' % url)
+    dest = os.path.join(OUT, 'data', 'spdfn.js')
+    os.makedirs(os.path.dirname(dest), exist_ok=True)
+    with open(dest, 'w', encoding='utf-8', newline='') as f:
+        f.write(body)
+    print('parts: synced from the site (%d bytes)' % len(body))
+
+
 def sync_drama():
     """Pull the drama player from the live site.
 
@@ -431,6 +451,7 @@ def main():
     payload = 0
     payload += write_payload('/practical/data.json', 'practical/data.json')
     payload += write_payload('/practical/catalog.json', 'practical/catalog.json')
+    sync_parts()
     sync_drama()
 
     path = os.path.join(OUT, 'index.html')

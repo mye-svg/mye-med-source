@@ -122,9 +122,12 @@ jobs:
       # build stays green, and students see parts that do not exist. Fail loudly instead.
       - name: Every part the live site shows must be in the bundled copy
         run: |
+          # --root is the repo root, and --android is resolved against it, so the path has to be
+          # repo-relative even though this step runs from android-app/. Passing app/src/... resolved
+          # to <repo>/app/... and the check reported the bundled page missing on every run.
           python3 ../tools/index/check_spartm.py --root .. \
             --live-url https://mye-med.pages.dev/ \
-            --android app/src/main/assets/www/index.html
+            --android android-app/app/src/main/assets/www/index.html
 
       - name: Signing key
         id: key

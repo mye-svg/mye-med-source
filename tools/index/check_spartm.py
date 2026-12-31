@@ -21,9 +21,13 @@ import sys
 PATTERN = re.compile(r"SPARTM\s*=\s*(\[\[.*?\]\])\s*;", re.S)
 
 
-def load(path):
-    with open(path, encoding="utf-8", errors="replace") as f:
-        src = f.read()
+# The part list moved out of index.html into data/spdfn.js, which the page loads after app.js.
+# index.html still reads the global, but the literal is only in that file now, so a check that
+# looks at the page alone finds nothing and fails a build whose part list is perfectly fine.
+PART_FILE = os.path.join("data", "spdfn.js")
+
+
+def rows_from(src):
     m = PATTERN.search(src)
     if not m:
         return None, "no SPARTM literal found"
@@ -31,6 +35,18 @@ def load(path):
         return json.loads(m.group(1)), None
     except Exception as e:
         return None, "SPARTM literal does not parse: %s" % e
+
+
+def load(path):
+    with open(path, encoding="utf-8", errors="replace") as f:
+        rows, err = rows_from(f.read())
+    if rows is not None:
+        return rows, None
+    alt = os.path.join(os.path.dirname(path), PART_FILE)
+    if os.path.isfile(alt):
+        with open(alt, encoding="utf-8", errors="replace") as f:
+            return rows_from(f.read())
+    return None, err
 
 
 def key(row):
@@ -47,11 +63,18 @@ def main():
     and_p = os.path.join(a.root, a.android)
     if a.live_url:
         import urllib.request
-        with urllib.request.urlopen(urllib.request.Request(a.live_url, headers={"user-agent": "mye-spartm-gate"}), timeout=60) as r:
-            live_html = r.read().decode("utf-8", "replace")
-        m = PATTERN.search(live_html)
-        site, e1 = (json.loads(m.group(1)), None) if m else (None, "no SPARTM literal on the live page")
+        def fetch(url):
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"user-agent": "mye-spartm-gate"}), timeout=60) as r:
+                return r.read().decode("utf-8", "replace")
+        site, e1 = rows_from(fetch(a.live_url))
         site_p = a.live_url
+        if site is None:
+            part_url = a.live_url.rstrip("/") + "/" + PART_FILE.replace(os.sep, "/")
+            try:
+                site, e1 = rows_from(fetch(part_url))
+                site_p = part_url
+            except Exception as e:
+                e1 = "no SPARTM literal on the live page and %s did not load: %s" % (part_url, e)
     else:
         site_p = os.path.join(a.root, a.site)
         if not os.path.isfile(site_p):
