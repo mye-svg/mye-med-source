@@ -1,5 +1,5 @@
 {
- "version": "9.0.86",
+ "version": "9.0.97",
  "apk_bytes": 0,
  "apk_mb": 0.0,
  "signed": false,
@@ -14,7 +14,7 @@
   "apk": "skipped"
  },
  "build_log_tail": "",
- "assets_log_tail": "  File \"/usr/lib/python3.14/urllib/request.py\", line 531, in error\n    return self._call_chain(*args)\n           ~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/usr/lib/python3.14/urllib/request.py\", line 464, in _call_chain\n    result = func(*args)\n  File \"/usr/lib/python3.14/urllib/request.py\", line 611, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 404: Not Found\n",
- "atlas_log_tail": "atlas: 853 files, 115.6 MB written (0 skipped)\n",
- "drama_log_tail": "python3: can't open file '/home/runner/work/mye-med-source/mye-med-source/android-app/tools/sync_drama.py': [Errno 2] No such file or directory\n"
+ "assets_log_tail": "payload: /practical/data.json -> practical/data.json (19541835 bytes)\npayload: /practical/catalog.json -> practical/catalog.json (359345 bytes)\ndrama.js synced from the site (28676 bytes, sha256 c0fd16346ff93e9cdacafdb8e92623d7588ae4d8d54173a5ebf68a32fa9ed0ee)\n==== assembled from base 9.0.97\nindex.html   2078818 bytes\npayload      19901180 bytes in 2 files (fetched, not inlined)\ntree         2938 files, 345.5 MB\nmake_assets: OK\n",
+ "atlas_log_tail": "atlas: 853 files, 115.7 MB written (0 skipped)\n",
+ "drama_log_tail": "drama: synced from https://mye-med.pages.dev (28676 bytes, sha256 c0fd16346ff93e9cdacafdb8e92623d7588ae4d8d54173a5ebf68a32fa9ed0ee)\n"
 }
